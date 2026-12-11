@@ -1,0 +1,658 @@
+{
+        "item_fingerprint": "0c12da803520fc2e533cb839f1dfe2b5a556553eb9d1ee0d200d98e1f4a049d1",
+        "item_revision": "expression-20261129-v1-land52e1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：袋いりますか。\nB：はい、お願いします。",
+              "task": "句中「袋いりますか」对应本课的什么作用？",
+              "answer": "店员问顾客需不需要塑料袋",
+              "choices": [
+                "店员问顾客需不需要塑料袋",
+                "店员问顾客带没带够现金",
+                "店员问顾客要不要喝水"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员问顾客需不需要塑料袋": "结账时店员常这样问，B 回答「お願いします」表示需要。",
+                "店员问顾客带没带够现金": "「袋」指购物袋，并不是在确认付款方式或现金。",
+                "店员问顾客要不要喝水": "句中说的是塑料袋，与喝水无关。"
+              },
+              "feedback": "A：袋いりますか。　B：はい、お願いします。\nA：需要塑料袋吗？　B：是的，麻烦给我一个。\n便利店结账听到「袋いりますか」，需要就回「お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:41a8f032b03e6815158fed0fd5ffd86c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:onegai_shimasu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：パンですね。袋いりますか。\nB：大丈夫です。",
+              "task": "句中「袋いりますか」对应本课的什么作用？",
+              "answer": "结账时确认要不要购物袋",
+              "choices": [
+                "确认面包要不要切开",
+                "结账时确认要不要购物袋",
+                "确认是否在这里吃面包"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "结账时确认要不要购物袋": "店员问要不要袋子，B 回不用了。",
+                "确认面包要不要切开": "这句只问要不要袋子，不涉及切面包。",
+                "确认是否在这里吃面包": "不是问堂食外带，而是问要不要袋子。"
+              },
+              "feedback": "A：袋いりますか。　B：大丈夫です。\nA：需要塑料袋吗？　B：不用了。\n不用袋子时，听懂后回「大丈夫です」即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:7bd62bac2823c5bf2ace1216ece526ad",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:expression:daijoubu_desu",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "店员问「袋いりますか」，你不需要袋子回「大丈夫です」。对不对？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "对，礼貌婉拒不需要袋子",
+              "choices": [
+                "对，礼貌婉拒不需要袋子",
+                "不对，这样回表示要两个袋子",
+                "不对，只能沉默摇头不说话"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，礼貌婉拒不需要袋子": "「大丈夫です」在结账时常作礼貌婉拒，表示不用袋子。",
+                "不对，这样回表示要两个袋子": "需要袋子应说「お願いします」，「大丈夫です」是不用。",
+                "不对，只能沉默摇头不说话": "清楚说一句「大丈夫です」比光摇头更礼貌明确。"
+              },
+              "feedback": "A：袋いりますか。　B：いえ、大丈夫です。\nA：需要塑料袋吗？　B：不用了。\n不需要购物袋时，回复「大丈夫です」最简单自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:d84ebeed4a7c6fde9b86f4919aecd87e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:daijoubu_desu"
+                ],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "你作为顾客想向店员要袋子，对店员问「袋いりますか」。对不对？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "不对，这是店员问顾客的话",
+              "choices": [
+                "对，顾客主动要袋子这样问",
+                "不对，这是店员问顾客的话",
+                "对，意思是问袋子多少钱"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，这是店员问顾客的话": "顾客要袋子应说「お願いします」或「ください」，不能反问店员。",
+                "对，顾客主动要袋子这样问": "这样问等于反问“店员你需要袋子吗”，角色说反了。",
+                "对，意思是问袋子多少钱": "问价钱是「いくらですか」，这句只是问需不需要。"
+              },
+              "feedback": "すみません、袋をお願いします。\n打扰一下，麻烦给我一个袋子。\n「袋いりますか」是店员问顾客的句子，顾客只需听懂并回应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:25195ddca39245a999618ad63cb8ad53",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 24,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "店员问「袋いりますか」，要袋子怎么回？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "お願いします",
+              "choices": [
+                "お願いします",
+                "大丈夫です",
+                "すみません"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "お願いします": "要袋子说「お願いします」，礼貌又清楚。",
+                "大丈夫です": "便利店场景里「大丈夫です」指不用，意思相反。",
+                "すみません": "单说不好意思，店员分不清要不要袋子。"
+              },
+              "feedback": "A：袋いりますか。　B：お願いします。\nA：需要袋子吗？　B：麻烦给我一个。\n要袋子回「お願いします」，不用回「大丈夫です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:4c04355f15dc96e8eb211a7108ea69e3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:daijoubu_desu",
+                  "grammar:expression:onegai_shimasu",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "在「袋いりますか」里，「いります」是什么意思？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "表示“需要”，不是“在”",
+              "choices": [
+                "表示“在里面”，指袋中有人",
+                "表示“需要”，不是“在”",
+                "表示“进入”，指请进店里"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示“需要”，不是“在”": "这里的动词是表示“需要”的「いる」，整句问要不要袋子。",
+                "表示“在里面”，指袋中有人": "字典形虽同为「いる」，但“存在”的礼貌形是「います」，并非「いります」。",
+                "表示“进入”，指请进店里": "“进入”是「入ります」，读音和含义都与本句不同。"
+              },
+              "feedback": "袋いりますか。\n需要塑料袋吗？\n句中「いります」意为“需要”，听到后别和表示存在的「います」混淆。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:a13df5d29e4f57d01a8b5308688c4a06",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru"
+                ],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "ケーキですね。袋いりますか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "需要塑料袋吗？（便利店店员问话）",
+              "choices": [
+                "需要塑料袋吗？（便利店店员问话）",
+                "一共多少钱？（顾客询问商品总价）",
+                "请给我蛋糕（顾客点单用语）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "一共多少钱？（顾客询问商品总价）": "询问商品价格时要说「いくらですか」，这里店员确认商品后接着问要不要袋子。",
+                "请给我蛋糕（顾客点单用语）": "顾客向店员点单要蛋糕会说「ケーキをください」，并非店员询问是否需要塑料袋。"
+              },
+              "feedback": "ケーキですね。袋いりますか。\n是一份蛋糕，对吧。需要塑料袋吗？\n便利店、超市结账时，店员常用「袋いりますか」询问顾客要不要塑料袋。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:7cbe3f6a66a5a78ffbd6f567f6442d7e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：このパンですね。袋いりますか。\nB：はい。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "需要塑料袋吗？（便利店店员问话）",
+              "choices": [
+                "需要塑料袋吗？（便利店店员问话）",
+                "里面有人在吗？（确认里面是否有人）",
+                "好的，我明白了（顾客回答需要）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "里面有人在吗？（确认里面是否有人）": "「いります」在此表示“需要”（来自「要る」），并不是表示人或动物存在的「いる」。",
+                "好的，我明白了（顾客回答需要）": "回答“好的，需要”的是 B 句的「はい」，A 句的「袋いりますか」是在询问要不要塑料袋。"
+              },
+              "feedback": "A：このパンですね。袋いりますか。\nB：はい。\nA：是这个面包，对吧。需要塑料袋吗？　B：好的，要的。\n便利店结账时店员会问「袋いりますか」，需要塑料袋时可回答「はい」或「お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:91aae05c8d66309b0af7cef054e8efbd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "30aae1879e9c5b391ed0768f94b6e11d7ab806f1d729e1a7816af6af178cb8d7": {
+            "background_glosses": []
+          },
+          "3678db123663ba1d623b50833276074ba49b082c7aacf49001092b8620ac4ce3": {
+            "background_glosses": []
+          },
+          "eaa076d9147595bff1449c9eac45c7167da469c2cebd7f871acb9f4d69227989": {
+            "background_glosses": []
+          },
+          "fa61027f561956be7345f0289274cc26a31b55b0fe3ed6a8aa0dee5870a4a164": {
+            "background_glosses": []
+          },
+          "853d0116a394904b18536b0340ba8707adc27689682d390914a84d5c0998caad": {
+            "background_glosses": []
+          },
+          "06de29c04e5737189d667711175a740ca362194b86092455528ea0be62b492c5": {
+            "background_glosses": []
+          },
+          "8ef8f913a41536411ff25aa880362b73a070cf9d710420640e16095405b477ed": {
+            "background_glosses": []
+          },
+          "b46d69ccaac0cada2118ddb9f17bb7ffc39b1cf4dbf435161cca9e0098b3f087": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "5714f8c8277a4f206c3b96b35dd742faca0a9ad06fb0705e9d0a24d80d0c64fe": {
+            "item_fingerprint": "5714f8c8277a4f206c3b96b35dd742faca0a9ad06fb0705e9d0a24d80d0c64fe",
+            "item_revision": "expression-20261129-v1",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "A：袋いりますか。\nB：はい、お願いします。",
+                  "task": "句中「袋いりますか」对应本课的什么作用？",
+                  "answer": "店员问顾客需不需要塑料袋",
+                  "choices": [
+                    "店员问顾客需不需要塑料袋",
+                    "店员问顾客带没带够现金",
+                    "店员问顾客要不要喝水"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员问顾客需不需要塑料袋": "结账时店员常这样问，B 回答「お願いします」表示需要。",
+                    "店员问顾客带没带够现金": "「袋」指购物袋，并不是在确认付款方式或现金。",
+                    "店员问顾客要不要喝水": "句中说的是塑料袋，与喝水无关。"
+                  },
+                  "feedback": "A：袋いりますか。　B：はい、お願いします。\nA：需要塑料袋吗？　B：是的，麻烦给我一个。\n便利店结账听到「袋いりますか」，需要就回「お願いします」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:41a8f032b03e6815158fed0fd5ffd86c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 8,
+                        "quote": "袋いりますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:expression:onegai_shimasu",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "A：パンですね。袋いりますか。\nB：大丈夫です。",
+                  "task": "句中「袋いりますか」对应本课的什么作用？",
+                  "answer": "结账时确认要不要购物袋",
+                  "choices": [
+                    "确认面包要不要切开",
+                    "结账时确认要不要购物袋",
+                    "确认是否在这里吃面包"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "结账时确认要不要购物袋": "店员问要不要袋子，B 回不用了。",
+                    "确认面包要不要切开": "这句只问要不要袋子，不涉及切面包。",
+                    "确认是否在这里吃面包": "不是问堂食外带，而是问要不要袋子。"
+                  },
+                  "feedback": "A：袋いりますか。　B：大丈夫です。\nA：需要塑料袋吗？　B：不用了。\n不用袋子时，听懂后回「大丈夫です」即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:7bd62bac2823c5bf2ace1216ece526ad",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 14,
+                        "quote": "袋いりますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:conversation:ne",
+                      "grammar:copula:polite",
+                      "grammar:expression:daijoubu_desu",
+                      "word:jmdict:1103090:パン:jmdict:1103090:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "店员问「袋いりますか」，你不需要袋子回「大丈夫です」。对不对？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "对，礼貌婉拒不需要袋子",
+                  "choices": [
+                    "对，礼貌婉拒不需要袋子",
+                    "不对，这样回表示要两个袋子",
+                    "不对，只能沉默摇头不说话"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，礼貌婉拒不需要袋子": "「大丈夫です」在结账时常作礼貌婉拒，表示不用袋子。",
+                    "不对，这样回表示要两个袋子": "需要袋子应说「お願いします」，「大丈夫です」是不用。",
+                    "不对，只能沉默摇头不说话": "清楚说一句「大丈夫です」比光摇头更礼貌明确。"
+                  },
+                  "feedback": "A：袋いりますか。　B：いえ、大丈夫です。\nA：需要塑料袋吗？　B：不用了。\n不需要购物袋时，回复「大丈夫です」最简单自然。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:d84ebeed4a7c6fde9b86f4919aecd87e",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 4,
+                        "end": 10,
+                        "quote": "袋いりますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:expression:daijoubu_desu"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "customer_service"
+                  }
+                },
+                {
+                  "prompt": "你作为顾客想向店员要袋子，对店员问「袋いりますか」。对不对？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "不对，这是店员问顾客的话",
+                  "choices": [
+                    "对，顾客主动要袋子这样问",
+                    "不对，这是店员问顾客的话",
+                    "对，意思是问袋子多少钱"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，这是店员问顾客的话": "顾客要袋子应说「お願いします」或「ください」，不能反问店员。",
+                    "对，顾客主动要袋子这样问": "这样问等于反问“店员你需要袋子吗”，角色说反了。",
+                    "对，意思是问袋子多少钱": "问价钱是「いくらですか」，这句只是问需不需要。"
+                  },
+                  "feedback": "すみません、袋をお願いします。\n打扰一下，麻烦给我一个袋子。\n「袋いりますか」是店员问顾客的句子，顾客只需听懂并回应。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:25195ddca39245a999618ad63cb8ad53",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 18,
+                        "end": 24,
+                        "quote": "袋いりますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "店员问「袋いりますか」，要袋子怎么回？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "お願いします",
+                  "choices": [
+                    "お願いします",
+                    "大丈夫です",
+                    "すみません"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "お願いします": "要袋子说「お願いします」，礼貌又清楚。",
+                    "大丈夫です": "便利店场景里「大丈夫です」指不用，意思相反。",
+                    "すみません": "单说不好意思，店员分不清要不要袋子。"
+                  },
+                  "feedback": "A：袋いりますか。　B：お願いします。\nA：需要袋子吗？　B：麻烦给我一个。\n要袋子回「お願いします」，不用回「大丈夫です」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "nuance_contrast",
+                    "context_id": "context:4c04355f15dc96e8eb211a7108ea69e3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 4,
+                        "end": 10,
+                        "quote": "袋いりますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:expression:daijoubu_desu",
+                      "grammar:expression:onegai_shimasu",
+                      "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "在「袋いりますか」里，「いります」是什么意思？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "表示“需要”，不是“在”",
+                  "choices": [
+                    "表示“在里面”，指袋中有人",
+                    "表示“需要”，不是“在”",
+                    "表示“进入”，指请进店里"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "表示“需要”，不是“在”": "这里的动词是表示“需要”的「いる」，整句问要不要袋子。",
+                    "表示“在里面”，指袋中有人": "字典形虽同为「いる」，但“存在”的礼貌形是「います」，并非「いります」。",
+                    "表示“进入”，指请进店里": "“进入”是「入ります」，读音和含义都与本句不同。"
+                  },
+                  "feedback": "袋いりますか。\n需要塑料袋吗？\n句中「いります」意为“需要”，听到后别和表示存在的「います」混淆。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "nuance_contrast",
+                    "context_id": "context:a13df5d29e4f57d01a8b5308688c4a06",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 8,
+                        "quote": "袋いりますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:existence:aru_iru"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "customer_service"
+                  }
+                },
+                {
+                  "prompt": "ケーキですね。袋いりますか。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "需要塑料袋吗？（便利店店员问话）",
+                  "choices": [
+                    "需要塑料袋吗？（便利店店员问话）",
+                    "一共多少钱？（顾客询问商品总价）",
+                    "请给我蛋糕（顾客点单用语）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "一共多少钱？（顾客询问商品总价）": "询问商品价格时要说「いくらですか」，这里店员确认商品后接着问要不要袋子。",
+                    "请给我蛋糕（顾客点单用语）": "顾客向店员点单要蛋糕会说「ケーキをください」，并非店员询问是否需要塑料袋。"
+                  },
+                  "feedback": "ケーキですね。袋いりますか。\n是一份蛋糕，对吧。需要塑料袋吗？\n便利店、超市结账时，店员常用「袋いりますか」询问顾客要不要塑料袋。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:7cbe3f6a66a5a78ffbd6f567f6442d7e",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 13,
+                        "quote": "袋いりますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：このパンですね。袋いりますか。\nB：はい。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "需要塑料袋吗？（便利店店员问话）",
+                  "choices": [
+                    "需要塑料袋吗？（便利店店员问话）",
+                    "里面有人在吗？（确认里面是否有人）",
+                    "好的，我明白了（顾客回答需要）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "里面有人在吗？（确认里面是否有人）": "「いります」在此表示“需要”（来自「要る」），并不是表示人或动物存在的「いる」。",
+                    "好的，我明白了（顾客回答需要）": "回答“好的，需要”的是 B 句的「はい」，A 句的「袋いりますか」是在询问要不要塑料袋。"
+                  },
+                  "feedback": "A：このパンですね。袋いりますか。\nB：はい。\nA：是这个面包，对吧。需要塑料袋吗？　B：好的，要的。\n便利店结账时店员会问「袋いりますか」，需要塑料袋时可回答「はい」或「お願いします」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:91aae05c8d66309b0af7cef054e8efbd",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 10,
+                        "end": 16,
+                        "quote": "袋いりますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ]
+            },
+            "contexts": {
+              "30aae1879e9c5b391ed0768f94b6e11d7ab806f1d729e1a7816af6af178cb8d7": {
+                "background_glosses": []
+              },
+              "3678db123663ba1d623b50833276074ba49b082c7aacf49001092b8620ac4ce3": {
+                "background_glosses": []
+              },
+              "eaa076d9147595bff1449c9eac45c7167da469c2cebd7f871acb9f4d69227989": {
+                "background_glosses": []
+              },
+              "fa61027f561956be7345f0289274cc26a31b55b0fe3ed6a8aa0dee5870a4a164": {
+                "background_glosses": []
+              },
+              "853d0116a394904b18536b0340ba8707adc27689682d390914a84d5c0998caad": {
+                "background_glosses": []
+              },
+              "06de29c04e5737189d667711175a740ca362194b86092455528ea0be62b492c5": {
+                "background_glosses": []
+              },
+              "8ef8f913a41536411ff25aa880362b73a070cf9d710420640e16095405b477ed": {
+                "background_glosses": []
+              },
+              "b46d69ccaac0cada2118ddb9f17bb7ffc39b1cf4dbf435161cca9e0098b3f087": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }

@@ -1,0 +1,2336 @@
+{
+        "item_fingerprint": "24c6bf6fbb77661acff6437e364966cc36dc6460aea502798831314c72c5064b",
+        "item_revision": "expression-20261118-v2-am1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：「すごい」…これはどういう意味ですか。\nB：「とてもいい」です。",
+              "task": "A 看到字幕里一个不懂的词，问朋友。A 想知道什么？",
+              "answer": "这个说法是什么意思",
+              "choices": [
+                "这个说法是什么意思",
+                "这部动画叫什么",
+                "这个词用日语怎么说",
+                "这个字怎么读"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：「すごい」…これはどういう意味ですか。\nB：「とてもいい」です。\nA：「すごい」……这是什么意思？B：就是“非常好”。\nどういう意味ですか 是问意思。\n「どういう」＝怎样的；「意味」（いみ）＝意思。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:8d746c864c8d319b22a0b7e23d416547",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 20,
+                    "quote": "これはどういう意味ですか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "stories_media"
+              }
+            },
+            {
+              "prompt": "先生、これはどういう意味ですか。",
+              "task": "上课时，同学指着课本上的一个词这样问老师。老师接下来最可能做什么？",
+              "answer": "解释这个词的意思",
+              "choices": [
+                "解释这个词的意思",
+                "告诉他这个东西用日语怎么说",
+                "把这句话再说一遍",
+                "说「どういたしまして」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "先生、これはどういう意味ですか。\n老师，这是什么意思？\n问どういう意味ですか，对方会解释意思。\n「どういう」＝怎样的；「意味」（いみ）＝意思。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:1361b370ca650c0fc34180120f40ae95",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 15,
+                    "quote": "これはどういう意味ですか"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：これはどういう意味ですか。\nB：ああ、それは「本」です。",
+              "task": "小林指着英语课本上的一个词问日本同学。A 的「これはどういう意味ですか」是什么意思？",
+              "answer": "这是什么意思？",
+              "choices": [
+                "这是什么意思？",
+                "这个用日语怎么说？",
+                "这个多少钱？",
+                "这是谁的？"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：これはどういう意味ですか。\nB：ああ、それは「本」です。\nA：这是什么意思？B：啊，那是“书”。\n不懂一个词、一句话的意思时问これはどういう意味ですか；问日语怎么说用〜は日本語で何と言いますか。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e792fc9e72852b2ac5cd7bdff76cfbfc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 14,
+                    "quote": "これはどういう意味ですか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:2085080:ああ:jmdict:2085080:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              },
+              "option_notes": {
+                "这是什么意思？": "指着看不懂的词询问含义时，用「これはどういう意味ですか」，B 随后解释了词义。",
+                "这个用日语怎么说？": "问某物用日语怎么叫应该说「これは日本語で何と言いますか」，这里问的是意思。",
+                "这个多少钱？": "询问价格要用「いくらですか」，句子里的「意味」是“意思”，和价钱无关。",
+                "这是谁的？": "询问物品归谁所有要用「誰のですか」，而不是问「どういう意味ですか」。"
+              }
+            },
+            {
+              "prompt": "A：「すごい」…これはどういう意味ですか。\nB：「とてもいい」です。",
+              "task": "A 看到字幕里一个不懂的词，问朋友。A 想知道什么？",
+              "answer": "这个说法是什么意思",
+              "choices": [
+                "这个说法是什么意思",
+                "这部动画叫什么",
+                "这个词用日语怎么说",
+                "这个字怎么读"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：「すごい」…これはどういう意味ですか。\nB：「とてもいい」です。\nA：「すごい」……这是什么意思？B：就是“非常好”。\nどういう意味ですか 是问意思。\n「どういう」＝怎样的；「意味」＝意思。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:8d746c864c8d319b22a0b7e23d416547",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 20,
+                    "quote": "これはどういう意味ですか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "stories_media"
+              },
+              "option_notes": {
+                "这个说法是什么意思": "A 看到不懂的「すごい」后问「これはどういう意味ですか」，B 解释就是「とてもいい」。",
+                "这部动画叫什么": "询问作品名称要问「名前は何ですか」，句中 A 是在问台词里的词「すごい」的意思。",
+                "这个词用日语怎么说": "「すごい」本身就已经是日语词了，A 不是问日语怎么说，而是问它是什么意思。",
+                "这个字怎么读": "询问读音要用「何と読みますか」，而「どういう意味ですか」问的是含义。"
+              }
+            },
+            {
+              "prompt": "先生、これはどういう意味ですか。",
+              "task": "上课时，同学指着课本上的一个词这样问老师。老师接下来最可能做什么？",
+              "answer": "解释这个词的意思",
+              "choices": [
+                "解释这个词的意思",
+                "告诉他这个东西用日语怎么说",
+                "把这句话再说一遍",
+                "说「どういたしまして」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "先生、これはどういう意味ですか。\n老师，这是什么意思？\n问どういう意味ですか，对方会解释意思。\n「どういう」＝怎样的；「意味」＝意思。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:1361b370ca650c0fc34180120f40ae95",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 15,
+                    "quote": "これはどういう意味ですか"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "あのう、これはどういう意味ですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "这是什么意思？",
+              "choices": [
+                "这是什么意思？",
+                "晚安（家人、朋友之间的随意说法）",
+                "是吗；这样啊（听到新消息时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "あのう、これはどういう意味ですか。\n那个，这是什么意思？\n看到、听到不懂的词，指着它问「これはどういう意味ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e11a21c4bf2b38c02b8b0fe2d40a848b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "あのう、これはどういう意味ですか。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              },
+              "option_notes": {
+                "这是什么意思？": "句首「あのう」礼貌地引起对方注意，后面的「これはどういう意味ですか」意思就是“这是什么意思？”。",
+                "晚安（家人、朋友之间的随意说法）": "睡前对家人或朋友随口道晚安说「おやすみ」，不是询问不懂词句的意思。",
+                "是吗；这样啊（听到新消息时）": "听到新消息表示“是吗、这样啊”说「そうですか」，这里是问「どういう意味ですか」。"
+              }
+            },
+            {
+              "prompt": "ケンさん、これはどういう意味ですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "这是什么意思？",
+              "choices": [
+                "这是什么意思？",
+                "不对，不是（礼貌地否定）",
+                "那个……（开口搭话、有点犹豫时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "ケンさん、これはどういう意味ですか。\n小健，这是什么意思？\n看到、听到不懂的词，指着它问「これはどういう意味ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1f7601991ff24844b071a44b194778f0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "ケンさん、これはどういう意味ですか。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              },
+              "option_notes": {
+                "这是什么意思？": "叫住「ケンさん」后说「これはどういう意味ですか」，是在请教“这是什么意思？”。",
+                "不对，不是（礼貌地否定）": "礼貌否定对方说法用「いいえ、違います」，而这句话是在问不懂词句的意思。",
+                "那个……（开口搭话、有点犹豫时）": "开口前犹豫时的垫话是「あのう」，句尾问号部分「どういう意味ですか」才是主句问意思。"
+              }
+            },
+            {
+              "prompt": "看到车站告示牌上一句不理解的日语提示，你指着那行字问朋友「これはどういう意味ですか」。",
+              "task": "这种说法对不对？",
+              "answer": "对，看到不懂的词句时询问含义",
+              "choices": [
+                "对，看到不懂的词句时询问含义",
+                "不对，这是在问对方有没有意见",
+                "不对，只能用于问口头听到的词"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，看到不懂的词句时询问含义": "指着告示牌上看不懂的句子询问意思，正是这个句型最典型的用法。",
+                "不对，这是在问对方有没有意见": "「意味」是“意思、含义”，不是“意见”，这句话是在请教词句的意思。",
+                "不对，只能用于问口头听到的词": "口头听到的词和眼前看到的文字、标牌都可以用这句来问。"
+              },
+              "feedback": "これはどういう意味ですか。\n这是什么意思？\n看到或听到不理解的词句、标语、符号时，说「これはどういう意味ですか」请人解释含义非常实用。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:c05bbf2d7921b1b8844d79cc193e1fcc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 43,
+                    "quote": "看到车站告示牌上一句不理解的日语提示，你指着那行字问朋友「これはどういう意味ですか」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "rules_notices"
+              }
+            },
+            {
+              "prompt": "你拿起桌上的苹果，想问日本朋友“苹果”这种水果用日语怎么叫，于是问「これはどういう意味ですか」。",
+              "task": "这种说法对不对？",
+              "answer": "不对，问某物日语名称该换问句",
+              "choices": [
+                "不对，问某物日语名称该换问句",
+                "对，指着水果问意思也能得到名称",
+                "不对，不能用指示代词指着水果"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，问某物日语名称该换问句": "苹果是具体实物而不是难懂的词句，问它用日语怎么说应说「これは日本語で何と言いますか」。",
+                "对，指着水果问意思也能得到名称": "拿着一颗苹果问“这是什么意思”，听起来像在问摆苹果有什么暗喻，会让对方困惑。",
+                "不对，不能用指示代词指着水果": "用「これ」指手里的苹果完全没问题，错在后面的问句选错了。"
+              },
+              "feedback": "これは日本語で何と言いますか。\n这个用日语怎么说？\n「これはどういう意味ですか」用来问某个词句或标志的意思；指着实物问日语名称时，应说「これは日本語で何と言いますか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:c299614d96f96baae228dfcd8c26ea96",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 48,
+                    "quote": "你拿起桌上的苹果，想问日本朋友“苹果”这种水果用日语怎么叫，于是问「これはどういう意味ですか」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：これはどういう意味ですか。\nB：「本」ですよ。",
+              "task": "句中「これはどういう意味ですか」对应本课的什么作用？",
+              "answer": "指着不懂的词句询问意思",
+              "choices": [
+                "指着不懂的词句询问意思",
+                "指着实物问用日语怎么说",
+                "向刚进店的客人表示欢迎",
+                "工作结束时向同事道辛苦"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "指着不懂的词句询问意思": "遇到不明白的词或句子时，用「これはどういう意味ですか」请对方解释它的意思。",
+                "指着实物问用日语怎么说": "问某个东西的日语名称要说「これは日本語で何と言いますか」，不是问意思。",
+                "向刚进店的客人表示欢迎": "店员迎接进店顾客说「いらっしゃいませ」，与询问不懂词句的含义无关。",
+                "工作结束时向同事道辛苦": "工作或活动结束后安慰同事说「お疲れ様でした」，不是提问句。"
+              },
+              "feedback": "A：これはどういう意味ですか。\nB：「本」ですよ。\nA：这是什么意思？\nB：是“书”哦。\n看到或听到不懂的词句，指着它问「これはどういう意味ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:45e0e2acf9e6486c7ff5ff4b0e6283f3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 14,
+                    "quote": "これはどういう意味ですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：田中さん、これはどういう意味ですか。\nB：「友達」と同じですよ。",
+              "task": "句中「これはどういう意味ですか」对应本课的什么作用？",
+              "answer": "请朋友解释不明白的话是什么意思",
+              "choices": [
+                "请朋友解释不明白的话是什么意思",
+                "问朋友自己手里的东西叫什么名字",
+                "打扰别人之前先礼貌地请对方稍候",
+                "请对方把刚才那句话再说一遍"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "请朋友解释不明白的话是什么意思": "A 指着看不懂的内容向田中请教，B 用「同じですよ」解释其意思，说明 A 在问含义。",
+                "问朋友自己手里的东西叫什么名字": "问物品名称用「これは日本語で何と言いますか」，而「意味」问的是意思。",
+                "打扰别人之前先礼貌地请对方稍候": "请别人等一下用「少々お待ちください」，句中没有请对方等待的意思。",
+                "请对方把刚才那句话再说一遍": "请求重复才说「もう一度お願いします」，这里是请朋友解释不懂的说法。"
+              },
+              "feedback": "A：田中さん、これはどういう意味ですか。\nB：「友達」と同じですよ。\nA：田中，这是什么意思？\nB：和“朋友”一样哦。\n不懂词句的意思时，用「これはどういう意味ですか」向对方提问。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:7616107e72fa54543d9fadff5ac0b419",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 19,
+                    "quote": "これはどういう意味ですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "friend_chat"
+              }
+            },
+            {
+              "prompt": "先生、これはどういう意味ですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "这是什么意思？（询问不懂的词句含义）",
+              "choices": [
+                "这是什么意思？（询问不懂的词句含义）",
+                "这个用日语怎么说？（询问名称）",
+                "这个字怎么读？（核对读音）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "这个用日语怎么说？（询问名称）": "问名称应说「これは日本語で何と言いますか」，而「どういう意味ですか」是已经看到词句后问意思。",
+                "这个字怎么读？（核对读音）": "问汉字怎么读应说「これは何と読みますか」，本句中的「意味」明确询问的是词句的含义。"
+              },
+              "feedback": "先生、これはどういう意味ですか。\n老师，这是什么意思？\n看到菜单、招牌或课文里不懂的词句时，指着问「これはどういう意味ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ecb1911ac2520f5e0d42102e55dc70d8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 15,
+                    "quote": "これはどういう意味ですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：「すごい」、これはどういう意味ですか。\nB：「とてもいい」です。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "这是什么意思？（询问不懂词句的含义）",
+              "choices": [
+                "这是什么意思？（询问不懂词句的含义）",
+                "这个词用日语怎么说？（询问称呼）",
+                "这个字怎么读？（核对汉字读音）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "这个词用日语怎么说？（询问称呼）": "问日语怎么说要用「〜は日本語で何と言いますか」，而「すごい」已是日语词，A 在问含义。",
+                "这个字怎么读？（核对汉字读音）": "询问汉字读音要用「何と読みますか」，句中的「意味」专门用来询问词或句子的意思。"
+              },
+              "feedback": "A：「すごい」、これはどういう意味ですか。\nB：「とてもいい」です。\nA：“すごい”，这是什么意思？\nB：就是“非常好”。\n看到或听到不懂的日语词句时，用「これはどういう意味ですか」询问意思。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:477c82f3dddfbb94e75a44165c9fd90d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 20,
+                    "quote": "これはどういう意味ですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "controlled_sentence_production": [
+            {
+              "prompt": "朋友发来的消息里有一个你看不懂的日语词，你把它圈出来，礼貌地问“这是什么意思？”。写什么？",
+              "task": "写出整句表达。",
+              "answer": "これはどういう意味ですか",
+              "accepted_answers": [
+                "これはどういう意味ですか",
+                "これはどういういみですか",
+                "これ、どういう意味ですか",
+                "これ、どういういみですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "これはどういう意味ですか。\n这是什么意思？\n问意思用これはどういう意味ですか。\n「どういう」＝怎样的；「意味」（いみ）＝意思。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:d40255152c67ba73f041c4e0981f4031",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 45,
+                    "quote": "朋友发来的消息里有一个你看不懂的日语词，你把它圈出来，礼貌地问“这是什么意思？”。写什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "messages_online"
+              }
+            },
+            {
+              "prompt": "上课时，课本里有一个你看不懂的词。你指着它礼貌地问老师“这是什么意思？”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "これはどういう意味ですか",
+              "accepted_answers": [
+                "これはどういう意味ですか",
+                "これはどういういみですか",
+                "これ、どういう意味ですか",
+                "これ、どういういみですか",
+                "どういう意味ですか",
+                "どういういみですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "これはどういう意味ですか。\n这是什么意思？\n问不懂的词、句子的意思，说これはどういう意味ですか。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:b13a6ff56dbd1cd4f4c796807a775836",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 41,
+                    "quote": "上课时，课本里有一个你看不懂的词。你指着它礼貌地问老师“这是什么意思？”，说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：（　）。\nB：「旅行」という意味です。",
+              "task": "补全句子：这是什么意思",
+              "answer": "これはどういう意味ですか",
+              "accepted_answers": [
+                "これはどういう意味ですか",
+                "これはどういういみですか",
+                "これ、どういう意味ですか",
+                "これ、どういういみですか",
+                "どういう意味ですか",
+                "どういういみですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：これはどういう意味ですか。B：「旅行」という意味です。\nA：这是什么意思？B：是“旅行”的意思。\n问意思用これはどういう意味ですか。\n「どういう」＝怎样的；「意味」＝意思。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:1c26a5d468dc0ec6938bc2a5cd08c927",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 21,
+                    "quote": "A：（　）。\nB：「旅行」という意味です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:quotation:to",
+                  "grammar:usage:relative_content",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "messages_online"
+              }
+            },
+            {
+              "prompt": "A：（　）。\nB：「本」という意味です。",
+              "task": "补全句子：这是什么意思",
+              "answer": "これはどういう意味ですか",
+              "accepted_answers": [
+                "これはどういう意味ですか",
+                "これはどういういみですか",
+                "これ、どういう意味ですか",
+                "これ、どういういみですか",
+                "どういう意味ですか",
+                "どういういみですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：これはどういう意味ですか。B：「本」という意味です。\nA：这是什么意思？B：是“书”的意思。\n问不懂的词、句子的意思，说これはどういう意味ですか。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:1355b459a4c850a84b081511da904c63",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 20,
+                    "quote": "A：（　）。\nB：「本」という意味です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:quotation:to",
+                  "grammar:usage:relative_content",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：すみません、（　）。\nB：「新しい」と同じです。",
+              "task": "补全句子：这是什么意思？（礼貌体）",
+              "answer": "これはどういういみですか",
+              "accepted_answers": [
+                "これはどういういみですか",
+                "これはどういう意味ですか",
+                "これ、どういう意味ですか",
+                "これ、どういういみですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：すみません、これはどういう意味ですか。\nB：「新しい」と同じです。\nA：不好意思，这是什么意思？\nB：和“新”一样。\n礼貌地询问不懂词句的意思，说「これはどういう意味ですか」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:c905aa3707d08858c6552e4d274b0c02",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 26,
+                    "quote": "A：すみません、（　）。\nB：「新しい」と同じです。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "prompt": "すみません、 ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "すみません、これはどういう意味ですか。",
+              "accepted_answers": [
+                "すみません、これはどういう意味ですか。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "すみません、",
+                "これは",
+                "どういう",
+                "意味ですか。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "すみません、これはどういう意味ですか。\n不好意思，这是什么意思？\n问意思：これは＋どういう＋意味ですか。\n「どういう」＝怎样的；「意味」（いみ）＝意思。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:2bb529165867c6703e89c7dbfeec86ce",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "すみません、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              },
+              "hint": "不好意思，这是什么意思？",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "すみません、 ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "すみません、これはどういう意味ですか。",
+              "accepted_answers": [
+                "すみません、これはどういう意味ですか。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "すみません、",
+                "これは",
+                "どういう",
+                "意味ですか。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "すみません、これはどういう意味ですか。\n不好意思，这是什么意思？\n问意思：これは＋どういう＋意味ですか。\n「どういう」＝怎样的；「意味」＝意思。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:2bb529165867c6703e89c7dbfeec86ce",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "すみません、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              },
+              "hint": "不好意思，这是什么意思？",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "すみません、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "すみません、これはどういう意味ですか。",
+              "accepted_answers": [
+                "すみません、これはどういう意味ですか。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "すみません、",
+                "これ",
+                "は",
+                "どういう",
+                "意味",
+                "です",
+                "か。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "すみません、これはどういう意味ですか。\n不好意思，这是什么意思？\n问意思：これは＋どういう＋意味ですか。\n「どういう」＝怎样的；「意味」＝意思。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:2bb529165867c6703e89c7dbfeec86ce",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 24,
+                    "quote": "すみません、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              },
+              "hint": "不好意思，这是什么意思？",
+              "hint_policy": "fold_always"
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "A：リンさん、（　）\nB：「大きい」です。",
+              "task": "补全句子：这是什么意思？（礼貌体）",
+              "answer": "これはどういう意味ですか",
+              "accepted_answers": [
+                "これはどういう意味ですか",
+                "これはどういういみですか",
+                "これ、どういう意味ですか",
+                "これ、どういういみですか",
+                "どういう意味ですか",
+                "どういういみですか",
+                "これはどんな意味ですか",
+                "これはどんないみですか",
+                "これは何という意味ですか",
+                "これはなんといういみですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：リンさん、これはどういう意味ですか。\nB：「大きい」です。\nA：小林，这是什么意思？B：是“大”的意思。\n看到不懂的词，指着问これはどういう意味ですか。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b2b00c093448f5d68fa3b80cae026111",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：（　）。\nB：ああ、それは「新しい」です。",
+              "task": "补全句子：问一个词的意思",
+              "answer": "これはどういう意味ですか",
+              "choices": [
+                "これはどういう意味ですか",
+                "いいですね",
+                "やった",
+                "お願いします"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：これはどういう意味ですか。\nB：ああ、それは「新しい」です。\nA：这是什么意思？B：啊，那是“新”。\n问词的意思说「これはどういう意味ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:dc4787588fdefeb4def35c99b400969c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:expression:onegai_shimasu",
+                  "grammar:expression:yatta",
+                  "grammar:topic:wa",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:2085080:ああ:jmdict:2085080:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：（　）。\nB：ああ、それは「新しい」です。",
+              "task": "补全句子：问一个词的意思",
+              "answer": "これはどういう意味ですか",
+              "choices": [
+                "これはどういう意味ですか",
+                "いいですね",
+                "やった",
+                "お願いします"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：これはどういう意味ですか。\nB：ああ、それは「新しい」です。\nA：这是什么意思？ B：啊，那是“新”的意思。\n询问某个词或句子的含义时用「これはどういう意味ですか」，正好对应 B 解释词义的回答。\n「いいですね」意为“真不错呢”；「やった」表示欢呼“太棒了”；单说「お願いします」意为“拜托了/劳驾”，都不能用来询问词义。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:dc4787588fdefeb4def35c99b400969c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:expression:onegai_shimasu",
+                  "grammar:expression:yatta",
+                  "grammar:topic:wa",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:2085080:ああ:jmdict:2085080:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              },
+              "option_notes": {
+                "これはどういう意味ですか": "询问某个不懂的词是什么意思时用「これはどういう意味ですか」，正符合 B 回答「『新しい』です」。",
+                "いいですね": "「いいですね」表示赞同夸奖“真不错呢”，与 B 接着解释词义的回答接不上。",
+                "やった": "「やった」是开心欢呼“太好了、做到了”，不能用来问词的意思。",
+                "お願いします": "单说「お願いします」意为“拜托了、请多关照”，无法引出 B 解释「新しい」的回答。"
+              }
+            },
+            {
+              "prompt": "A：先生、（　）。\nB：「小さい」と同じです。",
+              "task": "补全句子：在课上向老师请教一个不懂的词",
+              "answer": "これはどういう意味ですか",
+              "choices": [
+                "これはどういう意味ですか",
+                "ありがとうございます",
+                "はじめまして",
+                "ごちそうさまでした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "これはどういう意味ですか": "B 用「同じです」解释词义，说明 A 在指着不懂的词问「これはどういう意味ですか」。",
+                "ありがとうございます": "这是向别人表示感谢的“谢谢”，后面老师不会回答这个词和“小”一样。",
+                "はじめまして": "这是初次见面说的“初次见面”，不是在课上向老师请教词义的问句。",
+                "ごちそうさまでした": "这是吃完饭后表示感谢的“多谢款待”，不能用于课堂提问词义。"
+              },
+              "feedback": "A：先生、これはどういう意味ですか。\nB：「小さい」と同じです。\nA：老师，这是什么意思？\nB：和“小”一样。\n请教老师不懂的词句时，礼貌地问「これはどういう意味ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:f5bdd594d7054eae8b5c19912f6cba4b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：この言葉、（　）。\nB：ああ、「大丈夫」と同じですよ。",
+              "task": "补全句子：是什么意思？（礼貌体）",
+              "answer": "どういういみですか",
+              "accepted_answers": [
+                "どういういみですか",
+                "どういう意味ですか",
+                "これはどういういみですか",
+                "これはどういう意味ですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：この言葉、どういう意味ですか。\nB：ああ、「大丈夫」と同じですよ。\nA：这个词是什么意思？\nB：啊，和“没关系”一样哦。\n句首已说出「この言葉」时，后面直接接「どういう意味ですか」即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:393dad7098cc09e756311d11087085b7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "daily_study"
+              }
+            },
+            {
+              "prompt": "A：リンさん、（　）。\nB：「大きい」です。",
+              "task": "用假名补全：这是什么意思？（礼貌体）",
+              "answer": "これはどういういみですか",
+              "accepted_answers": [
+                "これはどういういみですか",
+                "これはどういう意味ですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：リンさん、これはどういう意味ですか。\nB：「大きい」です。\nA：小林，这是什么意思？\nB：是“大”的意思。\n遇到不懂的词句时，指着问「これはどういう意味ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:443cb93204048a365923ff0e2577c0f2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "3d99d6d73f31912e9accdaa967f7bbf0c56d2ebe80f1347d2784fbcd698ebc7c": {
+            "background_glosses": []
+          },
+          "aa795c9da20c25f449664e6dd28cdfc683440b9d6e973586c469c1dffb4db4bf": {
+            "background_glosses": []
+          },
+          "35bba699f97b0fe3475825cb9badb432748b702b56003df1cefcb890d81d1810": {
+            "background_glosses": []
+          },
+          "0b3be9f8e1b08afa88b5db0c92e3d698285c7c83c01f3b47ac61ba23cb798e32": {
+            "background_glosses": []
+          },
+          "894cfb4c07ec21b30590825f5c5cf0f3389886339d72b930ca2794d917798b9a": {
+            "background_glosses": []
+          },
+          "5767ebb836db3ed462cf9694c909424c5849d0ec8cf4fb47b6258feabc46f160": {
+            "background_glosses": [],
+            "option_notes": {
+              "解释这个词的意思": "学生问「これはどういう意味ですか」（这是什么意思），老师最自然的回应就是讲解该词含义。",
+              "告诉他这个东西用日语怎么说": "想问日语说法时会问「〜は日本語で何と言いますか」，这里学生已经指着日语课本上的词问意思。",
+              "把这句话再说一遍": "请求老师重复发言时应说「もう一度お願いします」，与询问词义不同。",
+              "说「どういたしまして」": "「どういたしまして」是回应感谢时的“不客气”，学生是在提问而非道谢。"
+            }
+          },
+          "74e10527adf3ed55fb8d595eeef31d4fb7366a21c6ea790c673c2e17df71e4de": {
+            "background_glosses": []
+          },
+          "a3f470112fbc82e590d1fff59c2daa998dab227eb6774c192a2b027e33ad85ef": {
+            "background_glosses": []
+          },
+          "dd6b57a66be8afc77cb853e44a420975a35274ec9096ab673288e9db511807b2": {
+            "background_glosses": []
+          },
+          "6e0f111a2c49e79406aa1a856c465617a93591e278a753f28d7fe687fcb57483": {
+            "background_glosses": []
+          },
+          "d7be7321239570a010c5342505a73b7f25d0c259cafa54b5d9b082d3cc56e2c4": {
+            "background_glosses": []
+          },
+          "6235a80bb66139c09a02300b1e01cdddc670c58ef8e74a17fefe83e4512a840f": {
+            "background_glosses": []
+          },
+          "79197e162d57fd0611c9ce8a04a989b7cba446cb42e06881cc2d88164b88344c": {
+            "background_glosses": []
+          },
+          "7e75127ed4741d0f03bedddfa122f305fa600a44f8029bebf8f7cd47ec4bd7d5": {
+            "background_glosses": [],
+            "option_notes": {
+              "这是什么意思？": "「どういう」意为“怎样的”，「意味」意为“意思”，合起来就是问“这是什么意思？”。",
+              "这个用日语怎么说？": "询问某物或某词用日语怎么说应使用「これは日本語で何と言いますか」。",
+              "这个多少钱？": "在店里询问价格应说「これはいくらですか」，与询问词义的「意味」无关。",
+              "这是谁的？": "询问物品归属应说「これは誰のですか」，句中既没有「誰」也不问所有者。"
+            }
+          },
+          "24e9b3c6584295c55983ceda4aa60a09e19369db7cc0cffae08587b3f3b47e32": {
+            "background_glosses": [],
+            "option_notes": {
+              "这个说法是什么意思": "A 看到不懂的日语词「すごい」，用「これはどういう意味ですか」向朋友请教它的含义。",
+              "这部动画叫什么": "问作品名称应问「名前は何ですか」，A 明确引出了字幕里的「すごい」一词来问意思。",
+              "这个词用日语怎么说": "「すごい」本身就已经是日语词了，问某物用日语怎么说才用「日本語で何と言いますか」。",
+              "这个字怎么读": "「すごい」这个词本身全用假名写出，无需问读音；询问读法应用「どう読みますか」。"
+            }
+          },
+          "3b5d0f42e5074a0b324e7fee8f046cdbd24d87a8f2a5ee5c59686dc63edf5499": {
+            "background_glosses": [],
+            "option_notes": {
+              "这是什么意思？": "「これはどういう意味ですか」中的「どういう意味」即“什么意思”，用来询问不懂的词句。",
+              "晚安（家人、朋友之间的随意说法）": "亲友睡前说晚安用「おやすみ」，而原句是在向人请教词义。",
+              "是吗；这样啊（听到新消息时）": "听懂新消息后接话说「そうですか」，并非不懂而发问。"
+            }
+          },
+          "2c18bbdec48d644157b88ea56866190d149d208965fc7fa4c0f3cc3c169b87ef": {
+            "background_glosses": [],
+            "option_notes": {
+              "这是什么意思？": "向小健请教「これはどういう意味ですか」，即指着某处问“这是什么意思”。",
+              "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，原句是向小健发问而非纠正他。",
+              "那个……（开口搭话、有点犹豫时）": "搭话缓冲词是「あのう」，句中已直接称呼小健并询问具体意思。"
+            }
+          },
+          "5d095332f27894d2a2b7377db10dee6b88a9b4b96a9f743cb8e611d52b2cecf2": {
+            "background_glosses": []
+          },
+          "00a9d7b5acf9fd59156df33956d345e917dc6d04d30ed5ad6a27e80865561be5": {
+            "background_glosses": []
+          },
+          "5e931a153253a82fdab2b6f152568ef679d8a37ffa9e4757ba20184c38ad43c2": {
+            "background_glosses": []
+          },
+          "7ac8abb366d4774b69ed21a7ae8855dc5d2ca88031959d6116ae46061d630914": {
+            "background_glosses": []
+          },
+          "0395de41cd5873b02fc02a7356cc47fb97a12a3cc91552ae312045d0f84f564f": {
+            "background_glosses": []
+          },
+          "ab174b5a206f1d37e4ebfc67bde1ba08d1323e6534c2c47146bf5d1727fbe30f": {
+            "background_glosses": []
+          },
+          "7126b25cb2feb4f84881fe3d8c887e55fdb77d90608f8a620f741b9a6b04e87d": {
+            "background_glosses": []
+          },
+          "e41539610510c720c045db111435396bd3d92fcaa21b3c779ae7d52985ca6d6e": {
+            "background_glosses": []
+          },
+          "fb8e73fc073a264268fc14f9bc64da6cfc872b98708704b9ffaff3aa51d606a2": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "9868d00e69b9675a13e125d7d01f60e7b510d62a84f93959c75648a5e08bd74f": {
+            "item_fingerprint": "9868d00e69b9675a13e125d7d01f60e7b510d62a84f93959c75648a5e08bd74f",
+            "item_revision": "expression-20261118-v2",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "A：「すごい」…これはどういう意味ですか。\nB：「とてもいい」です。",
+                  "task": "A 看到字幕里一个不懂的词，问朋友。A 想知道什么？",
+                  "answer": "这个说法是什么意思",
+                  "choices": [
+                    "这个说法是什么意思",
+                    "这部动画叫什么",
+                    "这个词用日语怎么说",
+                    "这个字怎么读"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：「すごい」…これはどういう意味ですか。\nB：「とてもいい」です。\nA：「すごい」……这是什么意思？B：就是“非常好”。\nどういう意味ですか 是问意思。\n「どういう」＝怎样的；「意味」（いみ）＝意思。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:8d746c864c8d319b22a0b7e23d416547",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 20,
+                        "quote": "これはどういう意味ですか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:adjective:i",
+                      "grammar:copula:polite",
+                      "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                      "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                      "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "stories_media"
+                  }
+                },
+                {
+                  "prompt": "先生、これはどういう意味ですか。",
+                  "task": "上课时，同学指着课本上的一个词这样问老师。老师接下来最可能做什么？",
+                  "answer": "解释这个词的意思",
+                  "choices": [
+                    "解释这个词的意思",
+                    "告诉他这个东西用日语怎么说",
+                    "把这句话再说一遍",
+                    "说「どういたしまして」"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "先生、これはどういう意味ですか。\n老师，这是什么意思？\n问どういう意味ですか，对方会解释意思。\n「どういう」＝怎样的；「意味」（いみ）＝意思。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:1361b370ca650c0fc34180120f40ae95",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 15,
+                        "quote": "これはどういう意味ですか"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1",
+                      "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：これはどういう意味ですか。\nB：ああ、それは「本」です。",
+                  "task": "小林指着英语课本上的一个词问日本同学。A 的「これはどういう意味ですか」是什么意思？",
+                  "answer": "这是什么意思？",
+                  "choices": [
+                    "这是什么意思？",
+                    "这个用日语怎么说？",
+                    "这个多少钱？",
+                    "这是谁的？"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：これはどういう意味ですか。\nB：ああ、それは「本」です。\nA：这是什么意思？B：啊，那是“书”。\n不懂一个词、一句话的意思时问これはどういう意味ですか；问日语怎么说用〜は日本語で何と言いますか。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:e792fc9e72852b2ac5cd7bdff76cfbfc",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 14,
+                        "quote": "これはどういう意味ですか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:pronouns",
+                      "grammar:topic:wa",
+                      "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                      "word:jmdict:2085080:ああ:jmdict:2085080:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  },
+                  "option_notes": {
+                    "这是什么意思？": "指着看不懂的词询问含义时，用「これはどういう意味ですか」，B 随后解释了词义。",
+                    "这个用日语怎么说？": "问某物用日语怎么叫应该说「これは日本語で何と言いますか」，这里问的是意思。",
+                    "这个多少钱？": "询问价格要用「いくらですか」，句子里的「意味」是“意思”，和价钱无关。",
+                    "这是谁的？": "询问物品归谁所有要用「誰のですか」，而不是问「どういう意味ですか」。"
+                  }
+                },
+                {
+                  "prompt": "A：「すごい」…これはどういう意味ですか。\nB：「とてもいい」です。",
+                  "task": "A 看到字幕里一个不懂的词，问朋友。A 想知道什么？",
+                  "answer": "这个说法是什么意思",
+                  "choices": [
+                    "这个说法是什么意思",
+                    "这部动画叫什么",
+                    "这个词用日语怎么说",
+                    "这个字怎么读"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：「すごい」…これはどういう意味ですか。\nB：「とてもいい」です。\nA：「すごい」……这是什么意思？B：就是“非常好”。\nどういう意味ですか 是问意思。\n「どういう」＝怎样的；「意味」＝意思。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:8d746c864c8d319b22a0b7e23d416547",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 20,
+                        "quote": "これはどういう意味ですか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:adjective:i",
+                      "grammar:copula:polite",
+                      "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                      "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                      "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "stories_media"
+                  },
+                  "option_notes": {
+                    "这个说法是什么意思": "A 看到不懂的「すごい」后问「これはどういう意味ですか」，B 解释就是「とてもいい」。",
+                    "这部动画叫什么": "询问作品名称要问「名前は何ですか」，句中 A 是在问台词里的词「すごい」的意思。",
+                    "这个词用日语怎么说": "「すごい」本身就已经是日语词了，A 不是问日语怎么说，而是问它是什么意思。",
+                    "这个字怎么读": "询问读音要用「何と読みますか」，而「どういう意味ですか」问的是含义。"
+                  }
+                },
+                {
+                  "prompt": "先生、これはどういう意味ですか。",
+                  "task": "上课时，同学指着课本上的一个词这样问老师。老师接下来最可能做什么？",
+                  "answer": "解释这个词的意思",
+                  "choices": [
+                    "解释这个词的意思",
+                    "告诉他这个东西用日语怎么说",
+                    "把这句话再说一遍",
+                    "说「どういたしまして」"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "先生、これはどういう意味ですか。\n老师，这是什么意思？\n问どういう意味ですか，对方会解释意思。\n「どういう」＝怎样的；「意味」＝意思。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:1361b370ca650c0fc34180120f40ae95",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 15,
+                        "quote": "これはどういう意味ですか"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1",
+                      "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "あのう、これはどういう意味ですか。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "这是什么意思？",
+                  "choices": [
+                    "这是什么意思？",
+                    "晚安（家人、朋友之间的随意说法）",
+                    "是吗；这样啊（听到新消息时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "あのう、これはどういう意味ですか。\n那个，这是什么意思？\n看到、听到不懂的词，指着它问「これはどういう意味ですか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:e11a21c4bf2b38c02b8b0fe2d40a848b",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 17,
+                        "quote": "あのう、これはどういう意味ですか。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true
+                  },
+                  "option_notes": {
+                    "这是什么意思？": "句首「あのう」礼貌地引起对方注意，后面的「これはどういう意味ですか」意思就是“这是什么意思？”。",
+                    "晚安（家人、朋友之间的随意说法）": "睡前对家人或朋友随口道晚安说「おやすみ」，不是询问不懂词句的意思。",
+                    "是吗；这样啊（听到新消息时）": "听到新消息表示“是吗、这样啊”说「そうですか」，这里是问「どういう意味ですか」。"
+                  }
+                },
+                {
+                  "prompt": "ケンさん、これはどういう意味ですか。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "这是什么意思？",
+                  "choices": [
+                    "这是什么意思？",
+                    "不对，不是（礼貌地否定）",
+                    "那个……（开口搭话、有点犹豫时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "ケンさん、これはどういう意味ですか。\n小健，这是什么意思？\n看到、听到不懂的词，指着它问「これはどういう意味ですか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:1f7601991ff24844b071a44b194778f0",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 18,
+                        "quote": "ケンさん、これはどういう意味ですか。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true
+                  },
+                  "option_notes": {
+                    "这是什么意思？": "叫住「ケンさん」后说「これはどういう意味ですか」，是在请教“这是什么意思？”。",
+                    "不对，不是（礼貌地否定）": "礼貌否定对方说法用「いいえ、違います」，而这句话是在问不懂词句的意思。",
+                    "那个……（开口搭话、有点犹豫时）": "开口前犹豫时的垫话是「あのう」，句尾问号部分「どういう意味ですか」才是主句问意思。"
+                  }
+                },
+                {
+                  "prompt": "看到车站告示牌上一句不理解的日语提示，你指着那行字问朋友「これはどういう意味ですか」。",
+                  "task": "这种说法对不对？",
+                  "answer": "对，看到不懂的词句时询问含义",
+                  "choices": [
+                    "对，看到不懂的词句时询问含义",
+                    "不对，这是在问对方有没有意见",
+                    "不对，只能用于问口头听到的词"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，看到不懂的词句时询问含义": "指着告示牌上看不懂的句子询问意思，正是这个句型最典型的用法。",
+                    "不对，这是在问对方有没有意见": "「意味」是“意思、含义”，不是“意见”，这句话是在请教词句的意思。",
+                    "不对，只能用于问口头听到的词": "口头听到的词和眼前看到的文字、标牌都可以用这句来问。"
+                  },
+                  "feedback": "これはどういう意味ですか。\n这是什么意思？\n看到或听到不理解的词句、标语、符号时，说「これはどういう意味ですか」请人解释含义非常实用。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:c05bbf2d7921b1b8844d79cc193e1fcc",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 43,
+                        "quote": "看到车站告示牌上一句不理解的日语提示，你指着那行字问朋友「これはどういう意味ですか」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "rules_notices"
+                  }
+                },
+                {
+                  "prompt": "你拿起桌上的苹果，想问日本朋友“苹果”这种水果用日语怎么叫，于是问「これはどういう意味ですか」。",
+                  "task": "这种说法对不对？",
+                  "answer": "不对，问某物日语名称该换问句",
+                  "choices": [
+                    "不对，问某物日语名称该换问句",
+                    "对，指着水果问意思也能得到名称",
+                    "不对，不能用指示代词指着水果"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，问某物日语名称该换问句": "苹果是具体实物而不是难懂的词句，问它用日语怎么说应说「これは日本語で何と言いますか」。",
+                    "对，指着水果问意思也能得到名称": "拿着一颗苹果问“这是什么意思”，听起来像在问摆苹果有什么暗喻，会让对方困惑。",
+                    "不对，不能用指示代词指着水果": "用「これ」指手里的苹果完全没问题，错在后面的问句选错了。"
+                  },
+                  "feedback": "これは日本語で何と言いますか。\n这个用日语怎么说？\n「これはどういう意味ですか」用来问某个词句或标志的意思；指着实物问日语名称时，应说「これは日本語で何と言いますか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:c299614d96f96baae228dfcd8c26ea96",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 48,
+                        "quote": "你拿起桌上的苹果，想问日本朋友“苹果”这种水果用日语怎么叫，于是问「これはどういう意味ですか」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：これはどういう意味ですか。\nB：「本」ですよ。",
+                  "task": "句中「これはどういう意味ですか」对应本课的什么作用？",
+                  "answer": "指着不懂的词句询问意思",
+                  "choices": [
+                    "指着不懂的词句询问意思",
+                    "指着实物问用日语怎么说",
+                    "向刚进店的客人表示欢迎",
+                    "工作结束时向同事道辛苦"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "指着不懂的词句询问意思": "遇到不明白的词或句子时，用「これはどういう意味ですか」请对方解释它的意思。",
+                    "指着实物问用日语怎么说": "问某个东西的日语名称要说「これは日本語で何と言いますか」，不是问意思。",
+                    "向刚进店的客人表示欢迎": "店员迎接进店顾客说「いらっしゃいませ」，与询问不懂词句的含义无关。",
+                    "工作结束时向同事道辛苦": "工作或活动结束后安慰同事说「お疲れ様でした」，不是提问句。"
+                  },
+                  "feedback": "A：これはどういう意味ですか。\nB：「本」ですよ。\nA：这是什么意思？\nB：是“书”哦。\n看到或听到不懂的词句，指着它问「これはどういう意味ですか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:45e0e2acf9e6486c7ff5ff4b0e6283f3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 14,
+                        "quote": "これはどういう意味ですか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：田中さん、これはどういう意味ですか。\nB：「友達」と同じですよ。",
+                  "task": "句中「これはどういう意味ですか」对应本课的什么作用？",
+                  "answer": "请朋友解释不明白的话是什么意思",
+                  "choices": [
+                    "请朋友解释不明白的话是什么意思",
+                    "问朋友自己手里的东西叫什么名字",
+                    "打扰别人之前先礼貌地请对方稍候",
+                    "请对方把刚才那句话再说一遍"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "请朋友解释不明白的话是什么意思": "A 指着看不懂的内容向田中请教，B 用「同じですよ」解释其意思，说明 A 在问含义。",
+                    "问朋友自己手里的东西叫什么名字": "问物品名称用「これは日本語で何と言いますか」，而「意味」问的是意思。",
+                    "打扰别人之前先礼貌地请对方稍候": "请别人等一下用「少々お待ちください」，句中没有请对方等待的意思。",
+                    "请对方把刚才那句话再说一遍": "请求重复才说「もう一度お願いします」，这里是请朋友解释不懂的说法。"
+                  },
+                  "feedback": "A：田中さん、これはどういう意味ですか。\nB：「友達」と同じですよ。\nA：田中，这是什么意思？\nB：和“朋友”一样哦。\n不懂词句的意思时，用「これはどういう意味ですか」向对方提问。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:7616107e72fa54543d9fadff5ac0b419",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 19,
+                        "quote": "これはどういう意味ですか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "friend_chat"
+                  }
+                },
+                {
+                  "prompt": "先生、これはどういう意味ですか。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "这是什么意思？（询问不懂的词句含义）",
+                  "choices": [
+                    "这是什么意思？（询问不懂的词句含义）",
+                    "这个用日语怎么说？（询问名称）",
+                    "这个字怎么读？（核对读音）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "这个用日语怎么说？（询问名称）": "问名称应说「これは日本語で何と言いますか」，而「どういう意味ですか」是已经看到词句后问意思。",
+                    "这个字怎么读？（核对读音）": "问汉字怎么读应说「これは何と読みますか」，本句中的「意味」明确询问的是词句的含义。"
+                  },
+                  "feedback": "先生、これはどういう意味ですか。\n老师，这是什么意思？\n看到菜单、招牌或课文里不懂的词句时，指着问「これはどういう意味ですか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:ecb1911ac2520f5e0d42102e55dc70d8",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 15,
+                        "quote": "これはどういう意味ですか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：「すごい」、これはどういう意味ですか。\nB：「とてもいい」です。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "这是什么意思？（询问不懂词句的含义）",
+                  "choices": [
+                    "这是什么意思？（询问不懂词句的含义）",
+                    "这个词用日语怎么说？（询问称呼）",
+                    "这个字怎么读？（核对汉字读音）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "这个词用日语怎么说？（询问称呼）": "问日语怎么说要用「〜は日本語で何と言いますか」，而「すごい」已是日语词，A 在问含义。",
+                    "这个字怎么读？（核对汉字读音）": "询问汉字读音要用「何と読みますか」，句中的「意味」专门用来询问词或句子的意思。"
+                  },
+                  "feedback": "A：「すごい」、これはどういう意味ですか。\nB：「とてもいい」です。\nA：“すごい”，这是什么意思？\nB：就是“非常好”。\n看到或听到不懂的日语词句时，用「これはどういう意味ですか」询问意思。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:477c82f3dddfbb94e75a44165c9fd90d",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 20,
+                        "quote": "これはどういう意味ですか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ],
+              "controlled_sentence_production": [
+                {
+                  "prompt": "朋友发来的消息里有一个你看不懂的日语词，你把它圈出来，礼貌地问“这是什么意思？”。写什么？",
+                  "task": "写出整句表达。",
+                  "answer": "これはどういう意味ですか",
+                  "accepted_answers": [
+                    "これはどういう意味ですか",
+                    "これはどういういみですか",
+                    "これ、どういう意味ですか",
+                    "これ、どういういみですか"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "これはどういう意味ですか。\n这是什么意思？\n问意思用これはどういう意味ですか。\n「どういう」＝怎样的；「意味」（いみ）＝意思。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:d40255152c67ba73f041c4e0981f4031",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 45,
+                        "quote": "朋友发来的消息里有一个你看不懂的日语词，你把它圈出来，礼貌地问“这是什么意思？”。写什么？"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "messages_online"
+                  }
+                },
+                {
+                  "prompt": "上课时，课本里有一个你看不懂的词。你指着它礼貌地问老师“这是什么意思？”，说什么？",
+                  "task": "写出整句表达。",
+                  "answer": "これはどういう意味ですか",
+                  "accepted_answers": [
+                    "これはどういう意味ですか",
+                    "これはどういういみですか",
+                    "これ、どういう意味ですか",
+                    "これ、どういういみですか",
+                    "どういう意味ですか",
+                    "どういういみですか"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "これはどういう意味ですか。\n这是什么意思？\n问不懂的词、句子的意思，说これはどういう意味ですか。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:b13a6ff56dbd1cd4f4c796807a775836",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 41,
+                        "quote": "上课时，课本里有一个你看不懂的词。你指着它礼貌地问老师“这是什么意思？”，说什么？"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：（　）。\nB：「旅行」という意味です。",
+                  "task": "补全句子：这是什么意思",
+                  "answer": "これはどういう意味ですか",
+                  "accepted_answers": [
+                    "これはどういう意味ですか",
+                    "これはどういういみですか",
+                    "これ、どういう意味ですか",
+                    "これ、どういういみですか",
+                    "どういう意味ですか",
+                    "どういういみですか"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：これはどういう意味ですか。B：「旅行」という意味です。\nA：这是什么意思？B：是“旅行”的意思。\n问意思用これはどういう意味ですか。\n「どういう」＝怎样的；「意味」＝意思。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:1c26a5d468dc0ec6938bc2a5cd08c927",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 21,
+                        "quote": "A：（　）。\nB：「旅行」という意味です。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:quotation:to",
+                      "grammar:usage:relative_content",
+                      "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "messages_online"
+                  }
+                },
+                {
+                  "prompt": "A：（　）。\nB：「本」という意味です。",
+                  "task": "补全句子：这是什么意思",
+                  "answer": "これはどういう意味ですか",
+                  "accepted_answers": [
+                    "これはどういう意味ですか",
+                    "これはどういういみですか",
+                    "これ、どういう意味ですか",
+                    "これ、どういういみですか",
+                    "どういう意味ですか",
+                    "どういういみですか"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：これはどういう意味ですか。B：「本」という意味です。\nA：这是什么意思？B：是“书”的意思。\n问不懂的词、句子的意思，说これはどういう意味ですか。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:1355b459a4c850a84b081511da904c63",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 20,
+                        "quote": "A：（　）。\nB：「本」という意味です。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:quotation:to",
+                      "grammar:usage:relative_content",
+                      "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：すみません、（　）。\nB：「新しい」と同じです。",
+                  "task": "补全句子：这是什么意思？（礼貌体）",
+                  "answer": "これはどういういみですか",
+                  "accepted_answers": [
+                    "これはどういういみですか",
+                    "これはどういう意味ですか",
+                    "これ、どういう意味ですか",
+                    "これ、どういういみですか"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：すみません、これはどういう意味ですか。\nB：「新しい」と同じです。\nA：不好意思，这是什么意思？\nB：和“新”一样。\n礼貌地询问不懂词句的意思，说「これはどういう意味ですか」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:c905aa3707d08858c6552e4d274b0c02",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 26,
+                        "quote": "A：すみません、（　）。\nB：「新しい」と同じです。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:kore_wa_dou_iu_imi_desu_ka"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                }
+              ],
+              "grammar_reorder": [
+                {
+                  "prompt": "すみません、 ＿＿ ＿＿ ＿＿",
+                  "task": "排成一句话。",
+                  "answer": "すみません、これはどういう意味ですか。",
+                  "accepted_answers": [
+                    "すみません、これはどういう意味ですか。"
+                  ],
+                  "input_mode": "reorder",
+                  "choices": [
+                    "すみません、",
+                    "これは",
+                    "どういう",
+                    "意味ですか。"
+                  ],
+                  "strict": false,
+                  "safe": false,
+                  "feedback": "すみません、これはどういう意味ですか。\n不好意思，这是什么意思？\n问意思：これは＋どういう＋意味ですか。\n「どういう」＝怎样的；「意味」（いみ）＝意思。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "sentence_reconstruction",
+                    "context_id": "context:2bb529165867c6703e89c7dbfeec86ce",
+                    "scaffold": "cued",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 15,
+                        "quote": "すみません、 ＿＿ ＿＿ ＿＿"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "classroom"
+                  },
+                  "hint": "不好意思，这是什么意思？",
+                  "hint_policy": "fold_always"
+                },
+                {
+                  "prompt": "すみません、 ＿＿ ＿＿ ＿＿",
+                  "task": "排成一句话。",
+                  "answer": "すみません、これはどういう意味ですか。",
+                  "accepted_answers": [
+                    "すみません、これはどういう意味ですか。"
+                  ],
+                  "input_mode": "reorder",
+                  "choices": [
+                    "すみません、",
+                    "これは",
+                    "どういう",
+                    "意味ですか。"
+                  ],
+                  "strict": false,
+                  "safe": false,
+                  "feedback": "すみません、これはどういう意味ですか。\n不好意思，这是什么意思？\n问意思：これは＋どういう＋意味ですか。\n「どういう」＝怎样的；「意味」＝意思。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "sentence_reconstruction",
+                    "context_id": "context:2bb529165867c6703e89c7dbfeec86ce",
+                    "scaffold": "cued",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 15,
+                        "quote": "すみません、 ＿＿ ＿＿ ＿＿"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "classroom"
+                  },
+                  "hint": "不好意思，这是什么意思？",
+                  "hint_policy": "fold_always"
+                },
+                {
+                  "prompt": "すみません、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+                  "task": "排成一句话。",
+                  "answer": "すみません、これはどういう意味ですか。",
+                  "accepted_answers": [
+                    "すみません、これはどういう意味ですか。"
+                  ],
+                  "input_mode": "reorder",
+                  "choices": [
+                    "すみません、",
+                    "これ",
+                    "は",
+                    "どういう",
+                    "意味",
+                    "です",
+                    "か。"
+                  ],
+                  "strict": false,
+                  "safe": false,
+                  "feedback": "すみません、これはどういう意味ですか。\n不好意思，这是什么意思？\n问意思：これは＋どういう＋意味ですか。\n「どういう」＝怎样的；「意味」＝意思。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "sentence_reconstruction",
+                    "context_id": "context:2bb529165867c6703e89c7dbfeec86ce",
+                    "scaffold": "cued",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 24,
+                        "quote": "すみません、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "classroom"
+                  },
+                  "hint": "不好意思，这是什么意思？",
+                  "hint_policy": "fold_always"
+                }
+              ],
+              "grammar_cloze": [
+                {
+                  "prompt": "A：リンさん、（　）\nB：「大きい」です。",
+                  "task": "补全句子：这是什么意思？（礼貌体）",
+                  "answer": "これはどういう意味ですか",
+                  "accepted_answers": [
+                    "これはどういう意味ですか",
+                    "これはどういういみですか",
+                    "これ、どういう意味ですか",
+                    "これ、どういういみですか",
+                    "どういう意味ですか",
+                    "どういういみですか",
+                    "これはどんな意味ですか",
+                    "これはどんないみですか",
+                    "これは何という意味ですか",
+                    "これはなんといういみですか"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：リンさん、これはどういう意味ですか。\nB：「大きい」です。\nA：小林，这是什么意思？B：是“大”的意思。\n看到不懂的词，指着问これはどういう意味ですか。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:b2b00c093448f5d68fa3b80cae026111",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 10,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:adjective:i",
+                      "grammar:copula:polite",
+                      "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：（　）。\nB：ああ、それは「新しい」です。",
+                  "task": "补全句子：问一个词的意思",
+                  "answer": "これはどういう意味ですか",
+                  "choices": [
+                    "これはどういう意味ですか",
+                    "いいですね",
+                    "やった",
+                    "お願いします"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：これはどういう意味ですか。\nB：ああ、それは「新しい」です。\nA：这是什么意思？B：啊，那是“新”。\n问词的意思说「これはどういう意味ですか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:dc4787588fdefeb4def35c99b400969c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 5,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:adjective:i",
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:pronouns",
+                      "grammar:expression:ii_desu_ne",
+                      "grammar:expression:onegai_shimasu",
+                      "grammar:expression:yatta",
+                      "grammar:topic:wa",
+                      "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                      "word:jmdict:2085080:ああ:jmdict:2085080:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：（　）。\nB：ああ、それは「新しい」です。",
+                  "task": "补全句子：问一个词的意思",
+                  "answer": "これはどういう意味ですか",
+                  "choices": [
+                    "これはどういう意味ですか",
+                    "いいですね",
+                    "やった",
+                    "お願いします"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：これはどういう意味ですか。\nB：ああ、それは「新しい」です。\nA：这是什么意思？ B：啊，那是“新”的意思。\n询问某个词或句子的含义时用「これはどういう意味ですか」，正好对应 B 解释词义的回答。\n「いいですね」意为“真不错呢”；「やった」表示欢呼“太棒了”；单说「お願いします」意为“拜托了/劳驾”，都不能用来询问词义。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:dc4787588fdefeb4def35c99b400969c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 5,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:adjective:i",
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:pronouns",
+                      "grammar:expression:ii_desu_ne",
+                      "grammar:expression:onegai_shimasu",
+                      "grammar:expression:yatta",
+                      "grammar:topic:wa",
+                      "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                      "word:jmdict:2085080:ああ:jmdict:2085080:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  },
+                  "option_notes": {
+                    "これはどういう意味ですか": "询问某个不懂的词是什么意思时用「これはどういう意味ですか」，正符合 B 回答「『新しい』です」。",
+                    "いいですね": "「いいですね」表示赞同夸奖“真不错呢”，与 B 接着解释词义的回答接不上。",
+                    "やった": "「やった」是开心欢呼“太好了、做到了”，不能用来问词的意思。",
+                    "お願いします": "单说「お願いします」意为“拜托了、请多关照”，无法引出 B 解释「新しい」的回答。"
+                  }
+                },
+                {
+                  "prompt": "A：先生、（　）。\nB：「小さい」と同じです。",
+                  "task": "补全句子：在课上向老师请教一个不懂的词",
+                  "answer": "これはどういう意味ですか",
+                  "choices": [
+                    "これはどういう意味ですか",
+                    "ありがとうございます",
+                    "はじめまして",
+                    "ごちそうさまでした"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "option_notes": {
+                    "これはどういう意味ですか": "B 用「同じです」解释词义，说明 A 在指着不懂的词问「これはどういう意味ですか」。",
+                    "ありがとうございます": "这是向别人表示感谢的“谢谢”，后面老师不会回答这个词和“小”一样。",
+                    "はじめまして": "这是初次见面说的“初次见面”，不是在课上向老师请教词义的问句。",
+                    "ごちそうさまでした": "这是吃完饭后表示感谢的“多谢款待”，不能用于课堂提问词义。"
+                  },
+                  "feedback": "A：先生、これはどういう意味ですか。\nB：「小さい」と同じです。\nA：老师，这是什么意思？\nB：和“小”一样。\n请教老师不懂的词句时，礼貌地问「これはどういう意味ですか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:f5bdd594d7054eae8b5c19912f6cba4b",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 5,
+                        "end": 8,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：この言葉、（　）。\nB：ああ、「大丈夫」と同じですよ。",
+                  "task": "补全句子：是什么意思？（礼貌体）",
+                  "answer": "どういういみですか",
+                  "accepted_answers": [
+                    "どういういみですか",
+                    "どういう意味ですか",
+                    "これはどういういみですか",
+                    "これはどういう意味ですか"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：この言葉、どういう意味ですか。\nB：ああ、「大丈夫」と同じですよ。\nA：这个词是什么意思？\nB：啊，和“没关系”一样哦。\n句首已说出「この言葉」时，后面直接接「どういう意味ですか」即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:393dad7098cc09e756311d11087085b7",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 10,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "daily_study"
+                  }
+                },
+                {
+                  "prompt": "A：リンさん、（　）。\nB：「大きい」です。",
+                  "task": "用假名补全：这是什么意思？（礼貌体）",
+                  "answer": "これはどういういみですか",
+                  "accepted_answers": [
+                    "これはどういういみですか",
+                    "これはどういう意味ですか"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：リンさん、これはどういう意味ですか。\nB：「大きい」です。\nA：小林，这是什么意思？\nB：是“大”的意思。\n遇到不懂的词句时，指着问「これはどういう意味ですか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:443cb93204048a365923ff0e2577c0f2",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 10,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ]
+            },
+            "contexts": {
+              "3d99d6d73f31912e9accdaa967f7bbf0c56d2ebe80f1347d2784fbcd698ebc7c": {
+                "background_glosses": []
+              },
+              "aa795c9da20c25f449664e6dd28cdfc683440b9d6e973586c469c1dffb4db4bf": {
+                "background_glosses": []
+              },
+              "35bba699f97b0fe3475825cb9badb432748b702b56003df1cefcb890d81d1810": {
+                "background_glosses": []
+              },
+              "0b3be9f8e1b08afa88b5db0c92e3d698285c7c83c01f3b47ac61ba23cb798e32": {
+                "background_glosses": []
+              },
+              "894cfb4c07ec21b30590825f5c5cf0f3389886339d72b930ca2794d917798b9a": {
+                "background_glosses": []
+              },
+              "5767ebb836db3ed462cf9694c909424c5849d0ec8cf4fb47b6258feabc46f160": {
+                "background_glosses": [],
+                "option_notes": {
+                  "解释这个词的意思": "学生问「これはどういう意味ですか」（这是什么意思），老师最自然的回应就是讲解该词含义。",
+                  "告诉他这个东西用日语怎么说": "想问日语说法时会问「〜は日本語で何と言いますか」，这里学生已经指着日语课本上的词问意思。",
+                  "把这句话再说一遍": "请求老师重复发言时应说「もう一度お願いします」，与询问词义不同。",
+                  "说「どういたしまして」": "「どういたしまして」是回应感谢时的“不客气”，学生是在提问而非道谢。"
+                }
+              },
+              "74e10527adf3ed55fb8d595eeef31d4fb7366a21c6ea790c673c2e17df71e4de": {
+                "background_glosses": []
+              },
+              "a3f470112fbc82e590d1fff59c2daa998dab227eb6774c192a2b027e33ad85ef": {
+                "background_glosses": []
+              },
+              "dd6b57a66be8afc77cb853e44a420975a35274ec9096ab673288e9db511807b2": {
+                "background_glosses": []
+              },
+              "6e0f111a2c49e79406aa1a856c465617a93591e278a753f28d7fe687fcb57483": {
+                "background_glosses": []
+              },
+              "d7be7321239570a010c5342505a73b7f25d0c259cafa54b5d9b082d3cc56e2c4": {
+                "background_glosses": []
+              },
+              "6235a80bb66139c09a02300b1e01cdddc670c58ef8e74a17fefe83e4512a840f": {
+                "background_glosses": []
+              },
+              "79197e162d57fd0611c9ce8a04a989b7cba446cb42e06881cc2d88164b88344c": {
+                "background_glosses": []
+              },
+              "7e75127ed4741d0f03bedddfa122f305fa600a44f8029bebf8f7cd47ec4bd7d5": {
+                "background_glosses": [],
+                "option_notes": {
+                  "这是什么意思？": "「どういう」意为“怎样的”，「意味」意为“意思”，合起来就是问“这是什么意思？”。",
+                  "这个用日语怎么说？": "询问某物或某词用日语怎么说应使用「これは日本語で何と言いますか」。",
+                  "这个多少钱？": "在店里询问价格应说「これはいくらですか」，与询问词义的「意味」无关。",
+                  "这是谁的？": "询问物品归属应说「これは誰のですか」，句中既没有「誰」也不问所有者。"
+                }
+              },
+              "24e9b3c6584295c55983ceda4aa60a09e19369db7cc0cffae08587b3f3b47e32": {
+                "background_glosses": [],
+                "option_notes": {
+                  "这个说法是什么意思": "A 看到不懂的日语词「すごい」，用「これはどういう意味ですか」向朋友请教它的含义。",
+                  "这部动画叫什么": "问作品名称应问「名前は何ですか」，A 明确引出了字幕里的「すごい」一词来问意思。",
+                  "这个词用日语怎么说": "「すごい」本身就已经是日语词了，问某物用日语怎么说才用「日本語で何と言いますか」。",
+                  "这个字怎么读": "「すごい」这个词本身全用假名写出，无需问读音；询问读法应用「どう読みますか」。"
+                }
+              },
+              "3b5d0f42e5074a0b324e7fee8f046cdbd24d87a8f2a5ee5c59686dc63edf5499": {
+                "background_glosses": [],
+                "option_notes": {
+                  "这是什么意思？": "「これはどういう意味ですか」中的「どういう意味」即“什么意思”，用来询问不懂的词句。",
+                  "晚安（家人、朋友之间的随意说法）": "亲友睡前说晚安用「おやすみ」，而原句是在向人请教词义。",
+                  "是吗；这样啊（听到新消息时）": "听懂新消息后接话说「そうですか」，并非不懂而发问。"
+                }
+              },
+              "2c18bbdec48d644157b88ea56866190d149d208965fc7fa4c0f3cc3c169b87ef": {
+                "background_glosses": [],
+                "option_notes": {
+                  "这是什么意思？": "向小健请教「これはどういう意味ですか」，即指着某处问“这是什么意思”。",
+                  "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，原句是向小健发问而非纠正他。",
+                  "那个……（开口搭话、有点犹豫时）": "搭话缓冲词是「あのう」，句中已直接称呼小健并询问具体意思。"
+                }
+              },
+              "5d095332f27894d2a2b7377db10dee6b88a9b4b96a9f743cb8e611d52b2cecf2": {
+                "background_glosses": []
+              },
+              "00a9d7b5acf9fd59156df33956d345e917dc6d04d30ed5ad6a27e80865561be5": {
+                "background_glosses": []
+              },
+              "5e931a153253a82fdab2b6f152568ef679d8a37ffa9e4757ba20184c38ad43c2": {
+                "background_glosses": []
+              },
+              "7ac8abb366d4774b69ed21a7ae8855dc5d2ca88031959d6116ae46061d630914": {
+                "background_glosses": []
+              },
+              "0395de41cd5873b02fc02a7356cc47fb97a12a3cc91552ae312045d0f84f564f": {
+                "background_glosses": []
+              },
+              "ab174b5a206f1d37e4ebfc67bde1ba08d1323e6534c2c47146bf5d1727fbe30f": {
+                "background_glosses": []
+              },
+              "7126b25cb2feb4f84881fe3d8c887e55fdb77d90608f8a620f741b9a6b04e87d": {
+                "background_glosses": []
+              },
+              "e41539610510c720c045db111435396bd3d92fcaa21b3c779ae7d52985ca6d6e": {
+                "background_glosses": []
+              },
+              "fb8e73fc073a264268fc14f9bc64da6cfc872b98708704b9ffaff3aa51d606a2": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }

@@ -1,0 +1,131 @@
+{
+        "item_fingerprint": "ee9d16ebd9e3d9a1e12b302924fb84e544904c67269bbdf6b925d8b287b8ad20",
+        "item_revision": "grammar-20261210-v1",
+        "templates": {
+          "grammar_cloze": [
+            {
+              "prompt": "あの店は（　）の店です。",
+              "task": "选出符合日语标点规范的写法：那家店是卖书和伞的店。",
+              "answer": "本・傘",
+              "choices": [
+                "本・傘",
+                "本、傘",
+                "本〜傘",
+                "本ー傘"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "本、傘": "受中文顿号习惯影响易误选；日语「、」只作句内逗号，紧凑并列名词须用「・」。",
+                "本〜傘": "波浪号「〜」只表示起止范围，“从书到伞”不合句意，并列物品应使用中黑点「・」。",
+                "本ー傘": "长音符「ー」专用于拉长片假名元音，不能放在汉字名词之间充当并列连接符号。"
+              },
+              "feedback": "あの店は本・傘の店です。\n那家店是卖书和伞的店。\n日语无助词紧凑并列同类名词不用中文顿号「、」，须改用中黑点「・」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:82f8f4d9ebaea94909a5b68e54521616",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_dunhao_to_nakaguro"
+              }
+            },
+            {
+              "prompt": "あれは（　）の本です。",
+              "task": "选出符合日语书名号规范的写法：那本是《朋友》的书。",
+              "answer": "『ともだち』",
+              "choices": [
+                "『ともだち』",
+                "《ともだち》",
+                "“ともだち”",
+                "「ともだち。」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "《ともだち》": "双尖括号「《 》」是中文标准书名号，现代日语规范排版通常不采用这种写法。",
+                "“ともだち”": "弯双引号「“ ”」属于中文或西文习惯，日语写作既不用作引号也不用作书名号。",
+                "「ともだち。」": "单钩括号「」只用于引语而非书名，且日语规范引号末尾前通常不加句号「。」。"
+              },
+              "feedback": "あれは『ともだち』の本です。\n那本是《朋友》的书。\n日语标示书名须用双钩括号「『 』」，不用中文「《 》」或弯引号「“ ”」，且引号内末尾不加「。」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a479b8031fc07dd59260c811d101c8de",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_guillemet_to_double_hook"
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "prompt": "これ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "これは『京都』です。",
+              "accepted_answers": [
+                "これは『京都』です。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "これ",
+                "は",
+                "『",
+                "京都",
+                "』",
+                "です。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "これは『京都』です。\n这本是《京都》。\n日语书名号须使用双钩括号「『 』」，词间不留空格，助词「は」与判定词「です」紧接前后词自然断句。",
+              "hint": "这本是《京都》。",
+              "hint_policy": "fold_always",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:f35012ae2562954962ffd8db6ceca5cf",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "これ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "reorder_book_title_double_hook"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "60a7d00caed2c68221dfc78be969b576031250bcc076f557b323ccac44b13711": {
+            "background_glosses": []
+          },
+          "535684e529a969b0d0093d8569b6e21849a2e4528a8a24c7280d955f06d5045d": {
+            "background_glosses": []
+          },
+          "693aeaa8ef0e04eb41d929af8677a31d3bc48cab75c2e5d9ae0c24ee67ad4d98": {
+            "background_glosses": []
+          }
+        }
+      }

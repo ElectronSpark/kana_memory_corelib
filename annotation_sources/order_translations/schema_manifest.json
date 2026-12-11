@@ -1,0 +1,57 @@
+{
+  "user_version": 1,
+  "ddl": [
+    {
+      "type": "table",
+      "name": "metadata",
+      "sql": "CREATE TABLE metadata(key TEXT PRIMARY KEY,value TEXT NOT NULL)"
+    },
+    {
+      "type": "table",
+      "name": "pending",
+      "sql": "CREATE TABLE pending(id TEXT PRIMARY KEY,source_text TEXT NOT NULL,\n                    source_translation TEXT NOT NULL,reason TEXT NOT NULL)"
+    },
+    {
+      "type": "table",
+      "name": "translation",
+      "sql": "CREATE TABLE translation(id TEXT PRIMARY KEY, source_text TEXT NOT NULL,\n                    source_translation TEXT NOT NULL,text TEXT NOT NULL, metadata_json TEXT NOT NULL)"
+    }
+  ],
+  "tables": {
+    "metadata": {
+      "columns": [
+        "key",
+        "value"
+      ],
+      "rows": 5,
+      "shards": [
+        "metadata.000.jsonl"
+      ]
+    },
+    "pending": {
+      "columns": [
+        "id",
+        "source_text",
+        "source_translation",
+        "reason"
+      ],
+      "rows": 44,
+      "shards": [
+        "pending.000.jsonl"
+      ]
+    },
+    "translation": {
+      "columns": [
+        "id",
+        "source_text",
+        "source_translation",
+        "text",
+        "metadata_json"
+      ],
+      "rows": 12882,
+      "shards": [
+        "translation.000.jsonl"
+      ]
+    }
+  }
+}

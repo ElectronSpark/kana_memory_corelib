@@ -1,0 +1,1770 @@
+{
+        "item_fingerprint": "6e4f451366593ef44c574027d3b2a736810202c4783e849d7fc74cfa00361e29",
+        "item_revision": "expression-20261118-v2-am1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "はい、少々お待ちください。",
+              "task": "你打电话到一家店想预约，接电话的店员说了这句。是什么意思？",
+              "answer": "请稍候",
+              "choices": [
+                "请稍候",
+                "请再说一遍",
+                "欢迎光临",
+                "让您久等了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "はい、少々お待ちください。\n好的，请稍候。\n少々お待ちください 是店员说的“请稍候”。\n「少々」（しょうしょう）＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:4db6adb73692e6c727d2eb2d5b26aec6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "少々お待ちください。",
+              "task": "你在餐厅点完菜，店员说了这句后走开了。你最自然的做法是？",
+              "answer": "坐着等店员回来",
+              "choices": [
+                "坐着等店员回来",
+                "再点一次菜",
+                "也说「少々お待ちください」",
+                "马上起身离开"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "少々お待ちください。\n请稍候。\n店员请你稍候，就等着；客人不用回这句。\n「少々」（しょうしょう）＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:37b320d85c015d8e7424bf003228baeb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：これ、お願いします。\nB：はい。では、少々お待ちください。",
+              "task": "在银行窗口，B 这样回答。B 的意思是？",
+              "answer": "工作人员请顾客稍等",
+              "choices": [
+                "工作人员请顾客稍等",
+                "工作人员说今天办不了",
+                "顾客说要改天再来",
+                "工作人员说马上关门"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：これ、お願いします。\nB：はい。では、少々お待ちください。\nA：这个麻烦您了。B：好的，那请稍候。\n少々お待ちください 是工作人员对顾客说的。\n「少々」（しょうしょう）＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1fbf8e2df72d83335616faae8afbe01f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 30,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:verb:masu",
+                  "word:jmdict:1008450:では:jmdict:1008450:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1217950:ねがう:jmdict:1217950:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "post_bank"
+              }
+            },
+            {
+              "prompt": "A：これをください。\nB：少々お待ちください。",
+              "task": "在店里，A 说要买这个，店员这样回答。B 的「少々お待ちください」是什么意思？",
+              "answer": "请稍候（店员对客人）",
+              "choices": [
+                "请稍候（店员对客人）",
+                "让您久等了（店员对客人）",
+                "欢迎光临（店员对客人）",
+                "谢谢惠顾（店员对客人）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：これをください。\nB：少々お待ちください。\nA：请给我这个。B：请稍候。\n店员、接电话的人请客人等一下时说少々お待ちください；自己请别人等说ちょっと待ってください。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f4c0b8aa4abdcacf6d2ed8c085e48372",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 22,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              },
+              "option_notes": {
+                "请稍候（店员对客人）": "「少々お待ちください」是店员或客服请客人稍等片刻时的敬语表达。",
+                "让您久等了（店员对客人）": "让人等过之后回来才表示让您久等了，这里是请客人开始等，意思是请稍候。",
+                "欢迎光临（店员对客人）": "迎接进店客人时说「いらっしゃいませ」，并非请客人等一下。",
+                "谢谢惠顾（店员对客人）": "结账送客时才说「ありがとうございました」，和请客人稍候不同。"
+              }
+            },
+            {
+              "prompt": "はい、少々お待ちください。",
+              "task": "你打电话到一家店想预约，接电话的店员说了这句。是什么意思？",
+              "answer": "请稍候",
+              "choices": [
+                "请稍候",
+                "请再说一遍",
+                "欢迎光临",
+                "让您久等了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "はい、少々お待ちください。\n好的，请稍候。\n少々お待ちください 是店员说的“请稍候”。\n「少々」＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:4db6adb73692e6c727d2eb2d5b26aec6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "少々お待ちください。",
+              "task": "你在餐厅点完菜，店员说了这句后走开了。你最自然的做法是？",
+              "answer": "坐着等店员回来",
+              "choices": [
+                "坐着等店员回来",
+                "再点一次菜",
+                "也说「少々お待ちください」",
+                "马上起身离开"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "少々お待ちください。\n请稍候。\n店员请你稍候，就等着；客人不用回这句。\n「少々」＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:37b320d85c015d8e7424bf003228baeb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：これ、お願いします。\nB：はい。では、少々お待ちください。",
+              "task": "在银行窗口，B 这样回答。B 的意思是？",
+              "answer": "工作人员请顾客稍等",
+              "choices": [
+                "工作人员请顾客稍等",
+                "工作人员说今天办不了",
+                "顾客说要改天再来",
+                "工作人员说马上关门"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：これ、お願いします。\nB：はい。では、少々お待ちください。\nA：这个麻烦您了。B：好的，那请稍候。\n少々お待ちください 是工作人员对顾客说的。\n「少々」＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1fbf8e2df72d83335616faae8afbe01f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 30,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:verb:masu",
+                  "word:jmdict:1008450:では:jmdict:1008450:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1217950:ねがう:jmdict:1217950:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "post_bank"
+              },
+              "option_notes": {
+                "工作人员请顾客稍等": "窗口工作人员 B 说「少々お待ちください」，是礼貌地请顾客稍等一下。",
+                "工作人员说今天办不了": "B 先答应「はい」（好的）再请稍候，说明正在受理，并非办不了。",
+                "顾客说要改天再来": "说「少々お待ちください」的是工作人员 B，且意思是请稍等，不是改天再来。",
+                "工作人员说马上关门": "句中完全没有提到关门，而是让顾客在窗口稍候办理。"
+              }
+            },
+            {
+              "prompt": "少々お待ちください。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "请稍候（店员、电话里对客人说）",
+              "choices": [
+                "请稍候（店员、电话里对客人说）",
+                "晚安（家人、朋友之间的随意说法）",
+                "是吗；这样啊（听到新消息时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "少々お待ちください。\n请稍候。\n店员、工作人员要去拿东西、查一下时，对客人说「少々お待ちください」；听到后在原处等就行。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:57853f2008edaf0090c47316b8e4b2e3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "少々お待ちください。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              },
+              "option_notes": {
+                "请稍候（店员、电话里对客人说）": "「少々お待ちください」比「ちょっと待ってください」更恭敬，用于请客人稍候。",
+                "晚安（家人、朋友之间的随意说法）": "亲友间道晚安用「おやすみ」，原句是服务场合恭敬请人稍等的用语。",
+                "是吗；这样啊（听到新消息时）": "听到新消息随口应答说「そうですか」，并非让对方原地稍候。"
+              }
+            },
+            {
+              "prompt": "はい、少々お待ちください。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "请稍候（店员、电话里对客人说）",
+              "choices": [
+                "请稍候（店员、电话里对客人说）",
+                "不对，不是（礼貌地否定）",
+                "那个……（开口搭话、有点犹豫时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "はい、少々お待ちください。\n好的，请稍候。\n店员、工作人员要去拿东西、查一下时，对客人说「少々お待ちください」；听到后在原处等就行。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e767d13d5f521772ecc3e61494f1fa34",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "はい、少々お待ちください。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "请稍候（店员、电话里对客人说）": "「はい、少々お待ちください」先应承客人，再恭敬地请对方稍等片刻。",
+                "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，说话人先答「はい」并请客人稍候，并无否定。",
+                "那个……（开口搭话、有点犹豫时）": "开口搭话犹豫时说「あのう」，原句是服务人员应对客人的正式敬语。"
+              }
+            },
+            {
+              "prompt": "酒店前台工作人员需要先查一下电脑里的预订记录，转身操作前对客人说「少々お待ちください」。",
+              "task": "这种说法对不对？",
+              "answer": "对，工作人员请客人稍等前使用",
+              "choices": [
+                "对，工作人员请客人稍等前使用",
+                "不对，这是让客人等完后赔礼的话",
+                "不对，这只适合朋友私下聊天使用"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，工作人员请客人稍等前使用": "前台查预订前请客人稍等，正是「少々お待ちください」最标准敬重的用法。",
+                "不对，这是让客人等完后赔礼的话": "等完回来才说「お待たせしました」，请人开始等之前才说「少々お待ちください」。",
+                "不对，这只适合朋友私下聊天使用": "它是非常敬重的服务行业敬语，朋友私下聊天一般说「ちょっと待って」。"
+              },
+              "feedback": "少々お待ちください。\n请稍候。\n店员、前台或客服要去拿东西、查资料之前，请客人稍等片刻时固定说「少々お待ちください」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:8620b2b8827b4b0b999534525351cc19",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 44,
+                    "quote": "酒店前台工作人员需要先查一下电脑里的预订记录，转身操作前对客人说「少々お待ちください」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            },
+            {
+              "prompt": "餐厅服务员把客人等了十分钟的热汤端上桌，放下托盘时微笑着对客人说「少々お待ちください」。",
+              "task": "这种说法对不对？",
+              "answer": "不对，端上菜时该说让您久等了",
+              "choices": [
+                "不对，端上菜时该说让您久等了",
+                "对，上菜前后都能用这一句话",
+                "不对，端菜上桌时应该请人结账"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，端上菜时该说让您久等了": "菜已经端上来了不用再等，此时应说「お待たせしました」，不能说「少々お待ちください」。",
+                "对，上菜前后都能用这一句话": "前后两句分工明确：等待前说「少々お待ちください」，等待结束后说「お待たせしました」。",
+                "不对，端菜上桌时应该请人结账": "刚上菜还没吃当然不能结账，应该礼貌说「お待たせしました」。"
+              },
+              "feedback": "お待たせしました。\n让您久等了。\n「少々お待ちください」是请对方开始等待之前说的话；让客人等完端上菜品时，应该说「お待たせしました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:b274e450412ad6821058027d6a179fb2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 44,
+                    "quote": "餐厅服务员把客人等了十分钟的热汤端上桌，放下托盘时微笑着对客人说「少々お待ちください」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "店員：今、確認します。少々お待ちください。",
+              "task": "句中「少々お待ちください」对应本课的什么作用？",
+              "answer": "店员去核实情况前请客人稍候",
+              "choices": [
+                "店员去核实情况前请客人稍候",
+                "店员向客人赔礼表示让您久等了",
+                "店员迎接刚进门的客人",
+                "店员请客人大声再说一遍"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员去核实情况前请客人稍候": "店员表示「今、確認します」（现在去确认一下），并用「少々お待ちください」请客人稍等。",
+                "店员向客人赔礼表示让您久等了": "让客人等完之后回来才表达久等，这里是去确认之前先请客人等一下。",
+                "店员迎接刚进门的客人": "迎接进门客人说「いらっしゃいませ」，请客人等待办事才说「少々お待ちください」。",
+                "店员请客人大声再说一遍": "请对方再说一遍说「もう一度お願いします」，与请客人稍候无关。"
+              },
+              "feedback": "店員：今、確認します。少々お待ちください。\n店员：我现在去确认一下，请稍候。\n店员去查信息或拿东西前，用「少々お待ちください」请客人稍等。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:0664d6bd2d57ff3bfd51e587aacd0d0e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 20,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：鈴木さんはいますか。\nB：はい、少々お待ちください。今、呼びます。",
+              "task": "句中「少々お待ちください」对应本课的什么作用？",
+              "answer": "接电话的人去叫人前请对方稍候",
+              "choices": [
+                "接电话的人去叫人前请对方稍候",
+                "接电话的人说铃木不在公司",
+                "接电话的人让对方明天再打",
+                "对方刚挂断电话表示感谢"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "接电话的人去叫人前请对方稍候": "B 先答应「はい」，再说「少々お待ちください」请 A 等一下，自己马上去叫铃木。",
+                "接电话的人说铃木不在公司": "B 接着说「今、呼びます」（现在去叫），说明铃木在，并非不在。",
+                "接电话的人让对方明天再打": "句中没有改天再联系的意思，只是请对方在线上稍等片刻。",
+                "对方刚挂断电话表示感谢": "通话还在进行中，B 去叫人前请 A 稍等，并不是在道谢挂断。"
+              },
+              "feedback": "A：鈴木さんはいますか。\nB：はい、少々お待ちください。今、呼びます。\nA：请问铃木在吗？B：在的，请稍候，我现在去叫。\n电话转接或去叫人之前，固定用「少々お待ちください」请对方稍等。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3ace8b49fda27dcb840dc0c49ad7609e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 27,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "office_phone"
+              }
+            },
+            {
+              "prompt": "今、資料をコピーしますから、少々お待ちください。",
+              "task": "句中「少々お待ちください」对应本课的什么作用？",
+              "answer": "工作人员去复印资料前请客人稍等",
+              "choices": [
+                "工作人员去复印资料前请客人稍等",
+                "工作人员说资料还没有写好",
+                "客人催促工作人员快点复印",
+                "工作人员把复印好的资料递给客人"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "工作人员去复印资料前请客人稍等": "工作人员说明要去复印资料，并用「少々お待ちください」礼貌地请客人稍等一下。",
+                "工作人员说资料还没有写好": "句中是「コピーします」（去复印），不是资料没写好，也没有拒绝办理。",
+                "客人催促工作人员快点复印": "「少々お待ちください」是工作人员对客人说的敬语，不是客人催促工作人员的话。",
+                "工作人员把复印好的资料递给客人": "动词「コピーします」表示将要去做复印，还没拿回来递给客人。"
+              },
+              "feedback": "今、資料をコピーしますから、少々お待ちください。\n我现在去复印资料，请稍候。\n工作人员要去拿东西或办手续时，对客人说「少々お待ちください」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:4680709685956b930e898ace519f2479",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 23,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "office_counter"
+              }
+            },
+            {
+              "prompt": "A：明日の予約をお願いします。\nB：はい、少々お待ちください。",
+              "task": "句中「少々お待ちください」对应本课的什么作用？",
+              "answer": "店员去核对预约前请客人稍候",
+              "choices": [
+                "店员去核对预约前请客人稍候",
+                "店员说明天预约已经满了",
+                "店员告诉客人明天店里休息",
+                "客人请店员帮忙点杯咖啡"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员去核对预约前请客人稍候": "客人 A 提出预约请求后，店员 B 回答「はい」并用「少々お待ちください」请客人稍等以便办理。",
+                "店员说明天预约已经满了": "店员已经答应受理并请稍等，没有说预约满员或不能预约。",
+                "店员告诉客人明天店里休息": "句中完全没有提到休息，而是请客人稍候以处理预约。",
+                "客人请店员帮忙点杯咖啡": "是客人 A 在预约明天的事，说「少々お待ちください」的是受理请求的店员 B。"
+              },
+              "feedback": "A：明日の予約をお願いします。\nB：はい、少々お待ちください。\nA：请帮我预约明天。B：好的，请稍候。\n柜台或电话里受理请求并请客人稍候时，说「少々お待ちください」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:aee409576acf217033d65d3e73cb74a0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 30,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cafe_order"
+              }
+            },
+            {
+              "prompt": "A：先生はいますか。\nB：少々お待ちください。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "请稍候（店员、电话里请客人稍等）",
+              "choices": [
+                "请再说一遍（没听清对方说话时）",
+                "请稍候（店员、电话里请客人稍等）",
+                "让您久等了（让客人等过之后致意）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "请再说一遍（没听清对方说话时）": "那是「もう一度お願いします」用于没听清楚时请求重复，不是去叫人或查核前请对方等待。",
+                "让您久等了（让客人等过之后致意）": "那是「お待たせしました」用于已经让对方等待之后回来致意，而此处是叫对方先等一会儿。"
+              },
+              "feedback": "A：先生はいますか。\nB：少々お待ちください。\nA：老师在吗？ B：请稍候。\n「少々お待ちください」是工作人员请客人或来电者稍等片刻时的郑重表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:27bde0c9f6c33c5ee7f6b9c134e924b9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 22,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "はい、少々お待ちください。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "请稍候（工作人员请客人稍等）",
+              "choices": [
+                "欢迎光临（店员迎接顾客进店时）",
+                "请慢走（目送他人出门离开时）",
+                "请稍候（工作人员请客人稍等）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "欢迎光临（店员迎接顾客进店时）": "那是「いらっしゃいませ」用于顾客刚踏入店门时迎接，不用于先回应「はい」再请客人等待。",
+                "请慢走（目送他人出门离开时）": "那是「いってらっしゃい」用于送家人或熟人出门时说，并非店员或接待员请客人稍等。"
+              },
+              "feedback": "はい、少々お待ちください。\n好的，请稍候。\n「少々お待ちください」常放在「はい、」之后，由店员、前台或接线人员对客人使用。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e767d13d5f521772ecc3e61494f1fa34",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "quote": "少々お待ちください"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "controlled_sentence_production": [
+            {
+              "prompt": "在店里，店员对你说「少々お待ちください」。这句里表示“等”的那个动词，原形是什么？",
+              "task": "写出这个动词（用词典形）",
+              "answer": "待つ",
+              "accepted_answers": [
+                "待つ",
+                "まつ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "待つ。\n等。\n「お待ちください」是「待つ」（まつ，等）的尊敬说法：お＋「待ち」（ます形去掉ます）＋ください；店员对客人这样说，自己请对方等时说ちょっと待ってください。\n「少々」（しょうしょう）＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:0f5de948171652ed3125b5ed5dc635ea",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 41,
+                    "quote": "在店里，店员对你说「少々お待ちください」。这句里表示“等”的那个动词，原形是什么？"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:shoushou_omachi_kudasai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "你在咖啡店打工，接电话时要去叫店长。你用店员对客人的郑重说法，请电话那头的客人“稍候”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "少々お待ちください",
+              "accepted_answers": [
+                "少々お待ちください",
+                "しょうしょうおまちください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "少々お待ちください。\n请稍候。\n店员、接电话的人请客人等一下，说少々お待ちください。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:d50a3d88a741331eb6a515a03fc7c0af",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 48,
+                    "quote": "你在咖啡店打工，接电话时要去叫店长。你用店员对客人的郑重说法，请电话那头的客人“稍候”，说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:shoushou_omachi_kudasai"
+                ],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "A：（　）お待ちください。",
+              "task": "补全句子：稍微（郑重说法）",
+              "answer": "少々",
+              "accepted_answers": [
+                "少々",
+                "しょうしょう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：少々お待ちください。\nA：请稍候。\n「少々」＝稍微，比「ちょっと」郑重；「少々お待ちください」是店员对客人说的“请稍候”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:93a65104ab10cf5d3f662a471745d330",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "A：（　）お待ちください。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:request:te_kudasai"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:shoushou_omachi_kudasai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：先生は？\nB：（　）。",
+              "task": "补全句子：请稍候（郑重说法）",
+              "answer": "少々お待ちください",
+              "accepted_answers": [
+                "少々お待ちください",
+                "少々おまちください",
+                "しょうしょうお待ちください",
+                "しょうしょうおまちください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：先生は？\nB：少々お待ちください。\nA：老师在吗？B：请稍候。\n接电话的人、店员请对方等一下，说「少々お待ちください」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:3d1d56dce54f0fa4807739067d8daf14",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "A：先生は？\nB：（　）。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:shoushou_omachi_kudasai"
+                ],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "4227c81d01e7235112310ad5c024b88597cbaa987e3516372302bc41b97fec3a": {
+            "background_glosses": []
+          },
+          "0eee56c2fee089ec3dd42b5ea90c09f0f3d9a764b11813ff1e34aec652bb41ff": {
+            "background_glosses": []
+          },
+          "9cec3084dc675519c598479fb610bbd305485d663d015f4b3918f06e40b85c95": {
+            "background_glosses": []
+          },
+          "9b610558fc11d024cf659fcd137b99ca73e3e3a0b1e64ad93e84057ae901b5f3": {
+            "background_glosses": []
+          },
+          "0ffd427367e99d844ee7c3f86f0c86c33e4dcb63449c6f4d2f405cee2c8ccd22": {
+            "background_glosses": []
+          },
+          "45049e7ab00aac27112f53b7e05a1e8b6b4c23979eaaa0888736cb40815d5ef7": {
+            "background_glosses": [],
+            "option_notes": {
+              "请稍候": "「少々」（稍微）加「お待ちください」（请等候），是店员在电话或店里说的“请稍候”。",
+              "请再说一遍": "这个意思对应「もう一度お願いします」，并非请对方稍等的表达。",
+              "欢迎光临": "这个意思对应「いらっしゃいませ」，用于迎接进店客人，不是电话里请稍等。",
+              "让您久等了": "这个意思对应「お待たせしました」，是在等待结束回来时说的，而非开始等待前。"
+            }
+          },
+          "48f210f2002ad1907a46510505ff9edabc40ac38ec88db7f8624c8620ec1beae": {
+            "background_glosses": [],
+            "option_notes": {
+              "坐着等店员回来": "「少々お待ちください」意为“请稍候”，店员说完走开，客人自然应坐着等候。",
+              "再点一次菜": "店员只是请你稍等去准备或确认，不是没听清要你重新点菜。",
+              "也说「少々お待ちください」": "这是店员对客人的专用敬语，客人回应时不用原样反说这句。",
+              "马上起身离开": "店员让你稍等片刻就会回来，并不是让你结账或离开餐厅。"
+            }
+          },
+          "07356ee251fb9af8c635a60e863ebb6629d43eab778737a0328eefef1a58be8a": {
+            "background_glosses": []
+          },
+          "f9e6b02697e2fa15ec2e3e48d21accfdf7cdd8af70eb499e144cb8886e21bfb7": {
+            "background_glosses": []
+          },
+          "fbec813f0fe21467d76337e6d61dbf8dbd4500f15bf0b0f7cc0d0bd939a88f05": {
+            "background_glosses": []
+          },
+          "3cdd37b8be1a08e096fe2d5307202f1f946f211a77d894d428940460ada215c6": {
+            "background_glosses": []
+          },
+          "a475874c0850e6c4e6b0fc3673c27c6291ef6ec6c2e3c3e5d706198120b2b442": {
+            "background_glosses": [],
+            "option_notes": {
+              "请稍候（店员对客人）": "「少々お待ちください」是店员或客服请客人稍等片刻时的敬语表达。",
+              "让您久等了（店员对客人）": "这句意思对应「お待たせしました」，是在已经让客人等过之后致歉时说的。",
+              "欢迎光临（店员对客人）": "这句意思对应「いらっしゃいませ」，用于迎接进店客人而非请客人稍候。",
+              "谢谢惠顾（店员对客人）": "这句意思对应「ありがとうございました」，用于结账送客而非请客人等待。"
+            }
+          },
+          "b392a687f7cfb251825af6a79c523e478a1e0ec97e293e7b255274b28b340dfb": {
+            "background_glosses": [],
+            "option_notes": {
+              "工作人员请顾客稍等": "窗口工作人员B说「少々お待ちください」，是礼貌地请顾客稍等一下。",
+              "工作人员说今天办不了": "B先答应「はい」（好的）再请稍候，说明正在受理，并非办不了。",
+              "顾客说要改天再来": "说「少々お待ちください」的是工作人员B，且意思是请稍等，不是改天再来。",
+              "工作人员说马上关门": "句中完全没有提到关门，而是让顾客在窗口稍候办理。"
+            }
+          },
+          "963be1cc2968b3e530aa8acafaeafe913f8caf78e598bc57a33cc1266cf80a5a": {
+            "background_glosses": [],
+            "option_notes": {
+              "请稍候（店员、电话里对客人说）": "「少々お待ちください」比「ちょっと待ってください」更恭敬，常用于服务人员请客人稍候。",
+              "晚安（家人、朋友之间的随意说法）": "亲友间道晚安用「おやすみ」，原句是服务场合恭敬请人稍等的用语。",
+              "是吗；这样啊（听到新消息时）": "听到新消息随口应答说「そうですか」，并非让对方原地稍候。"
+            }
+          },
+          "892681a52f3483545e91bab741637e14d3802703c410c26fca7f29743b3fcda0": {
+            "background_glosses": [],
+            "option_notes": {
+              "请稍候（店员、电话里对客人说）": "「はい、少々お待ちください」先应承客人，再恭敬地请对方稍等片刻。",
+              "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，说话人先答「はい」并请客人稍候，并无否定。",
+              "那个……（开口搭话、有点犹豫时）": "开口搭话犹豫时说「あのう」，原句是服务人员应对客人的正式敬语。"
+            }
+          },
+          "b258ee99faac6899d84dca8c5c6eb1431668037eb9f100ed517f58d2b9c1c808": {
+            "background_glosses": []
+          },
+          "25d7934b66f93e021fadfa4fce67def5cdacb06560fbde5237e42fd7066c82c9": {
+            "background_glosses": []
+          },
+          "3ab450ed386ec5082a550c604b0b65bae7758268024173dea18585795290615f": {
+            "background_glosses": []
+          },
+          "c016285394d9ab95bb08600dd2a13b80a448fe5d86c51e08d0995906b2fb2feb": {
+            "background_glosses": []
+          },
+          "e76ccd1c7bb24a1e816f9f7236433bb7e1458b148e954f7592fb6ccad7ff519e": {
+            "background_glosses": []
+          },
+          "9df3386fc5b82bf27692053c925751ab1a912e1aa23081dfa0332f987969aaea": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "b0bddaa6e13155a828026193e06651f792a700397e4724dd536faf822d225077": {
+            "item_fingerprint": "b0bddaa6e13155a828026193e06651f792a700397e4724dd536faf822d225077",
+            "item_revision": "expression-20261118-v2",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "はい、少々お待ちください。",
+                  "task": "你打电话到一家店想预约，接电话的店员说了这句。是什么意思？",
+                  "answer": "请稍候",
+                  "choices": [
+                    "请稍候",
+                    "请再说一遍",
+                    "欢迎光临",
+                    "让您久等了"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "はい、少々お待ちください。\n好的，请稍候。\n少々お待ちください 是店员说的“请稍候”。\n「少々」（しょうしょう）＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:4db6adb73692e6c727d2eb2d5b26aec6",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 12,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "phone_call"
+                  }
+                },
+                {
+                  "prompt": "少々お待ちください。",
+                  "task": "你在餐厅点完菜，店员说了这句后走开了。你最自然的做法是？",
+                  "answer": "坐着等店员回来",
+                  "choices": [
+                    "坐着等店员回来",
+                    "再点一次菜",
+                    "也说「少々お待ちください」",
+                    "马上起身离开"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "少々お待ちください。\n请稍候。\n店员请你稍候，就等着；客人不用回这句。\n「少々」（しょうしょう）＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:37b320d85c015d8e7424bf003228baeb",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 9,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "A：これ、お願いします。\nB：はい。では、少々お待ちください。",
+                  "task": "在银行窗口，B 这样回答。B 的意思是？",
+                  "answer": "工作人员请顾客稍等",
+                  "choices": [
+                    "工作人员请顾客稍等",
+                    "工作人员说今天办不了",
+                    "顾客说要改天再来",
+                    "工作人员说马上关门"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：これ、お願いします。\nB：はい。では、少々お待ちください。\nA：这个麻烦您了。B：好的，那请稍候。\n少々お待ちください 是工作人员对顾客说的。\n「少々」（しょうしょう）＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:1fbf8e2df72d83335616faae8afbe01f",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 21,
+                        "end": 30,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:demonstrative:pronouns",
+                      "grammar:verb:masu",
+                      "word:jmdict:1008450:では:jmdict:1008450:sense:1",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1217950:ねがう:jmdict:1217950:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "post_bank"
+                  }
+                },
+                {
+                  "prompt": "A：これをください。\nB：少々お待ちください。",
+                  "task": "在店里，A 说要买这个，店员这样回答。B 的「少々お待ちください」是什么意思？",
+                  "answer": "请稍候（店员对客人）",
+                  "choices": [
+                    "请稍候（店员对客人）",
+                    "让您久等了（店员对客人）",
+                    "欢迎光临（店员对客人）",
+                    "谢谢惠顾（店员对客人）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：これをください。\nB：少々お待ちください。\nA：请给我这个。B：请稍候。\n店员、接电话的人请客人等一下时说少々お待ちください；自己请别人等说ちょっと待ってください。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:f4c0b8aa4abdcacf6d2ed8c085e48372",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 13,
+                        "end": 22,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:demonstrative:pronouns",
+                      "grammar:particle_o:object"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  },
+                  "option_notes": {
+                    "请稍候（店员对客人）": "「少々お待ちください」是店员或客服请客人稍等片刻时的敬语表达。",
+                    "让您久等了（店员对客人）": "让人等过之后回来才表示让您久等了，这里是请客人开始等，意思是请稍候。",
+                    "欢迎光临（店员对客人）": "迎接进店客人时说「いらっしゃいませ」，并非请客人等一下。",
+                    "谢谢惠顾（店员对客人）": "结账送客时才说「ありがとうございました」，和请客人稍候不同。"
+                  }
+                },
+                {
+                  "prompt": "はい、少々お待ちください。",
+                  "task": "你打电话到一家店想预约，接电话的店员说了这句。是什么意思？",
+                  "answer": "请稍候",
+                  "choices": [
+                    "请稍候",
+                    "请再说一遍",
+                    "欢迎光临",
+                    "让您久等了"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "はい、少々お待ちください。\n好的，请稍候。\n少々お待ちください 是店员说的“请稍候”。\n「少々」＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:4db6adb73692e6c727d2eb2d5b26aec6",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 12,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "phone_call"
+                  }
+                },
+                {
+                  "prompt": "少々お待ちください。",
+                  "task": "你在餐厅点完菜，店员说了这句后走开了。你最自然的做法是？",
+                  "answer": "坐着等店员回来",
+                  "choices": [
+                    "坐着等店员回来",
+                    "再点一次菜",
+                    "也说「少々お待ちください」",
+                    "马上起身离开"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "少々お待ちください。\n请稍候。\n店员请你稍候，就等着；客人不用回这句。\n「少々」＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:37b320d85c015d8e7424bf003228baeb",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 9,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "A：これ、お願いします。\nB：はい。では、少々お待ちください。",
+                  "task": "在银行窗口，B 这样回答。B 的意思是？",
+                  "answer": "工作人员请顾客稍等",
+                  "choices": [
+                    "工作人员请顾客稍等",
+                    "工作人员说今天办不了",
+                    "顾客说要改天再来",
+                    "工作人员说马上关门"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：これ、お願いします。\nB：はい。では、少々お待ちください。\nA：这个麻烦您了。B：好的，那请稍候。\n少々お待ちください 是工作人员对顾客说的。\n「少々」＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:1fbf8e2df72d83335616faae8afbe01f",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 21,
+                        "end": 30,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:demonstrative:pronouns",
+                      "grammar:verb:masu",
+                      "word:jmdict:1008450:では:jmdict:1008450:sense:1",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1217950:ねがう:jmdict:1217950:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "post_bank"
+                  },
+                  "option_notes": {
+                    "工作人员请顾客稍等": "窗口工作人员 B 说「少々お待ちください」，是礼貌地请顾客稍等一下。",
+                    "工作人员说今天办不了": "B 先答应「はい」（好的）再请稍候，说明正在受理，并非办不了。",
+                    "顾客说要改天再来": "说「少々お待ちください」的是工作人员 B，且意思是请稍等，不是改天再来。",
+                    "工作人员说马上关门": "句中完全没有提到关门，而是让顾客在窗口稍候办理。"
+                  }
+                },
+                {
+                  "prompt": "少々お待ちください。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "请稍候（店员、电话里对客人说）",
+                  "choices": [
+                    "请稍候（店员、电话里对客人说）",
+                    "晚安（家人、朋友之间的随意说法）",
+                    "是吗；这样啊（听到新消息时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "少々お待ちください。\n请稍候。\n店员、工作人员要去拿东西、查一下时，对客人说「少々お待ちください」；听到后在原处等就行。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:57853f2008edaf0090c47316b8e4b2e3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 10,
+                        "quote": "少々お待ちください。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true
+                  },
+                  "option_notes": {
+                    "请稍候（店员、电话里对客人说）": "「少々お待ちください」比「ちょっと待ってください」更恭敬，用于请客人稍候。",
+                    "晚安（家人、朋友之间的随意说法）": "亲友间道晚安用「おやすみ」，原句是服务场合恭敬请人稍等的用语。",
+                    "是吗；这样啊（听到新消息时）": "听到新消息随口应答说「そうですか」，并非让对方原地稍候。"
+                  }
+                },
+                {
+                  "prompt": "はい、少々お待ちください。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "请稍候（店员、电话里对客人说）",
+                  "choices": [
+                    "请稍候（店员、电话里对客人说）",
+                    "不对，不是（礼貌地否定）",
+                    "那个……（开口搭话、有点犹豫时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "はい、少々お待ちください。\n好的，请稍候。\n店员、工作人员要去拿东西、查一下时，对客人说「少々お待ちください」；听到后在原处等就行。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:e767d13d5f521772ecc3e61494f1fa34",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 13,
+                        "quote": "はい、少々お待ちください。"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                    ],
+                    "reviewed": true
+                  },
+                  "option_notes": {
+                    "请稍候（店员、电话里对客人说）": "「はい、少々お待ちください」先应承客人，再恭敬地请对方稍等片刻。",
+                    "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，说话人先答「はい」并请客人稍候，并无否定。",
+                    "那个……（开口搭话、有点犹豫时）": "开口搭话犹豫时说「あのう」，原句是服务人员应对客人的正式敬语。"
+                  }
+                },
+                {
+                  "prompt": "酒店前台工作人员需要先查一下电脑里的预订记录，转身操作前对客人说「少々お待ちください」。",
+                  "task": "这种说法对不对？",
+                  "answer": "对，工作人员请客人稍等前使用",
+                  "choices": [
+                    "对，工作人员请客人稍等前使用",
+                    "不对，这是让客人等完后赔礼的话",
+                    "不对，这只适合朋友私下聊天使用"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，工作人员请客人稍等前使用": "前台查预订前请客人稍等，正是「少々お待ちください」最标准敬重的用法。",
+                    "不对，这是让客人等完后赔礼的话": "等完回来才说「お待たせしました」，请人开始等之前才说「少々お待ちください」。",
+                    "不对，这只适合朋友私下聊天使用": "它是非常敬重的服务行业敬语，朋友私下聊天一般说「ちょっと待って」。"
+                  },
+                  "feedback": "少々お待ちください。\n请稍候。\n店员、前台或客服要去拿东西、查资料之前，请客人稍等片刻时固定说「少々お待ちください」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:8620b2b8827b4b0b999534525351cc19",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 44,
+                        "quote": "酒店前台工作人员需要先查一下电脑里的预订记录，转身操作前对客人说「少々お待ちください」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "travel_hotel"
+                  }
+                },
+                {
+                  "prompt": "餐厅服务员把客人等了十分钟的热汤端上桌，放下托盘时微笑着对客人说「少々お待ちください」。",
+                  "task": "这种说法对不对？",
+                  "answer": "不对，端上菜时该说让您久等了",
+                  "choices": [
+                    "不对，端上菜时该说让您久等了",
+                    "对，上菜前后都能用这一句话",
+                    "不对，端菜上桌时应该请人结账"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，端上菜时该说让您久等了": "菜已经端上来了不用再等，此时应说「お待たせしました」，不能说「少々お待ちください」。",
+                    "对，上菜前后都能用这一句话": "前后两句分工明确：等待前说「少々お待ちください」，等待结束后说「お待たせしました」。",
+                    "不对，端菜上桌时应该请人结账": "刚上菜还没吃当然不能结账，应该礼貌说「お待たせしました」。"
+                  },
+                  "feedback": "お待たせしました。\n让您久等了。\n「少々お待ちください」是请对方开始等待之前说的话；让客人等完端上菜品时，应该说「お待たせしました」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:b274e450412ad6821058027d6a179fb2",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 44,
+                        "quote": "餐厅服务员把客人等了十分钟的热汤端上桌，放下托盘时微笑着对客人说「少々お待ちください」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "店員：今、確認します。少々お待ちください。",
+                  "task": "句中「少々お待ちください」对应本课的什么作用？",
+                  "answer": "店员去核实情况前请客人稍候",
+                  "choices": [
+                    "店员去核实情况前请客人稍候",
+                    "店员向客人赔礼表示让您久等了",
+                    "店员迎接刚进门的客人",
+                    "店员请客人大声再说一遍"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员去核实情况前请客人稍候": "店员表示「今、確認します」（现在去确认一下），并用「少々お待ちください」请客人稍等。",
+                    "店员向客人赔礼表示让您久等了": "让客人等完之后回来才表达久等，这里是去确认之前先请客人等一下。",
+                    "店员迎接刚进门的客人": "迎接进门客人说「いらっしゃいませ」，请客人等待办事才说「少々お待ちください」。",
+                    "店员请客人大声再说一遍": "请对方再说一遍说「もう一度お願いします」，与请客人稍候无关。"
+                  },
+                  "feedback": "店員：今、確認します。少々お待ちください。\n店员：我现在去确认一下，请稍候。\n店员去查信息或拿东西前，用「少々お待ちください」请客人稍等。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:0664d6bd2d57ff3bfd51e587aacd0d0e",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 11,
+                        "end": 20,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "A：鈴木さんはいますか。\nB：はい、少々お待ちください。今、呼びます。",
+                  "task": "句中「少々お待ちください」对应本课的什么作用？",
+                  "answer": "接电话的人去叫人前请对方稍候",
+                  "choices": [
+                    "接电话的人去叫人前请对方稍候",
+                    "接电话的人说铃木不在公司",
+                    "接电话的人让对方明天再打",
+                    "对方刚挂断电话表示感谢"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "接电话的人去叫人前请对方稍候": "B 先答应「はい」，再说「少々お待ちください」请 A 等一下，自己马上去叫铃木。",
+                    "接电话的人说铃木不在公司": "B 接着说「今、呼びます」（现在去叫），说明铃木在，并非不在。",
+                    "接电话的人让对方明天再打": "句中没有改天再联系的意思，只是请对方在线上稍等片刻。",
+                    "对方刚挂断电话表示感谢": "通话还在进行中，B 去叫人前请 A 稍等，并不是在道谢挂断。"
+                  },
+                  "feedback": "A：鈴木さんはいますか。\nB：はい、少々お待ちください。今、呼びます。\nA：请问铃木在吗？B：在的，请稍候，我现在去叫。\n电话转接或去叫人之前，固定用「少々お待ちください」请对方稍等。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:3ace8b49fda27dcb840dc0c49ad7609e",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 18,
+                        "end": 27,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "office_phone"
+                  }
+                },
+                {
+                  "prompt": "今、資料をコピーしますから、少々お待ちください。",
+                  "task": "句中「少々お待ちください」对应本课的什么作用？",
+                  "answer": "工作人员去复印资料前请客人稍等",
+                  "choices": [
+                    "工作人员去复印资料前请客人稍等",
+                    "工作人员说资料还没有写好",
+                    "客人催促工作人员快点复印",
+                    "工作人员把复印好的资料递给客人"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "工作人员去复印资料前请客人稍等": "工作人员说明要去复印资料，并用「少々お待ちください」礼貌地请客人稍等一下。",
+                    "工作人员说资料还没有写好": "句中是「コピーします」（去复印），不是资料没写好，也没有拒绝办理。",
+                    "客人催促工作人员快点复印": "「少々お待ちください」是工作人员对客人说的敬语，不是客人催促工作人员的话。",
+                    "工作人员把复印好的资料递给客人": "动词「コピーします」表示将要去做复印，还没拿回来递给客人。"
+                  },
+                  "feedback": "今、資料をコピーしますから、少々お待ちください。\n我现在去复印资料，请稍候。\n工作人员要去拿东西或办手续时，对客人说「少々お待ちください」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:4680709685956b930e898ace519f2479",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 14,
+                        "end": 23,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "office_counter"
+                  }
+                },
+                {
+                  "prompt": "A：明日の予約をお願いします。\nB：はい、少々お待ちください。",
+                  "task": "句中「少々お待ちください」对应本课的什么作用？",
+                  "answer": "店员去核对预约前请客人稍候",
+                  "choices": [
+                    "店员去核对预约前请客人稍候",
+                    "店员说明天预约已经满了",
+                    "店员告诉客人明天店里休息",
+                    "客人请店员帮忙点杯咖啡"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员去核对预约前请客人稍候": "客人 A 提出预约请求后，店员 B 回答「はい」并用「少々お待ちください」请客人稍等以便办理。",
+                    "店员说明天预约已经满了": "店员已经答应受理并请稍等，没有说预约满员或不能预约。",
+                    "店员告诉客人明天店里休息": "句中完全没有提到休息，而是请客人稍候以处理预约。",
+                    "客人请店员帮忙点杯咖啡": "是客人 A 在预约明天的事，说「少々お待ちください」的是受理请求的店员 B。"
+                  },
+                  "feedback": "A：明日の予約をお願いします。\nB：はい、少々お待ちください。\nA：请帮我预约明天。B：好的，请稍候。\n柜台或电话里受理请求并请客人稍候时，说「少々お待ちください」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:aee409576acf217033d65d3e73cb74a0",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 21,
+                        "end": 30,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "cafe_order"
+                  }
+                },
+                {
+                  "prompt": "A：先生はいますか。\nB：少々お待ちください。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "请稍候（店员、电话里请客人稍等）",
+                  "choices": [
+                    "请再说一遍（没听清对方说话时）",
+                    "请稍候（店员、电话里请客人稍等）",
+                    "让您久等了（让客人等过之后致意）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "请再说一遍（没听清对方说话时）": "那是「もう一度お願いします」用于没听清楚时请求重复，不是去叫人或查核前请对方等待。",
+                    "让您久等了（让客人等过之后致意）": "那是「お待たせしました」用于已经让对方等待之后回来致意，而此处是叫对方先等一会儿。"
+                  },
+                  "feedback": "A：先生はいますか。\nB：少々お待ちください。\nA：老师在吗？ B：请稍候。\n「少々お待ちください」是工作人员请客人或来电者稍等片刻时的郑重表达。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:27bde0c9f6c33c5ee7f6b9c134e924b9",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 13,
+                        "end": 22,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "はい、少々お待ちください。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "请稍候（工作人员请客人稍等）",
+                  "choices": [
+                    "欢迎光临（店员迎接顾客进店时）",
+                    "请慢走（目送他人出门离开时）",
+                    "请稍候（工作人员请客人稍等）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "欢迎光临（店员迎接顾客进店时）": "那是「いらっしゃいませ」用于顾客刚踏入店门时迎接，不用于先回应「はい」再请客人等待。",
+                    "请慢走（目送他人出门离开时）": "那是「いってらっしゃい」用于送家人或熟人出门时说，并非店员或接待员请客人稍等。"
+                  },
+                  "feedback": "はい、少々お待ちください。\n好的，请稍候。\n「少々お待ちください」常放在「はい、」之后，由店员、前台或接线人员对客人使用。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:e767d13d5f521772ecc3e61494f1fa34",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 12,
+                        "quote": "少々お待ちください"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ],
+              "controlled_sentence_production": [
+                {
+                  "prompt": "在店里，店员对你说「少々お待ちください」。这句里表示“等”的那个动词，原形是什么？",
+                  "task": "写出这个动词（用词典形）",
+                  "answer": "待つ",
+                  "accepted_answers": [
+                    "待つ",
+                    "まつ"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "待つ。\n等。\n「お待ちください」是「待つ」（まつ，等）的尊敬说法：お＋「待ち」（ます形去掉ます）＋ください；店员对客人这样说，自己请对方等时说ちょっと待ってください。\n「少々」（しょうしょう）＝稍微；「お待ちください」＝请等候（「待つ」的尊敬说法）。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:0f5de948171652ed3125b5ed5dc635ea",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 41,
+                        "quote": "在店里，店员对你说「少々お待ちください」。这句里表示“等”的那个动词，原形是什么？"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1410590:まつ:jmdict:1410590:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:shoushou_omachi_kudasai"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "你在咖啡店打工，接电话时要去叫店长。你用店员对客人的郑重说法，请电话那头的客人“稍候”，说什么？",
+                  "task": "写出整句表达。",
+                  "answer": "少々お待ちください",
+                  "accepted_answers": [
+                    "少々お待ちください",
+                    "しょうしょうおまちください"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "少々お待ちください。\n请稍候。\n店员、接电话的人请客人等一下，说少々お待ちください。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:d50a3d88a741331eb6a515a03fc7c0af",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 48,
+                        "quote": "你在咖啡店打工，接电话时要去叫店长。你用店员对客人的郑重说法，请电话那头的客人“稍候”，说什么？"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:shoushou_omachi_kudasai"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "customer_service"
+                  }
+                },
+                {
+                  "prompt": "A：（　）お待ちください。",
+                  "task": "补全句子：稍微（郑重说法）",
+                  "answer": "少々",
+                  "accepted_answers": [
+                    "少々",
+                    "しょうしょう"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：少々お待ちください。\nA：请稍候。\n「少々」＝稍微，比「ちょっと」郑重；「少々お待ちください」是店员对客人说的“请稍候”。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:93a65104ab10cf5d3f662a471745d330",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 13,
+                        "quote": "A：（　）お待ちください。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:request:te_kudasai"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:shoushou_omachi_kudasai"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "A：先生は？\nB：（　）。",
+                  "task": "补全句子：请稍候（郑重说法）",
+                  "answer": "少々お待ちください",
+                  "accepted_answers": [
+                    "少々お待ちください",
+                    "少々おまちください",
+                    "しょうしょうお待ちください",
+                    "しょうしょうおまちください"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：先生は？\nB：少々お待ちください。\nA：老师在吗？B：请稍候。\n接电话的人、店员请对方等一下，说「少々お待ちください」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:3d1d56dce54f0fa4807739067d8daf14",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 13,
+                        "quote": "A：先生は？\nB：（　）。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:topic:wa",
+                      "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:shoushou_omachi_kudasai"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "phone_call"
+                  }
+                }
+              ]
+            },
+            "contexts": {
+              "4227c81d01e7235112310ad5c024b88597cbaa987e3516372302bc41b97fec3a": {
+                "background_glosses": []
+              },
+              "0eee56c2fee089ec3dd42b5ea90c09f0f3d9a764b11813ff1e34aec652bb41ff": {
+                "background_glosses": []
+              },
+              "9cec3084dc675519c598479fb610bbd305485d663d015f4b3918f06e40b85c95": {
+                "background_glosses": []
+              },
+              "9b610558fc11d024cf659fcd137b99ca73e3e3a0b1e64ad93e84057ae901b5f3": {
+                "background_glosses": []
+              },
+              "0ffd427367e99d844ee7c3f86f0c86c33e4dcb63449c6f4d2f405cee2c8ccd22": {
+                "background_glosses": []
+              },
+              "45049e7ab00aac27112f53b7e05a1e8b6b4c23979eaaa0888736cb40815d5ef7": {
+                "background_glosses": [],
+                "option_notes": {
+                  "请稍候": "「少々」（稍微）加「お待ちください」（请等候），是店员在电话或店里说的“请稍候”。",
+                  "请再说一遍": "这个意思对应「もう一度お願いします」，并非请对方稍等的表达。",
+                  "欢迎光临": "这个意思对应「いらっしゃいませ」，用于迎接进店客人，不是电话里请稍等。",
+                  "让您久等了": "这个意思对应「お待たせしました」，是在等待结束回来时说的，而非开始等待前。"
+                }
+              },
+              "48f210f2002ad1907a46510505ff9edabc40ac38ec88db7f8624c8620ec1beae": {
+                "background_glosses": [],
+                "option_notes": {
+                  "坐着等店员回来": "「少々お待ちください」意为“请稍候”，店员说完走开，客人自然应坐着等候。",
+                  "再点一次菜": "店员只是请你稍等去准备或确认，不是没听清要你重新点菜。",
+                  "也说「少々お待ちください」": "这是店员对客人的专用敬语，客人回应时不用原样反说这句。",
+                  "马上起身离开": "店员让你稍等片刻就会回来，并不是让你结账或离开餐厅。"
+                }
+              },
+              "07356ee251fb9af8c635a60e863ebb6629d43eab778737a0328eefef1a58be8a": {
+                "background_glosses": []
+              },
+              "f9e6b02697e2fa15ec2e3e48d21accfdf7cdd8af70eb499e144cb8886e21bfb7": {
+                "background_glosses": []
+              },
+              "fbec813f0fe21467d76337e6d61dbf8dbd4500f15bf0b0f7cc0d0bd939a88f05": {
+                "background_glosses": []
+              },
+              "3cdd37b8be1a08e096fe2d5307202f1f946f211a77d894d428940460ada215c6": {
+                "background_glosses": []
+              },
+              "a475874c0850e6c4e6b0fc3673c27c6291ef6ec6c2e3c3e5d706198120b2b442": {
+                "background_glosses": [],
+                "option_notes": {
+                  "请稍候（店员对客人）": "「少々お待ちください」是店员或客服请客人稍等片刻时的敬语表达。",
+                  "让您久等了（店员对客人）": "这句意思对应「お待たせしました」，是在已经让客人等过之后致歉时说的。",
+                  "欢迎光临（店员对客人）": "这句意思对应「いらっしゃいませ」，用于迎接进店客人而非请客人稍候。",
+                  "谢谢惠顾（店员对客人）": "这句意思对应「ありがとうございました」，用于结账送客而非请客人等待。"
+                }
+              },
+              "b392a687f7cfb251825af6a79c523e478a1e0ec97e293e7b255274b28b340dfb": {
+                "background_glosses": [],
+                "option_notes": {
+                  "工作人员请顾客稍等": "窗口工作人员B说「少々お待ちください」，是礼貌地请顾客稍等一下。",
+                  "工作人员说今天办不了": "B先答应「はい」（好的）再请稍候，说明正在受理，并非办不了。",
+                  "顾客说要改天再来": "说「少々お待ちください」的是工作人员B，且意思是请稍等，不是改天再来。",
+                  "工作人员说马上关门": "句中完全没有提到关门，而是让顾客在窗口稍候办理。"
+                }
+              },
+              "963be1cc2968b3e530aa8acafaeafe913f8caf78e598bc57a33cc1266cf80a5a": {
+                "background_glosses": [],
+                "option_notes": {
+                  "请稍候（店员、电话里对客人说）": "「少々お待ちください」比「ちょっと待ってください」更恭敬，常用于服务人员请客人稍候。",
+                  "晚安（家人、朋友之间的随意说法）": "亲友间道晚安用「おやすみ」，原句是服务场合恭敬请人稍等的用语。",
+                  "是吗；这样啊（听到新消息时）": "听到新消息随口应答说「そうですか」，并非让对方原地稍候。"
+                }
+              },
+              "892681a52f3483545e91bab741637e14d3802703c410c26fca7f29743b3fcda0": {
+                "background_glosses": [],
+                "option_notes": {
+                  "请稍候（店员、电话里对客人说）": "「はい、少々お待ちください」先应承客人，再恭敬地请对方稍等片刻。",
+                  "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，说话人先答「はい」并请客人稍候，并无否定。",
+                  "那个……（开口搭话、有点犹豫时）": "开口搭话犹豫时说「あのう」，原句是服务人员应对客人的正式敬语。"
+                }
+              },
+              "b258ee99faac6899d84dca8c5c6eb1431668037eb9f100ed517f58d2b9c1c808": {
+                "background_glosses": []
+              },
+              "25d7934b66f93e021fadfa4fce67def5cdacb06560fbde5237e42fd7066c82c9": {
+                "background_glosses": []
+              },
+              "3ab450ed386ec5082a550c604b0b65bae7758268024173dea18585795290615f": {
+                "background_glosses": []
+              },
+              "c016285394d9ab95bb08600dd2a13b80a448fe5d86c51e08d0995906b2fb2feb": {
+                "background_glosses": []
+              },
+              "e76ccd1c7bb24a1e816f9f7236433bb7e1458b148e954f7592fb6ccad7ff519e": {
+                "background_glosses": []
+              },
+              "9df3386fc5b82bf27692053c925751ab1a912e1aa23081dfa0332f987969aaea": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }

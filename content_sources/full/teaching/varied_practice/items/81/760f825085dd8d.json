@@ -1,0 +1,1848 @@
+{
+        "item_fingerprint": "e2838ab182e4a8549a7c0ce540e594dc9cf31709a1e56d5b4327fb90eaf75301",
+        "item_revision": "expression-20261118-v2-land51f1b",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：駅はあそこです。\nB：どうもありがとうございます。",
+              "task": "路人特意陪 B 走到能看见车站的地方。B 这样说，是什么意思？",
+              "answer": "非常感谢",
+              "choices": [
+                "非常感谢",
+                "太远了",
+                "车站在哪里？",
+                "不客气"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：駅はあそこです。\nB：どうもありがとうございます。\nA：车站就在那儿。B：非常感谢。\nどうもありがとうございます 是郑重的“非常感谢”。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:64ba81315e7f0d33af5e60a9a29a792f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 26,
+                    "quote": "どうもありがとうございます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "asking_way"
+              }
+            },
+            {
+              "prompt": "どうもありがとうございます。助かりました。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "非常感谢（郑重）",
+              "choices": [
+                "非常感谢（郑重）",
+                "晚安（家人、朋友之间的随意说法）",
+                "好啊；不错呢（赞同提议、称赞）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "どうもありがとうございます。助かりました。\n非常感谢，帮大忙了。\n受到较大的帮助时，在ありがとうございます前加どうも，表示“非常感谢”。事情已经结束时说「どうもありがとうございました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:9b042e81dae1d36a3366c49e117a41a1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 21,
+                    "quote": "どうもありがとうございます。助かりました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1344380:たすかる:jmdict:1344380:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：これ、どうぞ。\nB：どうもありがとうございます。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "非常感谢（郑重）",
+              "choices": [
+                "非常感谢（郑重）",
+                "不对，不是（礼貌地否定）",
+                "请再说一遍（没听清时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：これ、どうぞ。\nB：どうもありがとうございます。\nA：这个请收下。B：非常感谢。\n受到较大的帮助时，在ありがとうございます前加どうも，表示“非常感谢”。事情已经结束时说「どうもありがとうございました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:785aad858c683436b670f20da7e54728",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 26,
+                    "quote": "A：これ、どうぞ。\nB：どうもありがとうございます。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "你在陌生车站迷路，一位热心路人亲自把你一路领到检票口，你鞠躬道谢说「どうもありがとうございます」。",
+              "task": "这种说法对不对？",
+              "answer": "对，受到较大帮助时郑重道谢",
+              "choices": [
+                "对，受到较大帮助时郑重道谢",
+                "不对，只适合熟人之间随口说",
+                "不对，这是向对方郑重道歉的话"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，受到较大帮助时郑重道谢": "陌生人亲自领路是很大的帮助，用「どうもありがとうございます」郑重致谢最恰当。",
+                "不对，只适合熟人之间随口说": "熟人随口道谢只说「ありがとう」或「どうも」，带「ありがとうございます」是很礼貌的说法。",
+                "不对，这是向对方郑重道歉的话": "它是郑重表达感谢，并不是道歉。"
+              },
+              "feedback": "どうもありがとうございます。\n非常感谢您。\n受到对方较大帮助或盛情款待时，在「ありがとうございます」前加上「どうも」，显得诚恳又郑重。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:caa5621b90e09be7bf19964703869f1c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 49,
+                    "quote": "你在陌生车站迷路，一位热心路人亲自把你一路领到检票口，你鞠躬道谢说「どうもありがとうございます」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "asking_way"
+              }
+            },
+            {
+              "prompt": "电车刹车时你没站稳，不小心踩到了旁边乘客的鞋，你赶紧低头说「どうもありがとうございます」。",
+              "task": "这种说法对不对？",
+              "answer": "不对，这是道谢而非道歉用语",
+              "choices": [
+                "不对，这是道谢而非道歉用语",
+                "对，礼貌客套话道歉也能通用",
+                "不对，在电车里不该大声道谢"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，这是道谢而非道歉用语": "踩到别人必须道歉说「すみません」，说「どうもありがとうございます」是在道谢，完全用反。",
+                "对，礼貌客套话道歉也能通用": "日语里「すみません」有时能兼作道谢，但「ありがとうございます」绝对不能反过来当道歉用。",
+                "不对，在电车里不该大声道谢": "问题不是音量大小，而是道歉与道谢的意思根本相反。"
+              },
+              "feedback": "すみません！\n对不起！\n「どうもありがとうございます」专门用来表达郑重感谢；踩到别人脚需要立刻道歉，应说「すみません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:6fe7e82f14eb3314072cc8a7ea60c10d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 45,
+                    "quote": "电车刹车时你没站稳，不小心踩到了旁边乘客的鞋，你赶紧低头说「どうもありがとうございます」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "A：学校はあそこです。\nB：どうもありがとうございます。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "非常感谢（郑重）",
+              "choices": [
+                "非常感谢（郑重）",
+                "晚安（家人、朋友之间的随意说法）",
+                "好啊；不错呢（赞同提议、称赞）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "晚安（家人、朋友之间的随意说法）": "“晚安”在日语中是「おやすみ」，此句是问路得到指点后郑重向对方道谢。",
+                "好啊；不错呢（赞同提议、称赞）": "「いいですね」用于赞同提议或称赞，而加上「どうも」的道谢语气更郑重。"
+              },
+              "feedback": "A：学校はあそこです。\nB：どうもありがとうございます。\nA：学校在那边。B：非常感谢您。\n受到较大帮助时，在「ありがとうございます」前加上「どうも」显得更郑重。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d7dbb92b58b222afb6f704dcf2b190d3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 27,
+                    "quote": "どうもありがとうございます"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：これ、友達の傘ですか。\nB：はい！どうもありがとうございます。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "非常感谢（郑重）",
+              "choices": [
+                "非常感谢（郑重）",
+                "不对，不是（礼貌地否定）",
+                "请再说一遍（没听清时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定）": "礼貌否定要用「違います」，而 B 先肯定回答「はい！」，接着郑重道谢。",
+                "请再说一遍（没听清时）": "句中没有请求重复的意思，这里是对方帮忙找到或递来雨伞后表示十分感谢。"
+              },
+              "feedback": "A：これ、友達の傘ですか。\nB：はい！どうもありがとうございます。\nA：这把是你朋友的伞吗？B：是的！非常感谢您。\n用于向给予较大帮助的人表达郑重谢意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3153f96e47e36a770a5a15ea71bb0710",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 32,
+                    "quote": "どうもありがとうございます"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：この本は先生のです。\nB：どうもありがとうございます。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "非常感谢（郑重）",
+              "choices": [
+                "非常感谢（郑重）",
+                "晚安（家人、朋友之间的随意说法）",
+                "是吗；这样啊（听到新消息时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "晚安（家人、朋友之间的随意说法）": "睡前跟亲友道晚安说「おやすみ」，并非收到别人归还或递送书本时的道谢。",
+                "是吗；这样啊（听到新消息时）": "听到新消息表示“原来如此”用「そうですか」，此句是在郑重感谢对方。"
+              },
+              "feedback": "A：この本は先生のです。\nB：どうもありがとうございます。\nA：这本书是老师您的。B：非常感谢。\n在「ありがとうございます」前加「どうも」，能使道谢更有诚意与分量。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5df1ffa0ab16f915f2ff0a8826d21b06",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 28,
+                    "quote": "どうもありがとうございます"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：先生はここですか。\nB：いいえ、あそこです。\nA：どうもありがとうございます。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "非常感谢（郑重）",
+              "choices": [
+                "非常感谢（郑重）",
+                "不对，不是（礼貌地否定）",
+                "请再说一遍（没听清时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定）": "「いいえ、あそこです」才是 B 的否定与说明，A 最后的话是在郑重致谢。",
+                "请再说一遍（没听清时）": "A 听清楚了老师在那边并向 B 道谢，并不是没听清而要求重复。"
+              },
+              "feedback": "A：先生はここですか。\nB：いいえ、あそこです。\nA：どうもありがとうございます。\nA：老师在这里吗？B：不，在那边。A：非常感谢。\n用于向给予帮助的人郑重道谢。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:a3d8ebf88b84b8866dd8ba3a5d2fd306",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 40,
+                    "quote": "どうもありがとうございます"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "A：どうもありがとうございます。\nB：（　）",
+              "task": "你帮一位老人把很重的行李搬上了电车，他郑重地对你说了这句。你是 B，选出最自然的回答。",
+              "answer": "いえいえ。",
+              "choices": [
+                "いえいえ。",
+                "いただきます。",
+                "ごめんなさい。",
+                "どうも。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：どうもありがとうございます。\nB：いえいえ。\nA：非常感谢。B：哪里哪里。\n别人郑重道谢，谦虚地回いえいえ。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:535e258cadc87f1608bc2ee3bd3f9148",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1009000:どうも:jmdict:1009000:sense:1",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "A：図書館は、あそこです。\nB：（　）。",
+              "task": "补全句子：非常感谢（郑重）",
+              "answer": "どうもありがとうございます",
+              "accepted_answers": [
+                "どうもありがとうございます",
+                "どうもありがとうございました",
+                "本当にありがとうございます",
+                "ほんとうにありがとうございます",
+                "本当にありがとうございました",
+                "ほんとうにありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：図書館は、あそこです。\nB：どうもありがとうございます。\nA：图书馆在那边。B：非常感谢。\n郑重地道谢，在ありがとうございます前加どうも。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:02fec2b499b26e88db37dc32b74d5784",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:topic:wa",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "asking_way"
+              }
+            },
+            {
+              "prompt": "A：ここが駅です。\nB：（　）。",
+              "task": "补全句子：路人带你到车站",
+              "answer": "どうもありがとうございます",
+              "choices": [
+                "どうもありがとうございます",
+                "お願いします",
+                "おやすみ",
+                "頑張って"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ここが駅です。\nB：どうもありがとうございます。\nA：这里就是车站。B：非常感谢。\n别人帮了忙，郑重地说「どうもありがとうございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:99d9bd11cb31755a872eb9fdbd0187c6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:expression:ganbatte",
+                  "grammar:expression:onegai_shimasu",
+                  "grammar:expression:oyasumi",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "asking_way"
+              }
+            },
+            {
+              "prompt": "A：どうもありがとうございます。\nB：（　）",
+              "task": "你帮一位老人把很重的行李搬上了电车，他郑重地对你说了这句。你是 B，选出最自然的回答。",
+              "answer": "いえいえ。",
+              "choices": [
+                "いえいえ。",
+                "いただきます。",
+                "ごめんなさい。",
+                "どうも。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：どうもありがとうございます。\nB：いえいえ。\nA：非常感谢。B：哪里哪里，不用客气。\n老人郑重向自己道谢时，用「いえいえ。」谦逊地表示“哪里哪里／不用客气”既自然又得体。\n「いただきます。」意为“我开动了／我收下了”，用于吃饭前或接受物品，不能回应道谢。\n「ごめんなさい。」意为“对不起”，用于道歉，帮老人搬完行李不需要说对不起。\n「どうも。」常用于随口打招呼或简短道谢，不能用来礼貌回应长辈郑重的感谢。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:535e258cadc87f1608bc2ee3bd3f9148",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:ieie",
+                  "word:jmdict:1009000:どうも:jmdict:1009000:sense:1",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "A：ここが駅です。\nB：（　）。",
+              "task": "补全句子：路人带你到车站",
+              "answer": "どうもありがとうございます",
+              "choices": [
+                "どうもありがとうございます",
+                "お願いします",
+                "おやすみ",
+                "頑張って"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ここが駅です。\nB：どうもありがとうございます。\nA：这里就是车站。B：非常感谢。\n路人热心把自己带到了车站，受到较大帮助时用「どうもありがとうございます」郑重致谢最合适。\n「お願いします」意为“拜托您了”，用于请求帮忙时；现在已经带到车站，应改为道谢。\n「おやすみ」意为“晚安”，是对熟人说的睡前寒暄，场景和礼貌程度都不合。\n「頑張って」意为“加油”，用于鼓励朋友或后辈，不能对刚帮完自己忙的路人说。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:99d9bd11cb31755a872eb9fdbd0187c6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:expression:ganbatte",
+                  "grammar:expression:onegai_shimasu",
+                  "grammar:expression:oyasumi",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "asking_way"
+              }
+            },
+            {
+              "prompt": "A：リンさんの傘ですか。\nB：はい。（　）",
+              "task": "老师特意把你忘下的伞送来。你是 B，选出最自然的说法。",
+              "answer": "どうもありがとうございます。",
+              "choices": [
+                "どうもありがとうございます。",
+                "ありがとう。",
+                "違います。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "どうもありがとうございます。": "老师特意送伞来，郑重地说“非常感谢”最合适。",
+                "ありがとう。": "是随便的说法，学生对老师这样说不礼貌。",
+                "違います。": "伞就是 B 的，B 已经说了「はい」，不能再否定。"
+              },
+              "feedback": "A：リンさんの傘ですか。　B：はい。どうもありがとうございます。\nA：是小林的伞吗？　B：是的。非常感谢！\n对长辈特意帮忙表示郑重感谢，用「どうもありがとうございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:c6d7d93aebb7144de98f64c037074920",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "A：ケンさん、学校はここです。\nB：（　）。",
+              "task": "补全句子：非常感谢（郑重）",
+              "answer": "どうもありがとうございます",
+              "accepted_answers": [
+                "どうもありがとうございます",
+                "どうもありがとうございました",
+                "本当にありがとうございます",
+                "ほんとうにありがとうございます",
+                "本当にありがとうございました",
+                "ほんとうにありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ケンさん、学校はここです。　B：どうもありがとうございます。\nA：小健，学校在这儿。　B：非常感谢！\n别人特意给你带路，郑重地道谢说「どうもありがとうございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:86d07147e632819313111cf209d9f271",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "A：ケンさんの鍵は駅の店でした。\nB：そうですか。（　）。",
+              "task": "补全句子：非常感谢（郑重）",
+              "answer": "どうもありがとうございます",
+              "accepted_answers": [
+                "どうもありがとうございます",
+                "どうもありがとうございました",
+                "本当にありがとうございます",
+                "ほんとうにありがとうございます",
+                "本当にありがとうございました",
+                "ほんとうにありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ケンさんの鍵は駅の店でした。　B：そうですか。どうもありがとうございます。\nA：小健，你的钥匙原来在车站的商店里。　B：这样啊。非常感谢！\n别人帮你找到丢的东西，郑重地道谢说「どうもありがとうございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2b6784d039d199d4c080fe3bb06d63cc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            }
+          ],
+          "controlled_sentence_production": [
+            {
+              "prompt": "搬家那天，不太熟的邻居帮你搬了一下午东西。你郑重地说“非常感谢”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "どうもありがとうございます",
+              "accepted_answers": [
+                "どうもありがとうございます",
+                "どうもありがとうございました",
+                "本当にありがとうございます",
+                "ほんとうにありがとうございます",
+                "本当にありがとうございました",
+                "ほんとうにありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "どうもありがとうございます。\n非常感谢\n特别感谢用どうもありがとうございます；帮忙已经结束，说どうもありがとうございました 也对。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:55bb689a44bd9095d71baa4eae67a363",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 37,
+                    "quote": "搬家那天，不太熟的邻居帮你搬了一下午东西。你郑重地说“非常感谢”，说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:doumo_arigatou_gozaimasu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "你在车站把钱包弄丢了，一位陌生人帮你找了回来。你郑重地说“非常感谢”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "どうもありがとうございます",
+              "accepted_answers": [
+                "どうもありがとうございます",
+                "本当にありがとうございます",
+                "ほんとうにありがとうございます",
+                "どうもありがとうございました",
+                "本当にありがとうございました",
+                "ほんとうにありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "どうもありがとうございます。\n非常感谢。\n对帮了大忙的人、陌生人郑重道谢，说どうもありがとうございます。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:fbff352e80d6598459b42cc443de22ee",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 39,
+                    "quote": "你在车站把钱包弄丢了，一位陌生人帮你找了回来。你郑重地说“非常感谢”，说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:doumo_arigatou_gozaimasu"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "A：図書館は、あそこです。\nB：（　）。",
+              "task": "补全句子：非常感谢（郑重）",
+              "answer": "どうもありがとうございます",
+              "accepted_answers": [
+                "どうもありがとうございます",
+                "どうもありがとうございました",
+                "本当にありがとうございます",
+                "ほんとうにありがとうございます",
+                "本当にありがとうございました",
+                "ほんとうにありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：図書館は、あそこです。B：どうもありがとうございます。\nA：图书馆在那边。B：非常感谢。\n郑重地道谢说どうもありがとうございます。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。帮忙已经结束时说どうもありがとうございました 也对。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:55faf7d261453d7cd4f2c27a55f279c0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 20,
+                    "quote": "A：図書館は、あそこです。\nB：（　）。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:topic:wa",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:doumo_arigatou_gozaimasu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "A：これ、あなたの時計ですか。\nB：はい、私の時計です。（　）。",
+              "task": "补全句子：非常感谢（郑重）",
+              "answer": "どうもありがとうございます",
+              "accepted_answers": [
+                "どうもありがとうございます",
+                "本当にありがとうございます",
+                "ほんとうにありがとうございます",
+                "どうもありがとうございました",
+                "本当にありがとうございました",
+                "ほんとうにありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：これ、あなたの時計ですか。B：はい、私の時計です。どうもありがとうございます。\nA：这是你的表吗？B：是的，是我的表。非常感谢。\n对帮了大忙的人、陌生人郑重道谢，说どうもありがとうございます。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:e388aab1c5fee4859e7813be700c305b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 32,
+                    "quote": "A：これ、あなたの時計ですか。\nB：はい、私の時計です。（　）。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:doumo_arigatou_gozaimasu"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "prompt": "先生、 ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "先生、どうもありがとうございます。",
+              "accepted_answers": [
+                "先生、どうもありがとうございます。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "先生、",
+                "どうも",
+                "ありがとう",
+                "ございます。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "先生、どうもありがとうございます。\n老师，非常感谢您。\n「どうも」放在「ありがとうございます」前面，表示非常感谢。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:d5d67885894e955993ea2dc2492c6f61",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "先生、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              },
+              "hint": "老师，非常感谢您。",
+              "hint_policy": "fold_always"
+            }
+          ]
+        },
+        "contexts": {
+          "2a0f558d2dd37c662046b37e9044717aefc99d0638050a67605029cce01db874": {
+            "background_glosses": [],
+            "option_notes": {
+              "非常感谢": "「どうもありがとうございます」是郑重、诚恳的“非常感谢”，契合路人热心带路的情景。",
+              "太远了": "表达“太远了”应说「遠いです」，B是在向带路的热心路人道谢，并非嫌远。",
+              "车站在哪里？": "问路说「駅はどこですか」，而A已经把B带到能看见车站的地方了。",
+              "不客气": "“不客气”对应「どういたしまして」，那是受谢的一方用来回应道谢的话。"
+            }
+          },
+          "7891ab750d683f6c903694b62bd9f1d2e437a89488ace3164068b3578799a214": {
+            "background_glosses": []
+          },
+          "a22b446086bd37358ac56e56f1f20aec60ef69928f6162a0b93a50602cfc9839": {
+            "background_glosses": []
+          },
+          "ea6f6530038d67c8641aaede60ec1c4eb6ad81688393745d7b8b31aa6c6d7086": {
+            "background_glosses": []
+          },
+          "4c9d354b0ea1adecec619dd428c64d2a7e7ed66e444aa56042eacc822bd65954": {
+            "background_glosses": []
+          },
+          "4e117d207b8d76fbf5456e9b6b8755e5dd0c3072d3a4fe813a9e7a783a1670fe": {
+            "background_glosses": []
+          },
+          "99beb4a53ab1303974081490f8a20711a3d0f2c9cee0cf6644e6372c88e6e698": {
+            "background_glosses": []
+          },
+          "e06cd9f38e52b74b48f49da5b6e2ab29ada6e89c9174001b39608657a829c0e9": {
+            "background_glosses": []
+          },
+          "79271fa7f0c39364af81c71f315f8092960dbc870ac09c494e8f86176dca1fde": {
+            "background_glosses": []
+          },
+          "a060104307063b10fa82349b48ab808a7f7a8264fc6c3e04172172db9b5c942f": {
+            "background_glosses": []
+          },
+          "a998eb9307c17cda4d20bf28a3d611a7e6e2fc769dba676f5cdcb795ff5b76b4": {
+            "background_glosses": []
+          },
+          "31ae060588531239e8674cf3894c1f91d39362fc5c116e67d0a4c930556b1b47": {
+            "background_glosses": [],
+            "option_notes": {
+              "非常感谢（郑重）": "在「ありがとうございます」前加上「どうも」，配「助かりました」郑重感谢对方帮了大忙。",
+              "晚安（家人、朋友之间的随意说法）": "亲友睡前道晚安用「おやすみ」，原句是在受到帮助后郑重致谢。",
+              "好啊；不错呢（赞同提议、称赞）": "赞同提议或夸赞事物说「いいですね」，并非郑重表达谢意的说法。"
+            }
+          },
+          "8db2fcaf60a5c7868dc3aba332cb8894110082a3bbca9939b68b1b0c2b7d6dcc": {
+            "background_glosses": [],
+            "option_notes": {
+              "非常感谢（郑重）": "A把东西递给B说「どうぞ」，B用「どうもありがとうございます」郑重致谢。",
+              "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，B在这里是礼貌收下并致谢，而非否定。",
+              "请再说一遍（没听清时）": "请求对方复述说「もう一度お願いします」，与收东西道谢的情境不符。"
+            }
+          },
+          "387b354fd9e58341ecc6976dc0c72805dc3584ea19715640016cac657f323445": {
+            "background_glosses": []
+          },
+          "b63fb26ebebf99c33330734af68a0d8859a01cc0b5d582a29b01e046b71ab375": {
+            "background_glosses": []
+          },
+          "a156d2f2831ce203787bb31e1cd092011e87c801b3b57369b00f10da83da1125": {
+            "background_glosses": []
+          },
+          "99cab0137bc56a642adc5e41dee438a48f8b5f8b92e6d277e2ee7702ac2e8a4a": {
+            "background_glosses": []
+          },
+          "6f5dfc78ef8e70242d9f1c586632f8fc0aaab228351643a2d53ba2e8a222c922": {
+            "background_glosses": []
+          },
+          "deb716297200baca1501123e13523ae87d49b0e550dc63423026ce5dd802fe44": {
+            "background_glosses": []
+          },
+          "2a70afbe7b5c5069f4ed71f7a387e19f03f213f6e0da29c60a700c0b205df83a": {
+            "background_glosses": []
+          },
+          "ecb7f549131e15a98510e60e0d30ceb448f5a874b41a62b7b29eca367d08f8a0": {
+            "background_glosses": []
+          },
+          "994aa2e197e2376fbe487df4f3a208d9eddcbde33a99ee446aa4719bec479a85": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "c0c9147586e54f14557fb393e5228775a2e4869d5ea209ea261f06b13708acd9": {
+            "item_fingerprint": "c0c9147586e54f14557fb393e5228775a2e4869d5ea209ea261f06b13708acd9",
+            "item_revision": "expression-20261118-v2",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "A：駅はあそこです。\nB：どうもありがとうございます。",
+                  "task": "路人特意陪 B 走到能看见车站的地方。B 这样说，是什么意思？",
+                  "answer": "非常感谢",
+                  "choices": [
+                    "非常感谢",
+                    "太远了",
+                    "车站在哪里？",
+                    "不客气"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：駅はあそこです。\nB：どうもありがとうございます。\nA：车站就在那儿。B：非常感谢。\nどうもありがとうございます 是郑重的“非常感谢”。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:64ba81315e7f0d33af5e60a9a29a792f",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 13,
+                        "end": 26,
+                        "quote": "どうもありがとうございます"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:places",
+                      "grammar:topic:wa",
+                      "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "asking_way"
+                  }
+                },
+                {
+                  "prompt": "どうもありがとうございます。助かりました。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "非常感谢（郑重）",
+                  "choices": [
+                    "非常感谢（郑重）",
+                    "晚安（家人、朋友之间的随意说法）",
+                    "好啊；不错呢（赞同提议、称赞）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "どうもありがとうございます。助かりました。\n非常感谢，帮大忙了。\n受到较大的帮助时，在ありがとうございます前加どうも，表示“非常感谢”。事情已经结束时说「どうもありがとうございました」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:9b042e81dae1d36a3366c49e117a41a1",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 21,
+                        "quote": "どうもありがとうございます。助かりました。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:verb:polite_past",
+                      "word:jmdict:1344380:たすかる:jmdict:1344380:sense:1"
+                    ],
+                    "reviewed": true
+                  }
+                },
+                {
+                  "prompt": "A：これ、どうぞ。\nB：どうもありがとうございます。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "非常感谢（郑重）",
+                  "choices": [
+                    "非常感谢（郑重）",
+                    "不对，不是（礼貌地否定）",
+                    "请再说一遍（没听清时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：これ、どうぞ。\nB：どうもありがとうございます。\nA：这个请收下。B：非常感谢。\n受到较大的帮助时，在ありがとうございます前加どうも，表示“非常感谢”。事情已经结束时说「どうもありがとうございました」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:785aad858c683436b670f20da7e54728",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 26,
+                        "quote": "A：これ、どうぞ。\nB：どうもありがとうございます。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:demonstrative:pronouns",
+                      "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2"
+                    ],
+                    "reviewed": true
+                  }
+                },
+                {
+                  "prompt": "你在陌生车站迷路，一位热心路人亲自把你一路领到检票口，你鞠躬道谢说「どうもありがとうございます」。",
+                  "task": "这种说法对不对？",
+                  "answer": "对，受到较大帮助时郑重道谢",
+                  "choices": [
+                    "对，受到较大帮助时郑重道谢",
+                    "不对，只适合熟人之间随口说",
+                    "不对，这是向对方郑重道歉的话"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，受到较大帮助时郑重道谢": "陌生人亲自领路是很大的帮助，用「どうもありがとうございます」郑重致谢最恰当。",
+                    "不对，只适合熟人之间随口说": "熟人随口道谢只说「ありがとう」或「どうも」，带「ありがとうございます」是很礼貌的说法。",
+                    "不对，这是向对方郑重道歉的话": "它是郑重表达感谢，并不是道歉。"
+                  },
+                  "feedback": "どうもありがとうございます。\n非常感谢您。\n受到对方较大帮助或盛情款待时，在「ありがとうございます」前加上「どうも」，显得诚恳又郑重。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:caa5621b90e09be7bf19964703869f1c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 49,
+                        "quote": "你在陌生车站迷路，一位热心路人亲自把你一路领到检票口，你鞠躬道谢说「どうもありがとうございます」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "asking_way"
+                  }
+                },
+                {
+                  "prompt": "电车刹车时你没站稳，不小心踩到了旁边乘客的鞋，你赶紧低头说「どうもありがとうございます」。",
+                  "task": "这种说法对不对？",
+                  "answer": "不对，这是道谢而非道歉用语",
+                  "choices": [
+                    "不对，这是道谢而非道歉用语",
+                    "对，礼貌客套话道歉也能通用",
+                    "不对，在电车里不该大声道谢"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，这是道谢而非道歉用语": "踩到别人必须道歉说「すみません」，说「どうもありがとうございます」是在道谢，完全用反。",
+                    "对，礼貌客套话道歉也能通用": "日语里「すみません」有时能兼作道谢，但「ありがとうございます」绝对不能反过来当道歉用。",
+                    "不对，在电车里不该大声道谢": "问题不是音量大小，而是道歉与道谢的意思根本相反。"
+                  },
+                  "feedback": "すみません！\n对不起！\n「どうもありがとうございます」专门用来表达郑重感谢；踩到别人脚需要立刻道歉，应说「すみません」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:6fe7e82f14eb3314072cc8a7ea60c10d",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 45,
+                        "quote": "电车刹车时你没站稳，不小心踩到了旁边乘客的鞋，你赶紧低头说「どうもありがとうございます」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "train_station"
+                  }
+                },
+                {
+                  "prompt": "A：学校はあそこです。\nB：どうもありがとうございます。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "非常感谢（郑重）",
+                  "choices": [
+                    "非常感谢（郑重）",
+                    "晚安（家人、朋友之间的随意说法）",
+                    "好啊；不错呢（赞同提议、称赞）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "晚安（家人、朋友之间的随意说法）": "“晚安”在日语中是「おやすみ」，此句是问路得到指点后郑重向对方道谢。",
+                    "好啊；不错呢（赞同提议、称赞）": "「いいですね」用于赞同提议或称赞，而加上「どうも」的道谢语气更郑重。"
+                  },
+                  "feedback": "A：学校はあそこです。\nB：どうもありがとうございます。\nA：学校在那边。B：非常感谢您。\n受到较大帮助时，在「ありがとうございます」前加上「どうも」显得更郑重。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:d7dbb92b58b222afb6f704dcf2b190d3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 14,
+                        "end": 27,
+                        "quote": "どうもありがとうございます"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：これ、友達の傘ですか。\nB：はい！どうもありがとうございます。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "非常感谢（郑重）",
+                  "choices": [
+                    "非常感谢（郑重）",
+                    "不对，不是（礼貌地否定）",
+                    "请再说一遍（没听清时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，不是（礼貌地否定）": "礼貌否定要用「違います」，而 B 先肯定回答「はい！」，接着郑重道谢。",
+                    "请再说一遍（没听清时）": "句中没有请求重复的意思，这里是对方帮忙找到或递来雨伞后表示十分感谢。"
+                  },
+                  "feedback": "A：これ、友達の傘ですか。\nB：はい！どうもありがとうございます。\nA：这把是你朋友的伞吗？B：是的！非常感谢您。\n用于向给予较大帮助的人表达郑重谢意。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:3153f96e47e36a770a5a15ea71bb0710",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 19,
+                        "end": 32,
+                        "quote": "どうもありがとうございます"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：この本は先生のです。\nB：どうもありがとうございます。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "非常感谢（郑重）",
+                  "choices": [
+                    "非常感谢（郑重）",
+                    "晚安（家人、朋友之间的随意说法）",
+                    "是吗；这样啊（听到新消息时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "晚安（家人、朋友之间的随意说法）": "睡前跟亲友道晚安说「おやすみ」，并非收到别人归还或递送书本时的道谢。",
+                    "是吗；这样啊（听到新消息时）": "听到新消息表示“原来如此”用「そうですか」，此句是在郑重感谢对方。"
+                  },
+                  "feedback": "A：この本は先生のです。\nB：どうもありがとうございます。\nA：这本书是老师您的。B：非常感谢。\n在「ありがとうございます」前加「どうも」，能使道谢更有诚意与分量。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:5df1ffa0ab16f915f2ff0a8826d21b06",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 15,
+                        "end": 28,
+                        "quote": "どうもありがとうございます"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：先生はここですか。\nB：いいえ、あそこです。\nA：どうもありがとうございます。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "非常感谢（郑重）",
+                  "choices": [
+                    "非常感谢（郑重）",
+                    "不对，不是（礼貌地否定）",
+                    "请再说一遍（没听清时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，不是（礼貌地否定）": "「いいえ、あそこです」才是 B 的否定与说明，A 最后的话是在郑重致谢。",
+                    "请再说一遍（没听清时）": "A 听清楚了老师在那边并向 B 道谢，并不是没听清而要求重复。"
+                  },
+                  "feedback": "A：先生はここですか。\nB：いいえ、あそこです。\nA：どうもありがとうございます。\nA：老师在这里吗？B：不，在那边。A：非常感谢。\n用于向给予帮助的人郑重道谢。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:a3d8ebf88b84b8866dd8ba3a5d2fd306",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 27,
+                        "end": 40,
+                        "quote": "どうもありがとうございます"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ],
+              "grammar_cloze": [
+                {
+                  "prompt": "A：どうもありがとうございます。\nB：（　）",
+                  "task": "你帮一位老人把很重的行李搬上了电车，他郑重地对你说了这句。你是 B，选出最自然的回答。",
+                  "answer": "いえいえ。",
+                  "choices": [
+                    "いえいえ。",
+                    "いただきます。",
+                    "ごめんなさい。",
+                    "どうも。"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：どうもありがとうございます。\nB：いえいえ。\nA：非常感谢。B：哪里哪里。\n别人郑重道谢，谦虚地回いえいえ。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:535e258cadc87f1608bc2ee3bd3f9148",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 19,
+                        "end": 22,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1009000:どうも:jmdict:1009000:sense:1",
+                      "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "train_station"
+                  }
+                },
+                {
+                  "prompt": "A：図書館は、あそこです。\nB：（　）。",
+                  "task": "补全句子：非常感谢（郑重）",
+                  "answer": "どうもありがとうございます",
+                  "accepted_answers": [
+                    "どうもありがとうございます",
+                    "どうもありがとうございました",
+                    "本当にありがとうございます",
+                    "ほんとうにありがとうございます",
+                    "本当にありがとうございました",
+                    "ほんとうにありがとうございました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：図書館は、あそこです。\nB：どうもありがとうございます。\nA：图书馆在那边。B：非常感谢。\n郑重地道谢，在ありがとうございます前加どうも。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:02fec2b499b26e88db37dc32b74d5784",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 16,
+                        "end": 19,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:places",
+                      "grammar:topic:wa",
+                      "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "asking_way"
+                  }
+                },
+                {
+                  "prompt": "A：ここが駅です。\nB：（　）。",
+                  "task": "补全句子：路人带你到车站",
+                  "answer": "どうもありがとうございます",
+                  "choices": [
+                    "どうもありがとうございます",
+                    "お願いします",
+                    "おやすみ",
+                    "頑張って"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：ここが駅です。\nB：どうもありがとうございます。\nA：这里就是车站。B：非常感谢。\n别人帮了忙，郑重地说「どうもありがとうございます」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:99d9bd11cb31755a872eb9fdbd0187c6",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 12,
+                        "end": 15,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:places",
+                      "grammar:expression:ganbatte",
+                      "grammar:expression:onegai_shimasu",
+                      "grammar:expression:oyasumi",
+                      "grammar:particle_ga:subject",
+                      "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "asking_way"
+                  }
+                },
+                {
+                  "prompt": "A：どうもありがとうございます。\nB：（　）",
+                  "task": "你帮一位老人把很重的行李搬上了电车，他郑重地对你说了这句。你是 B，选出最自然的回答。",
+                  "answer": "いえいえ。",
+                  "choices": [
+                    "いえいえ。",
+                    "いただきます。",
+                    "ごめんなさい。",
+                    "どうも。"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：どうもありがとうございます。\nB：いえいえ。\nA：非常感谢。B：哪里哪里，不用客气。\n老人郑重向自己道谢时，用「いえいえ。」谦逊地表示“哪里哪里／不用客气”既自然又得体。\n「いただきます。」意为“我开动了／我收下了”，用于吃饭前或接受物品，不能回应道谢。\n「ごめんなさい。」意为“对不起”，用于道歉，帮老人搬完行李不需要说对不起。\n「どうも。」常用于随口打招呼或简短道谢，不能用来礼貌回应长辈郑重的感谢。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:535e258cadc87f1608bc2ee3bd3f9148",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 19,
+                        "end": 22,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:expression:ieie",
+                      "word:jmdict:1009000:どうも:jmdict:1009000:sense:1",
+                      "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "train_station"
+                  }
+                },
+                {
+                  "prompt": "A：ここが駅です。\nB：（　）。",
+                  "task": "补全句子：路人带你到车站",
+                  "answer": "どうもありがとうございます",
+                  "choices": [
+                    "どうもありがとうございます",
+                    "お願いします",
+                    "おやすみ",
+                    "頑張って"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：ここが駅です。\nB：どうもありがとうございます。\nA：这里就是车站。B：非常感谢。\n路人热心把自己带到了车站，受到较大帮助时用「どうもありがとうございます」郑重致谢最合适。\n「お願いします」意为“拜托您了”，用于请求帮忙时；现在已经带到车站，应改为道谢。\n「おやすみ」意为“晚安”，是对熟人说的睡前寒暄，场景和礼貌程度都不合。\n「頑張って」意为“加油”，用于鼓励朋友或后辈，不能对刚帮完自己忙的路人说。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:99d9bd11cb31755a872eb9fdbd0187c6",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 12,
+                        "end": 15,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:places",
+                      "grammar:expression:ganbatte",
+                      "grammar:expression:onegai_shimasu",
+                      "grammar:expression:oyasumi",
+                      "grammar:particle_ga:subject",
+                      "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "asking_way"
+                  }
+                },
+                {
+                  "prompt": "A：リンさんの傘ですか。\nB：はい。（　）",
+                  "task": "老师特意把你忘下的伞送来。你是 B，选出最自然的说法。",
+                  "answer": "どうもありがとうございます。",
+                  "choices": [
+                    "どうもありがとうございます。",
+                    "ありがとう。",
+                    "違います。"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "option_notes": {
+                    "どうもありがとうございます。": "老师特意送伞来，郑重地说“非常感谢”最合适。",
+                    "ありがとう。": "是随便的说法，学生对老师这样说不礼貌。",
+                    "違います。": "伞就是 B 的，B 已经说了「はい」，不能再否定。"
+                  },
+                  "feedback": "A：リンさんの傘ですか。　B：はい。どうもありがとうございます。\nA：是小林的伞吗？　B：是的。非常感谢！\n对长辈特意帮忙表示郑重感谢，用「どうもありがとうございます」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:c6d7d93aebb7144de98f64c037074920",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 18,
+                        "end": 21,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "lost_and_found"
+                  }
+                },
+                {
+                  "prompt": "A：ケンさん、学校はここです。\nB：（　）。",
+                  "task": "补全句子：非常感谢（郑重）",
+                  "answer": "どうもありがとうございます",
+                  "accepted_answers": [
+                    "どうもありがとうございます",
+                    "どうもありがとうございました",
+                    "本当にありがとうございます",
+                    "ほんとうにありがとうございます",
+                    "本当にありがとうございました",
+                    "ほんとうにありがとうございました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：ケンさん、学校はここです。　B：どうもありがとうございます。\nA：小健，学校在这儿。　B：非常感谢！\n别人特意给你带路，郑重地道谢说「どうもありがとうございます」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:86d07147e632819313111cf209d9f271",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 18,
+                        "end": 21,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "lost_and_found"
+                  }
+                },
+                {
+                  "prompt": "A：ケンさんの鍵は駅の店でした。\nB：そうですか。（　）。",
+                  "task": "补全句子：非常感谢（郑重）",
+                  "answer": "どうもありがとうございます",
+                  "accepted_answers": [
+                    "どうもありがとうございます",
+                    "どうもありがとうございました",
+                    "本当にありがとうございます",
+                    "ほんとうにありがとうございます",
+                    "本当にありがとうございました",
+                    "ほんとうにありがとうございました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：ケンさんの鍵は駅の店でした。　B：そうですか。どうもありがとうございます。\nA：小健，你的钥匙原来在车站的商店里。　B：这样啊。非常感谢！\n别人帮你找到丢的东西，郑重地道谢说「どうもありがとうございます」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:2b6784d039d199d4c080fe3bb06d63cc",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 25,
+                        "end": 28,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "lost_and_found"
+                  }
+                }
+              ],
+              "controlled_sentence_production": [
+                {
+                  "prompt": "搬家那天，不太熟的邻居帮你搬了一下午东西。你郑重地说“非常感谢”，说什么？",
+                  "task": "写出整句表达。",
+                  "answer": "どうもありがとうございます",
+                  "accepted_answers": [
+                    "どうもありがとうございます",
+                    "どうもありがとうございました",
+                    "本当にありがとうございます",
+                    "ほんとうにありがとうございます",
+                    "本当にありがとうございました",
+                    "ほんとうにありがとうございました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "どうもありがとうございます。\n非常感谢\n特别感谢用どうもありがとうございます；帮忙已经结束，说どうもありがとうございました 也对。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:55bb689a44bd9095d71baa4eae67a363",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 37,
+                        "quote": "搬家那天，不太熟的邻居帮你搬了一下午东西。你郑重地说“非常感谢”，说什么？"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:doumo_arigatou_gozaimasu"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "home_rent_move"
+                  }
+                },
+                {
+                  "prompt": "你在车站把钱包弄丢了，一位陌生人帮你找了回来。你郑重地说“非常感谢”，说什么？",
+                  "task": "写出整句表达。",
+                  "answer": "どうもありがとうございます",
+                  "accepted_answers": [
+                    "どうもありがとうございます",
+                    "本当にありがとうございます",
+                    "ほんとうにありがとうございます",
+                    "どうもありがとうございました",
+                    "本当にありがとうございました",
+                    "ほんとうにありがとうございました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "どうもありがとうございます。\n非常感谢。\n对帮了大忙的人、陌生人郑重道谢，说どうもありがとうございます。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:fbff352e80d6598459b42cc443de22ee",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 39,
+                        "quote": "你在车站把钱包弄丢了，一位陌生人帮你找了回来。你郑重地说“非常感谢”，说什么？"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:doumo_arigatou_gozaimasu"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "lost_and_found"
+                  }
+                },
+                {
+                  "prompt": "A：図書館は、あそこです。\nB：（　）。",
+                  "task": "补全句子：非常感谢（郑重）",
+                  "answer": "どうもありがとうございます",
+                  "accepted_answers": [
+                    "どうもありがとうございます",
+                    "どうもありがとうございました",
+                    "本当にありがとうございます",
+                    "ほんとうにありがとうございます",
+                    "本当にありがとうございました",
+                    "ほんとうにありがとうございました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：図書館は、あそこです。B：どうもありがとうございます。\nA：图书馆在那边。B：非常感谢。\n郑重地道谢说どうもありがとうございます。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。帮忙已经结束时说どうもありがとうございました 也对。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:55faf7d261453d7cd4f2c27a55f279c0",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 20,
+                        "quote": "A：図書館は、あそこです。\nB：（　）。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:places",
+                      "grammar:topic:wa",
+                      "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:doumo_arigatou_gozaimasu"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "home_rent_move"
+                  }
+                },
+                {
+                  "prompt": "A：これ、あなたの時計ですか。\nB：はい、私の時計です。（　）。",
+                  "task": "补全句子：非常感谢（郑重）",
+                  "answer": "どうもありがとうございます",
+                  "accepted_answers": [
+                    "どうもありがとうございます",
+                    "本当にありがとうございます",
+                    "ほんとうにありがとうございます",
+                    "どうもありがとうございました",
+                    "本当にありがとうございました",
+                    "ほんとうにありがとうございました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：これ、あなたの時計ですか。B：はい、私の時計です。どうもありがとうございます。\nA：这是你的表吗？B：是的，是我的表。非常感谢。\n对帮了大忙的人、陌生人郑重道谢，说どうもありがとうございます。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:e388aab1c5fee4859e7813be700c305b",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 32,
+                        "quote": "A：これ、あなたの時計ですか。\nB：はい、私の時計です。（　）。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:pronouns",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                      "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                      "word:jmdict:1316140:とけい:jmdict:1316140:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:doumo_arigatou_gozaimasu"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "lost_and_found"
+                  }
+                }
+              ],
+              "grammar_reorder": [
+                {
+                  "prompt": "先生、 ＿＿ ＿＿ ＿＿",
+                  "task": "排成一句话。",
+                  "answer": "先生、どうもありがとうございます。",
+                  "accepted_answers": [
+                    "先生、どうもありがとうございます。"
+                  ],
+                  "input_mode": "reorder",
+                  "choices": [
+                    "先生、",
+                    "どうも",
+                    "ありがとう",
+                    "ございます。"
+                  ],
+                  "strict": false,
+                  "safe": false,
+                  "feedback": "先生、どうもありがとうございます。\n老师，非常感谢您。\n「どうも」放在「ありがとうございます」前面，表示非常感谢。\n「どうも」＝实在、很；「ございます」是礼貌的“有、是”。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "sentence_reconstruction",
+                    "context_id": "context:d5d67885894e955993ea2dc2492c6f61",
+                    "scaffold": "cued",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 12,
+                        "quote": "先生、 ＿＿ ＿＿ ＿＿"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "classroom"
+                  },
+                  "hint": "老师，非常感谢您。",
+                  "hint_policy": "fold_always"
+                }
+              ]
+            },
+            "contexts": {
+              "2a0f558d2dd37c662046b37e9044717aefc99d0638050a67605029cce01db874": {
+                "background_glosses": [],
+                "option_notes": {
+                  "非常感谢": "「どうもありがとうございます」是郑重、诚恳的“非常感谢”，契合路人热心带路的情景。",
+                  "太远了": "表达“太远了”应说「遠いです」，B是在向带路的热心路人道谢，并非嫌远。",
+                  "车站在哪里？": "问路说「駅はどこですか」，而A已经把B带到能看见车站的地方了。",
+                  "不客气": "“不客气”对应「どういたしまして」，那是受谢的一方用来回应道谢的话。"
+                }
+              },
+              "7891ab750d683f6c903694b62bd9f1d2e437a89488ace3164068b3578799a214": {
+                "background_glosses": []
+              },
+              "a22b446086bd37358ac56e56f1f20aec60ef69928f6162a0b93a50602cfc9839": {
+                "background_glosses": []
+              },
+              "ea6f6530038d67c8641aaede60ec1c4eb6ad81688393745d7b8b31aa6c6d7086": {
+                "background_glosses": []
+              },
+              "4c9d354b0ea1adecec619dd428c64d2a7e7ed66e444aa56042eacc822bd65954": {
+                "background_glosses": []
+              },
+              "4e117d207b8d76fbf5456e9b6b8755e5dd0c3072d3a4fe813a9e7a783a1670fe": {
+                "background_glosses": []
+              },
+              "99beb4a53ab1303974081490f8a20711a3d0f2c9cee0cf6644e6372c88e6e698": {
+                "background_glosses": []
+              },
+              "e06cd9f38e52b74b48f49da5b6e2ab29ada6e89c9174001b39608657a829c0e9": {
+                "background_glosses": []
+              },
+              "79271fa7f0c39364af81c71f315f8092960dbc870ac09c494e8f86176dca1fde": {
+                "background_glosses": []
+              },
+              "a060104307063b10fa82349b48ab808a7f7a8264fc6c3e04172172db9b5c942f": {
+                "background_glosses": []
+              },
+              "a998eb9307c17cda4d20bf28a3d611a7e6e2fc769dba676f5cdcb795ff5b76b4": {
+                "background_glosses": []
+              },
+              "31ae060588531239e8674cf3894c1f91d39362fc5c116e67d0a4c930556b1b47": {
+                "background_glosses": [],
+                "option_notes": {
+                  "非常感谢（郑重）": "在「ありがとうございます」前加上「どうも」，配「助かりました」郑重感谢对方帮了大忙。",
+                  "晚安（家人、朋友之间的随意说法）": "亲友睡前道晚安用「おやすみ」，原句是在受到帮助后郑重致谢。",
+                  "好啊；不错呢（赞同提议、称赞）": "赞同提议或夸赞事物说「いいですね」，并非郑重表达谢意的说法。"
+                }
+              },
+              "8db2fcaf60a5c7868dc3aba332cb8894110082a3bbca9939b68b1b0c2b7d6dcc": {
+                "background_glosses": [],
+                "option_notes": {
+                  "非常感谢（郑重）": "A把东西递给B说「どうぞ」，B用「どうもありがとうございます」郑重致谢。",
+                  "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，B在这里是礼貌收下并致谢，而非否定。",
+                  "请再说一遍（没听清时）": "请求对方复述说「もう一度お願いします」，与收东西道谢的情境不符。"
+                }
+              },
+              "387b354fd9e58341ecc6976dc0c72805dc3584ea19715640016cac657f323445": {
+                "background_glosses": []
+              },
+              "b63fb26ebebf99c33330734af68a0d8859a01cc0b5d582a29b01e046b71ab375": {
+                "background_glosses": []
+              },
+              "a156d2f2831ce203787bb31e1cd092011e87c801b3b57369b00f10da83da1125": {
+                "background_glosses": []
+              },
+              "99cab0137bc56a642adc5e41dee438a48f8b5f8b92e6d277e2ee7702ac2e8a4a": {
+                "background_glosses": []
+              },
+              "6f5dfc78ef8e70242d9f1c586632f8fc0aaab228351643a2d53ba2e8a222c922": {
+                "background_glosses": []
+              },
+              "deb716297200baca1501123e13523ae87d49b0e550dc63423026ce5dd802fe44": {
+                "background_glosses": []
+              },
+              "2a70afbe7b5c5069f4ed71f7a387e19f03f213f6e0da29c60a700c0b205df83a": {
+                "background_glosses": []
+              },
+              "ecb7f549131e15a98510e60e0d30ceb448f5a874b41a62b7b29eca367d08f8a0": {
+                "background_glosses": []
+              },
+              "994aa2e197e2376fbe487df4f3a208d9eddcbde33a99ee446aa4719bec479a85": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }

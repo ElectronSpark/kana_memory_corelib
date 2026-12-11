@@ -1,0 +1,1015 @@
+{
+        "item_fingerprint": "d63f7e7933c574e9d08a2b24e1681ceb94b0454ec2f918fb124d051d59392ddb",
+        "item_revision": "expression-20261118-v2",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：あのう、すみません。郵便局はどこですか。\nB：あそこです。",
+              "task": "A 在街上向路人开口。「あのう」起什么作用？",
+              "answer": "开口搭话",
+              "choices": [
+                "开口搭话",
+                "表示想不起来",
+                "表示同意",
+                "表示道谢"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：あのう、すみません。郵便局はどこですか。\nB：あそこです。\nA：那个，打扰一下。邮局在哪里？B：在那边。\nあのう 用来开口搭话；想不起来时的停顿是ええと。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:a054cbfd648aecd7e43c44c12e62e461",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "あのう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1542430:ゆうびんきょく:jmdict:1542430:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "asking_way"
+              }
+            },
+            {
+              "prompt": "あのう…。",
+              "task": "下课后，一位同学走到你面前，小声说了这句就停住了。他大概想做什么？",
+              "answer": "有话想对你说，但有点犹豫",
+              "choices": [
+                "有话想对你说，但有点犹豫",
+                "在向你道别",
+                "在向你道谢",
+                "在叫你快点走"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "あのう…。\n那个……。\nあのう 是犹豫着开口。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:ef587b74ed00219d3db28ab358042eb1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "あのう"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "あのう、リンさんですか。",
+              "task": "在车站，一个人走过来对小林说了这句。「あのう」在这里表示什么？",
+              "answer": "那个……（开口搭话、有点犹豫）",
+              "choices": [
+                "那个……（开口搭话、有点犹豫）",
+                "嗯……（一边想一边说）",
+                "对不起",
+                "喂（打电话时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "あのう、リンさんですか。\n那个……您是林先生吗？\n向不熟的人开口前，先说あのう引起注意；一边想一边说的停顿是ええと。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6a2aff96d7b108693ce2b0384e04e1d4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "あのう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "あのう、すみません。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "那个……（开口搭话、有点犹豫时）",
+              "choices": [
+                "那个……（开口搭话、有点犹豫时）",
+                "晚安（家人、朋友之间的随意说法）",
+                "真的吗？（惊讶）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "あのう、すみません。\n那个，打扰一下。\n要搭话、提要求前，先轻轻说一声「あのう」，后面常接すみません。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:bf929f68b137252cb63211e293f17121",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "あのう、すみません。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "あのう…ちょっといいですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "那个……（开口搭话、有点犹豫时）",
+              "choices": [
+                "那个……（开口搭话、有点犹豫时）",
+                "不对，不是（礼貌地否定）",
+                "请再说一遍（没听清时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "あのう…ちょっといいですか。\n那个……可以打扰一下吗？\n要搭话、提要求前，先轻轻说一声「あのう」，后面常接すみません。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:38c7a44c77d55682f6564eb8a0d8d1d9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "あのう…ちょっといいですか。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "在车站窗口想向正低头记录的工作人员问路，你开口搭话前先轻声说「あのう」。",
+              "task": "这种说法对不对？",
+              "answer": "对，开口搭话或提要求前缓冲",
+              "choices": [
+                "对，开口搭话或提要求前缓冲",
+                "不对，这是指远处东西的代词",
+                "不对，只能用于朋友吵架的时候"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，开口搭话或提要求前缓冲": "向忙碌的工作人员搭话前先说「あのう」，能礼貌柔和地引起对方注意。",
+                "不对，这是指远处东西的代词": "连体词「あの」后面要接名词（如「あの人」），单独拉长的「あのう」是搭话缓冲语。",
+                "不对，只能用于朋友吵架的时候": "它没有任何争吵语气，日常问路、请教、开口求助时都很常用。"
+              },
+              "feedback": "あのう、すみません。\n那个，打扰一下。\n想向别人搭话、问事或略显犹豫地开口时，先轻声说一声「あのう」，后面常接「すみません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:ac9fd5fa18d7a49614e03de91659d6e5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 36,
+                    "quote": "在车站窗口想向正低头记录的工作人员问路，你开口搭话前先轻声说「あのう」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "课堂上老师点名问你某个单词的意思，你正在心里努力回忆答案，低头自言自语说「あのう」。",
+              "task": "这种说法对不对？",
+              "answer": "不对，自己思考缓冲通常用另一词",
+              "choices": [
+                "不对，自己思考缓冲通常用另一词",
+                "对，想不起答案时最常说这一个词",
+                "不对，上课思考时绝不能发出声音"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，自己思考缓冲通常用另一词": "向人搭话用「あのう」，自己回忆思考答案时缓冲应该用「ええと」。",
+                "对，想不起答案时最常说这一个词": "把「あのう」拿来当思考词不够地道，老师反而会以为你想另提什么请求。",
+                "不对，上课思考时绝不能发出声音": "被提问时轻声说「ええと」争取一两秒思考时间在日语里很自然，只是选词要对。"
+              },
+              "feedback": "ええと……。\n嗯……（让我想想）。\n「あのう」主要用于向别人开口搭话；被提问后自己一边想答案一边缓冲，通常说「ええと」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:20854d0128b2d82bc360064f5604c139",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 42,
+                    "quote": "课堂上老师点名问你某个单词的意思，你正在心里努力回忆答案，低头自言自语说「あのう」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "あのう、駅はどこですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "那个……（开口搭话、有点犹豫时）",
+              "choices": [
+                "那个……（开口搭话、有点犹豫时）",
+                "不对，不是（礼貌地否定对方）",
+                "在那边（回答他人指明方向时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定对方）": "礼貌否定他人说法要说「違います」，句首的「あのう」用来礼貌地引起对方注意并问路。",
+                "在那边（回答他人指明方向时）": "指地点“在那边”应说「あそこです」，「あのう」是在向人开口询问车站在哪里之前的搭话语。"
+              },
+              "feedback": "あのう、駅はどこですか。\n那个……请问车站在哪里？\n向陌生人问路或向他人开口询问前，先说「あのう」能使开口更柔和礼貌。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:150e582b34a6ad8199a17dba25814e6e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "あのう"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：あのう、先生。\nB：はい、何ですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "那个……（开口搭话、有点犹豫时）",
+              "choices": [
+                "那个……（开口搭话、有点犹豫时）",
+                "晚安（家人、朋友之间睡前告别）",
+                "我回来了（回到自己家里时说）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "那个……（开口搭话、有点犹豫时）": "向老师或他人开口搭话前轻声说「あのう」，礼貌引起对方注意。",
+                "晚安（家人、朋友之间睡前告别）": "睡前道晚安应说「おやすみ」，此处是开口向老师搭话前的缓冲语。",
+                "我回来了（回到自己家里时说）": "回到家门口应说「ただいま」，「あのう」用于向他人开口搭话前。"
+              },
+              "feedback": "A：あのう、先生。　B：はい、何ですか。\nA：那个……老师。　B：嗯，什么事？\n要向他人开口搭话或提要求前，先轻声说「あのう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:bed89f040b73649389454be46ea6acdc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "あのう"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "controlled_sentence_production": [
+            {
+              "prompt": "在图书馆，你想问工作人员一个问题，但他正在忙。你小心地先开口说一声“那个……”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "あのう",
+              "accepted_answers": [
+                "あのう",
+                "あの",
+                "あのー"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "あのう。\n那个……\n犹豫着开口搭话说あのう（也说あの）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:1cccb9c97a075353150e5f1362c904d0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 44,
+                    "quote": "在图书馆，你想问工作人员一个问题，但他正在忙。你小心地先开口说一声“那个……”，说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:anou"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "library_reading"
+              }
+            },
+            {
+              "prompt": "在电车上，你想问旁边的人一件事，但有点不好意思，先小声开口说“那个……”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "あのう",
+              "accepted_answers": [
+                "あのう",
+                "あの",
+                "あのー"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "あのう。\n那个……\n向不熟的人开口前，先说あのう引起注意。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:b48a82d70360c2ccab70e1630aa36ec1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 41,
+                    "quote": "在电车上，你想问旁边的人一件事，但有点不好意思，先小声开口说“那个……”，说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:anou"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "（　）、図書館の人ですか。",
+              "task": "补全句子：那个……（开口搭话）",
+              "answer": "あのう",
+              "accepted_answers": [
+                "あのう",
+                "あの",
+                "あのー"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "あのう、図書館の人ですか。\n那个……您是图书馆的工作人员吗？\n犹豫着开口搭话说あのう（也说あの）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:2574c526ca471575d379352de4776830",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "（　）、図書館の人ですか。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:anou"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "library_reading"
+              }
+            },
+            {
+              "prompt": "（　）、次の駅は大学ですか。",
+              "task": "补全句子：那个……（开口搭话）",
+              "answer": "あのう",
+              "accepted_answers": [
+                "あのう",
+                "あの",
+                "あのー"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "あのう、次の駅は大学ですか。\n那个……下一站是大学吗？\n向不熟的人开口前，先说あのう引起注意。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:ca53803a2e51a8f4eeff46191fc10c50",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "（　）、次の駅は大学ですか。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1316380:つぎ:jmdict:1316380:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:anou"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "A：（　）、先生。今、いいですか。\nB：はい、何ですか。",
+              "task": "下课后你想问老师问题，有点不好意思，先开口叫住他。你是 A。",
+              "answer": "あのう",
+              "choices": [
+                "あのう",
+                "へえ",
+                "どうぞ",
+                "ただいま"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：あのう、先生。今、いいですか。\nB：はい、何ですか。\nA：那个，老师。现在方便吗？B：嗯，什么事？\n向人开口、有点犹豫时先说あのう；へえ 是听到意外的事，どうぞ 是请对方做。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:55182bd8bf5ba0cc069a604a1aeadc9a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：（　）…この財布、あなたの…？\nB：いいえ、私の財布ではありません。",
+              "task": "补全句子：那个……（开口搭话）",
+              "answer": "あのう",
+              "accepted_answers": [
+                "あのう",
+                "あの",
+                "あのー",
+                "あのぅ",
+                "あの〜"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：あのう…この財布、あなたの…？\nB：いいえ、私の財布ではありません。\nA：那个……这个钱包，是你的……？B：不，不是我的钱包。\n向不熟的人开口搭话、有点犹豫时，先说あのう。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4e5750f4e3618fb6758ebcbee2d827d4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "（　）、この傘はケンさんのですか。",
+              "task": "补全句子：向不认识的人开口",
+              "answer": "あのう",
+              "choices": [
+                "あのう",
+                "やった",
+                "おやすみ",
+                "お疲れ様でした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "あのう、この傘はケンさんのですか。\n那个……这把伞是小健的吗？\n向不熟的人开口先说「あのう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:2a815effe09411a95670c7ec54508613",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:otsukaresama_deshita",
+                  "grammar:expression:oyasumi",
+                  "grammar:expression:yatta",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "A：（　）、先生。今、いいですか。\nB：はい、何ですか。",
+              "task": "下课后你想问老师问题，有点不好意思，先开口叫住他。你是 A。",
+              "answer": "あのう",
+              "choices": [
+                "あのう",
+                "へえ",
+                "どうぞ",
+                "ただいま"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：あのう、先生。今、いいですか。\nB：はい、何ですか。\nA：那个，老师。现在方便吗？B：嗯，什么事？\n向老师开口搭话、有点不好意思打扰时，先说一声「あのう」（那个……）引起对方注意。\n「へえ」是听完新鲜事后感叹“哦？是吗”，不能用于主动开口叫人；「どうぞ」意为“请、给您”，「ただいま」是自己回来时说的“我回来了”，都不适合用来唤住老师。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:55182bd8bf5ba0cc069a604a1aeadc9a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "（　）、この傘はケンさんのですか。",
+              "task": "补全句子：向不认识的人开口",
+              "answer": "あのう",
+              "choices": [
+                "あのう",
+                "やった",
+                "おやすみ",
+                "お疲れ様でした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "あのう、この傘はケンさんのですか。\n那个……这把伞是小健的吗？\n向不熟的人主动搭话询问前，先轻轻说一声「あのう」（那个……）作为礼貌的起头缓冲。\n「やった」是开心欢呼“太棒了！”；「おやすみ」是夜晚道别的“晚安”；「お疲れ様でした」是工作结束时的问候“您辛苦了”，都不适合向陌生人开口问话时作起头。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:2a815effe09411a95670c7ec54508613",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:otsukaresama_deshita",
+                  "grammar:expression:oyasumi",
+                  "grammar:expression:yatta",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "A：（　）…この財布はあなたのですか。\nB：いいえ、私の財布ではありません。",
+              "task": "补全句子：那个……（开口搭话）",
+              "answer": "あのう",
+              "accepted_answers": [
+                "あのう",
+                "あの",
+                "あのー",
+                "あのぅ",
+                "あの〜"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：あのう…この財布はあなたのですか。\nB：いいえ、私の財布ではありません。\nA：那个……这个钱包是您的吗？B：不，不是我的钱包。\n向不熟的人开口搭话、有点犹豫时，先说「あのう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4e5750f4e3618fb6758ebcbee2d827d4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "（　）、この傘はケンさんのですか。",
+              "task": "补全句子：向不认识的人搭话",
+              "answer": "あのう",
+              "choices": [
+                "あのう",
+                "やった",
+                "おやすみ",
+                "いただきます"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "あのう": "向不熟的人开口前，先说「あのう」作缓冲，意思是“那个……”。",
+                "やった": "这句话是开心的欢呼“太棒了”，不适合用来向陌生人搭话。",
+                "おやすみ": "这句话是晚上分别或睡前的“晚安”，不能作为问话的开头。",
+                "いただきます": "这句话是吃饭前说的“我开动了”，与询问伞的主人无关。"
+              },
+              "feedback": "あのう、この傘はケンさんのですか。\n那个……这把伞是小健的吗？\n向不熟的人开口询问前，先说「あのう」作为礼貌的开头。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:dc3f293a626005e771e6fc5a69b58d5e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:oyasumi",
+                  "grammar:expression:yatta",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "（　）、この電車は大学に行きますか。",
+              "task": "补全句子：那个……（开口搭话）",
+              "answer": "あのう",
+              "accepted_answers": [
+                "あのう",
+                "あの",
+                "あのー",
+                "あのぅ",
+                "あの〜"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "あのう、この電車は大学に行きますか。\n那个……这趟电车去大学吗？\n向不认识的人开口问事情时，先说「あのう」，语气比较客气、委婉。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:bb34875ae9275fc7340cd12a7ce00e42",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "A：（　）、すみません。図書館はここですか。\nB：はい、そうです。",
+              "task": "补全句子：向不认识的人开口问路",
+              "answer": "あのう",
+              "choices": [
+                "あのう",
+                "やった",
+                "ただいま",
+                "ごちそうさま"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "あのう": "向不认识的人开口问事情前，先说「あのう」，有点犹豫、比较客气。",
+                "やった": "这是高兴时的欢呼“太好了”，问路之前这样喊不合情理。",
+                "ただいま": "这是自己回到家时说的“我回来了”，不用于向路人搭话。",
+                "ごちそうさま": "这是吃完饭后说的“我吃好了”，和问路无关。"
+              },
+              "feedback": "A：あのう、すみません。図書館はここですか。　B：はい、そうです。\nA：那个，不好意思，图书馆是这里吗？　B：是的。\n向陌生人开口时，常用「あのう、すみません」开头。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:e73e33eeee5eca4a55cb768f2f82ce97",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:expression:yatta",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
+            },
+            {
+              "prompt": "A：（　）、図書館は何時までですか。\nB：夜十時までです。",
+              "task": "补全句子：向工作人员开口问事",
+              "answer": "あのう",
+              "choices": [
+                "あのう",
+                "ただいま",
+                "いただきます"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "あのう": "向人开口搭话、有点犹豫时先说「あのう」，再提问。",
+                "ただいま": "这是回到家时说的“我回来了”，不能用来向人开口提问。",
+                "いただきます": "这是吃饭前说的话，和向工作人员问时间无关。"
+              },
+              "feedback": "A：あのう、図書館は何時までですか。　B：夜十時までです。\nA：那个……图书馆开到几点？　B：开到晚上十点。\n向别人开口问事前，先说「あのう」引起注意，语气比较客气。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:62c09b9cdcb83bf887cdeb95c0c7db62",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "7b10d9f1b5f4c87082fe98080b3adbec58adce629f536159ae39d63036fc7e26": {
+            "background_glosses": [],
+            "option_notes": {
+              "开口搭话": "A 在街上准备向路人问路，先说「あのう」缓冲语气、引起对方注意以便搭话。",
+              "表示想不起来": "自己思考或一时想不起来时的停顿词是「ええと」，而不是用来招呼别人的「あのう」。",
+              "表示同意": "答应或同意别人时会说「はい」「いいですよ」，「あのう」只用在开口引出下文。",
+              "表示道谢": "向别人道谢应说「ありがとうございます」，「あのう」本身不含感谢含义。"
+            }
+          },
+          "8489d5849e58f0810505f8ed16714f6751292e6c346e6abfb1d7ec245127039b": {
+            "background_glosses": [],
+            "option_notes": {
+              "有话想对你说，但有点犹豫": "「あのう…」既能开口搭话，也常带有欲言又止、有点不好意思或犹豫的语气。",
+              "在向你道别": "同学间道别会说「じゃあね」「またね」或「さようなら」，不会只说「あのう…」。",
+              "在向你道谢": "表达谢意应使用「ありがとう」或「ありがとうございます」，与迟疑开口的「あのう」不同。",
+              "在叫你快点走": "催促别人快点会说「早くして」，小声说出「あのう…」明显是在酝酿开口。"
+            }
+          },
+          "4070b50dbb42891adc9a1f174986515e1eb959500b73f1c1bf6a2ed102129078": {
+            "background_glosses": []
+          },
+          "9f6e4088e17c55fc6cfdd595918f36c278a9bdcf3a2e8d76e5e1410c7fb8b11a": {
+            "background_glosses": []
+          },
+          "214306e22014eb47cc15cbb3bfcbdbf4286d00d77aa7238d8e69883ee2969a76": {
+            "background_glosses": [],
+            "option_notes": {
+              "那个……（开口搭话、有点犹豫）": "向陌生人确认身份前先说「あのう」，正是委婉搭话、略带试探的开场语。",
+              "嗯……（一边想一边说）": "一边回想一边说话时的思考停顿应使用「ええと」，而不是用来搭话的「あのう」。",
+              "对不起": "正式道歉时说「ごめんなさい」或「すみません」，「あのう」只是开口前的缓冲词。",
+              "喂（打电话时）": "接打电话确认对方时说「もしもし」，面对面在车站叫住人不用它，而用「あのう」。"
+            }
+          },
+          "57ab7d997a7da40606250fc04ba6a784c383109a983a26f1750e432288f16143": {
+            "background_glosses": []
+          },
+          "60aa0c32184b2f030eacc8bef5d6d2ae23345fecb8e9bb2b96d6614fac8adac4": {
+            "background_glosses": []
+          },
+          "a0ab4326e6e3eb144b9a6b023864d162f4dcf274c288c48a21a79117f6769720": {
+            "background_glosses": []
+          },
+          "a51dd22bb36bdf5f1491827befdaf8069bcb712e94930d24468570769ddf1370": {
+            "background_glosses": []
+          },
+          "bb38b8a4a16fc5b4b7d2e6b97dcd91468b8d66f81b139be421ce1d03f5b23050": {
+            "background_glosses": []
+          },
+          "92810e74576cb14111078aa0b6ac60a83892eeea4af4ff03d4ba00e821c84d2a": {
+            "background_glosses": []
+          },
+          "28264e5ed7f7469cb99d6dd18995f191da52fcb29c512c0512ee8166a2a4384f": {
+            "background_glosses": []
+          },
+          "9f29bd0a9127789cb5c9eef831c81335863666092b553be246cbcddf7d63341b": {
+            "background_glosses": [],
+            "option_notes": {
+              "那个……（开口搭话、有点犹豫时）": "「あのう、すみません」先用「あのう」轻声起头，再接「すみません」礼貌搭话。",
+              "晚安（家人、朋友之间的随意说法）": "睡前亲友道晚安说「おやすみ」，原句是开口找人搭话时的缓冲语。",
+              "真的吗？（惊讶）": "惊讶追问真假用「本当ですか」，而「あのう」是开口前的礼貌起头词。"
+            }
+          },
+          "d2bd4d88adf14f5eaee73d08ed47081e4685c17d82aba66325a365d546a33c86": {
+            "background_glosses": [],
+            "option_notes": {
+              "那个……（开口搭话、有点犹豫时）": "「あのう…ちょっといいですか」在提出打扰请求前先说「あのう」，使语气更委婉。",
+              "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，原句是在礼貌起头搭话，并未否定什么。",
+              "请再说一遍（没听清时）": "没听清请复述说「もう一度お願いします」，与「あのう」的搭话铺垫不同。"
+            }
+          },
+          "bd92d9b49e7ffaf4127d3f88b0da6840acc5cc3ac45b4a6462ba5d414f4c8845": {
+            "background_glosses": []
+          },
+          "68c4e02879a3b241c19df7b4be71cb9a1cee3b8003382df0176daefe19ab9e0a": {
+            "background_glosses": []
+          },
+          "bacfab31369a70ad061d0566f93a52de36efafe18b016c78dbf4d09441819694": {
+            "background_glosses": []
+          },
+          "f27a7e870df71ff7815704f88dd9335a824ef727893218378a18f4384d313c4e": {
+            "background_glosses": []
+          },
+          "ec53b7c9feacb4f6c32cad633334278bfca220aba2580365f664ba4cf53c294f": {
+            "background_glosses": []
+          },
+          "c5938e00d5c680e71695b9fb918772a8b5d96e56d2ef641fd67e61723dedebca": {
+            "background_glosses": []
+          },
+          "e4ffc19ba9ea16866badaba8e63ad7df9ebc29b92003705e2502f2cc1c4adbef": {
+            "background_glosses": []
+          },
+          "9dc84ba09c4bee2d93c8b5ea38ffd94d4b0959f7f30a8b08aab3f9de95fe5145": {
+            "background_glosses": []
+          }
+        }
+      }

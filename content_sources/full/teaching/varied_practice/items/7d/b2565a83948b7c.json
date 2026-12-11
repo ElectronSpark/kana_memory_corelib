@@ -1,0 +1,4578 @@
+{
+        "item_fingerprint": "fb5ae656d34d7df189895b5fbb6b7740af3f96e119caae8010545726b9eeb0fd",
+        "item_revision": "learning-foundation-20261025-v1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "朝、窓を開けました。今も窓が開いています。",
+              "task": "现在的窗户是什么状态？",
+              "answer": "仍然开着",
+              "choices": [
+                "仍然开着",
+                "正在被反复打开",
+                "已经关上"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "開いています在这里是打开后留下的状态，不是正在打开的动作。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:91e3403b1cc4ddf70b409cb9215c05f6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 20,
+                    "quote": "窓が開いています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:te_form:godan_bu_nu",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_form:iku_exception",
+                  "grammar:transitivity:pairs"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "入口のドアは閉まっています。中に入れません。",
+              "task": "门现在是什么状态？",
+              "answer": "关着",
+              "choices": [
+                "关着",
+                "有人正在开门",
+                "已经敞开"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "閉まっています说明关门后持续的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:3ce33c102454503820019b8c3d4e4e24",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 13,
+                    "quote": "閉まっています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:te_form:godan_bu_nu",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_form:iku_exception",
+                  "grammar:transitivity:pairs"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：窓、閉めましたか。\nB：いいえ、まだ開いています。",
+              "task": "句中「開いています」在这句话里表达什么？",
+              "answer": "窗户现在仍是开着的",
+              "choices": [
+                "窗户现在仍是开着的",
+                "B此刻正在打开窗户",
+                "窗户等一下才会开",
+                "窗户每天这时都开"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：窓、閉めましたか。\nB：いいえ、まだ開いています。\nA：窗户关了吗？B：没有，还开着呢。\n開く是表示变化的自动词，「開いて＋います」表示“打开”这一变化之后的状态还在持续，不是“正在打开”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:4bcf56c241b8993045b328fea035d151",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 26,
+                    "quote": "開いています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1508590:しめる:jmdict:1508590:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "交番の前に黒い財布が落ちています。",
+              "task": "句中「落ちています」在这句话里表达什么？",
+              "answer": "钱包掉了，还留在那儿",
+              "choices": [
+                "钱包掉了，还留在那儿",
+                "钱包正从高处往下落",
+                "有人正在把钱包扔到地上",
+                "钱包每天都会丢在这"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "交番の前に黒い財布が落ちています。\n派出所前面掉着一个黑色的钱包。\n落ちる表示“掉落”这一变化；「落ちて＋います」说的是掉下以后一直在那里的状态，不是正在往下掉。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:dd3de0d547e71ea65f2c75c0789f5bbf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "quote": "落ちています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:location:relative",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1272500:こうばん:jmdict:1272500:sense:1",
+                  "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1548550:おちる:jmdict:1548550:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "A：李さんを知っていますか。\nB：はい、大学の友達です。",
+              "task": "句中「知っています」在这句话里表达什么？",
+              "answer": "A问B认不认识小李",
+              "choices": [
+                "A问B认不认识小李",
+                "A问B是否正在打听小李",
+                "A想请B介绍新朋友",
+                "A问B刚才是否见过小李"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：李さんを知っていますか。\nB：はい、大学の友達です。\nA：你认识小李吗？B：认识，是我大学的朋友。\n「知って＋います」表示“已经知道／认识”的状态，不是“正在知道”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:13b81a8eaa5bf4b5b779f72d15d62d59",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 12,
+                    "quote": "知っています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：ドアは？\nB：大丈夫です。もう閉まっています。",
+              "task": "句中「閉まっています」在这句话里表达什么？",
+              "answer": "门已经关好，现在关着",
+              "choices": [
+                "门已经关好，现在关着",
+                "门正在慢慢地一点点关上",
+                "门待会儿才会自动关",
+                "B说他现在就去关门"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：ドアは？\nB：大丈夫です。もう閉まっています。\nA：门呢？B：没问题，已经关好了。\n閉まる是表示变化的自动词，「閉まって＋います」表示关上以后的状态持续着。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:24a5786c5bfb25c9af401dd2321b2745",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 24,
+                    "quote": "閉まっています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "A：私の鍵、知りませんか。\nB：その鞄の中に入っています。",
+              "task": "钥匙在哪里？",
+              "answer": "在那个包里",
+              "choices": [
+                "在那个包里",
+                "在桌子上面",
+                "被B拿走了",
+                "掉在路上了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：私の鍵、知りませんか。\nB：その鞄の中に入っています。\nA：你知道我的钥匙在哪儿吗？B：在那个包里。\n「入って＋います」表示钥匙放进包里以后一直在里面的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:e503a33094350ddaee21592a8be1f1e5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 29,
+                    "quote": "A：私の鍵、知りませんか。\nB：その鞄の中に入っています。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:invitation:masenka",
+                  "grammar:location:relative",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "兄は今、窓を開けています。弟の部屋の窓はもう開いています。",
+              "task": "弟弟房间的窗户现在怎么样？",
+              "answer": "已经开着了",
+              "choices": [
+                "已经开着了",
+                "哥哥正在打开",
+                "还关着没开",
+                "弟弟正在关上"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "兄は今、窓を開けています。弟の部屋の窓はもう開いています。\n哥哥正在开窗。弟弟房间的窗户已经开着了。\n他动词「開けて＋います」是正在开窗的动作；自动词「開いて＋います」是窗户已经开着的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:23647be9fbfb4b7c7540dee681601202",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 29,
+                    "quote": "兄は今、窓を開けています。弟の部屋の窓はもう開いています。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1202450:あける:jmdict:1202450:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "A：お父さんは家にいますか。\nB：いいえ、今、東京に行っています。",
+              "task": "句中「行っています」在这句话里表达什么？",
+              "answer": "父亲去了东京，人在那边",
+              "choices": [
+                "父亲去了东京，人在那边",
+                "他还在赶往那里的半路上",
+                "他经常独自跑去那儿出差",
+                "他计划明天动身过去"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：お父さんは家にいますか。\nB：いいえ、今、東京に行っています。\nA：你爸爸在家吗？B：不在，他现在去东京了。\n「行って＋います」表示“去”这一变化已经完成，人现在在东京，而不是正在路上。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:eb1beecf9d73d547e89d5f65d4dd850c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 32,
+                    "quote": "行っています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1002590:おとうさん:jmdict:1002590:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "トイレがまた詰まっています。",
+              "task": "句中「詰まっています」在这句话里表达什么？",
+              "answer": "厕所又堵住了，现在不通",
+              "choices": [
+                "厕所又堵住了，现在不通",
+                "水管正一点点被塞满",
+                "厕所明天可能会堵住",
+                "厕所每天都有人在修"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "トイレがまた詰まっています。\n厕所又堵了。\n詰まる表示“堵住”这一变化；「詰まって＋います」说堵住以后的状态还在持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:bb667a617a6f17ed05caa84242539a44",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 13,
+                    "quote": "詰まっています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1084810:トイレ:jmdict:1084810:sense:1",
+                  "word:jmdict:1226480:つまる:jmdict:1226480:sense:2",
+                  "word:jmdict:1524930:また:jmdict:1524930:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "誰もいませんが、部屋の電気がついています。",
+              "task": "句中「ついています」在这句话里表达什么？",
+              "answer": "灯一直开着没关",
+              "choices": [
+                "灯一直开着没关",
+                "有人正在开灯",
+                "灯马上就要亮了",
+                "灯每晚都会亮"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "誰もいませんが、部屋の電気がついています。\n没有人，可是房间的灯开着。\nつく表示“灯亮起来”这一变化；「ついて＋います」是亮了以后一直亮着的状态，并没有人在开灯。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2fd3e7345606e074188294453551b37f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 20,
+                    "quote": "ついています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:usage:interrogative_negative",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1441400:つく:jmdict:1441400:sense:1",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "A：山田さんはもう来ていますか。\nB：いいえ、まだ来ていません。",
+              "task": "山田到了吗？",
+              "answer": "还没有到",
+              "choices": [
+                "还没有到",
+                "已经到了",
+                "刚刚走了",
+                "今天不会来"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：山田さんはもう来ていますか。\nB：いいえ、まだ来ていません。\nA：山田已经来了吗？B：没有，还没来。\n「来て＋います」表示已经到了、人在这里；「まだ来ていません」表示还没到。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:bccc006a3446bbae0cad1c5a85a43c85",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 32,
+                    "quote": "A：山田さんはもう来ていますか。\nB：いいえ、まだ来ていません。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "鞄を開けましたが、財布がなくなっています。",
+              "task": "句中「なくなっています」在这句话里表达什么？",
+              "answer": "打开包才发现钱包已经不在了",
+              "choices": [
+                "打开包才发现钱包已经不在了",
+                "钱包里的钱正一点一点地变少",
+                "钱包等一会儿就能找回来",
+                "包里一直都放着两个钱包"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "鞄を開けましたが、財布がなくなっています。\n打开了包，可是钱包不见了。\nなくなる表示“不见了”这一变化；「なくなって＋います」说的是发现时钱包已经不在的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:8b73980f2300cce8287155484b99375b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 20,
+                    "quote": "なくなっています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1202450:あける:jmdict:1202450:sense:1",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1529550:なくなる:jmdict:1529550:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "窓はさっき開きました。今も開いています。",
+              "task": "这句话中本课形式表达什么？",
+              "answer": "变化后的状态仍在持续",
+              "choices": [
+                "变化后的状态仍在持续",
+                "变化尚未发生",
+                "变化即将发生"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "「開いています」表示打开后持续的状态，非正在开。\n窗户已经打开，现在仍开着。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5eeec3ce500eb0229a124e6ef30eb145",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 20,
+                    "quote": "窓はさっき開きました。今も開いています。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "ドアはさっき閉まりました。今も閉まっています。",
+              "task": "这句话中本课形式表达什么？",
+              "answer": "变化后的状态仍在持续",
+              "choices": [
+                "变化后的状态仍在持续",
+                "变化尚未发生",
+                "变化即将发生"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "「閉まっています」表示关闭后持续的状态，非正在关。\n门已经关闭，现在仍关着。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ab2173b371ee352e5de7d7387c9c468a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 23,
+                    "quote": "ドアはさっき閉まりました。今も閉まっています。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：ドアは大丈夫ですか。\nB：はい、大丈夫です。もう閉まっています。",
+              "task": "句中「閉まっています」在这句话里表达什么？",
+              "answer": "门已经关好，现在关着",
+              "choices": [
+                "门已经关好，现在关着",
+                "门正在慢慢地一点点关上",
+                "门待会儿才会自动关",
+                "B说他现在就去关门"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：ドアは大丈夫ですか。\nB：はい、大丈夫です。もう閉まっています。\nA：门没问题吧？B：是的，没问题，已经关好了。\n「閉まる」是表示变化的自动词，「閉まって＋います」表示关上以后的结果状态现在仍持续着，不是正在慢慢关、待会儿关或B现在去关。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:24a5786c5bfb25c9af401dd2321b2745",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 33,
+                    "quote": "閉まっています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "教室の電気はもう消えています。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "表示灯灭后的状态仍在持续",
+              "choices": [
+                "表示灯灭后的状态仍在持续",
+                "表示灯此刻正在慢慢熄灭",
+                "表示还没去按开关关掉灯"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示灯此刻正在慢慢熄灭": "「消える」是瞬间完成的动作，接「ています」不表示正在熄灭的过程，而表示灭着的状态。",
+                "表示还没去按开关关掉灯": "表示“还没关”要用「まだ消していません」或「まだ消えていません」，与本句相反。"
+              },
+              "feedback": "教室の電気はもう消えています。\n教室的灯已经熄灭了。\n「消える」这类表变化的自动词接「ています」，表示变化完成后的状态持续到现在。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c7d6afd4eda32bdf603038745420788a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "quote": "消えています"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "駅の前の店はもう閉まっています。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "说明商店处于关门后的状态",
+              "choices": [
+                "说明商店处于关门后的状态",
+                "说明店员正在动手拉下门",
+                "说明商店过一会儿才要关门"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "说明店员正在动手拉下门": "描写店员正在关门的动作需用他动词「閉めています」，自动词「閉まっています」表示状态。",
+                "说明商店过一会儿才要关门": "表示将要关门可用「これから閉まります」，「もう閉まっています」说明目前已经关着了。"
+              },
+              "feedback": "駅の前の店はもう閉まっています。\n车站前的商店已经关门了。\n自动词「閉まる」接「ています」不表动作进行，而表示关门之后一直关着的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:51788c8a3a2509a93ce031c36a9d43bd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 15,
+                    "quote": "閉まっています"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "A：部屋は暗いですか。\nB：いいえ、電気が（　）。",
+              "task": "说明灯已经打开并保持亮着。",
+              "answer": "ついています",
+              "choices": [
+                "ついています",
+                "つきますか",
+                "つきませんでした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "ついています表示灯点亮后持续的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:5e57b129de06b76a650db245fa9d445a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:te_form:godan_bu_nu",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_form:iku_exception",
+                  "grammar:transitivity:pairs"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "先生はまだ（　）。",
+              "task": "补全句子。\n老师还没来。",
+              "answer": "来ていません",
+              "accepted_answers": [
+                "来ていません",
+                "きていません"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": false,
+              "safe": false,
+              "feedback": "先生はまだ来ていません。\n老师还没来。\n这里否定已经到来这一结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a491751e31e6e4dedd5f59134f9a334c",
+                "example_id": "example:1030b86e818b13f9551bd47f66ac79b1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "週末だからといって、店が混ん（　）とは限りません。",
+              "task": "补全句子。\n虽说是周末，店里也不一定拥挤。",
+              "answer": "でいる",
+              "accepted_answers": [
+                "でいる"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": false,
+              "safe": false,
+              "feedback": "週末だからといって、店が混んでいるとは限りません。\n虽说是周末，店里也不一定拥挤。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:81fc53108f48c18c4c8d55514386becb",
+                "example_id": "example:a0e4ea9d162cf060255ff73fc1db0c32",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:kara_toitte",
+                  "grammar:exam:towa_kagiranai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "子供にしては、とても落ち着い（　）。",
+              "task": "补全句子。\n作为孩子却很沉稳。",
+              "answer": "ています",
+              "accepted_answers": [
+                "ています"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": false,
+              "safe": false,
+              "feedback": "子供にしては、とても落ち着いています。\n作为孩子却很沉稳。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8392add05fab10fc3c19022fec87db99",
+                "example_id": "example:d2f56aebaadec941ffd3fba090b6fa3c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:ni_shitewa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "電気がつい（　）。誰かいるに違いない。",
+              "task": "补全句子。\n灯亮着，一定有人在。",
+              "answer": "ている",
+              "accepted_answers": [
+                "ている"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": false,
+              "safe": false,
+              "feedback": "電気がついている。誰かいるに違いない。\n灯亮着，一定有人在。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a3a95737321d2cf830c6805e2742753e",
+                "example_id": "example:e451db575875b7ddee45af5c5e69789e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:inference:nichigainai",
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "multi_cloze",
+              "strict": true,
+              "safe": false,
+              "prompt": "駅の売店は（1）。\n日曜日も図書館は（2）。",
+              "task": "车站小卖部关着。\n星期天图书馆也开门。",
+              "choices": [],
+              "feedback": "駅の売店は閉まっています。\n日曜日も図書館は開いています。\n车站小卖部关着。\n星期天图书馆也开门。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "multi_cloze": {
+                "version": 1,
+                "slots": [
+                  {
+                    "id": "gap1",
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（1）",
+                    "choices": [
+                      "閉まっています",
+                      "閉まるいます",
+                      "閉まるたいです"
+                    ],
+                    "target_id": "grammar:te_iru:result",
+                    "ability": "application",
+                    "role": "primary"
+                  },
+                  {
+                    "id": "gap2",
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（2）",
+                    "choices": [
+                      "開いています",
+                      "開くいます",
+                      "開くたいです"
+                    ],
+                    "target_id": "grammar:te_iru:result",
+                    "ability": "application",
+                    "role": "primary"
+                  }
+                ],
+                "accepted_combinations": [
+                  [
+                    "閉まっています",
+                    "開いています"
+                  ]
+                ]
+              },
+              "answer": "cloze1:[\"閉まっています\",\"開いています\"]",
+              "accepted_answers": [
+                "cloze1:[\"閉まっています\",\"開いています\"]"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "multi_gap",
+                "context_id": "context:f3bfd80d1fd3e9120401718ca0ef8ddf",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（1）"
+                  },
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（2）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "multi_cloze",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生はまだ来（1）。\n魚が死ん（2）。",
+              "task": "老师还没来。\n鱼已经死了；死ぬ变为て形。",
+              "choices": [],
+              "multi_cloze": {
+                "version": 1,
+                "slots": [
+                  {
+                    "id": "gap1",
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（1）",
+                    "choices": [
+                      "ていません",
+                      "ているません",
+                      "てますない"
+                    ],
+                    "target_id": "grammar:te_iru:result",
+                    "ability": "application",
+                    "role": "primary"
+                  },
+                  {
+                    "id": "gap2",
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（2）",
+                    "choices": [
+                      "でいます",
+                      "でいるます",
+                      "だいます"
+                    ],
+                    "target_id": "grammar:te_iru:result",
+                    "ability": "application",
+                    "role": "primary"
+                  }
+                ],
+                "accepted_combinations": [
+                  [
+                    "ていません",
+                    "でいます"
+                  ]
+                ]
+              },
+              "feedback": "先生はまだ来ていません。\n魚が死んでいます。\n老师还没来。\n鱼已经死了；死ぬ变为て形。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "cloze1:[\"ていません\",\"でいます\"]",
+              "accepted_answers": [
+                "cloze1:[\"ていません\",\"でいます\"]"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "multi_gap",
+                "context_id": "context:1ddbfb97f6da2b2306280356f6da4bbf",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（1）"
+                  },
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（2）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:te_form:godan_bu_nu",
+                  "grammar:verb:masu",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "multi_cloze",
+              "strict": true,
+              "safe": false,
+              "prompt": "（1）人が誰か知っ（2）か。",
+              "task": "知道那个人是谁吗？",
+              "choices": [],
+              "multi_cloze": {
+                "version": 1,
+                "slots": [
+                  {
+                    "id": "gap1",
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（1）",
+                    "choices": [
+                      "あの",
+                      "あれ",
+                      "あそこ"
+                    ],
+                    "target_id": "grammar:demonstrative:determiners",
+                    "ability": "application",
+                    "role": "background"
+                  },
+                  {
+                    "id": "gap2",
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（2）",
+                    "choices": [
+                      "ています",
+                      "ているます",
+                      "るいます"
+                    ],
+                    "target_id": "grammar:te_iru:result",
+                    "ability": "application",
+                    "role": "primary"
+                  }
+                ],
+                "accepted_combinations": [
+                  [
+                    "あの",
+                    "ています"
+                  ]
+                ]
+              },
+              "feedback": "あの人が誰か知っていますか。\n知道那个人是谁吗？",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "cloze1:[\"あの\",\"ています\"]",
+              "accepted_answers": [
+                "cloze1:[\"あの\",\"ています\"]"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "multi_gap",
+                "context_id": "context:0f1734d73f8124a3aecf7cfb67ba1a44",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（2）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:embedded_question:ka",
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:verb:masu"
+                ],
+                "coverage_scope": "cumulative",
+                "assessed_ids": [
+                  "grammar:te_iru:result",
+                  "grammar:demonstrative:determiners"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "multi_cloze",
+              "strict": true,
+              "safe": false,
+              "prompt": "友達（1）もう店へ行っ（2）。",
+              "task": "朋友已经去店里了。",
+              "choices": [],
+              "multi_cloze": {
+                "version": 1,
+                "slots": [
+                  {
+                    "id": "gap1",
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（1）",
+                    "choices": [
+                      "は",
+                      "を",
+                      "の"
+                    ],
+                    "target_id": "grammar:topic:wa",
+                    "ability": "application",
+                    "role": "background"
+                  },
+                  {
+                    "id": "gap2",
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（2）",
+                    "choices": [
+                      "ています",
+                      "ているます",
+                      "るいます"
+                    ],
+                    "target_id": "grammar:te_iru:result",
+                    "ability": "application",
+                    "role": "primary"
+                  }
+                ],
+                "accepted_combinations": [
+                  [
+                    "は",
+                    "ています"
+                  ]
+                ]
+              },
+              "feedback": "友達はもう店へ行っています。\n朋友已经去店里了。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "cloze1:[\"は\",\"ています\"]",
+              "accepted_answers": [
+                "cloze1:[\"は\",\"ています\"]"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "multi_gap",
+                "context_id": "context:b46d5020e0de78ee357a2ba7ba74c06e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（2）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:te_form:iku_exception",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "cumulative",
+                "assessed_ids": [
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：私の傘、知りませんか。\nB：入口の前に傘が（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "落ちています",
+              "choices": [
+                "落ちています",
+                "落としています",
+                "落ちます"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：私の傘、知りませんか。\nB：入口の前に傘が落ちています。\nA：你知道我的伞在哪儿吗？B：入口前面掉着一把伞。\n自动词落ちる＋ている表示掉了以后还在那里；「落としています」是他动词，前面不能用「傘が」；「落ちます」是将要掉。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:99f5facefdde95c007740b1e134ba027",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:masenka",
+                  "grammar:location:relative",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1548550:おちる:jmdict:1548550:sense:1",
+                  "word:jmdict:1582820:いりぐち:jmdict:1582820:sense:1",
+                  "word:jmdict:1589260:おとす:jmdict:1589260:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "A：お母さん、窓は閉まっていますか。\nB：いいえ、まだ（　）。",
+              "task": "用假名补全句子，填入表示“开着”的说法。",
+              "answer": "あいています",
+              "accepted_answers": [
+                "あいています",
+                "開いています",
+                "あいている",
+                "開いている"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "A：お母さん、窓は閉まっていますか。\nB：いいえ、まだ開いています。\nA：妈妈，窗户关着吗？B：没有，还开着。\n窗户开着的状态用自动词開く的「開いて＋います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2f1706310e06e8fe52651410423a9a5b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "A：この人を（　）か。\nB：はい、私の友達の李さんです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "知っています",
+              "choices": [
+                "知っています",
+                "知ります",
+                "知りたいです"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：この人を知っていますか。\nB：はい、私の友達の李さんです。\nA：你认识这个人吗？B：认识，是我的朋友小李。\n“认识／知道”的状态用「知って＋います」；「知ります」不能这样用，「知りたいです」是想知道，和B的回答对不上。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:307bee623b5d0fcc42f01f433e28ca08",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：李さんの住所を知っていますか。\nB：いいえ、（　）。",
+              "task": "用假名补全句子，填入表示“不知道”的说法，用和问句相同的动词。",
+              "answer": "しりません",
+              "accepted_answers": [
+                "しりません",
+                "知りません",
+                "しらない",
+                "知らない"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "A：李さんの住所を知っていますか。\nB：いいえ、知りません。\nA：你知道小李的地址吗？B：不，不知道。\n「知っています」的否定说「知りません」，一般不说「知っていません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c6ce4a589deac89ea004f8eb4c4f943b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1334080:じゅうしょ:jmdict:1334080:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：少し寒いです。\nB：窓が（　）から、閉めましょう。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "開いています",
+              "choices": [
+                "開いています",
+                "開けています",
+                "閉まっています",
+                "開きません"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：少し寒いです。\nB：窓が開いていますから、閉めましょう。\nA：有点冷。B：窗户开着呢，关上吧。\n冷的原因是窗户开着的状态：「窓が開いています」；「開けています」是他动词，不能用「窓が」；「閉まっています」和要关窗矛盾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:b60a0bad4d59433185d33f510292e974",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:kara",
+                  "word:jmdict:1202450:あける:jmdict:1202450:sense:1",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1",
+                  "word:jmdict:1508590:しめる:jmdict:1508590:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "時計が（　）から、時間が分かりません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "止まっています",
+              "choices": [
+                "止まっています",
+                "止めています",
+                "止まりません",
+                "止まってください"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "時計が止まっていますから、時間が分かりません。\n钟停了，所以不知道时间。\n不知道时间是因为钟停着：自动词「止まって＋います」；「止めています」是他动词，不能用「時計が」；「止まりません」是不停。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:fd43de46056cfb2168c1b1207570f74d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:kara",
+                  "grammar:verb:masen",
+                  "word:jmdict:1310620:とまる:jmdict:1310620:sense:1",
+                  "word:jmdict:1310670:とめる:jmdict:1310670:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "A：このテレビ、見てもいいですか。\nB：そのテレビは（　）から、見ることができません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "壊れています",
+              "choices": [
+                "壊れています",
+                "壊しています",
+                "壊れません"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：このテレビ、見てもいいですか。\nB：そのテレビは壊れていますから、見ることができません。\nA：这台电视我可以看吗？B：那台电视坏了，看不了。\n坏了以后的状态用自动词「壊れて＋います」；「壊しています」是有人正在弄坏，「壊れません」是不会坏。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:9168e81225d4703cbf2cc147533ff1ff",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:koto_ga_dekiru",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1080510:テレビ:jmdict:1080510:sense:1",
+                  "word:jmdict:1199890:こわす:jmdict:1199890:sense:1",
+                  "word:jmdict:1199900:こわれる:jmdict:1199900:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "銀行はもう（　）。",
+              "task": "补全句子：现在关着（关门后的状态）",
+              "answer": "しまっています",
+              "accepted_answers": [
+                "しまっています",
+                "閉まっています",
+                "しまってます",
+                "閉まってます",
+                "しまっている",
+                "閉まっている",
+                "しまってる",
+                "閉まってる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "銀行はもうしまっています。\n银行已经关门了。\n关门后的状态用「閉まっています」：閉まる→閉まって＋います。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:6234f2b86a77b20b31962c54db2dd438",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1243490:ぎんこう:jmdict:1243490:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "窓が（　）。",
+              "task": "补全句子：开着（变化已发生，状态仍持续）",
+              "answer": "開いています",
+              "choices": [
+                "開いています",
+                "開くいます",
+                "開くたいです"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "開くいます",
+                "開くたいです"
+              ],
+              "feedback": "窓が開いています。\n窗户开着。\n窗户已经打开，现在仍开着：「開いています」表示变化后的结果状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2085cc74a51a89ecb22bd1c5751f61be",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "ドアが（　）。",
+              "task": "补全句子：关着（变化已发生，状态仍持续）",
+              "answer": "閉まっています",
+              "choices": [
+                "閉まっています",
+                "閉まるいます",
+                "閉まるたいです"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "閉まるいます",
+                "閉まるたいです"
+              ],
+              "feedback": "ドアが閉まっています。\n门关着。\n门已经关闭，现在仍关着：「閉まっています」表示变化后的结果状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9e71fced95076df33c2a0414b90d043f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "A：部屋は暗いですか。\nB：いいえ、電気が（　）。",
+              "task": "说明灯已经打开并保持亮着。",
+              "answer": "ついています",
+              "choices": [
+                "ついています",
+                "つきますか",
+                "つきませんでした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：部屋は暗いですか。\nB：いいえ、電気がついています。\nA：房间暗吗？B：不，灯亮着呢。\nB用「いいえ」否定“房间暗”，说明灯已经打开且一直保持亮着，用表示结果状态的「ついています」。\n「つきますか」是疑问句“会亮吗？”，不符合回答语境；「つきませんでした」意为“没亮”，那样房间就会是暗的，与「いいえ」矛盾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:5e57b129de06b76a650db245fa9d445a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1154330:くらい:jmdict:1154330:sense:1",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "A：少し寒いです。\nB：窓が（　）から、閉めましょう。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "開いています",
+              "choices": [
+                "開いています",
+                "開けています",
+                "閉まっています",
+                "開きません"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：少し寒いです。\nB：窓が開いていますから、閉めましょう。\nA：有点冷。B：因为窗户开着，我们关上吧。\n主语是「窓が」，描述窗户处于打开的结果状态，用自动词的「開いています」。\n「開けています」是他动词形式，表示人“正在开窗／把窗开着”，不能搭配「窓が」描述窗户自身状态；「閉まっています」意为“关着”，「開きません」意为“打不开”，都与后句“关上吧”矛盾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:b60a0bad4d59433185d33f510292e974",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:kara",
+                  "grammar:verb:masu",
+                  "word:jmdict:1202450:あける:jmdict:1202450:sense:1",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1",
+                  "word:jmdict:1508590:しめる:jmdict:1508590:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "時計が（　）から、時間が分かりません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "止まっています",
+              "choices": [
+                "止まっています",
+                "止めています",
+                "止まりません",
+                "止まってください"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "時計が止まっていますから、時間が分かりません。\n因为钟停了，所以不知道时间。\n主语是「時計が」，描述钟停下后一直停着的状态，用自动词的「止まっています」。\n「止めています」是他动词形式（人把某物停下），与「時計が」描述自身状态不符；「止まりません」意为“不停”，不会导致不知道时间；「止まってください」是请求“请停下”，后面不能接表原因的「から」，也不合句意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:fd43de46056cfb2168c1b1207570f74d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:kara",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1310620:とまる:jmdict:1310620:sense:1",
+                  "word:jmdict:1310670:とめる:jmdict:1310670:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "窓が（　）。",
+              "task": "补全句子：开着（变化已发生，状态仍持续）",
+              "answer": "開いています",
+              "choices": [
+                "開いています",
+                "開くいます",
+                "開くたいです"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "開くいます",
+                "開くたいです"
+              ],
+              "feedback": "窓が開いています。\n窗户开着。\n描述窗户打开后持续至今的结果状态，要用自动词「開く」的て形加「います」，即「開いています」。\n「開くいます」和「開くたいです」都是错误的变形（动词原形「開く」后面不能直接接「います」或「たいです」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2085cc74a51a89ecb22bd1c5751f61be",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "ドアが（　）。",
+              "task": "补全句子：关着（变化已发生，状态仍持续）",
+              "answer": "閉まっています",
+              "choices": [
+                "閉まっています",
+                "閉まるいます",
+                "閉まるたいです"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "閉まるいます",
+                "閉まるたいです"
+              ],
+              "feedback": "ドアが閉まっています。\n门关着。\n描述门关上后保持关闭的结果状态，要用自动词「閉まる」的て形加「います」，即「閉まっています」。\n「閉まるいます」和「閉まるたいです」都是错误的变形（动词原形「閉まる」后面不能直接接「います」或「たいです」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9e71fced95076df33c2a0414b90d043f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "先生はまだ（　）。",
+              "task": "补全句子。\n老师还没来。",
+              "answer": "来ていません",
+              "accepted_answers": [
+                "来ていません",
+                "きていません",
+                "来てません",
+                "きてません",
+                "来ていない",
+                "きていない",
+                "来てない",
+                "きてない",
+                "来ていないです",
+                "きていないです",
+                "来てないです",
+                "きてないです",
+                "いらっしゃいません",
+                "いらっしゃっていません",
+                "いらっしゃってません",
+                "いらっしゃっていない",
+                "いらっしゃってない",
+                "いらしていません",
+                "いらしてません"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": true,
+              "safe": false,
+              "feedback": "先生はまだ来ていません。\n老师还没来。\n这里否定已经到来这一结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a491751e31e6e4dedd5f59134f9a334c",
+                "example_id": "example:1030b86e818b13f9551bd47f66ac79b1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "週末だからといって、店が混ん（　）とは限りません。",
+              "task": "补全句子。\n虽说是周末，店里也不一定拥挤。",
+              "answer": "でいる",
+              "accepted_answers": [
+                "でいる",
+                "でる"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": true,
+              "safe": false,
+              "feedback": "週末だからといって、店が混んでいるとは限りません。\n虽说是周末，店里也不一定拥挤。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:81fc53108f48c18c4c8d55514386becb",
+                "example_id": "example:a0e4ea9d162cf060255ff73fc1db0c32",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:kara_toitte",
+                  "grammar:exam:towa_kagiranai",
+                  "grammar:particle_ga:subject",
+                  "grammar:plain:copula",
+                  "grammar:verb:masen",
+                  "word:jmdict:1333520:しゅうまつ:jmdict:1333520:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2849867:こむ:jmdict:2849867:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "子供にしては、とても落ち着い（　）。",
+              "task": "补全句子。\n作为孩子却很沉稳。",
+              "answer": "ています",
+              "accepted_answers": [
+                "ています",
+                "てます",
+                "ている",
+                "てる"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": true,
+              "safe": false,
+              "feedback": "子供にしては、とても落ち着いています。\n作为孩子却很沉稳。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8392add05fab10fc3c19022fec87db99",
+                "example_id": "example:d2f56aebaadec941ffd3fba090b6fa3c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:ni_shitewa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1589220:おちつく:jmdict:1589220:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "電気がつい（　）。誰かいるに違いない。",
+              "task": "补全句子。\n灯亮着，一定有人在。",
+              "answer": "ている",
+              "accepted_answers": [
+                "ている",
+                "てる"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": true,
+              "safe": false,
+              "feedback": "電気がついている。誰かいるに違いない。\n灯亮着，一定有人在。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a3a95737321d2cf830c6805e2742753e",
+                "example_id": "example:e451db575875b7ddee45af5c5e69789e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:inference:nichigainai",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1416840:だれか:jmdict:1416840:sense:1",
+                  "word:jmdict:1441400:つく:jmdict:1441400:sense:1",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：お母さん、窓は閉まっていますか。\nB：いいえ、まだ（　）。",
+              "task": "用假名补全句子，填入表示“开着”的说法。",
+              "answer": "あいています",
+              "accepted_answers": [
+                "あいています",
+                "開いています",
+                "あいている",
+                "開いている",
+                "あいてます",
+                "開いてます",
+                "あいてる",
+                "開いてる",
+                "あけてあります",
+                "開けてあります",
+                "あけてある",
+                "開けてある"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：お母さん、窓は閉まっていますか。\nB：いいえ、まだ開いています。\nA：妈妈，窗户关着吗？B：没有，还开着。\n窗户开着的状态用自动词開く的「開いて＋います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2f1706310e06e8fe52651410423a9a5b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "A：李さんの住所を知っていますか。\nB：いいえ、（　）。",
+              "task": "用假名补全句子，填入表示“不知道”的说法，用和问句相同的动词。",
+              "answer": "しりません",
+              "accepted_answers": [
+                "しりません",
+                "知りません",
+                "しらない",
+                "知らない",
+                "しらないです",
+                "知らないです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：李さんの住所を知っていますか。\nB：いいえ、知りません。\nA：你知道小李的地址吗？B：不，不知道。\n「知っています」的否定说「知りません」，一般不说「知っていません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c6ce4a589deac89ea004f8eb4c4f943b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1334080:じゅうしょ:jmdict:1334080:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "駅の前の店はもう閉まっ（　）。",
+              "task": "用假名补全“关着”（结果状态，礼貌体）",
+              "answer": "ています",
+              "accepted_answers": [
+                "ています",
+                "てます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "駅の前の店はもう閉まっています。\n车站前的店已经关门了。\n自动词「閉まる」接「ています」表示关门之后一直关着的结果状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:44b366dfcfa778bc174172fa272a86b7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "姉はもう駅へ（　）。",
+              "task": "用假名补全句子：已经去了且人还在那儿（用“いく”的礼貌体结果状态）",
+              "answer": "いっています",
+              "accepted_answers": [
+                "いっています",
+                "行っています",
+                "いってます",
+                "行ってます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "姉はもう駅へ行っています。\n姐姐已经去车站了（人现在在那里）。\n移动动词「行く」接「ています」表示已经去到目的地并停留的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:16cbe7be239044c47780a2439e5a86b3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "部屋の電気はもう（　）。",
+              "task": "用假名补全句子：灯已经灭着了（用“きえる”的礼貌体结果状态）",
+              "answer": "きえています",
+              "accepted_answers": [
+                "きえています",
+                "消えています",
+                "きえてます",
+                "消えてます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "部屋の電気はもう消えています。\n房间的灯已经熄灭了。\n自动词「消える」接「ています」表示灯光熄灭后保持暗着的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a63987b3a05e51a8d8dc2bb0edd44739",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "prompt": "老师还没来。",
+              "task": "排成一句话。",
+              "answer": "先生はまだ来ていません。",
+              "accepted_answers": [
+                "先生はまだ来ていません。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "先生は",
+                "まだ",
+                "来ていません。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "先生はまだ来ていません。\n老师还没来。\n这里否定已经到来这一结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:a491751e31e6e4dedd5f59134f9a334c",
+                "example_id": "example:1030b86e818b13f9551bd47f66ac79b1",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "老师还没来。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "虽说是周末，店里也不一定拥挤。",
+              "task": "排成一句话。",
+              "answer": "週末だからといって、店が混んでいるとは限りません。",
+              "accepted_answers": [
+                "週末だからといって、店が混んでいるとは限りません。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "週末だからと",
+                "いって、",
+                "店が",
+                "混んでいるとは",
+                "限りません。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "週末だからといって、店が混んでいるとは限りません。\n虽说是周末，店里也不一定拥挤。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:81fc53108f48c18c4c8d55514386becb",
+                "example_id": "example:a0e4ea9d162cf060255ff73fc1db0c32",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "虽说是周末，店里也不一定拥挤。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:kara_toitte",
+                  "grammar:exam:towa_kagiranai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "作为孩子却很沉稳。",
+              "task": "排成一句话。",
+              "answer": "子供にしては、とても落ち着いています。",
+              "accepted_answers": [
+                "子供にしては、とても落ち着いています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "子供に",
+                "しては、",
+                "とても",
+                "落ち着いています。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "子供にしては、とても落ち着いています。\n作为孩子却很沉稳。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:8392add05fab10fc3c19022fec87db99",
+                "example_id": "example:d2f56aebaadec941ffd3fba090b6fa3c",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "作为孩子却很沉稳。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:ni_shitewa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "灯亮着，一定有人在。",
+              "task": "排成一句话。",
+              "answer": "電気がついている。誰かいるに違いない。",
+              "accepted_answers": [
+                "電気がついている。誰かいるに違いない。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "電気が",
+                "ついている。",
+                "誰か",
+                "いるに",
+                "違い",
+                "ない。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "電気がついている。誰かいるに違いない。\n灯亮着，一定有人在。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:a3a95737321d2cf830c6805e2742753e",
+                "example_id": "example:e451db575875b7ddee45af5c5e69789e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "灯亮着，一定有人在。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:inference:nichigainai",
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "窓が ＿＿ ＿＿",
+              "task": "依次点击词块，拼出句子。",
+              "answer": "窓が開いています",
+              "choices": [
+                "窓が",
+                "開いて",
+                "います"
+              ],
+              "feedback": "窗户已经打开，现在仍开着。",
+              "safe": false,
+              "input_mode": "reorder",
+              "strict": true,
+              "hint": "窗户已经打开，现在仍开着。",
+              "hint_policy": "fold_always",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c6b:bf3920a6b6c94b060b3a903b",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "窓が ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "ドアが ＿＿ ＿＿",
+              "task": "依次点击词块，拼出句子。",
+              "answer": "ドアが閉まっています",
+              "choices": [
+                "ドアが",
+                "閉まって",
+                "います"
+              ],
+              "feedback": "门已经关闭，现在仍关着。",
+              "safe": false,
+              "input_mode": "reorder",
+              "strict": true,
+              "hint": "门已经关闭，现在仍关着。",
+              "hint_policy": "fold_always",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c6b:a83c112d59e0c2bb666e22dd",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "ドアが ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "先生は ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "先生はまだ来ていません。",
+              "accepted_answers": [
+                "先生はまだ来ていません。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "先生は",
+                "まだ",
+                "来ていません。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "先生はまだ来ていません。\n老师还没来。\n这里否定已经到来这一结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:a491751e31e6e4dedd5f59134f9a334c",
+                "example_id": "example:1030b86e818b13f9551bd47f66ac79b1",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "先生は ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "reviewed": true
+              },
+              "hint": "老师还没来。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "週末だからと ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "週末だからといって、店が混んでいるとは限りません。",
+              "accepted_answers": [
+                "週末だからといって、店が混んでいるとは限りません。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "週末だからと",
+                "いって、",
+                "店が",
+                "混んでいるとは",
+                "限りません。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "週末だからといって、店が混んでいるとは限りません。\n虽说是周末，店里也不一定拥挤。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:81fc53108f48c18c4c8d55514386becb",
+                "example_id": "example:a0e4ea9d162cf060255ff73fc1db0c32",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "週末だからと ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:kara_toitte",
+                  "grammar:exam:towa_kagiranai"
+                ],
+                "reviewed": true
+              },
+              "hint": "虽说是周末，店里也不一定拥挤。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "子供に ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "子供にしては、とても落ち着いています。",
+              "accepted_answers": [
+                "子供にしては、とても落ち着いています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "子供に",
+                "しては、",
+                "とても",
+                "落ち着いています。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "子供にしては、とても落ち着いています。\n作为孩子却很沉稳。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:8392add05fab10fc3c19022fec87db99",
+                "example_id": "example:d2f56aebaadec941ffd3fba090b6fa3c",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "子供に ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:ni_shitewa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "作为孩子却很沉稳。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "電気が ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "電気がついている。誰かいるに違いない。",
+              "accepted_answers": [
+                "電気がついている。誰かいるに違いない。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "電気が",
+                "ついている。",
+                "誰か",
+                "いるに",
+                "違い",
+                "ない。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "電気がついている。誰かいるに違いない。\n灯亮着，一定有人在。\n变化发生后，留下的状态现在仍持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:a3a95737321d2cf830c6805e2742753e",
+                "example_id": "example:e451db575875b7ddee45af5c5e69789e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "電気が ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:inference:nichigainai",
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true
+              },
+              "hint": "灯亮着，一定有人在。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "部屋の ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "部屋の窓がまだ開いています。",
+              "accepted_answers": [
+                "部屋の窓がまだ開いています。",
+                "まだ部屋の窓が開いています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "部屋の",
+                "窓が",
+                "まだ",
+                "開いています。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "部屋の窓がまだ開いています。\n房间的窗户还开着。\n「開いて＋います」表示窗户打开后的状态仍在持续；「まだ」强调还没关。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:9630282b0f2e70fbd9b3e0c21e33e517",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "部屋の ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              },
+              "hint": "房间的窗户还开着。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "財布は ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "財布は駅の交番に届いています。",
+              "accepted_answers": [
+                "財布は駅の交番に届いています。",
+                "駅の交番に財布は届いています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "財布は",
+                "駅の",
+                "交番に",
+                "届いています。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "財布は駅の交番に届いています。\n钱包已经送到车站的派出所了。\n「届いて＋います」表示送到以后钱包现在就在派出所。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:b1030069001651bf9db9e517a7f47782",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "財布は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1272500:こうばん:jmdict:1272500:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1457200:とどく:jmdict:1457200:sense:2"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "lost_and_found"
+              },
+              "hint": "钱包已经送到车站的派出所了。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "駅で ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "駅で落とした財布が交番に届いています。",
+              "accepted_answers": [
+                "駅で落とした財布が交番に届いています。",
+                "交番に駅で落とした財布が届いています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "駅で",
+                "落とした",
+                "財布が",
+                "交番に",
+                "届いています。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "駅で落とした財布が交番に届いています。\n在车站弄丢的钱包已经送到派出所了。\n「届いて＋います」表示钱包送到后现在就在派出所；「駅で落とした」修饰「財布」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:e289c71a1b5ec1b1e2329bf16ae22d7d",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "駅で ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1272500:こうばん:jmdict:1272500:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1457200:とどく:jmdict:1457200:sense:2",
+                  "word:jmdict:1589260:おとす:jmdict:1589260:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "lost_and_found"
+              },
+              "hint": "在车站弄丢的钱包已经送到派出所了。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "鞄に ＿＿ ＿＿ ＿＿",
+              "task": "依次点击词块，拼出句子。",
+              "answer": "鞄に本が入っています",
+              "accepted_answers": [
+                "鞄に本が入っています",
+                "本が鞄に入っています"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "鞄に",
+                "本が",
+                "入って",
+                "います"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "鞄に本が入っています。\n包里装着书。\n「入っています」：书放进包里以后的状态还在持续（结果状态），不是“正在放进去”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:330c3988d973a43bd1cad8c9b3af73ee",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "鞄に ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              },
+              "hint": "包里装着书。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "父は ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "依次点击词块，拼出句子。",
+              "answer": "父はもう家へ帰っています",
+              "accepted_answers": [
+                "父はもう家へ帰っています",
+                "父は家へもう帰っています"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "父は",
+                "もう",
+                "家へ",
+                "帰って",
+                "います"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "父はもう家へ帰っています。\n爸爸已经回到家了（现在在家）。\n「帰っています」表示回家这个变化已经发生、人现在在家，不是“正在回家的路上”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:aedaa7bbf2c531868ce55a34c912181b",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "父は ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              },
+              "hint": "爸爸已经回到家了。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "子供に ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "子供にしては、とても落ち着いています。",
+              "accepted_answers": [
+                "子供にしては、とても落ち着いています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "子供に",
+                "しては、",
+                "とても",
+                "落ち着いて",
+                "います。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "子供にしては、とても落ち着いています。\n作为孩子却很沉稳。\n「落ち着いています」用て形加「います」表示变化后持续的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:4881597fe90cb42a4c1b919813c6cfe7",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "子供に ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:ni_shitewa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1589220:おちつく:jmdict:1589220:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              },
+              "hint": "作为孩子却很沉稳。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "週末だからと ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "週末だからといって、店が混んでいるとは限りません。",
+              "accepted_answers": [
+                "週末だからといって、店が混んでいるとは限りません。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "週末だからと",
+                "いって、",
+                "店が",
+                "混んで",
+                "いるとは",
+                "限りません。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "週末だからといって、店が混んでいるとは限りません。\n虽说是周末，店里也不一定拥挤。\n「混んでいる」表示店里处于拥挤的持续状态，句尾用「とは限りません」表示“未必”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:27bc25203e17b885cbe70e2e66ee7f82",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 21,
+                    "quote": "週末だからと ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:exam:kara_toitte",
+                  "grammar:exam:towa_kagiranai",
+                  "grammar:particle_ga:subject",
+                  "grammar:plain:copula",
+                  "grammar:verb:masen",
+                  "word:jmdict:1333520:しゅうまつ:jmdict:1333520:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2849867:こむ:jmdict:2849867:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              },
+              "hint": "虽说是周末，店里也不一定拥挤。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "部屋 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "部屋の電気が消えています。",
+              "accepted_answers": [
+                "部屋の電気が消えています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "部屋",
+                "の",
+                "電気",
+                "が",
+                "消えて",
+                "います。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "部屋の電気が消えています。\n房间的灯熄灭着。\n自动词「消える」的て形接「います」，说明灯灭后的状态持续到现在。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:df38c527711067e266f8278f7728b9eb",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "部屋 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              },
+              "hint": "房间的灯熄灭着。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "姉 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "姉は図書館へ行っています。",
+              "accepted_answers": [
+                "姉は図書館へ行っています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "姉",
+                "は",
+                "図書館",
+                "へ",
+                "行って",
+                "います。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "姉は図書館へ行っています。\n姐姐去了图书馆（现在人在图书馆）。\n「行く」的て形「行って」接「います」，表示到达图书馆后目前人还在那里。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:e1ead6a3cd7ff66a6b8ffddd1077a58d",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "姉 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              },
+              "hint": "姐姐去了图书馆（现在人在图书馆）。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "入口 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "入口のドアが閉まっています。",
+              "accepted_answers": [
+                "入口のドアが閉まっています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "入口",
+                "の",
+                "ドア",
+                "が",
+                "閉まって",
+                "います。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "入口のドアが閉まっています。\n入口的门关着。\n自动词「閉まる」接「ています」，描述门已经关上并持续关着的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:d2f36831e88971658683bdae15b5a8c0",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "入口 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              },
+              "hint": "入口的门关着。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "先生 ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "先生はまだ来ていません。",
+              "accepted_answers": [
+                "先生はまだ来ていません。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "先生",
+                "は",
+                "まだ",
+                "来て",
+                "いません。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "先生はまだ来ていません。\n老师还没来。\n这里否定已经到来这一结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:a491751e31e6e4dedd5f59134f9a334c",
+                "example_id": "example:1030b86e818b13f9551bd47f66ac79b1",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "先生 ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "reviewed": true
+              },
+              "hint": "老师还没来。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "部屋 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "部屋の窓がまだ開いています。",
+              "accepted_answers": [
+                "部屋の窓がまだ開いています。",
+                "まだ部屋の窓が開いています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "部屋",
+                "の",
+                "窓",
+                "が",
+                "まだ",
+                "開いて",
+                "います。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "部屋の窓がまだ開いています。\n房间的窗户还开着。\n「開いて＋います」表示窗户打开后的状态仍在持续；「まだ」强调还没关。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:9630282b0f2e70fbd9b3e0c21e33e517",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 20,
+                    "quote": "部屋 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              },
+              "hint": "房间的窗户还开着。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "財布 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "財布は駅の交番に届いています。",
+              "accepted_answers": [
+                "財布は駅の交番に届いています。",
+                "駅の交番に財布は届いています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "財布",
+                "は",
+                "駅",
+                "の",
+                "交番",
+                "に",
+                "届いて",
+                "います。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "財布は駅の交番に届いています。\n钱包已经送到车站的派出所了。\n「届いて＋います」表示送到以后钱包现在就在派出所。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:b1030069001651bf9db9e517a7f47782",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 23,
+                    "quote": "財布 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1272500:こうばん:jmdict:1272500:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1457200:とどく:jmdict:1457200:sense:2"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "lost_and_found"
+              },
+              "hint": "钱包已经送到车站的派出所了。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "駅 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "駅で落とした財布が交番に届いています。",
+              "accepted_answers": [
+                "駅で落とした財布が交番に届いています。",
+                "交番に駅で落とした財布が届いています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "駅",
+                "で",
+                "落とした",
+                "財布",
+                "が",
+                "交番",
+                "に",
+                "届いて",
+                "います。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "駅で落とした財布が交番に届いています。\n在车站弄丢的钱包已经送到派出所了。\n「届いて＋います」表示钱包送到后现在就在派出所；「駅で落とした」修饰「財布」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:e289c71a1b5ec1b1e2329bf16ae22d7d",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 25,
+                    "quote": "駅 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1272500:こうばん:jmdict:1272500:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1457200:とどく:jmdict:1457200:sense:2",
+                  "word:jmdict:1589260:おとす:jmdict:1589260:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "lost_and_found"
+              },
+              "hint": "在车站弄丢的钱包已经送到派出所了。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "鞄 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "依次点击词块，拼出句子。",
+              "answer": "鞄に本が入っています",
+              "accepted_answers": [
+                "鞄に本が入っています",
+                "本が鞄に入っています"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "鞄",
+                "に",
+                "本",
+                "が",
+                "入って",
+                "います"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "鞄に本が入っています。\n包里装着书。\n「入っています」：书放进包里以后的状态还在持续（结果状态），不是“正在放进去”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:330c3988d973a43bd1cad8c9b3af73ee",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "鞄 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              },
+              "hint": "包里装着书。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "父 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "依次点击词块，拼出句子。",
+              "answer": "父はもう家へ帰っています",
+              "accepted_answers": [
+                "父はもう家へ帰っています",
+                "父は家へもう帰っています"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "父",
+                "は",
+                "もう",
+                "家",
+                "へ",
+                "帰って",
+                "います"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "父はもう家へ帰っています。\n爸爸已经回到家了（现在在家）。\n「帰っています」表示回家这个变化已经发生、人现在在家，不是“正在回家的路上”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:aedaa7bbf2c531868ce55a34c912181b",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 19,
+                    "quote": "父 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              },
+              "hint": "爸爸已经回到家了。",
+              "hint_policy": "fold_always"
+            }
+          ],
+          "grammar_transform": [
+            {
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "prompt": "駅の売店は閉まる。",
+              "task": "已经关门且仍关着；用礼貌的ている形，只写动词部分。",
+              "answer": "閉まっています",
+              "choices": [],
+              "feedback": "駅の売店は閉まっています。\n车站小卖部关着。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "accepted_answers": [
+                "閉まっています",
+                "しまっています"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_transform",
+                "context_id": "context:15a1bd48ad60c0827f5b904e205779ee",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "閉まる"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "prompt": "会議室の電気はもう消える。",
+              "task": "灯已熄灭且仍灭着；用礼貌的ている形，只写动词部分。",
+              "answer": "消えています",
+              "choices": [],
+              "feedback": "会議室の電気はもう消えています。\n会议室的灯已经关了。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "accepted_answers": [
+                "消えています",
+                "きえています"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_transform",
+                "context_id": "context:3668efc48ce36699199bffe9eda67bf8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "消える"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "道に財布が落ちました。",
+              "task": "把「落ちました」改为仍掉着的状态，只写改后部分。",
+              "answer": "落ちています",
+              "accepted_answers": [
+                "落ちています",
+                "おちています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "道に財布が落ちています。\n路上掉着一个钱包。\n「落ちました」只说掉了；「落ちて＋います」说掉了以后一直在那里的状态。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:af63dd6f293af5ad192d3f002121a56d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "道に財布が落ちました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1548550:おちる:jmdict:1548550:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "この時計は止まりました。",
+              "task": "「止まりました」改为仍停着的状态，只写改后部分。",
+              "answer": "止まっています",
+              "accepted_answers": [
+                "止まっています",
+                "とまっています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "この時計は止まっています。\n这个钟停了（现在还停着）。\n止まる是る结尾五段动词，て形是「止まって」；加「います」表示停下后的状态。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:b2b8805c5bde0f5683192c322efe9bb4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "この時計は止まりました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1310620:とまる:jmdict:1310620:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "housework"
+              }
+            }
+          ],
+          "targeted_correction": [
+            {
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "prompt": "駅の売店は閉まるいます。",
+              "task": "只修正标出部分，写完整句子。",
+              "answer": "駅の売店は閉まっています",
+              "choices": [],
+              "feedback": "駅の売店は閉まっています。\n车站小卖部关着。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "accepted_answers": [
+                "駅の売店は閉まっています",
+                "えきのばいてんはしまっています"
+              ],
+              "known_wrong": [
+                "駅の売店は閉まるいます。"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:15a1bd48ad60c0827f5b904e205779ee",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "閉まるいます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "prompt": "この土は乾くいます。",
+              "task": "只修正标出部分，写完整句子。",
+              "answer": "この土は乾いています",
+              "choices": [],
+              "feedback": "この土は乾いています。\n这片土干了。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "accepted_answers": [
+                "この土は乾いています",
+                "このつちはかわいています"
+              ],
+              "known_wrong": [
+                "この土は乾くいます。"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:1cc1225369de7c1a8fdb28eb876cb2cd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "くいます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1445270:つち:jmdict:1445270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "私はその人の名前を知っていません。",
+              "task": "只修正标出部分，写完整句子。",
+              "answer": "私はその人の名前を知りません",
+              "accepted_answers": [
+                "私はその人の名前を知りません",
+                "わたしはそのひとのなまえをしりません",
+                "わたしはそのひとのなまえを知りません",
+                "わたしはそのひとの名前をしりません",
+                "わたしはそのひとの名前を知りません",
+                "わたしはその人のなまえをしりません",
+                "わたしはその人のなまえを知りません",
+                "わたしはその人の名前をしりません",
+                "わたしはその人の名前を知りません",
+                "私はそのひとのなまえをしりません",
+                "私はそのひとのなまえを知りません",
+                "私はそのひとの名前をしりません",
+                "私はそのひとの名前を知りません",
+                "私はその人のなまえをしりません",
+                "私はその人のなまえを知りません",
+                "私はその人の名前をしりません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "私はその人の名前を知っていません。"
+              ],
+              "feedback": "私はその人の名前を知りません。\n我不知道那个人的名字。\n「知っています」的否定是「知りません」，不说「知っていません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:7fe403c0a705b3827d2a7678144d6cac",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 16,
+                    "quote": "知っていません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "朝から部屋の窓が開けています。",
+              "task": "只修正标出部分，写完整句子。",
+              "answer": "朝から部屋の窓が開いています",
+              "accepted_answers": [
+                "朝から部屋の窓が開いています",
+                "あさからへやのまどがあいています",
+                "あさからへやのまどが開いています",
+                "あさからへやの窓があいています",
+                "あさからへやの窓が開いています",
+                "あさから部屋のまどがあいています",
+                "あさから部屋のまどが開いています",
+                "あさから部屋の窓があいています",
+                "あさから部屋の窓が開いています",
+                "朝からへやのまどがあいています",
+                "朝からへやのまどが開いています",
+                "朝からへやの窓があいています",
+                "朝からへやの窓が開いています",
+                "朝から部屋のまどがあいています",
+                "朝から部屋のまどが開いています",
+                "朝から部屋の窓があいています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "朝から部屋の窓が開けています。"
+              ],
+              "feedback": "朝から部屋の窓が開いています。\n房间的窗户从早上起就开着。\n说窗户开着的状态用自动词開く：「窓が開いています」；開ける是他动词，要说「窓を開ける」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e027a19b5792392d8aaccc67ab7d68f6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "quote": "開けています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1202450:あける:jmdict:1202450:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "駅の店は閉まるいます。",
+              "task": "只修正标出部分，写完整句子。",
+              "answer": "駅の店は閉まっています",
+              "accepted_answers": [
+                "駅の店は閉まっています",
+                "駅の店は閉まってます",
+                "駅の店はしまっています",
+                "駅の店はしまってます",
+                "駅のみせは閉まっています",
+                "駅のみせは閉まってます",
+                "駅のみせはしまっています",
+                "駅のみせはしまってます",
+                "えきの店は閉まっています",
+                "えきの店は閉まってます",
+                "えきの店はしまっています",
+                "えきの店はしまってます",
+                "えきのみせは閉まっています",
+                "えきのみせは閉まってます",
+                "えきのみせはしまっています",
+                "えきのみせはしまってます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "駅の店は閉まるいます。"
+              ],
+              "feedback": "駅の店は閉まっています。\n车站的商店关着。\n门关上后的状态用「閉まっています」：閉まる→閉まって＋います。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3948cf97c3b7258cc98e5092c94659df",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 10,
+                    "quote": "るいます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "店のドアが開くいます。",
+              "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+              "answer": "店のドアが開いています",
+              "accepted_answers": [
+                "店のドアが開いています",
+                "店のドアが開いてます",
+                "みせのドアがあいています",
+                "みせのドアがあいてます",
+                "みせのドアがひらいています",
+                "みせのドアがひらいてます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "店のドアが開くいます。"
+              ],
+              "feedback": "店のドアが開いています。\n店门开着。\n“开着”是变化以后留下的状态：用て形「開いて」＋います；辞书形「開く」不能直接接「います」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:4b9792a900a3ea1d7f81b387c78c75e0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 10,
+                    "quote": "くいます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "彼はもう駅に着くいます。",
+              "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+              "answer": "彼はもう駅に着いています",
+              "accepted_answers": [
+                "彼はもう駅に着いています",
+                "彼はもう駅に着いてます",
+                "かれはもうえきについています",
+                "かれはもうえきについてます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "彼はもう駅に着くいます。"
+              ],
+              "feedback": "彼はもう駅に着いています。\n他已经到车站了（现在在车站）。\n到达以后的状态用て形「着いて」＋います；辞书形「着く」不能直接接「います」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:9197473636810478493b7dfbb20c6486",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "くいます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1422970:つく:jmdict:1422970:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            }
+          ],
+          "controlled_sentence_production": [
+            {
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "prompt": "车站小卖部关着。",
+              "task": "駅の売店／閉まる。表达关门后的状态，用ています。",
+              "answer": "駅の売店は閉まっています",
+              "choices": [],
+              "feedback": "駅の売店は閉まっています。\n车站小卖部关着。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "accepted_answers": [
+                "駅の売店は閉まっています",
+                "えきのばいてんはしまっています",
+                "駅の売店が閉まっています",
+                "えきのばいてんがしまっています"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:15a1bd48ad60c0827f5b904e205779ee",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "车站小卖部关着。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "prompt": "这片土干了。",
+              "task": "この土／乾く。表达已经干了的状态，用ています。",
+              "answer": "この土は乾いています",
+              "choices": [],
+              "feedback": "この土は乾いています。\n这片土干了。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "accepted_answers": [
+                "この土は乾いています",
+                "このつちはかわいています",
+                "この土が乾いています",
+                "このつちがかわいています"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:1cc1225369de7c1a8fdb28eb876cb2cd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "这片土干了。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1445270:つち:jmdict:1445270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "门已经关上了。",
+              "task": "ドア／もう／閉まる。用ています。",
+              "answer": "ドアはもう閉まっています",
+              "accepted_answers": [
+                "ドアはもう閉まっています",
+                "ドアはもうしまっています",
+                "もうドアは閉まっています",
+                "もうドアはしまっています",
+                "ドアがもう閉まっています",
+                "ドアがもうしまっています",
+                "もうドアが閉まっています",
+                "もうドアがしまっています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "ドアはもう閉まっています。\n门已经关上了。\n自动词閉まる的「閉まって＋います」表示关上以后的状态持续。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:af329a4ef904faa55721cf3d05b09991",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "门已经关上了。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "朋友来了，现在就在这里。",
+              "task": "用て形＋います写礼貌整句（友達／来る）。",
+              "answer": "友達が来ています",
+              "accepted_answers": [
+                "友達が来ています",
+                "友達が来てます",
+                "ともだちがきています",
+                "ともだちがきてます",
+                "友達は来ています",
+                "友達は来てます",
+                "ともだちはきています",
+                "ともだちはきてます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "友達が来ています。\n朋友来了（现在在这儿）。\n「来ています」表示“来了以后还在这里”的结果状态，不是“正在来的路上”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:99d4373afbddcfd0cadaf069725fc93e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "朋友来了，现在就在这里。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "scenario_id": "party_gifts"
+              }
+            },
+            {
+              "prompt": "姐姐去了图书馆，现在在那里。",
+              "task": "用て形＋います写礼貌整句（姉／図書館／行く）。",
+              "answer": "姉は図書館に行っています",
+              "accepted_answers": [
+                "姉は図書館に行っています",
+                "姉は図書館へ行っています",
+                "姉は図書館に行ってます",
+                "姉は図書館へ行ってます",
+                "あねはとしょかんにいっています",
+                "あねはとしょかんへいっています",
+                "あねはとしょかんにいってます",
+                "あねはとしょかんへいってます",
+                "姉が図書館に行っています",
+                "姉が図書館へ行っています",
+                "姉が図書館に行ってます",
+                "姉が図書館へ行ってます",
+                "あねがとしょかんにいっています",
+                "あねがとしょかんへいっています",
+                "あねがとしょかんにいってます",
+                "あねがとしょかんへいってます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "姉は図書館に行っています。\n姐姐去图书馆了（现在在那儿）。\n「行っています」表示“去了、人在那边”的结果状态，不是“正在去的路上”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:e4b070c5c86695ad454c112493301920",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "姐姐去了图书馆，现在在那里。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "b66b12a5cdee49b25cc8f3a325a7452e1187d154bb6ac0c3a0d46dd0be571500": {
+            "background_glosses": []
+          },
+          "46d627578cbe4d982d0ca9a0bf665e295af0520002717ee2605405ff49816a1c": {
+            "background_glosses": []
+          },
+          "43ab9c907b4d5038a2d2975d2f13bffb2903625336b2a38e6dd18b9f5dd26176": {
+            "background_glosses": []
+          },
+          "6faac296cfe2a14eb182461aa33f9f753aab815b0b808b2b9e0360c58f81df71": {
+            "background_glosses": []
+          },
+          "63b382275e6295121f810b05887631fe29366ef4a6d242718521974d99578659": {
+            "background_glosses": []
+          },
+          "875045ab9441fa965512e9a2770950e1fac2759a03f82b0b71e5d439119f9080": {
+            "background_glosses": []
+          },
+          "25f739083b4c693a103aa422515d5eda1e631e3689d7e218cd5add574ed3683c": {
+            "background_glosses": []
+          },
+          "462cbe06067bb59fed95d3df7d4c9450879560504755b89a05039ee8fcc58807": {
+            "background_glosses": []
+          },
+          "1141ad5f5929c3b22b35967aea59266c47b544ad2bd73e3b86aa7d7006a62642": {
+            "background_glosses": [
+              {
+                "start": 3,
+                "end": 5,
+                "surface": "まだ",
+                "meaning": "还没；尚未",
+                "reading": "まだ",
+                "target_id": "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+              }
+            ]
+          },
+          "566434410d45a295a44c4c17e043c031a4c686c860596354f68c0f175877f935": {
+            "background_glosses": []
+          },
+          "e71b7939e65a0087af89591598808c8fe486db06be96bbcc4d9092e37c435061": {
+            "background_glosses": []
+          },
+          "5759bb4f79f30c0f49e8bcb5c7dbaa53c53e4e855a383de84e8fe8d33cadb90f": {
+            "background_glosses": []
+          },
+          "2b21930803b953e95cd373cd55da4ecb31e4c5014731a3ec424e162d59d787cb": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "子供",
+                "meaning": "孩子",
+                "reading": "こども",
+                "target_id": "word:jmdict:1307850:こども:jmdict:1307850:sense:1"
+              }
+            ]
+          },
+          "77ea1dfb67371425355f6ba8c17e88ad09f34d51e50a26e7a39ba2a24747f314": {
+            "background_glosses": []
+          },
+          "4fb43cdfa6a697dddfe7e85fb248fe21498c3e6fa674f2da58711b3442031b74": {
+            "background_glosses": []
+          },
+          "41ff0636ce740379a798df2f26533840ff059eff55140c6f99cacf9661dd5344": {
+            "background_glosses": []
+          },
+          "4cb55e2919408c93deb0e253cbf4e0b4a16b56c4d397db4d4b2207a8a482b65d": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 1,
+                "surface": "朝",
+                "meaning": "早晨",
+                "target_id": "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+              },
+              {
+                "start": 2,
+                "end": 3,
+                "surface": "窓",
+                "meaning": "窗户",
+                "target_id": "word:jmdict:1401400:まど:jmdict:1401400:sense:1"
+              }
+            ],
+            "option_notes": {
+              "仍然开着": "自动词「開く」接「ている」构成「開いています」，表示早上打开后留下的“开着”状态仍在持续。",
+              "正在被反复打开": "瞬时变化自动词「開く」配「ている」不表反复进行动作，而是表示变化完成后的持续结果状态。",
+              "已经关上": "前句说早上打开了，后句「今も開いています」说明现在依然开着，并非已经关上「閉まっています」。"
+            }
+          },
+          "3695bd2989e75d9b22caf938dc1601933ea18ea9d08589ac8ca5fcc5e6cea8cb": {
+            "background_glosses": [
+              {
+                "start": 2,
+                "end": 4,
+                "surface": "部屋",
+                "meaning": "房间",
+                "target_id": "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+              },
+              {
+                "start": 5,
+                "end": 7,
+                "surface": "暗い",
+                "meaning": "暗的"
+              },
+              {
+                "start": 18,
+                "end": 20,
+                "surface": "電気",
+                "meaning": "灯；电灯"
+              }
+            ]
+          },
+          "13d4d62409d6a737ae328e74247af6b1e24414af5f55a5dfebb6ca5665418e19": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "入口",
+                "meaning": "入口",
+                "target_id": "word:jmdict:1582820:いりぐち:jmdict:1582820:sense:1"
+              },
+              {
+                "start": 3,
+                "end": 5,
+                "surface": "ドア",
+                "meaning": "门",
+                "target_id": "word:jmdict:1087820:ドア:jmdict:1087820:sense:1"
+              },
+              {
+                "start": 14,
+                "end": 15,
+                "surface": "中",
+                "meaning": "里面"
+              }
+            ],
+            "option_notes": {
+              "关着": "自动词「閉まる」接「ている」成为「閉まっています」，说明门已经关上并保持在关着的状态。",
+              "有人正在开门": "动词是「閉まる」（关闭）而非「開ける」（打开），且表结果状态而非有人正在动作。",
+              "已经敞开": "「閉まっています」意思是关着，后句「中に入れません」（进不去）也印证门并没有敞开。"
+            }
+          },
+          "9bf397d1b3b700e4f6cf721ac8e8a9390116627ab6721a0b57643890968514c8": {
+            "background_glosses": []
+          },
+          "559c9eaae1cfdd28cca6833da500e8a4602a9b6c3084d8baff9a19f3baa030d5": {
+            "background_glosses": []
+          },
+          "5f68485c06d708cfb12bde918c71d3240df53e6f24b4d6ddec259d9fa3c6a201": {
+            "background_glosses": []
+          },
+          "9c5914d616081b97fcb6cd65f4e8087130c87135208ea2f4bc0a117610934644": {
+            "background_glosses": []
+          },
+          "892c5019024af3155bcea2c709601f65ddde2dd057c00b857f1e5f574dae0258": {
+            "background_glosses": []
+          },
+          "f7c6cefcfbc10c20a225e6ffd4beaf1eb9a89b54a4a265d8b8dda5aa38a0d49e": {
+            "background_glosses": []
+          },
+          "c0ee1e347df8a9f3d66eb2279c6ebfb8bbc178877f089279ef1a4c1d372b2157": {
+            "background_glosses": [],
+            "option_notes": {
+              "窗户现在仍是开着的": "自动词「開く」的「ている」形「開いています」配「まだ」，说明窗户目前仍保持在开着的状态。",
+              "B此刻正在打开窗户": "表示“正在打开”需要用他动词「開けています」，自动词「開いています」表打开后的结果状态。",
+              "窗户等一下才会开": "「まだ開いています」描述的是此时此刻的状态，并不是将来才会打开。",
+              "窗户每天这时都开": "句中没有表示习惯频率的「毎日」等词，只是回答眼下窗户还没关、仍开着。"
+            }
+          },
+          "b14f3a4de72c2d9d8f374ad10168d9bca668e53ad398a5dd658936c6b7ca256d": {
+            "background_glosses": [],
+            "option_notes": {
+              "钱包掉了，还留在那儿": "自动词「落ちる」接「ている」构成「落ちています」，表示钱包掉落后一直留在派出所前的状态。",
+              "钱包正从高处往下落": "「落ちる」是瞬间变化动词，配「ている」通常表落地后留在原地的状态，而非正从空中下坠。",
+              "有人正在把钱包扔到地上": "句中用的是自动词「落ちる」和主语「財布が」，未体现有人故意扔钱包的动作。",
+              "钱包每天都会丢在这": "句中没有任何表示习惯频率的「毎日」等词，描述的是此刻眼前所见的失物状态。"
+            }
+          },
+          "356b87ec74d5ad8c0e512cdefd28a203ef56e0d340a3cc848bc0fe25d9ac3de2": {
+            "background_glosses": [],
+            "option_notes": {
+              "A问B认不认识小李": "动词「知る」配「ている」构成「知っています」，表示获知或结识后延续至今的“知道／认识”状态。",
+              "A问B是否正在打听小李": "「知っています」不表“正在打听”的进行动作，而是问现在是否处于认识小李的状态。",
+              "A想请B介绍新朋友": "A只是用「〜を知っていますか」询问认不认识小李，没有请求介绍新朋友的意思。",
+              "A问B刚才是否见过小李": "动词是「知る」（认识），并非询问刚才见没见过的「さっき会いましたか」。"
+            }
+          },
+          "8ea4ecdea1b75b101fbb9c4e5656387fa3c05660cb5d3d4e68529dc3ba05e506": {
+            "background_glosses": [],
+            "option_notes": {
+              "门已经关好，现在关着": "自动词「閉まる」接「ている」再配「もう」，说明门已经关闭并正处于关好的状态。",
+              "门正在慢慢地一点点关上": "「もう閉まっています」强调关门的变化已经完成、结果持续，并非正在缓慢闭合。",
+              "门待会儿才会自动关": "「もう」意为“已经”，说明门现在就已经关着，而不是等会儿才会关。",
+              "B说他现在就去关门": "B用「大丈夫です」配结果状态「閉まっています」宽慰A，并不是说“我现在去关门”。"
+            }
+          },
+          "aee5fd12eba7f35f2290711e59e4c39bbc7efc64725ce521bbcde45c85520b41": {
+            "background_glosses": [],
+            "option_notes": {
+              "在那个包里": "「入っています」是自动词「入る」的结果状态，说明钥匙放进后正待在「その鞄の中」（那个包里）。",
+              "在桌子上面": "句中明确写的地点是「その鞄の中」（包里），完全没有提到桌子「机」。",
+              "被B拿走了": "B只是告知钥匙在那个包里，句中并没有说钥匙被B拿走。",
+              "掉在路上了": "动词是「入っています」（在里面），并非表示掉在路上的「道に落ちています」。"
+            }
+          },
+          "b066fbdfb9c5f72388560985e41650e9e6c5aaa97223a8a807083b8efebf59b8": {
+            "background_glosses": [],
+            "option_notes": {
+              "已经开着了": "后句用自动词「開く」配「もう〜ています」构成「もう開いています」，表示弟弟房间的窗已经处于开着的状态。",
+              "哥哥正在打开": "前句「兄は今、窓を開けています」说哥哥正在开窗，而问的是后句弟弟房间的窗户状态。",
+              "还关着没开": "「もう開いています」明确是肯定结果状态“已经开着了”，与还关着相反。",
+              "弟弟正在关上": "句中动词是「開く」（开）且主语是窗户，并未说弟弟正在关窗。"
+            }
+          },
+          "b28b34b0b2b7f85abd4afde683278d89c6c9c257aff22872e11fdf2246bfb469": {
+            "background_glosses": [],
+            "option_notes": {
+              "父亲去了东京，人在那边": "移动动词「行く」配「ている」表结果状态，说明父亲去了东京且人现在就在东京。",
+              "他还在赶往那里的半路上": "「行っています」在日语里表示已到达并身处当地，并非指还在去东京的半路上。",
+              "他经常独自跑去那儿出差": "句中有「今」（现在），说明此时不在家、人在东京，不是谈经常出差的习惯。",
+              "他计划明天动身过去": "B用「いいえ、今〜」回答父亲现在不在家，并不是说明天才动身。"
+            }
+          },
+          "a8f1b573247f1d0e3d9e2dfffa3229ee57b4086f5cf2250206065b2a4f77688e": {
+            "background_glosses": [],
+            "option_notes": {
+              "厕所又堵住了，现在不通": "自动词「詰まる」接「ている」构成「詰まっています」，表示堵住的变化发生后一直不通的状态。",
+              "水管正一点点被塞满": "「詰まる」在此表达的是已经堵住的结果状态，并非描绘水管慢慢被塞满的过程。",
+              "厕所明天可能会堵住": "「詰まっています」描述的是眼下已经堵住的现状，不是推测明天可能堵。",
+              "厕所每天都有人在修": "动词「詰まる」意为“堵塞”，句中既无“每天”也未提及有人在修理。"
+            }
+          },
+          "3d12c14d09d84ee9583d94aecffcabb92e710d3bbb67e183feaa5f80a7bd2846": {
+            "background_glosses": [],
+            "option_notes": {
+              "灯一直开着没关": "自动词「つく」配「ている」构成「ついています」，说明灯亮起来后一直维持着开着的状态。",
+              "有人正在开灯": "前半句已明确说「誰もいません」（没人），且自动词「ついています」表灯亮着的状态而非动作。",
+              "灯马上就要亮了": "「ついています」说的是灯已经亮着，并非“马上要亮”。",
+              "灯每晚都会亮": "句中说的是眼前没人却亮着灯的现状，没有表示每晚习惯的词语。"
+            }
+          },
+          "51c72e4940882eef87f63a4a8c640c5c799051a04e2b1648c9e4e3142919bf54": {
+            "background_glosses": [],
+            "option_notes": {
+              "还没有到": "「来ていません」是结果状态「来ています」的否定，搭配「まだ」表示山田现在还没到场。",
+              "已经到了": "B先答「いいえ」再用否定形「来ていません」，说明并没有到，与“已经到了”相反。",
+              "刚刚走了": "动词是「来る」（来）的否定状态，而不是表示已经离开的「帰りました」。",
+              "今天不会来": "「まだ来ていません」仅表示“目前还没到”，并不等于确定山田今天不会来。"
+            }
+          },
+          "21130f97a77a61aeffcc3c2f59ffef4f60db4983ebda99b4589dab9d3c23d470": {
+            "background_glosses": [],
+            "option_notes": {
+              "打开包才发现钱包已经不在了": "变化动词「なくなる」接「ている」构成「なくなっています」，表示打开包时钱包处于已经消失不在的状态。",
+              "钱包里的钱正一点一点地变少": "主语是「財布が」（钱包整个不见了），并非说钱包里的钱正在慢慢减少。",
+              "钱包等一会儿就能找回来": "「なくなっています」陈述的是丢失后的结果状态，并未预测等会儿能找回。",
+              "包里一直都放着两个钱包": "动词「なくなる」意思是“消失、不见”，与“一直放着两个钱包”完全相反。"
+            }
+          },
+          "6e59ab1ce0a520a9de485f16a4274a9415f9108918181a26b84884f7d6feb235": {
+            "background_glosses": []
+          },
+          "d6f3f5176a033c5d2ce80cdf288a4585d8a1f9720f2879b341942a080cf1de50": {
+            "background_glosses": []
+          },
+          "ca69effc4e9994038eda7f70dd73860458fcf1ed5a94d9ac2cb99cc954344a37": {
+            "background_glosses": []
+          },
+          "7c10b02fad3a900193247b3f2c3d2fd4f7a027ca8214ac217edd14dbd4cc0721": {
+            "background_glosses": []
+          },
+          "19655da0da90d50da631d2b0ec421552a7a3e5378d4d4a1db6505e1630383a5d": {
+            "background_glosses": []
+          },
+          "6e0c884e3f30625528e7858b5c072659a86872ef4d1145bb8e704447fcd55ebf": {
+            "background_glosses": []
+          },
+          "39f7686a59d89e097a804f60ee6a0954640d3c63a534a57c094bc94adae076bd": {
+            "background_glosses": []
+          },
+          "ffc1c869b363eabf7881bcf5b85a48397fbc86203d4834ff9ff6bacc2c2f6e8d": {
+            "background_glosses": []
+          },
+          "4a12edeb8f7b4ca444ef7b47fdf7a2715049a10bc1e114970364e0902189c81d": {
+            "background_glosses": []
+          },
+          "0593fd425cc29b57095fe920ded342d6faae60adb4c9ccc90d5503701ad355eb": {
+            "background_glosses": []
+          },
+          "ebb645de48eae677221e572539142874f94677eec2f60f6b157627ee7b5e7074": {
+            "background_glosses": []
+          },
+          "9b1ae0c597173e023998b851416a941737681f85ec2debb6ebc78a4d98e59134": {
+            "background_glosses": []
+          },
+          "8b96af634a4bda703ee151f2f99b62436e716f5f4a6048c5d83602443d972b9e": {
+            "background_glosses": []
+          },
+          "e0d7d044b80e1ab9c6841803ad610543c4383108c300fe7c0b69d41a43bd4964": {
+            "background_glosses": []
+          },
+          "5e3f708a29fbc7c2d6421446092398f5985fd1086bc82e10189ffe77a80c9521": {
+            "background_glosses": []
+          },
+          "71f5ede23d35462389bbff937fed2d62c8d82ecd80ec27abbef4eb4f257897c7": {
+            "background_glosses": []
+          },
+          "69f5195c42db3de6255084c107990f007e610c308793d13fa7e7e6b7d947f832": {
+            "background_glosses": []
+          },
+          "245b24d9a113c17d43fbc9b9a17128fc7331a014aab4357a6cf584b7adbf7640": {
+            "background_glosses": []
+          },
+          "678d81d03ddaeea26d6b53f9abcac04040ea982b1eded859a8f720f418fbfdc2": {
+            "background_glosses": []
+          },
+          "88b167f97fda0834c74644f23a2e0f15d849fee12f08588c62039e0e35036b6f": {
+            "background_glosses": []
+          },
+          "21d2bd4ab30dfad4be4b98ef142e46f750a5ee434b308218a227754dd0085f30": {
+            "background_glosses": []
+          },
+          "0ffc3c499c7dad3af34f3014f8bb31efd95ac63b8abd4b480e92b6ef3e60a734": {
+            "background_glosses": []
+          },
+          "d7c0623b6ee1c43d0b90b529b5e41fbb13f10b18eeb77acd32ed9e3ae0d11565": {
+            "background_glosses": [
+              {
+                "start": 2,
+                "end": 4,
+                "surface": "部屋",
+                "reading": "へや",
+                "meaning": "房间",
+                "target_id": "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+              },
+              {
+                "start": 5,
+                "end": 7,
+                "surface": "暗い",
+                "reading": "くらい",
+                "meaning": "暗的"
+              },
+              {
+                "start": 18,
+                "end": 20,
+                "surface": "電気",
+                "reading": "でんき",
+                "meaning": "灯；电灯"
+              }
+            ]
+          },
+          "56ff96e010e4dff346dee7128bee7fec8f0c007364c9de27107d4888d342264a": {
+            "background_glosses": []
+          },
+          "d55174e2d8c350a16d0ea140ac95b2babf5f143f745d8d8f940eeeaac209e31c": {
+            "background_glosses": []
+          },
+          "8fd0b4a01018a4f4ad7c1d216b13d68cf1b994afd459a1b295e55039923b8d1a": {
+            "background_glosses": []
+          },
+          "c947ff4fb31869b73dfe2c2c9aadb8972245cea4c043f4eccd07a1d5144ddfa7": {
+            "background_glosses": []
+          },
+          "750dee5a4f018133df11dbea7aa0f1957155d69dd744747a5e2ae101116b00ca": {
+            "background_glosses": []
+          },
+          "5688369f22dbe70a22f7076228d2cde2100f82abcf9744998b34efad789f417a": {
+            "background_glosses": []
+          },
+          "7c1cfcf154c24bd68b5b570d74eea1e3d9e43f7a5879b335403f81fd0dd5c377": {
+            "background_glosses": []
+          },
+          "16056136993424fe35eed13b480d5b3413cae0db7e6bfb12d75bdf758747c8ed": {
+            "background_glosses": []
+          },
+          "0c2050af52e76cbba25a0e67eed099c13f880e473e2e5b9f5dea969176979d22": {
+            "background_glosses": []
+          },
+          "45f8ba551c8844f1fef0ef7c54d6c16f37a1d24075df9cc545f26d15e7293f0a": {
+            "background_glosses": []
+          },
+          "243d393c43fae745de4f7f99e6ed4fed0a077a77bdd0471d89388796f38345cf": {
+            "background_glosses": [],
+            "option_notes": {
+              "变化后的状态仍在持续": "前句说窗户刚才开了，后句「今も開いています」表示打开后的状态如今仍保持着。",
+              "变化尚未发生": "前句已明确交代「さっき開きました」（刚才打开了），变化早就发生过。",
+              "变化即将发生": "原句描述打开后一直保持开着的现状，并非窗户正要打开的将来趋势。"
+            }
+          },
+          "edfe426f6cd3873adf3d9695069ba358e982fca6877bba1f291d460d0ba429cd": {
+            "background_glosses": [],
+            "option_notes": {
+              "变化后的状态仍在持续": "门刚才关上了，后句「今も閉まっています」用结果状态说明门现在依然关着。",
+              "变化尚未发生": "前句「さっき閉まりました」说明关门的变化已经发生，并非尚未发生。",
+              "变化即将发生": "「閉まっています」呈现已经关上并持续的静态结果，不是门快要关上的过程。"
+            }
+          },
+          "fab0b286072c40d3794088cdf95ecc23f60897d817e17a51e17b76f312f1b2f7": {
+            "background_glosses": []
+          },
+          "b8789b133a943205eec2c211a91da653ab27f54be420fd1f460fc359e2e16d27": {
+            "background_glosses": []
+          },
+          "39a0a8435be25e4d0b61bcbf0377fdfbd96bbf7983d81bfcb41b2e70c01813df": {
+            "background_glosses": []
+          },
+          "84234e92b44df5db934fdee01a1680311c4c24ba8b785cc51fba6d37868d6a9e": {
+            "background_glosses": []
+          },
+          "bc39d7d2f4279f716396b93808ee7dbb9b49e2d42e0b9ecf831c998de13bbd42": {
+            "background_glosses": []
+          },
+          "4180b7b45871aa383914bd894ef75a724010b53f3eb405ce34009183a7ad238e": {
+            "background_glosses": []
+          },
+          "28a7e7886f272b31fe77704b46d8d7ae06260d4087b67fb4639c5e3a1f8287bd": {
+            "background_glosses": []
+          },
+          "ecaf301074af02ad64d00e07a9915bb4928a2390644314d0733080f91aa1279a": {
+            "background_glosses": []
+          },
+          "38c42777d87e3891ac46d33f93399aa97f2ad6282ee5e00cf74315a29f7d9a52": {
+            "background_glosses": []
+          },
+          "8608c0debaab68b5204c9127fc07571375e26d379be1ab67f8971ea652d72b19": {
+            "background_glosses": []
+          },
+          "29721ca89524593bb708b4401e0d3573727f69cf0e1b996fe7db67f92c6586bb": {
+            "background_glosses": []
+          },
+          "2fd5119ec5e475f36238b8390c157715402d441496140154656755acadc7cdbc": {
+            "background_glosses": []
+          },
+          "308356c375cf8c6ceecd5ba1c4e6a508dbc776eade17c4ab125a02b8ce9929af": {
+            "background_glosses": []
+          },
+          "a2a66b9b76814b6b09c06489f14448124764f20eff062112dad76b8538eaaaba": {
+            "background_glosses": []
+          },
+          "3d7d5add9daf8323d54c8847c0fdb58f414ae85801a41f2f1731620d7e42c8a2": {
+            "background_glosses": []
+          }
+        }
+      }

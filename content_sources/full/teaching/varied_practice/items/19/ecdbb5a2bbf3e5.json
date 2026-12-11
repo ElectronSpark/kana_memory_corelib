@@ -1,0 +1,1220 @@
+{
+        "item_fingerprint": "43aab6e0107ba7ceadfda9a4a0689e31bd3b724a43bc5467ce92531e9e6f88bb",
+        "item_revision": "expression-20261129-v1-land52e1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：こちら、温めますか。\nB：はい、お願いします。",
+              "task": "句中「温めますか」对应本课的什么作用？",
+              "answer": "店员问食物需不需要加热",
+              "choices": [
+                "店员问食物需不需要加热",
+                "店员问要不要再买一份",
+                "店员问要不要加冰块"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员问食物需不需要加热": "买便当或热食结账时，店员会这样确认要不要加热。",
+                "店员问要不要再买一份": "句中未涉及加购，只是在问要不要放微波炉加热。",
+                "店员问要不要加冰块": "本词意思是加热，与加冰冷饮正好相反。"
+              },
+              "feedback": "A：こちら、温めますか。　B：はい、お願いします。\nA：这个需要加热吗？　B：好的，麻烦加热一下。\n买食物结账听到「温めますか」，需要加热直接回「お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5c294a5eaf5defc4999dd4130ec273ba",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:onegai_shimasu",
+                  "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：ご飯、温めますか。\nB：いいえ、そのままでいいです。",
+              "task": "句中「温めますか」对应本课的什么作用？",
+              "answer": "确认要不要把饭菜加热",
+              "choices": [
+                "确认米饭要大份还是小份",
+                "确认要不要把饭菜加热",
+                "确认需不需要餐具筷子"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "确认要不要把饭菜加热": "店员问要不要加热，B 回答照原样就行、不用加热。",
+                "确认米饭要大份还是小份": "这句问的是冷热加热问题，不涉及分量大小。",
+                "确认需不需要餐具筷子": "句中没有餐具一词，只是确认是否帮忙加热。"
+              },
+              "feedback": "A：ご飯、温めますか。　B：いいえ、そのままでいいです。\nA：饭需要加热吗？　B：不用，照原样就好。\n不想加热直接带走时，听懂后回「そのままでいいです」最地道。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:665ddb4ffb7e286a87bb3e13cf28bde5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:state:mama",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "店员问「温めますか」，想带回家再热回「そのままでいいです」。对不对？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "对，表示不用加热照原样",
+              "choices": [
+                "对，表示不用加热照原样",
+                "不对，这句表示请立刻加热",
+                "不对，这句表示不买了退货"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，表示不用加热照原样": "「そのままでいいです」表示保持原样即可，不用店员加热。",
+                "不对，这句表示请立刻加热": "想加热应说「お願いします」，照原样表示不加热。",
+                "不对，这句表示不买了退货": "这只是拒绝加热服务，并不是要取消购买。"
+              },
+              "feedback": "A：温めますか。　B：そのままでいいです。\nA：需要加热吗？　B：照原样就好（不用加热）。\n打算回家自己热或直接冷吃时，用「そのままでいいです」礼貌回应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:1191e76e5f42c331a53fb92e941abe32",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:state:mama",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "买完冰咖啡结账，自己想请店员加热面包却问「温めますか」。对不对？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "不对，这是店员问顾客的话",
+              "choices": [
+                "对，顾客请人加热都这样问",
+                "不对，这是店员问顾客的话",
+                "对，意思是这里有微波炉吗"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，这是店员问顾客的话": "顾客主动请店员加热应说请帮我加热，不能用店员问句。",
+                "对，顾客请人加热都这样问": "这句主语是说话人去加热，顾客说会听起来像你要替店员热。",
+                "对，意思是这里有微波炉吗": "句中问的是“要加热吗”，不是询问有没有设备。"
+              },
+              "feedback": "すみません、温めてください。\n打扰一下，请帮我加热一下。\n「温めますか」是店员对顾客的问话，顾客听懂回应即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:ea54e8899f0efefae32b171a8bdb33a3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 26,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "店员问「温めますか」，两种正确回应分别对应什么意思？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "要加热说麻烦了，不要说照原样",
+              "choices": [
+                "要加热说麻烦了，不要说照原样",
+                "要加热说不用了，不要说麻烦了",
+                "不管要不要都只说欢迎光临"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "要加热说麻烦了，不要说照原样": "需要回「お願いします」，不加热回「そのままでいいです」。",
+                "要加热说不用了，不要说麻烦了": "两个回应刚好说反了，会让店员做出相反操作。",
+                "不管要不要都只说欢迎光临": "欢迎光临是店员说的，顾客要明确回答加不加热。"
+              },
+              "feedback": "A：温めますか。　B：お願いします。／そのままでいいです。\nA：需要加热吗？　B：麻烦加热。／照原样就好。\n记住这一组一正一反的回应，在便利店买食物就能轻松应对。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:f6dbb6bfa2ee6ff9feb2256a5d3ff28e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "同样在便利店结账，听到「温めますか」时店员关注的是什么？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "食物要不要加热，而非袋子",
+              "choices": [
+                "要不要塑料袋，而非食物温度",
+                "食物要不要加热，而非袋子",
+                "要不要分开结账，而非加热"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "食物要不要加热，而非袋子": "本句确认要不要微波加热，问袋子则是另外一句。",
+                "要不要塑料袋，而非食物温度": "问要不要购物袋的说法不同，本句只和加热有关。",
+                "要不要分开结账，而非加热": "分开结账不会用「温めますか」来询问。"
+              },
+              "feedback": "こちら、温めますか。\n这个需要加热吗？\n便利店结账常连问两句：要不要袋子，以及食物要不要加热。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:1128019d4934b86df0db2d5bbaf5e222",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "A：このパン、温めますか。\nB：はい。",
+              "task": "句中「温めますか」对应本课的什么作用？",
+              "answer": "店员问面包要不要加热",
+              "choices": [
+                "店员问面包要不要加热",
+                "店员问要不要袋子",
+                "店员问要买几个面包"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员问面包要不要加热": "「温めますか」是店员问要不要帮你把食物加热，B 回答“要”。",
+                "店员问要不要袋子": "问要不要袋子是「袋いりますか」，这里说的是加热。",
+                "店员问要买几个面包": "问数量要用「いくつ」之类的说法，句中没有问数量。"
+              },
+              "feedback": "A：このパン、温めますか。　B：はい。\nA：这个面包要加热吗？　B：要。\n便利店买面包、便当等，店员常问「温めますか」，要加热就回答「はい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:9652dab919032ddd486c4c601d26ec99",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 12,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：温めますか。\nB：いいえ、大丈夫です。",
+              "task": "句中「温めますか」对应本课的什么作用？",
+              "answer": "问要不要加热，B 回答不用",
+              "choices": [
+                "问要不要加热，B 回答不用",
+                "问要不要袋子，B 回答不用",
+                "问身体好不好，B 回答没事"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "问要不要加热，B 回答不用": "店员问要不要加热，B 用「大丈夫です」客气地表示不用。",
+                "问要不要袋子，B 回答不用": "问袋子是「袋いりますか」，「温めますか」问的是加热。",
+                "问身体好不好，B 回答没事": "关心身体说「大丈夫ですか」，这里店员说的是「温めますか」。"
+              },
+              "feedback": "A：温めますか。　B：いいえ、大丈夫です。\nA：需要加热吗？　B：不用了，没关系。\n不想加热时，回答「いいえ、大丈夫です」就是客气地说“不用了”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d17f3ad21427cd3d3817452783b58b19",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "このご飯、温めますか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "需要加热吗？（便利店店员问话）",
+              "choices": [
+                "需要加热吗？（便利店店员问话）",
+                "需要塑料袋吗？（便利店店员问话）",
+                "需要加一双筷子吗？（确认餐具）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "需要塑料袋吗？（便利店店员问话）": "询问要不要塑料袋说「袋いりますか」，「温めますか」是店员确认食物要不要加热。",
+                "需要加一双筷子吗？（确认餐具）": "句中没有提到餐具，「温めますか」用来询问买的面包、饭菜等食品要不要微波加热。"
+              },
+              "feedback": "このご飯、温めますか。\n这份米饭需要加热吗？\n在便利店买热食、面包或饭菜结账时，店员常问「温めますか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2a233f10a1e913b537db40f4ce3daee5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：魚ですね。温めますか。\nB：いいえ、これでいいです。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "需要加热吗？（便利店店员问话）",
+              "choices": [
+                "需要加热吗？（便利店店员问话）",
+                "这样可以吗？（向对方确认意见）",
+                "这样就好了（顾客表示不用麻烦）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "这样可以吗？（向对方确认意见）": "询问“这样可以吗”应说「これでいいですか」，A 句是店员在询问食品要不要加热。",
+                "这样就好了（顾客表示不用麻烦）": "表达“这样就好”的是 B 句的「これでいいです」，A 句的「温めますか」是在问要不要加热。"
+              },
+              "feedback": "A：魚ですね。温めますか。\nB：いいえ、これでいいです。\nA：是一份鱼，对吧。需要加热吗？　B：不用了，这样就行。\n店员问要不要加热食物时，若不加热可用「〜でいいです」或「大丈夫です」礼貌回应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:a880e722ec109c4f99aa52e724683047",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 12,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "5c4471d3905ce67699c0a84cb5da43fbc0465d0af797888535cb37fc21bc9b2f": {
+            "background_glosses": []
+          },
+          "a568ea655d59d0d5e7553b7980c693711734ca21febd1f215365d3aef0c1ec59": {
+            "background_glosses": []
+          },
+          "8a6cf4b74c06d77471be5f56eef9c546e84ec348089cc5e721d0da63c2083a57": {
+            "background_glosses": []
+          },
+          "4cf063561d9cf5b99cf060bf1ef2a7ff969dd8963734380c6c3d45caa3a6fadf": {
+            "background_glosses": []
+          },
+          "205fefcd157eb0bc258bb8b9321f8180c4d70c310ba2430e37839ecbc8408ba0": {
+            "background_glosses": []
+          },
+          "423483752aec59a703a19a3259711ad35d20013ff5ad17c7b166d31eca865d70": {
+            "background_glosses": []
+          },
+          "8e32d36bef96b27811eedcbf28f86f2d6639c49138f386f3c8273a5d8ebb1423": {
+            "background_glosses": []
+          },
+          "74a6e973524ae4c28b264416654bed81d67365d67b517f39f150ffde5b450f47": {
+            "background_glosses": []
+          },
+          "7e0f88d32056b912810d34b4b0f8108b2f685e47b2e5a8d14c32028b11f47629": {
+            "background_glosses": []
+          },
+          "2c1f943de4a8e6756ac6caee810a45b2c7ead1ddf7d4c80301a63e4821f7caf3": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "293b41a763218b16c0665aae20ac18b0463f89e34032c329f6b1fd86852d6c26": {
+            "item_fingerprint": "293b41a763218b16c0665aae20ac18b0463f89e34032c329f6b1fd86852d6c26",
+            "item_revision": "expression-20261129-v1",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "A：こちら、温めますか。\nB：はい、お願いします。",
+                  "task": "句中「温めますか」对应本课的什么作用？",
+                  "answer": "店员问食物需不需要加热",
+                  "choices": [
+                    "店员问食物需不需要加热",
+                    "店员问要不要再买一份",
+                    "店员问要不要加冰块"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员问食物需不需要加热": "买便当或热食结账时，店员会这样确认要不要加热。",
+                    "店员问要不要再买一份": "句中未涉及加购，只是在问要不要放微波炉加热。",
+                    "店员问要不要加冰块": "本词意思是加热，与加冰冷饮正好相反。"
+                  },
+                  "feedback": "A：こちら、温めますか。　B：はい、お願いします。\nA：这个需要加热吗？　B：好的，麻烦加热一下。\n买食物结账听到「温めますか」，需要加热直接回「お願いします」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:5c294a5eaf5defc4999dd4130ec273ba",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 6,
+                        "end": 11,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:expression:onegai_shimasu",
+                      "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "A：ご飯、温めますか。\nB：いいえ、そのままでいいです。",
+                  "task": "句中「温めますか」对应本课的什么作用？",
+                  "answer": "确认要不要把饭菜加热",
+                  "choices": [
+                    "确认米饭要大份还是小份",
+                    "确认要不要把饭菜加热",
+                    "确认需不需要餐具筷子"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "确认要不要把饭菜加热": "店员问要不要加热，B 回答照原样就行、不用加热。",
+                    "确认米饭要大份还是小份": "这句问的是冷热加热问题，不涉及分量大小。",
+                    "确认需不需要餐具筷子": "句中没有餐具一词，只是确认是否帮忙加热。"
+                  },
+                  "feedback": "A：ご飯、温めますか。　B：いいえ、そのままでいいです。\nA：饭需要加热吗？　B：不用，照原样就好。\n不想加热直接带走时，听懂后回「そのままでいいです」最地道。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:665ddb4ffb7e286a87bb3e13cf28bde5",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 5,
+                        "end": 10,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:determiners",
+                      "grammar:particle_de:location",
+                      "grammar:state:mama",
+                      "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                      "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "店员问「温めますか」，想带回家再热回「そのままでいいです」。对不对？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "对，表示不用加热照原样",
+                  "choices": [
+                    "对，表示不用加热照原样",
+                    "不对，这句表示请立刻加热",
+                    "不对，这句表示不买了退货"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，表示不用加热照原样": "「そのままでいいです」表示保持原样即可，不用店员加热。",
+                    "不对，这句表示请立刻加热": "想加热应说「お願いします」，照原样表示不加热。",
+                    "不对，这句表示不买了退货": "这只是拒绝加热服务，并不是要取消购买。"
+                  },
+                  "feedback": "A：温めますか。　B：そのままでいいです。\nA：需要加热吗？　B：照原样就好（不用加热）。\n打算回家自己热或直接冷吃时，用「そのままでいいです」礼貌回应。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:1191e76e5f42c331a53fb92e941abe32",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 4,
+                        "end": 9,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:determiners",
+                      "grammar:particle_de:location",
+                      "grammar:state:mama",
+                      "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "customer_service"
+                  }
+                },
+                {
+                  "prompt": "买完冰咖啡结账，自己想请店员加热面包却问「温めますか」。对不对？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "不对，这是店员问顾客的话",
+                  "choices": [
+                    "对，顾客请人加热都这样问",
+                    "不对，这是店员问顾客的话",
+                    "对，意思是这里有微波炉吗"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，这是店员问顾客的话": "顾客主动请店员加热应说请帮我加热，不能用店员问句。",
+                    "对，顾客请人加热都这样问": "这句主语是说话人去加热，顾客说会听起来像你要替店员热。",
+                    "对，意思是这里有微波炉吗": "句中问的是“要加热吗”，不是询问有没有设备。"
+                  },
+                  "feedback": "すみません、温めてください。\n打扰一下，请帮我加热一下。\n「温めますか」是店员对顾客的问话，顾客听懂回应即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:ea54e8899f0efefae32b171a8bdb33a3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 21,
+                        "end": 26,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "店员问「温めますか」，两种正确回应分别对应什么意思？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "要加热说麻烦了，不要说照原样",
+                  "choices": [
+                    "要加热说麻烦了，不要说照原样",
+                    "要加热说不用了，不要说麻烦了",
+                    "不管要不要都只说欢迎光临"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "要加热说麻烦了，不要说照原样": "需要回「お願いします」，不加热回「そのままでいいです」。",
+                    "要加热说不用了，不要说麻烦了": "两个回应刚好说反了，会让店员做出相反操作。",
+                    "不管要不要都只说欢迎光临": "欢迎光临是店员说的，顾客要明确回答加不加热。"
+                  },
+                  "feedback": "A：温めますか。　B：お願いします。／そのままでいいです。\nA：需要加热吗？　B：麻烦加热。／照原样就好。\n记住这一组一正一反的回应，在便利店买食物就能轻松应对。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "nuance_contrast",
+                    "context_id": "context:f6dbb6bfa2ee6ff9feb2256a5d3ff28e",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 4,
+                        "end": 9,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "同样在便利店结账，听到「温めますか」时店员关注的是什么？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "食物要不要加热，而非袋子",
+                  "choices": [
+                    "要不要塑料袋，而非食物温度",
+                    "食物要不要加热，而非袋子",
+                    "要不要分开结账，而非加热"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "食物要不要加热，而非袋子": "本句确认要不要微波加热，问袋子则是另外一句。",
+                    "要不要塑料袋，而非食物温度": "问要不要购物袋的说法不同，本句只和加热有关。",
+                    "要不要分开结账，而非加热": "分开结账不会用「温めますか」来询问。"
+                  },
+                  "feedback": "こちら、温めますか。\n这个需要加热吗？\n便利店结账常连问两句：要不要袋子，以及食物要不要加热。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "nuance_contrast",
+                    "context_id": "context:1128019d4934b86df0db2d5bbaf5e222",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 12,
+                        "end": 17,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "customer_service"
+                  }
+                },
+                {
+                  "prompt": "A：このパン、温めますか。\nB：はい。",
+                  "task": "句中「温めますか」对应本课的什么作用？",
+                  "answer": "店员问面包要不要加热",
+                  "choices": [
+                    "店员问面包要不要加热",
+                    "店员问要不要袋子",
+                    "店员问要买几个面包"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员问面包要不要加热": "「温めますか」是店员问要不要帮你把食物加热，B 回答“要”。",
+                    "店员问要不要袋子": "问要不要袋子是「袋いりますか」，这里说的是加热。",
+                    "店员问要买几个面包": "问数量要用「いくつ」之类的说法，句中没有问数量。"
+                  },
+                  "feedback": "A：このパン、温めますか。　B：はい。\nA：这个面包要加热吗？　B：要。\n便利店买面包、便当等，店员常问「温めますか」，要加热就回答「はい」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:9652dab919032ddd486c4c601d26ec99",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 12,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "A：温めますか。\nB：いいえ、大丈夫です。",
+                  "task": "句中「温めますか」对应本课的什么作用？",
+                  "answer": "问要不要加热，B 回答不用",
+                  "choices": [
+                    "问要不要加热，B 回答不用",
+                    "问要不要袋子，B 回答不用",
+                    "问身体好不好，B 回答没事"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "问要不要加热，B 回答不用": "店员问要不要加热，B 用「大丈夫です」客气地表示不用。",
+                    "问要不要袋子，B 回答不用": "问袋子是「袋いりますか」，「温めますか」问的是加热。",
+                    "问身体好不好，B 回答没事": "关心身体说「大丈夫ですか」，这里店员说的是「温めますか」。"
+                  },
+                  "feedback": "A：温めますか。　B：いいえ、大丈夫です。\nA：需要加热吗？　B：不用了，没关系。\n不想加热时，回答「いいえ、大丈夫です」就是客气地说“不用了”。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:d17f3ad21427cd3d3817452783b58b19",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 7,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "このご飯、温めますか。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "需要加热吗？（便利店店员问话）",
+                  "choices": [
+                    "需要加热吗？（便利店店员问话）",
+                    "需要塑料袋吗？（便利店店员问话）",
+                    "需要加一双筷子吗？（确认餐具）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "需要塑料袋吗？（便利店店员问话）": "询问要不要塑料袋说「袋いりますか」，「温めますか」是店员确认食物要不要加热。",
+                    "需要加一双筷子吗？（确认餐具）": "句中没有提到餐具，「温めますか」用来询问买的面包、饭菜等食品要不要微波加热。"
+                  },
+                  "feedback": "このご飯、温めますか。\n这份米饭需要加热吗？\n在便利店买热食、面包或饭菜结账时，店员常问「温めますか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:2a233f10a1e913b537db40f4ce3daee5",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 5,
+                        "end": 10,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：魚ですね。温めますか。\nB：いいえ、これでいいです。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "需要加热吗？（便利店店员问话）",
+                  "choices": [
+                    "需要加热吗？（便利店店员问话）",
+                    "这样可以吗？（向对方确认意见）",
+                    "这样就好了（顾客表示不用麻烦）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "这样可以吗？（向对方确认意见）": "询问“这样可以吗”应说「これでいいですか」，A 句是店员在询问食品要不要加热。",
+                    "这样就好了（顾客表示不用麻烦）": "表达“这样就好”的是 B 句的「これでいいです」，A 句的「温めますか」是在问要不要加热。"
+                  },
+                  "feedback": "A：魚ですね。温めますか。\nB：いいえ、これでいいです。\nA：是一份鱼，对吧。需要加热吗？　B：不用了，这样就行。\n店员问要不要加热食物时，若不加热可用「〜でいいです」或「大丈夫です」礼貌回应。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:a880e722ec109c4f99aa52e724683047",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 12,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ]
+            },
+            "contexts": {
+              "5c4471d3905ce67699c0a84cb5da43fbc0465d0af797888535cb37fc21bc9b2f": {
+                "background_glosses": []
+              },
+              "a568ea655d59d0d5e7553b7980c693711734ca21febd1f215365d3aef0c1ec59": {
+                "background_glosses": []
+              },
+              "8a6cf4b74c06d77471be5f56eef9c546e84ec348089cc5e721d0da63c2083a57": {
+                "background_glosses": []
+              },
+              "4cf063561d9cf5b99cf060bf1ef2a7ff969dd8963734380c6c3d45caa3a6fadf": {
+                "background_glosses": []
+              },
+              "205fefcd157eb0bc258bb8b9321f8180c4d70c310ba2430e37839ecbc8408ba0": {
+                "background_glosses": []
+              },
+              "423483752aec59a703a19a3259711ad35d20013ff5ad17c7b166d31eca865d70": {
+                "background_glosses": []
+              },
+              "8e32d36bef96b27811eedcbf28f86f2d6639c49138f386f3c8273a5d8ebb1423": {
+                "background_glosses": []
+              },
+              "74a6e973524ae4c28b264416654bed81d67365d67b517f39f150ffde5b450f47": {
+                "background_glosses": []
+              },
+              "7e0f88d32056b912810d34b4b0f8108b2f685e47b2e5a8d14c32028b11f47629": {
+                "background_glosses": []
+              },
+              "2c1f943de4a8e6756ac6caee810a45b2c7ead1ddf7d4c80301a63e4821f7caf3": {
+                "background_glosses": []
+              }
+            }
+          },
+          "c090732e397424537c40c18f2fbdb65c57dfcb6ebd182e8f3bf85f17bc00591b": {
+            "item_fingerprint": "c090732e397424537c40c18f2fbdb65c57dfcb6ebd182e8f3bf85f17bc00591b",
+            "item_revision": "expression-20261129-v1-land52e1-am1",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "A：こちら、温めますか。\nB：はい、お願いします。",
+                  "task": "句中「温めますか」对应本课的什么作用？",
+                  "answer": "店员问食物需不需要加热",
+                  "choices": [
+                    "店员问食物需不需要加热",
+                    "店员问要不要再买一份",
+                    "店员问要不要加冰块"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员问食物需不需要加热": "买便当或热食结账时，店员会这样确认要不要加热。",
+                    "店员问要不要再买一份": "句中未涉及加购，只是在问要不要放微波炉加热。",
+                    "店员问要不要加冰块": "本词意思是加热，与加冰冷饮正好相反。"
+                  },
+                  "feedback": "A：こちら、温めますか。　B：はい、お願いします。\nA：这个需要加热吗？　B：好的，麻烦加热一下。\n买食物结账听到「温めますか」，需要加热直接回「お願いします」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:5c294a5eaf5defc4999dd4130ec273ba",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 6,
+                        "end": 11,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:expression:onegai_shimasu",
+                      "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "A：ご飯、温めますか。\nB：いいえ、そのままでいいです。",
+                  "task": "句中「温めますか」对应本课的什么作用？",
+                  "answer": "确认要不要把饭菜加热",
+                  "choices": [
+                    "确认米饭要大份还是小份",
+                    "确认要不要把饭菜加热",
+                    "确认需不需要餐具筷子"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "确认要不要把饭菜加热": "店员问要不要加热，B 回答照原样就行、不用加热。",
+                    "确认米饭要大份还是小份": "这句问的是冷热加热问题，不涉及分量大小。",
+                    "确认需不需要餐具筷子": "句中没有餐具一词，只是确认是否帮忙加热。"
+                  },
+                  "feedback": "A：ご飯、温めますか。　B：いいえ、そのままでいいです。\nA：饭需要加热吗？　B：不用，照原样就好。\n不想加热直接带走时，听懂后回「そのままでいいです」最地道。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:665ddb4ffb7e286a87bb3e13cf28bde5",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 5,
+                        "end": 10,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:determiners",
+                      "grammar:particle_de:location",
+                      "grammar:state:mama",
+                      "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                      "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "店员问「温めますか」，想带回家再热回「そのままでいいです」。对不对？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "对，表示不用加热照原样",
+                  "choices": [
+                    "对，表示不用加热照原样",
+                    "不对，这句表示请立刻加热",
+                    "不对，这句表示不买了退货"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，表示不用加热照原样": "「そのままでいいです」表示保持原样即可，不用店员加热。",
+                    "不对，这句表示请立刻加热": "想加热应说「お願いします」，照原样表示不加热。",
+                    "不对，这句表示不买了退货": "这只是拒绝加热服务，并不是要取消购买。"
+                  },
+                  "feedback": "A：温めますか。　B：そのままでいいです。\nA：需要加热吗？　B：照原样就好（不用加热）。\n打算回家自己热或直接冷吃时，用「そのままでいいです」礼貌回应。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:1191e76e5f42c331a53fb92e941abe32",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 4,
+                        "end": 9,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:determiners",
+                      "grammar:particle_de:location",
+                      "grammar:state:mama",
+                      "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "customer_service"
+                  }
+                },
+                {
+                  "prompt": "买完冰咖啡结账，自己想请店员加热面包却问「温めますか」。对不对？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "不对，这是店员问顾客的话",
+                  "choices": [
+                    "对，顾客请人加热都这样问",
+                    "不对，这是店员问顾客的话",
+                    "对，意思是这里有微波炉吗"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，这是店员问顾客的话": "顾客主动请店员加热应说请帮我加热，不能用店员问句。",
+                    "对，顾客请人加热都这样问": "这句主语是说话人去加热，顾客说会听起来像你要替店员热。",
+                    "对，意思是这里有微波炉吗": "句中问的是“要加热吗”，不是询问有没有设备。"
+                  },
+                  "feedback": "すみません、温めてください。\n打扰一下，请帮我加热一下。\n「温めますか」是店员对顾客的问话，顾客听懂回应即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:ea54e8899f0efefae32b171a8bdb33a3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 21,
+                        "end": 26,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "店员问「温めますか」，两种正确回应分别对应什么意思？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "要加热说麻烦了，不要说照原样",
+                  "choices": [
+                    "要加热说麻烦了，不要说照原样",
+                    "要加热说不用了，不要说麻烦了",
+                    "不管要不要都只说欢迎光临"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "要加热说麻烦了，不要说照原样": "需要回「お願いします」，不加热回「そのままでいいです」。",
+                    "要加热说不用了，不要说麻烦了": "两个回应刚好说反了，会让店员做出相反操作。",
+                    "不管要不要都只说欢迎光临": "欢迎光临是店员说的，顾客要明确回答加不加热。"
+                  },
+                  "feedback": "A：温めますか。　B：お願いします。／そのままでいいです。\nA：需要加热吗？　B：麻烦加热。／照原样就好。\n记住这一组一正一反的回应，在便利店买食物就能轻松应对。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "nuance_contrast",
+                    "context_id": "context:f6dbb6bfa2ee6ff9feb2256a5d3ff28e",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 4,
+                        "end": 9,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "同样在便利店结账，听到「温めますか」时店员关注的是什么？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "食物要不要加热，而非袋子",
+                  "choices": [
+                    "要不要塑料袋，而非食物温度",
+                    "食物要不要加热，而非袋子",
+                    "要不要分开结账，而非加热"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "食物要不要加热，而非袋子": "本句确认要不要微波加热，问袋子则是另外一句。",
+                    "要不要塑料袋，而非食物温度": "问要不要购物袋的说法不同，本句只和加热有关。",
+                    "要不要分开结账，而非加热": "分开结账不会用「温めますか」来询问。"
+                  },
+                  "feedback": "こちら、温めますか。\n这个需要加热吗？\n便利店结账常连问两句：要不要袋子，以及食物要不要加热。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "nuance_contrast",
+                    "context_id": "context:1128019d4934b86df0db2d5bbaf5e222",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 12,
+                        "end": 17,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "customer_service"
+                  }
+                },
+                {
+                  "prompt": "A：このパン、温めますか。\nB：はい。",
+                  "task": "句中「温めますか」对应本课的什么作用？",
+                  "answer": "店员问面包要不要加热",
+                  "choices": [
+                    "店员问面包要不要加热",
+                    "店员问要不要袋子",
+                    "店员问要买几个面包"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员问面包要不要加热": "「温めますか」是店员问要不要帮你把食物加热，B 回答“要”。",
+                    "店员问要不要袋子": "问要不要袋子是「袋いりますか」，这里说的是加热。",
+                    "店员问要买几个面包": "问数量要用「いくつ」之类的说法，句中没有问数量。"
+                  },
+                  "feedback": "A：このパン、温めますか。　B：はい。\nA：这个面包要加热吗？　B：要。\n便利店买面包、便当等，店员常问「温めますか」，要加热就回答「はい」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:9652dab919032ddd486c4c601d26ec99",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 12,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "A：温めますか。\nB：いいえ、大丈夫です。",
+                  "task": "句中「温めますか」对应本课的什么作用？",
+                  "answer": "问要不要加热，B 回答不用",
+                  "choices": [
+                    "问要不要加热，B 回答不用",
+                    "问要不要袋子，B 回答不用",
+                    "问身体好不好，B 回答没事"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "问要不要加热，B 回答不用": "店员问要不要加热，B 用「大丈夫です」客气地表示不用。",
+                    "问要不要袋子，B 回答不用": "问袋子是「袋いりますか」，「温めますか」问的是加热。",
+                    "问身体好不好，B 回答没事": "关心身体说「大丈夫ですか」，这里店员说的是「温めますか」。"
+                  },
+                  "feedback": "A：温めますか。　B：いいえ、大丈夫です。\nA：需要加热吗？　B：不用了，没关系。\n不想加热时，回答「いいえ、大丈夫です」就是客气地说“不用了”。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:d17f3ad21427cd3d3817452783b58b19",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 7,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "このご飯、温めますか。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "需要加热吗？（便利店店员问话）",
+                  "choices": [
+                    "需要加热吗？（便利店店员问话）",
+                    "需要塑料袋吗？（便利店店员问话）",
+                    "需要加一双筷子吗？（确认餐具）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "需要塑料袋吗？（便利店店员问话）": "询问要不要塑料袋说「袋いりますか」，「温めますか」是店员确认食物要不要加热。",
+                    "需要加一双筷子吗？（确认餐具）": "句中没有提到餐具，「温めますか」用来询问买的面包、饭菜等食品要不要微波加热。"
+                  },
+                  "feedback": "このご飯、温めますか。\n这份米饭需要加热吗？\n在便利店买热食、面包或饭菜结账时，店员常问「温めますか」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:2a233f10a1e913b537db40f4ce3daee5",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 5,
+                        "end": 10,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：魚ですね。温めますか。\nB：いいえ、これでいいです。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "需要加热吗？（便利店店员问话）",
+                  "choices": [
+                    "需要加热吗？（便利店店员问话）",
+                    "这样可以吗？（向对方确认意见）",
+                    "这样就好了（顾客表示不用麻烦）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "这样可以吗？（向对方确认意见）": "询问“这样可以吗”应说「これでいいですか」，A 句是店员在询问食品要不要加热。",
+                    "这样就好了（顾客表示不用麻烦）": "表达“这样就好”的是 B 句的「これでいいです」，A 句的「温めますか」是在问要不要加热。"
+                  },
+                  "feedback": "A：魚ですね。温めますか。\nB：いいえ、これでいいです。\nA：是一份鱼，对吧。需要加热吗？　B：不用了，这样就行。\n店员问要不要加热食物时，若不加热可用「〜でいいです」或「大丈夫です」礼貌回应。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:a880e722ec109c4f99aa52e724683047",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 12,
+                        "quote": "温めますか"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ]
+            },
+            "contexts": {
+              "5c4471d3905ce67699c0a84cb5da43fbc0465d0af797888535cb37fc21bc9b2f": {
+                "background_glosses": []
+              },
+              "a568ea655d59d0d5e7553b7980c693711734ca21febd1f215365d3aef0c1ec59": {
+                "background_glosses": []
+              },
+              "8a6cf4b74c06d77471be5f56eef9c546e84ec348089cc5e721d0da63c2083a57": {
+                "background_glosses": []
+              },
+              "4cf063561d9cf5b99cf060bf1ef2a7ff969dd8963734380c6c3d45caa3a6fadf": {
+                "background_glosses": []
+              },
+              "205fefcd157eb0bc258bb8b9321f8180c4d70c310ba2430e37839ecbc8408ba0": {
+                "background_glosses": []
+              },
+              "423483752aec59a703a19a3259711ad35d20013ff5ad17c7b166d31eca865d70": {
+                "background_glosses": []
+              },
+              "8e32d36bef96b27811eedcbf28f86f2d6639c49138f386f3c8273a5d8ebb1423": {
+                "background_glosses": []
+              },
+              "74a6e973524ae4c28b264416654bed81d67365d67b517f39f150ffde5b450f47": {
+                "background_glosses": []
+              },
+              "7e0f88d32056b912810d34b4b0f8108b2f685e47b2e5a8d14c32028b11f47629": {
+                "background_glosses": []
+              },
+              "2c1f943de4a8e6756ac6caee810a45b2c7ead1ddf7d4c80301a63e4821f7caf3": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }

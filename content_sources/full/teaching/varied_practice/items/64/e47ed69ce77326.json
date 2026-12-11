@@ -1,0 +1,1207 @@
+{
+        "item_fingerprint": "9441c527eacfe7a83d5e227e05168ca24cadb7c9b13f5419c370811af18a64b9",
+        "item_revision": "grammar-20261207-v1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "弟に私が白い花をあげました。",
+              "task": "句中「弟に私が」对应本课的什么作用？",
+              "answer": "即使接收方提前，靠「に」和「が」仍锁死“我给弟弟”",
+              "choices": [
+                "即使接收方提前，靠「に」和「が」仍锁死“我给弟弟”",
+                "因为「弟」排在最前面，意思变成“弟弟给了我”",
+                "必须把「弟に」移到「花を」后面句子才算正确",
+                "句尾谓语「あげました」失去了过去时态作用"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "即使接收方提前，靠「に」和「が」仍锁死“我给弟弟”": "日语靠格助词挂牌锚定角色，「が」标施动者“我”，「に」标接收者“弟弟”，先后调换角色不变。",
+                "因为「弟」排在最前面，意思变成“弟弟给了我”": "不能按中文位置先后猜主宾；只要「弟」挂着「に」，它就永远是接收者而非主语。",
+                "必须把「弟に」移到「花を」后面句子才算正确": "日语谓语必须殿后，但句内带不同助词的成分位置本来就可以灵活调整。",
+                "句尾谓语「あげました」失去了过去时态作用": "无论前面宾语对象怎么调序，句尾的核心谓语「あげました」始终完整承担时态和礼貌体。"
+              },
+              "feedback": "弟に私が白い花をあげました。\n我把白花给了弟弟。\n日语靠「が／に／を」挂牌认角色，不死靠位置顺序硬猜谁对谁做。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e95ff4be90e01d78826459c3e10cfe92",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "弟に私が"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "particle_swapped_order"
+              }
+            },
+            {
+              "prompt": "図書館で借りた本をまだ読んでいません。",
+              "task": "句中「読んでいません」对应本课的什么作用？",
+              "answer": "放在句尾的核心谓语，统一锁定全句“还没读”的礼貌否定",
+              "choices": [
+                "放在句尾的核心谓语，统一锁定全句“还没读”的礼貌否定",
+                "只修饰前面的「本」，意思是“在图书馆没借到的书”",
+                "因为前面是「借りた」，所以这句只能理解成肯定“读过了”",
+                "必须放到句首紧跟「図書館で」前面才符合语序"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "放在句尾的核心谓语，统一锁定全句“还没读”的礼貌否定": "核心谓语永远殿后，全句“到底读没读、现在状态如何、礼不礼貌”全由句尾「読んでいません」决定。",
+                "只修饰前面的「本」，意思是“在图书馆没借到的书”": "借书动作在「借りた本」里已用肯定普通体修饰完了，句尾「読んでいません」管的是“还没读”。",
+                "因为前面是「借りた」，所以这句只能理解成肯定“读过了”": "左分支定语里的过去时「借りた」只管“借过”，不决定主句谓语是肯定还是否定。",
+                "必须放到句首紧跟「図書館で」前面才符合语序": "日语绝不能像中文那样把主句动词提到前面，核心谓语必须压在句尾。"
+              },
+              "feedback": "図書館で借りた本をまだ読んでいません。\n在图书馆借的书还没读。\n日语谓语殿后，哪怕前面借书用了「借りた」，整句的否定与状态仍由句尾谓语决定。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:140f93daafd6ce9f842581b177590666",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "quote": "読んでいません"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "predicate_final_not_yet"
+              }
+            },
+            {
+              "prompt": "父が毎日飲むお茶はこれです。",
+              "task": "句中「飲むお茶」在这句话里表达什么？",
+              "answer": "用动词普通体「飲む」直接左置修饰“每天喝的茶”",
+              "choices": [
+                "用动词普通体「飲む」直接左置修饰“每天喝的茶”",
+                "错误地省掉了「の」，正确应该写成「飲むのお茶」",
+                "意思变成“茶每天都会被爸爸拿去卖”",
+                "表示礼貌地邀请别人“请每天喝这杯茶”"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "用动词普通体「飲む」直接左置修饰“每天喝的茶”": "表示习惯动作的动词普通体「飲む」直接放在名词「お茶」左边作定语，不加「の」也不变礼貌体。",
+                "错误地省掉了「の」，正确应该写成「飲むのお茶」": "受中文“的”影响才会在动词和名词间多加「の」，日语里这样写是典型的错句。",
+                "意思变成“茶每天都会被爸爸拿去卖”": "句中动词是「飲む」（喝），并没有买卖的意思，是“爸爸每天喝的茶”。",
+                "表示礼貌地邀请别人“请每天喝这杯茶”": "句中没有「ください」或「ませんか」，「飲む」是左分支修饰从句里的普通体。"
+              },
+              "feedback": "父が毎日飲むお茶はこれです。\n爸爸每天喝的茶是这个。\n从句谓语用普通体「飲む」直接连名词「お茶」，中间不插「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:449a1017255b2ea95a83208dc9d285cb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "飲むお茶"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "habitual_left_branch"
+              }
+            },
+            {
+              "prompt": "公園で遊んだ子供が家へ帰りました。",
+              "task": "句中「公園で遊んだ子供」对应本课的什么作用？",
+              "answer": "把场所「公園で」和过去普通体包进左边定语修饰“孩子”",
+              "choices": [
+                "把场所「公園で」和过去普通体包进左边定语修饰“孩子”",
+                "因为「遊んだ」放前面，意思是“孩子还没去公园玩”",
+                "句子缺少主句动词，只是一串名词词组",
+                "必须把「公園で」甩到「帰りました」后面才通顺"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "把场所「公園で」和过去普通体包进左边定语修饰“孩子”": "包含地点「公園で」和动词「遊んだ」在内的整个修饰成分，100% 放在「子供」左边作主语部分。",
+                "因为「遊んだ」放前面，意思是“孩子还没去公园玩”": "「遊んだ」是过去普通体，意思是“在公园玩过的（孩子）”，不是还没玩。",
+                "句子缺少主句动词，只是一串名词词组": "全句真正的核心主句谓语「帰りました」殿后压阵，是一个完整句。",
+                "必须把「公園で」甩到「帰りました」后面才通顺": "日语绝不能把修饰语或地点后置在主句谓语后面，所有修饰均须左置。"
+              },
+              "feedback": "公園で遊んだ子供が家へ帰りました。\n在公园玩耍的孩子回家了。\n哪怕定语里带着地点「公園で」，也一律放在被修饰名词「子供」左边。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f782a6ca635b25b261a709e275c0aac3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "公園で遊んだ子供"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "nested_de_modifier"
+              }
+            },
+            {
+              "prompt": "「昨日買った本」と「先生の本」",
+              "task": "句中「昨日買った本」在这句话里表达什么？",
+              "answer": "动词普通体直接连名词不加「の」，与名词＋「の」不同",
+              "choices": [
+                "动词普通体直接连名词不加「の」，与名词＋「の」不同",
+                "前组漏掉了「の」，应该和后组一样加上「の」才规范",
+                "前组表示“明天的书”，后组表示“昨天写的书”"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "动词普通体直接连名词不加「の」，与名词＋「の」不同": "「先生」是名词所以要加「の」作「先生の本」；「買った」是动词普通体，必须直接连「本」，禁加「の」。",
+                "前组漏掉了「の」，应该和后组一样加上「の」才规范": "把「昨日買った本」改成「昨日買ったの本」是中文母语者最常踩的冗余加「の」错句。",
+                "前组表示“明天的书”，后组表示“昨天写的书”": "「昨日」是昨天，「先生の本」意为老师的书，两者意思均不相干。"
+              },
+              "feedback": "「昨日買った本」／「先生の本」\n昨天买的书（不加の）／老师的书（名词＋の＋名词）\n动词／い形直连名词不加「の」，只有名词之间才用「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:360fdc7ad90db58c51c7bbabd7681f96",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 7,
+                    "quote": "昨日買った本"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_verb_vs_noun_no"
+              }
+            },
+            {
+              "prompt": "「私が友達に本をあげました。」と「友達に私が本をあげました。」",
+              "task": "句中「友達に私が」在这句话里表达什么？",
+              "answer": "靠格助词锚定角色，调序后仍和前句一样指“我给朋友书”",
+              "choices": [
+                "靠格助词锚定角色，调序后仍和前句一样指“我给朋友书”",
+                "由于调换了前两项位置，意思反过来变成“朋友给我书”",
+                "只有前句语序合法，后句违背了日语谓语殿后铁律"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "靠格助词锚定角色，调序后仍和前句一样指“我给朋友书”": "只要「私が」和「友達に」上的助词牌子没换，两句的动作施受角色 100% 相同。",
+                "由于调换了前两项位置，意思反过来变成“朋友给我书”": "日语不靠词序前后决定主宾，接收者一直由「に」标定，施动者由「が」标定。",
+                "只有前句语序合法，后句违背了日语谓语殿后铁律": "两句的谓语「あげました」都在句尾殿后，句内成分靠助词锚定均完全合法。"
+              },
+              "feedback": "「私が友達に本をあげました。」／「友達に私が本をあげました。」\n我把书给了朋友。（两句意思相同）\n助词「が／に／を」像行李牌一样锁死角色，核心谓语稳居句尾即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:e5aa145bb194601ebafb5324e3c5bbb0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 22,
+                    "quote": "友達に私が"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_role_invariance"
+              }
+            },
+            {
+              "prompt": "「新しい靴」と「駅の前の店」",
+              "task": "句中「新しい靴」在这句话里表达什么？",
+              "answer": "い形容词直接左接名词不加「の」，后组名词间才用「の」",
+              "choices": [
+                "い形容词直接左接名词不加「の」，后组名词间才用「の」",
+                "前组其实也可以随便写成「新しいの靴」来表强调",
+                "后组中的「駅の前の」必须移到「店」右边才自然"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "い形容词直接左接名词不加「の」，后组名词间才用「の」": "い形容词「新しい」直接修饰名词「靴」，禁加「の」；后组「駅」「前」「店」全是名词，故用「の」串联。",
+                "前组其实也可以随便写成「新しいの靴」来表强调": "日语不存在「新しいの靴」的说法，い形容词修饰名词时绝不能插「の」。",
+                "后组中的「駅の前の」必须移到「店」右边才自然": "日语是严格的全左分支修饰语言，定语绝不能放在被修饰名词的右边。"
+              },
+              "feedback": "「新しい靴」／「駅の前の店」\n新鞋子（い形直连）／车站前的店（名词＋の＋名词）\n看见中文里的“的”，先分清前面是名词还是动词／い形容词。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:92ff9b75b04848464d8aaa72b4f83e83",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 5,
+                    "quote": "新しい靴"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_iadj_vs_noun_no"
+              }
+            },
+            {
+              "prompt": "友達に「昨日、駅の前の店で買った本を読みました。」と言った。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "得体，完美遵守左分支修饰、不加多余「の」与谓语殿后",
+              "choices": [
+                "得体，完美遵守左分支修饰、不加多余「の」与谓语殿后",
+                "不妥，在「買った」和「本」之间少加了一个「の」",
+                "不妥，应该把谓语「読みました」放到「昨日」后面"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，完美遵守左分支修饰、不加多余「の」与谓语殿后": "「駅の前の店」用「の」连名词，「買った本」动词直连不加「の」，谓语「読みました」压尾，三大支柱全对。",
+                "不妥，在「買った」和「本」之间少加了一个「の」": "如果加上「の」变成「買ったの本」，反而违背了日语动词直接修饰名词的铁律。",
+                "不妥，应该把谓语「読みました」放到「昨日」后面": "把动词提到「昨日」后面是中文语序直译，日语核心谓语必须留在句尾。"
+              },
+              "feedback": "友達に「昨日、駅の前の店で買った本を読みました。」と言った。\n对朋友说道“昨天读了在车站前的店里买的书”。\n左分支修饰全部放左边、动词直连不加「の」、核心谓语殿后。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:fe41b60acecdd05cee6750167c0c03c9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "quote": "買った本"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_correct_left_branch"
+              }
+            },
+            {
+              "prompt": "友達に「昨日買ったの本を読みました。」と書いた。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "不妥，受中文“的”影响在动词普通体后多加了「の」",
+              "choices": [
+                "不妥，受中文“的”影响在动词普通体后多加了「の」",
+                "得体，「買った」后必须加「の」才能连接名词「本」",
+                "不妥，应该把「買った」改成礼貌体「買いましたの本」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，受中文“的”影响在动词普通体后多加了「の」": "动词普通体「買った」直接放在「本」前面即可修饰，受中文“昨天买的书”影响多加「の」是典型病句。",
+                "得体，「買った」后必须加「の」才能连接名词「本」": "名词修饰名词才加「の」，动词与い形容词修饰名词时「の」多余且不合语法。",
+                "不妥，应该把「買った」改成礼貌体「買いましたの本」": "修饰名词的从句不仅不能加「の」，动词还必须用普通体「買った」，不能用礼貌体「買いました」。"
+              },
+              "feedback": "友達に「昨日買った本を読みました。」と書いた。\n给朋友写道“读了昨天买的书”。\n记牢：动词普通体直连名词，「昨日買った本」绝不加「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:ee76225795b5e0b2ecbfb439b35d1b5d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "quote": "買ったの本"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_extra_no_error"
+              }
+            },
+            {
+              "prompt": "友達に「姉が毎日使います時計はこれです。」と書いた。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "不妥，修饰名词的左分支从句要用普通体「使う」，不用「ます」",
+              "choices": [
+                "不妥，修饰名词的左分支从句要用普通体「使う」，不用「ます」",
+                "得体，在从句里用「使います」整句话会更有礼貌",
+                "不妥，只要在「使います」后面加上「の」就完全对了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，修饰名词的左分支从句要用普通体「使う」，不用「ます」": "全句的礼貌体只需压在句尾的「これです」上，左边修饰名词的从句内必须用普通体「使う」。",
+                "得体，在从句里用「使います」整句话会更有礼貌": "日语礼貌体只能放在句尾核心谓语，不能直接把「ます」塞进修饰名词的定语从句里。",
+                "不妥，只要在「使います」后面加上「の」就完全对了": "既不能在动词后用「ます」修名词，也不能乱加「の」，必须改用普通体「使う時計」。"
+              },
+              "feedback": "友達に「姉が毎日使う時計はこれです。」と書いた。\n给朋友写道“姐姐每天用的手表是这个”。\n定语从句用普通体「使う」，全句礼貌度由句尾谓语统一承担。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:c248bbc3b2789be96807da11e0976bd3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "quote": "使います時計"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_masu_in_modifier_error"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "昨日（　）本は、とても面白かったです。",
+              "task": "用假名补全句子。",
+              "answer": "かった",
+              "accepted_answers": [
+                "かった",
+                "買った"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日買った本は、とても面白かったです。\n昨天买的书非常有意思。\n动词普通体「かった」（即「買った」）直接修饰名词「本」，不加「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:ff51e6c9d4a0305de16cee3074884076",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_katta"
+              },
+              "hint": "昨天买的书非常有意思。（只填“买了”，不加「の」）",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "弟が毎日（　）鞄はこれです。",
+              "task": "用假名补全句子。",
+              "answer": "つかう",
+              "accepted_answers": [
+                "つかう",
+                "使う"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "弟が毎日使う鞄はこれです。\n弟弟每天用的包是这个。\n定语从句内用动词普通体「つかう」（即「使う」）直接修饰「鞄」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:939d35416b27c79cfbdd8ca922a37766",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_tsukau"
+              },
+              "hint": "弟弟每天用的包是这个。（只填“用”，用普通体且不加「の」）",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "姉が（　）ケーキはとてもおいしいです。",
+              "task": "用假名补全句子（用过去普通体）。",
+              "answer": "つくった",
+              "accepted_answers": [
+                "つくった",
+                "作った"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "姉が作ったケーキはとてもおいしいです。\n姐姐做的蛋糕非常好吃。\n用过去普通体「つくった」（即「作った」）直接左置修饰「ケーキ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:1997e2ba66635ee5e51da7b142fdc1ee",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_tsukutta"
+              },
+              "hint": "姐姐做的蛋糕非常好吃。（只填“做的”，用过去普通体，不加「の」）",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "友達が書いた長い手紙（　）昨日読みました。",
+              "task": "用假名补全句子。",
+              "answer": "を",
+              "accepted_answers": [
+                "を"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "友達が書いた長い手紙を昨日読みました。\n昨天读了朋友写的长信。\n再长的左分支定语名词短语，后面依然靠「を」锚定为动作对象。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:e6e86a6c83e8c2285d947d98246078ab",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_particle_wo"
+              },
+              "hint": "昨天读了朋友写的长信。（填宾语助词）",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "駅の前の店（　）黒い靴を買いました。",
+              "task": "用假名补全句子。",
+              "answer": "で",
+              "accepted_answers": [
+                "で"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "駅の前の店で黒い靴を買いました。\n在车站前的店里买了黑鞋。\n动作发生的场所用「で」标明，然后核心谓语「買いました」押尾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f695bbf0202cc92c3c645aa36a15214e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_particle_de"
+              },
+              "hint": "在车站前的店里买了黑鞋。（填动作场所助词）",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "昨日作ったケーキを弟（　）あげました。",
+              "task": "用假名补全句子。",
+              "answer": "に",
+              "accepted_answers": [
+                "に"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日作ったケーキを弟にあげました。\n把昨天做的蛋糕给了弟弟。\n接收者用格助词「に」锚定，清楚锁定把蛋糕给弟弟。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a2acee6c06ea007a538a746a63d7dca7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_particle_ni"
+              },
+              "hint": "把昨天做的蛋糕给了弟弟。（填接收者助词）",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "駅の前の店で（　）鞄は軽くて安かったです。",
+              "task": "补全句子：在车站前店里买的包。",
+              "answer": "買った",
+              "choices": [
+                "買った",
+                "買ったの",
+                "買いました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "買ったの"
+              ],
+              "option_notes": {
+                "買った": "动词过去普通体直接修饰名词「鞄」，中间绝不加「の」，完全正确。",
+                "買ったの": "受中文“的”影响在动词后多加了「の」，属于典型的母语负迁移错形。",
+                "買いました": "礼貌体「買いました」只能压在句尾，不能放在名词前面直接修饰「鞄」。"
+              },
+              "feedback": "駅の前の店で買った鞄は軽くて安かったです。\n在车站前的店里买的包又轻又便宜。\n动词修饰名词必须用普通体且严禁多加「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:98805c0e501351bc44c0b0401f24db8d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "choice_katta_no"
+              }
+            },
+            {
+              "prompt": "図書館で借りた（　）本を毎日読みます。",
+              "task": "补全句子：每天读借来的新书。",
+              "answer": "新しい",
+              "choices": [
+                "新しい",
+                "新しいの",
+                "新しく"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "新しいの"
+              ],
+              "option_notes": {
+                "新しい": "い形容词「新しい」直接左接修饰名词「本」，不加「の」，符合日语规范。",
+                "新しいの": "い形容词修饰名词时直接保留词尾「い」连名词即可，不能在后面加「の」。",
+                "新しく": "副词形（く形）只能修饰动词或形容词，不能直接修饰名词「本」。"
+              },
+              "feedback": "図書館で借りた新しい本を毎日読みます。\n每天读在图书馆借的新书。\nい形容词修饰名词直接连接「新しい本」，切勿写成「新しいの本」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:514ae00849dee4bd8d0cb7e5687fd535",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "choice_atarashii_no"
+              }
+            },
+            {
+              "prompt": "田中さんが（　）料理はとてもおいしいです。",
+              "task": "补全句子：田中做的菜非常好吃。",
+              "answer": "作った",
+              "choices": [
+                "作った",
+                "作ったの",
+                "作りました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "作ったの"
+              ],
+              "option_notes": {
+                "作った": "修饰名词「料理」的从句用动词过去普通体「作った」直接连接，正确地道。",
+                "作ったの": "受中文“做的菜”干扰多加了「の」，动词普通体后接名词时不可加「の」。",
+                "作りました": "这是礼貌体形式，在定语从句内部不能使用礼貌体修饰名词。"
+              },
+              "feedback": "田中さんが作った料理はとてもおいしいです。\n田中做的菜非常好吃。\n动词普通体直接修名词，既不用礼貌体也不加「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:0a0cd6df23134872cfdf439546a80714",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "choice_tsukutta_no"
+              }
+            },
+            {
+              "prompt": "昨日、駅の（　）店で買った靴は丈夫です。",
+              "task": "补全句子：昨天在车站前的店里买的鞋。",
+              "answer": "前の",
+              "choices": [
+                "前の",
+                "前",
+                "前で"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "前の": "「駅」「前」「店」都是名词，名词连接名词时必须使用助词「の」作「駅の前の店」。",
+                "前": "两个名词直接硬贴成「前店」不合本句定语连接方式，名词之间需要「の」。",
+                "前で": "「で」标的是动作场所，不能像「の」那样把方位名词「前」直接定语化修饰「店」。"
+              },
+              "feedback": "昨日、駅の前の店で買った靴は丈夫です。\n昨天在车站前的店里买的鞋很结实。\n分清界线：动词/い形不加「の」，名词之间「駅の前の店」必须加「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:7fc90020075c99cc19c439060a154632",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "choice_noun_no_needed"
+              }
+            },
+            {
+              "prompt": "母が買った白い鞄を姉（　）あげました。",
+              "task": "补全句子：把妈妈买的白包给了姐姐。",
+              "answer": "に",
+              "choices": [
+                "に",
+                "を",
+                "で"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "に": "接受物品的人由格助词「に」锚定，清楚表示把白包“给姐姐”。",
+                "を": "句中已经有「白い鞄を」作宾语，把「を」放姐姐后面会彻底搞反“把姐姐送出去”。",
+                "で": "此助词用来标动作场所或工具手段，不用于标定“给某人”的接收对象。"
+              },
+              "feedback": "母が買った白い鞄を姉にあげました。\n把妈妈买的白包给了姐姐。\n即使前面宾语很长，接收者依然靠格助词「に」稳稳锚定。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:52dede36713c08a376b5cd0a867950c6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "choice_anchor_ni"
+              }
+            },
+            {
+              "prompt": "兄が昨日書いた手紙を今（　）。",
+              "task": "补全句子：我现在读哥哥昨天写的信。",
+              "answer": "読みます",
+              "choices": [
+                "読みます",
+                "読むの",
+                "読んで"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "読みます": "句尾核心谓语负责整句收尾，用礼貌体「読みます」表达“现在读”，结构完整。",
+                "読むの": "普通体＋「の」放句尾只表口语解释或疑问，前面已用一般陈述句时这里需要主句礼貌谓语。",
+                "読んで": "て形只作连接中顿或随意请求，不能作礼貌陈述句的句尾完结谓语。"
+              },
+              "feedback": "兄が昨日書いた手紙を今読みます。\n我现在读哥哥昨天写的信。\n定语「書いた」放左侧，整个句子的核心谓语「読みます」殿后压尾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:80aebfbe41216d281ce2d75931d44b67",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "choice_final_predicate"
+              }
+            }
+          ],
+          "targeted_correction": [
+            {
+              "prompt": "昨日買ったの本を読みました。",
+              "task": "只修正标出部分，写出完整句子。",
+              "answer": "きのうかったほんをよみました",
+              "accepted_answers": [
+                "きのうかったほんをよみました",
+                "昨日買った本を読みました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "昨日買ったの本を読みました。"
+              ],
+              "feedback": "昨日買った本を読みました。\n读了昨天买的书。\n动词普通体「買った」直接修饰名词「本」，不能受中文“的”影响多加「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:cd9a4c8a37bad919e3b1aa98d4ce22f2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "quote": "買ったの本"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:left_branching_order"
+                ],
+                "reviewed": true,
+                "scenario_id": "correct_extra_no"
+              }
+            },
+            {
+              "prompt": "姉が毎日使います時計はこれです。",
+              "task": "只修正标出部分，写出完整句子。",
+              "answer": "あねがまいにちつかうとけいはこれです",
+              "accepted_answers": [
+                "あねがまいにちつかうとけいはこれです",
+                "姉が毎日使う時計はこれです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "姉が毎日使います時計はこれです。"
+              ],
+              "feedback": "姉が毎日使う時計はこれです。\n姐姐每天用的手表是这个。\n修饰名词的左分支从句必须使用普通体「使う」，礼貌体只留在句尾。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3c1e4602fd32409a791022fd11375581",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "quote": "使います時計"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:left_branching_order"
+                ],
+                "reviewed": true,
+                "scenario_id": "correct_masu_modifier"
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "prompt": "昨日 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "昨日駅の前の店で買った本を読みました。",
+              "accepted_answers": [
+                "昨日駅の前の店で買った本を読みました。",
+                "駅の前の店で昨日買った本を読みました。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "昨日",
+                "駅",
+                "の",
+                "前",
+                "の",
+                "店",
+                "で",
+                "買った",
+                "本",
+                "を",
+                "読みました。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "昨日駅の前の店で買った本を読みました。\n昨天读了在车站前的店里买的书。\n全句「昨日駅の前の店で買った」都在「本」左边，助词逐一独立，谓语殿后。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:838b05b3b1a53a2df2bd1e0c1e463643",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 32,
+                    "quote": "昨日 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "reorder_station_shop_book"
+              },
+              "hint": "昨天读了在车站前的店里买的书。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "先生 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "先生が書いた日本語の本を読みます。",
+              "accepted_answers": [
+                "先生が書いた日本語の本を読みます。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "先生",
+                "が",
+                "書いた",
+                "日本語",
+                "の",
+                "本",
+                "を",
+                "読みます。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "先生が書いた日本語の本を読みます。\n读老师写的日语书。\n「先生が書いた」直接修饰「日本語の本」，最后以「読みます」收尾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:ca527b305f12711a95666f0081772f0c",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 23,
+                    "quote": "先生 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "reorder_teacher_book_read"
+              },
+              "hint": "读老师写的日语书。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "私 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "私が友達に本をあげました。",
+              "accepted_answers": [
+                "私が友達に本をあげました。",
+                "友達に私が本をあげました。",
+                "私が本を友達にあげました。",
+                "本を私が友達にあげました。",
+                "本を友達に私があげました。",
+                "友達に本を私があげました。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "私",
+                "が",
+                "友達",
+                "に",
+                "本",
+                "を",
+                "あげました。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "私が友達に本をあげました。\n我把书给了朋友。\n靠「が／に／を」挂牌锁死角色后，核心谓语殿后即可稳妥传达同一句意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:af64dc91da94279e95cb14c10f5d91d2",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 19,
+                    "quote": "私 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "reorder_role_swap"
+              },
+              "hint": "我把书给了朋友。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "母 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "母が作った料理はおいしいです。",
+              "accepted_answers": [
+                "母が作った料理はおいしいです。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "母",
+                "が",
+                "作った",
+                "料理",
+                "は",
+                "おいしい",
+                "です。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "母が作った料理はおいしいです。\n妈妈做的菜很好吃。\n左分支修饰短语「母が作った料理」作话题，い形容词＋「です」压句尾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:f5f8d0360a154142051bdf872ff2b989",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 19,
+                    "quote": "母 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "reorder_mother_cooking"
+              },
+              "hint": "妈妈做的菜很好吃。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "友達 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "友達からもらった花を机の上に置きました。",
+              "accepted_answers": [
+                "友達からもらった花を机の上に置きました。",
+                "机の上に友達からもらった花を置きました。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "友達",
+                "から",
+                "もらった",
+                "花",
+                "を",
+                "机",
+                "の",
+                "上",
+                "に",
+                "置きました。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "友達からもらった花を机の上に置きました。\n把从朋友那儿收到的花放在了书桌上。\n左分支「友達からもらった」直接修饰「花」，全句助词独立、谓语殿后。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:cbd66011ce2fd209a7018b27b1e8d497",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 29,
+                    "quote": "友達 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "reorder_library_flower"
+              },
+              "hint": "把从朋友那儿收到的花放在了书桌上。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "兄 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "兄が駅で買った新聞を読みます。",
+              "accepted_answers": [
+                "兄が駅で買った新聞を読みます。",
+                "駅で兄が買った新聞を読みます。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "兄",
+                "が",
+                "駅",
+                "で",
+                "買った",
+                "新聞",
+                "を",
+                "読みます。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "兄が駅で買った新聞を読みます。\n读哥哥在车站买的报纸。\n「兄が駅で買った」全部放在「新聞」左边修饰，且谓语「読みます」殿后。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c27b91f7e336832b7ff4da5e0d8376c4",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 22,
+                    "quote": "兄 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "reorder_brother_station_news"
+              },
+              "hint": "读哥哥在车站买的报纸。",
+              "hint_policy": "fold_always"
+            }
+          ]
+        },
+        "contexts": {
+          "ce1f0045155e8ecada769132800017296391c73102919c8e6a44ecc2eeb60bed": {
+            "background_glosses": []
+          },
+          "c2425be07b522d488f8e3292be8d7bb0ed25f659142d762a6713d67b8e6b8582": {
+            "background_glosses": []
+          },
+          "2b70445763538d60185c85d319797551244fb2f0d1a96eb6e003dd3171e36dac": {
+            "background_glosses": []
+          },
+          "847252f6b670c1c0d6205fa7b68ede879bb03ffae1ed9ea61b2da6e5aedf16d7": {
+            "background_glosses": []
+          },
+          "d0f60fe3faf99e5f555af168306bce70753dddc35e2687db6b47cc357c4a8880": {
+            "background_glosses": []
+          },
+          "7cf0ccba41f11400834eeb36b3f942d6d7934bff21b0c91597d18e241c9e31cb": {
+            "background_glosses": []
+          },
+          "38b6e8069d6acef03e92e6c14ec1d4763df5a6508c73ac79309b81b93955af44": {
+            "background_glosses": []
+          },
+          "2985ad3cffbd1866a4d37b5ff07bd1618c7cee8932656a984488940032ed20bb": {
+            "background_glosses": []
+          },
+          "040fe03e379cdcdeb35d3c736405e3c34dcf327625ab4cfffe80ae1dc3ea8c7e": {
+            "background_glosses": []
+          },
+          "1c2872f6fff780a4781d6d4c6631b62e89aaade65c72993c64559dd7cf1ac336": {
+            "background_glosses": []
+          },
+          "13a9028375c0af75e7296d4941cbbda98eee84bfa44a1aafe7f3da2484e7cc61": {
+            "background_glosses": []
+          },
+          "7f528d2bd9894efcc33f51a86c57cf0ef3bf3b7cb9706ad1974759ad66933413": {
+            "background_glosses": []
+          },
+          "8c0311df2836c23e8dcc4a44bc0f496a478d4f476a1dd3f2d960b59ec1cc01ce": {
+            "background_glosses": []
+          },
+          "cfdf127d11a75ae33f9e657249e3dc1935f934b6f0f01a8ab38d17cd014c5c98": {
+            "background_glosses": []
+          },
+          "559e4adb03d4d0527db5360fda0ed6a7ce316357c51a8cbcd5efa56f799b352b": {
+            "background_glosses": []
+          },
+          "27efda74c61f48cba06ac5d76000cd6b9228a091f277fb58ac8dc2b07a58c5ef": {
+            "background_glosses": []
+          },
+          "27a27d6584255a4a5c6aa4d325372b1dc697753d405fa59e9cba9bd2f2c20f46": {
+            "background_glosses": []
+          },
+          "1f314bd04e0edcb2a751c461d85811c485692fea282293f9831299995ba22f92": {
+            "background_glosses": []
+          },
+          "9ae9743de0333afef3db2358ba63e522d299366c81a4aa1f15454c0f06e72df1": {
+            "background_glosses": []
+          },
+          "6a78f528505755f54aef77529276bcaf6fc45934e4d00f0674d154ef468eff44": {
+            "background_glosses": []
+          },
+          "ab449bcedb612b149ac017c99930672cfc9c0cd3398d8fcd851c47c0bbbda251": {
+            "background_glosses": []
+          },
+          "e17403696c925f59cb5ff5e096475f13b898c15ef4b3116a4c85939d1e498dc5": {
+            "background_glosses": []
+          },
+          "00c53956e57895d8040ce28414999fcd5e1ce80d9a8b99f4e74c619177b36cef": {
+            "background_glosses": []
+          },
+          "9b0be8649a6ae5df7a0fb1036edb335c8ec577ce82e666e21fb0003ce9ba3529": {
+            "background_glosses": []
+          },
+          "3876b9f39af1a77ef6212ff8eb40c2b448c2e48d5c6d7e8b98413e95a2cb14eb": {
+            "background_glosses": []
+          },
+          "77549f0f29beb6e059a0049464f892a3b3c87d83e4eb2c01dff1753b8046639d": {
+            "background_glosses": []
+          },
+          "af5fb72b6b735f3ca3a5bfea060396557c0406751e80b2ecb6504469a9c5e1d5": {
+            "background_glosses": []
+          },
+          "1b043d97d908dde544c9e6ac38df8375021dc3c841023f8c9723af88c9cf765e": {
+            "background_glosses": []
+          },
+          "01f4e6819ebe357c5fc43d3e557fa4fca012ba225e460ea710ad01066e189cd5": {
+            "background_glosses": []
+          },
+          "8c02d18bcd21b0f737a2217148e19e3aac52c2414498ff1491c7cd20544babad": {
+            "background_glosses": []
+          }
+        }
+      }

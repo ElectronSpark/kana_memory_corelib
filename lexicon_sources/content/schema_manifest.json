@@ -1,0 +1,311 @@
+{
+  "user_version": 3,
+  "ddl": [
+    {
+      "type": "table",
+      "name": "character_synthesis",
+      "sql": "CREATE TABLE character_synthesis(id TEXT PRIMARY KEY,hanzi TEXT NOT NULL,\n payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "dialect",
+      "sql": "CREATE TABLE dialect(id TEXT PRIMARY KEY,hanzi TEXT NOT NULL,locality_id TEXT NOT NULL REFERENCES locality(id),\n payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "example",
+      "sql": "CREATE TABLE example(id TEXT PRIMARY KEY,text TEXT NOT NULL,payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "historical",
+      "sql": "CREATE TABLE historical(id TEXT PRIMARY KEY,hanzi TEXT,payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "kana",
+      "sql": "CREATE TABLE kana(id TEXT PRIMARY KEY,hiragana TEXT,katakana TEXT,romaji TEXT,\n category TEXT NOT NULL,tier TEXT NOT NULL,payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "kana_word",
+      "sql": "CREATE TABLE kana_word(kana_id TEXT NOT NULL REFERENCES kana(id),word_id TEXT NOT NULL REFERENCES word(id),\n reading TEXT NOT NULL,match_kind TEXT NOT NULL CHECK(match_kind IN('whole_token','component_of_combination')),\n teaching_rank INTEGER NOT NULL,payload TEXT NOT NULL CHECK(json_valid(payload)),\n PRIMARY KEY(kana_id,word_id,reading,match_kind))"
+    },
+    {
+      "type": "table",
+      "name": "locality",
+      "sql": "CREATE TABLE locality(id TEXT PRIMARY KEY,label TEXT NOT NULL,payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "metadata",
+      "sql": "CREATE TABLE metadata(key TEXT PRIMARY KEY,value TEXT NOT NULL CHECK(json_valid(value)))"
+    },
+    {
+      "type": "table",
+      "name": "origin",
+      "sql": "CREATE TABLE origin(id TEXT PRIMARY KEY,kana_id TEXT NOT NULL REFERENCES kana(id),\n payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "orthographic_relation",
+      "sql": "CREATE TABLE orthographic_relation(character TEXT NOT NULL,related_character TEXT NOT NULL,payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "source",
+      "sql": "CREATE TABLE source(id TEXT PRIMARY KEY,title TEXT NOT NULL,url TEXT NOT NULL,license TEXT,\n payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "word",
+      "sql": "CREATE TABLE word(id TEXT PRIMARY KEY,form TEXT NOT NULL,reading TEXT NOT NULL,gloss TEXT NOT NULL,\n collection TEXT NOT NULL,rank INTEGER NOT NULL,payload TEXT NOT NULL CHECK(json_valid(payload)))"
+    },
+    {
+      "type": "table",
+      "name": "word_collection",
+      "sql": "CREATE TABLE word_collection(word_id TEXT NOT NULL REFERENCES word(id),collection TEXT NOT NULL,\n PRIMARY KEY(word_id,collection))"
+    },
+    {
+      "type": "table",
+      "name": "word_example",
+      "sql": "CREATE TABLE word_example(word_id TEXT NOT NULL REFERENCES word(id),example_id TEXT NOT NULL REFERENCES example(id),\n sense_id TEXT NOT NULL,PRIMARY KEY(word_id,example_id,sense_id))"
+    },
+    {
+      "type": "table",
+      "name": "word_search",
+      "sql": "CREATE TABLE word_search(word_id TEXT NOT NULL REFERENCES word(id),term TEXT NOT NULL,\n priority INTEGER NOT NULL,PRIMARY KEY(word_id,term))"
+    },
+    {
+      "type": "index",
+      "name": "idx_character_synthesis_hanzi",
+      "sql": "CREATE INDEX idx_character_synthesis_hanzi ON character_synthesis(hanzi,id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_dialect_hanzi",
+      "sql": "CREATE INDEX idx_dialect_hanzi ON dialect(hanzi,locality_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_kana_examples",
+      "sql": "CREATE INDEX idx_kana_examples ON kana_word(kana_id,match_kind,teaching_rank)"
+    },
+    {
+      "type": "index",
+      "name": "idx_kana_word_reverse",
+      "sql": "CREATE INDEX idx_kana_word_reverse ON kana_word(word_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_origin_kana",
+      "sql": "CREATE INDEX idx_origin_kana ON origin(kana_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_word_collection",
+      "sql": "CREATE INDEX idx_word_collection ON word_collection(collection,word_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_word_example",
+      "sql": "CREATE INDEX idx_word_example ON word_example(word_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_word_form",
+      "sql": "CREATE INDEX idx_word_form ON word(form)"
+    },
+    {
+      "type": "index",
+      "name": "idx_word_reading",
+      "sql": "CREATE INDEX idx_word_reading ON word(reading)"
+    },
+    {
+      "type": "index",
+      "name": "idx_word_search_term",
+      "sql": "CREATE INDEX idx_word_search_term ON word_search(term,word_id)"
+    }
+  ],
+  "tables": {
+    "character_synthesis": {
+      "columns": [
+        "id",
+        "hanzi",
+        "payload"
+      ],
+      "rows": 66,
+      "shards": [
+        "character_synthesis.000.jsonl"
+      ]
+    },
+    "dialect": {
+      "columns": [
+        "id",
+        "hanzi",
+        "locality_id",
+        "payload"
+      ],
+      "rows": 10216,
+      "shards": [
+        "dialect.000.jsonl"
+      ]
+    },
+    "example": {
+      "columns": [
+        "id",
+        "text",
+        "payload"
+      ],
+      "rows": 10581,
+      "shards": [
+        "example.000.jsonl"
+      ]
+    },
+    "historical": {
+      "columns": [
+        "id",
+        "hanzi",
+        "payload"
+      ],
+      "rows": 1,
+      "shards": [
+        "historical.000.jsonl"
+      ]
+    },
+    "kana": {
+      "columns": [
+        "id",
+        "hiragana",
+        "katakana",
+        "romaji",
+        "category",
+        "tier",
+        "payload"
+      ],
+      "rows": 165,
+      "shards": [
+        "kana.000.jsonl"
+      ]
+    },
+    "kana_word": {
+      "columns": [
+        "kana_id",
+        "word_id",
+        "reading",
+        "match_kind",
+        "teaching_rank",
+        "payload"
+      ],
+      "rows": 23185,
+      "shards": [
+        "kana_word.000.jsonl"
+      ]
+    },
+    "locality": {
+      "columns": [
+        "id",
+        "label",
+        "payload"
+      ],
+      "rows": 23,
+      "shards": [
+        "locality.000.jsonl"
+      ]
+    },
+    "metadata": {
+      "columns": [
+        "key",
+        "value"
+      ],
+      "rows": 20,
+      "shards": [
+        "metadata.000.jsonl"
+      ]
+    },
+    "origin": {
+      "columns": [
+        "id",
+        "kana_id",
+        "payload"
+      ],
+      "rows": 48,
+      "shards": [
+        "origin.000.jsonl"
+      ]
+    },
+    "orthographic_relation": {
+      "columns": [
+        "character",
+        "related_character",
+        "payload"
+      ],
+      "rows": 90,
+      "shards": [
+        "orthographic_relation.000.jsonl"
+      ]
+    },
+    "source": {
+      "columns": [
+        "id",
+        "title",
+        "url",
+        "license",
+        "payload"
+      ],
+      "rows": 6959,
+      "shards": [
+        "source.000.jsonl"
+      ]
+    },
+    "word": {
+      "columns": [
+        "id",
+        "form",
+        "reading",
+        "gloss",
+        "collection",
+        "rank",
+        "payload"
+      ],
+      "rows": 4087,
+      "shards": [
+        "word.000.jsonl",
+        "word.001.jsonl",
+        "word.002.jsonl"
+      ]
+    },
+    "word_collection": {
+      "columns": [
+        "word_id",
+        "collection"
+      ],
+      "rows": 4208,
+      "shards": [
+        "word_collection.000.jsonl"
+      ]
+    },
+    "word_example": {
+      "columns": [
+        "word_id",
+        "example_id",
+        "sense_id"
+      ],
+      "rows": 11549,
+      "shards": [
+        "word_example.000.jsonl"
+      ]
+    },
+    "word_search": {
+      "columns": [
+        "word_id",
+        "term",
+        "priority"
+      ],
+      "rows": 23972,
+      "shards": [
+        "word_search.000.jsonl"
+      ]
+    }
+  }
+}

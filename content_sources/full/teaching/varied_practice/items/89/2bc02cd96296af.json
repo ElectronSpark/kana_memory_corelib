@@ -1,0 +1,2198 @@
+{
+        "item_fingerprint": "10f9592f2159b802e7e8823777818bd2934886a116635a62f9e03330aab16839",
+        "item_revision": "expression-20261118-v2",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：すみません、お会計お願いします。\nB：はい、ありがとうございます。",
+              "task": "在餐厅吃完饭，A 叫来服务员。A 想做什么？",
+              "answer": "结账",
+              "choices": [
+                "结账",
+                "要一杯水",
+                "问菜的价钱",
+                "再点一个菜"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：すみません、お会計お願いします。\nB：はい、ありがとうございます。\nA：不好意思，麻烦结账。B：好的，谢谢。\nお会計お願いします 是“麻烦结账”。\n「会計」（かいけい）＝结账；「お願いします」＝麻烦了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6e1eed808b9f7096720beae3d8326d90",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 17,
+                    "quote": "お会計お願いします"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "お会計、お願いします。",
+              "task": "你在咖啡店打工，一位客人走到柜台这样说。你该怎么做？",
+              "answer": "帮客人结账",
+              "choices": [
+                "帮客人结账",
+                "给客人拿菜单",
+                "带客人去座位",
+                "告诉客人厕所在哪儿"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "お会計、お願いします。\n麻烦结账。\n客人要结账。\n「会計」（かいけい）＝结账；「お願いします」＝麻烦了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:1b20ea0c4324c86f67af9d046bb9aaac",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "お会計、お願いします。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "A：もう帰ります。お会計お願いします。",
+              "task": "在饭店吃完，A 对店员说了这句。「お会計お願いします」是什么意思？",
+              "answer": "麻烦结账",
+              "choices": [
+                "麻烦结账",
+                "请给我菜单",
+                "请稍候",
+                "让您久等了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：もう帰ります。お会計お願いします。\nA：我们要回去了。麻烦结账。\n吃完要付钱时，叫店员说お会計お願いします。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:17986fc76cf69fc792937dddc9ca37c7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "quote": "お会計お願いします"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：すみません、お会計お願いします。\nB：はい、ありがとうございます。",
+              "task": "在餐厅吃完饭，A 叫来服务员。A 想做什么？",
+              "answer": "结账",
+              "choices": [
+                "结账",
+                "要一杯水",
+                "问菜的价钱",
+                "再点一个菜"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：すみません、お会計お願いします。\nB：はい、ありがとうございます。\nA：不好意思，麻烦结账。B：好的，谢谢。\nお会計お願いします 是“麻烦结账”。\n「会計」＝结账；「お願いします」＝麻烦了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6e1eed808b9f7096720beae3d8326d90",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 17,
+                    "quote": "お会計お願いします"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "お会計、お願いします。",
+              "task": "你在咖啡店打工，一位客人走到柜台这样说。你该怎么做？",
+              "answer": "帮客人结账",
+              "choices": [
+                "帮客人结账",
+                "给客人拿菜单",
+                "带客人去座位",
+                "告诉客人厕所在哪儿"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "お会計、お願いします。\n麻烦结账。\n客人要结账。\n「会計」＝结账；「お願いします」＝麻烦了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:1b20ea0c4324c86f67af9d046bb9aaac",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "お会計、お願いします。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "すみません、お会計お願いします。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "麻烦结账",
+              "choices": [
+                "麻烦结账",
+                "晚安（家人、朋友之间的随意说法）",
+                "是吗；这样啊（听到新消息时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "すみません、お会計お願いします。\n不好意思，麻烦结账。\n吃完要结账时说「お会計お願いします」；也说「お会計をお願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:8eccc9c5bb8926b2c086bf67e16c576c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "すみません、お会計お願いします。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "じゃあ、お会計お願いします。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "麻烦结账",
+              "choices": [
+                "麻烦结账",
+                "不对，不是（礼貌地否定）",
+                "那个……（开口搭话、有点犹豫时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "じゃあ、お会計お願いします。\n那么，麻烦结账。\n吃完要结账时说「お会計お願いします」；也说「お会計をお願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:4034ed064a7f1f69aaed2263041848b2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "じゃあ、お会計お願いします。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1005900:じゃあ:jmdict:1005900:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "和朋友在餐厅吃完饭准备离开，你朝服务员挥手示意结账说「お会計お願いします」。",
+              "task": "这种说法对不对？",
+              "answer": "对，用完餐请求买单结账时说",
+              "choices": [
+                "对，用完餐请求买单结账时说",
+                "不对，这是刚进门招呼点菜的话",
+                "不对，这句只能由收银员对客人说"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，用完餐请求买单结账时说": "「会計」就是结账买单，吃完饭叫服务员结账说这句完全准确。",
+                "不对，这是刚进门招呼点菜的话": "刚进门点菜叫服务员通常说「すみません」，不是要结账。",
+                "不对，这句只能由收银员对客人说": "这是客人主动提出结账时对店员说的话，不是店员对客人说的。"
+              },
+              "feedback": "すみません、お会計お願いします。\n打扰一下，麻烦结账。\n用完餐准备买单时，对服务员说「お会計お願いします」是最地道常用的结账表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:b7b9010360e69cacad6ba3be54fe233b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 38,
+                    "quote": "和朋友在餐厅吃完饭准备离开，你朝服务员挥手示意结账说「お会計お願いします」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "刚走进餐厅在空位坐下，还没点菜也没吃饭，你叫住服务员准备要菜单时说「お会計お願いします」。",
+              "task": "这种说法对不对？",
+              "answer": "不对，这专指吃完后请求买单",
+              "choices": [
+                "不对，这专指吃完后请求买单",
+                "对，一进餐厅先说这句就能看菜单",
+                "不对，在餐厅里不能主动叫服务员"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，这专指吃完后请求买单": "刚入座还没消费就说“麻烦结账”时机完全不对，要菜单或点单该换用对应说法。",
+                "对，一进餐厅先说这句就能看菜单": "「お会計」专指结账算钱，和拿菜单、点菜没有任何关系。",
+                "不对，在餐厅里不能主动叫服务员": "在日本餐厅里叫服务员点单很常见，通常会礼貌说「すみません」。"
+              },
+              "feedback": "すみません、メニューをお願いします。\n打扰一下，麻烦拿一下菜单。\n「お会計お願いします」专门用来在饭后请求结账；刚坐下还没点菜时说这句会让店员一头雾水。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:88f276f3631094b8852e147533248d02",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 45,
+                    "quote": "刚走进餐厅在空位坐下，还没点菜也没吃饭，你叫住服务员准备要菜单时说「お会計お願いします」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "すみません、もう食べました。お会計おねがいします。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "麻烦结账",
+              "choices": [
+                "麻烦结账",
+                "晚安（家人、朋友之间的随意说法）",
+                "是吗；这样啊（听到新消息时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "晚安（家人、朋友之间的随意说法）": "睡前说晚安要用「おやすみ」，此句是用餐结束后在餐厅招呼店员前来结账买单。",
+                "是吗；这样啊（听到新消息时）": "接受新信息时用「そうですか」，而「お会計おねがいします」是向店员请求结账的说法。"
+              },
+              "feedback": "すみません、もう食べました。お会計おねがいします。\n不好意思，我已经吃好了，麻烦结账。\n在饭店或咖啡店吃完饭准备付款时，向店员说「お会計お願いします（お会計おねがいします）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d8d9fb78f64cd6bdd12018d0f3e0ed7c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 24,
+                    "quote": "お会計おねがいします"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：お会計おねがいします。\nB：はい、千円です。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "麻烦结账",
+              "choices": [
+                "麻烦结账",
+                "不对，不是（礼貌地否定）",
+                "那个……（开口搭话、有点犹豫时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定）": "礼貌否定要用「違います」，而 B 直接报出“一千日元”，说明 A 正在请求结账。",
+                "那个……（开口搭话、有点犹豫时）": "犹豫搭话通常说「あのう」，这里 A 明确向收银员或店员提出买单结账。"
+              },
+              "feedback": "A：お会計おねがいします。\nB：はい、千円です。\nA：麻烦结账。B：好的，一共一千日元。\n「お会計」指账单或结账，也常加上「を」说成「お会計をお願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d8666f9a06286df41ae207b6675cdef9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 12,
+                    "quote": "お会計おねがいします"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "controlled_sentence_production": [
+            {
+              "prompt": "在居酒屋吃完了，你叫来服务员，说“麻烦结账”。说什么？",
+              "task": "写出整句表达。",
+              "answer": "すみません、お会計お願いします",
+              "accepted_answers": [
+                "すみません、お会計お願いします",
+                "すみません、おかいけいおねがいします",
+                "すみません、お会計をお願いします",
+                "すみません、おかいけいをおねがいします",
+                "お会計お願いします",
+                "おかいけいおねがいします",
+                "お会計をお願いします",
+                "おかいけいをおねがいします",
+                "お勘定お願いします",
+                "おかんじょうおねがいします",
+                "お勘定をお願いします",
+                "おかんじょうをおねがいします",
+                "すみません、お勘定お願いします",
+                "すみません、おかんじょうおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "すみません、お会計お願いします。\n不好意思，麻烦结账。\n吃完要付钱说お会計お願いします。\n「会計」（かいけい）＝结账；「お願いします」＝麻烦了。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:b10cf5e52c10363eeaa5b199025aac7d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 27,
+                    "quote": "在居酒屋吃完了，你叫来服务员，说“麻烦结账”。说什么？"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:okaikei_onegai_shimasu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "在拉面店吃完了，你叫来店员，说“麻烦结账”（只说这一句，不加すみません），说什么？",
+              "task": "写出整句表达。",
+              "answer": "お会計お願いします",
+              "accepted_answers": [
+                "お会計お願いします",
+                "おかいけいおねがいします",
+                "お会計をお願いします",
+                "おかいけいをおねがいします",
+                "お勘定お願いします",
+                "お勘定をお願いします",
+                "おかんじょうおねがいします",
+                "おかんじょうをおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "お会計お願いします。\n麻烦结账。\n吃完付钱时说お会計お願いします。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:59836aa60978642b40ea5b1d74c131ec",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 41,
+                    "quote": "在拉面店吃完了，你叫来店员，说“麻烦结账”（只说这一句，不加すみません），说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:okaikei_onegai_shimasu"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：（　）。",
+              "task": "补全句子：那个…，麻烦结账",
+              "answer": "あのう、お会計お願いします",
+              "accepted_answers": [
+                "あのう、お会計お願いします",
+                "あのう、お会計おねがいします",
+                "あのう、お会計をお願いします",
+                "あのう、お会計をおねがいします",
+                "あのう、おかいけいお願いします",
+                "あのう、おかいけいおねがいします",
+                "あのう、おかいけいをお願いします",
+                "あのう、おかいけいをおねがいします",
+                "あのう、お勘定お願いします",
+                "あのう、お勘定おねがいします",
+                "あのう、お勘定をお願いします",
+                "あのう、お勘定をおねがいします",
+                "あのう、おかんじょうお願いします",
+                "あのう、おかんじょうおねがいします",
+                "あのう、おかんじょうをお願いします",
+                "あのう、おかんじょうをおねがいします",
+                "すみません、お会計お願いします",
+                "すみません、お会計おねがいします",
+                "すみません、お会計をお願いします",
+                "すみません、お会計をおねがいします",
+                "すみません、おかいけいお願いします",
+                "すみません、おかいけいおねがいします",
+                "すみません、おかいけいをお願いします",
+                "すみません、おかいけいをおねがいします",
+                "すみません、お勘定お願いします",
+                "すみません、お勘定おねがいします",
+                "すみません、お勘定をお願いします",
+                "すみません、お勘定をおねがいします",
+                "すみません、おかんじょうお願いします",
+                "すみません、おかんじょうおねがいします",
+                "すみません、おかんじょうをお願いします",
+                "すみません、おかんじょうをおねがいします",
+                "お会計お願いします",
+                "お会計おねがいします",
+                "お会計をお願いします",
+                "お会計をおねがいします",
+                "おかいけいお願いします",
+                "おかいけいおねがいします",
+                "おかいけいをお願いします",
+                "おかいけいをおねがいします",
+                "お勘定お願いします",
+                "お勘定おねがいします",
+                "お勘定をお願いします",
+                "お勘定をおねがいします",
+                "おかんじょうお願いします",
+                "おかんじょうおねがいします",
+                "おかんじょうをお願いします",
+                "おかんじょうをおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：あのう、お会計お願いします。\nA：那个……麻烦结账。\n吃完付钱时说「お会計お願いします」；叫住店员时前面可加「あのう」或「すみません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:94e76f9c5116de07fd734f1e1f24c1da",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "A：（　）。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:okaikei_onegai_shimasu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "もう食べました。（　）。",
+              "task": "补全句子：麻烦结账",
+              "answer": "お会計お願いします",
+              "accepted_answers": [
+                "お会計お願いします",
+                "すみません、お会計お願いします",
+                "すみません、お会計おねがいします",
+                "すみません、お会計をお願いします",
+                "すみません、お会計をおねがいします",
+                "すみません、おかいけいお願いします",
+                "すみません、おかいけいおねがいします",
+                "すみません、おかいけいをお願いします",
+                "すみません、おかいけいをおねがいします",
+                "すみません、お勘定お願いします",
+                "すみません、お勘定おねがいします",
+                "すみません、お勘定をお願いします",
+                "すみません、お勘定をおねがいします",
+                "すみません、おかんじょうお願いします",
+                "すみません、おかんじょうおねがいします",
+                "すみません、おかんじょうをお願いします",
+                "すみません、おかんじょうをおねがいします",
+                "お会計おねがいします",
+                "お会計をお願いします",
+                "お会計をおねがいします",
+                "おかいけいお願いします",
+                "おかいけいおねがいします",
+                "おかいけいをお願いします",
+                "おかいけいをおねがいします",
+                "お勘定お願いします",
+                "お勘定おねがいします",
+                "お勘定をお願いします",
+                "お勘定をおねがいします",
+                "おかんじょうお願いします",
+                "おかんじょうおねがいします",
+                "おかんじょうをお願いします",
+                "おかんじょうをおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "もう食べました。お会計お願いします。\n吃完了，麻烦结账。\n吃完付钱时说「お会計お願いします」，说「お会計をお願いします」也对。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:b2080d927c435596e8b6708a3df6188a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "もう食べました。（　）。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:okaikei_onegai_shimasu"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：もう食べました。じゃあ、（　）。\nB：はい、ありがとうございます。",
+              "task": "用假名补全句子：麻烦结账（礼貌）",
+              "answer": "おかいけいおねがいします",
+              "accepted_answers": [
+                "おかいけいおねがいします",
+                "お会計お願いします",
+                "お会計をお願いします",
+                "おかいけいをおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：もう食べました。じゃあ、おかいけいおねがいします。\nB：はい、ありがとうございます。\nA：已经吃好了，那麻烦结账。B：好的，谢谢您。\n在餐厅吃完准备结账时向店员说「お会計お願いします（おかいけいおねがいします）」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:8904b4e51df4d60377eb4acc4814eb35",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 35,
+                    "quote": "A：もう食べました。じゃあ、（　）。\nB：はい、ありがとうございます。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:okaikei_onegai_shimasu"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：ごちそうさまでした。（　）。\nB：はい、五百円です。",
+              "task": "用假名补全句子：麻烦结账（礼貌）",
+              "answer": "おかいけいおねがいします",
+              "accepted_answers": [
+                "おかいけいおねがいします",
+                "お会計お願いします",
+                "お会計をお願いします",
+                "おかいけいをおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ごちそうさまでした。おかいけいおねがいします。\nB：はい、五百円です。\nA：谢谢款待，麻烦结账。B：好的，一共五百日元。\n在餐厅吃完准备结账时向店员说「お会計お願いします（おかいけいおねがいします）」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:56a0d7fd3f2178f218ad1e38e9012ed0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 28,
+                    "quote": "A：ごちそうさまでした。（　）。\nB：はい、五百円です。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:okaikei_onegai_shimasu"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "A：（　）。\nB：はい、二千円です。",
+              "task": "在咖啡店吃完，你拿着小票走到收银台。你是 A。",
+              "answer": "お会計お願いします",
+              "choices": [
+                "お会計お願いします",
+                "いただきます",
+                "おかえりなさい",
+                "お邪魔します"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：お会計お願いします。\nB：はい、二千円です。\nA：麻烦结账。B：好的，两千日元。\n要付钱时说お会計お願いします；いただきます 是开吃前，おかえりなさい、お邪魔します 不在店里说。\n「会計」（かいけい）＝结账；「お願いします」＝麻烦了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:b4c17e283b994c7eb04119213ff8f5b5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:quantity:counters",
+                  "word:jmdict:1001740:おかえりなさい:jmdict:1001740:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "A：（　）。\nB：はい、二千円です。",
+              "task": "在咖啡店吃完，你拿着小票走到收银台。你是 A。",
+              "answer": "お会計お願いします",
+              "choices": [
+                "お会計お願いします",
+                "いただきます",
+                "おかえりなさい",
+                "お邪魔します"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：お会計お願いします。\nB：はい、二千円です。\nA：麻烦结账。B：好的，两千日元。\n要付钱时说お会計お願いします；いただきます 是开吃前，おかえりなさい、お邪魔します 不在店里说。\n「会計」＝结账；「お願いします」＝麻烦了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:b4c17e283b994c7eb04119213ff8f5b5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1001740:おかえりなさい:jmdict:1001740:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "店員さん、もう食べました。（　）。",
+              "task": "补全句子：麻烦结账",
+              "answer": "お会計お願いします",
+              "accepted_answers": [
+                "お会計お願いします",
+                "おかいけいおねがいします",
+                "お会計をお願いします",
+                "おかいけいをおねがいします",
+                "お勘定お願いします",
+                "おかんじょうおねがいします",
+                "お勘定をお願いします",
+                "おかんじょうをおねがいします",
+                "すみません、お会計お願いします",
+                "すみません、おかいけいおねがいします",
+                "すみません、お会計をお願いします",
+                "すみません、おかいけいをおねがいします",
+                "すみません、お勘定お願いします",
+                "すみません、おかんじょうおねがいします",
+                "すみません、お勘定をお願いします",
+                "すみません、おかんじょうをおねがいします",
+                "じゃあ、お会計お願いします",
+                "じゃあ、おかいけいおねがいします",
+                "じゃあ、お会計をお願いします",
+                "じゃあ、おかいけいをおねがいします",
+                "じゃあ、お勘定お願いします",
+                "じゃあ、おかんじょうおねがいします",
+                "じゃあ、お勘定をお願いします",
+                "じゃあ、おかんじょうをおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "店員さん、もう食べました。お会計お願いします。\n服务员，我们吃好了。麻烦结账。\n吃完要付钱时，对店员说お会計お願いします。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b0bd39de8297fd0e028aa658ae9c5a48",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：すみません、（　）。\nB：はい。",
+              "task": "在店里吃完饭，你招呼店员要结账。你是 A，选出最自然的说法。",
+              "answer": "お会計お願いします",
+              "choices": [
+                "お会計お願いします",
+                "いただきます",
+                "ただいま",
+                "おやすみなさい"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "お会計お願いします": "吃完饭叫店员结账，说「お会計お願いします」。",
+                "いただきます": "开始吃饭前说，吃完要结账时不用。",
+                "ただいま": "回到家时说，不能对店员说。",
+                "おやすみなさい": "睡前道晚安，不能用来结账。"
+              },
+              "feedback": "A：すみません、お会計お願いします。　B：はい。\nA：不好意思，麻烦结账。　B：好的。\n在店里要结账时说「お会計お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:775648189d4c6a60b09c569cb1c507cd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：ごちそうさまでした。すみません、（　）。\nB：はい、ありがとうございます。",
+              "task": "补全句子：麻烦结账（礼貌）",
+              "answer": "お会計お願いします",
+              "accepted_answers": [
+                "お会計お願いします",
+                "おかいけいおねがいします",
+                "お会計おねがいします",
+                "おかいけいお願いします",
+                "お会計をお願いします",
+                "おかいけいをおねがいします",
+                "お会計をおねがいします",
+                "おかいけいをお願いします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ごちそうさまでした。すみません、お会計お願いします。　B：はい、ありがとうございます。\nA：吃好了，谢谢。不好意思，麻烦结账。　B：好的，谢谢您。\n吃完要结账时说「お会計お願いします」，也可以加「を」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:183cfa2e051b54c1ee23f223f87e1ecb",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "すみません、もう食べました。（　）。",
+              "task": "用假名补全句子：麻烦结账（礼貌）",
+              "answer": "おかいけいおねがいします",
+              "accepted_answers": [
+                "おかいけいおねがいします",
+                "お会計お願いします",
+                "お会計をお願いします",
+                "おかいけいをおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "すみません、もう食べました。おかいけいおねがいします。\n不好意思，已经吃好了，麻烦结账。\n在餐厅吃完准备结账时向店员说「お会計お願いします（おかいけいおねがいします）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:76c74b5306ce0dd2c1e3f95bf60a1016",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：すみません、（　）。\nB：はい、三千円です。",
+              "task": "用假名补全句子：麻烦结账（礼貌）",
+              "answer": "おかいけいおねがいします",
+              "accepted_answers": [
+                "おかいけいおねがいします",
+                "お会計お願いします",
+                "お会計をお願いします",
+                "おかいけいをおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：すみません、おかいけいおねがいします。\nB：はい、三千円です。\nA：不好意思，麻烦结账。B：好的，一共三千日元。\n在餐厅吃完准备结账时向店员说「お会計お願いします（おかいけいおねがいします）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:26aedc3b57847a26b4fc049dcabcf519",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "002f9e7d4f16a1a2a0275f787a9085716296fb3e577d4fb007d5d8907f8fc862": {
+            "background_glosses": []
+          },
+          "8a6d3857b97fba01fa40701b8c45c1e263ee11efc56464fe02fe5557cb690f4a": {
+            "background_glosses": []
+          },
+          "26fa0e78190e5b4fe13909f192dc259f195c67ece543b07dfbc01463ef1a6862": {
+            "background_glosses": []
+          },
+          "5105a2e03642e1fd3f1e62bd22b33e8de86648eb24248995eaafe9e37f58e7eb": {
+            "background_glosses": []
+          },
+          "fe225d7ffb25e82db45d3c204c015a0bbec3f5d380eff0d92ca04e16996975da": {
+            "background_glosses": [],
+            "option_notes": {
+              "麻烦结账": "「お会計」意为结账、买单，「お願いします」意为拜托了，合起来是饭店里请店员结账的固定说法。",
+              "请给我菜单": "向店员要菜单要说「メニューをお願いします」，而「お会計」指的是结账买单。",
+              "请稍候": "“请稍候”对应的礼貌表达是「少々お待ちください」，通常是店员对客人说的话。",
+              "让您久等了": "“让您久等了”对应的表达是「お待たせしました」，也是店员上菜或接待时的用语。"
+            }
+          },
+          "1890f600f84858257f188072a8d173b3383e695a7b786fffa5cbf7add6aa364d": {
+            "background_glosses": []
+          },
+          "9b1c695908551b9e7cc83e6675f0caff0494f02d8b0c6d720791ed3b2ac5f70f": {
+            "background_glosses": [],
+            "option_notes": {
+              "结账": "A用「すみません」招呼服务员并说「お会計お願いします」，明确表达吃完饭要结账买单。",
+              "要一杯水": "向服务员要水应说「お水をください」或「お水をお願いします」，与「お会計」（结账）无关。",
+              "问菜的价钱": "询问价钱会用「いくらですか」，而「お会計お願いします」是直接请服务员算总账。",
+              "再点一个菜": "加菜点单要用「注文をお願いします」或直接报菜名加「お願いします」，不是「お会計」。"
+            }
+          },
+          "42dceb7ffa2778bd65ec411d1288568fea711d9afcc70d591b0f042e40ef3a10": {
+            "background_glosses": [],
+            "option_notes": {
+              "帮客人结账": "客人到柜台说「お会計、お願いします」就是要买单，店员此时应当为客人算账收款。",
+              "给客人拿菜单": "客人要菜单会说「メニューをお願いします」，而不是说「お会計」。",
+              "带客人去座位": "进店找座位时店员会引座，而「お会計」说明客人已经消费完毕准备付款离开。",
+              "告诉客人厕所在哪儿": "找洗手间客人会问「トイレはどこですか」，「お会計」和洗手间毫无关系。"
+            }
+          },
+          "9c6148413309d31d5118bbb0571afe6aaccba2e4bc286187b8af441abe4cf798": {
+            "background_glosses": []
+          },
+          "aa9a1ec936dfef7a10a238e0137fccd5d170e8e656ddddc32a4f0082345a706d": {
+            "background_glosses": []
+          },
+          "572928c28bc873b1d1cb64268a84aa142977ee712a341fecbc461ad1f656afa0": {
+            "background_glosses": []
+          },
+          "335d09a4e7204d2bbf06c04b6d01fded0ba3487d93ce7793bcc075680f983d94": {
+            "background_glosses": [],
+            "option_notes": {
+              "麻烦结账": "「すみません、お会計お願いします」在餐厅吃完呼唤店员前来算账付款。",
+              "晚安（家人、朋友之间的随意说法）": "亲友睡前说晚安用「おやすみ」，原句是餐后请店员结账的用语。",
+              "是吗；这样啊（听到新消息时）": "听新消息随声回应说「そうですか」，与叫服务员结账无关。"
+            }
+          },
+          "713a78f4003e39934269667faaa1822ecde33d1c530f772230aac7e5b092110d": {
+            "background_glosses": [],
+            "option_notes": {
+              "麻烦结账": "「じゃあ、お会計お願いします」中的「お会計」指账单结账，意为“那就麻烦买单”。",
+              "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，原句是在通知店员结账而非纠正错误。",
+              "那个……（开口搭话、有点犹豫时）": "搭话起头词是「あのう」，原句直接用「じゃあ」衔接并提出结账请求。"
+            }
+          },
+          "6f6aca851c0fbadf7b2fe889001f28336facca3df891ba48080c35d0eff51a65": {
+            "background_glosses": []
+          },
+          "3a119d780e48a4bf049e14208e0a1a40ce24e902ab2cee6a263e8b1eea691a14": {
+            "background_glosses": []
+          },
+          "8fdc8431d2031164ff8903832f2821b17418fbb0cb958fe296055496f81ffeca": {
+            "background_glosses": []
+          },
+          "870efc22449f493ccec113926e0733952654475f5e2b5489bf13ce1682fef7ac": {
+            "background_glosses": []
+          },
+          "a5a7726ad63d188e75b1ebe4891c04f0198bd678a15dec3456df5abcfc2673ff": {
+            "background_glosses": []
+          },
+          "58a4922ac711619c158bc98eeffb06fae6c5b769019eca6b248f86eeab92e640": {
+            "background_glosses": []
+          },
+          "14e720a76fb917c882a3f35523cd2e1d252590ad8e6dd5253a058ccb3199e89d": {
+            "background_glosses": []
+          },
+          "778505e9dea8642a869ea713aea7e8adbe74f303fd7366db3c2c959f0e803bff": {
+            "background_glosses": []
+          },
+          "6cbccb27ad3f2ba031bb29dda2b4e7f080d0a05548222760cd246364004e297b": {
+            "background_glosses": []
+          },
+          "f9c5908598f0fcba9f49fb1388a1aa954974d03961a5fb1ea37615c3a76452a0": {
+            "background_glosses": []
+          },
+          "e8220ff886fe154541cc47eb74361e15e3a1802783437145122117142ffc98ce": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "809665c553ec9429ff0d1fc4d1130affda8c1b87228fd1ddd20dbf9b38b9dae3": {
+            "item_fingerprint": "809665c553ec9429ff0d1fc4d1130affda8c1b87228fd1ddd20dbf9b38b9dae3",
+            "item_revision": "expression-20261118-v2-am1",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "A：すみません、お会計お願いします。\nB：はい、ありがとうございます。",
+                  "task": "在餐厅吃完饭，A 叫来服务员。A 想做什么？",
+                  "answer": "结账",
+                  "choices": [
+                    "结账",
+                    "要一杯水",
+                    "问菜的价钱",
+                    "再点一个菜"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：すみません、お会計お願いします。\nB：はい、ありがとうございます。\nA：不好意思，麻烦结账。B：好的，谢谢。\nお会計お願いします 是“麻烦结账”。\n「会計」（かいけい）＝结账；「お願いします」＝麻烦了。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:6e1eed808b9f7096720beae3d8326d90",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 17,
+                        "quote": "お会計お願いします"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                      "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "お会計、お願いします。",
+                  "task": "你在咖啡店打工，一位客人走到柜台这样说。你该怎么做？",
+                  "answer": "帮客人结账",
+                  "choices": [
+                    "帮客人结账",
+                    "给客人拿菜单",
+                    "带客人去座位",
+                    "告诉客人厕所在哪儿"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "お会計、お願いします。\n麻烦结账。\n客人要结账。\n「会計」（かいけい）＝结账；「お願いします」＝麻烦了。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:1b20ea0c4324c86f67af9d046bb9aaac",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 11,
+                        "quote": "お会計、お願いします。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:verb:masu"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "cafe_chat"
+                  }
+                },
+                {
+                  "prompt": "A：もう帰ります。お会計お願いします。",
+                  "task": "在饭店吃完，A 对店员说了这句。「お会計お願いします」是什么意思？",
+                  "answer": "麻烦结账",
+                  "choices": [
+                    "麻烦结账",
+                    "请给我菜单",
+                    "请稍候",
+                    "让您久等了"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：もう帰ります。お会計お願いします。\nA：我们要回去了。麻烦结账。\n吃完要付钱时，叫店员说お会計お願いします。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:17986fc76cf69fc792937dddc9ca37c7",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 9,
+                        "end": 18,
+                        "quote": "お会計お願いします"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:verb:masu",
+                      "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                      "word:jmdict:1221270:かえる:jmdict:1221270:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "A：すみません、お会計お願いします。\nB：はい、ありがとうございます。",
+                  "task": "在餐厅吃完饭，A 叫来服务员。A 想做什么？",
+                  "answer": "结账",
+                  "choices": [
+                    "结账",
+                    "要一杯水",
+                    "问菜的价钱",
+                    "再点一个菜"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：すみません、お会計お願いします。\nB：はい、ありがとうございます。\nA：不好意思，麻烦结账。B：好的，谢谢。\nお会計お願いします 是“麻烦结账”。\n「会計」＝结账；「お願いします」＝麻烦了。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:6e1eed808b9f7096720beae3d8326d90",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 17,
+                        "quote": "お会計お願いします"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                      "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "お会計、お願いします。",
+                  "task": "你在咖啡店打工，一位客人走到柜台这样说。你该怎么做？",
+                  "answer": "帮客人结账",
+                  "choices": [
+                    "帮客人结账",
+                    "给客人拿菜单",
+                    "带客人去座位",
+                    "告诉客人厕所在哪儿"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "お会計、お願いします。\n麻烦结账。\n客人要结账。\n「会計」＝结账；「お願いします」＝麻烦了。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:1b20ea0c4324c86f67af9d046bb9aaac",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 11,
+                        "quote": "お会計、お願いします。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:verb:masu"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "cafe_chat"
+                  }
+                },
+                {
+                  "prompt": "すみません、お会計お願いします。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "麻烦结账",
+                  "choices": [
+                    "麻烦结账",
+                    "晚安（家人、朋友之间的随意说法）",
+                    "是吗；这样啊（听到新消息时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "すみません、お会計お願いします。\n不好意思，麻烦结账。\n吃完要结账时说「お会計お願いします」；也说「お会計をお願いします」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:8eccc9c5bb8926b2c086bf67e16c576c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 16,
+                        "quote": "すみません、お会計お願いします。"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                    ],
+                    "reviewed": true
+                  }
+                },
+                {
+                  "prompt": "じゃあ、お会計お願いします。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "麻烦结账",
+                  "choices": [
+                    "麻烦结账",
+                    "不对，不是（礼貌地否定）",
+                    "那个……（开口搭话、有点犹豫时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "じゃあ、お会計お願いします。\n那么，麻烦结账。\n吃完要结账时说「お会計お願いします」；也说「お会計をお願いします」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:4034ed064a7f1f69aaed2263041848b2",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 14,
+                        "quote": "じゃあ、お会計お願いします。"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1005900:じゃあ:jmdict:1005900:sense:1"
+                    ],
+                    "reviewed": true
+                  }
+                },
+                {
+                  "prompt": "和朋友在餐厅吃完饭准备离开，你朝服务员挥手示意结账说「お会計お願いします」。",
+                  "task": "这种说法对不对？",
+                  "answer": "对，用完餐请求买单结账时说",
+                  "choices": [
+                    "对，用完餐请求买单结账时说",
+                    "不对，这是刚进门招呼点菜的话",
+                    "不对，这句只能由收银员对客人说"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，用完餐请求买单结账时说": "「会計」就是结账买单，吃完饭叫服务员结账说这句完全准确。",
+                    "不对，这是刚进门招呼点菜的话": "刚进门点菜叫服务员通常说「すみません」，不是要结账。",
+                    "不对，这句只能由收银员对客人说": "这是客人主动提出结账时对店员说的话，不是店员对客人说的。"
+                  },
+                  "feedback": "すみません、お会計お願いします。\n打扰一下，麻烦结账。\n用完餐准备买单时，对服务员说「お会計お願いします」是最地道常用的结账表达。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:b7b9010360e69cacad6ba3be54fe233b",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 38,
+                        "quote": "和朋友在餐厅吃完饭准备离开，你朝服务员挥手示意结账说「お会計お願いします」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "刚走进餐厅在空位坐下，还没点菜也没吃饭，你叫住服务员准备要菜单时说「お会計お願いします」。",
+                  "task": "这种说法对不对？",
+                  "answer": "不对，这专指吃完后请求买单",
+                  "choices": [
+                    "不对，这专指吃完后请求买单",
+                    "对，一进餐厅先说这句就能看菜单",
+                    "不对，在餐厅里不能主动叫服务员"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，这专指吃完后请求买单": "刚入座还没消费就说“麻烦结账”时机完全不对，要菜单或点单该换用对应说法。",
+                    "对，一进餐厅先说这句就能看菜单": "「お会計」专指结账算钱，和拿菜单、点菜没有任何关系。",
+                    "不对，在餐厅里不能主动叫服务员": "在日本餐厅里叫服务员点单很常见，通常会礼貌说「すみません」。"
+                  },
+                  "feedback": "すみません、メニューをお願いします。\n打扰一下，麻烦拿一下菜单。\n「お会計お願いします」专门用来在饭后请求结账；刚坐下还没点菜时说这句会让店员一头雾水。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:88f276f3631094b8852e147533248d02",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 45,
+                        "quote": "刚走进餐厅在空位坐下，还没点菜也没吃饭，你叫住服务员准备要菜单时说「お会計お願いします」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "すみません、もう食べました。お会計おねがいします。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "麻烦结账",
+                  "choices": [
+                    "麻烦结账",
+                    "晚安（家人、朋友之间的随意说法）",
+                    "是吗；这样啊（听到新消息时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "晚安（家人、朋友之间的随意说法）": "睡前说晚安要用「おやすみ」，此句是用餐结束后在餐厅招呼店员前来结账买单。",
+                    "是吗；这样啊（听到新消息时）": "接受新信息时用「そうですか」，而「お会計おねがいします」是向店员请求结账的说法。"
+                  },
+                  "feedback": "すみません、もう食べました。お会計おねがいします。\n不好意思，我已经吃好了，麻烦结账。\n在饭店或咖啡店吃完饭准备付款时，向店员说「お会計お願いします（お会計おねがいします）」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:d8d9fb78f64cd6bdd12018d0f3e0ed7c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 14,
+                        "end": 24,
+                        "quote": "お会計おねがいします"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：お会計おねがいします。\nB：はい、千円です。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "麻烦结账",
+                  "choices": [
+                    "麻烦结账",
+                    "不对，不是（礼貌地否定）",
+                    "那个……（开口搭话、有点犹豫时）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，不是（礼貌地否定）": "礼貌否定要用「違います」，而 B 直接报出“一千日元”，说明 A 正在请求结账。",
+                    "那个……（开口搭话、有点犹豫时）": "犹豫搭话通常说「あのう」，这里 A 明确向收银员或店员提出买单结账。"
+                  },
+                  "feedback": "A：お会計おねがいします。\nB：はい、千円です。\nA：麻烦结账。B：好的，一共一千日元。\n「お会計」指账单或结账，也常加上「を」说成「お会計をお願いします」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:d8666f9a06286df41ae207b6675cdef9",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 12,
+                        "quote": "お会計おねがいします"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ],
+              "controlled_sentence_production": [
+                {
+                  "prompt": "在居酒屋吃完了，你叫来服务员，说“麻烦结账”。说什么？",
+                  "task": "写出整句表达。",
+                  "answer": "すみません、お会計お願いします",
+                  "accepted_answers": [
+                    "すみません、お会計お願いします",
+                    "すみません、おかいけいおねがいします",
+                    "すみません、お会計をお願いします",
+                    "すみません、おかいけいをおねがいします",
+                    "お会計お願いします",
+                    "おかいけいおねがいします",
+                    "お会計をお願いします",
+                    "おかいけいをおねがいします",
+                    "お勘定お願いします",
+                    "おかんじょうおねがいします",
+                    "お勘定をお願いします",
+                    "おかんじょうをおねがいします",
+                    "すみません、お勘定お願いします",
+                    "すみません、おかんじょうおねがいします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "すみません、お会計お願いします。\n不好意思，麻烦结账。\n吃完要付钱说お会計お願いします。\n「会計」（かいけい）＝结账；「お願いします」＝麻烦了。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:b10cf5e52c10363eeaa5b199025aac7d",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 27,
+                        "quote": "在居酒屋吃完了，你叫来服务员，说“麻烦结账”。说什么？"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:okaikei_onegai_shimasu"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "在拉面店吃完了，你叫来店员，说“麻烦结账”（只说这一句，不加すみません），说什么？",
+                  "task": "写出整句表达。",
+                  "answer": "お会計お願いします",
+                  "accepted_answers": [
+                    "お会計お願いします",
+                    "おかいけいおねがいします",
+                    "お会計をお願いします",
+                    "おかいけいをおねがいします",
+                    "お勘定お願いします",
+                    "お勘定をお願いします",
+                    "おかんじょうおねがいします",
+                    "おかんじょうをおねがいします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "お会計お願いします。\n麻烦结账。\n吃完付钱时说お会計お願いします。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:59836aa60978642b40ea5b1d74c131ec",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 41,
+                        "quote": "在拉面店吃完了，你叫来店员，说“麻烦结账”（只说这一句，不加すみません），说什么？"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:okaikei_onegai_shimasu"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "A：（　）。",
+                  "task": "补全句子：那个…，麻烦结账",
+                  "answer": "あのう、お会計お願いします",
+                  "accepted_answers": [
+                    "あのう、お会計お願いします",
+                    "あのう、お会計おねがいします",
+                    "あのう、お会計をお願いします",
+                    "あのう、お会計をおねがいします",
+                    "あのう、おかいけいお願いします",
+                    "あのう、おかいけいおねがいします",
+                    "あのう、おかいけいをお願いします",
+                    "あのう、おかいけいをおねがいします",
+                    "あのう、お勘定お願いします",
+                    "あのう、お勘定おねがいします",
+                    "あのう、お勘定をお願いします",
+                    "あのう、お勘定をおねがいします",
+                    "あのう、おかんじょうお願いします",
+                    "あのう、おかんじょうおねがいします",
+                    "あのう、おかんじょうをお願いします",
+                    "あのう、おかんじょうをおねがいします",
+                    "すみません、お会計お願いします",
+                    "すみません、お会計おねがいします",
+                    "すみません、お会計をお願いします",
+                    "すみません、お会計をおねがいします",
+                    "すみません、おかいけいお願いします",
+                    "すみません、おかいけいおねがいします",
+                    "すみません、おかいけいをお願いします",
+                    "すみません、おかいけいをおねがいします",
+                    "すみません、お勘定お願いします",
+                    "すみません、お勘定おねがいします",
+                    "すみません、お勘定をお願いします",
+                    "すみません、お勘定をおねがいします",
+                    "すみません、おかんじょうお願いします",
+                    "すみません、おかんじょうおねがいします",
+                    "すみません、おかんじょうをお願いします",
+                    "すみません、おかんじょうをおねがいします",
+                    "お会計お願いします",
+                    "お会計おねがいします",
+                    "お会計をお願いします",
+                    "お会計をおねがいします",
+                    "おかいけいお願いします",
+                    "おかいけいおねがいします",
+                    "おかいけいをお願いします",
+                    "おかいけいをおねがいします",
+                    "お勘定お願いします",
+                    "お勘定おねがいします",
+                    "お勘定をお願いします",
+                    "お勘定をおねがいします",
+                    "おかんじょうお願いします",
+                    "おかんじょうおねがいします",
+                    "おかんじょうをお願いします",
+                    "おかんじょうをおねがいします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：あのう、お会計お願いします。\nA：那个……麻烦结账。\n吃完付钱时说「お会計お願いします」；叫住店员时前面可加「あのう」或「すみません」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:94e76f9c5116de07fd734f1e1f24c1da",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 6,
+                        "quote": "A：（　）。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:okaikei_onegai_shimasu"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "もう食べました。（　）。",
+                  "task": "补全句子：麻烦结账",
+                  "answer": "お会計お願いします",
+                  "accepted_answers": [
+                    "お会計お願いします",
+                    "すみません、お会計お願いします",
+                    "すみません、お会計おねがいします",
+                    "すみません、お会計をお願いします",
+                    "すみません、お会計をおねがいします",
+                    "すみません、おかいけいお願いします",
+                    "すみません、おかいけいおねがいします",
+                    "すみません、おかいけいをお願いします",
+                    "すみません、おかいけいをおねがいします",
+                    "すみません、お勘定お願いします",
+                    "すみません、お勘定おねがいします",
+                    "すみません、お勘定をお願いします",
+                    "すみません、お勘定をおねがいします",
+                    "すみません、おかんじょうお願いします",
+                    "すみません、おかんじょうおねがいします",
+                    "すみません、おかんじょうをお願いします",
+                    "すみません、おかんじょうをおねがいします",
+                    "お会計おねがいします",
+                    "お会計をお願いします",
+                    "お会計をおねがいします",
+                    "おかいけいお願いします",
+                    "おかいけいおねがいします",
+                    "おかいけいをお願いします",
+                    "おかいけいをおねがいします",
+                    "お勘定お願いします",
+                    "お勘定おねがいします",
+                    "お勘定をお願いします",
+                    "お勘定をおねがいします",
+                    "おかんじょうお願いします",
+                    "おかんじょうおねがいします",
+                    "おかんじょうをお願いします",
+                    "おかんじょうをおねがいします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "もう食べました。お会計お願いします。\n吃完了，麻烦结账。\n吃完付钱时说「お会計お願いします」，说「お会計をお願いします」也对。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:b2080d927c435596e8b6708a3df6188a",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 12,
+                        "quote": "もう食べました。（　）。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:verb:polite_past",
+                      "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                      "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:okaikei_onegai_shimasu"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "A：もう食べました。じゃあ、（　）。\nB：はい、ありがとうございます。",
+                  "task": "用假名补全句子：麻烦结账（礼貌）",
+                  "answer": "おかいけいおねがいします",
+                  "accepted_answers": [
+                    "おかいけいおねがいします",
+                    "お会計お願いします",
+                    "お会計をお願いします",
+                    "おかいけいをおねがいします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：もう食べました。じゃあ、おかいけいおねがいします。\nB：はい、ありがとうございます。\nA：已经吃好了，那麻烦结账。B：好的，谢谢您。\n在餐厅吃完准备结账时向店员说「お会計お願いします（おかいけいおねがいします）」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:8904b4e51df4d60377eb4acc4814eb35",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 35,
+                        "quote": "A：もう食べました。じゃあ、（　）。\nB：はい、ありがとうございます。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:okaikei_onegai_shimasu"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：ごちそうさまでした。（　）。\nB：はい、五百円です。",
+                  "task": "用假名补全句子：麻烦结账（礼貌）",
+                  "answer": "おかいけいおねがいします",
+                  "accepted_answers": [
+                    "おかいけいおねがいします",
+                    "お会計お願いします",
+                    "お会計をお願いします",
+                    "おかいけいをおねがいします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：ごちそうさまでした。おかいけいおねがいします。\nB：はい、五百円です。\nA：谢谢款待，麻烦结账。B：好的，一共五百日元。\n在餐厅吃完准备结账时向店员说「お会計お願いします（おかいけいおねがいします）」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:56a0d7fd3f2178f218ad1e38e9012ed0",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 28,
+                        "quote": "A：ごちそうさまでした。（　）。\nB：はい、五百円です。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:okaikei_onegai_shimasu"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ],
+              "grammar_cloze": [
+                {
+                  "prompt": "A：（　）。\nB：はい、二千円です。",
+                  "task": "在咖啡店吃完，你拿着小票走到收银台。你是 A。",
+                  "answer": "お会計お願いします",
+                  "choices": [
+                    "お会計お願いします",
+                    "いただきます",
+                    "おかえりなさい",
+                    "お邪魔します"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：お会計お願いします。\nB：はい、二千円です。\nA：麻烦结账。B：好的，两千日元。\n要付钱时说お会計お願いします；いただきます 是开吃前，おかえりなさい、お邪魔します 不在店里说。\n「会計」（かいけい）＝结账；「お願いします」＝麻烦了。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:b4c17e283b994c7eb04119213ff8f5b5",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 5,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:quantity:counters",
+                      "word:jmdict:1001740:おかえりなさい:jmdict:1001740:sense:1",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1",
+                      "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "cafe_chat"
+                  }
+                },
+                {
+                  "prompt": "A：（　）。\nB：はい、二千円です。",
+                  "task": "在咖啡店吃完，你拿着小票走到收银台。你是 A。",
+                  "answer": "お会計お願いします",
+                  "choices": [
+                    "お会計お願いします",
+                    "いただきます",
+                    "おかえりなさい",
+                    "お邪魔します"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：お会計お願いします。\nB：はい、二千円です。\nA：麻烦结账。B：好的，两千日元。\n要付钱时说お会計お願いします；いただきます 是开吃前，おかえりなさい、お邪魔します 不在店里说。\n「会計」＝结账；「お願いします」＝麻烦了。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:b4c17e283b994c7eb04119213ff8f5b5",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 5,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "word:jmdict:1001740:おかえりなさい:jmdict:1001740:sense:1",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1",
+                      "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "cafe_chat"
+                  }
+                },
+                {
+                  "prompt": "店員さん、もう食べました。（　）。",
+                  "task": "补全句子：麻烦结账",
+                  "answer": "お会計お願いします",
+                  "accepted_answers": [
+                    "お会計お願いします",
+                    "おかいけいおねがいします",
+                    "お会計をお願いします",
+                    "おかいけいをおねがいします",
+                    "お勘定お願いします",
+                    "おかんじょうおねがいします",
+                    "お勘定をお願いします",
+                    "おかんじょうをおねがいします",
+                    "すみません、お会計お願いします",
+                    "すみません、おかいけいおねがいします",
+                    "すみません、お会計をお願いします",
+                    "すみません、おかいけいをおねがいします",
+                    "すみません、お勘定お願いします",
+                    "すみません、おかんじょうおねがいします",
+                    "すみません、お勘定をお願いします",
+                    "すみません、おかんじょうをおねがいします",
+                    "じゃあ、お会計お願いします",
+                    "じゃあ、おかいけいおねがいします",
+                    "じゃあ、お会計をお願いします",
+                    "じゃあ、おかいけいをおねがいします",
+                    "じゃあ、お勘定お願いします",
+                    "じゃあ、おかんじょうおねがいします",
+                    "じゃあ、お勘定をお願いします",
+                    "じゃあ、おかんじょうをおねがいします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "店員さん、もう食べました。お会計お願いします。\n服务员，我们吃好了。麻烦结账。\n吃完要付钱时，对店员说お会計お願いします。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:b0bd39de8297fd0e028aa658ae9c5a48",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 13,
+                        "end": 16,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:verb:polite_past",
+                      "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                      "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                      "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "A：すみません、（　）。\nB：はい。",
+                  "task": "在店里吃完饭，你招呼店员要结账。你是 A，选出最自然的说法。",
+                  "answer": "お会計お願いします",
+                  "choices": [
+                    "お会計お願いします",
+                    "いただきます",
+                    "ただいま",
+                    "おやすみなさい"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "option_notes": {
+                    "お会計お願いします": "吃完饭叫店员结账，说「お会計お願いします」。",
+                    "いただきます": "开始吃饭前说，吃完要结账时不用。",
+                    "ただいま": "回到家时说，不能对店员说。",
+                    "おやすみなさい": "睡前道晚安，不能用来结账。"
+                  },
+                  "feedback": "A：すみません、お会計お願いします。　B：はい。\nA：不好意思，麻烦结账。　B：好的。\n在店里要结账时说「お会計お願いします」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:775648189d4c6a60b09c569cb1c507cd",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 11,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "A：ごちそうさまでした。すみません、（　）。\nB：はい、ありがとうございます。",
+                  "task": "补全句子：麻烦结账（礼貌）",
+                  "answer": "お会計お願いします",
+                  "accepted_answers": [
+                    "お会計お願いします",
+                    "おかいけいおねがいします",
+                    "お会計おねがいします",
+                    "おかいけいお願いします",
+                    "お会計をお願いします",
+                    "おかいけいをおねがいします",
+                    "お会計をおねがいします",
+                    "おかいけいをお願いします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：ごちそうさまでした。すみません、お会計お願いします。　B：はい、ありがとうございます。\nA：吃好了，谢谢。不好意思，麻烦结账。　B：好的，谢谢您。\n吃完要结账时说「お会計お願いします」，也可以加「を」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:183cfa2e051b54c1ee23f223f87e1ecb",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 18,
+                        "end": 21,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "すみません、もう食べました。（　）。",
+                  "task": "用假名补全句子：麻烦结账（礼貌）",
+                  "answer": "おかいけいおねがいします",
+                  "accepted_answers": [
+                    "おかいけいおねがいします",
+                    "お会計お願いします",
+                    "お会計をお願いします",
+                    "おかいけいをおねがいします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "すみません、もう食べました。おかいけいおねがいします。\n不好意思，已经吃好了，麻烦结账。\n在餐厅吃完准备结账时向店员说「お会計お願いします（おかいけいおねがいします）」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:76c74b5306ce0dd2c1e3f95bf60a1016",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 14,
+                        "end": 17,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "A：すみません、（　）。\nB：はい、三千円です。",
+                  "task": "用假名补全句子：麻烦结账（礼貌）",
+                  "answer": "おかいけいおねがいします",
+                  "accepted_answers": [
+                    "おかいけいおねがいします",
+                    "お会計お願いします",
+                    "お会計をお願いします",
+                    "おかいけいをおねがいします"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：すみません、おかいけいおねがいします。\nB：はい、三千円です。\nA：不好意思，麻烦结账。B：好的，一共三千日元。\n在餐厅吃完准备结账时向店员说「お会計お願いします（おかいけいおねがいします）」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:26aedc3b57847a26b4fc049dcabcf519",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 11,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ]
+            },
+            "contexts": {
+              "002f9e7d4f16a1a2a0275f787a9085716296fb3e577d4fb007d5d8907f8fc862": {
+                "background_glosses": []
+              },
+              "8a6d3857b97fba01fa40701b8c45c1e263ee11efc56464fe02fe5557cb690f4a": {
+                "background_glosses": []
+              },
+              "26fa0e78190e5b4fe13909f192dc259f195c67ece543b07dfbc01463ef1a6862": {
+                "background_glosses": []
+              },
+              "5105a2e03642e1fd3f1e62bd22b33e8de86648eb24248995eaafe9e37f58e7eb": {
+                "background_glosses": []
+              },
+              "fe225d7ffb25e82db45d3c204c015a0bbec3f5d380eff0d92ca04e16996975da": {
+                "background_glosses": [],
+                "option_notes": {
+                  "麻烦结账": "「お会計」意为结账、买单，「お願いします」意为拜托了，合起来是饭店里请店员结账的固定说法。",
+                  "请给我菜单": "向店员要菜单要说「メニューをお願いします」，而「お会計」指的是结账买单。",
+                  "请稍候": "“请稍候”对应的礼貌表达是「少々お待ちください」，通常是店员对客人说的话。",
+                  "让您久等了": "“让您久等了”对应的表达是「お待たせしました」，也是店员上菜或接待时的用语。"
+                }
+              },
+              "1890f600f84858257f188072a8d173b3383e695a7b786fffa5cbf7add6aa364d": {
+                "background_glosses": []
+              },
+              "9b1c695908551b9e7cc83e6675f0caff0494f02d8b0c6d720791ed3b2ac5f70f": {
+                "background_glosses": [],
+                "option_notes": {
+                  "结账": "A用「すみません」招呼服务员并说「お会計お願いします」，明确表达吃完饭要结账买单。",
+                  "要一杯水": "向服务员要水应说「お水をください」或「お水をお願いします」，与「お会計」（结账）无关。",
+                  "问菜的价钱": "询问价钱会用「いくらですか」，而「お会計お願いします」是直接请服务员算总账。",
+                  "再点一个菜": "加菜点单要用「注文をお願いします」或直接报菜名加「お願いします」，不是「お会計」。"
+                }
+              },
+              "42dceb7ffa2778bd65ec411d1288568fea711d9afcc70d591b0f042e40ef3a10": {
+                "background_glosses": [],
+                "option_notes": {
+                  "帮客人结账": "客人到柜台说「お会計、お願いします」就是要买单，店员此时应当为客人算账收款。",
+                  "给客人拿菜单": "客人要菜单会说「メニューをお願いします」，而不是说「お会計」。",
+                  "带客人去座位": "进店找座位时店员会引座，而「お会計」说明客人已经消费完毕准备付款离开。",
+                  "告诉客人厕所在哪儿": "找洗手间客人会问「トイレはどこですか」，「お会計」和洗手间毫无关系。"
+                }
+              },
+              "9c6148413309d31d5118bbb0571afe6aaccba2e4bc286187b8af441abe4cf798": {
+                "background_glosses": []
+              },
+              "aa9a1ec936dfef7a10a238e0137fccd5d170e8e656ddddc32a4f0082345a706d": {
+                "background_glosses": []
+              },
+              "572928c28bc873b1d1cb64268a84aa142977ee712a341fecbc461ad1f656afa0": {
+                "background_glosses": []
+              },
+              "335d09a4e7204d2bbf06c04b6d01fded0ba3487d93ce7793bcc075680f983d94": {
+                "background_glosses": [],
+                "option_notes": {
+                  "麻烦结账": "「すみません、お会計お願いします」在餐厅吃完呼唤店员前来算账付款。",
+                  "晚安（家人、朋友之间的随意说法）": "亲友睡前说晚安用「おやすみ」，原句是餐后请店员结账的用语。",
+                  "是吗；这样啊（听到新消息时）": "听新消息随声回应说「そうですか」，与叫服务员结账无关。"
+                }
+              },
+              "713a78f4003e39934269667faaa1822ecde33d1c530f772230aac7e5b092110d": {
+                "background_glosses": [],
+                "option_notes": {
+                  "麻烦结账": "「じゃあ、お会計お願いします」中的「お会計」指账单结账，意为“那就麻烦买单”。",
+                  "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，原句是在通知店员结账而非纠正错误。",
+                  "那个……（开口搭话、有点犹豫时）": "搭话起头词是「あのう」，原句直接用「じゃあ」衔接并提出结账请求。"
+                }
+              },
+              "6f6aca851c0fbadf7b2fe889001f28336facca3df891ba48080c35d0eff51a65": {
+                "background_glosses": []
+              },
+              "3a119d780e48a4bf049e14208e0a1a40ce24e902ab2cee6a263e8b1eea691a14": {
+                "background_glosses": []
+              },
+              "8fdc8431d2031164ff8903832f2821b17418fbb0cb958fe296055496f81ffeca": {
+                "background_glosses": []
+              },
+              "870efc22449f493ccec113926e0733952654475f5e2b5489bf13ce1682fef7ac": {
+                "background_glosses": []
+              },
+              "a5a7726ad63d188e75b1ebe4891c04f0198bd678a15dec3456df5abcfc2673ff": {
+                "background_glosses": []
+              },
+              "58a4922ac711619c158bc98eeffb06fae6c5b769019eca6b248f86eeab92e640": {
+                "background_glosses": []
+              },
+              "14e720a76fb917c882a3f35523cd2e1d252590ad8e6dd5253a058ccb3199e89d": {
+                "background_glosses": []
+              },
+              "778505e9dea8642a869ea713aea7e8adbe74f303fd7366db3c2c959f0e803bff": {
+                "background_glosses": []
+              },
+              "6cbccb27ad3f2ba031bb29dda2b4e7f080d0a05548222760cd246364004e297b": {
+                "background_glosses": []
+              },
+              "f9c5908598f0fcba9f49fb1388a1aa954974d03961a5fb1ea37615c3a76452a0": {
+                "background_glosses": []
+              },
+              "e8220ff886fe154541cc47eb74361e15e3a1802783437145122117142ffc98ce": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }

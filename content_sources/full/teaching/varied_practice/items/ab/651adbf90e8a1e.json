@@ -1,0 +1,875 @@
+{
+        "item_fingerprint": "e8811ff22edee6fd3cec545ac15b8ecbcdd18e84bb446d3a16d8a8e91ead949c",
+        "item_revision": "expression-20261118-v2",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：ご注文は？\nB：ええと…これと、これをお願いします。",
+              "task": "服务员来点菜，B 还在看菜单。「ええと」起什么作用？",
+              "answer": "边想边说的停顿",
+              "choices": [
+                "边想边说的停顿",
+                "向服务员道歉",
+                "叫服务员过来",
+                "表示不想再点菜了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：ご注文は？\nB：ええと…これと、これをお願いします。\nA：您点什么？B：嗯……这个和这个，麻烦了。\nええと 是自己想事情时的停顿；叫服务员用すみません。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:590c5caed4ade1530630a8e0208c181c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "ええと"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1217950:ねがう:jmdict:1217950:sense:1",
+                  "word:jmdict:1426650:ちゅうもん:jmdict:1426650:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "ええと…。",
+              "task": "下面哪种情况最适合说这句话？",
+              "answer": "老师提问，你一边想一边准备回答",
+              "choices": [
+                "老师提问，你一边想一边准备回答",
+                "在路上叫住一个陌生人",
+                "吃完饭向主人道谢",
+                "进老师的研究室"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "ええと…。\n嗯……。\n边想边答时说ええと。叫住陌生人用すみません、あのう。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:e121c4314bc74917cb1f9ebea11699d1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "ええと"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "ええと、これと、これ。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "嗯……（一边想一边说）",
+              "choices": [
+                "嗯……（一边想一边说）",
+                "晚安（家人、朋友之间的随意说法）",
+                "是吗；这样啊（听到新消息时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "ええと、これと、これ。\n嗯……这个和这个。\n被问到问题，一时说不出来时，先说「ええと」争取时间，再说答案。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:98f2647b8f1a87eaf489c03016df3212",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "ええと、これと、これ。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_to:companionship"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：何時ですか。\nB：ええと…三時です。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "嗯……（一边想一边说）",
+              "choices": [
+                "嗯……（一边想一边说）",
+                "不对，不是（礼貌地否定）",
+                "那个……（开口搭话、有点犹豫时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：何時ですか。\nB：ええと…三時です。\nA：几点了？B：嗯……三点。\n被问到问题，一时说不出来时，先说「ええと」争取时间，再说答案。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:74d1ceface692de7f4d4588bb4243984",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 20,
+                    "quote": "A：何時ですか。\nB：ええと…三時です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "word:jmdict:1188770:なんじ:jmdict:1188770:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "服务员问你要点哪道主菜，你看着菜单边思考边开口缓冲说「ええと」。",
+              "task": "这种说法对不对？",
+              "answer": "对，一边想一边说时用来缓冲",
+              "choices": [
+                "对，一边想一边说时用来缓冲",
+                "不对，这是叫住陌生人的喊话",
+                "不对，这表示你决定不点了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，一边想一边说时用来缓冲": "点菜时看着菜单边想边说「ええと」，是最地道的日常思考缓冲语。",
+                "不对，这是叫住陌生人的喊话": "叫住陌生人或搭话前应说「あのう／すみません」，不是「ええと」。",
+                "不对，这表示你决定不点了": "它只表示正在思考，并不是拒绝或放弃点菜。"
+              },
+              "feedback": "ええと…これをお願いします。\n嗯……麻烦要这个。\n被问到问题一时还没想好怎么说时，先说「ええと」争取思考时间非常自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:11239ab933c9e1de522a9840b00f9cbf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 32,
+                    "quote": "服务员问你要点哪道主菜，你看着菜单边思考边开口缓冲说「ええと」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "在车站走廊看见前面有位陌生人掉了围巾，你想赶紧叫住对方提醒，于是喊「ええと」。",
+              "task": "这种说法对不对？",
+              "answer": "不对，叫住陌生人应说打扰或那个",
+              "choices": [
+                "不对，叫住陌生人应说打扰或那个",
+                "对，远距离叫住别人时最适合喊它",
+                "不对，捡到东西不能开口提醒对方"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，叫住陌生人应说打扰或那个": "「ええと」只用于自己思考，叫住前面掉围巾的路人应该喊「すみません」或「あのう」。",
+                "对，远距离叫住别人时最适合喊它": "对方听到「ええと」根本不会意识到你在叫他，无法起到唤起注意的作用。",
+                "不对，捡到东西不能开口提醒对方": "提醒路人东西掉了当然应该立刻开口，只是要选对搭话用语。"
+              },
+              "feedback": "あのう、すみません！\n那个，打扰一下！\n「ええと」是自己一边思考一边说的词；想引起别人注意、开口搭话或叫住路人，应说「すみません」或「あのう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:5da8d739b837af3a7e2aad4e9cd77e56",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 39,
+                    "quote": "在车站走廊看见前面有位陌生人掉了围巾，你想赶紧叫住对方提醒，于是喊「ええと」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "A：ご注文は何ですか。\nB：ええと…これと、これをお願いします。",
+              "task": "服务员来点菜，B 还在看菜单。「ええと」起什么作用？",
+              "answer": "边想边说的停顿",
+              "choices": [
+                "边想边说的停顿",
+                "向服务员道歉",
+                "叫服务员过来",
+                "表示不想再点菜了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：ご注文は何ですか。\nB：ええと…これと、これをお願いします。\nA：您要点什么？B：嗯……请给我这个和这个。\n「ええと」是自己想事情时的停顿；道歉或叫服务员用「すみません」，也不是不想点菜。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:590c5caed4ade1530630a8e0208c181c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "ええと"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1217950:ねがう:jmdict:1217950:sense:1",
+                  "word:jmdict:1426650:ちゅうもん:jmdict:1426650:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：休みはいつですか。\nB：ええと、水曜日です。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "嗯……（一边想一边说）",
+              "choices": [
+                "嗯……（一边想一边说）",
+                "那个……（向陌生人开口搭话时）",
+                "不对，不是（礼貌地否定对方）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "那个……（向陌生人开口搭话时）": "主动向人开口搭话前说的是「あのう」，回答问题时边想边回忆答案则用「ええと」。",
+                "不对，不是（礼貌地否定对方）": "礼貌否定应说「違います」，B 先说「ええと」是在回想休息日是星期几再作答。"
+              },
+              "feedback": "A：休みはいつですか。\nB：ええと、水曜日です。\nA：休息日是什么时候？　B：嗯……是星期三。\n被问到问题一时想不起来时，先用「ええと」缓冲，再说出答案。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:33f37e606291c6677489163e01516da1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "ええと"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：何時に行きますか。\nB：ええと、三時です。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "嗯……（一边想一边说）",
+              "choices": [
+                "嗯……（一边想一边说）",
+                "那个……（向陌生人开口搭话时）",
+                "请给我……（在店里直接点单）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "嗯……（一边想一边说）": "被问到时间一时需要回想时，先说「ええと」争取思考时间。",
+                "那个……（向陌生人开口搭话时）": "向人开口搭话前说「あのう」，边回想答案边说才用「ええと」。",
+                "请给我……（在店里直接点单）": "向店员要东西才用「〜をください」，B 在这里是在想几点出发。"
+              },
+              "feedback": "A：何時に行きますか。　B：ええと、三時です。\nA：几点去？　B：嗯……三点。\n被问到问题一时想不起来时，先说「ええと」缓冲。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:bbaeee6dcc6bcaac75bcd2c31aff4398",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "ええと"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：何にしますか。\nB：ええと、お茶と、パンをお願いします。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "嗯……（一边想一边说）",
+              "choices": [
+                "嗯……（一边想一边说）",
+                "对不起，我不太明白",
+                "哪里哪里，不客气"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "嗯……（一边想一边说）": "点单时边看边思考要选什么，先说「ええと」作为思考停顿。",
+                "对不起，我不太明白": "听不懂对方的话才说「すみません、よくわかりません」，此处在点单。",
+                "哪里哪里，不客气": "谦虚回应他人道谢才说「いえいえ」，B 在这里正在边想边点单。"
+              },
+              "feedback": "A：何にしますか。　B：ええと、お茶と、パンをお願いします。\nA：您要什么？　B：嗯……麻烦来茶和面包。\n一边思考一边挑选要说的话时，先说「ええと」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:fb887f977d2d68bd471f8fe140acf79b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "ええと"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "controlled_sentence_production": [
+            {
+              "prompt": "朋友问你“你的电话号码是多少？”，你一时想不起来，一边想一边先说“嗯……”。说什么？",
+              "task": "写出整句表达。",
+              "answer": "ええと",
+              "accepted_answers": [
+                "ええと",
+                "えっと",
+                "えーと",
+                "えーっと",
+                "えと"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ええと。\n嗯……\n想词时的停顿说ええと（也说えっと）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:3c1eecb5e7d75d8383bcc04522a7e5b6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 42,
+                    "quote": "朋友问你“你的电话号码是多少？”，你一时想不起来，一边想一边先说“嗯……”。说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:eeto"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "老师问你一个日语词的意思，你一时想不起来，一边想一边先说“嗯……”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "ええと",
+              "accepted_answers": [
+                "ええと",
+                "えっと",
+                "えーと",
+                "えーっと"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ええと。\n嗯……\n一边想一边说时，用ええと填补停顿。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:195b32072c16541f67dded160e2bf402",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 38,
+                    "quote": "老师问你一个日语词的意思，你一时想不起来，一边想一边先说“嗯……”，说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:eeto"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：先生の名前は何ですか。\nB：（　）……。",
+              "task": "补全句子：嗯……（一边想一边说）",
+              "answer": "ええと",
+              "accepted_answers": [
+                "ええと",
+                "えっと",
+                "えーと",
+                "えーっと",
+                "えと"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：先生の名前は何ですか。B：ええと……。\nA：老师叫什么名字？B：嗯……\n想词时的停顿说ええと（也说えっと）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:3ae4e7c9b347d73022b37a80bfcefd46",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 22,
+                    "quote": "A：先生の名前は何ですか。\nB：（　）……。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:eeto"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "A：これは日本語で何ですか。\nB：（　）……。",
+              "task": "补全句子：嗯……（一边想一边说）",
+              "answer": "ええと",
+              "accepted_answers": [
+                "ええと",
+                "えっと",
+                "えーと",
+                "えーっと",
+                "えと"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：これは日本語で何ですか。B：ええと……。\nA：这个日语叫什么？B：嗯……\n一边想一边说时，用ええと填补停顿。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:6182515dd86a9bcd94ea8f25a787f00d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 23,
+                    "quote": "A：これは日本語で何ですか。\nB：（　）……。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_de:means",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:eeto"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "A：リンさんの誕生日はいつですか。\nB：（　）…五月です。",
+              "task": "朋友问你一件事，你一时想不起来，一边想一边回答。你是 B。",
+              "answer": "ええと",
+              "choices": [
+                "ええと",
+                "ただいま",
+                "いただきます",
+                "どうぞ"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：リンさんの誕生日はいつですか。\nB：ええと…五月です。\nA：小林的生日是什么时候？B：嗯……五月。\n一边想一边说时用ええと填空档。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:70f0d70161cb4b3e72d71ae405e4a08b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1",
+                  "word:jmdict:1419110:たんじょうび:jmdict:1419110:sense:1",
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：何を読みますか。\nB：（　）…この新聞と、この本。",
+              "task": "补全句子：嗯……（一边想一边说）",
+              "answer": "ええと",
+              "accepted_answers": [
+                "ええと",
+                "えっと",
+                "えーと",
+                "えーっと",
+                "えと",
+                "ええっと",
+                "うーん",
+                "うんと"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：何を読みますか。\nB：ええと…この新聞と、この本。\nA：你要看什么？B：嗯……这份报纸和这本书。\n一边想一边说时，先说ええと争取时间。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9779500f525927c783f38228806f45f9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1362360:しんぶん:jmdict:1362360:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
+            },
+            {
+              "prompt": "A：誰の鞄ですか。\nB：（　）…ケンさんの鞄です。",
+              "task": "补全句子：一边想一边回答",
+              "answer": "ええと",
+              "choices": [
+                "ええと",
+                "やった",
+                "おかえり",
+                "頑張って"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：誰の鞄ですか。\nB：ええと…ケンさんの鞄です。\nA：这是谁的包？B：嗯……是小健的包。\n一边想一边说时用「ええと」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:7b5f12309e6123935387b0d2370b20fe",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:ganbatte",
+                  "grammar:expression:okaeri",
+                  "grammar:expression:yatta",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：リンさんの誕生日はいつですか。\nB：（　）…五月です。",
+              "task": "朋友问你一件事，你一时想不起来，一边想一边回答。你是 B。",
+              "answer": "ええと",
+              "choices": [
+                "ええと",
+                "ただいま",
+                "いただきます",
+                "どうぞ"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：リンさんの誕生日はいつですか。\nB：ええと…五月です。\nA：小林的生日是什么时候？B：嗯……是五月。\n被问到问题一时想不起来、边回想边回答时，用「ええと」（嗯……、我想想……）来填补思考停顿。\n「ただいま」是回到家时说的“我回来了”；「いただきます」是吃饭前说的“我开动了”或收下物品时的寒暄；「どうぞ」意为“请、给您”，都不能用作思考时的停顿词。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:70f0d70161cb4b3e72d71ae405e4a08b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1",
+                  "word:jmdict:1419110:たんじょうび:jmdict:1419110:sense:1",
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：誰の鞄ですか。\nB：（　）…ケンさんの鞄です。",
+              "task": "补全句子：一边想一边回答",
+              "answer": "ええと",
+              "choices": [
+                "ええと",
+                "やった",
+                "おかえり",
+                "頑張って"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：誰の鞄ですか。\nB：ええと…ケンさんの鞄です。\nA：这是谁的包？B：嗯……是小健的包。\n回答前需要稍微回忆或确认一下时，先说「ええと」（嗯……）争取思考时间。\n「やった」是欢呼“太好啦！”，「おかえり」是对回家的人说“你回来啦”，「頑張って」是鼓励对方“加油”，都不能表示边想边答的停顿。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:7b5f12309e6123935387b0d2370b20fe",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:ganbatte",
+                  "grammar:expression:okaeri",
+                  "grammar:expression:yatta",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：この店のパンはいくらですか。\nB：（　）…百二十円です。",
+              "task": "补全句子：一边想一边回答",
+              "answer": "ええと",
+              "choices": [
+                "ええと",
+                "いってきます",
+                "おめでとう"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "ええと": "B 一时想不起价钱，一边想一边说「ええと」。",
+                "いってきます": "这是出门时说的“我走了”，回答价钱时不用。",
+                "おめでとう": "这是祝贺的话，和想价钱没有关系。"
+              },
+              "feedback": "A：この店のパンはいくらですか。　B：ええと…百二十円です。\nA：这家店的面包多少钱？　B：嗯……一百二十日元。\n边想边回答时，先说「ええと」争取一点时间。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:e3eb0b56b3eb7c9f1c1816e309740a51",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "37afe5cefe0b1eef28381a1d8a1161f83fc31fc4a95979e37cec12115f4e00cf": {
+            "background_glosses": [],
+            "option_notes": {
+              "边想边说的停顿": "B 一边看菜单挑菜一边开口，用「ええと…」填补自己思考时的停顿。",
+              "向服务员道歉": "表达歉意时说「すみません」或「ごめんなさい」，「ええと」不含道歉意味。",
+              "叫服务员过来": "在餐厅招呼服务员过来用「すみません」，而此时服务员已在面前询问点单。",
+              "表示不想再点菜了": "B 紧接着说了「これと、これをお願いします」，明确点了两样，并非不点。"
+            }
+          },
+          "a1b1aea58c4099866b1cc420bf40ba9d265a779f1f48ba370ad23e09e176ae00": {
+            "background_glosses": [],
+            "option_notes": {
+              "老师提问，你一边想一边准备回答": "「ええと…」正是自己一边动脑思索、一边准备作答时最自然的思考停顿语。",
+              "在路上叫住一个陌生人": "向陌生人开口搭话一般说「すみません」或「あのう」，不用自言自语式的「ええと」。",
+              "吃完饭向主人道谢": "用餐结束后表达感谢要说「ごちそうさまでした」，和思考停顿词「ええと」无关。",
+              "进老师的研究室": "进入别人房间或研究室时应说「失礼します」或「お邪魔します」，不会只说「ええと」。"
+            }
+          },
+          "931ba2aaf55cca62649c92a54f71783d845725c7eef458d9f644872678b60cf9": {
+            "background_glosses": []
+          },
+          "366d96da28c5db689c64f3a8feabfbefe38c238b4c603d84dfc231dbd06a69fb": {
+            "background_glosses": []
+          },
+          "64d07cabb2f82db85c63bdb9ee27bbabf840d2327462658dff84dab0645fec82": {
+            "background_glosses": []
+          },
+          "44049a165157ce211068ff4de28c1221f5e2b5fdd62b9d555d4abefeb7643d75": {
+            "background_glosses": []
+          },
+          "bbee9dc0732a8502093f1bd1689b56416069f1e0c26a1e2ee0af961d1037aa9f": {
+            "background_glosses": []
+          },
+          "79141346ba514fd67535cc1acb6cbe3d890bca561bdcf271a0749507d9cdf079": {
+            "background_glosses": []
+          },
+          "f7350dcbcf9324ca2c980f6d36af4a80bb1dfbd9c7196e83f6e3dbee2b6bd88c": {
+            "background_glosses": []
+          },
+          "714ab31c28fe8b4b70e73150646a83ec0840e0b85654d2caafdab7e91ba7357d": {
+            "background_glosses": []
+          },
+          "73c7085f02b6959a591eb4bcde8a6ecea3711e4c69a90dfe03af0d37cd33c963": {
+            "background_glosses": []
+          },
+          "4be66ba97825662d76b7f72bfd46b239bce4b2a17be8ac5e9c2e82606f561962": {
+            "background_glosses": [],
+            "option_notes": {
+              "嗯……（一边想一边说）": "「ええと、これと、これ」中「ええと」用于边想边挑选时衔接语气、争取思考时间。",
+              "晚安（家人、朋友之间的随意说法）": "亲友间道晚安说「おやすみ」，与句中一边思索一边指东西的停顿词无关。",
+              "是吗；这样啊（听到新消息时）": "回应新消息说「そうですか」，而「ええと」是自己整理思路时的发语词。"
+            }
+          },
+          "60d38c5b8286215fb32f798fc860d153c96c328250636bb0ff3e651467c1ad6e": {
+            "background_glosses": [],
+            "option_notes": {
+              "嗯……（一边想一边说）": "被问到几点时，B先说「ええと…」边看表或回想边回答「三時です」。",
+              "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，B是在思索时间再回答，并非否定A。",
+              "那个……（开口搭话、有点犹豫时）": "主动向别人搭话前常说「あのう」，而「ええと」用于回答问题时的思考停顿。"
+            }
+          },
+          "56470295325d5a5cf05856dcffb4c7f88dc9162c5c740d12ded71e05b9bf0970": {
+            "background_glosses": []
+          },
+          "64fa5de15ead212b622860c5e20b07132dc3cbde625a4560ffcbf07a9df4ce2c": {
+            "background_glosses": []
+          },
+          "9ed86996b2ca7c0b53b651bdb76ecc2ad5b496f6ce97ec05e4df776ed550084f": {
+            "background_glosses": []
+          },
+          "d96ab034fbbe0c938d7f114c5386822c2bb584da604173a0c5414fa1799433da": {
+            "background_glosses": []
+          },
+          "2234e2b725bac4c10b5a93f97f7374cad9ce801061802fa2d9c957d12647dc39": {
+            "background_glosses": []
+          },
+          "13d90684bfcada1d926da9fe8257807c165b9bc5a3d65fc0965a7abed4a2048e": {
+            "background_glosses": []
+          }
+        }
+      }

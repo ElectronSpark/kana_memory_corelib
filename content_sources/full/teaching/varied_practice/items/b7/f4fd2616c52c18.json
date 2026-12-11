@@ -1,0 +1,842 @@
+{
+        "item_fingerprint": "686219bf83da3eb512aa0cc5713a801e9bd7250c56a824216a6ef2633b81ceca",
+        "item_revision": "expression-20261201-v2",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "家に帰って、すぐにお風呂に入ります。",
+              "task": "句中「お風呂に入ります」对应本课的什么作用？",
+              "answer": "表示回家后马上去洗澡",
+              "choices": [
+                "表示回家后马上去洗澡",
+                "说明进门先打扫干净浴室",
+                "打算立刻进厨房准备晚餐",
+                "提醒家人随手关好浴室门"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示回家后马上去洗澡": "日语说人去洗澡或泡澡，固定用「お風呂に入る」。",
+                "说明进门先打扫干净浴室": "刷洗浴缸是「お風呂を洗う」，「に入る」指人进去洗澡。",
+                "打算立刻进厨房准备晚餐": "做饭是「料理を作る」，句中是回家后立刻洗澡。",
+                "提醒家人随手关好浴室门": "关门用「閉めます」，「お風呂に入ります」指进去洗澡。"
+              },
+              "feedback": "家に帰って、すぐにお風呂に入ります。\n回家之后马上洗澡。\n人洗澡或泡澡固定用「お風呂に入る」，助词是「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ef91b7daf79a98c91f18396ad26350c2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 17,
+                    "quote": "お風呂に入ります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1430620:すぐに:jmdict:1430620:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "A：もう寝ますか。\nB：いいえ、今からお風呂に入ります。",
+              "task": "句中「お風呂に入ります」对应本课的什么作用？",
+              "answer": "说明睡前现在准备去洗澡",
+              "choices": [
+                "说明睡前现在准备去洗澡",
+                "说明刚刚已经洗完澡出来",
+                "说明打算明天早上再刷牙",
+                "说明正在房间里收拾行李"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "说明睡前现在准备去洗澡": "「今からお風呂に入ります」表示还没睡，现在正要去洗澡。",
+                "说明刚刚已经洗完澡出来": "洗完了要用过去形「入りました」，非过去形表接下来要做。",
+                "说明打算明天早上再刷牙": "刷牙是「歯を磨く」，这里说的是现在去洗澡。",
+                "说明正在房间里收拾行李": "句中与行李无关，明确表示现在要去洗澡。"
+              },
+              "feedback": "A：もう寝ますか。　B：いいえ、今からお風呂に入ります。\nA：要睡了吗？　B：不，我现在去洗澡。\n「お風呂に入ります」用于表达要去洗澡、泡澡。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:9759562cb1a93f54cb153d7adebe485b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 27,
+                    "quote": "お風呂に入ります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            },
+            {
+              "prompt": "晚上吃完饭休息了一会儿，你想先去洗澡，对家人说「先に、お風呂に入ります」。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "对，人去洗澡正该这样说",
+              "choices": [
+                "对，人去洗澡正该这样说",
+                "不对，洗澡必须用洗的动词",
+                "不对，助词必须换成宾格",
+                "不对，不能说明是自己先洗"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，人去洗澡正该这样说": "人洗澡用「お風呂に入ります」，加「先に」表示我先洗非常自然。",
+                "不对，洗澡必须用洗的动词": "「お風呂を洗う」意思是刷浴缸，人洗澡必须用「入る」。",
+                "不对，助词必须换成宾格": "「入る」是不及物动词，进入目的地必须配助词「に」。",
+                "不对，不能说明是自己先洗": "在家里说「先にお風呂に入ります」是极高频的日常礼貌打招呼。"
+              },
+              "feedback": "先に、お風呂に入ります。\n我先去洗澡了。\n表达人洗澡固定用「お風呂に入る」，助词用「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:1910b08b1db2858e508eb3cdab460e38",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 37,
+                    "quote": "晚上吃完饭休息了一会儿，你想先去洗澡，对家人说「先に、お風呂に入ります」。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1387210:さき:jmdict:1387210:sense:3"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "你下班回家满身大汗，想告诉室友“我每天晚上都洗澡”，说「毎日、お風呂を洗います」。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不对，那句话意思是刷浴缸",
+              "choices": [
+                "不对，那句话意思是刷浴缸",
+                "对，中文说洗澡正该这样译",
+                "不对，不能在句首加每天",
+                "不对，洗澡应该用磨擦动词"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，那句话意思是刷浴缸": "「お風呂を洗う」是清洗浴缸；人洗澡必须说「お風呂に入ります」。",
+                "对，中文说洗澡正该这样译": "这是经典中文直译误区，日语人洗澡不说「を洗う」而说「に入る」。",
+                "不对，不能在句首加每天": "「毎日」完全合理，出错的是把「に入ります」误说成了「を洗います」。",
+                "不对，洗澡应该用磨擦动词": "「磨く」用于刷牙「歯を磨く」，洗澡要用「入る」。"
+              },
+              "feedback": "毎日、お風呂に入ります。\n我每天都洗澡。\n「お風呂を洗う」是清洗浴缸，人洗澡固定用「お風呂に入る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:2a7ed5e5d169cca36816da89b462b242",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 41,
+                    "quote": "你下班回家满身大汗，想告诉室友“我每天晚上都洗澡”，说「毎日、お風呂を洗います」。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1390930:あらう:jmdict:1390930:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "毎日、夜にお風呂に入ります。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "洗澡；泡澡",
+              "choices": [
+                "洗澡；泡澡",
+                "刷洗浴缸；打扫浴室",
+                "往浴缸里放热水"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "刷洗浴缸；打扫浴室": "清洗浴缸在日语中说「お風呂を洗う」，而用助词「に」加「入る」固定表示人去洗澡。",
+                "往浴缸里放热水": "人进去泡澡才用「お風呂に入る」，往浴缸放水常用「お湯を入れる」，句中是说自己每天洗澡。"
+              },
+              "feedback": "毎日、夜にお風呂に入ります。\n我每天晚上洗澡。\n日语说“洗澡、泡澡”固定用「お風呂に入る」（助词用「に」），不说「を洗う」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f9b90d3edc96a663cdfdf3162dae43fd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 13,
+                    "quote": "お風呂に入ります"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "もうお風呂に入りました。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "已经洗完澡了；洗过澡了",
+              "choices": [
+                "已经洗完澡了；洗过澡了",
+                "刚走进房间里",
+                "把浴缸打扫干净了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "刚走进房间里": "进房间要说「部屋に入る」，句中「お風呂」配「に入る」专指洗完澡，与进普通房间不同。",
+                "把浴缸打扫干净了": "清洗浴缸搭配动词「洗う」，这里的「お風呂に入りました」表示已经洗过澡了。"
+              },
+              "feedback": "もうお風呂に入りました。\n已经洗完澡了。\n「お風呂に入りました」是「お風呂に入る」的礼貌过去形，表示洗过澡了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:4d5ec0f35f81697a20a5b3cfee30d2fb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 11,
+                    "quote": "お風呂に入りました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "いつも夜、お風呂に（　）。",
+              "task": "补全句子：洗澡（用礼貌体）",
+              "answer": "はいります",
+              "accepted_answers": [
+                "はいります",
+                "入ります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "いつも夜、お風呂に入ります。\n我总是晚上洗澡。\n人洗澡固定用「お風呂に入る」，一类动词礼貌形是「入ります」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9809f72abe5001a2534d9f48436542f6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "子供はもうお風呂に（　）。",
+              "task": "补全句子：洗了澡（用礼貌体过去式）",
+              "answer": "はいりました",
+              "accepted_answers": [
+                "はいりました",
+                "入りました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "子供はもうお風呂に入りました。\n孩子已经洗过澡了。\n「入る」的礼貌过去形是「入りました」，表示已经洗完澡。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:56d34e96fb59c412822fbb913b3853dd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "寒いから、お風呂（　）入りましょう。",
+              "task": "补全句子：洗澡固定搭配的进入助词",
+              "answer": "に",
+              "accepted_answers": [
+                "に"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "寒いから、お風呂に入りましょう。\n天气冷，去泡个澡吧。\n「お風呂に入る」的固定助词是表示进入的「に」，不用「を」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2ebf88d4d20b05d6391637eeb31610f3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:invitation:mashou",
+                  "grammar:reason:kara",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            },
+            {
+              "prompt": "昨日の夜はお風呂に（　）。",
+              "task": "补全句子：没洗澡（用礼貌体过去否定）",
+              "answer": "はいりませんでした",
+              "accepted_answers": [
+                "はいりませんでした",
+                "入りませんでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日の夜はお風呂に入りませんでした。\n昨天晚上没洗澡。\n洗澡固定说「お風呂に入る」，过去否定是「入りませんでした」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:5becf1f68a2824b8c302f585b3daa764",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "6f6620f7a1cf15899ec04b2a6e78204cc36f184975f40cd832dd0ce5bd90e5e8": {
+            "background_glosses": []
+          },
+          "2f8a08bb893bd9f3bab77103014a31df1bd5a76ff9d6e8dbeaa8a827cd32e8f7": {
+            "background_glosses": []
+          },
+          "4ca6e6408e40c3c045feeacbc53bdc88dda8fdfe20de2031588582dc3b206a0d": {
+            "background_glosses": []
+          },
+          "7a52c7f9d31f2f09b6bce260a94505d5ecd7e50513f585ce696278f4b0b580ce": {
+            "background_glosses": []
+          },
+          "e6e37cc8d782efcacd8e3f7a8589e85fc8b6504c8256450daa148f0fe0c1930b": {
+            "background_glosses": [],
+            "answer_display": "入ります"
+          },
+          "3568bc98a5c02544e26774699d36aee0eeafa2fb9253c80323ab7b0e44941f43": {
+            "background_glosses": [],
+            "answer_display": "入りました"
+          },
+          "1a9bb852ab2a89d3bdd7a646c543b6e64cca5488283438d9431cac6a3cc618c8": {
+            "background_glosses": []
+          },
+          "f8e775344c09162e6b25bac4268bc9db8936b82f2a73b387c7a7a1786d5104ef": {
+            "background_glosses": [],
+            "answer_display": "入りませんでした"
+          },
+          "f29bc2a1a1e8076160ab1a98b1a5784658eb0e69a8f07520070a13570c3cd722": {
+            "background_glosses": []
+          },
+          "27867ca0bbecdc537ec80106bcec70343229957df4b5a50ad745f675d7eb9fb4": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "f2de3985016721ef5d96af9ddb6dd23bcb33dad9d87dbc945b76216e2eb10817": {
+            "item_fingerprint": "f2de3985016721ef5d96af9ddb6dd23bcb33dad9d87dbc945b76216e2eb10817",
+            "item_revision": "expression-20261201-v1",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "家に帰って、すぐにお風呂に入ります。",
+                  "task": "句中「お風呂に入ります」对应本课的什么作用？",
+                  "answer": "表示回家后马上去洗澡",
+                  "choices": [
+                    "表示回家后马上去洗澡",
+                    "说明进门先打扫干净浴室",
+                    "打算立刻进厨房准备晚餐",
+                    "提醒家人随手关好浴室门"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "表示回家后马上去洗澡": "日语说人去洗澡或泡澡，固定用「お風呂に入る」。",
+                    "说明进门先打扫干净浴室": "刷洗浴缸是「お風呂を洗う」，「に入る」指人进去洗澡。",
+                    "打算立刻进厨房准备晚餐": "做饭是「料理を作る」，句中是回家后立刻洗澡。",
+                    "提醒家人随手关好浴室门": "关门用「閉めます」，「お風呂に入ります」指进去洗澡。"
+                  },
+                  "feedback": "家に帰って、すぐにお風呂に入ります。\n回家之后马上洗澡。\n人洗澡或泡澡固定用「お風呂に入る」，助词是「に」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:ef91b7daf79a98c91f18396ad26350c2",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 9,
+                        "end": 17,
+                        "quote": "お風呂に入ります"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:particle_ni:destination",
+                      "grammar:sequence:te",
+                      "grammar:te_form:godan_uru_tsu",
+                      "grammar:verb:masu",
+                      "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                      "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                      "word:jmdict:1430620:すぐに:jmdict:1430620:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "daily_routine"
+                  }
+                },
+                {
+                  "prompt": "A：もう寝ますか。\nB：いいえ、今からお風呂に入ります。",
+                  "task": "句中「お風呂に入ります」对应本课的什么作用？",
+                  "answer": "说明睡前现在准备去洗澡",
+                  "choices": [
+                    "说明睡前现在准备去洗澡",
+                    "说明刚刚已经洗完澡出来",
+                    "说明打算明天早上再刷牙",
+                    "说明正在房间里收拾行李"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "说明睡前现在准备去洗澡": "「今からお風呂に入ります」表示还没睡，现在正要去洗澡。",
+                    "说明刚刚已经洗完澡出来": "洗完了要用过去形「入りました」，非过去形表接下来要做。",
+                    "说明打算明天早上再刷牙": "刷牙是「歯を磨く」，这里说的是现在去洗澡。",
+                    "说明正在房间里收拾行李": "句中与行李无关，明确表示现在要去洗澡。"
+                  },
+                  "feedback": "A：もう寝ますか。　B：いいえ、今からお風呂に入ります。\nA：要睡了吗？　B：不，我现在去洗澡。\n「お風呂に入ります」用于表达要去洗澡、泡澡。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:9759562cb1a93f54cb153d7adebe485b",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 19,
+                        "end": 27,
+                        "quote": "お風呂に入ります"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:particle_kara_made:range",
+                      "grammar:particle_ni:destination",
+                      "grammar:question:ka",
+                      "grammar:verb:masu",
+                      "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                      "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                      "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "travel_hotel"
+                  }
+                },
+                {
+                  "prompt": "晚上吃完饭休息了一会儿，你想先去洗澡，对家人说「先に、お風呂に入ります」。",
+                  "task": "这个场景下这样表达恰当吗？",
+                  "answer": "对，人去洗澡正该这样说",
+                  "choices": [
+                    "对，人去洗澡正该这样说",
+                    "不对，洗澡必须用洗的动词",
+                    "不对，助词必须换成宾格",
+                    "不对，不能说明是自己先洗"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，人去洗澡正该这样说": "人洗澡用「お風呂に入ります」，加「先に」表示我先洗非常自然。",
+                    "不对，洗澡必须用洗的动词": "「お風呂を洗う」意思是刷浴缸，人洗澡必须用「入る」。",
+                    "不对，助词必须换成宾格": "「入る」是不及物动词，进入目的地必须配助词「に」。",
+                    "不对，不能说明是自己先洗": "在家里说「先にお風呂に入ります」是极高频的日常礼貌打招呼。"
+                  },
+                  "feedback": "先に、お風呂に入ります。\n我先去洗澡了。\n表达人洗澡固定用「お風呂に入る」，助词用「に」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:1910b08b1db2858e508eb3cdab460e38",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 37,
+                        "quote": "晚上吃完饭休息了一会儿，你想先去洗澡，对家人说「先に、お風呂に入ります」。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:particle_ni:destination",
+                      "grammar:verb:masu",
+                      "word:jmdict:1387210:さき:jmdict:1387210:sense:3"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "family_home"
+                  }
+                },
+                {
+                  "prompt": "你下班回家满身大汗，想告诉室友“我每天晚上都洗澡”，说「毎日、お風呂を洗います」。",
+                  "task": "这个场景下这样表达恰当吗？",
+                  "answer": "不对，那句话意思是刷浴缸",
+                  "choices": [
+                    "不对，那句话意思是刷浴缸",
+                    "对，中文说洗澡正该这样译",
+                    "不对，不能在句首加每天",
+                    "不对，洗澡应该用磨擦动词"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，那句话意思是刷浴缸": "「お風呂を洗う」是清洗浴缸；人洗澡必须说「お風呂に入ります」。",
+                    "对，中文说洗澡正该这样译": "这是经典中文直译误区，日语人洗澡不说「を洗う」而说「に入る」。",
+                    "不对，不能在句首加每天": "「毎日」完全合理，出错的是把「に入ります」误说成了「を洗います」。",
+                    "不对，洗澡应该用磨擦动词": "「磨く」用于刷牙「歯を磨く」，洗澡要用「入る」。"
+                  },
+                  "feedback": "毎日、お風呂に入ります。\n我每天都洗澡。\n「お風呂を洗う」是清洗浴缸，人洗澡固定用「お風呂に入る」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:2a7ed5e5d169cca36816da89b462b242",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 41,
+                        "quote": "你下班回家满身大汗，想告诉室友“我每天晚上都洗澡”，说「毎日、お風呂を洗います」。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:particle_o:object",
+                      "grammar:verb:masu",
+                      "word:jmdict:1390930:あらう:jmdict:1390930:sense:1",
+                      "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "housework"
+                  }
+                },
+                {
+                  "prompt": "毎日、夜にお風呂に入ります。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "洗澡；泡澡",
+                  "choices": [
+                    "洗澡；泡澡",
+                    "刷洗浴缸；打扫浴室",
+                    "往浴缸里放热水"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "刷洗浴缸；打扫浴室": "清洗浴缸在日语中说「お風呂を洗う」，而用助词「に」加「入る」固定表示人去洗澡。",
+                    "往浴缸里放热水": "人进去泡澡才用「お風呂に入る」，往浴缸放水常用「お湯を入れる」，句中是说自己每天洗澡。"
+                  },
+                  "feedback": "毎日、夜にお風呂に入ります。\n我每天晚上洗澡。\n日语说“洗澡、泡澡”固定用「お風呂に入る」（助词用「に」），不说「を洗う」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:f9b90d3edc96a663cdfdf3162dae43fd",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 5,
+                        "end": 13,
+                        "quote": "お風呂に入ります"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "もうお風呂に入りました。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "已经洗完澡了；洗过澡了",
+                  "choices": [
+                    "已经洗完澡了；洗过澡了",
+                    "刚走进房间里",
+                    "把浴缸打扫干净了"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "刚走进房间里": "进房间要说「部屋に入る」，句中「お風呂」配「に入る」专指洗完澡，与进普通房间不同。",
+                    "把浴缸打扫干净了": "清洗浴缸搭配动词「洗う」，这里的「お風呂に入りました」表示已经洗过澡了。"
+                  },
+                  "feedback": "もうお風呂に入りました。\n已经洗完澡了。\n「お風呂に入りました」是「お風呂に入る」的礼貌过去形，表示洗过澡了。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:4d5ec0f35f81697a20a5b3cfee30d2fb",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 11,
+                        "quote": "お風呂に入りました"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ],
+              "grammar_cloze": [
+                {
+                  "prompt": "いつも夜、お風呂に（　）。",
+                  "task": "补全句子：洗澡（用礼貌体）",
+                  "answer": "はいります",
+                  "accepted_answers": [
+                    "はいります",
+                    "入ります"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "いつも夜、お風呂に入ります。\n我总是晚上洗澡。\n人洗澡固定用「お風呂に入る」，一类动词礼貌形是「入ります」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:9809f72abe5001a2534d9f48436542f6",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 9,
+                        "end": 12,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:particle_ni:destination",
+                      "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                      "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "daily_routine"
+                  }
+                },
+                {
+                  "prompt": "子供はもうお風呂に（　）。",
+                  "task": "补全句子：洗了澡（用礼貌体过去式）",
+                  "answer": "はいりました",
+                  "accepted_answers": [
+                    "はいりました",
+                    "入りました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "子供はもうお風呂に入りました。\n孩子已经洗过澡了。\n「入る」的礼貌过去形是「入りました」，表示已经洗完澡。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:56d34e96fb59c412822fbb913b3853dd",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 9,
+                        "end": 12,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:particle_ni:destination",
+                      "grammar:topic:wa",
+                      "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                      "word:jmdict:1307850:こども:jmdict:1307850:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "family_home"
+                  }
+                },
+                {
+                  "prompt": "寒いから、お風呂（　）入りましょう。",
+                  "task": "补全句子：洗澡固定搭配的进入助词",
+                  "answer": "に",
+                  "accepted_answers": [
+                    "に"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "寒いから、お風呂に入りましょう。\n天气冷，去泡个澡吧。\n「お風呂に入る」的固定助词是表示进入的「に」，不用「を」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:2ebf88d4d20b05d6391637eeb31610f3",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 11,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:adjective:i",
+                      "grammar:invitation:mashou",
+                      "grammar:reason:kara",
+                      "word:jmdict:1210360:さむい:jmdict:1210360:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "travel_hotel"
+                  }
+                },
+                {
+                  "prompt": "昨日の夜はお風呂に（　）。",
+                  "task": "补全句子：没洗澡（用礼貌体过去否定）",
+                  "answer": "はいりませんでした",
+                  "accepted_answers": [
+                    "はいりませんでした",
+                    "入りませんでした"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "昨日の夜はお風呂に入りませんでした。\n昨天晚上没洗澡。\n洗澡固定说「お風呂に入る」，过去否定是「入りませんでした」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:5becf1f68a2824b8c302f585b3daa764",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 9,
+                        "end": 12,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "daily_routine"
+                  }
+                }
+              ]
+            },
+            "contexts": {
+              "6f6620f7a1cf15899ec04b2a6e78204cc36f184975f40cd832dd0ce5bd90e5e8": {
+                "background_glosses": []
+              },
+              "2f8a08bb893bd9f3bab77103014a31df1bd5a76ff9d6e8dbeaa8a827cd32e8f7": {
+                "background_glosses": []
+              },
+              "4ca6e6408e40c3c045feeacbc53bdc88dda8fdfe20de2031588582dc3b206a0d": {
+                "background_glosses": []
+              },
+              "7a52c7f9d31f2f09b6bce260a94505d5ecd7e50513f585ce696278f4b0b580ce": {
+                "background_glosses": []
+              },
+              "e6e37cc8d782efcacd8e3f7a8589e85fc8b6504c8256450daa148f0fe0c1930b": {
+                "background_glosses": [],
+                "answer_display": "入ります"
+              },
+              "3568bc98a5c02544e26774699d36aee0eeafa2fb9253c80323ab7b0e44941f43": {
+                "background_glosses": [],
+                "answer_display": "入りました"
+              },
+              "1a9bb852ab2a89d3bdd7a646c543b6e64cca5488283438d9431cac6a3cc618c8": {
+                "background_glosses": []
+              },
+              "f8e775344c09162e6b25bac4268bc9db8936b82f2a73b387c7a7a1786d5104ef": {
+                "background_glosses": [],
+                "answer_display": "入りませんでした"
+              },
+              "f29bc2a1a1e8076160ab1a98b1a5784658eb0e69a8f07520070a13570c3cd722": {
+                "background_glosses": []
+              },
+              "27867ca0bbecdc537ec80106bcec70343229957df4b5a50ad745f675d7eb9fb4": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }

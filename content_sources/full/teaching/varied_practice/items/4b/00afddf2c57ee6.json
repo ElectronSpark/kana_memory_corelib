@@ -1,0 +1,1194 @@
+{
+        "item_fingerprint": "6f35cb4b9a18b85e5688ff93881a4409af03e9bbcb24d989e268d18fb18e353c",
+        "item_revision": "expression-20261118-v2-am1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "いらっしゃいませ。",
+              "task": "你走进便利店，听到店员大声说了这句。是什么意思？",
+              "answer": "欢迎光临",
+              "choices": [
+                "欢迎光临",
+                "谢谢惠顾",
+                "你回来啦",
+                "请稍候"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "いらっしゃいませ。\n欢迎光临。\nいらっしゃいませ 是店员的“欢迎光临”。请稍候是少々お待ちください。\n「いらっしゃる」是“来”的尊敬说法；店员专用的招呼。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:77ade2dc9fd7e2f616b83b15923b280c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "いらっしゃいませ！お一人ですか。",
+              "task": "你走进一家拉面店，店员这样招呼你。你作为顾客，最自然的反应是？",
+              "answer": "不用回同一句，点点头往里走",
+              "choices": [
+                "不用回同一句，点点头往里走",
+                "说「お邪魔します」",
+                "说「ただいま」",
+                "也说「いらっしゃいませ」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "いらっしゃいませ！お一人ですか。\n欢迎光临！您一位吗？\n顾客不用回いらっしゃいませ；お邪魔します 是进别人家。\n「いらっしゃる」是“来”的尊敬说法；店员专用的招呼。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:848892bd88f7e1ee9c90c5dd3aac1930",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:ojama_shimasu",
+                  "grammar:question:ka",
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "いらっしゃいませ。どうぞ。",
+              "task": "服装店里有人这样说。这句话是谁对谁说的？",
+              "answer": "店员对来店的顾客说",
+              "choices": [
+                "店员对来店的顾客说",
+                "主人对回家的家人说",
+                "顾客进门时自己说",
+                "客人离开时说"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "いらっしゃいませ。どうぞ。\n欢迎光临。请进。\nいらっしゃいませ 只由店员对顾客说。\n「いらっしゃる」是“来”的尊敬说法；店员专用的招呼。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c54507d20f749ccb2c3ca85a3b9c203c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "店員：いらっしゃいませ。こちらへどうぞ。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "店员迎接进店的顾客（欢迎光临）",
+              "choices": [
+                "店员迎接进店的顾客（欢迎光临）",
+                "顾客向店员点餐（请给我这个）",
+                "店员送顾客离开（谢谢惠顾）",
+                "家人迎接回家的人（你回来啦）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员迎接进店的顾客（欢迎光临）": "店员看到客人进门时用「いらっしゃいませ」表示欢迎，再引导客人过来。",
+                "顾客向店员点餐（请给我这个）": "点餐时顾客会说「これをください」等，迎客语只由店员一方说出。",
+                "店员送顾客离开（谢谢惠顾）": "顾客离开时店员说「ありがとうございました」，迎客进门才说「いらっしゃいませ」。",
+                "家人迎接回家的人（你回来啦）": "家人迎接回家的人说「おかえりなさい」，这句话用于商店或餐厅迎客。"
+              },
+              "feedback": "店員：いらっしゃいませ。こちらへどうぞ。\n店员：欢迎光临，这边请。\n店员迎接进店顾客时说「いらっしゃいませ」，顾客听懂即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:368a3052973e251044f383d7a3d6c228",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "shop_welcome"
+              }
+            },
+            {
+              "prompt": "A：いらっしゃいませ。メニューをどうぞ。\nB：ありがとうございます。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "店员招呼进店客人（欢迎光临）",
+              "choices": [
+                "店员招呼进店客人（欢迎光临）",
+                "顾客向店员退还菜单（不需要菜单）",
+                "店员请客人稍等（请稍候）",
+                "顾客进别人家时的问候（打扰了）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员招呼进店客人（欢迎光临）": "A 作为店员迎接客人并递上菜单，开头的「いらっしゃいませ」表示欢迎光临。",
+                "顾客向店员退还菜单（不需要菜单）": "A 递上菜单并迎客后，B 回应「ありがとうございます」表示感谢，并非退还菜单。",
+                "店员请客人稍等（请稍候）": "句中没有请对方等待的意思，店员直接迎接客人并递上了菜单。",
+                "顾客进别人家时的问候（打扰了）": "进别人家做客才说「お邪魔します」，商店迎客是由店员说「いらっしゃいませ」。"
+              },
+              "feedback": "A：いらっしゃいませ。メニューをどうぞ。\nB：ありがとうございます。\nA：欢迎光临，请看菜单。B：谢谢。\n店员对进店的客人说「いらっしゃいませ」，客人不用回同一句。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:b90cf7cbe57c81650950189963b75bf3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 10,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cafe_welcome"
+              }
+            },
+            {
+              "prompt": "店員：いらっしゃいませ。ご予約ですか。\n客：はい、田中です。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "工作人员迎接客人（欢迎光临）",
+              "choices": [
+                "工作人员迎接客人（欢迎光临）",
+                "工作人员请客人稍等（请稍候）",
+                "工作人员拒绝接待（今天客满）",
+                "客人出门时的告别（我走了）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "工作人员迎接客人（欢迎光临）": "前台工作人员先用「いらっしゃいませ」迎接来客，再确认对方是否有预约。",
+                "工作人员请客人稍等（请稍候）": "句中工作人员先迎接来客并询问是否预约，并没有让客人稍等（少々お待ちください）。",
+                "工作人员拒绝接待（今天客满）": "句中是热情迎接并确认预约，完全没有拒绝接待的意思。",
+                "客人出门时的告别（我走了）": "出门告别对家人说「いってきます」，商店和旅馆迎客才说「いらっしゃいませ」。"
+              },
+              "feedback": "店員：いらっしゃいませ。ご予約ですか。\n客：はい、田中です。\n店员：欢迎光临，您有预约吗？客人：是的，我姓田中。\n店员迎客时先说「いらっしゃいませ」，客人直接说明来意即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:705dd407762415cce2401c455a6c7f34",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "hotel_reception"
+              }
+            },
+            {
+              "prompt": "A：いらっしゃいませ。\nB：こんにちは。パンはありますか。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "店员迎接刚进店的顾客",
+              "choices": [
+                "店员迎接刚进店的顾客",
+                "店员请顾客先在门口稍候",
+                "顾客进门时跟着回同一句",
+                "店员通知店门已经关了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员迎接刚进店的顾客": "A 先说「いらっしゃいませ」欢迎客人，B 点头或回「こんにちは」后再问要买的东西。",
+                "店员请顾客先在门口稍候": "A 以「いらっしゃいませ」迎客，B 随即询问面包，对话里没有任何请人稍候的内容。",
+                "顾客进门时跟着回同一句": "顾客不回「いらっしゃいませ」，这里 B 回的是「こんにちは」并接着提问。",
+                "店员通知店门已经关了": "店员用「いらっしゃいませ」热情迎客，表明店里正在营业欢迎光临。"
+              },
+              "feedback": "A：いらっしゃいませ。\nB：こんにちは。パンはありますか。\nA：欢迎光临。B：您好，有面包吗？\n听到「いらっしゃいませ」时，顾客回「こんにちは」或点头直接说需求即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:0854ef2112e8c2da91dc6743bc511874",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 10,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "bakery"
+              }
+            },
+            {
+              "prompt": "店員：いらっしゃいませ。お店の中へどうぞ。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "店员在门口迎客",
+              "choices": [
+                "店员在门口迎客",
+                "店员催客人快点离开",
+                "顾客向店员道歉",
+                "同事之间早上打招呼"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员在门口迎客": "店员先说「いらっしゃいませ」迎客，再请客人进到店里面来。",
+                "店员催客人快点离开": "后半句是「どうぞ」（请进），与前半句「いらっしゃいませ」都是热情迎客的话。",
+                "顾客向店员道歉": "道歉说「すみません」等；店员说「いらっしゃいませ」是欢迎客人进店。",
+                "同事之间早上打招呼": "同事之间说「おはようございます」或「お疲れ様です」，「いらっしゃいませ」只对客人说。"
+              },
+              "feedback": "店員：いらっしゃいませ。お店の中へどうぞ。\n店员：欢迎光临，请进店里来。\n「いらっしゃいませ」是店员迎接顾客时的固定说法。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:509acecf120b274073dfc4054c15a68a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "clothing_store"
+              }
+            },
+            {
+              "prompt": "店員：いらっしゃいませ。コーヒーとお茶、どちらがいいですか。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "店员迎接客人并准备招待",
+              "choices": [
+                "店员迎接客人并准备招待",
+                "店员请客人自己去泡茶",
+                "客人夸店里的咖啡好喝",
+                "店员说咖啡已经卖完了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员迎接客人并准备招待": "店员以「いらっしゃいませ」欢迎客人进门，随后礼貌询问想要咖啡还是茶。",
+                "店员请客人自己去泡茶": "句中是询问客人偏好以便招待，并没有让客人自己动手的意思。",
+                "客人夸店里的咖啡好喝": "说话的是「店員」，并非客人在评价咖啡的味道。",
+                "店员说咖啡已经卖完了": "店员在让客人从咖啡和茶之中选择，说明这两种饮品都有供应。"
+              },
+              "feedback": "店員：いらっしゃいませ。コーヒーとお茶、どちらがいいですか。\n店员：欢迎光临，您要咖啡还是茶？\n店员迎客时先说「いらっしゃいませ」，再询问客人需要什么。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:647ad4fbce97c5c9939f37c293a6f46f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "いらっしゃいませ！お一人ですか。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "店员迎接独自来店的客人",
+              "choices": [
+                "店员迎接独自来店的客人",
+                "店员告诉客人今日已售罄",
+                "顾客进店时回说欢迎光临",
+                "店员送别用餐完毕的客人"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员迎接独自来店的客人": "店员喊出「いらっしゃいませ」迎接进店的客人，并顺便确认是不是一位用餐。",
+                "店员告诉客人今日已售罄": "句中热情迎客并询问人数，没有任何卖完或停止接待的意思。",
+                "顾客进店时回说欢迎光临": "「いらっしゃいませ」只由店员对客人说，顾客进门听懂即可，不回这一句。",
+                "店员送别用餐完毕的客人": "客人离开时店员说「ありがとうございました」，迎客进门时才说「いらっしゃいませ」。"
+              },
+              "feedback": "いらっしゃいませ！お一人ですか。\n欢迎光临！请问是一位吗？\n听到店员说「いらっしゃいませ」时，顾客不用回同一句，点头或直接报人数即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d935f8cde7f72fc62bab34fc52200768",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "ramen_shop"
+              }
+            },
+            {
+              "prompt": "いらっしゃいませ。どうぞ。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "店员迎接进店顾客并请其看店",
+              "choices": [
+                "店员迎接进店顾客并请其看店",
+                "主人迎接回家的家人",
+                "顾客进别人家时打招呼",
+                "店员送客人离开店门"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员迎接进店顾客并请其看店": "「いらっしゃいませ」由店员对进店顾客使用，再接「どうぞ」请客人随意参观。",
+                "主人迎接回家的家人": "主人迎接回家的家人说「おかえりなさい」，不用店员迎接顾客的说法。",
+                "顾客进别人家时打招呼": "去别人家做客进门时自己说「お邪魔します」，这里不是去别人家做客。",
+                "店员送客人离开店门": "送客人离开时店员说「ありがとうございました」，迎客进门时才说「いらっしゃいませ」。"
+              },
+              "feedback": "いらっしゃいませ。どうぞ。\n欢迎光临。请进。\n「いらっしゃいませ」只由店员对来店的顾客说，顾客听懂即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6d86df1a7666f074b3c6114034250379",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "店員：いらっしゃいませ。どうぞ、入ってください。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "店员热情迎接并请客人进店",
+              "choices": [
+                "店员热情迎接并请客人进店",
+                "店员请客人先在店外排队",
+                "客人向店员表示感谢",
+                "同事之间下班时告别"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员热情迎接并请客人进店": "店员说「いらっしゃいませ」欢迎顾客，并用「どうぞ、入ってください」请客人进门。",
+                "店员请客人先在店外排队": "句中的「入ってください」是请客人进来，并没有让客人在外面等的意思。",
+                "客人向店员表示感谢": "说话人是「店員」，说的是迎客用语，不是客人在向店员道谢。",
+                "同事之间下班时告别": "同事下班告别说「お疲れ様でした」，迎客进店时才对客人说「いらっしゃいませ」。"
+              },
+              "feedback": "店員：いらっしゃいませ。どうぞ、入ってください。\n店员：欢迎光临，请进。\n「いらっしゃいませ」是店员迎接进店顾客时的尊敬招呼。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:36829f6bec1af477066896e2bf0e04e9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant_welcome"
+              }
+            },
+            {
+              "prompt": "店員：いらっしゃいませ。ゆっくりどうぞ。",
+              "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+              "answer": "店员迎客并请客人慢慢逛",
+              "choices": [
+                "店员迎客并请客人慢慢逛",
+                "店员催促客人马上离开",
+                "客人请店员再说一遍",
+                "店员通知今天暂停营业"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员迎客并请客人慢慢逛": "店员用「いらっしゃいませ」欢迎客人光临，并接「ゆっくりどうぞ」请客人慢慢看。",
+                "店员催促客人马上离开": "「ゆっくりどうぞ」是请客人慢慢逛、不用急，与催促离开正好相反。",
+                "客人请店员再说一遍": "说话人是「店員」，并没有请求对方重复刚才说过的话。",
+                "店员通知今天暂停营业": "店员用「いらっしゃいませ」迎客并招呼慢慢看，说明正在热情营业。"
+              },
+              "feedback": "店員：いらっしゃいませ。ゆっくりどうぞ。\n店员：欢迎光临，请慢慢看。\n店员迎客时常说「いらっしゃいませ」，顾客听懂点头即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e0140f6c5724194f443881c827081e69",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "bookstore"
+              }
+            },
+            {
+              "prompt": "いらっしゃいませ、こんにちは。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "欢迎光临（店员对进店顾客说）",
+              "choices": [
+                "欢迎光临（店员对进店顾客说）",
+                "打扰了（客人进别人家门时说）",
+                "谢谢惠顾（顾客结账离开时店员说）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "打扰了（客人进别人家门时说）": "那是「お邪魔します」用于拜访他人住宅进门时自称，而「いらっしゃいませ」只由店员对客人说。",
+                "谢谢惠顾（顾客结账离开时店员说）": "那是「ありがとうございました」用于送客离开时致谢，本句后接「こんにちは」是刚进店迎接。"
+              },
+              "feedback": "いらっしゃいませ、こんにちは。\n欢迎光临，您好。\n「いらっしゃいませ」是店员迎接进店顾客的专用问候，顾客不用回说同一句。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:4b6983ea7d4dacdafaf6bc0f460fd13b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "いらっしゃいませ。ご注文をどうぞ。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "欢迎光临（店员迎接进店顾客）",
+              "choices": [
+                "欢迎光临（店员迎接进店顾客）",
+                "打扰了（去别人家做客进门时）",
+                "谢谢惠顾（送客离开时店员说）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "打扰了（去别人家做客进门时）": "去别人家做客进门时说「お邪魔します」，而「いらっしゃいませ」只由店员对顾客说。",
+                "谢谢惠顾（送客离开时店员说）": "送客离开时说「ありがとうございました」，句中后接「ご注文をどうぞ」是在迎客点单。"
+              },
+              "feedback": "いらっしゃいませ。ご注文をどうぞ。\n欢迎光临，请点单。\n「いらっしゃいませ」是店员迎接进店顾客的专用语，顾客不用回说这一句。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2d877c47e7ae63618e4175a06342b445",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "いらっしゃいませ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "088e14f0cec841ce6b1c47635f9f0031d9082bfe4c4339ed401aa30a44923a47": {
+            "background_glosses": []
+          },
+          "e1ea923d35d9d5f3f0a7836d94189064536114588cb4eb4081f9b3157d9c9171": {
+            "background_glosses": []
+          },
+          "27ee24a6289eeb44282a474da46aa31f0cc93e38c917e59f567e8ea65aa10781": {
+            "background_glosses": []
+          },
+          "d8e52a75fb0d7dda687ce968a6e7727a1a406fe8fd2a49488700baedeed22407": {
+            "background_glosses": []
+          },
+          "84a173db223c43e4161b0e8c373e444b47ce480450c62355b6f35f5e51dbb333": {
+            "background_glosses": []
+          },
+          "f44aeeb517c790162cbc7877c6e2db574656746f3534a6228e14a06980305a32": {
+            "background_glosses": []
+          },
+          "9d2667f81c9735c22f1ccb8b7dcd077f9d555b79c62eeeff9311947e1e7054cc": {
+            "background_glosses": []
+          },
+          "bb78a46babe6ee7700bb49444393f43b045d2737ef7ea778bd3cca97af8a8f80": {
+            "background_glosses": []
+          },
+          "171337aa26ea4e99c6f74990e8244f2ad3cc70d27fbe7e3a594c101cfbecb05e": {
+            "background_glosses": []
+          },
+          "419ddb320ac82b546a760ef699292faf2d76b162076fe521645069b264879305": {
+            "background_glosses": []
+          },
+          "2c5dafe6c1849e451232aed64bd4dda6eefe3130ba6c39fe8de9ac24a16f2d7e": {
+            "background_glosses": []
+          },
+          "038077eedf051d779d9e46252ea0d5ce7b3272862ced3d0806de68fe8d9d32fd": {
+            "background_glosses": []
+          },
+          "dd5240de54d4381e00dbe3c6e3db7501d8e69e9ae636a4a37fee38e7533dc338": {
+            "background_glosses": []
+          },
+          "b1e539a83c84baf22e4662970ac8b376337ba78d633f39878e02d40e2e96b3f8": {
+            "background_glosses": []
+          },
+          "8c1762835e185e87e15a1d48c539cb59fa0eccbe3e284b8ef7e7f6b934fe3691": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "d5da9537699393b1308a97bff613736c4f81f9d9cae5e6dc045155f9d2758724": {
+            "item_fingerprint": "d5da9537699393b1308a97bff613736c4f81f9d9cae5e6dc045155f9d2758724",
+            "item_revision": "expression-20261118-v2",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "いらっしゃいませ。",
+                  "task": "你走进便利店，听到店员大声说了这句。是什么意思？",
+                  "answer": "欢迎光临",
+                  "choices": [
+                    "欢迎光临",
+                    "谢谢惠顾",
+                    "你回来啦",
+                    "请稍候"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "いらっしゃいませ。\n欢迎光临。\nいらっしゃいませ 是店员的“欢迎光临”。请稍候是少々お待ちください。\n「いらっしゃる」是“来”的尊敬说法；店员专用的招呼。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:77ade2dc9fd7e2f616b83b15923b280c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 8,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "いらっしゃいませ！お一人ですか。",
+                  "task": "你走进一家拉面店，店员这样招呼你。你作为顾客，最自然的反应是？",
+                  "answer": "不用回同一句，点点头往里走",
+                  "choices": [
+                    "不用回同一句，点点头往里走",
+                    "说「お邪魔します」",
+                    "说「ただいま」",
+                    "也说「いらっしゃいませ」"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "いらっしゃいませ！お一人ですか。\n欢迎光临！您一位吗？\n顾客不用回いらっしゃいませ；お邪魔します 是进别人家。\n「いらっしゃる」是“来”的尊敬说法；店员专用的招呼。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "information_extraction",
+                    "context_id": "context:848892bd88f7e1ee9c90c5dd3aac1930",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 8,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:expression:ojama_shimasu",
+                      "grammar:question:ka",
+                      "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1",
+                      "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "いらっしゃいませ。どうぞ。",
+                  "task": "服装店里有人这样说。这句话是谁对谁说的？",
+                  "answer": "店员对来店的顾客说",
+                  "choices": [
+                    "店员对来店的顾客说",
+                    "主人对回家的家人说",
+                    "顾客进门时自己说",
+                    "客人离开时说"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "いらっしゃいませ。どうぞ。\n欢迎光临。请进。\nいらっしゃいませ 只由店员对顾客说。\n「いらっしゃる」是“来”的尊敬说法；店员专用的招呼。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:c54507d20f749ccb2c3ca85a3b9c203c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 8,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "clothes_shopping"
+                  }
+                },
+                {
+                  "prompt": "店員：いらっしゃいませ。こちらへどうぞ。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "店员迎接进店的顾客（欢迎光临）",
+                  "choices": [
+                    "店员迎接进店的顾客（欢迎光临）",
+                    "顾客向店员点餐（请给我这个）",
+                    "店员送顾客离开（谢谢惠顾）",
+                    "家人迎接回家的人（你回来啦）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员迎接进店的顾客（欢迎光临）": "店员看到客人进门时用「いらっしゃいませ」表示欢迎，再引导客人过来。",
+                    "顾客向店员点餐（请给我这个）": "点餐时顾客会说「これをください」等，迎客语只由店员一方说出。",
+                    "店员送顾客离开（谢谢惠顾）": "顾客离开时店员说「ありがとうございました」，迎客进门才说「いらっしゃいませ」。",
+                    "家人迎接回家的人（你回来啦）": "家人迎接回家的人说「おかえりなさい」，这句话用于商店或餐厅迎客。"
+                  },
+                  "feedback": "店員：いらっしゃいませ。こちらへどうぞ。\n店员：欢迎光临，这边请。\n店员迎接进店顾客时说「いらっしゃいませ」，顾客听懂即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:368a3052973e251044f383d7a3d6c228",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 11,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "shop_welcome"
+                  }
+                },
+                {
+                  "prompt": "A：いらっしゃいませ。メニューをどうぞ。\nB：ありがとうございます。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "店员招呼进店客人（欢迎光临）",
+                  "choices": [
+                    "店员招呼进店客人（欢迎光临）",
+                    "顾客向店员退还菜单（不需要菜单）",
+                    "店员请客人稍等（请稍候）",
+                    "顾客进别人家时的问候（打扰了）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员招呼进店客人（欢迎光临）": "A 作为店员迎接客人并递上菜单，开头的「いらっしゃいませ」表示欢迎光临。",
+                    "顾客向店员退还菜单（不需要菜单）": "A 递上菜单并迎客后，B 回应「ありがとうございます」表示感谢，并非退还菜单。",
+                    "店员请客人稍等（请稍候）": "句中没有请对方等待的意思，店员直接迎接客人并递上了菜单。",
+                    "顾客进别人家时的问候（打扰了）": "进别人家做客才说「お邪魔します」，商店迎客是由店员说「いらっしゃいませ」。"
+                  },
+                  "feedback": "A：いらっしゃいませ。メニューをどうぞ。\nB：ありがとうございます。\nA：欢迎光临，请看菜单。B：谢谢。\n店员对进店的客人说「いらっしゃいませ」，客人不用回同一句。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:b90cf7cbe57c81650950189963b75bf3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 10,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "cafe_welcome"
+                  }
+                },
+                {
+                  "prompt": "店員：いらっしゃいませ。ご予約ですか。\n客：はい、田中です。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "工作人员迎接客人（欢迎光临）",
+                  "choices": [
+                    "工作人员迎接客人（欢迎光临）",
+                    "工作人员请客人稍等（请稍候）",
+                    "工作人员拒绝接待（今天客满）",
+                    "客人出门时的告别（我走了）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "工作人员迎接客人（欢迎光临）": "前台工作人员先用「いらっしゃいませ」迎接来客，再确认对方是否有预约。",
+                    "工作人员请客人稍等（请稍候）": "句中工作人员先迎接来客并询问是否预约，并没有让客人稍等（少々お待ちください）。",
+                    "工作人员拒绝接待（今天客满）": "句中是热情迎接并确认预约，完全没有拒绝接待的意思。",
+                    "客人出门时的告别（我走了）": "出门告别对家人说「いってきます」，商店和旅馆迎客才说「いらっしゃいませ」。"
+                  },
+                  "feedback": "店員：いらっしゃいませ。ご予約ですか。\n客：はい、田中です。\n店员：欢迎光临，您有预约吗？客人：是的，我姓田中。\n店员迎客时先说「いらっしゃいませ」，客人直接说明来意即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:705dd407762415cce2401c455a6c7f34",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 11,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "hotel_reception"
+                  }
+                },
+                {
+                  "prompt": "A：いらっしゃいませ。\nB：こんにちは。パンはありますか。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "店员迎接刚进店的顾客",
+                  "choices": [
+                    "店员迎接刚进店的顾客",
+                    "店员请顾客先在门口稍候",
+                    "顾客进门时跟着回同一句",
+                    "店员通知店门已经关了"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员迎接刚进店的顾客": "A 先说「いらっしゃいませ」欢迎客人，B 点头或回「こんにちは」后再问要买的东西。",
+                    "店员请顾客先在门口稍候": "A 以「いらっしゃいませ」迎客，B 随即询问面包，对话里没有任何请人稍候的内容。",
+                    "顾客进门时跟着回同一句": "顾客不回「いらっしゃいませ」，这里 B 回的是「こんにちは」并接着提问。",
+                    "店员通知店门已经关了": "店员用「いらっしゃいませ」热情迎客，表明店里正在营业欢迎光临。"
+                  },
+                  "feedback": "A：いらっしゃいませ。\nB：こんにちは。パンはありますか。\nA：欢迎光临。B：您好，有面包吗？\n听到「いらっしゃいませ」时，顾客回「こんにちは」或点头直接说需求即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:0854ef2112e8c2da91dc6743bc511874",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 2,
+                        "end": 10,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "bakery"
+                  }
+                },
+                {
+                  "prompt": "店員：いらっしゃいませ。お店の中へどうぞ。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "店员在门口迎客",
+                  "choices": [
+                    "店员在门口迎客",
+                    "店员催客人快点离开",
+                    "顾客向店员道歉",
+                    "同事之间早上打招呼"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员在门口迎客": "店员先说「いらっしゃいませ」迎客，再请客人进到店里面来。",
+                    "店员催客人快点离开": "后半句是「どうぞ」（请进），与前半句「いらっしゃいませ」都是热情迎客的话。",
+                    "顾客向店员道歉": "道歉说「すみません」等；店员说「いらっしゃいませ」是欢迎客人进店。",
+                    "同事之间早上打招呼": "同事之间说「おはようございます」或「お疲れ様です」，「いらっしゃいませ」只对客人说。"
+                  },
+                  "feedback": "店員：いらっしゃいませ。お店の中へどうぞ。\n店员：欢迎光临，请进店里来。\n「いらっしゃいませ」是店员迎接顾客时的固定说法。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:509acecf120b274073dfc4054c15a68a",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 11,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "clothing_store"
+                  }
+                },
+                {
+                  "prompt": "店員：いらっしゃいませ。コーヒーとお茶、どちらがいいですか。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "店员迎接客人并准备招待",
+                  "choices": [
+                    "店员迎接客人并准备招待",
+                    "店员请客人自己去泡茶",
+                    "客人夸店里的咖啡好喝",
+                    "店员说咖啡已经卖完了"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员迎接客人并准备招待": "店员以「いらっしゃいませ」欢迎客人进门，随后礼貌询问想要咖啡还是茶。",
+                    "店员请客人自己去泡茶": "句中是询问客人偏好以便招待，并没有让客人自己动手的意思。",
+                    "客人夸店里的咖啡好喝": "说话的是「店員」，并非客人在评价咖啡的味道。",
+                    "店员说咖啡已经卖完了": "店员在让客人从咖啡和茶之中选择，说明这两种饮品都有供应。"
+                  },
+                  "feedback": "店員：いらっしゃいませ。コーヒーとお茶、どちらがいいですか。\n店员：欢迎光临，您要咖啡还是茶？\n店员迎客时先说「いらっしゃいませ」，再询问客人需要什么。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:647ad4fbce97c5c9939f37c293a6f46f",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 11,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "cafe_chat"
+                  }
+                },
+                {
+                  "prompt": "いらっしゃいませ！お一人ですか。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "店员迎接独自来店的客人",
+                  "choices": [
+                    "店员迎接独自来店的客人",
+                    "店员告诉客人今日已售罄",
+                    "顾客进店时回说欢迎光临",
+                    "店员送别用餐完毕的客人"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员迎接独自来店的客人": "店员喊出「いらっしゃいませ」迎接进店的客人，并顺便确认是不是一位用餐。",
+                    "店员告诉客人今日已售罄": "句中热情迎客并询问人数，没有任何卖完或停止接待的意思。",
+                    "顾客进店时回说欢迎光临": "「いらっしゃいませ」只由店员对客人说，顾客进门听懂即可，不回这一句。",
+                    "店员送别用餐完毕的客人": "客人离开时店员说「ありがとうございました」，迎客进门时才说「いらっしゃいませ」。"
+                  },
+                  "feedback": "いらっしゃいませ！お一人ですか。\n欢迎光临！请问是一位吗？\n听到店员说「いらっしゃいませ」时，顾客不用回同一句，点头或直接报人数即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:d935f8cde7f72fc62bab34fc52200768",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 8,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "ramen_shop"
+                  }
+                },
+                {
+                  "prompt": "いらっしゃいませ。どうぞ。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "店员迎接进店顾客并请其看店",
+                  "choices": [
+                    "店员迎接进店顾客并请其看店",
+                    "主人迎接回家的家人",
+                    "顾客进别人家时打招呼",
+                    "店员送客人离开店门"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员迎接进店顾客并请其看店": "「いらっしゃいませ」由店员对进店顾客使用，再接「どうぞ」请客人随意参观。",
+                    "主人迎接回家的家人": "主人迎接回家的家人说「おかえりなさい」，不用店员迎接顾客的说法。",
+                    "顾客进别人家时打招呼": "去别人家做客进门时自己说「お邪魔します」，这里不是去别人家做客。",
+                    "店员送客人离开店门": "送客人离开时店员说「ありがとうございました」，迎客进门时才说「いらっしゃいませ」。"
+                  },
+                  "feedback": "いらっしゃいませ。どうぞ。\n欢迎光临。请进。\n「いらっしゃいませ」只由店员对来店的顾客说，顾客听懂即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:6d86df1a7666f074b3c6114034250379",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 8,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "clothes_shopping"
+                  }
+                },
+                {
+                  "prompt": "店員：いらっしゃいませ。どうぞ、入ってください。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "店员热情迎接并请客人进店",
+                  "choices": [
+                    "店员热情迎接并请客人进店",
+                    "店员请客人先在店外排队",
+                    "客人向店员表示感谢",
+                    "同事之间下班时告别"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员热情迎接并请客人进店": "店员说「いらっしゃいませ」欢迎顾客，并用「どうぞ、入ってください」请客人进门。",
+                    "店员请客人先在店外排队": "句中的「入ってください」是请客人进来，并没有让客人在外面等的意思。",
+                    "客人向店员表示感谢": "说话人是「店員」，说的是迎客用语，不是客人在向店员道谢。",
+                    "同事之间下班时告别": "同事下班告别说「お疲れ様でした」，迎客进店时才对客人说「いらっしゃいませ」。"
+                  },
+                  "feedback": "店員：いらっしゃいませ。どうぞ、入ってください。\n店员：欢迎光临，请进。\n「いらっしゃいませ」是店员迎接进店顾客时的尊敬招呼。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:36829f6bec1af477066896e2bf0e04e9",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 11,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "restaurant_welcome"
+                  }
+                },
+                {
+                  "prompt": "店員：いらっしゃいませ。ゆっくりどうぞ。",
+                  "task": "句中「いらっしゃいませ」对应本课的什么作用？",
+                  "answer": "店员迎客并请客人慢慢逛",
+                  "choices": [
+                    "店员迎客并请客人慢慢逛",
+                    "店员催促客人马上离开",
+                    "客人请店员再说一遍",
+                    "店员通知今天暂停营业"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员迎客并请客人慢慢逛": "店员用「いらっしゃいませ」欢迎客人光临，并接「ゆっくりどうぞ」请客人慢慢看。",
+                    "店员催促客人马上离开": "「ゆっくりどうぞ」是请客人慢慢逛、不用急，与催促离开正好相反。",
+                    "客人请店员再说一遍": "说话人是「店員」，并没有请求对方重复刚才说过的话。",
+                    "店员通知今天暂停营业": "店员用「いらっしゃいませ」迎客并招呼慢慢看，说明正在热情营业。"
+                  },
+                  "feedback": "店員：いらっしゃいませ。ゆっくりどうぞ。\n店员：欢迎光临，请慢慢看。\n店员迎客时常说「いらっしゃいませ」，顾客听懂点头即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:e0140f6c5724194f443881c827081e69",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 3,
+                        "end": 11,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "bookstore"
+                  }
+                },
+                {
+                  "prompt": "いらっしゃいませ、こんにちは。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "欢迎光临（店员对进店顾客说）",
+                  "choices": [
+                    "欢迎光临（店员对进店顾客说）",
+                    "打扰了（客人进别人家门时说）",
+                    "谢谢惠顾（顾客结账离开时店员说）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "打扰了（客人进别人家门时说）": "那是「お邪魔します」用于拜访他人住宅进门时自称，而「いらっしゃいませ」只由店员对客人说。",
+                    "谢谢惠顾（顾客结账离开时店员说）": "那是「ありがとうございました」用于送客离开时致谢，本句后接「こんにちは」是刚进店迎接。"
+                  },
+                  "feedback": "いらっしゃいませ、こんにちは。\n欢迎光临，您好。\n「いらっしゃいませ」是店员迎接进店顾客的专用问候，顾客不用回说同一句。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:4b6983ea7d4dacdafaf6bc0f460fd13b",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 8,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                },
+                {
+                  "prompt": "いらっしゃいませ。ご注文をどうぞ。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "欢迎光临（店员迎接进店顾客）",
+                  "choices": [
+                    "欢迎光临（店员迎接进店顾客）",
+                    "打扰了（去别人家做客进门时）",
+                    "谢谢惠顾（送客离开时店员说）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "打扰了（去别人家做客进门时）": "去别人家做客进门时说「お邪魔します」，而「いらっしゃいませ」只由店员对顾客说。",
+                    "谢谢惠顾（送客离开时店员说）": "送客离开时说「ありがとうございました」，句中后接「ご注文をどうぞ」是在迎客点单。"
+                  },
+                  "feedback": "いらっしゃいませ。ご注文をどうぞ。\n欢迎光临，请点单。\n「いらっしゃいませ」是店员迎接进店顾客的专用语，顾客不用回说这一句。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:2d877c47e7ae63618e4175a06342b445",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 8,
+                        "quote": "いらっしゃいませ"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ]
+            },
+            "contexts": {
+              "088e14f0cec841ce6b1c47635f9f0031d9082bfe4c4339ed401aa30a44923a47": {
+                "background_glosses": []
+              },
+              "e1ea923d35d9d5f3f0a7836d94189064536114588cb4eb4081f9b3157d9c9171": {
+                "background_glosses": []
+              },
+              "27ee24a6289eeb44282a474da46aa31f0cc93e38c917e59f567e8ea65aa10781": {
+                "background_glosses": []
+              },
+              "d8e52a75fb0d7dda687ce968a6e7727a1a406fe8fd2a49488700baedeed22407": {
+                "background_glosses": []
+              },
+              "84a173db223c43e4161b0e8c373e444b47ce480450c62355b6f35f5e51dbb333": {
+                "background_glosses": []
+              },
+              "f44aeeb517c790162cbc7877c6e2db574656746f3534a6228e14a06980305a32": {
+                "background_glosses": []
+              },
+              "9d2667f81c9735c22f1ccb8b7dcd077f9d555b79c62eeeff9311947e1e7054cc": {
+                "background_glosses": []
+              },
+              "bb78a46babe6ee7700bb49444393f43b045d2737ef7ea778bd3cca97af8a8f80": {
+                "background_glosses": []
+              },
+              "171337aa26ea4e99c6f74990e8244f2ad3cc70d27fbe7e3a594c101cfbecb05e": {
+                "background_glosses": []
+              },
+              "419ddb320ac82b546a760ef699292faf2d76b162076fe521645069b264879305": {
+                "background_glosses": []
+              },
+              "2c5dafe6c1849e451232aed64bd4dda6eefe3130ba6c39fe8de9ac24a16f2d7e": {
+                "background_glosses": []
+              },
+              "038077eedf051d779d9e46252ea0d5ce7b3272862ced3d0806de68fe8d9d32fd": {
+                "background_glosses": []
+              },
+              "dd5240de54d4381e00dbe3c6e3db7501d8e69e9ae636a4a37fee38e7533dc338": {
+                "background_glosses": []
+              },
+              "b1e539a83c84baf22e4662970ac8b376337ba78d633f39878e02d40e2e96b3f8": {
+                "background_glosses": []
+              },
+              "8c1762835e185e87e15a1d48c539cb59fa0eccbe3e284b8ef7e7f6b934fe3691": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }

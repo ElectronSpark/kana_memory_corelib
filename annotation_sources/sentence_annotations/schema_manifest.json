@@ -1,0 +1,57 @@
+{
+  "user_version": 1,
+  "ddl": [
+    {
+      "type": "table",
+      "name": "fallback",
+      "sql": "CREATE TABLE fallback(surface TEXT PRIMARY KEY,record TEXT NOT NULL)"
+    },
+    {
+      "type": "table",
+      "name": "meta",
+      "sql": "CREATE TABLE meta(key TEXT PRIMARY KEY,value TEXT NOT NULL)"
+    },
+    {
+      "type": "table",
+      "name": "sentence",
+      "sql": "CREATE TABLE sentence(fingerprint TEXT PRIMARY KEY,text TEXT NOT NULL,record TEXT NOT NULL)"
+    }
+  ],
+  "tables": {
+    "fallback": {
+      "columns": [
+        "surface",
+        "record"
+      ],
+      "rows": 57822,
+      "shards": [
+        "fallback.000.jsonl"
+      ]
+    },
+    "meta": {
+      "columns": [
+        "key",
+        "value"
+      ],
+      "rows": 3,
+      "shards": [
+        "meta.000.jsonl"
+      ]
+    },
+    "sentence": {
+      "columns": [
+        "fingerprint",
+        "text",
+        "record"
+      ],
+      "rows": 72333,
+      "shards": [
+        "sentence.000.jsonl",
+        "sentence.001.jsonl",
+        "sentence.002.jsonl",
+        "sentence.003.jsonl",
+        "sentence.004.jsonl"
+      ]
+    }
+  }
+}

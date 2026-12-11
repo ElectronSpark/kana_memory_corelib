@@ -1,0 +1,794 @@
+{
+        "item_fingerprint": "bfe9f67118eb6d4b3650efdaa6b62336603533f8544866eb77a730968ac42a2e",
+        "item_revision": "expression-20261118-v2",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "お待たせしました。",
+              "task": "你在餐厅等了一会儿，服务员把菜端上来时说了这句。是什么意思？",
+              "answer": "让您久等了",
+              "choices": [
+                "让您久等了",
+                "谢谢惠顾",
+                "欢迎光临",
+                "请稍候"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "お待たせしました。\n让您久等了。\nお待たせしました 是让人等过之后的致歉；请稍候是少々お待ちください。\n「お待たせしました」来自「待たせる」（让人等）：让您等了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:93543fa7db952b09ad812d2195ec3981",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "お待たせしました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              },
+              "option_notes": {
+                "让您久等了": "服务员端菜上来时说「お待たせしました」，意思是“让您久等了”。",
+                "谢谢惠顾": "结账送客时说「ありがとうございました」，上菜时说的是「お待たせしました」。",
+                "欢迎光临": "迎接进店客人时说「いらっしゃいませ」，并非上菜时说让您久等了。",
+                "请稍候": "请客人先等一下说「少々お待ちください」，等完端上菜才说「お待たせしました」。"
+              }
+            },
+            {
+              "prompt": "お待たせしました。こちら、魚料理です。",
+              "task": "你点的菜端上来了，店员这样说。你怎么回应最自然？",
+              "answer": "道声谢，接过菜",
+              "choices": [
+                "道声谢，接过菜",
+                "请店员再稍等一下",
+                "向店员道歉，说让他久等了",
+                "对店员说“欢迎光临”"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "お待たせしました。こちら、魚料理です。\n让您久等了，这是鱼料理。\n是店员让你等了，所以由店员说お待たせしました；客人说声「ありがとうございます」就好，不用道歉。\n「お待たせしました」来自「待たせる」（让人等）：让您等了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3cad3b4a37aa287746dcc231f574fb73",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "お待たせしました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "もしもし、お待たせしました。",
+              "task": "电话里，店员让你等了一会儿，回来后说了这句。这说明什么？",
+              "answer": "店员回来了",
+              "choices": [
+                "店员回来了",
+                "店员请你再等",
+                "预约已经满了",
+                "店员要挂电话"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "もしもし、お待たせしました。\n喂，让您久等了。\nお待たせしました 表示等待结束，对方回来接着办。\n「お待たせしました」来自「待たせる」（让人等）：让您等了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1ad5811f97cf2da188d3091ada5ef685",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 13,
+                    "quote": "お待たせしました"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "phone_call"
+              },
+              "option_notes": {
+                "店员回来了": "电话中让对方等待后重新拿起话筒说「もしもし、お待たせしました」，说明店员回来了。",
+                "店员请你再等": "要请客人继续等时会说「少々お待ちください」，说「お待たせしました」表示等待结束。",
+                "预约已经满了": "句中只说了喂和让您久等了，并没有拒绝或告知预约已满。",
+                "店员要挂电话": "店员重新接起并说让您久等了，正要继续为你办理，不是要挂断电话。"
+              }
+            },
+            {
+              "prompt": "お待たせしました。コーヒーです。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "让您久等了（让对方等过之后）",
+              "choices": [
+                "让您久等了（让对方等过之后）",
+                "晚安（家人、朋友之间的随意说法）",
+                "是吗；这样啊（听到新消息时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "お待たせしました。コーヒーです。\n让您久等了，这是咖啡。\n让对方等过之后，回来、端上东西时说「お待たせしました」；客人听到后点头或道谢。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5e0b95d2ddb9d3f99d99d1b8b73f1463",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "お待たせしました。コーヒーです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1049180:コーヒー:jmdict:1049180:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "让您久等了（让对方等过之后）": "「お待たせしました」用于让对方等过之后回来或端上咖啡时，表示让您久等了。",
+                "晚安（家人、朋友之间的随意说法）": "亲友间睡前道晚安用「おやすみ」，这句话是端上餐品时说的让您久等了。",
+                "是吗；这样啊（听到新消息时）": "听到新消息表示了解时说「そうですか」，并非端上咖啡时说的礼貌致意。"
+              }
+            },
+            {
+              "prompt": "お待たせしました。どうぞ。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "让您久等了（让对方等过之后）",
+              "choices": [
+                "让您久等了（让对方等过之后）",
+                "不对，不是（礼貌地否定）",
+                "那个……（开口搭话、有点犹豫时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "お待たせしました。どうぞ。\n让您久等了，请。\n让对方等过之后，回来、端上东西时说「お待たせしました」；客人听到后点头或道谢。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c15a13ab72c3268516d8c08d8ca04691",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "お待たせしました。どうぞ。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "让您久等了（让对方等过之后）": "「お待たせしました。どうぞ。」表示让您久等了，请用，常在递交物品或上菜时说。",
+                "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，这句话是端东西过来时说让您久等了。",
+                "那个……（开口搭话、有点犹豫时）": "开口搭话犹豫时说「あのう」，原句是让对方等过之后递东西时的表达。"
+              }
+            },
+            {
+              "prompt": "咖啡师做好客人点的热拿铁，端到等候的客人面前放下时微笑着说「お待たせしました」。",
+              "task": "这种说法对不对？",
+              "answer": "对，让对方等过之后回来时使用",
+              "choices": [
+                "对，让对方等过之后回来时使用",
+                "不对，这是请客人继续再等一会儿",
+                "不对，这句话只用于向人道歉迟到"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，让对方等过之后回来时使用": "做好饮品端到等候的客人面前说「お待たせしました」，是最标准的服务用语。",
+                "不对，这是请客人继续再等一会儿": "请对方继续等应说「少々お待ちください」，这句表示等待已经结束。",
+                "不对，这句话只用于向人道歉迟到": "除了约会迟到，餐厅上菜、窗口叫号、客服回接电话都非常常用。"
+              },
+              "feedback": "お待たせしました。どうぞ。\n让您久等了，请用。\n让客人或对方等候之后，端上餐品、办完手续或回到电话旁时，说「お待たせしました」非常得体。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:bfe4580b80e7b3eb7e8a7e051c61beb9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 40,
+                    "quote": "咖啡师做好客人点的热拿铁，端到等候的客人面前放下时微笑着说「お待たせしました」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "客服人员刚接起电话，准备把客人切去保留几秒钟核对订单，切换前对客人说「お待たせしました」。",
+              "task": "这种说法对不对？",
+              "answer": "不对，刚要请人等该说请稍候",
+              "choices": [
+                "不对，刚要请人等该说请稍候",
+                "对，挂起电话前说这句最显周到",
+                "不对，接听客服电话时不能让人等"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，刚要请人等该说请稍候": "客人还没开始等呢，切去保留前应说「少々お待ちください」，等查完回来再说「お待たせしました」。",
+                "对，挂起电话前说这句最显周到": "事前事后用反了，还没让人等就说“让您久等了”会让客人困惑。",
+                "不对，接听客服电话时不能让人等": "客服查资料请客人在线稍候很常见，只要先礼貌说「少々お待ちください」即可。"
+              },
+              "feedback": "少々お待ちください。\n请稍候。\n「お待たせしました」只用于让对方等完回来之后；刚要请客人在线稍等片刻时，必须说「少々お待ちください」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:e69d8b981ee49ca33ec2b3af00f922d3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 45,
+                    "quote": "客服人员刚接起电话，准备把客人切去保留几秒钟核对订单，切换前对客人说「お待たせしました」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "A：お待たせしました。お水です。\nB：ありがとうございます。",
+              "task": "句中「お待たせしました」对应本课的什么作用？",
+              "answer": "店员端来水时向等过的客人表示让您久等了",
+              "choices": [
+                "店员端来水时向等过的客人表示让您久等了",
+                "店员端水来之前请客人先等一下",
+                "客人觉得水太凉了向店员投诉",
+                "店员迎接刚刚推门进店的客人"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员端来水时向等过的客人表示让您久等了": "让客人等了一会儿之后，店员 A 端着水回来时说「お待たせしました」，客人 B 道谢即可。",
+                "店员端水来之前请客人先等一下": "请客人开始等之前应说「少々お待ちください」，水已经端过来了才说「お待たせしました」。",
+                "客人觉得水太凉了向店员投诉": "B 说的是「ありがとうございます」（谢谢），店员也没有道歉水有问题。",
+                "店员迎接刚刚推门进店的客人": "迎接刚进店的客人说「いらっしゃいませ」，端东西上来时说「お待たせしました」。"
+              },
+              "feedback": "A：お待たせしました。お水です。\nB：ありがとうございます。\nA：让您久等了，这是水。B：谢谢。\n端上东西或办完事回来时，店员用「お待たせしました」向客人致意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1bd7cab37ddb62f8366534191bb4725b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 10,
+                    "quote": "お待たせしました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant_serving"
+              }
+            },
+            {
+              "prompt": "店員：お待たせしました。メニューをどうぞ。",
+              "task": "句中「お待たせしました」对应本课的什么作用？",
+              "answer": "店员拿来菜单时说“让您久等了”",
+              "choices": [
+                "店员拿来菜单时说“让您久等了”",
+                "店员请客人先把菜单还回来",
+                "店员告诉客人今天没有菜单",
+                "店员请客人去外面继续排队"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员拿来菜单时说“让您久等了”": "让客人稍微等了一下后，店员拿来菜单并说「お待たせしました」，意思就是“让您久等了”。",
+                "店员请客人先把菜单还回来": "「メニューをどうぞ」是把菜单递给客人看，并不是收回菜单。",
+                "店员告诉客人今天没有菜单": "店员已经把菜单递给客人了，并非没有菜单。",
+                "店员请客人去外面继续排队": "「お待たせしました」表示等待已经结束，随后就能看菜单点餐了。"
+              },
+              "feedback": "店員：お待たせしました。メニューをどうぞ。\n店员：让您久等了，请看菜单。\n让客人等过之后拿来菜单或餐品时，店员常说「お待たせしました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:9f374ad15999f6f77ee439d4179b3be1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "お待たせしました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "お待たせしました。こちら、魚料理です。",
+              "task": "句中「お待たせしました」对应本课的什么作用？",
+              "answer": "店员上菜时向等过的客人说让您久等了",
+              "choices": [
+                "店员上菜时向等过的客人说让您久等了",
+                "店员请刚进店的客人继续稍等",
+                "顾客抱怨上菜速度太慢",
+                "店员迎接刚刚推门进店的客人"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员上菜时向等过的客人说让您久等了": "店员把点好的鱼料理端上来时，先用「お待たせしました」向等过的客人致意。",
+                "店员请刚进店的客人继续稍等": "请客人先等一下应说「少々お待ちください」，菜已经端上来了才说「お待たせしました」。",
+                "顾客抱怨上菜速度太慢": "说话人是端菜过来的店员，并不是客人在抱怨，客人点头或道谢即可。",
+                "店员迎接刚刚推门进店的客人": "迎接进店客人时说「いらっしゃいませ」，端菜上桌时才说「お待たせしました」。"
+              },
+              "feedback": "お待たせしました。こちら、魚料理です。\n让您久等了，这是您的鱼料理。\n店员让客人等过之后端上菜品时说「お待たせしました」，客人听懂并道谢即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:cce70bfc9b7f16a7c1adf07762613baf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "お待たせしました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant_serving"
+              }
+            },
+            {
+              "prompt": "店員：お待たせしました。お部屋の鍵です。",
+              "task": "句中「お待たせしました」对应本课的什么作用？",
+              "answer": "工作人员办好手续交房卡时向客人致意",
+              "choices": [
+                "工作人员办好手续交房卡时向客人致意",
+                "工作人员通知客人还没有办好手续",
+                "客人向工作人员表示房间太小",
+                "工作人员迎接刚走近前台的新客人"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "工作人员办好手续交房卡时向客人致意": "让客人在前台等过之后，工作人员递上房间钥匙并说「お待たせしました」，表示让您久等了。",
+                "工作人员通知客人还没有办好手续": "房间钥匙已经拿出来交给了客人，说明手续已经办完，并非还没办好。",
+                "客人向工作人员表示房间太小": "说话人是前台工作人员，并非客人在评价房间大小。",
+                "工作人员迎接刚走近前台的新客人": "迎接刚来的客人说「いらっしゃいませ」，等完办好手续交钥匙时说「お待たせしました」。"
+              },
+              "feedback": "店員：お待たせしました。お部屋の鍵です。\n店员：让您久等了，这是您房间的钥匙。\n酒店前台让客人稍等并办完手续回来时，用「お待たせしました」致意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:666d57ca93734a4b5c20f238677e9d6c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "お待たせしました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "hotel_checkin"
+              }
+            },
+            {
+              "prompt": "お待たせしました。コーヒーです。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "让您久等了（让对方等过之后说）",
+              "choices": [
+                "让您久等了（让对方等过之后说）",
+                "请稍候（请对方开始等待之前说）",
+                "请慢用（端上饮品后道别的用语）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "请稍候（请对方开始等待之前说）": "那是「少々お待ちください」用于让对方等待之前；此处咖啡已经端来，是对久等后的致意。",
+                "请慢用（端上饮品后道别的用语）": "请用应说「どうぞ」，而「お待たせしました」专门针对先前让客人等待的时间表示歉意与致意。"
+              },
+              "feedback": "お待たせしました。コーヒーです。\n让您久等了，这是咖啡。\n店员上菜、端来饮品或接回等待的电话时，说「お待たせしました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5e0b95d2ddb9d3f99d99d1b8b73f1463",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "お待たせしました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：お待たせしました。\nB：あ、ありがとうございます。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "让您久等了（让对方等过之后致意）",
+              "choices": [
+                "让您久等了（让对方等过之后致意）",
+                "我开动了（开始吃饭前的礼貌用语）",
+                "没关系，不用在意（礼貌安慰对方）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "我开动了（开始吃饭前的礼貌用语）": "那是「いただきます」用于个人动筷用餐前，本句后半 B 在道谢，说明是店员或对方回来致意。",
+                "没关系，不用在意（礼貌安慰对方）": "那是「大丈夫です」用于安慰或婉拒，不能用来解释「お待たせしました」表示让对方久等的意思。"
+              },
+              "feedback": "A：お待たせしました。\nB：あ、ありがとうございます。\nA：让您久等了。 B：啊，谢谢。\n听到别人说「お待たせしました」时，点头或道谢即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e9228cc6986f9b843943bae5183fcb6c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 10,
+                    "quote": "お待たせしました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "controlled_sentence_production": [
+            {
+              "prompt": "你和朋友约好在咖啡店见面，你晚到了十分钟。一见面，你用朋友之间的说法说“让你久等了”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "お待たせ",
+              "accepted_answers": [
+                "お待たせ",
+                "おまたせ",
+                "お待たせしました",
+                "おまたせしました",
+                "ごめん、お待たせ",
+                "ごめん、おまたせ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "お待たせ。\n让你久等了。\n朋友之间说お待たせ（常和ごめん连用：ごめん、お待たせ）；店员对客人说お待たせしました。\n「お待たせしました」来自「待たせる」（让人等）：让您等了。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:de1b6f30bddbbc71672b914fbe31c6fb",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 47,
+                    "quote": "你和朋友约好在咖啡店见面，你晚到了十分钟。一见面，你用朋友之间的说法说“让你久等了”，说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:omatase_shimashita"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "你在咖啡店打工，客人点的咖啡做好了。你端过去时先对客人说“让您久等了”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "お待たせしました",
+              "accepted_answers": [
+                "お待たせしました",
+                "おまたせしました",
+                "お待たせいたしました",
+                "おまたせいたしました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "お待たせしました。\n让您久等了。\n让客人等过之后，店员说お待たせしました。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:e684a668148640fde075518d3bcc8e3d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 40,
+                    "quote": "你在咖啡店打工，客人点的咖啡做好了。你端过去时先对客人说“让您久等了”，说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:omatase_shimashita"
+                ],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "A：（　）！\nB：いえいえ。",
+              "task": "补全句子：让你久等了（朋友之间）",
+              "answer": "お待たせ",
+              "accepted_answers": [
+                "お待たせ",
+                "おまたせ",
+                "お待たせしました",
+                "おまたせしました",
+                "ごめん、お待たせ",
+                "ごめん、おまたせ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：お待たせ！\nB：いえいえ。\nA：让你久等了！B：没事没事。\n朋友之间说「お待たせ」；对客人、长辈说「お待たせしました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:0abb39bc621144ec0df4c50d6ef69d4d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "A：（　）！\nB：いえいえ。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:ieie"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:omatase_shimashita"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "A：（　）。新しい靴です。",
+              "task": "补全句子：让您久等了（店员对客人）",
+              "answer": "お待たせしました",
+              "accepted_answers": [
+                "お待たせしました",
+                "おまたせしました",
+                "お待たせいたしました",
+                "おまたせいたしました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：お待たせしました。新しい靴です。\nA：让您久等了。这是新鞋。\n让客人等过之后，店员说「お待たせしました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:2e0729ddc049c7da55c0429282d09b3a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "A：（　）。新しい靴です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:omatase_shimashita"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：（　）！\nB：いえいえ。",
+              "task": "补全句子：让你久等了（朋友之间）",
+              "answer": "お待たせ",
+              "accepted_answers": [
+                "お待たせ",
+                "おまたせ",
+                "お待たせしました",
+                "おまたせしました",
+                "ごめん、お待たせ",
+                "ごめん、おまたせ",
+                "お待たせー",
+                "おまたせー",
+                "ごめんね、お待たせ",
+                "ごめんね、おまたせ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：お待たせ！\nB：いえいえ。\nA：让你久等了！B：没事没事。\n朋友之间说「お待たせ」；对客人、长辈说「お待たせしました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:0abb39bc621144ec0df4c50d6ef69d4d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "A：（　）！\nB：いえいえ。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:ieie"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:omatase_shimashita"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cafe_chat"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "3904436e296362cbf60082a75d0d17d28cd1dc6472b5c903b4b739c6703320e7": {
+            "background_glosses": [],
+            "option_notes": {
+              "道声谢，接过菜": "店员上菜并致歉让您久等了，客人最自然的回应是说「ありがとうございます」并接过菜。",
+              "请店员再稍等一下": "菜已经端上来了，不需要反过来请店员稍等。",
+              "向店员道歉，说让他久等了": "等菜的是客人自己，致歉久等应由店员说，客人不必反过来道歉。",
+              "对店员说“欢迎光临”": "「いらっしゃいませ」（欢迎光临）是店员对客人说的，客人不能对店员说。"
+            }
+          },
+          "49912908da2a4b90cd8ed792c9ae6bf6c34d99119fe6bc16d9419efd609f9101": {
+            "background_glosses": []
+          },
+          "0b7e8eb6e1bf38f77341e6976da459cad3448174a3186de152164d30d0195a43": {
+            "background_glosses": []
+          },
+          "6ac61d4b8ff88aea1bca9ca614b0274802031684fe818c155a0b78e6390984e1": {
+            "background_glosses": []
+          },
+          "64e43764f4bd963ca98a94cf967f50cfb9cc14f94f92aa2442e372aa430367c1": {
+            "background_glosses": []
+          },
+          "86c00e1ab66b5353ae65838222234943534f854f04bb12c7362d538940b4c001": {
+            "background_glosses": []
+          },
+          "a8b4955fe966f3064492c422ca3969235cd4b20be21b6f9163a21bda511a8e3e": {
+            "background_glosses": []
+          },
+          "12563ff545b715c77144b0f5baacd0ebe3d96e6620d977a5677ab06f7a8bd3b3": {
+            "background_glosses": []
+          },
+          "3a9f87dca0c284e091ed291df51031ffc8c3ff77a22fe6574ae499c700d64795": {
+            "background_glosses": [],
+            "option_notes": {
+              "让您久等了": "「お待たせしました」源自「待たせる」（让人等），用于让客人等过之后致歉“让您久等了”。",
+              "谢谢惠顾": "这个意思对应「ありがとうございました」，用于结账送别，不是上菜时致歉久等。",
+              "欢迎光临": "这个意思对应「いらっしゃいませ」，用于客人刚进店时招呼，不是上菜时说的。",
+              "请稍候": "这个意思对应「少々お待ちください」，用于请人开始等，而此处已经等完上菜了。"
+            }
+          },
+          "431acb9eaa632dfaac22a002e0386f4805d416a3ab2bbfb0077b0b86bde77f61": {
+            "background_glosses": [],
+            "option_notes": {
+              "店员回来了": "电话里说「もしもし、お待たせしました」（喂，让您久等了），说明等待结束、店员回来接听了。",
+              "店员请你再等": "请对方继续等应说「少々お待ちください」，而「お待たせしました」表示已经等完了。",
+              "预约已经满了": "这句话只是为刚才让对方等待致歉，并未传达预约已满的信息。",
+              "店员要挂电话": "店员刚回到电话前并说「もしもし」，是要继续为你办理，并非要挂断。"
+            }
+          },
+          "0d091d2af9ddc9555d6093964006931d8a92088347850afda8dd920da882d364": {
+            "background_glosses": [],
+            "option_notes": {
+              "让您久等了（让对方等过之后）": "「お待たせしました。コーヒーです」是端上咖啡时向等候的客人致歉“让您久等了”。",
+              "晚安（家人、朋友之间的随意说法）": "亲友睡前说晚安用「おやすみ」，原句是在让对方等待之后回来致意。",
+              "是吗；这样啊（听到新消息时）": "回应新消息用「そうですか」，与上餐或归来时道歉让客人久等无关。"
+            }
+          },
+          "48bca2d96050650deaae4f37ecb086f3805e2007662ab7112963bcb79659a136": {
+            "background_glosses": [],
+            "option_notes": {
+              "让您久等了（让对方等过之后）": "「お待たせしました。どうぞ」在让对方等了一会儿后递上东西或引导时说“让您久等了”。",
+              "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，原句是因耽搁对方时间而礼貌致歉。",
+              "那个……（开口搭话、有点犹豫时）": "搭话缓冲词是「あのう」，而「お待たせしました」专门用于让对方等待之后。"
+            }
+          },
+          "5652d707fe07185c0543eab8be63ab4ad43535773cbf61fc74e9bebc336a0fa5": {
+            "background_glosses": []
+          },
+          "cbbe13ec237df15b30c9f6b5874ac7d97de87e90c30f12ccfc844341376c01f1": {
+            "background_glosses": []
+          },
+          "880d4fb69937870caf25ed69b2afccfa8d3d63944455a0f88ad59d548bffeadf": {
+            "background_glosses": []
+          },
+          "ce064228f40fde31a78814dd06e8277d597fff7d351608d3721cbde259240e87": {
+            "background_glosses": []
+          },
+          "2420ca867fb91a0bb750485727d70d9aa30a71a02f8f347b1fa10c0016fb9766": {
+            "background_glosses": []
+          },
+          "3dd4d32800b4fdce820da62be215b96359d060b43810ccb83015397d333ede3f": {
+            "background_glosses": []
+          }
+        }
+      }

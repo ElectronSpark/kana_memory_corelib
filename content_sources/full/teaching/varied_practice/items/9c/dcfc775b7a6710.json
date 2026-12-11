@@ -1,0 +1,506 @@
+{
+        "item_fingerprint": "f75f928d17af4911507d8d5f31fbfe060824d9f62faa571236783e8ff6162f50",
+        "item_revision": "expression-20261129-v1-land52e1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：コーヒーを一つお願いします。\nB：かしこまりました。",
+              "task": "句中「かしこまりました」对应本课的什么作用？",
+              "answer": "店员恭敬确认“好的，明白了”",
+              "choices": [
+                "店员恭敬确认“好的，明白了”",
+                "店员抱歉表示咖啡卖完了",
+                "店员请客人再说一遍点单"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "店员恭敬确认“好的，明白了”": "服务员接单后说这句，表示已经郑重记下并准备去办。",
+                "店员抱歉表示咖啡卖完了": "这句是正面承接请求，并不是拒绝或告知缺货。",
+                "店员请客人再说一遍点单": "对方已经完全听懂了，不需要你重复点单。"
+              },
+              "feedback": "A：コーヒーを一つお願いします。　B：かしこまりました。\nA：请来一杯咖啡。　B：好的，明白了。\n餐厅点单听到「かしこまりました」，说明店员已恭敬收下订单。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f88f33bfaf5015700a5e8ccafc069e3c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 27,
+                    "quote": "かしこまりました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1049180:コーヒー:jmdict:1049180:sense:1",
+                  "word:jmdict:1160820:ひとつ:jmdict:1160820:sense:1",
+                  "word:jmdict:1217950:ねがう:jmdict:1217950:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：明日八時に出発します。\nB：かしこまりました。",
+              "task": "句中「かしこまりました」对应本课的什么作用？",
+              "answer": "酒店人员郑重回应“明白”",
+              "choices": [
+                "酒店人员提醒客人太早了",
+                "酒店人员郑重回应“明白”",
+                "酒店人员向客人告别道谢"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "酒店人员郑重回应“明白”": "前台听完安排用最高敬语确认，表示已妥善知悉。",
+                "酒店人员提醒客人太早了": "这句纯粹是恭敬应允，不带任何反对或提醒意见。",
+                "酒店人员向客人告别道谢": "它意思是明白了、好的，并非告别致谢用语。"
+              },
+              "feedback": "A：明日八時に出発します。　B：かしこまりました。\nA：明天八点出发。　B：好的，明白了。\n酒店前台或客服常用「かしこまりました」郑重确认客人的安排。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ab761bc7c83f868e6e354f0726dcff0c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 24,
+                    "quote": "かしこまりました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:quantity:counters",
+                  "grammar:verb:masu",
+                  "word:jmdict:1340000:しゅっぱつ:jmdict:1340000:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            },
+            {
+              "prompt": "打电话订位后，听到店员说「かしこまりました」就放心了。对不对？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "对，说明店员已郑重确认",
+              "choices": [
+                "对，说明店员已郑重确认",
+                "不对，说明店员听不清声音",
+                "不对，说明座位已经订满了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，说明店员已郑重确认": "听到这句就表示对方明白并接下了你的预约请求。",
+                "不对，说明店员听不清声音": "听不清会请您再说一遍，不会说这句确认领命。",
+                "不对，说明座位已经订满了": "订满时会致歉婉拒，不会用这句爽快应承。"
+              },
+              "feedback": "はい、かしこまりました。お待ちしております。\n好的，明白了。恭候您的光临。\n预约或提要求后听到「かしこまりました」，表示对方已正式受理。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:03b58f2802dfa3f1717ef5e9e97aa3b2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 21,
+                    "quote": "かしこまりました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "朋友约你明天去公园，你认真回「かしこまりました」。对不对？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "不对，对朋友说过于正式",
+              "choices": [
+                "对，表示自己非常重视约定",
+                "不对，对朋友说过于正式",
+                "对，朋友间常用这句表同意"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，对朋友说过于正式": "这是店员和商务最高敬语，朋友间说「わかった」才自然。",
+                "对，表示自己非常重视约定": "对平辈朋友用这么高的敬语会显得生硬甚至像在演戏。",
+                "对，朋友间常用这句表同意": "朋友之间几乎不会正经用这句，除非刻意开玩笑。"
+              },
+              "feedback": "うん、わかった！明日ね。\n嗯，知道了！明天见。\n「かしこまりました」用于服务业与商务敬语，朋友间用口语回应即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:02164307eba2dbc30439a01a5c8ed816",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 23,
+                    "quote": "かしこまりました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "同样表“明白了”，「かしこまりました」和「わかりました」差在哪？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "前者是服务商务最高敬语",
+              "choices": [
+                "前者是服务商务最高敬语",
+                "前者更随意，后者更正式",
+                "前者表示拒绝，后者表同意"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "前者是服务商务最高敬语": "前者由店员或下属恭敬使用，后者是日常标准礼貌语。",
+                "前者更随意，后者更正式": "礼貌高低刚好说反，前者比后者正式谦恭得多。",
+                "前者表示拒绝，后者表同意": "两句都是肯定收到并明白的意思，没有拒绝含义。"
+              },
+              "feedback": "A：水をください。　B：かしこまりました。\nA：请给我水。　B：好的，明白了。\n「かしこまりました」比「わかりました」更谦恭，专用于服务与商务场合。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:95da058c36d6867692b79cea0c2af120",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 18,
+                    "quote": "かしこまりました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:wakarimashita"
+                ],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "在餐厅消费时，关于「かしこまりました」哪项说法正确？",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "多由店员说，顾客听懂即可",
+              "choices": [
+                "顾客点完菜应对店员说这句",
+                "多由店员说，顾客听懂即可",
+                "只有在结账找错钱时才说"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "多由店员说，顾客听懂即可": "这是服务方承接需求的敬语，顾客平时自己用「わかりました」。",
+                "顾客点完菜应对店员说这句": "点菜是顾客提要求，由接单的店员说这句才符合角色。",
+                "只有在结账找错钱时才说": "找错钱应郑重道歉，不会用表示“明白了”的这句。"
+              },
+              "feedback": "A：お茶を二つお願いします。　B：かしこまりました。\nA：请来两杯茶。　B：好的，明白了。\n在商店、餐厅与酒店中，「かしこまりました」多由服务人员对客人使用。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:52ccc963dfdd86dae233c85bf9bf728b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 18,
+                    "quote": "かしこまりました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "fe25247bd8c1d595803fc91cc48b740526a57b15dd0ffbfd228302aeccdfc034": {
+            "background_glosses": []
+          },
+          "40b4855356da9097886884b5dc3e6cf79dcf1ea2465ff7cc7d25b4c398ae9eeb": {
+            "background_glosses": []
+          },
+          "db895b18a32447d85d9d29765cb419aaa111e9e3adac351ea03b6ee3b62edbad": {
+            "background_glosses": []
+          },
+          "adc53629aa59336dce5ab348e29f497aab7098521342a5f2ab2e0467dafad179": {
+            "background_glosses": []
+          },
+          "a2ead27d020aaf19b211b18c62f6b930b82d8d6254668a292f14d9a2ee8a2fe4": {
+            "background_glosses": []
+          },
+          "29aa4a1ba43dc229aed8d6e6e9da1754bf8d1ed566fcb4d11eff0ff4b236478f": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "2ae51d098d7c3f132c27b9dee4e1655ce8c59e492549c184ae2c218118931c17": {
+            "item_fingerprint": "2ae51d098d7c3f132c27b9dee4e1655ce8c59e492549c184ae2c218118931c17",
+            "item_revision": "expression-20261129-v1",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "A：コーヒーを一つお願いします。\nB：かしこまりました。",
+                  "task": "句中「かしこまりました」对应本课的什么作用？",
+                  "answer": "店员恭敬确认“好的，明白了”",
+                  "choices": [
+                    "店员恭敬确认“好的，明白了”",
+                    "店员抱歉表示咖啡卖完了",
+                    "店员请客人再说一遍点单"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "店员恭敬确认“好的，明白了”": "服务员接单后说这句，表示已经郑重记下并准备去办。",
+                    "店员抱歉表示咖啡卖完了": "这句是正面承接请求，并不是拒绝或告知缺货。",
+                    "店员请客人再说一遍点单": "对方已经完全听懂了，不需要你重复点单。"
+                  },
+                  "feedback": "A：コーヒーを一つお願いします。　B：かしこまりました。\nA：请来一杯咖啡。　B：好的，明白了。\n餐厅点单听到「かしこまりました」，说明店员已恭敬收下订单。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:f88f33bfaf5015700a5e8ccafc069e3c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 19,
+                        "end": 27,
+                        "quote": "かしこまりました"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:particle_o:object",
+                      "grammar:verb:masu",
+                      "word:jmdict:1049180:コーヒー:jmdict:1049180:sense:1",
+                      "word:jmdict:1160820:ひとつ:jmdict:1160820:sense:1",
+                      "word:jmdict:1217950:ねがう:jmdict:1217950:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "A：明日八時に出発します。\nB：かしこまりました。",
+                  "task": "句中「かしこまりました」对应本课的什么作用？",
+                  "answer": "酒店人员郑重回应“明白”",
+                  "choices": [
+                    "酒店人员提醒客人太早了",
+                    "酒店人员郑重回应“明白”",
+                    "酒店人员向客人告别道谢"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "酒店人员郑重回应“明白”": "前台听完安排用最高敬语确认，表示已妥善知悉。",
+                    "酒店人员提醒客人太早了": "这句纯粹是恭敬应允，不带任何反对或提醒意见。",
+                    "酒店人员向客人告别道谢": "它意思是明白了、好的，并非告别致谢用语。"
+                  },
+                  "feedback": "A：明日八時に出発します。　B：かしこまりました。\nA：明天八点出发。　B：好的，明白了。\n酒店前台或客服常用「かしこまりました」郑重确认客人的安排。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:ab761bc7c83f868e6e354f0726dcff0c",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 16,
+                        "end": 24,
+                        "quote": "かしこまりました"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:particle_ni:time",
+                      "grammar:quantity:counters",
+                      "grammar:verb:masu",
+                      "word:jmdict:1340000:しゅっぱつ:jmdict:1340000:sense:1",
+                      "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "travel_hotel"
+                  }
+                },
+                {
+                  "prompt": "打电话订位后，听到店员说「かしこまりました」就放心了。对不对？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "对，说明店员已郑重确认",
+                  "choices": [
+                    "对，说明店员已郑重确认",
+                    "不对，说明店员听不清声音",
+                    "不对，说明座位已经订满了"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，说明店员已郑重确认": "听到这句就表示对方明白并接下了你的预约请求。",
+                    "不对，说明店员听不清声音": "听不清会请您再说一遍，不会说这句确认领命。",
+                    "不对，说明座位已经订满了": "订满时会致歉婉拒，不会用这句爽快应承。"
+                  },
+                  "feedback": "はい、かしこまりました。お待ちしております。\n好的，明白了。恭候您的光临。\n预约或提要求后听到「かしこまりました」，表示对方已正式受理。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:03b58f2802dfa3f1717ef5e9e97aa3b2",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 13,
+                        "end": 21,
+                        "quote": "かしこまりました"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "phone_call"
+                  }
+                },
+                {
+                  "prompt": "朋友约你明天去公园，你认真回「かしこまりました」。对不对？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "不对，对朋友说过于正式",
+                  "choices": [
+                    "对，表示自己非常重视约定",
+                    "不对，对朋友说过于正式",
+                    "对，朋友间常用这句表同意"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，对朋友说过于正式": "这是店员和商务最高敬语，朋友间说「わかった」才自然。",
+                    "对，表示自己非常重视约定": "对平辈朋友用这么高的敬语会显得生硬甚至像在演戏。",
+                    "对，朋友间常用这句表同意": "朋友之间几乎不会正经用这句，除非刻意开玩笑。"
+                  },
+                  "feedback": "うん、わかった！明日ね。\n嗯，知道了！明天见。\n「かしこまりました」用于服务业与商务敬语，朋友间用口语回应即可。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:02164307eba2dbc30439a01a5c8ed816",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 15,
+                        "end": 23,
+                        "quote": "かしこまりました"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "cafe_chat"
+                  }
+                },
+                {
+                  "prompt": "同样表“明白了”，「かしこまりました」和「わかりました」差在哪？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "前者是服务商务最高敬语",
+                  "choices": [
+                    "前者是服务商务最高敬语",
+                    "前者更随意，后者更正式",
+                    "前者表示拒绝，后者表同意"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "前者是服务商务最高敬语": "前者由店员或下属恭敬使用，后者是日常标准礼貌语。",
+                    "前者更随意，后者更正式": "礼貌高低刚好说反，前者比后者正式谦恭得多。",
+                    "前者表示拒绝，后者表同意": "两句都是肯定收到并明白的意思，没有拒绝含义。"
+                  },
+                  "feedback": "A：水をください。　B：かしこまりました。\nA：请给我水。　B：好的，明白了。\n「かしこまりました」比「わかりました」更谦恭，专用于服务与商务场合。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "nuance_contrast",
+                    "context_id": "context:95da058c36d6867692b79cea0c2af120",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 10,
+                        "end": 18,
+                        "quote": "かしこまりました"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:expression:wakarimashita"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "customer_service"
+                  }
+                },
+                {
+                  "prompt": "在餐厅消费时，关于「かしこまりました」哪项说法正确？",
+                  "task": "这句话中，本课的表达起什么作用？",
+                  "answer": "多由店员说，顾客听懂即可",
+                  "choices": [
+                    "顾客点完菜应对店员说这句",
+                    "多由店员说，顾客听懂即可",
+                    "只有在结账找错钱时才说"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "多由店员说，顾客听懂即可": "这是服务方承接需求的敬语，顾客平时自己用「わかりました」。",
+                    "顾客点完菜应对店员说这句": "点菜是顾客提要求，由接单的店员说这句才符合角色。",
+                    "只有在结账找错钱时才说": "找错钱应郑重道歉，不会用表示“明白了”的这句。"
+                  },
+                  "feedback": "A：お茶を二つお願いします。　B：かしこまりました。\nA：请来两杯茶。　B：好的，明白了。\n在商店、餐厅与酒店中，「かしこまりました」多由服务人员对客人使用。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "nuance_contrast",
+                    "context_id": "context:52ccc963dfdd86dae233c85bf9bf728b",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 10,
+                        "end": 18,
+                        "quote": "かしこまりました"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                }
+              ]
+            },
+            "contexts": {
+              "fe25247bd8c1d595803fc91cc48b740526a57b15dd0ffbfd228302aeccdfc034": {
+                "background_glosses": []
+              },
+              "40b4855356da9097886884b5dc3e6cf79dcf1ea2465ff7cc7d25b4c398ae9eeb": {
+                "background_glosses": []
+              },
+              "db895b18a32447d85d9d29765cb419aaa111e9e3adac351ea03b6ee3b62edbad": {
+                "background_glosses": []
+              },
+              "adc53629aa59336dce5ab348e29f497aab7098521342a5f2ab2e0467dafad179": {
+                "background_glosses": []
+              },
+              "a2ead27d020aaf19b211b18c62f6b930b82d8d6254668a292f14d9a2ee8a2fe4": {
+                "background_glosses": []
+              },
+              "29aa4a1ba43dc229aed8d6e6e9da1754bf8d1ed566fcb4d11eff0ff4b236478f": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }

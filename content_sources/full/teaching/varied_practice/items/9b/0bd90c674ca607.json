@@ -1,0 +1,2582 @@
+{
+        "item_fingerprint": "cb738f4f1d1f543c7c35ad5434741cbb24f05e6068f2b7256bba3eef62744de9",
+        "item_revision": "expression-20261118-v2-land51f1b",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：この傘ですか。\nB：いいえ、違います。白い傘です。",
+              "task": "在失物处，工作人员拿出一把伞。B 的「違います」是什么意思？",
+              "answer": "不对，不是这把",
+              "choices": [
+                "不对，不是这把",
+                "这把伞就是我的",
+                "伞是白色的",
+                "我不需要伞"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この傘ですか。\nB：いいえ、違います。白い傘です。\nA：是这把伞吗？B：不，不是。是一把白伞。\n違います 是“不对，不是”。B 后面才说自己的伞是白的。\n「違う」（ちがう）＝不同、不对，ます形是「違います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6fe56215ae0c680efeb1b4a9e952fcb6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "quote": "違います"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "A：リンさんは先生ですか。\nB：違います。学生です。",
+              "task": "B 的「違います」是什么意思？",
+              "answer": "不对，不是（礼貌地否定）",
+              "choices": [
+                "不对，不是（礼貌地否定）",
+                "是的，没错（承认）",
+                "我不知道（不清楚）",
+                "没关系（回应道歉）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：リンさんは先生ですか。\nB：違います。学生です。\nA：小林是老师吗？B：不是，是学生。\n对方说得不对时，礼貌地用違います否定，再说正确的。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:eeff9ccf01fcd10d58dd77f2d51ce896",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "quote": "違います"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：この傘ですか。\nB：いいえ、違います。白い傘です。",
+              "task": "在失物处，工作人员拿出一把伞。B 的「違います」是什么意思？",
+              "answer": "不对，不是这把",
+              "choices": [
+                "不对，不是这把",
+                "这把伞就是我的",
+                "伞是白色的",
+                "我不需要伞"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この傘ですか。\nB：いいえ、違います。白い傘です。\nA：是这把伞吗？B：不，不是。是一把白伞。\n違います 是“不对，不是”。B 后面才说自己的伞是白的。\n「違う」＝不同、不对，ます形是「違います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6fe56215ae0c680efeb1b4a9e952fcb6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 20,
+                    "quote": "違います"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "A：これ、リンさんの傘ですか。\nB：いいえ、違います。",
+              "task": "B 的「違います」在这里是什么意思？",
+              "answer": "不，这不是小林的伞",
+              "choices": [
+                "不，这不是小林的伞",
+                "对，那就是她的东西",
+                "不客气，请拿去用",
+                "抱歉，请再说一遍"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：これ、リンさんの傘ですか。\nB：いいえ、違います。\nA：这是小林的伞吗？B：不，不是。\n对方说错了、认错了东西时，礼貌地否定说「違います」（不对、不是）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:237d7599e2ce689b7df1800af09dc659",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 26,
+                    "quote": "違います"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "失物处人员拿出一把雨伞问是不是你丢的，你一看不是自己的，礼貌回答「違います」。",
+              "task": "这种说法对不对？",
+              "answer": "对，礼貌纠正对方认错东西",
+              "choices": [
+                "对，礼貌纠正对方认错东西",
+                "不对，这句话太粗鲁不能对人说",
+                "不对，这表示东西其实正是你的"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，礼貌纠正对方认错东西": "「違います」是礼貌形，用来澄清对方拿错了物品，清楚又得体。",
+                "不对，这句话太粗鲁不能对人说": "它使用了礼貌的「ます」形，在日常和窗口沟通里完全礼貌，一点也不粗鲁。",
+                "不对，这表示东西其实正是你的": "肯定确认应说「はい、そうです」，「違います」意思是“不对、不是”。"
+              },
+              "feedback": "いいえ、違います。\n不是的，搞错了。\n对方说错、猜错或认错东西时，用「（いいえ、）違います」可以礼貌而清楚地否定。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:eb95e04252d58c57bf9c553f308261e9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 39,
+                    "quote": "失物处人员拿出一把雨伞问是不是你丢的，你一看不是自己的，礼貌回答「違います」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "咖啡馆店员礼貌地问你要不要加冰块，你不想加，直接摇头回答「違います」。",
+              "task": "这种说法对不对？",
+              "answer": "不对，拒绝提议不该说搞错了",
+              "choices": [
+                "不对，拒绝提议不该说搞错了",
+                "对，所有否定回答都能用这句",
+                "不对，点单时必须用过去形回答"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，拒绝提议不该说搞错了": "店员只是礼貌询问意愿，并没有说错事实，婉拒应说「大丈夫です」而非「違います」。",
+                "对，所有否定回答都能用这句": "中文里“不是/不要”常混用，但「違います」只否定事实对错，不用于拒绝好意或选项。",
+                "不对，点单时必须用过去形回答": "点单回应不需要用过去形，错在选错了否定表达的功能。"
+              },
+              "feedback": "いいえ、大丈夫です。\n不用了，谢谢。\n「違います」用于纠正事实错误或对方认错；婉拒店员询问要不要加冰、要不要袋子，应说「大丈夫です」或「いいえ、結構です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:b253b02ff4990c43412ecb208c19ec47",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 35,
+                    "quote": "咖啡馆店员礼貌地问你要不要加冰块，你不想加，直接摇头回答「違います」。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：先生ですか。\nB：いいえ、違います。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "不对，不是（礼貌地否定）",
+              "choices": [
+                "不对，不是（礼貌地否定）",
+                "是的，正是那样（肯定回复）",
+                "晚安（亲友之间道别用语）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "是的，正是那样（肯定回复）": "肯定对方判断时应该说「はい、そうです」，这里表达的是礼貌地否定。",
+                "晚安（亲友之间道别用语）": "向亲友道晚安通常说「おやすみ」，此句是在对方认错身份时礼貌纠正。"
+              },
+              "feedback": "A：先生ですか。\nB：いいえ、違います。\nA：您是老师吗？B：不，不是。\n对方说错了、认错了人或物品时，礼貌而清楚地否定可用「いいえ、違います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e41b4c5a8a4f85d77fcb2f995f8ff688",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "quote": "違います"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "A：もしもし、ケンさんですか。\nB：（　）",
+              "task": "你接起电话，对方问你是不是小健，你不是小健。你是 B，选出最自然的回答。",
+              "answer": "いいえ、違います。",
+              "choices": [
+                "いいえ、違います。",
+                "いいえ、そうです。",
+                "はい、そうです。",
+                "そうですか。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：もしもし、ケンさんですか。\nB：いいえ、違います。\nA：喂，是小健吗？B：不，不是。\n纠正对方用いいえ、違います；はい、そうです 是承认，いいえ、そうです 前后矛盾。\n「違う」（ちがう）＝不同、不对，ます形是「違います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:b5e4dc02a750a3d76842ee11503761a3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "A：リンさん、これはケンさんの鞄ですか。\nB：（　）。私の鞄です。",
+              "task": "你是小林（B）。同学指着你的包，问是不是小健的。选出最自然的回答。",
+              "answer": "違います",
+              "choices": [
+                "違います",
+                "そうです",
+                "誰ですか",
+                "すごい"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：リンさん、これはケンさんの鞄ですか。\nB：違います。私の鞄です。\nA：小林，这是小健的包吗？B：不是，是我的包。\n对方说得不对，用違います否定；そうです 是承认，和后面的“是我的包”矛盾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:9bf87c4dfa136780529c06383a392d23",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
+            },
+            {
+              "prompt": "A：もしもし、ケンさんですか。\nB：（　）",
+              "task": "你接起电话，对方问你是不是小健，你不是小健。你是 B，选出最自然的回答。",
+              "answer": "いいえ、違います。",
+              "choices": [
+                "いいえ、違います。",
+                "いいえ、そうです。",
+                "はい、そうです。",
+                "そうですか。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：もしもし、ケンさんですか。\nB：いいえ、違います。\nA：喂，是小健吗？B：不，不是。\n纠正对方用いいえ、違います；はい、そうです 是承认，いいえ、そうです 前后矛盾。\n「違う」＝不同、不对，ます形是「違います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:b5e4dc02a750a3d76842ee11503761a3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "A：リンさんは日本語の先生ですか。\nB：（　）。日本語の学生です。",
+              "task": "补全句子：B 不是老师",
+              "answer": "違います",
+              "choices": [
+                "違います",
+                "やった",
+                "おかえり",
+                "お疲れ様です"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：リンさんは日本語の先生ですか。\nB：違います。日本語の学生です。\nA：小林是日语老师吗？B：不是，是学日语的学生。\n对方说得不对，用「違います」否定，再说正确的。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:cfbd5ed32f88b3b0ae132d3c757fdb40",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:okaeri",
+                  "grammar:expression:otsukaresama_desu",
+                  "grammar:expression:yatta",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：リンさん、これはケンさんの鞄ですか。\nB：（　）。私の鞄です。",
+              "task": "你是小林（B）。同学指着你的包，问是不是小健的。选出最自然的回答。",
+              "answer": "違います",
+              "choices": [
+                "違います",
+                "そうです",
+                "誰ですか",
+                "すごい"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：リンさん、これはケンさんの鞄ですか。\nB：違います。私の鞄です。\nA：小林，这是小健的包吗？B：不是，是我的包。\n同学认错了包的主人，用礼貌体「違います」明确否定“不是”，再接「私の鞄です」说明真相。\n「そうです」意为“是的”，表示肯定，与后句“是我的包”前后矛盾。\n「誰ですか」意为“是谁呀？”，用来询问人物身份，在这里答非所问。\n「すごい」意为“好厉害”，既不能否定对方的提问，普通体感叹也与上下文不搭。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:9bf87c4dfa136780529c06383a392d23",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
+            },
+            {
+              "prompt": "A：もしもし、ケンさんですか。\nB：（　）",
+              "task": "你接起电话，对方问你是不是小健，你不是小健。你是 B，选出最自然的回答。",
+              "answer": "いいえ、違います。",
+              "choices": [
+                "いいえ、違います。",
+                "いいえ、そうです。",
+                "はい、そうです。",
+                "そうですか。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：もしもし、ケンさんですか。\nB：いいえ、違います。\nA：喂，请问是小健吗？B：不，不是。\n接起电话发现对方找错了人，用「いいえ、違います。」礼貌而清楚地告知自己不是小健。\n「いいえ、そうです。」前半「いいえ」表否定，后半「そうです」表肯定，前后自相矛盾。\n「はい、そうです。」意为“是的，我是”，会变成承认自己是小健，与题意相反。\n「そうですか。」意为“是这样啊”，表示听取对方提供的新情况，不能回答对自己身份的询问。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:b5e4dc02a750a3d76842ee11503761a3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:sou_desu_ka",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "A：リンさんは日本語の先生ですか。\nB：（　）。日本語の学生です。",
+              "task": "补全句子：B 不是老师",
+              "answer": "違います",
+              "choices": [
+                "違います",
+                "やった",
+                "おかえり",
+                "お疲れ様です"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：リンさんは日本語の先生ですか。\nB：違います。日本語の学生です。\nA：小林是日语老师吗？B：不是，是学日语的学生。\n对方说错了身份，先用礼貌体「違います」否定“不是”，再补充说明自己是学生。\n「やった」是口语欢呼“太好啦”，不能用来否定提问。\n「おかえり」意为“欢迎回来”，是迎接归来者的寒暄语，与语境无关。\n「お疲れ様です」意为“辛苦了”，用于工作学习场合打招呼或慰劳，不能回答是非问句。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:cfbd5ed32f88b3b0ae132d3c757fdb40",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:okaeri",
+                  "grammar:expression:otsukaresama_desu",
+                  "grammar:expression:yatta",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：リンさんは日本語の先生ですか。\nB：（　）。日本語の学生です。",
+              "task": "补全句子：B 回答自己的身份",
+              "answer": "違います",
+              "choices": [
+                "違います",
+                "やった",
+                "おかえり",
+                "おやすみ"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "違います": "对方把身份说错了，先用「違います」礼貌地否定“不是”，再加以说明。",
+                "やった": "这句话是开心的欢呼“太好啦”，不能用来否定对方的提问。",
+                "おかえり": "这句话是迎接回家的人时说的“回来啦”，与回答身份无关。",
+                "おやすみ": "这句话是睡前说的“晚安”，不能回答“是不是老师”的提问。"
+              },
+              "feedback": "A：リンさんは日本語の先生ですか。　B：違います。日本語の学生です。\nA：小林是日语老师吗？　B：不是，是学日语的学生。\n对方说得不对时，先用礼貌的「違います」否定，再补充正确的说法。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:525b373d7c860e7a88b23ae697cbbfef",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:okaeri",
+                  "grammar:expression:oyasumi",
+                  "grammar:expression:yatta",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：すみません、図書館の人ですか。\nB：いいえ、（　）。",
+              "task": "补全句子：不对，不是（纠正对方的误会）",
+              "answer": "違います",
+              "accepted_answers": [
+                "違います",
+                "ちがいます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：すみません、図書館の人ですか。　B：いいえ、違います。\nA：不好意思，您是图书馆的工作人员吗？　B：不，不是。\n对方把你认成别人时，用「いいえ、違います」礼貌地纠正。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:287c094320098432a08135cb1c5b6864",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
+            },
+            {
+              "prompt": "A：ケンさんは大学の学生ですか。\nB：いいえ、（　）。大学の先生です。",
+              "task": "补全句子：不对，不是（纠正对方的误会）（不用「ではありません」）",
+              "answer": "違います",
+              "accepted_answers": [
+                "違います",
+                "ちがいます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ケンさんは大学の学生ですか。　B：いいえ、違います。大学の先生です。\nA：小健是大学生吗？　B：不，不是。他是大学老师。\n对方说错了身份，先用「違います」否定，再说出正确的身份。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:07864f3b96c2d8f4b0e1cff9b855c85f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
+            },
+            {
+              "prompt": "A：あなたがケンさんですか。\nB：（　）。ケンさんの友達です。",
+              "task": "补全句子：对方认错了人",
+              "answer": "違います",
+              "choices": [
+                "違います",
+                "頑張って",
+                "おやすみ",
+                "いただきます"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "違います": "对方把 B 当成了小健，B 先用「違います」礼貌地否定，再说明自己是谁。",
+                "頑張って": "这是鼓励对方的“加油”，对方并没有要去做什么难事。",
+                "おやすみ": "这是睡前或晚上分别时说的“晚安”，回答不了“你是小健吗”。",
+                "いただきます": "这是吃饭前说的“我开动了”，和认错人无关。"
+              },
+              "feedback": "A：あなたがケンさんですか。　B：違います。ケンさんの友達です。\nA：你就是小健吗？　B：不是，我是小健的朋友。\n对方认错了人时，用「違います」礼貌地纠正，再说出正确的情况。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:323bde1f209606704f23b82ee7099f39",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:ganbatte",
+                  "grammar:expression:oyasumi",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：彼は店員ですか。\nB：（　）。学生です。",
+              "task": "补全句子：A 把他当成了店员",
+              "answer": "違います",
+              "choices": [
+                "違います",
+                "気をつけて",
+                "ただいま",
+                "ごちそうさま"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "違います": "A 以为他是店员，B 用「違います」礼貌地否定，再说出他其实是学生。",
+                "気をつけて": "这是叮嘱对方的“路上小心”，回答不了“他是店员吗”。",
+                "ただいま": "这是自己回到家时说的“我回来了”，和身份的问答无关。",
+                "ごちそうさま": "这是吃完饭后说的“我吃好了”，不能用来回答提问。"
+              },
+              "feedback": "A：彼は店員ですか。　B：違います。学生です。\nA：他是店员吗？　B：不是，他是学生。\n对方说错了身份时，用「違います」否定，再说出正确的身份。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:c98e46308ae6ae095ce10768615d3748",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:ki_wo_tsukete",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：ケンさんですか。\nB：いいえ、（　）。ユキです。",
+              "task": "补全句子：不对，不是（礼貌地否定）",
+              "answer": "ちがいます",
+              "accepted_answers": [
+                "ちがいます",
+                "違います"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ケンさんですか。　B：いいえ、違います。ユキです。\nA：是小健吗？　B：不，不是。我是由纪。\n对方说错时，礼貌地说「いいえ、違います」，再说出正确的情况。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:50e64a819d318be96995f9e89cbe05b0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：先生ですか。\nB：（　）。私は学生です。",
+              "task": "补全句子：不是。我是学生。",
+              "answer": "違います",
+              "choices": [
+                "違います",
+                "そうです",
+                "はい"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "違います": "B 不是老师而是学生，用「違います」礼貌地说“不是”。",
+                "そうです": "是“是的”，与后面「私は学生です」矛盾。",
+                "はい": "表示肯定，但 B 接着说自己是学生，前后矛盾。"
+              },
+              "feedback": "A：先生ですか。　B：違います。私は学生です。\nA：您是老师吗？　B：不是。我是学生。\n否定对方的说法时可以只说「違います」，再补充正确的身份。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:549e8e6c3dfbf348f126c8dc349428c8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：先生、ケンさんは学生ですか。\nB：いいえ、（　）。ケンさんは先生です。",
+              "task": "补全句子：不对，不是（礼貌地否定）",
+              "answer": "ちがいます",
+              "accepted_answers": [
+                "ちがいます",
+                "違います"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：先生、ケンさんは学生ですか。　B：いいえ、違います。ケンさんは先生です。\nA：老师，小健是学生吗？　B：不，不对。小健是老师。\n否定对方的说法时，礼貌地说「いいえ、違います」，再说出正确的情况。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2d5b0b5703a09da759d52af6c1a54978",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            }
+          ],
+          "controlled_sentence_production": [
+            {
+              "prompt": "老师指着黑板上的一个答案问你“这是你写的吗？”，不是你写的。你礼貌而明确地说“不是”，说什么？",
+              "task": "写出整句表达。",
+              "answer": "いいえ、違います",
+              "accepted_answers": [
+                "いいえ、違います",
+                "いいえ、ちがいます",
+                "違います",
+                "ちがいます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "いいえ、違います。\n不，不是。\n明确地否定说違います（前面可加いいえ）。\n「違う」（ちがう）＝不同、不对，ます形是「違います」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:992617f4ac8288b0cf79686e9780d163",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 47,
+                    "quote": "老师指着黑板上的一个答案问你“这是你写的吗？”，不是你写的。你礼貌而明确地说“不是”，说什么？"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:chigaimasu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "同事指着桌上的一把伞问你“这是你的吗？”，不是你的。你礼貌地说“不是”（只说这一句，不加いいえ），说什么？",
+              "task": "写出整句表达。",
+              "answer": "違います",
+              "accepted_answers": [
+                "違います",
+                "ちがいます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "違います。\n不是。\n礼貌地否定对方的话，说違います；朋友之间说違う。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:6279c2983776bcc9b0242bb9abefff06",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 53,
+                    "quote": "同事指着桌上的一把伞问你“这是你的吗？”，不是你的。你礼貌地说“不是”（只说这一句，不加いいえ），说什么？"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:chigaimasu"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              }
+            },
+            {
+              "prompt": "A：これはあなたが書きましたか。\nB：（　）。",
+              "task": "补全句子：不，不是（礼貌地否定）",
+              "answer": "いいえ、違います",
+              "accepted_answers": [
+                "いいえ、違います",
+                "いいえ、ちがいます",
+                "違います",
+                "ちがいます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：これはあなたが書きましたか。B：いいえ、違います。\nA：这是你写的吗？B：不，不是。\n明确地否定说違います（前面可加いいえ）。\n「違う」＝不同、不对，ます形是「違います」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:417e210bafb0cfce1f87fb5f1bd8b47e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 23,
+                    "quote": "A：これはあなたが書きましたか。\nB：（　）。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:chigaimasu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：この傘は、あなたのですか。\nB：（　）。",
+              "task": "补全句子：不是（礼貌地否定）",
+              "answer": "違います",
+              "accepted_answers": [
+                "違います",
+                "ちがいます",
+                "いいえ、違います",
+                "いいえ、ちがいます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：この傘は、あなたのですか。B：違います。\nA：这把伞是你的吗？B：不是。\n礼貌地否定对方的话，说違います；朋友之间说違う。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:56c587db77de05228b6b11c58bb9630b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 22,
+                    "quote": "A：この傘は、あなたのですか。\nB：（　）。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:chigaimasu"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "prompt": "いいえ、 ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "いいえ、違います。私は学生です。",
+              "accepted_answers": [
+                "いいえ、違います。私は学生です。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "いいえ、",
+                "違います。",
+                "私は",
+                "学生です。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "いいえ、違います。私は学生です。\n不，不对。我是学生。\n先用「いいえ、違います」否定，再说正确的：私は学生です。\n「違う」（ちがう）＝不同、不对，ます形是「違います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c375c8eaa18b5b19a496677f7dfa5b3e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "いいえ、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              },
+              "hint": "不，不对。我是学生。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "いいえ、 ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "いいえ、違います。私は学生です。",
+              "accepted_answers": [
+                "いいえ、違います。私は学生です。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "いいえ、",
+                "違います。",
+                "私は",
+                "学生です。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "いいえ、違います。私は学生です。\n不，不对。我是学生。\n先用「いいえ、違います」否定，再说正确的：私は学生です。\n「違う」＝不同、不对，ます形是「違います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c375c8eaa18b5b19a496677f7dfa5b3e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "いいえ、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              },
+              "hint": "不，不对。我是学生。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "いいえ、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "いいえ、違います。私は学生です。",
+              "accepted_answers": [
+                "いいえ、違います。私は学生です。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "いいえ、",
+                "違います。",
+                "私",
+                "は",
+                "学生",
+                "です。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "いいえ、違います。私は学生です。\n不，不对。我是学生。\n先用「いいえ、違います」否定，再说正确的：私は学生です。\n「違う」＝不同、不对，ます形是「違います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c375c8eaa18b5b19a496677f7dfa5b3e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 19,
+                    "quote": "いいえ、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              },
+              "hint": "不，不对。我是学生。",
+              "hint_policy": "fold_always"
+            }
+          ]
+        },
+        "contexts": {
+          "4bc06c8ab4c059c8646553dace768f1c5a7542924e40d8f7a9bc0393712f5887": {
+            "background_glosses": []
+          },
+          "7c90ad5e7a624558f1d95932b18a4525410e52faadfb07a1191e2553cd6e8a31": {
+            "background_glosses": []
+          },
+          "16bdb0839b8a3445919edeedcae7064d9e52f23ada4db6dc129add5b745cb777": {
+            "background_glosses": []
+          },
+          "9c9b88929d45e623302b8ba4d92a1dbdd88efe9ba069b507374f51fb2d9c686a": {
+            "background_glosses": []
+          },
+          "5d67dca32ca2cfb916710b9ae56adcdfc3516a166cf15c200ff504dab205cb66": {
+            "background_glosses": []
+          },
+          "b212cdc97efab717d9fc3f838fb4d74bee9ab30573a09fb24b12e96ec3dc7216": {
+            "background_glosses": []
+          },
+          "4fe0d5529d712e87cbcc578e9d501fbc6404389318bcc0254398e47086859b6a": {
+            "background_glosses": [],
+            "option_notes": {
+              "不对，不是（礼貌地否定）": "「違います」是「違う」的礼貌形，用来客气地纠正对方说错的身份，再补上「学生です」。",
+              "是的，没错（承认）": "赞同对方说法应说「はい、そうです」，而B紧接着说「学生です」，显然在否定。",
+              "我不知道（不清楚）": "表示不清楚应说「分かりません」，但B明确给出了正确身份「学生です」。",
+              "没关系（回应道歉）": "回应道歉说“没关系”常用「大丈夫です」，这里A是在提问而非道歉。"
+            }
+          },
+          "0726eb0d8b7d7a6b07160d425c4de0955c75a0dc7a25a5b8698f4d92d4156e86": {
+            "background_glosses": []
+          },
+          "a3f320ab7961ac8458740337d65179319d2b12248eeac931585381f88c1ff031": {
+            "background_glosses": [],
+            "option_notes": {
+              "不对，不是这把": "工作人员拿出伞确认，B用「いいえ、違います」礼貌否定不是这把，再说明自己伞的特征。",
+              "这把伞就是我的": "肯定回答应说「はい、そうです」，句中「いいえ、違います」明确表示否定。",
+              "伞是白色的": "说明伞的颜色的是后面一句「白い傘です」，不是「違います」本身的意思。",
+              "我不需要伞": "B在失物处找自己的伞，「違います」只否定“不是这把”，并非不要伞。"
+            }
+          },
+          "b8f9676b02ba2b586d6fdfb9f3811f55dd1f0e432a97f84dece4eeb4c84efd90": {
+            "background_glosses": []
+          },
+          "655f478b76a34241f0e502dc41645087d0703bedbc6bc9a05c09232f0edf98fd": {
+            "background_glosses": []
+          },
+          "49cae780ffd9daf164f5128631385ac6411c120fb0688880a62e0a114a2e1966": {
+            "background_glosses": []
+          },
+          "b120a82b73364f9ede7b1a480a5b44e39938ea45596b40a888ddf5f1194b90ae": {
+            "background_glosses": []
+          },
+          "1668cdc6a89307fc58562a095edf944412e1d666c49e801c641f1fa5f2a3ccd7": {
+            "background_glosses": [],
+            "option_notes": {
+              "不，这不是小林的伞": "「違います」配合「いいえ」礼貌地否定对方猜测，说明这把伞并非小林的。",
+              "对，那就是她的东西": "表示肯定认同应说「はい、そうです」，与「いいえ、違います」的否定语气相反。",
+              "不客气，请拿去用": "“不客气”对应「どういたしまして」，而句中是在确认伞的归属，并非回应道谢。",
+              "抱歉，请再说一遍": "请求复述会说「もう一度お願いします」，句中B已听清问题并直接作了否定。"
+            }
+          },
+          "901cb9e79362cd6789dca345fa49c2b341385103efea7e64bd4577e3d7cb32b5": {
+            "background_glosses": []
+          },
+          "fcd7dc9804b64089dea3a3d139bac572848e02edde0531ce7fca0cbb6531ad18": {
+            "background_glosses": []
+          },
+          "d9cc3baae208d5bca2fc1267f9ebaad4451f02cc9dc751c995c470e8faf0425c": {
+            "background_glosses": []
+          },
+          "198ae0e8a421a4071632f28a5f11aee8d70605987999292d52247bda9dea04a9": {
+            "background_glosses": []
+          },
+          "d7c25f5e06e3ab5d6bc6a86a6b7959c03bc85b01ad52246f920e5c52f8434363": {
+            "background_glosses": []
+          },
+          "34434f8e413b34d896e283577197397fb937fd3d7b30585a5fe9b7ad3f61b683": {
+            "background_glosses": []
+          },
+          "7ba1e25d504fabb3f0b3d620e7756e248232ec8e8bb0fad2ca1a2d9bc20fa926": {
+            "background_glosses": []
+          },
+          "511e622bca27619004d6966dbebda06dc73a8ef2ead1599a0fe6dfb74d48c994": {
+            "background_glosses": []
+          },
+          "9e4cfdb46d928fa90fab117d065f42fb8da9735409ad3968eb3b10a4d7d282eb": {
+            "background_glosses": []
+          },
+          "91c73b28e75f8f38136af346e7367e13e459e5e81168270f98995c045270fc52": {
+            "background_glosses": []
+          },
+          "34569f87a70aa1a602b99f49a0a5ba2206ec05fafb1d1983f4accf1b43d4fa8a": {
+            "background_glosses": [],
+            "answer_display": "違います"
+          },
+          "5e150fbe4302b68f05f46b2542bec47f86fd03e61e69c9167f7a2418966bded4": {
+            "background_glosses": []
+          },
+          "e7edce9db4ed2d05de66b6be862c357ddc88b48152a1e2246f9591cb9fcfb0c0": {
+            "background_glosses": [],
+            "answer_display": "違います"
+          },
+          "2d004de2160a3d4c9ca4b582cd6d311302f7bc8cfa6f8490f9010ed151fbc6a6": {
+            "background_glosses": []
+          }
+        },
+        "history": {
+          "d9054bed0c75ac525ba105cb38571e54540ebea640527db11a35682d0e591bca": {
+            "item_fingerprint": "d9054bed0c75ac525ba105cb38571e54540ebea640527db11a35682d0e591bca",
+            "item_revision": "expression-20261118-v2",
+            "templates": {
+              "grammar_meaning": [
+                {
+                  "prompt": "A：この傘ですか。\nB：いいえ、違います。白い傘です。",
+                  "task": "在失物处，工作人员拿出一把伞。B 的「違います」是什么意思？",
+                  "answer": "不对，不是这把",
+                  "choices": [
+                    "不对，不是这把",
+                    "这把伞就是我的",
+                    "伞是白色的",
+                    "我不需要伞"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：この傘ですか。\nB：いいえ、違います。白い傘です。\nA：是这把伞吗？B：不，不是。是一把白伞。\n違います 是“不对，不是”。B 后面才说自己的伞是白的。\n「違う」（ちがう）＝不同、不对，ます形是「違います」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:6fe56215ae0c680efeb1b4a9e952fcb6",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 16,
+                        "end": 20,
+                        "quote": "違います"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:adjective:i",
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:determiners",
+                      "grammar:question:ka",
+                      "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                      "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "lost_and_found"
+                  }
+                },
+                {
+                  "prompt": "A：リンさんは先生ですか。\nB：違います。学生です。",
+                  "task": "B 的「違います」是什么意思？",
+                  "answer": "不对，不是（礼貌地否定）",
+                  "choices": [
+                    "不对，不是（礼貌地否定）",
+                    "是的，没错（承认）",
+                    "我不知道（不清楚）",
+                    "没关系（回应道歉）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：リンさんは先生ですか。\nB：違います。学生です。\nA：小林是老师吗？B：不是，是学生。\n对方说得不对时，礼貌地用違います否定，再说正确的。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:eeff9ccf01fcd10d58dd77f2d51ce896",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 16,
+                        "end": 20,
+                        "quote": "違います"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                      "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "self_intro"
+                  }
+                },
+                {
+                  "prompt": "A：この傘ですか。\nB：いいえ、違います。白い傘です。",
+                  "task": "在失物处，工作人员拿出一把伞。B 的「違います」是什么意思？",
+                  "answer": "不对，不是这把",
+                  "choices": [
+                    "不对，不是这把",
+                    "这把伞就是我的",
+                    "伞是白色的",
+                    "我不需要伞"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：この傘ですか。\nB：いいえ、違います。白い傘です。\nA：是这把伞吗？B：不，不是。是一把白伞。\n違います 是“不对，不是”。B 后面才说自己的伞是白的。\n「違う」＝不同、不对，ます形是「違います」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:6fe56215ae0c680efeb1b4a9e952fcb6",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 16,
+                        "end": 20,
+                        "quote": "違います"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:adjective:i",
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:determiners",
+                      "grammar:question:ka",
+                      "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                      "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "lost_and_found"
+                  }
+                },
+                {
+                  "prompt": "A：これ、リンさんの傘ですか。\nB：いいえ、違います。",
+                  "task": "B 的「違います」在这里是什么意思？",
+                  "answer": "不，这不是小林的伞",
+                  "choices": [
+                    "不，这不是小林的伞",
+                    "对，那就是她的东西",
+                    "不客气，请拿去用",
+                    "抱歉，请再说一遍"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "A：これ、リンさんの傘ですか。\nB：いいえ、違います。\nA：这是小林的伞吗？B：不，不是。\n对方说错了、认错了东西时，礼貌地否定说「違います」（不对、不是）。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:237d7599e2ce689b7df1800af09dc659",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 22,
+                        "end": 26,
+                        "quote": "違います"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:pronouns",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "lost_and_found"
+                  }
+                },
+                {
+                  "prompt": "失物处人员拿出一把雨伞问是不是你丢的，你一看不是自己的，礼貌回答「違います」。",
+                  "task": "这种说法对不对？",
+                  "answer": "对，礼貌纠正对方认错东西",
+                  "choices": [
+                    "对，礼貌纠正对方认错东西",
+                    "不对，这句话太粗鲁不能对人说",
+                    "不对，这表示东西其实正是你的"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "对，礼貌纠正对方认错东西": "「違います」是礼貌形，用来澄清对方拿错了物品，清楚又得体。",
+                    "不对，这句话太粗鲁不能对人说": "它使用了礼貌的「ます」形，在日常和窗口沟通里完全礼貌，一点也不粗鲁。",
+                    "不对，这表示东西其实正是你的": "肯定确认应说「はい、そうです」，「違います」意思是“不对、不是”。"
+                  },
+                  "feedback": "いいえ、違います。\n不是的，搞错了。\n对方说错、猜错或认错东西时，用「（いいえ、）違います」可以礼貌而清楚地否定。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:eb95e04252d58c57bf9c553f308261e9",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 39,
+                        "quote": "失物处人员拿出一把雨伞问是不是你丢的，你一看不是自己的，礼貌回答「違います」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "lost_and_found"
+                  }
+                },
+                {
+                  "prompt": "咖啡馆店员礼貌地问你要不要加冰块，你不想加，直接摇头回答「違います」。",
+                  "task": "这种说法对不对？",
+                  "answer": "不对，拒绝提议不该说搞错了",
+                  "choices": [
+                    "不对，拒绝提议不该说搞错了",
+                    "对，所有否定回答都能用这句",
+                    "不对，点单时必须用过去形回答"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "不对，拒绝提议不该说搞错了": "店员只是礼貌询问意愿，并没有说错事实，婉拒应说「大丈夫です」而非「違います」。",
+                    "对，所有否定回答都能用这句": "中文里“不是/不要”常混用，但「違います」只否定事实对错，不用于拒绝好意或选项。",
+                    "不对，点单时必须用过去形回答": "点单回应不需要用过去形，错在选错了否定表达的功能。"
+                  },
+                  "feedback": "いいえ、大丈夫です。\n不用了，谢谢。\n「違います」用于纠正事实错误或对方认错；婉拒店员询问要不要加冰、要不要袋子，应说「大丈夫です」或「いいえ、結構です」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "usage_judgment",
+                    "context_id": "context:b253b02ff4990c43412ecb208c19ec47",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 35,
+                        "quote": "咖啡馆店员礼貌地问你要不要加冰块，你不想加，直接摇头回答「違います」。"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "restaurant"
+                  }
+                },
+                {
+                  "prompt": "A：先生ですか。\nB：いいえ、違います。",
+                  "task": "这句话里的本课表达是什么意思？",
+                  "answer": "不对，不是（礼貌地否定）",
+                  "choices": [
+                    "不对，不是（礼貌地否定）",
+                    "是的，正是那样（肯定回复）",
+                    "晚安（亲友之间道别用语）"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "是的，正是那样（肯定回复）": "肯定对方判断时应该说「はい、そうです」，这里表达的是礼貌地否定。",
+                    "晚安（亲友之间道别用语）": "向亲友道晚安通常说「おやすみ」，此句是在对方认错身份时礼貌纠正。"
+                  },
+                  "feedback": "A：先生ですか。\nB：いいえ、違います。\nA：您是老师吗？B：不，不是。\n对方说错了、认错了人或物品时，礼貌而清楚地否定可用「いいえ、違います」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "grammar_in_context",
+                    "context_id": "context:e41b4c5a8a4f85d77fcb2f995f8ff688",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 15,
+                        "end": 19,
+                        "quote": "違います"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "combined_pkg"
+                  }
+                }
+              ],
+              "grammar_cloze": [
+                {
+                  "prompt": "A：もしもし、ケンさんですか。\nB：（　）",
+                  "task": "你接起电话，对方问你是不是小健，你不是小健。你是 B，选出最自然的回答。",
+                  "answer": "いいえ、違います。",
+                  "choices": [
+                    "いいえ、違います。",
+                    "いいえ、そうです。",
+                    "はい、そうです。",
+                    "そうですか。"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：もしもし、ケンさんですか。\nB：いいえ、違います。\nA：喂，是小健吗？B：不，不是。\n纠正对方用いいえ、違います；はい、そうです 是承认，いいえ、そうです 前后矛盾。\n「違う」（ちがう）＝不同、不对，ます形是「違います」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:b5e4dc02a750a3d76842ee11503761a3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 18,
+                        "end": 21,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:question:ka",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                      "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "phone_call"
+                  }
+                },
+                {
+                  "prompt": "A：リンさん、これはケンさんの鞄ですか。\nB：（　）。私の鞄です。",
+                  "task": "你是小林（B）。同学指着你的包，问是不是小健的。选出最自然的回答。",
+                  "answer": "違います",
+                  "choices": [
+                    "違います",
+                    "そうです",
+                    "誰ですか",
+                    "すごい"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：リンさん、これはケンさんの鞄ですか。\nB：違います。私の鞄です。\nA：小林，这是小健的包吗？B：不是，是我的包。\n对方说得不对，用違います否定；そうです 是承认，和后面的“是我的包”矛盾。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:9bf87c4dfa136780529c06383a392d23",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 23,
+                        "end": 26,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:pronouns",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                      "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                      "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                      "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                      "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "campus_life"
+                  }
+                },
+                {
+                  "prompt": "A：もしもし、ケンさんですか。\nB：（　）",
+                  "task": "你接起电话，对方问你是不是小健，你不是小健。你是 B，选出最自然的回答。",
+                  "answer": "いいえ、違います。",
+                  "choices": [
+                    "いいえ、違います。",
+                    "いいえ、そうです。",
+                    "はい、そうです。",
+                    "そうですか。"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：もしもし、ケンさんですか。\nB：いいえ、違います。\nA：喂，是小健吗？B：不，不是。\n纠正对方用いいえ、違います；はい、そうです 是承认，いいえ、そうです 前后矛盾。\n「違う」＝不同、不对，ます形是「違います」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:b5e4dc02a750a3d76842ee11503761a3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 18,
+                        "end": 21,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:question:ka",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                      "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "phone_call"
+                  }
+                },
+                {
+                  "prompt": "A：リンさんは日本語の先生ですか。\nB：（　）。日本語の学生です。",
+                  "task": "补全句子：B 不是老师",
+                  "answer": "違います",
+                  "choices": [
+                    "違います",
+                    "やった",
+                    "おかえり",
+                    "お疲れ様です"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：リンさんは日本語の先生ですか。\nB：違います。日本語の学生です。\nA：小林是日语老师吗？B：不是，是学日语的学生。\n对方说得不对，用「違います」否定，再说正确的。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:cfbd5ed32f88b3b0ae132d3c757fdb40",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 20,
+                        "end": 23,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:expression:okaeri",
+                      "grammar:expression:otsukaresama_desu",
+                      "grammar:expression:yatta",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                      "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                      "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：リンさん、これはケンさんの鞄ですか。\nB：（　）。私の鞄です。",
+                  "task": "你是小林（B）。同学指着你的包，问是不是小健的。选出最自然的回答。",
+                  "answer": "違います",
+                  "choices": [
+                    "違います",
+                    "そうです",
+                    "誰ですか",
+                    "すごい"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：リンさん、これはケンさんの鞄ですか。\nB：違います。私の鞄です。\nA：小林，这是小健的包吗？B：不是，是我的包。\n同学认错了包的主人，用礼貌体「違います」明确否定“不是”，再接「私の鞄です」说明真相。\n「そうです」意为“是的”，表示肯定，与后句“是我的包”前后矛盾。\n「誰ですか」意为“是谁呀？”，用来询问人物身份，在这里答非所问。\n「すごい」意为“好厉害”，既不能否定对方的提问，普通体感叹也与上下文不搭。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:9bf87c4dfa136780529c06383a392d23",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 23,
+                        "end": 26,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:pronouns",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                      "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                      "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                      "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                      "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "campus_life"
+                  }
+                },
+                {
+                  "prompt": "A：もしもし、ケンさんですか。\nB：（　）",
+                  "task": "你接起电话，对方问你是不是小健，你不是小健。你是 B，选出最自然的回答。",
+                  "answer": "いいえ、違います。",
+                  "choices": [
+                    "いいえ、違います。",
+                    "いいえ、そうです。",
+                    "はい、そうです。",
+                    "そうですか。"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：もしもし、ケンさんですか。\nB：いいえ、違います。\nA：喂，请问是小健吗？B：不，不是。\n接起电话发现对方找错了人，用「いいえ、違います。」礼貌而清楚地告知自己不是小健。\n「いいえ、そうです。」前半「いいえ」表否定，后半「そうです」表肯定，前后自相矛盾。\n「はい、そうです。」意为“是的，我是”，会变成承认自己是小健，与题意相反。\n「そうですか。」意为“是这样啊”，表示听取对方提供的新情况，不能回答对自己身份的询问。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:b5e4dc02a750a3d76842ee11503761a3",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 18,
+                        "end": 21,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:expression:sou_desu_ka",
+                      "grammar:question:ka",
+                      "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                      "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                      "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "phone_call"
+                  }
+                },
+                {
+                  "prompt": "A：リンさんは日本語の先生ですか。\nB：（　）。日本語の学生です。",
+                  "task": "补全句子：B 不是老师",
+                  "answer": "違います",
+                  "choices": [
+                    "違います",
+                    "やった",
+                    "おかえり",
+                    "お疲れ様です"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：リンさんは日本語の先生ですか。\nB：違います。日本語の学生です。\nA：小林是日语老师吗？B：不是，是学日语的学生。\n对方说错了身份，先用礼貌体「違います」否定“不是”，再补充说明自己是学生。\n「やった」是口语欢呼“太好啦”，不能用来否定提问。\n「おかえり」意为“欢迎回来”，是迎接归来者的寒暄语，与语境无关。\n「お疲れ様です」意为“辛苦了”，用于工作学习场合打招呼或慰劳，不能回答是非问句。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:cfbd5ed32f88b3b0ae132d3c757fdb40",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 20,
+                        "end": 23,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:expression:okaeri",
+                      "grammar:expression:otsukaresama_desu",
+                      "grammar:expression:yatta",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                      "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                      "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：リンさんは日本語の先生ですか。\nB：（　）。日本語の学生です。",
+                  "task": "补全句子：B 回答自己的身份",
+                  "answer": "違います",
+                  "choices": [
+                    "違います",
+                    "やった",
+                    "おかえり",
+                    "おやすみ"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "option_notes": {
+                    "違います": "对方把身份说错了，先用「違います」礼貌地否定“不是”，再加以说明。",
+                    "やった": "这句话是开心的欢呼“太好啦”，不能用来否定对方的提问。",
+                    "おかえり": "这句话是迎接回家的人时说的“回来啦”，与回答身份无关。",
+                    "おやすみ": "这句话是睡前说的“晚安”，不能回答“是不是老师”的提问。"
+                  },
+                  "feedback": "A：リンさんは日本語の先生ですか。　B：違います。日本語の学生です。\nA：小林是日语老师吗？　B：不是，是学日语的学生。\n对方说得不对时，先用礼貌的「違います」否定，再补充正确的说法。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:525b373d7c860e7a88b23ae697cbbfef",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 20,
+                        "end": 23,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:expression:okaeri",
+                      "grammar:expression:oyasumi",
+                      "grammar:expression:yatta",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                      "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                      "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：すみません、図書館の人ですか。\nB：いいえ、（　）。",
+                  "task": "补全句子：不对，不是（纠正对方的误会）",
+                  "answer": "違います",
+                  "accepted_answers": [
+                    "違います",
+                    "ちがいます"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：すみません、図書館の人ですか。　B：いいえ、違います。\nA：不好意思，您是图书馆的工作人员吗？　B：不，不是。\n对方把你认成别人时，用「いいえ、違います」礼貌地纠正。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:287c094320098432a08135cb1c5b6864",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 24,
+                        "end": 27,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                      "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                      "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "library_reading"
+                  }
+                },
+                {
+                  "prompt": "A：ケンさんは大学の学生ですか。\nB：いいえ、（　）。大学の先生です。",
+                  "task": "补全句子：不对，不是（纠正对方的误会）（不用「ではありません」）",
+                  "answer": "違います",
+                  "accepted_answers": [
+                    "違います",
+                    "ちがいます"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：ケンさんは大学の学生ですか。　B：いいえ、違います。大学の先生です。\nA：小健是大学生吗？　B：不，不是。他是大学老师。\n对方说错了身份，先用「違います」否定，再说出正确的身份。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:07864f3b96c2d8f4b0e1cff9b855c85f",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 23,
+                        "end": 26,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                      "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                      "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "campus_life"
+                  }
+                },
+                {
+                  "prompt": "A：あなたがケンさんですか。\nB：（　）。ケンさんの友達です。",
+                  "task": "补全句子：对方认错了人",
+                  "answer": "違います",
+                  "choices": [
+                    "違います",
+                    "頑張って",
+                    "おやすみ",
+                    "いただきます"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "option_notes": {
+                    "違います": "对方把 B 当成了小健，B 先用「違います」礼貌地否定，再说明自己是谁。",
+                    "頑張って": "这是鼓励对方的“加油”，对方并没有要去做什么难事。",
+                    "おやすみ": "这是睡前或晚上分别时说的“晚安”，回答不了“你是小健吗”。",
+                    "いただきます": "这是吃饭前说的“我开动了”，和认错人无关。"
+                  },
+                  "feedback": "A：あなたがケンさんですか。　B：違います。ケンさんの友達です。\nA：你就是小健吗？　B：不是，我是小健的朋友。\n对方认错了人时，用「違います」礼貌地纠正，再说出正确的情况。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:323bde1f209606704f23b82ee7099f39",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 17,
+                        "end": 20,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:expression:ganbatte",
+                      "grammar:expression:oyasumi",
+                      "grammar:particle_ga:subject",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                      "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1",
+                      "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "self_intro"
+                  }
+                },
+                {
+                  "prompt": "A：彼は店員ですか。\nB：（　）。学生です。",
+                  "task": "补全句子：A 把他当成了店员",
+                  "answer": "違います",
+                  "choices": [
+                    "違います",
+                    "気をつけて",
+                    "ただいま",
+                    "ごちそうさま"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "option_notes": {
+                    "違います": "A 以为他是店员，B 用「違います」礼貌地否定，再说出他其实是学生。",
+                    "気をつけて": "这是叮嘱对方的“路上小心”，回答不了“他是店员吗”。",
+                    "ただいま": "这是自己回到家时说的“我回来了”，和身份的问答无关。",
+                    "ごちそうさま": "这是吃完饭后说的“我吃好了”，不能用来回答提问。"
+                  },
+                  "feedback": "A：彼は店員ですか。　B：違います。学生です。\nA：他是店员吗？　B：不是，他是学生。\n对方说错了身份时，用「違います」否定，再说出正确的身份。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "dialogue_response",
+                    "context_id": "context:c98e46308ae6ae095ce10768615d3748",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 13,
+                        "end": 16,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:expression:ki_wo_tsukete",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                      "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1",
+                      "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                      "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                      "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "store_shopping"
+                  }
+                },
+                {
+                  "prompt": "A：ケンさんですか。\nB：いいえ、（　）。ユキです。",
+                  "task": "补全句子：不对，不是（礼貌地否定）",
+                  "answer": "ちがいます",
+                  "accepted_answers": [
+                    "ちがいます",
+                    "違います"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：ケンさんですか。　B：いいえ、違います。ユキです。\nA：是小健吗？　B：不，不是。我是由纪。\n对方说错时，礼貌地说「いいえ、違います」，再说出正确的情况。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:50e64a819d318be96995f9e89cbe05b0",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 17,
+                        "end": 20,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "self_intro"
+                  }
+                },
+                {
+                  "prompt": "A：先生ですか。\nB：（　）。私は学生です。",
+                  "task": "补全句子：不是。我是学生。",
+                  "answer": "違います",
+                  "choices": [
+                    "違います",
+                    "そうです",
+                    "はい"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "option_notes": {
+                    "違います": "B 不是老师而是学生，用「違います」礼貌地说“不是”。",
+                    "そうです": "是“是的”，与后面「私は学生です」矛盾。",
+                    "はい": "表示肯定，但 B 接着说自己是学生，前后矛盾。"
+                  },
+                  "feedback": "A：先生ですか。　B：違います。私は学生です。\nA：您是老师吗？　B：不是。我是学生。\n否定对方的说法时可以只说「違います」，再补充正确的身份。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:549e8e6c3dfbf348f126c8dc349428c8",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 11,
+                        "end": 14,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：先生、ケンさんは学生ですか。\nB：いいえ、（　）。ケンさんは先生です。",
+                  "task": "补全句子：不对，不是（礼貌地否定）",
+                  "answer": "ちがいます",
+                  "accepted_answers": [
+                    "ちがいます",
+                    "違います"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：先生、ケンさんは学生ですか。　B：いいえ、違います。ケンさんは先生です。\nA：老师，小健是学生吗？　B：不，不对。小健是老师。\n否定对方的说法时，礼貌地说「いいえ、違います」，再说出正确的情况。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_completion",
+                    "context_id": "context:2d5b0b5703a09da759d52af6c1a54978",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 23,
+                        "end": 26,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true,
+                    "scenario_id": "classroom"
+                  }
+                }
+              ],
+              "controlled_sentence_production": [
+                {
+                  "prompt": "老师指着黑板上的一个答案问你“这是你写的吗？”，不是你写的。你礼貌而明确地说“不是”，说什么？",
+                  "task": "写出整句表达。",
+                  "answer": "いいえ、違います",
+                  "accepted_answers": [
+                    "いいえ、違います",
+                    "いいえ、ちがいます",
+                    "違います",
+                    "ちがいます"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "いいえ、違います。\n不，不是。\n明确地否定说違います（前面可加いいえ）。\n「違う」（ちがう）＝不同、不对，ます形是「違います」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:992617f4ac8288b0cf79686e9780d163",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 47,
+                        "quote": "老师指着黑板上的一个答案问你“这是你写的吗？”，不是你写的。你礼貌而明确地说“不是”，说什么？"
+                      }
+                    ],
+                    "background_ids": [
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:chigaimasu"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "同事指着桌上的一把伞问你“这是你的吗？”，不是你的。你礼貌地说“不是”（只说这一句，不加いいえ），说什么？",
+                  "task": "写出整句表达。",
+                  "answer": "違います",
+                  "accepted_answers": [
+                    "違います",
+                    "ちがいます"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "違います。\n不是。\n礼貌地否定对方的话，说違います；朋友之间说違う。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:6279c2983776bcc9b0242bb9abefff06",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 53,
+                        "quote": "同事指着桌上的一把伞问你“这是你的吗？”，不是你的。你礼貌地说“不是”（只说这一句，不加いいえ），说什么？"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:chigaimasu"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "office_daily"
+                  }
+                },
+                {
+                  "prompt": "A：これはあなたが書きましたか。\nB：（　）。",
+                  "task": "补全句子：不，不是（礼貌地否定）",
+                  "answer": "いいえ、違います",
+                  "accepted_answers": [
+                    "いいえ、違います",
+                    "いいえ、ちがいます",
+                    "違います",
+                    "ちがいます"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：これはあなたが書きましたか。B：いいえ、違います。\nA：这是你写的吗？B：不，不是。\n明确地否定说違います（前面可加いいえ）。\n「違う」＝不同、不对，ます形是「違います」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:417e210bafb0cfce1f87fb5f1bd8b47e",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 23,
+                        "quote": "A：これはあなたが書きましたか。\nB：（　）。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:demonstrative:pronouns",
+                      "grammar:particle_ga:subject",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "grammar:verb:polite_past",
+                      "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                      "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:chigaimasu"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 4,
+                    "scenario_id": "classroom"
+                  }
+                },
+                {
+                  "prompt": "A：この傘は、あなたのですか。\nB：（　）。",
+                  "task": "补全句子：不是（礼貌地否定）",
+                  "answer": "違います",
+                  "accepted_answers": [
+                    "違います",
+                    "ちがいます",
+                    "いいえ、違います",
+                    "いいえ、ちがいます"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "A：この傘は、あなたのですか。B：違います。\nA：这把伞是你的吗？B：不是。\n礼貌地否定对方的话，说違います；朋友之间说違う。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "controlled_sentence_production",
+                    "context_id": "context:56c587db77de05228b6b11c58bb9630b",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 22,
+                        "quote": "A：この傘は、あなたのですか。\nB：（　）。"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:demonstrative:determiners",
+                      "grammar:particle_no:possession",
+                      "grammar:question:ka",
+                      "grammar:topic:wa",
+                      "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                      "word:jmdict:1301940:かさ:jmdict:1301940:sense:1"
+                    ],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "grammar:expression:chigaimasu"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "office_daily"
+                  }
+                }
+              ],
+              "grammar_reorder": [
+                {
+                  "prompt": "いいえ、 ＿＿ ＿＿ ＿＿",
+                  "task": "排成一句话。",
+                  "answer": "いいえ、違います。私は学生です。",
+                  "accepted_answers": [
+                    "いいえ、違います。私は学生です。"
+                  ],
+                  "input_mode": "reorder",
+                  "choices": [
+                    "いいえ、",
+                    "違います。",
+                    "私は",
+                    "学生です。"
+                  ],
+                  "strict": false,
+                  "safe": false,
+                  "feedback": "いいえ、違います。私は学生です。\n不，不对。我是学生。\n先用「いいえ、違います」否定，再说正确的：私は学生です。\n「違う」（ちがう）＝不同、不对，ます形是「違います」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "sentence_reconstruction",
+                    "context_id": "context:c375c8eaa18b5b19a496677f7dfa5b3e",
+                    "scaffold": "cued",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 13,
+                        "quote": "いいえ、 ＿＿ ＿＿ ＿＿"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:topic:wa",
+                      "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                      "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "self_intro"
+                  },
+                  "hint": "不，不对。我是学生。",
+                  "hint_policy": "fold_always"
+                },
+                {
+                  "prompt": "いいえ、 ＿＿ ＿＿ ＿＿",
+                  "task": "排成一句话。",
+                  "answer": "いいえ、違います。私は学生です。",
+                  "accepted_answers": [
+                    "いいえ、違います。私は学生です。"
+                  ],
+                  "input_mode": "reorder",
+                  "choices": [
+                    "いいえ、",
+                    "違います。",
+                    "私は",
+                    "学生です。"
+                  ],
+                  "strict": false,
+                  "safe": false,
+                  "feedback": "いいえ、違います。私は学生です。\n不，不对。我是学生。\n先用「いいえ、違います」否定，再说正确的：私は学生です。\n「違う」＝不同、不对，ます形是「違います」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "sentence_reconstruction",
+                    "context_id": "context:c375c8eaa18b5b19a496677f7dfa5b3e",
+                    "scaffold": "cued",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 13,
+                        "quote": "いいえ、 ＿＿ ＿＿ ＿＿"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:topic:wa",
+                      "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                      "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "self_intro"
+                  },
+                  "hint": "不，不对。我是学生。",
+                  "hint_policy": "fold_always"
+                },
+                {
+                  "prompt": "いいえ、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+                  "task": "排成一句话。",
+                  "answer": "いいえ、違います。私は学生です。",
+                  "accepted_answers": [
+                    "いいえ、違います。私は学生です。"
+                  ],
+                  "input_mode": "reorder",
+                  "choices": [
+                    "いいえ、",
+                    "違います。",
+                    "私",
+                    "は",
+                    "学生",
+                    "です。"
+                  ],
+                  "strict": false,
+                  "safe": false,
+                  "feedback": "いいえ、違います。私は学生です。\n不，不对。我是学生。\n先用「いいえ、違います」否定，再说正确的：私は学生です。\n「違う」＝不同、不对，ます形是「違います」。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "sentence_reconstruction",
+                    "context_id": "context:c375c8eaa18b5b19a496677f7dfa5b3e",
+                    "scaffold": "cued",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 19,
+                        "quote": "いいえ、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                      }
+                    ],
+                    "background_ids": [
+                      "grammar:copula:polite",
+                      "grammar:topic:wa",
+                      "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                      "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                      "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                    ],
+                    "reviewed": true,
+                    "opens_after_reviews": 2,
+                    "scenario_id": "self_intro"
+                  },
+                  "hint": "不，不对。我是学生。",
+                  "hint_policy": "fold_always"
+                }
+              ]
+            },
+            "contexts": {
+              "4bc06c8ab4c059c8646553dace768f1c5a7542924e40d8f7a9bc0393712f5887": {
+                "background_glosses": []
+              },
+              "7c90ad5e7a624558f1d95932b18a4525410e52faadfb07a1191e2553cd6e8a31": {
+                "background_glosses": []
+              },
+              "16bdb0839b8a3445919edeedcae7064d9e52f23ada4db6dc129add5b745cb777": {
+                "background_glosses": []
+              },
+              "9c9b88929d45e623302b8ba4d92a1dbdd88efe9ba069b507374f51fb2d9c686a": {
+                "background_glosses": []
+              },
+              "5d67dca32ca2cfb916710b9ae56adcdfc3516a166cf15c200ff504dab205cb66": {
+                "background_glosses": []
+              },
+              "b212cdc97efab717d9fc3f838fb4d74bee9ab30573a09fb24b12e96ec3dc7216": {
+                "background_glosses": []
+              },
+              "4fe0d5529d712e87cbcc578e9d501fbc6404389318bcc0254398e47086859b6a": {
+                "background_glosses": [],
+                "option_notes": {
+                  "不对，不是（礼貌地否定）": "「違います」是「違う」的礼貌形，用来客气地纠正对方说错的身份，再补上「学生です」。",
+                  "是的，没错（承认）": "赞同对方说法应说「はい、そうです」，而B紧接着说「学生です」，显然在否定。",
+                  "我不知道（不清楚）": "表示不清楚应说「分かりません」，但B明确给出了正确身份「学生です」。",
+                  "没关系（回应道歉）": "回应道歉说“没关系”常用「大丈夫です」，这里A是在提问而非道歉。"
+                }
+              },
+              "0726eb0d8b7d7a6b07160d425c4de0955c75a0dc7a25a5b8698f4d92d4156e86": {
+                "background_glosses": []
+              },
+              "a3f320ab7961ac8458740337d65179319d2b12248eeac931585381f88c1ff031": {
+                "background_glosses": [],
+                "option_notes": {
+                  "不对，不是这把": "工作人员拿出伞确认，B用「いいえ、違います」礼貌否定不是这把，再说明自己伞的特征。",
+                  "这把伞就是我的": "肯定回答应说「はい、そうです」，句中「いいえ、違います」明确表示否定。",
+                  "伞是白色的": "说明伞的颜色的是后面一句「白い傘です」，不是「違います」本身的意思。",
+                  "我不需要伞": "B在失物处找自己的伞，「違います」只否定“不是这把”，并非不要伞。"
+                }
+              },
+              "b8f9676b02ba2b586d6fdfb9f3811f55dd1f0e432a97f84dece4eeb4c84efd90": {
+                "background_glosses": []
+              },
+              "655f478b76a34241f0e502dc41645087d0703bedbc6bc9a05c09232f0edf98fd": {
+                "background_glosses": []
+              },
+              "49cae780ffd9daf164f5128631385ac6411c120fb0688880a62e0a114a2e1966": {
+                "background_glosses": []
+              },
+              "b120a82b73364f9ede7b1a480a5b44e39938ea45596b40a888ddf5f1194b90ae": {
+                "background_glosses": []
+              },
+              "1668cdc6a89307fc58562a095edf944412e1d666c49e801c641f1fa5f2a3ccd7": {
+                "background_glosses": [],
+                "option_notes": {
+                  "不，这不是小林的伞": "「違います」配合「いいえ」礼貌地否定对方猜测，说明这把伞并非小林的。",
+                  "对，那就是她的东西": "表示肯定认同应说「はい、そうです」，与「いいえ、違います」的否定语气相反。",
+                  "不客气，请拿去用": "“不客气”对应「どういたしまして」，而句中是在确认伞的归属，并非回应道谢。",
+                  "抱歉，请再说一遍": "请求复述会说「もう一度お願いします」，句中B已听清问题并直接作了否定。"
+                }
+              },
+              "901cb9e79362cd6789dca345fa49c2b341385103efea7e64bd4577e3d7cb32b5": {
+                "background_glosses": []
+              },
+              "fcd7dc9804b64089dea3a3d139bac572848e02edde0531ce7fca0cbb6531ad18": {
+                "background_glosses": []
+              },
+              "d9cc3baae208d5bca2fc1267f9ebaad4451f02cc9dc751c995c470e8faf0425c": {
+                "background_glosses": []
+              },
+              "198ae0e8a421a4071632f28a5f11aee8d70605987999292d52247bda9dea04a9": {
+                "background_glosses": []
+              },
+              "d7c25f5e06e3ab5d6bc6a86a6b7959c03bc85b01ad52246f920e5c52f8434363": {
+                "background_glosses": []
+              },
+              "34434f8e413b34d896e283577197397fb937fd3d7b30585a5fe9b7ad3f61b683": {
+                "background_glosses": []
+              },
+              "7ba1e25d504fabb3f0b3d620e7756e248232ec8e8bb0fad2ca1a2d9bc20fa926": {
+                "background_glosses": []
+              },
+              "511e622bca27619004d6966dbebda06dc73a8ef2ead1599a0fe6dfb74d48c994": {
+                "background_glosses": []
+              },
+              "9e4cfdb46d928fa90fab117d065f42fb8da9735409ad3968eb3b10a4d7d282eb": {
+                "background_glosses": []
+              },
+              "91c73b28e75f8f38136af346e7367e13e459e5e81168270f98995c045270fc52": {
+                "background_glosses": []
+              },
+              "34569f87a70aa1a602b99f49a0a5ba2206ec05fafb1d1983f4accf1b43d4fa8a": {
+                "background_glosses": [],
+                "answer_display": "違います"
+              },
+              "5e150fbe4302b68f05f46b2542bec47f86fd03e61e69c9167f7a2418966bded4": {
+                "background_glosses": []
+              },
+              "e7edce9db4ed2d05de66b6be862c357ddc88b48152a1e2246f9591cb9fcfb0c0": {
+                "background_glosses": [],
+                "answer_display": "違います"
+              },
+              "2d004de2160a3d4c9ca4b582cd6d311302f7bc8cfa6f8490f9010ed151fbc6a6": {
+                "background_glosses": []
+              }
+            }
+          }
+        }
+      }
