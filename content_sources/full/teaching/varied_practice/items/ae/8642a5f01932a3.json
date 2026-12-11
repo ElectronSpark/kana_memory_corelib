@@ -2392,6 +2392,109 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "lost_and_found"
               }
+            },
+            {
+              "prompt": "A：いちばん安いパンはどれですか。\nB：このパンはいちばん安いです。",
+              "task": "B 在回答 A 的提问，指出“是这个面包（最便宜）”。请把 B 句中的话题助词「は」改成标出答案焦点的助词（写「このパン…」部分或完整 B 句均可）。",
+              "answer": "このパンが",
+              "accepted_answers": [
+                "このパンが",
+                "このぱんが",
+                "このパンがいちばん安いです",
+                "このパンがいちばんやすいです",
+                "このぱんがいちばんやすいです",
+                "このパンが一番安いです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "A：いちばん安いパンはどれですか。\nB：このパンがいちばん安いです。\nA：最便宜的面包是哪个？B：这个面包最便宜。\n回答“哪一个”时，答案要用「が」标出：このパンが。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:f89de2d8721337b35e7d6c00baffa085",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 34,
+                    "quote": "A：いちばん安いパンはどれですか。\nB：このパンはいちばん安いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:comparison:ichiban",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：この鞄を見つけた人は誰ですか。\nB：あの人は見つけました。",
+              "task": "B 在回答 A 的提问，指出“是那个人（找到的）”。请把 B 句中的话题助词「は」改成标出答案焦点的助词（写「あの人…」部分或完整 B 句均可）。",
+              "answer": "あの人が",
+              "accepted_answers": [
+                "あの人が",
+                "あのひとが",
+                "あの人が見つけました",
+                "あのひとが見つけました",
+                "あの人がみつけました",
+                "あのひとがみつけました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "A：この鞄を見つけた人は誰ですか。\nB：あの人が見つけました。\nA：找到这个包的人是谁？B：是那个人找到的。\n回答“是谁”，答案用「が」标出：あの人が。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:713c1c076354c281c7dd362d6ed3c12d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 31,
+                    "quote": "A：この鞄を見つけた人は誰ですか。\nB：あの人は見つけました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1604570:みつける:jmdict:1604570:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "lost_and_found"
+              }
             }
           ],
           "targeted_correction": [
