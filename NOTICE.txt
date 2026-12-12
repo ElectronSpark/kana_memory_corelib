@@ -4,7 +4,7 @@ KanaMemory 开源教学内容与语言学资料包 — 许可与原始署名声�
 一、整体发布许可与开源范围说明
 1. 本内容仓库与核心内容包（.kmlib）由 KanaMemory 项目整理与编写，不含任何商业用途限制，所有项目原创教学讲解、练习题面、配套六册开源文字版教材及项目自编例句（kanamemory-*）均按 **CC BY-SA 4.0（知识共享 署名-相同方式共享 4.0 国际）** 公开发布：
    https://creativecommons.org/licenses/by-sa/4.0/
-2. 词典与语料派生层（JMdict、English/Chinese Wiktionary、Tomoshi 中文释义、Kanjium 日语音调等）遵循上游 **CC BY-SA 4.0** 协议并完整保留逐条原始署名与来源链接；Tatoeba 例句遵循 **CC BY 2.0 FR**；Unihan / Unicode 数据遵循 **Unicode License v3**；中央研究院小学堂独立下载字音事实记录遵循 **Public Domain Mark (PDM)**；WordNet 3.0 与 CMU Pronouncing Dictionary (BSD-2-Clause) 遵循各自开源协议。
+2. 词典与语料派生层（JMdict、KANJIDIC2、English/Chinese Wiktionary、Tomoshi 中文释义、Kanjium 日语音调等）遵循上游 **CC BY-SA 4.0** 协议并完整保留逐条原始署名与来源链接；Tatoeba 例句遵循 **CC BY 2.0 FR**；Unihan / Unicode 数据遵循 **Unicode License v3**；OpenCC（开放中文转换）日新字体与繁简字表遵循 **Apache License 2.0**；中央研究院小学堂独立下载字音事实记录遵循 **Public Domain Mark (PDM)**；WordNet 3.0 与 CMU Pronouncing Dictionary (BSD-2-Clause) 遵循各自开源协议。
 3. 汉语方言与历史音对比层已严格过滤，**仅保留上述开源/公共领域协议兼容的条目**（已移除未声明开放许可的第三方数据库条目）。
 4. 媒体音频文件（media/*）作为独立录音/合成媒体文件聚合打包，各自保留原始开源协议与作者署名；其中 111 个粤语单字合成示范音频派生自 **Ekho 9.0 Cantonese Jyutping voice bank (Cameron Wong, GPL-2.0-only)**，其完整对应源码与许可文件随附于本内容仓库及发布页的 `source_bundles/chinese-audio-cantonese-ekho-source.zip`。
 5. 例句分词与假名注音副库（annotations/sentence_annotations.sqlite3）包含基于 UniDic、SudachiDict、Kanjium 等开源词典派生的标注数据，其完整版权声明与开源许可证全文见本文档末尾「形态素分析与例句注音词典许可声明」专节。
@@ -274,6 +274,61 @@ License: CC-BY-SA-4.0
 https://creativecommons.org/licenses/by-sa/4.0/
 Attribution: The pitch accent notation, verb particle data, phonetics, homonyms and other additions or modifications to EDICT, KANJIDIC or KRADFILE were provided by Uros O. through his free database.
 Changes: Exact written-form and kana-reading subset; parsed drop positions while preserving raw annotations.
+
+KANJIDIC2 Japanese Kanji Dictionary (EDRDG)
+Source: https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+License: CC-BY-SA-4.0
+https://www.edrdg.org/edrdg/licence.html
+https://creativecommons.org/licenses/by-sa/4.0/
+Attribution: Copyright James William Breen and the Electronic Dictionary Research and Development Group (EDRDG). Used under CC BY-SA 4.0.
+Changes: Selected kanji entries occurring in course lessons and lexicon forms for the kanji_profiles namespace (On/Kun readings, stroke counts, grade/JLPT metadata, kokuji tags, and concise English meanings), combined with Unicode 17.0.0 Unihan (kTGH, kJoyoKanji, kJinmeiyoKanji, kMandarin) and OpenCC orthography tables.
+
+OpenCC (Open Chinese Convert / 開放中文轉換) Dictionary Tables
+Source: https://github.com/BYVoid/OpenCC (commit 4a864b33bb70ebd3254a05e332e8a8c64d3895b5)
+License: Apache-2.0
+http://www.apache.org/licenses/LICENSE-2.0
+Attribution: Copyright Carbo Kuo (BYVoid) and OpenCC contributors.
+Changes: Derived Japanese Shinjitai-to-Kyujitai character mappings (JPShinjitaiCharacters.txt) and Traditional-to-Mainland-Simplified character mappings (TSCharacters.txt), cross-filtered against Unicode Unihan kTGH (《通用规范汉字表》) and supplemented with KanaMemory orthographic disambiguation notes in the kanji_profiles teaching namespace.
+
+Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. Definitions.
+"License" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.
+"Licensor" shall mean the copyright owner or entity authorized by the copyright owner that is granting the License.
+"Legal Entity" shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, "control" means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding shares, or (iii) beneficial ownership of such entity.
+"You" (or "Your") shall mean an individual or Legal Entity exercising permissions granted by this License.
+"Source" form shall mean the preferred form for making modifications, including but not limited to software source code, documentation source, and configuration files.
+"Object" form shall mean any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, generated documentation, and conversions to other media types.
+"Work" shall mean the work of authorship, whether in Source or Object form, made available under the License, as indicated by a copyright notice that is included in or attached to the work.
+"Derivative Works" shall mean any work, whether in Source or Object form, that is based on (or derived from) the Work and for which the editorial revisions, annotations, elaborations, or other modifications represent, as a whole, an original work of authorship. For the purposes of this License, Derivative Works shall not include works that remain separable from, or merely link (or bind by name) to the interfaces of, the Work and Derivative Works thereof.
+"Contribution" shall mean any work of authorship, including the original version of the Work and any modifications or additions to that Work or Derivative Works thereof, that is intentionally submitted to Licensor for inclusion in the Work by the copyright owner or by an individual or Legal Entity authorized to submit on behalf of the copyright owner.
+"Contributor" shall mean Licensor and any individual or Legal Entity on behalf of whom a Contribution has been received by Licensor and subsequently incorporated within the Work.
+
+2. Grant of Copyright License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.
+
+3. Grant of Patent License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in this section) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Work, where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Work to which such Contribution(s) was submitted.
+
+4. Redistribution. You may reproduce and distribute copies of the Work or Derivative Works thereof in any medium, with or without modifications, and in Source or Object form, provided that You meet the following conditions:
+   1. You must give any other recipients of the Work or Derivative Works a copy of this License; and
+   2. You must cause any modified files to carry prominent notices stating that You changed the files; and
+   3. You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and
+   4. If the Work includes a "NOTICE" text file as part of its distribution, then any Derivative Works that You distribute must include a readable copy of the attribution notices contained within such NOTICE file, excluding those notices that do not pertain to any part of the Derivative Works.
+
+5. Submission of Contributions. Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Work by You to the Licensor shall be under the terms and conditions of this License, without any additional terms or conditions.
+
+6. Trademarks. This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor, except as required for reasonable and customary use in describing the origin of the Work and reproducing the content of the NOTICE file.
+
+7. Disclaimer of Warranty. Unless required by applicable law or agreed to in writing, Licensor provides the Work (and each Contributor provides its Contributions) on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE.
+
+8. Limitation of Liability. In no event and under no legal theory, whether in tort (including negligence), contract, or otherwise, unless required by applicable law (such as deliberate and grossly negligent acts) or agreed to in writing, shall any Contributor be liable to You for damages, including any direct, indirect, special, incidental, or consequential damages of any character arising as a result of this License or out of the use or inability to use the Work.
+
+9. Accepting Warranty or Additional Liability. While redistributing the Work or Derivative Works thereof, You may choose to offer, and charge a fee for, acceptance of support, warranty, indemnity, or other liability obligations and/or rights consistent with this License.
+
+END OF TERMS AND CONDITIONS
                               Creative Commons
 
                         Creative Commons Legal Code
