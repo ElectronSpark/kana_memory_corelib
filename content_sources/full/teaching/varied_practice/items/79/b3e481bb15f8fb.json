@@ -1,0 +1,379 @@
+{
+        "item_fingerprint": "9f8fba277accc24026ad2546e6630e698dfbe06a523e88b5931262daa26ff27b",
+        "item_revision": "expression-20261207-v1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：テストはないです。\nB：えっ、どういうことですか。",
+              "task": "句中「どういうことですか」在这句话里表达什么？",
+              "answer": "听到意外消息，礼貌追问怎么回事",
+              "choices": [
+                "听到意外消息，礼貌追问怎么回事",
+                "因为不用考试而高兴地直接回家",
+                "主动向对方说明取消考试的原因"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "听到意外消息，礼貌追问怎么回事": "惊讶并礼貌追问“怎么回事”，是典型的追问用法。",
+                "因为不用考试而高兴地直接回家": "句首「えっ」与疑问问句表明B很意外并追问。",
+                "主动向对方说明取消考试的原因": "是A带来消息，B处于困惑发问一方，非解释者。"
+              },
+              "feedback": "A：テストはないです。／B：えっ、どういうことですか。\n“没有考试了。”“诶，怎么回事？”\n听到意外通知时礼貌追问详情。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6e188dcd4e387f80c5932a1fc4aa65b0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 26,
+                    "quote": "どういうことですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "l2a_u243_g"
+              }
+            },
+            {
+              "prompt": "急に休みと聞き、「どういうこと？」と言った。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "用对了，听到意外消息时追问缘由",
+              "choices": [
+                "用对了，听到意外消息时追问缘由",
+                "用错了，只能听懂后才能这样说",
+                "用错了，朋友之间不能用这句话"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "用对了，听到意外消息时追问缘由": "对突然取消或意外消息困惑追问时非常自然。",
+                "用错了，只能听懂后才能这样说": "听懂后用上一课表达，没弄清追问才用这句。",
+                "用错了，朋友之间不能用这句话": "省略「ですか」正是朋友间常用的随口追问。"
+              },
+              "feedback": "急に休みと聞き、「どういうこと？」と言った。\n听说突然放假时，困惑追问“怎么回事？”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:acea28ec28f7dd3255c121c67b5c0db7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 15,
+                    "quote": "どういうこと"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "l2a_u243_g"
+              }
+            },
+            {
+              "prompt": "よく分かったとき、「どういうことですか。」と言った。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "用错了，听懂后不能再用这句追问",
+              "choices": [
+                "用错了，听懂后不能再用这句追问",
+                "用对了，礼貌地表示自己彻底明白",
+                "用对了，用来夸奖老师讲得很清楚"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "用错了，听懂后不能再用这句追问": "既已听懂就不该反问“是什么意思”，会引起误会。",
+                "用对了，礼貌地表示自己彻底明白": "该句表没搞明白求解释，并非表示已经听懂。",
+                "用对了，用来夸奖老师讲得很清楚": "这不是赞美讲得清楚，而是反问对方什么意思。"
+              },
+              "feedback": "よく分かったとき、「どういうことですか。」と言った。\n已经听懂还反问“什么意思”与语境矛盾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:992b425690d812c7e7a53bb71aa45664",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "quote": "どういうこと"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "l2a_u243_g"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "A：今日のテストはありません。\nB：えっ、（　）？",
+              "task": "没限定语体，补全追问“怎么回事／什么意思”（用假名填括号）。",
+              "answer": "どういうこと",
+              "accepted_answers": [
+                "どういうこと",
+                "どういうことですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：今日のテストはありません。／B：えっ、どういうこと？\n“今天没有考试。”“诶，怎么回事？”\n未限定礼貌或随意语体时，「どういうこと」与「どういうことですか」都可接受。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:0ca8152becd6f6b0a37e34363cb6d25c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "l2a_u243_g"
+              }
+            },
+            {
+              "prompt": "先生の話が難しくてよく分かりません。すみません、それは（　）か。",
+              "task": "向老师礼貌追问“那是什么意思”（只填括号部分，用假名）。",
+              "answer": "どういうことです",
+              "accepted_answers": [
+                "どういうことです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "すみません、それはどういうことですか。\n不好意思，那是什么意思呢？\n括号外已有句尾「か」，向老师礼貌提问填「どういうことです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:0768a4cb7b8370aaa3a443696515c60b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "l2a_u243_g"
+              }
+            },
+            {
+              "prompt": "A：明日は会社へ行かなくてもいいですよ。\nB：えっ、（　）？どうしてですか。",
+              "task": "选出此时表示困惑追问最自然的一项。",
+              "answer": "どういうことですか",
+              "choices": [
+                "どういうことですか",
+                "お大事にしてください",
+                "いってらっしゃい"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "どういうことですか": "听到意外放假消息，用本表达表示困惑追问。",
+                "お大事にしてください": "这是探病时祝人保重的话，不是追问通知原因。",
+                "いってらっしゃい": "这是送家人出门的告别语，完全不合提问语境。"
+              },
+              "feedback": "B：えっ、どういうことですか。どうしてですか。\n诶，怎么回事？为什么呢？\n先用「どういうことですか」表示困惑并接着追问原因。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:d643bff7ae6f4ce00e7f89827048b92f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "l2a_u243_g"
+              }
+            },
+            {
+              "prompt": "A：来週の会議はなくなります。\nB：えっ、（　）か。理由を教えてください。",
+              "task": "用礼貌体追问“怎么回事”（括号后已有「か」，用假名填括号）。",
+              "answer": "どういうことです",
+              "accepted_answers": [
+                "どういうことです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "B：えっ、どういうことですか。理由を教えてください。\n诶，怎么回事？请告诉我理由。\n用「どういうことですか」礼貌追问突然变更的缘由。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4e1aaa451d89b09f86261fdb7a242ca5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u243_g"
+              }
+            },
+            {
+              "prompt": "A：今、駅には誰もいませんよ。\nB：ええっ、（　）？",
+              "task": "选出向同学惊讶追问“怎么回事”最恰当的一项。",
+              "answer": "どういうこと",
+              "choices": [
+                "どういうこと",
+                "ごめんね",
+                "おめでとう"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "どういうこと": "熟人之间惊讶追问突发状况，直接说这句最地道。",
+                "ごめんね": "这句话是向人道歉，和听到意外状况发问无关。",
+                "おめでとう": "这是向人道喜的“恭喜”，面对空无一人不能用。"
+              },
+              "feedback": "B：ええっ、どういうこと？\n诶，怎么回事？\n熟人之间惊讶追问突发状况，直接说「どういうこと？」最地道。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:15d5213438a74a51fff8280ae8c10102",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u243_g"
+              }
+            },
+            {
+              "prompt": "A：今日は店が休みですよ。\nB：えっ、（　）。昨日も休みでしたよね。",
+              "task": "选出看到商店继续休息而困惑追问的一项。",
+              "answer": "どういうことですか",
+              "choices": [
+                "どういうことですか",
+                "お先にどうぞ",
+                "失礼します"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "どういうことですか": "看到商店接连关门感到意外，礼貌追问细节。",
+                "お先にどうぞ": "此句用于礼让别人先走先取，并非追问停业。",
+                "失礼します": "此句是进出房间或告辞的礼节套话，不表困惑。"
+              },
+              "feedback": "B：えっ、どういうことですか。昨日も休みでしたよね。\n诶，怎么回事？昨天不是也休息吗？\n听到出乎意料的停业情况时，用「どういうことですか」追问细节。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:ec974e637d81bea12b4d857a15028256",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u243_g"
+              }
+            },
+            {
+              "prompt": "A：昨日の本、もう読まなくていいよ。\nB：えっ、（　）？テストに出ないの？",
+              "task": "选出向朋友追问这句话背后意思的一项。",
+              "answer": "どういうこと",
+              "choices": [
+                "どういうこと",
+                "また明日",
+                "ありがとう"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "どういうこと": "对朋友突然改变的话感到不解时，口语追问缘由。",
+                "また明日": "这是约定明天见的道别，并非追问刚才那句话。",
+                "ありがとう": "B紧接着反问不解，显然还在追问而不是道谢。"
+              },
+              "feedback": "B：えっ、どういうこと？テストに出ないの？\n诶，什么意思？考试不考了吗？\n对朋友突然改变的话感到不解时，用「どういうこと？」追问。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:141c9a4e7761c33abd8fcd611ef16260",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u243_g"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "77d0a812cca33336793057dad408349de9b6474b3771e64888c17e183267fe47": {
+            "background_glosses": []
+          },
+          "23598141df6835f373cb6714f962b612afe95b2e9ce6cac86c8c77b816941a9d": {
+            "background_glosses": []
+          },
+          "e3c4bf93af13202aba42c5602ac2d0bd2ba9e1be38e46376c59b6f2ed6b95d6b": {
+            "background_glosses": []
+          },
+          "156f801f6b2e2371197fb3b36911c173ce5219cea2959297c1881f920d158412": {
+            "background_glosses": []
+          },
+          "d5a05815a5789ee772f3433fd7afaad5e6ce6f6e9525d84b7050d6e4c7cc87f4": {
+            "background_glosses": []
+          },
+          "22eadd4fea9d02c38330df818b3d20b9b135dc8c2716bfee440d1a26a2dcd56f": {
+            "background_glosses": []
+          },
+          "fd76cc7f779ee1d9b453da698da853b87a4a5d179d4a87e3565f2f10d4ab9d7d": {
+            "background_glosses": []
+          },
+          "99f2144f2790be5583282f53d7364b8b5e08da4e3232fbbb727177965932b7bc": {
+            "background_glosses": []
+          },
+          "557ce546792a7324e2e50738e817ca0f8fa2201dae2e5d610a7b6e37908bd661": {
+            "background_glosses": []
+          },
+          "df2c1951699bf3915d00824cbf8fe6b873539fb8fdbb75b965c557f37586086a": {
+            "background_glosses": []
+          }
+        }
+      }

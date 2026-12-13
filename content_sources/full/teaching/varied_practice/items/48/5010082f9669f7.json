@@ -41,6 +41,104 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "hobby_sports"
+              },
+              "option_notes": {
+                "选手；运动员": "读作「せんしゅ」，即参赛选手。",
+                "医生": "日语读作「いしゃ」，不是「せんしゅ」。",
+                "老师": "日语读作「せんせい」，与尾音不同。",
+                "店员": "日语读作「てんいん」，并非运动员。"
+              }
+            },
+            {
+              "prompt": "あのせんしゅは走るのがとても速いです。",
+              "task": "句中「せんしゅ」在本课中的意思是？",
+              "answer": "选手；运动员",
+              "choices": [
+                "选手；运动员",
+                "医生",
+                "老师",
+                "店员"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "选手；运动员": "句中跑得很快的「せんしゅ」即参赛选手。",
+                "医生": "日语读作「いしゃ」，不是「せんしゅ」。",
+                "老师": "日语读作「せんせい」，与尾音不同。",
+                "店员": "日语读作「てんいん」，无关体育跑步。"
+              },
+              "feedback": "せんしゅ＝選手\n那个选手跑得非常快。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:5b19551ce524858b767efb3ef61dde20",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "せんしゅ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1392250:せんしゅ:jmdict:1392250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u246_w"
+              }
+            },
+            {
+              "prompt": "昨日の試合で、あのせんしゅが一番強かったです。",
+              "task": "句中「せんしゅ」在本课中的意思是？",
+              "answer": "选手；运动员",
+              "choices": [
+                "选手；运动员",
+                "朋友",
+                "学生",
+                "家人"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "选手；运动员": "比赛里最强的参赛者正是「選手」。",
+                "朋友": "日语读作「ともだち」，不是「選手」。",
+                "学生": "日语读作「がくせい」，读音完全不同。",
+                "家人": "日语读作「かぞく」，与选手词义无关。"
+              },
+              "feedback": "せんしゅ＝選手\n昨天的比赛里，那个选手最强。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:d4ded2e2d83325744e8eea28fad481f6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "quote": "せんしゅ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1392250:せんしゅ:jmdict:1392250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u246_w"
               }
             }
           ],
@@ -92,6 +190,12 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "hobby_sports"
+              },
+              "option_notes": {
+                "選手": "读「せんしゅ」，意为选手、运动员。",
+                "先生": "读「せんせい」，意为老师，后字不同。",
+                "学生": "读「がくせい」，意为学生，读音不同。",
+                "医者": "读「いしゃ」，意为医生，读音不同。"
               }
             },
             {
@@ -141,6 +245,12 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "hobby_sports"
+              },
+              "option_notes": {
+                "選手": "读「せんしゅ」，表记住了选手名字。",
+                "先生": "读「せんせい」，意为老师，并非选手。",
+                "友人": "读「ゆうじん」，意为朋友，读音不同。",
+                "店員": "读「てんいん」，意为店员，读音不同。"
               }
             },
             {
@@ -191,6 +301,12 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "hobby_sports"
+              },
+              "option_notes": {
+                "選手": "读「せんしゅ」，指参赛的选手。",
+                "先生": "读作「せんせい」，意为老师。",
+                "新聞": "读作「しんぶん」，意为报纸。",
+                "練習": "读作「れんしゅう」，意为练习。"
               }
             }
           ],
@@ -353,18 +469,49 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "昨日の試合で、あの選手が一番強かったです。",
+              "task": "只写句中「選手」在本课中的假名读法，不必写整句。",
+              "answer": "せんしゅ",
+              "accepted_answers": [
+                "せんしゅ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "選手：せんしゅ。「選」读 せん（不读 えら），「手」读 しゅ（不读 て）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:d455d4308a224df28b1d8fec4cf7721d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 11,
+                    "quote": "選手"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1392250:せんしゅ:jmdict:1392250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u246_w"
+              }
+            }
           ]
         },
         "contexts": {
-          "7bc39780a45b2ab9a67a429805f9282d9bcd4f11052865493bf795e58d67820c": {
-            "background_glosses": []
-          },
-          "785b935649876ca2a20f3e947450d31cc16e49932295e3b44248df9b64e2a808": {
-            "background_glosses": []
-          },
-          "e5d9fcb07fda956be1149c79fdf5f3b7a59b8a6e702d925f0d4a4a9a5127e755": {
-            "background_glosses": []
-          },
           "093de00620beea4e54abb4e1a7e7bd5b5d5beaa5ff802a0e368b5d44e4f89c87": {
             "background_glosses": []
           },
@@ -377,7 +524,25 @@
           "6619b22ab4f245d18d1d89e28e965c3cca3f3fad7c9b2c42b37403d10843af52": {
             "background_glosses": []
           },
-          "4fbcdb91e00c6e23f77770e879fc568dd1ae3ff3208a8e6fbfb2810ccdd3ebd9": {
+          "05ec75a9d672c7257f64de11b5399b4cdff6f607fe342dc933f1e043fcc9a1cf": {
+            "background_glosses": []
+          },
+          "d721a7efe54147b3dfcacfce8cc815d5821206a6b45fddbdac462a517723f434": {
+            "background_glosses": []
+          },
+          "04e4f67a88f57c60901f30b454d22afae9a04f2e4f25c55b72393f0bf228e39f": {
+            "background_glosses": []
+          },
+          "66f97315a247bc5b1287f0af5686bb7aeff0f596083edcf6ed7828dde1d65db0": {
+            "background_glosses": []
+          },
+          "f66e4c13fa984d2bbd25c011033f74291971dc8edee39a92c502e8844b7d628d": {
+            "background_glosses": []
+          },
+          "056405992b6d27098b7d356fe88399ca35f9373ab0be48488660ba39885bf5af": {
+            "background_glosses": []
+          },
+          "f0cf9d64ef4c1b64bae22d1a80e7f2d996b0eed11fc214f475a0197059abe38f": {
             "background_glosses": []
           }
         }

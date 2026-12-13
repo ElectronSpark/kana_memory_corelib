@@ -50,6 +50,12 @@
               },
               "readings": {
                 "ぬれました": "ぬれました"
+              },
+              "option_notes": {
+                "湿；淋湿": "「ぬれる」是一段自动词，句中过去式「ぬれました」意为“湿；淋湿”。",
+                "掉落；落下": "对应动词「落ちる」，雨不会让衣服“掉落”，而是淋湿。",
+                "剩下；留下": "对应动词「残る」，不符合被雨淋到的语境。",
+                "熄灭；关闭（灯光）": "对应动词「消える」，雨和衣服与熄灭无关。"
               }
             },
             {
@@ -102,6 +108,12 @@
               },
               "readings": {
                 "ぬれました": "ぬれました"
+              },
+              "option_notes": {
+                "湿；淋湿": "河边玩水后脚湿了，本课词「ぬれる」意为“湿；淋湿”。",
+                "掉落；落下": "对应动词「落ちる」，在河边玩不会说“脚掉了”。",
+                "弄掉；弄丢": "对应他动词「落とす」，主语是「足が」且不涉及弄丢物品。",
+                "寻找": "对应动词「探す」，与主语「足が」在河边弄湿的句意不合。"
               }
             },
             {
@@ -205,6 +217,58 @@
               },
               "readings": {
                 "ぬれました": "ぬれました"
+              },
+              "option_notes": {
+                "湿；淋湿": "下雨打湿书包，意为“湿；淋湿”。",
+                "掉落；落下": "对应「落ちる」，非“淋湿”。",
+                "剩下；留下": "对应「残る」，不指被雨打湿。",
+                "熄灭；关闭（灯光）": "对应「消える」，非“淋湿”。"
+              }
+            },
+            {
+              "prompt": "外で遊んだので、靴がぬれてしまいました。",
+              "task": "句中「ぬれてしまいました」对应本课的哪个意思？",
+              "answer": "湿；淋湿",
+              "choices": [
+                "湿；淋湿",
+                "洗",
+                "记住；记忆",
+                "休息"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "湿；淋湿": "句中「ぬれてしまいました」是「ぬれる」的て形接「しまいました」，意为湿透了。",
+                "洗": "对应动词「洗う」，外边玩导致鞋子发生的是被弄湿而非去洗。",
+                "记住；记忆": "对应动词「覚える」，不能接在「靴が」后面表示鞋子的状态。",
+                "休息": "对应动词「休む」，主语「靴が」不会休息。"
+              },
+              "feedback": "外で遊んだので、靴がぬれてしまいました。\n因为在外面玩，鞋子湿透了。\n「ぬれる」是一段自动词，表示湿、淋湿。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:3b2cb6130833fae5be5a043e9d46a0b0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 19,
+                    "quote": "ぬれてしまいました"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1467620:ぬれる:jmdict:1467620:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "rainy_day"
               }
             }
           ],
@@ -394,16 +458,200 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "昨日、傘を忘れたので、服が（　）。",
+              "task": "用本课表示“湿；淋湿”的单词补全（ます形过去），用假名作答。",
+              "answer": "ぬれました",
+              "accepted_answers": [
+                "ぬれました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日、傘を忘れたので、服がぬれました。\n昨天忘了带伞，衣服淋湿了。\n「ぬれる」的ます形过去是「ぬれました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:afa51be62903e9126e44e53fde3b0585",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1467620:ぬれる:jmdict:1467620:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "rainy_day"
+              }
+            },
+            {
+              "prompt": "雨の日に走ると、靴がよく（　）。",
+              "task": "用本课表示“湿；淋湿”的单词补全（词典形），用假名作答。",
+              "answer": "ぬれる",
+              "accepted_answers": [
+                "ぬれる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "雨の日に走ると、靴がよくぬれる。\n下雨天跑步的话，鞋子常常会湿。\n「ぬれる」是一段自动词，直接作词典形使用。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:c62a2f9257b11d4c936461fe44852f7b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1467620:ぬれる:jmdict:1467620:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "rainy_day"
+              }
+            },
+            {
+              "prompt": "雨が降っているので、外に出ると服が（　）。",
+              "task": "用本课表示“湿；淋湿”的单词补全（ます形），用假名作答。",
+              "answer": "ぬれます",
+              "accepted_answers": [
+                "ぬれます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "雨が降っているので、外に出ると服がぬれます。\n正在下雨，出去的话衣服会湿。\n「ぬれる」是一段动词，ます形去掉「る」加「ます」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:f5db3be60a668e3cd15bf39885dcb68f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1467620:ぬれる:jmdict:1467620:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "rainy_day"
+              }
+            },
+            {
+              "prompt": "（　）服は、ここへ置いてください。",
+              "task": "用本课表示“湿；淋湿”的单词补全（た形），用假名作答。",
+              "answer": "ぬれた",
+              "accepted_answers": [
+                "ぬれた"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ぬれた服は、ここへ置いてください。\n湿了的衣服请放在这里。\n用た形「ぬれた」直接修饰名词「服」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:b316ff3eed7ee0d49867f6c06dcbe813",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1467620:ぬれる:jmdict:1467620:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "rainy_day"
+              }
+            },
+            {
+              "prompt": "海で遊ぶと、服が（　）。",
+              "task": "用本课表示“湿；淋湿”的单词补全（词典形），用假名作答。",
+              "answer": "ぬれる",
+              "accepted_answers": [
+                "ぬれる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "海で遊ぶと、服がぬれる。\n在海边玩的话，衣服会湿。\n「ぬれる」是一段自动词，表示“湿；淋湿”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:b6d8c84ada919447c16b662bbce5efe9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1467620:ぬれる:jmdict:1467620:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "sea_play"
+              }
             }
           ]
         },
         "contexts": {
-          "67943969bf6dacfaaeabb397c05b5bdbbf28f60605c3aa33701d82c877802740": {
-            "background_glosses": []
-          },
-          "41d9f04c6cab3a308d0c889728832596544b8d71003d6e507a1c8908e130ea37": {
-            "background_glosses": []
-          },
           "9458359761e346fafc8970936f4167f782a6782c80da838633292b0677507583": {
             "background_glosses": []
           },
@@ -413,13 +661,37 @@
           "fed84c76039f3d55792d7f69052baf8cc4f17e2223d90f1ee78f463862ba41de": {
             "background_glosses": []
           },
-          "ab03fcf9592a0b17824c29dd04d0ba441187b74da3a12bda979fb351fa0a999f": {
-            "background_glosses": []
-          },
           "ab408efc68fcd94a5e94e28e48e51e441901ca7a29816d86ccd4dd906d95f657": {
             "background_glosses": []
           },
           "268d6f18f88c908790d71eb19420399655922383140ac498520386be8dae012a": {
+            "background_glosses": []
+          },
+          "0bc1509711b3102888ef33d9d136909def47941f7620a41919e6fd5f6cb6071d": {
+            "background_glosses": []
+          },
+          "557d7a6dd87860c24ef2e482920330e9e038e8af134459311f88d9f4bb5b9027": {
+            "background_glosses": []
+          },
+          "0eae61853e55176eb987710c60238acfa8be3a5c30bd8a21083ff02c09285d22": {
+            "background_glosses": []
+          },
+          "0557397b5a7093cf856dcb827adf9bf367c5e5010aff150db20823cb3df8aa64": {
+            "background_glosses": []
+          },
+          "11a2dc4e0a23039cf3ae27a2a5d772bf7f8e67b915d73d1493f8ad8eb3b931b4": {
+            "background_glosses": []
+          },
+          "24a602a4662aa9e4988816b6c8568c9e7d6f32f08ef9ae80889692e1e55fc9d1": {
+            "background_glosses": []
+          },
+          "754f26d21830d6e21e647d55537d51a7cdef444e0e798a22d001322a52354b63": {
+            "background_glosses": []
+          },
+          "c711df4b06e55f47daa82c233065d130a114b5c5f1d9f293ef252e763dc14d14": {
+            "background_glosses": []
+          },
+          "79e66adc5c18b2af8536ea9855fc9870df09391ca82b3ddf08f5e9ff6a3bfeab": {
             "background_glosses": []
           }
         }

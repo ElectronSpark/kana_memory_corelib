@@ -85,6 +85,98 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "会社に遅れたので、すぐ部長にあやまります。",
+              "task": "选出标记词的写法。",
+              "answer": "謝ります",
+              "choices": [
+                "謝ります",
+                "作ります",
+                "取ります",
+                "送ります"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "謝ります": "原形为「謝る」，读作「あやまる」，意思是道歉、认错。",
+                "作ります": "原形为「作る」，读作「つくる」，意思是制作、做。",
+                "取ります": "原形为「取る」，读作「とる」，意思是拿取、拍照等。",
+                "送ります": "原形为「送る」，读作「おくる」，意思是寄送、送行。"
+              },
+              "feedback": "会社に遅れたので、すぐ部長に謝ります。\n因为上班迟到了，马上向部长道歉。\n注意日语「謝る」专指道歉认错，并非中文感谢的意思。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:08e5822f6e42b94fcb99c8095b213412",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 20,
+                    "quote": "あやまります"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "ortho_ayamarimasu_late"
+              }
+            },
+            {
+              "prompt": "友達に借りた時計を壊したので、すぐにあやまるつもりです。",
+              "task": "选出标记词的写法。",
+              "answer": "謝る",
+              "choices": [
+                "謝る",
+                "作る",
+                "取る",
+                "売る"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "謝る": "读作「あやまる」，意思是道歉、赔不是。",
+                "作る": "读作「つくる」，意思是制作、做。",
+                "取る": "读作「とる」，意思是拿取、拍照等。",
+                "売る": "读作「うる」，意思是出售、卖。"
+              },
+              "feedback": "友達に借りた時計を壊したので、すぐに謝るつもりです。\n因为弄坏了向朋友借的手表，打算马上道歉。\n「謝る」读作「あやまる」，注意不要与中文「谢谢」混淆。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:e520d4c3e5383fdbae0fde517d0db9a5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 22,
+                    "quote": "あやまる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "ortho_ayamaru_watch"
+              }
             }
           ],
           "vocab_usage": [
@@ -178,6 +270,262 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "悪いことをしたのですから、早く友達に（　）ください。",
+              "task": "填入表示“道歉”的连接接续假名",
+              "answer": "あやまって",
+              "accepted_answers": [
+                "あやまって"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "悪いことをしたのですから、早く友達に謝ってください。\n既然做了错事，请快点向朋友道歉。\n五段动词「謝る」以「る」结尾，て形发生促音变，写作「あやまって」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:ca8cb1d8c3bc7528715ac9988a5d3b2d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "apologize_te_kudasai"
+              }
+            },
+            {
+              "prompt": "昨日、弟の自転車を壊したので、今日すぐ弟に（　）。",
+              "task": "填入表示“想道歉”的愿望形礼貌体假名",
+              "answer": "あやまりたいです",
+              "accepted_answers": [
+                "あやまりたいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日、弟の自転車を壊したので、今日すぐ弟に謝りたいです。\n昨天把弟弟的自行车弄坏了，今天想马上向弟弟道歉。\n「謝る」的ます形词干是「あやまり」，接「たいです」表示想道歉。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:711ad56ef8b3e94a542b71f5df3e1428",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "want_apologize_bike"
+              }
+            }
+          ],
+          "vocab_meaning": [
+            {
+              "prompt": "約束に遅れたので、友達に謝りました。",
+              "task": "句中画线部分在本句中的意思是？",
+              "answer": "道歉",
+              "choices": [
+                "道歉",
+                "解释；说明",
+                "联系；联络",
+                "商量；咨询"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "道歉": "因迟到向朋友赔礼，写作「謝る」。",
+                "解释；说明": "对应「説明する」，不是认错赔礼。",
+                "联系；联络": "对应「連絡する」，不能表赔礼道歉。",
+                "商量；咨询": "对应「相談する」，与迟到道歉不符。"
+              },
+              "feedback": "約束に遅れたので、友達に謝りました。\n因为约会迟到了，向朋友道了歉。\n向人道歉用「〜に謝る」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:f1f391f84a9d0f6af827b9a3b8313937",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "quote": "謝りました"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "apologize_train_delay"
+              }
+            },
+            {
+              "prompt": "傘を壊したので、友達に謝りに行きました。",
+              "task": "句中画线部分的原形「謝る」是什么意思？",
+              "answer": "道歉",
+              "choices": [
+                "道歉",
+                "归还",
+                "帮忙；协助",
+                "等待"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "道歉": "指专程去向朋友赔礼认错。",
+                "归还": "对应「返す」，不是赔礼道歉。",
+                "帮忙；协助": "对应「手伝う」，非认错赔礼。",
+                "等待": "对应「待つ」，与道歉无关。"
+              },
+              "feedback": "傘を壊したので、友達に謝りに行きました。\n因为弄坏了伞，去向朋友道了歉。\n「謝りに行く」表示专程去道歉。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:24901a06c9da1fb4242983997de49891",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 13,
+                    "quote": "謝り"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "go_apologize_umbrella"
+              }
+            },
+            {
+              "prompt": "謝る",
+              "task": "「謝る」在本课中的意思是？",
+              "answer": "道歉",
+              "choices": [
+                "道歉",
+                "感谢；道谢",
+                "说明；解释",
+                "联系；联络"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "道歉": "读「あやまる」，专指认错赔礼。",
+                "感谢；道谢": "日语表示感谢用「ありがとう」，非「謝る」。",
+                "说明；解释": "对应「説明する」，并非赔礼道歉。",
+                "联系；联络": "对应「連絡する」，与认错不同。"
+              },
+              "feedback": "遅れて、先生に謝りました。\n迟到了，向老师道了歉。\n日语「謝る」专指道歉，不是中文的“感谢”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:cc1c01b198f4fd775c244b67ec637b6b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "謝る"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "meaning_ayamaru_false_friend"
+              }
+            }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "遅く着いたので、待っていた友達にすぐ謝りました。",
+              "task": "写出句中「謝りました」的假名读音",
+              "answer": "あやまりました",
+              "accepted_answers": [
+                "あやまりました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "遅く着いたので、待っていた友達にすぐ謝りました。\n因为到晚了，马上向一直在等的朋友道了歉。\n「謝る」是五段动词，读作「あやまる」，礼貌过去形为「あやまりました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:b67cf0d9d68026865c04250b8b6f7871",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 24,
+                    "quote": "遅く着いたので、待っていた友達にすぐ謝りました。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "read_ayamarimashita_late"
+              }
             }
           ]
         },
@@ -192,6 +540,30 @@
             "background_glosses": []
           },
           "58770f2972b825f2bf1153258b280b22228049f2fce1c95750481decabf15f28": {
+            "background_glosses": []
+          },
+          "4f8f3cdff82221b5c94f9d6c1b369f0352443bb3598879683c6e37f8e6ce32a1": {
+            "background_glosses": []
+          },
+          "378ee9a03ee17f97bfd5c59da77736611046b7db53c54c2c3b3bba627a42f90c": {
+            "background_glosses": []
+          },
+          "b5cf48c5640d2d5dbdd21a679277826bf13e9af4570d62432168c34106fa4773": {
+            "background_glosses": []
+          },
+          "b21b2f914caee4d4bba2bed63d0cd1d2828f7f83a826d0e631e80153f11b399f": {
+            "background_glosses": []
+          },
+          "936cb4c8bf94a07a9e257e77a2144de7ea6b3293200f4e5ccb7be902008825ce": {
+            "background_glosses": []
+          },
+          "ae884f8b0ef4533400cf787ac7d13138b912318895c6b0613d579b999c8dafdc": {
+            "background_glosses": []
+          },
+          "5d199545e1ba468358755d4a5105fbd76a564d5e8066d17988b999543d86a02f": {
+            "background_glosses": []
+          },
+          "7327f7f7f6de83817522d962bd808deee826769154f4039fbef63c0222443d02": {
             "background_glosses": []
           }
         }

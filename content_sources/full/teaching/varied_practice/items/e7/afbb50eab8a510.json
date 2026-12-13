@@ -87,6 +87,98 @@
                 "reviewed": true,
                 "example_id": "example:e860fbe7b09692965a5e83be50e62e25"
               }
+            },
+            {
+              "prompt": "さっき、弟が父のラジオをこわしました。",
+              "task": "选出标记词的写法。",
+              "answer": "壊しました",
+              "choices": [
+                "壊しました",
+                "貸しました",
+                "渡しました",
+                "消しました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "壊しました": "表示“弄坏了（收音机）”，「こわしました」写作「壊しました」。",
+                "貸しました": "该词读作「かしました」，意思是“借出了”，不符合句意。",
+                "渡しました": "该词读作「わたしました」，意思是“递交了”，不指弄坏。",
+                "消しました": "该词读作「けしました」，意思是“关掉了”，与弄坏不同。"
+              },
+              "feedback": "さっき、弟が父のラジオを壊しました。\n刚才弟弟把爸爸的收音机弄坏了。\n「こわしました」写作「壊しました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:de8e6e28c60d5a59e48de7a9b953fe6b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "quote": "こわしました"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_accident"
+              }
+            },
+            {
+              "prompt": "眼鏡を落として、こわしてしまいました。",
+              "task": "选出标记词的写法。",
+              "answer": "壊して",
+              "choices": [
+                "壊して",
+                "貸して",
+                "渡して",
+                "押して"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "壊して": "表示摔下去把眼镜“弄坏了”，「こわして」写作「壊して」。",
+                "貸して": "该词读作「かして」，意思是“借出”，眼镜掉落不会变成借出。",
+                "渡して": "该词读作「わたして」，意思是“递给”，不符合语境。",
+                "押して": "该词读作「おして」，意思是“按、推”，与摔坏眼镜无关。"
+              },
+              "feedback": "眼鏡を落として、壊してしまいました。\n眼镜掉下去摔坏了。\n「こわして」写作「壊して」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:945092d6bcabd2b4e01b2789ead50e2d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "quote": "こわして"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_accident"
+              }
             }
           ],
           "vocab_usage": [
@@ -178,6 +270,84 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "この古い箱は、明日みんなで（　）つもりです。",
+              "task": "用本课表示“弄坏；破坏”的单词补全，用假名作答。",
+              "answer": "こわす",
+              "accepted_answers": [
+                "こわす",
+                "壊す"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "この古い箱は、明日みんなで壊すつもりです。\n明天大家打算把这个旧箱子拆毁。\n「つもりです」前须填辞书形「壊す」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:0690b7452305e0a2600471b8245d5999",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "demolition_plan"
+              }
+            },
+            {
+              "prompt": "昨日、弟は父の古いラジオを（　）か。",
+              "task": "用本课表示“弄坏；破坏”的单词补全，用假名作答。",
+              "answer": "こわしました",
+              "accepted_answers": [
+                "こわしました",
+                "壊しました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日、弟は父の古いラジオを壊しましたか。\n昨天弟弟把爸爸的旧收音机弄坏了吗？\n「昨日」和句尾「か。」将答案唯一限定为礼貌过去形「壊しました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:886e28702137e89b4f82e83e24934d68",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_accident"
+              }
             }
           ],
           "vocab_meaning": [
@@ -209,6 +379,185 @@
                 ],
                 "background_ids": [],
                 "reviewed": true
+              },
+              "option_notes": {
+                "弄坏；破坏": "该词是他动词，表示人为弄坏、破坏某物。",
+                "精彩；了不起": "该释义对应形容词「素晴らしい」，不是动词「こわす」的意思。",
+                "孤独": "该项对应形容动词「孤独」，与他动词「こわす」（弄坏）毫无关系。",
+                "弱；虚弱": "该释义对应形容词「弱い」，而「こわす」是表示弄坏、破坏的动词。"
+              }
+            },
+            {
+              "prompt": "弟が父の眼鏡をこわしました。",
+              "task": "句中「こわしました」对应本课的哪个意思？",
+              "answer": "弄坏；破坏",
+              "choices": [
+                "弄坏；破坏",
+                "借给；借出",
+                "归还",
+                "寻找"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "弄坏；破坏": "「こわしました」是「壊す」的礼貌过去形，指弟弟把眼镜弄坏了。",
+                "借给；借出": "日语“借出”是「かす」，而且对象通常需要用「に」标出借给谁。",
+                "归还": "日语“归还”是「かえす」，与“弄坏眼镜”的「こわす」意思不符。",
+                "寻找": "日语“寻找”是「さがす」，不是本课「こわす」的“弄坏；破坏”义。"
+              },
+              "feedback": "弟が父の眼鏡を壊しました。\n弟弟把爸爸的眼镜弄坏了。\n「こわしました」即「壊しました」，表示“弄坏；破坏”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:6bc9a99bc38e9134a6126482813edfa6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "こわしました"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_accident"
+              }
+            },
+            {
+              "prompt": "子供が古い椅子をこわしてしまいました。",
+              "task": "句中「こわして」对应本课的哪个意思？",
+              "answer": "弄坏；破坏",
+              "choices": [
+                "弄坏；破坏",
+                "放置",
+                "拿出",
+                "洗"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "弄坏；破坏": "「こわしてしまいました」表示不小心把旧椅子弄坏了。",
+                "放置": "日语“放置”是「おく」，没有损坏椅子的意思。",
+                "拿出": "日语“拿出”是「だす」，与不小心弄坏物品的语境不符。",
+                "洗": "日语“洗”是「あらう」，不是「こわす」的破坏、弄坏义。"
+              },
+              "feedback": "子供が古い椅子を壊してしまいました。\n孩子把旧椅子弄坏了。\n「こわして」是「壊す」的て形，表示“弄坏；破坏”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:43ce331a5655d8d6acb231c95983e42d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "quote": "こわして"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_accident"
+              }
+            }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "昨日の夜、弟が時計を壊しました。",
+              "task": "只写「壊しました」在本课中的假名读法。",
+              "answer": "こわしました",
+              "accepted_answers": [
+                "こわしました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日の夜、弟が時計を壊しました。\n昨晚弟弟把表弄坏了。\n「壊しました」读作「こわしました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:7626e7eb4c753236b0e427e0d94cfde3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "quote": "壊しました"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_accident"
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "prompt": "弄坏；破坏",
+              "task": "写出本课单词，用假名作答。",
+              "answer": "こわす",
+              "accepted_answers": [
+                "こわす",
+                "壊す"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "弟が眼鏡を壊す。\n弟弟把眼镜弄坏。\n「壊す」读作「こわす」，是他动词，意思是“弄坏；破坏”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:dedbf228c7ce078f5c1afb997b63bc48",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "弄坏；破坏"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "vocab_recall_core"
               }
             }
           ]
@@ -226,7 +575,31 @@
           "596393601200974864b4dc722d10740f01d88b4738b7d5a46a6fdcc1dcee5cb5": {
             "background_glosses": []
           },
-          "a0f506b6c25566af51a4291d24f563ff0d045e8f088b643c07225189dd85c42c": {
+          "b8d1006ab4258f7b851d9416af460e25cd6d62a1fff276f496561c7e0d858e9f": {
+            "background_glosses": []
+          },
+          "8bcc85d0c585b439fc29794440c76a67acebffeea1a7a0b27d327c537bbb48fc": {
+            "background_glosses": []
+          },
+          "eb9660f8d1ae6076caba0600bc43d70115b49c41ec80b3616bd614c8f32a56fb": {
+            "background_glosses": []
+          },
+          "295f60b714d08d626c29eb5ac7880ca5e89dfc46a13f0cb6e1649f90d5bebc57": {
+            "background_glosses": []
+          },
+          "28c1d41011c29df9c12304c591e83dbcf28bd72f4b38262d8b9278e7aee7fd37": {
+            "background_glosses": []
+          },
+          "115351786e7eb4b88a98ba89fc5d6150c933e054a2c6f46b5f319302ec00a3ce": {
+            "background_glosses": []
+          },
+          "d070b7f9fdd4646d1d29396ca56f80438dafecfe23c9d97a117dfbe3d017575e": {
+            "background_glosses": []
+          },
+          "81b56da44ba5a149ef6432730b8ec3ba2a7ef28c500e6ccc32d15230395a7e96": {
+            "background_glosses": []
+          },
+          "6f852619ec4bc02d8204e4830ab7c35e9947f47b838760b33a375d1961789f12": {
             "background_glosses": []
           }
         },
@@ -320,6 +693,98 @@
                     "reviewed": true,
                     "example_id": "example:e860fbe7b09692965a5e83be50e62e25"
                   }
+                },
+                {
+                  "prompt": "さっき、弟が父のラジオをこわしました。",
+                  "task": "选出标记词的写法。",
+                  "answer": "壊しました",
+                  "choices": [
+                    "壊しました",
+                    "貸しました",
+                    "渡しました",
+                    "消しました"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "option_notes": {
+                    "壊しました": "表示“弄坏了（收音机）”，「こわしました」写作「壊しました」。",
+                    "貸しました": "该词读作「かしました」，意思是“借出了”，不符合句意。",
+                    "渡しました": "该词读作「わたしました」，意思是“递交了”，不指弄坏。",
+                    "消しました": "该词读作「けしました」，意思是“关掉了”，与弄坏不同。"
+                  },
+                  "feedback": "さっき、弟が父のラジオを壊しました。\n刚才弟弟把爸爸的收音机弄坏了。\n「こわしました」写作「壊しました」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_orthography",
+                    "context_id": "context:de8e6e28c60d5a59e48de7a9b953fe6b",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 12,
+                        "end": 18,
+                        "quote": "こわしました"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "daily_accident"
+                  }
+                },
+                {
+                  "prompt": "眼鏡を落として、こわしてしまいました。",
+                  "task": "选出标记词的写法。",
+                  "answer": "壊して",
+                  "choices": [
+                    "壊して",
+                    "貸して",
+                    "渡して",
+                    "押して"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": false,
+                  "option_notes": {
+                    "壊して": "表示摔下去把眼镜“弄坏了”，「こわして」写作「壊して」。",
+                    "貸して": "该词读作「かして」，意思是“借出”，眼镜掉落不会变成借出。",
+                    "渡して": "该词读作「わたして」，意思是“递给”，不符合语境。",
+                    "押して": "该词读作「おして」，意思是“按、推”，与摔坏眼镜无关。"
+                  },
+                  "feedback": "眼鏡を落として、壊してしまいました。\n眼镜掉下去摔坏了。\n「こわして」写作「壊して」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_orthography",
+                    "context_id": "context:945092d6bcabd2b4e01b2789ead50e2d",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 12,
+                        "quote": "こわして"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "daily_accident"
+                  }
                 }
               ],
               "vocab_usage": [
@@ -411,6 +876,84 @@
                     ],
                     "reviewed": true
                   }
+                },
+                {
+                  "prompt": "この古い箱は、明日みんなで（　）つもりです。",
+                  "task": "用本课表示“弄坏；破坏”的单词补全，用假名作答。",
+                  "answer": "こわす",
+                  "accepted_answers": [
+                    "こわす",
+                    "壊す"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "この古い箱は、明日みんなで壊すつもりです。\n明天大家打算把这个旧箱子拆毁。\n「つもりです」前须填辞书形「壊す」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "vocab_usage",
+                    "context_id": "context:0690b7452305e0a2600471b8245d5999",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 13,
+                        "end": 16,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "demolition_plan"
+                  }
+                },
+                {
+                  "prompt": "昨日、弟は父の古いラジオを（　）か。",
+                  "task": "用本课表示“弄坏；破坏”的单词补全，用假名作答。",
+                  "answer": "こわしました",
+                  "accepted_answers": [
+                    "こわしました",
+                    "壊しました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "昨日、弟は父の古いラジオを壊しましたか。\n昨天弟弟把爸爸的旧收音机弄坏了吗？\n「昨日」和句尾「か。」将答案唯一限定为礼貌过去形「壊しました」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "vocab_usage",
+                    "context_id": "context:886e28702137e89b4f82e83e24934d68",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 13,
+                        "end": 16,
+                        "quote": "（　）"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "daily_accident"
+                  }
                 }
               ],
               "vocab_meaning": [
@@ -443,6 +986,215 @@
                     "background_ids": [],
                     "reviewed": true
                   }
+                },
+                {
+                  "prompt": "こわす",
+                  "task": "「こわす」在本课中的意思是？",
+                  "answer": "弄坏；破坏",
+                  "choices": [
+                    "弄坏；破坏",
+                    "精彩；了不起",
+                    "孤独",
+                    "弱；虚弱"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "feedback": "弟弟弄坏了我的相机。\n五段他动词。「時計を壊す」表示“弄坏表”，对象用を；礼貌形「壊します」，て形「壊して」；自动词是「壊れる」。「お腹を壊す」“吃坏肚子”是固定说法，本课不展开。",
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "kana_form_meaning",
+                    "context_id": "context:f95583a24d55eb831a56992812701174",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 3,
+                        "quote": "こわす"
+                      }
+                    ],
+                    "background_ids": [],
+                    "reviewed": true
+                  },
+                  "option_notes": {
+                    "弄坏；破坏": "该词是他动词，表示人为弄坏、破坏某物。",
+                    "精彩；了不起": "该释义对应形容词「素晴らしい」，不是动词「こわす」的意思。",
+                    "孤独": "该项对应形容动词「孤独」，与他动词「こわす」（弄坏）毫无关系。",
+                    "弱；虚弱": "该释义对应形容词「弱い」，而「こわす」是表示弄坏、破坏的动词。"
+                  }
+                },
+                {
+                  "prompt": "弟が父の眼鏡をこわしました。",
+                  "task": "句中「こわしました」对应本课的哪个意思？",
+                  "answer": "弄坏；破坏",
+                  "choices": [
+                    "弄坏；破坏",
+                    "借给；借出",
+                    "归还",
+                    "寻找"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "弄坏；破坏": "「こわしました」是「壊す」的礼貌过去形，指弟弟把眼镜弄坏了。",
+                    "借给；借出": "日语“借出”是「かす」，而且对象通常需要用「に」标出借给谁。",
+                    "归还": "日语“归还”是「かえす」，与“弄坏眼镜”的「こわす」意思不符。",
+                    "寻找": "日语“寻找”是「さがす」，不是本课「こわす」的“弄坏；破坏”义。"
+                  },
+                  "feedback": "弟が父の眼鏡を壊しました。\n弟弟把爸爸的眼镜弄坏了。\n「こわしました」即「壊しました」，表示“弄坏；破坏”。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "kana_form_meaning",
+                    "context_id": "context:6bc9a99bc38e9134a6126482813edfa6",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 7,
+                        "end": 13,
+                        "quote": "こわしました"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "daily_accident"
+                  }
+                },
+                {
+                  "prompt": "子供が古い椅子をこわしてしまいました。",
+                  "task": "句中「こわして」对应本课的哪个意思？",
+                  "answer": "弄坏；破坏",
+                  "choices": [
+                    "弄坏；破坏",
+                    "放置",
+                    "拿出",
+                    "洗"
+                  ],
+                  "input_mode": "choice",
+                  "strict": true,
+                  "safe": true,
+                  "option_notes": {
+                    "弄坏；破坏": "「こわしてしまいました」表示不小心把旧椅子弄坏了。",
+                    "放置": "日语“放置”是「おく」，没有损坏椅子的意思。",
+                    "拿出": "日语“拿出”是「だす」，与不小心弄坏物品的语境不符。",
+                    "洗": "日语“洗”是「あらう」，不是「こわす」的破坏、弄坏义。"
+                  },
+                  "feedback": "子供が古い椅子を壊してしまいました。\n孩子把旧椅子弄坏了。\n「こわして」是「壊す」的て形，表示“弄坏；破坏”。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "kana_form_meaning",
+                    "context_id": "context:43ce331a5655d8d6acb231c95983e42d",
+                    "scaffold": "recognition",
+                    "target_spans": [
+                      {
+                        "start": 8,
+                        "end": 12,
+                        "quote": "こわして"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "daily_accident"
+                  }
+                }
+              ],
+              "vocab_reading": [
+                {
+                  "prompt": "昨日の夜、弟が時計を壊しました。",
+                  "task": "只写「壊しました」在本课中的假名读法。",
+                  "answer": "こわしました",
+                  "accepted_answers": [
+                    "こわしました"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "昨日の夜、弟が時計を壊しました。\n昨晚弟弟把表弄坏了。\n「壊しました」读作「こわしました」。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "contextual_reading",
+                    "context_id": "context:7626e7eb4c753236b0e427e0d94cfde3",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 10,
+                        "end": 15,
+                        "quote": "壊しました"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "daily_accident"
+                  }
+                }
+              ],
+              "vocab_recall": [
+                {
+                  "prompt": "弄坏；破坏",
+                  "task": "写出本课单词，用假名作答。",
+                  "answer": "こわす",
+                  "accepted_answers": [
+                    "こわす",
+                    "壊す"
+                  ],
+                  "choices": [],
+                  "input_mode": "text",
+                  "strict": true,
+                  "safe": false,
+                  "feedback": "弟が眼鏡を壊す。\n弟弟把眼镜弄坏。\n「壊す」读作「こわす」，是他动词，意思是“弄坏；破坏”。",
+                  "support": {
+                    "audio_safe": false,
+                    "reading_safe": false,
+                    "accent_safe": false
+                  },
+                  "practice": {
+                    "schema_version": 1,
+                    "task_family": "expression_recall",
+                    "context_id": "context:dedbf228c7ce078f5c1afb997b63bc48",
+                    "scaffold": "retrieval",
+                    "target_spans": [
+                      {
+                        "start": 0,
+                        "end": 5,
+                        "quote": "弄坏；破坏"
+                      }
+                    ],
+                    "background_ids": [],
+                    "coverage_scope": "focused",
+                    "assessed_ids": [
+                      "word:jmdict:1199890:こわす:jmdict:1199890:sense:1"
+                    ],
+                    "reviewed": true,
+                    "scenario_id": "vocab_recall_core"
+                  }
                 }
               ]
             },
@@ -460,6 +1212,33 @@
                 "background_glosses": []
               },
               "a0f506b6c25566af51a4291d24f563ff0d045e8f088b643c07225189dd85c42c": {
+                "background_glosses": []
+              },
+              "b8d1006ab4258f7b851d9416af460e25cd6d62a1fff276f496561c7e0d858e9f": {
+                "background_glosses": []
+              },
+              "8bcc85d0c585b439fc29794440c76a67acebffeea1a7a0b27d327c537bbb48fc": {
+                "background_glosses": []
+              },
+              "eb9660f8d1ae6076caba0600bc43d70115b49c41ec80b3616bd614c8f32a56fb": {
+                "background_glosses": []
+              },
+              "295f60b714d08d626c29eb5ac7880ca5e89dfc46a13f0cb6e1649f90d5bebc57": {
+                "background_glosses": []
+              },
+              "28c1d41011c29df9c12304c591e83dbcf28bd72f4b38262d8b9278e7aee7fd37": {
+                "background_glosses": []
+              },
+              "115351786e7eb4b88a98ba89fc5d6150c933e054a2c6f46b5f319302ec00a3ce": {
+                "background_glosses": []
+              },
+              "d070b7f9fdd4646d1d29396ca56f80438dafecfe23c9d97a117dfbe3d017575e": {
+                "background_glosses": []
+              },
+              "81b56da44ba5a149ef6432730b8ec3ba2a7ef28c500e6ccc32d15230395a7e96": {
+                "background_glosses": []
+              },
+              "6f852619ec4bc02d8204e4830ab7c35e9947f47b838760b33a375d1961789f12": {
                 "background_glosses": []
               }
             }

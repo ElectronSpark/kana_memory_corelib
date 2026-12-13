@@ -41,6 +41,104 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
+              },
+              "option_notes": {
+                "树枝": "「えだ（枝）」意为树枝，如「木の枝」。",
+                "鸟": "鸟在日语里是「とり（鳥）」，不是「えだ（枝）」的意思。",
+                "山": "山在日语里是「やま（山）」，与「えだ（枝）」无关。",
+                "雪": "雪在日语里是「ゆき（雪）」，「えだ（枝）」意为树枝。"
+              }
+            },
+            {
+              "prompt": "庭の木のえだに、小さい鳥がいます。",
+              "task": "句中「えだ」对应本课的哪个意思？",
+              "answer": "树枝",
+              "choices": [
+                "树枝",
+                "花",
+                "雪",
+                "风"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "树枝": "「えだ（枝）」意为树枝，小鸟正停在院子里的树枝上。",
+                "花": "花在日语里是「はな（花）」，不是「えだ」。",
+                "雪": "雪在日语里是「ゆき（雪）」，不是「えだ」。",
+                "风": "风在日语里是「かぜ（風）」，与“树上的小鸟停在……”不符。"
+              },
+              "feedback": "庭の木の枝に、小さい鳥がいます。\n院子里的树枝上有一只小鸟。\n「えだ（枝）」意为“树枝”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:cfe766ab0ff4691e6c24b914b1a40d11",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "えだ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1310530:えだ:jmdict:1310530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "garden_nature"
+              }
+            },
+            {
+              "prompt": "強い風で、桜のえだがたくさん落ちました。",
+              "task": "句中「えだ」对应本课的哪个意思？",
+              "answer": "树枝",
+              "choices": [
+                "树枝",
+                "河；河流",
+                "道路；路",
+                "公园"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "树枝": "「えだ（枝）」意为树枝，「桜の枝」即樱花树的枝条。",
+                "河；河流": "河流在日语里是「かわ（川）」，不会被大风吹落。",
+                "道路；路": "道路在日语里是「みち（道）」，与「落ちました」搭配不通。",
+                "公园": "公园在日语里是「こうえん（公園）」，不是「桜のえだ」。"
+              },
+              "feedback": "強い風で、桜の枝がたくさん落ちました。\n因为刮大风，樱花树枝掉了不少。\n「えだ（枝）」意为“树枝”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:fb71a33af4c93cfc5c29a7985b2e6d69",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 9,
+                    "quote": "えだ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1310530:えだ:jmdict:1310530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "weather_seasons"
               }
             }
           ],
@@ -93,6 +191,11 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
+              },
+              "option_notes": {
+                "雪": "读作「ゆき」，且句后已出现雪这个词，与「えだ」不符。",
+                "川": "读作「かわ」，意为河流，雪一般不会积在流动的河面上。",
+                "山": "读作「やま」，意为山，读音与「えだ」不同。"
               }
             },
             {
@@ -142,6 +245,11 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
+              },
+              "option_notes": {
+                "雪": "读作「ゆき」，且雪不能用“剪（切りました）”这个动作。",
+                "鳥": "读作「とり」，意为鸟，不能说是被父亲剪掉的对象。",
+                "道": "读作「みち」，意为道路，与“剪树枝”语义不符。"
               }
             }
           ],
@@ -308,19 +416,89 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "桜の（　）に、白い花がたくさんあります。",
+              "task": "用本课表示“树枝”的单词补全，用假名作答。",
+              "answer": "えだ",
+              "accepted_answers": [
+                "えだ",
+                "枝"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "桜の枝に、白い花がたくさんあります。\n樱花树枝上有很多白色的花。\n「枝（えだ）」为名词，表示树枝。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:03d1ace2b130ffc35252dcb01fb57d89",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1310530:えだ:jmdict:1310530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "weather_seasons"
+              }
+            }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "強い風で、木の枝が落ちました。",
+              "task": "只写「枝」在本课中的假名读法。",
+              "answer": "えだ",
+              "accepted_answers": [
+                "えだ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "強い風で、木の枝が落ちました。\n因为刮大风，树枝掉了下来。\n「枝」读作「えだ」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:53b69a9921567497a311e408ca07c9c2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 8,
+                    "quote": "枝"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1310530:えだ:jmdict:1310530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "weather_seasons"
+              }
             }
           ]
         },
         "contexts": {
-          "80640909c536ca7b1a760d4e9323e006f1911dad9b534c72520b1cf3be0a644c": {
-            "background_glosses": []
-          },
-          "d6daba1881c235bfb3b922442a8fb7d44c5d7ae8d8d6ba347bda9b5fb8121f00": {
-            "background_glosses": []
-          },
-          "cbede447b2180307ba6b029630f9adb08f83da214c2d66ef2296c54dceba40b8": {
-            "background_glosses": []
-          },
           "fcc21b4df4af9424975b55d8ba374e4281cb2bd00dfe2f7ce1d23bdaa5e64952": {
             "background_glosses": []
           },
@@ -331,6 +509,27 @@
             "background_glosses": []
           },
           "65ca1e138040637e47cc1a703893dc8577a07b1b7b59de194bbe7a8cd68c92f9": {
+            "background_glosses": []
+          },
+          "687e3847a400b815ddbd53e3283882167f380b9a5c7b2b33e38d86097eccaa55": {
+            "background_glosses": []
+          },
+          "754025e9804a2001df859503b5726f338261e78c97da5f06869e01f226538324": {
+            "background_glosses": []
+          },
+          "8cd61891b8401347c05909535a3aa595beed9ec5cb7fd54404957ec5507e36d9": {
+            "background_glosses": []
+          },
+          "9450e2e760d16ebde178b6d4042a4f0e2b291b52cfb2362905981a227fe46a10": {
+            "background_glosses": []
+          },
+          "aa7786e958004272cd1e81de7e341978630dd04b8c992ad6e41ba0e4f97f9539": {
+            "background_glosses": []
+          },
+          "00689343294e38e93f1da089df846143b3d4e10b7f96674c7db54f538e57d106": {
+            "background_glosses": []
+          },
+          "667113a095b24899735eb1c95efcdabe6415c9dccf3f7e20c42cb35878b3c331": {
             "background_glosses": []
           }
         }

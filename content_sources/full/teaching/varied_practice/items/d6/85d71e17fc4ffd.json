@@ -1,0 +1,492 @@
+{
+        "item_fingerprint": "23ea4a262d82f231e5897269ee17cad8305cdff5ff3b39e954459e8b08b29b83",
+        "item_revision": "expression-20261207-v1",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "A：遅れてすみません。\nB：いいえ、少しも気にしていませんよ。",
+              "task": "句中「気にしていません」在这句话里表达什么？",
+              "answer": "完全没把迟到放在心上",
+              "choices": [
+                "完全没把迟到放在心上",
+                "提醒对方注意来往车辆",
+                "刚才一直生气等着对方",
+                "追问对方为什么会迟到"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "完全没把迟到放在心上": "「少しも気にしていません」表完全不介意。",
+                "提醒对方注意来往车辆": "提醒注意安全要用「気をつけて」，不是本词。",
+                "刚才一直生气等着对方": "「〜ていません」是否定，并非一直生气。",
+                "追问对方为什么会迟到": "句尾「よ」用于温柔安抚，不是提问句。"
+              },
+              "feedback": "いいえ、少しも気にしていませんよ。\n没关系，我一点也不介意哦。\n「少しも〜ていません」表丝毫没有介意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6cada680bc7b43b6fff016bafad17183",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 29,
+                    "quote": "気にしていません"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "meaning_late_dialogue"
+              }
+            },
+            {
+              "prompt": "佐藤さんは仕事の結果を気にしています。",
+              "task": "句中「気にしています」在这句话里表达什么？",
+              "answer": "表示一直把工作的结果挂在心上",
+              "choices": [
+                "表示一直把工作的结果挂在心上",
+                "表示已经完全忘记工作的结果",
+                "劝慰别人不要太勉强自己去加班",
+                "提醒大家以后小心不要再出事故"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示一直把工作的结果挂在心上": "「気にしています」是「気にする」的持续状态，表一直在意或挂心某事。",
+                "表示已经完全忘记工作的结果": "「気にしている」正表示持续挂念着，与“完全忘记”意思相反。",
+                "劝慰别人不要太勉强自己去加班": "劝人别勉强用前课学的「無理しないで」，与本句「気にしています」不同。",
+                "提醒大家以后小心不要再出事故": "嘱咐小心事故要用「事故に気をつけて」，句中对象是工作结果。"
+              },
+              "feedback": "佐藤さんは仕事の結果を気にしています。\n佐藤很在意工作的结果。\n表达“一直把某事挂在心上”常用进行状态「気にしています」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c99da0f3be9dd0bb7edfd4fcda39cb34",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "quote": "気にしています"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "meaning_work"
+              }
+            },
+            {
+              "prompt": "友達が遅れたとき、私は「全然気にしていないよ。」と話した。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "得体，对朋友用普通体表不介意",
+              "choices": [
+                "得体，对朋友用普通体表不介意",
+                "不妥，对朋友禁用「気にする」",
+                "不妥，必须说「気をつけて」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，对朋友用普通体表不介意": "对熟人用普通体否定表不介意，自然亲切。",
+                "不妥，对朋友禁用「気にする」": "普通体「気にしていない」常用于朋友之间。",
+                "不妥，必须说「気をつけて」": "「気をつけて」表小心安全，不用于回应迟到。"
+              },
+              "feedback": "「全然気にしていないよ。」\n我完全不介意哦。\n对朋友表示不在意时，用普通体很自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:a6a18dcbfab7d84e8596a9521dcbd53f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 21,
+                    "quote": "気にしていない"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_ok_late"
+              }
+            },
+            {
+              "prompt": "道が暗いとき、友達に「車に気にしてね。」と話した。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "不妥，提醒小心要用「気をつけて」",
+              "choices": [
+                "不妥，提醒小心要用「気をつけて」",
+                "得体，可用它叮嘱小心车辆",
+                "不妥，把「に」改成「が」即可"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，提醒小心要用「気をつけて」": "提醒留神危险用「気をつけて」，不用本词。",
+                "得体，可用它叮嘱小心车辆": "「気にする」指放在心上，不表提醒小心。",
+                "不妥，把「に」改成「が」即可": "此处用错了核心动词，改助词也仍然不对。"
+              },
+              "feedback": "道が暗いときは「車に気をつけてね。」\n提醒小心用「〜に気をつける」，不用「気にする」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:cb0c4ef87c8404b2baf4677ca14bdd63",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "quote": "気にして"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_wrong_careful"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "私は人の目（　）あまり気にしません。",
+              "task": "补全括号中的部分。",
+              "answer": "を",
+              "choices": [
+                "を",
+                "に",
+                "が"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "を": "「気にする」是主动介意某事的搭配，固定用助词「を」引出介意对象。",
+                "に": "助词「に」常搭配「気をつける」（注意……），「気にする」的对象不用「に」。",
+                "が": "「人の目」是被介意的对象，用「を気にする」才自然，不用「が」。"
+              },
+              "feedback": "私は人の目をあまり気にしません。\n我不太在意别人的眼光。\n「〜を気にする」固定用「を」，注意勿与「〜に気をつける」混淆。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a6ca9113b3bfadd843caa38f6e77acc2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_particle_wo"
+              }
+            },
+            {
+              "prompt": "テストの失敗をずっと（　）ています。",
+              "task": "补全句子：一直放在心上（用本课表达）。",
+              "answer": "気にして",
+              "choices": [
+                "気にして",
+                "気をつけて",
+                "無理して"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "気にして": "「失敗を気にしています」正表示一直把考试失误放在心上、很介意。",
+                "気をつけて": "「気をつける」表小心注意且对象常接「に」，不表挂心已发生的失误。",
+                "無理して": "「無理する」指勉强、硬撑，与前面助词「失敗を」不搭配。"
+              },
+              "feedback": "テストの失敗をずっと気にしています。\n一直把考试失误放在心上。\n表达持续放在心上时用「気にして＋います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2f979429cd2bd95ca635cb64f8dcbe31",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_choice_meaning"
+              }
+            },
+            {
+              "prompt": "A：友達の言葉を気にしますか。\nB：いいえ、少しも（　）。",
+              "task": "补全句子：一点也不介意（用礼貌体否定，不用「ている」）",
+              "answer": "きにしません",
+              "accepted_answers": [
+                "きにしません",
+                "気にしません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：友達の言葉を気にしますか。\nB：いいえ、少しも気にしません。\nA：你在意朋友说的话吗？ B：不，一点也不介意。\n回答「気にしますか」的礼貌否定用「気にしません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:ed23d3500c753838f1c86e300f76404f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_polite_neg"
+              }
+            },
+            {
+              "prompt": "兄は昨日のテストの結果を（　）。",
+              "task": "补全句子：很在意（用礼貌体「〜ています」）",
+              "answer": "きにしています",
+              "accepted_answers": [
+                "きにしています",
+                "気にしています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "兄は昨日のテストの結果を気にしています。\n哥哥很在意昨天考试的结果。\n持续把某事放在心上用「気にしています」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:0c449c263b72f5f682b9e7cfac7dd5c9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_teiru"
+              }
+            },
+            {
+              "prompt": "A：昨日の失敗をまだ気にしているの？\nB：いいえ、もう（　）。",
+              "task": "用普通体，用假名补全句子。",
+              "answer": "きにしていない",
+              "accepted_answers": [
+                "きにしていない",
+                "気にしていない",
+                "きにしてない",
+                "気にしてない",
+                "きにしていないよ",
+                "気にしていないよ",
+                "きにしてないよ",
+                "気にしてないよ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：昨日の失敗をまだ気にしているの？\nB：いいえ、もう気にしていないよ。\nA：还在意昨天的失误吗？ B：不，已经不在意了。\n熟人普通体回答「気にしているの？」用「気にしていない（よ）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:6d67c9d9d450f9d688736f9e6e55fba1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cloze_type_plain_neg"
+              },
+              "hint": "不，已经不在意了（用「〜ている」否定）。",
+              "hint_policy": "fold_always"
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "prompt": "田中さん ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "田中さんは人の目を気にしません。",
+              "accepted_answers": [
+                "田中さんは人の目を気にしません。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "田中さん",
+                "は",
+                "人",
+                "の",
+                "目",
+                "を",
+                "気",
+                "に",
+                "しません。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "田中さんは人の目を気にしません。\n田中不在意别人的眼光。\n「人の目を気にしません」中助词「は／の／を／に」各自独立。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:7a01701a720f8d890887487fc9ad47ab",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 28,
+                    "quote": "田中さん ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "reorder_eyes"
+              },
+              "hint": "田中不在意别人的眼光。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "妹 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "妹は自分の声を気にしています。",
+              "accepted_answers": [
+                "妹は自分の声を気にしています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "妹",
+                "は",
+                "自分",
+                "の",
+                "声",
+                "を",
+                "気",
+                "に",
+                "して",
+                "います。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "妹は自分の声を気にしています。\n妹妹很在意自己的声音。\n「気にしています」表示持续把某事挂在心上。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c8a75a9d029e53025f9a20861a5fcfdf",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 28,
+                    "quote": "妹 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "reorder_voice"
+              },
+              "hint": "妹妹很在意自己的声音。",
+              "hint_policy": "fold_always"
+            }
+          ],
+          "targeted_correction": [
+            {
+              "prompt": "友達の言葉が気にしています。",
+              "task": "只修正标出部分，写出完整句子。",
+              "answer": "ともだちのことばをきにしています",
+              "accepted_answers": [
+                "ともだちのことばをきにしています",
+                "友達の言葉を気にしています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "友達の言葉が気にしています。"
+              ],
+              "feedback": "友達の言葉を気にしています。\n很在意朋友说的话。\n「気にする」介意某事时用助词「を」，不用「が」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:925c43193f408221e4de31ca0c1afa3d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "が"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:ki_ni_suru"
+                ],
+                "reviewed": true,
+                "scenario_id": "correction_particle"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "248883a12e70a5f037760ecae1b6813923a9fb6d3a7770ec892d81c26e62a73a": {
+            "background_glosses": []
+          },
+          "287252d596c5022ee1fa98b211b8987c61c1fc0859da20473c2161d9d4ac7496": {
+            "background_glosses": []
+          },
+          "151b4ce51164a4b944d31afafaa80c72caf49294084fadc3f17d4fa9bb3f9f6c": {
+            "background_glosses": []
+          },
+          "22a19314114f4ec182c85939ab3ffdbac309e209230da706d977ae742b157875": {
+            "background_glosses": []
+          },
+          "8f29da9633eed396790dcc84678189d885c5cddae2b22dd5792e6d1075605478": {
+            "background_glosses": []
+          },
+          "9b8fdde6570af04257264a151ac8a68b6e582afabf29a0d0a0db4272b00a9278": {
+            "background_glosses": []
+          },
+          "84ee2e7a2ee4af88f5bfd0fcbab5d860cfaae18eca25b4cc34d0e1ab04d6c271": {
+            "background_glosses": []
+          },
+          "796a51739fd515c9fa56a2991428e7f0fd35f564baabd911641a894631b3bc46": {
+            "background_glosses": []
+          },
+          "08c4f2ed2e465a2a43f9b6c054bcc8f4ac56b1ded61cf38f300340e3e27c4075": {
+            "background_glosses": []
+          },
+          "a11857ff312190feabc260d0b8e0353df99b70c11dacd1bcc8d5ced3b680dbaf": {
+            "background_glosses": []
+          },
+          "45da51c8823591bd8dba64bdc394bd1f4607eee8835ede574baae8fda4d8c0e8": {
+            "background_glosses": []
+          },
+          "dd4b76a57195faec31aa5999c2e7c0e3b399094cbcb2d78435d1c793399c9ee6": {
+            "background_glosses": []
+          }
+        }
+      }
