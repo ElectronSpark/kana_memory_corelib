@@ -146,6 +146,41 @@
                 "reviewed": true,
                 "scenario_id": "clerk_judgment"
               }
+            },
+            {
+              "prompt": "お店で店員がお客様に「どうしたの。」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，店员对顾客应使用礼貌的「どうしましたか」",
+              "choices": [
+                "不妥，店员对顾客应使用礼貌的「どうしましたか」",
+                "得体，店员在店里对任何顾客都可以说「どうしたの」",
+                "不妥，店员对顾客应该改成男性口语「どうした」才合适"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，店员对顾客应使用礼貌的「どうしましたか」": "「どうしたの」属于随意口语，店员面对顾客或医生面对患者都应改说礼貌体「どうしましたか」。",
+                "得体，店员在店里对任何顾客都可以说「どうしたの」": "面对成年顾客或初次见面的陌生人直接用普通体「どうしたの」显得不够礼貌专业。",
+                "不妥，店员对顾客应该改成男性口语「どうした」才合适": "「どうした」比「どうしたの」更随便粗放，在服务或医疗场合绝不能使用。"
+              },
+              "feedback": "店員：どうしましたか。　お客様：すみません、鍵が見つからないんです。\n店员：您怎么了？　顾客：不好意思，钥匙找不到了。\n店员、医生面对顾客或患者时应使用礼貌体「どうしましたか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:ad8b4a0fb7e48aeed31027978c179dba",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 17,
+                    "quote": "どうしたの。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "clerk_judgment"
+              }
             }
           ],
           "grammar_cloze": [
@@ -467,6 +502,9 @@
             "background_glosses": []
           },
           "dd9e926fd1dea273a2623930cef9dc464bfb892cda94442f05ef51790397ea5e": {
+            "background_glosses": []
+          },
+          "9be46ba3f6a0f50175df5f094674f4a9aeb9051fa07cc0ab2369e895c96f82ed": {
             "background_glosses": []
           }
         }

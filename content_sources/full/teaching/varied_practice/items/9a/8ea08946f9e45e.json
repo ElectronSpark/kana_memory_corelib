@@ -4233,6 +4233,54 @@
                 "reviewed": true,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "友達は店員です。私は店員です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "友達は店員です。私も店員です",
+              "accepted_answers": [
+                "友達は店員です。私も店員です",
+                "ともだちはてんいんです。わたしもてんいんです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "友達は店員です。私は店員です。"
+              ],
+              "feedback": "友達は店員です。私も店員です。\n朋友是店员，我也是店员。\n和前面情况相同要用も；用は听起来像在对比。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:bb43b93cdbc9b9abf9962e3dbc851c0a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 10,
+                    "quote": "は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_mo:additive"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5179,6 +5227,9 @@
             "background_glosses": []
           },
           "0d3f6db66a8af17cde71b38acf53c8e26bb5491aef2a2aa6b1d04b96d362186f": {
+            "background_glosses": []
+          },
+          "fbaecac48e4a24e2f10c9b3fd4c235f27023a876721249141345d7d174196861": {
             "background_glosses": []
           }
         },

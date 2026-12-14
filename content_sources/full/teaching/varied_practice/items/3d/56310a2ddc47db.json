@@ -411,6 +411,112 @@
                 "注文": "这个词读作 ちゅうもん，意思是点餐或订购，读音与句子意思都不同。",
                 "勉強": "这个词读作 べんきょう，意思是学习，读音不是 ちこく。"
               }
+            },
+            {
+              "prompt": "今日、学校にちこくしました。",
+              "task": "选出标记词的写法。",
+              "answer": "遅刻",
+              "choices": [
+                "遅刻",
+                "時刻",
+                "予約",
+                "確認"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "今日、学校に遅刻しました。\n今天上学迟到了。\nちこく写作「遅刻」；「時刻」读じこく。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:850cb12b6dee8cc83e638aef48a00dd5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "ちこく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1205900:かくにん:jmdict:1205900:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1316220:じこく:jmdict:1316220:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1422050:ちこく:jmdict:1422050:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              },
+              "option_notes": {
+                "遅刻": "句中「ちこく」（迟到）写作「遅刻」。",
+                "時刻": "「時刻」读作 じこく，意思是时刻、时间点，读音和词义都与 ちこく 不同。",
+                "予約": "「予約」读作 よやく，意思是预约、预订，不能搭配「学校に〜しました」。",
+                "確認": "「確認」读作 かくにん，意思是确认、核实，不读 ちこく。"
+              }
+            },
+            {
+              "prompt": "李さんは、ちこくしませんでした。",
+              "task": "选出标记词的写法。",
+              "answer": "遅刻",
+              "choices": [
+                "遅刻",
+                "時刻",
+                "注文",
+                "勉強"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "李さんは、遅刻しませんでした。\n小李没有迟到。\nちこく写作「遅刻」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:59f3d4d996c8d19f6a4267b2f3c1c359",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "ちこく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1316220:じこく:jmdict:1316220:sense:1",
+                  "word:jmdict:1426650:ちゅうもん:jmdict:1426650:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1422050:ちこく:jmdict:1422050:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              },
+              "option_notes": {
+                "遅刻": "句中「ちこく」（迟到）写作「遅刻」。",
+                "時刻": "「時刻」读作 じこく，表示时间点，不读 ちこく，也不能接「しませんでした」。",
+                "注文": "「注文」读作 ちゅうもん，意思是点餐或订购，读音与句子意思都不同。",
+                "勉強": "「勉強」读作 べんきょう，意思是学习，读音不是 ちこく。"
+              }
             }
           ],
           "vocab_usage": [
@@ -576,6 +682,38 @@
                 "scenario_id": "l1c_u226_w"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "遅刻",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "ちこく",
+              "accepted_answers": [
+                "ちこく"
+              ],
+              "strict": true,
+              "feedback": "「遅刻」意思是“迟到”，本课目标读音为「ちこく」。\n共 3 拍（ち・こ・く）：「遅（ち）」短音＋「刻（こく）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:1e6cc845e5efbb360abc6e3ceb5483a7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "遅刻"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1422050:ちこく:jmdict:1422050:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -613,6 +751,15 @@
             "background_glosses": []
           },
           "1dad885b38718bb4cf041de041bf2da117e7fc9fe8f1d5429c8b0f80c1d35923": {
+            "background_glosses": []
+          },
+          "e826a03b4b40b58ae256b1dfe8c95407a6d1132c7e8fac8f218ca0fb950f938b": {
+            "background_glosses": []
+          },
+          "ec200539435b5c3b598615dc9783725d5db997377c228b67a814231cdf51e596": {
+            "background_glosses": []
+          },
+          "386aaad0192939f72dbadb0e4d06c01e6c6f3714ebbaad49b3183d8e963f0c96": {
             "background_glosses": []
           }
         }

@@ -147,6 +147,76 @@
                 "reviewed": true,
                 "scenario_id": "judge_ng_teacher"
               }
+            },
+            {
+              "prompt": "友達が小さいことを気にするので、「どうでもいいよ」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，劝朋友别纠结小事很自然",
+              "choices": [
+                "得体，劝朋友别纠结小事很自然",
+                "不妥，对朋友说显得是在表扬他",
+                "不妥，只能对老师或上司使用"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，劝朋友别纠结小事很自然": "朋友纠结小事时用这句劝解很常见。",
+                "不妥，对朋友说显得是在表扬他": "意思是不在乎、无关紧要，并非称赞。",
+                "不妥，只能对老师或上司使用": "它是随意口语，绝不能对师长上司说。"
+              },
+              "feedback": "友達が小さいことを気にするので、「どうでもいいよ」と言った。\n朋友总在意小事，我说“无所谓啦”。\n对熟人表示小事不值得在乎时很自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:25bf53561b32dab34ecf6e1561722232",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 24,
+                    "quote": "どうでもいいよ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_ok_trivial"
+              }
+            },
+            {
+              "prompt": "先生に「どうでもいいです」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，对老师太冷漠失礼",
+              "choices": [
+                "不妥，对老师太冷漠失礼",
+                "得体，加「です」显礼貌",
+                "得体，显得人很大度豁达"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，对老师太冷漠失礼": "加「です」对师长仍显敷衍冷漠。",
+                "得体，加「です」显礼貌": "原意在敷衍，加「です」也失礼。",
+                "得体，显得人很大度豁达": "对师长回“无所谓”很不尊重人。"
+              },
+              "feedback": "先生に「どうでもいいです」と言うと失礼です。\n对老师说“无所谓”很失礼。\n对师长谈正事不可用「どうでもいい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:5a429d5e105b525de3a8b7760b0fbee4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "quote": "どうでもいいです"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_ng_teacher"
+              }
             }
           ],
           "grammar_cloze": [
@@ -428,6 +498,12 @@
             "background_glosses": []
           },
           "1b51712f2ff7b035361e11d74f0f16e4b782c831d7e86c5e0e56f4b9bf2f6868": {
+            "background_glosses": []
+          },
+          "386e86d2c08392e6be2b6b6e3e2d68aeec9803dc27fe6cb64df4d6a2f268148d": {
+            "background_glosses": []
+          },
+          "b8a882ebce863b6aa5f636f1b57653c265ab4227be01d737e3a12b55fc15b580": {
             "background_glosses": []
           }
         }

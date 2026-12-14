@@ -369,6 +369,49 @@
                 "reviewed": true,
                 "scenario_id": "invitation_plans"
               }
+            },
+            {
+              "prompt": "朝、駅まで（　）。",
+              "task": "补全句子：早上赶去车站。（礼貌体过去）（可以可用汉字或平假名作答）",
+              "answer": "急ぎました",
+              "accepted_answers": [
+                "急ぎました",
+                "いそぎました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "朝、駅まで急ぎました。\n早上赶去车站。\n“赶、赶紧”用「急ぐ」，礼貌体过去「急ぎました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:7b45234792fe8d00a090ef5d63aafad9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1228650:いそぐ:jmdict:1228650:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "vocab_meaning": [
@@ -493,6 +536,90 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "いそぐ",
+              "task": "「いそぐ」在本课中的意思是？",
+              "answer": "赶快；赶紧",
+              "choices": [
+                "赶快；赶紧",
+                "等待",
+                "走路；步行",
+                "站；站起来"
+              ],
+              "option_notes": {
+                "赶快；赶紧": "正确：「いそぐ」（急ぐ）在本课中的意思是“赶快；赶紧”。",
+                "等待": "“等待”是「待つ（まつ）」。",
+                "走路；步行": "“步行”是「歩く（あるく）」。",
+                "站；站起来": "“站起来”是「立つ（たつ）」。"
+              },
+              "feedback": "いそぐ＝急ぐ（赶快；赶紧）\n例：時間がないので駅へ急ぎます。（因为没时间了，赶往车站。）\n「ぐ」尾五段动词，读训读「いそぐ」（ます形「急ぎます」、て形浊音イ音便「急いで」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:4f16dce6c455d07b7d11a7491b35add7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "いそぐ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1228650:いそぐ:jmdict:1228650:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "学校へいそぎます。",
+              "task": "句中「いそぎます」在本课中的意思是？",
+              "answer": "赶快；赶紧",
+              "choices": [
+                "赶快；赶紧",
+                "等待",
+                "走路；步行",
+                "站；站起来"
+              ],
+              "option_notes": {
+                "赶快；赶紧": "正确：「いそぐ」（急ぐ）在本课中的意思是“赶快；赶紧”。",
+                "等待": "“等待”是「待つ（まつ）」。",
+                "走路；步行": "“步行”是「歩く（あるく）」。",
+                "站；站起来": "“站起来”是「立つ（たつ）」。"
+              },
+              "feedback": "学校へいそぎます。\n赶去学校。\n「いそぐ」（写作「急ぐ」）在本课中表示“赶快；赶紧”。「ぐ」尾五段动词，读训读「いそぐ」（ます形「急ぎます」、て形浊音イ音便「急いで」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:a90d6a490449d7a460d2dcbe495f1594",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "quote": "いそぎます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1228650:いそぐ:jmdict:1228650:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -610,6 +737,38 @@
                 "scenario_id": "train_station"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "急ぐ",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "いそぐ",
+              "accepted_answers": [
+                "いそぐ"
+              ],
+              "strict": true,
+              "feedback": "「急ぐ」意思是“赶快；赶紧”，本课目标读音为「いそぐ」。\n共 3 拍（い・そ・ぐ）：汉字「急」训读为两拍「いそ」，接浊音词尾「ぐ」读「いそぐ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:69fe82c0e20d2cee68c286f70fd1eaa9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "急ぐ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1228650:いそぐ:jmdict:1228650:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -653,6 +812,18 @@
             "background_glosses": []
           },
           "6c968864091d405e12222485d03fa29562239a663967c4b990f507f9a88ffa25": {
+            "background_glosses": []
+          },
+          "8f923b8234cbdc7dafcb5fef38f280fac9a55f0542f935924a621ef25bdbcc52": {
+            "background_glosses": []
+          },
+          "8d17c71038f35e896e743cc14d0293bdfde610c37ea68c1724776547038aaa02": {
+            "background_glosses": []
+          },
+          "d57559c6cc447d74dc87339b7410b503a92c6a62f542288d01dfac61b870a6ad": {
+            "background_glosses": []
+          },
+          "24ea7909bb5f13732df540ebb87b2c0ebb0f77410b75acb4c6e7ead0e1aecb42": {
             "background_glosses": []
           }
         },

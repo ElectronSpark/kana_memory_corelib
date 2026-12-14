@@ -892,6 +892,49 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "campus_life"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "昨日は忙しくて、昼ご飯どころか水も飲めませんでした。",
+              "task": "句中「昼ご飯どころか」表达什么程度？",
+              "answer": "别说吃午饭了，忙得连水都没顾上喝",
+              "choices": [
+                "别说吃午饭了，忙得连水都没顾上喝",
+                "虽然没喝水，但好好吃了顿午饭",
+                "午饭和水都准备得非常充足",
+                "只吃了午饭，不想喝水"
+              ],
+              "feedback": "「AどころかBも～ない」表示实际情况远超预想：“别说A（吃午饭）了，就连更基本的B（喝水）都没做到”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:b99ee68d09574ea92b56a493e74804bf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 15,
+                    "quote": "昼ご飯どころか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:connection",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1519290:いそがしい:jmdict:1519290:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1602340:ひるごはん:jmdict:1602340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:dokoroka"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2055,6 +2098,41 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "風邪がよくなる（　）、前より悪くなってしまいました。",
+              "choices": [
+                "どころか",
+                "ことから",
+                "とたんに",
+                "かぎりは"
+              ],
+              "answer": "どころか",
+              "feedback": "風邪がよくなるどころか、前より悪くなってしまいました。\n感冒非但没有好转，反而比之前更严重了。\n「普通形／名词＋どころか」强烈否定前项预期，指出实际情况完全相反或程度远超前项。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:3f667bd38449b79efacabcf4d515a3b8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1151260:わるい:jmdict:1151260:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1583720:かぜ:jmdict:1583720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:dokoroka"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2830,6 +2908,144 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "週末は休みますどころか、毎日練習があります。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "週末は休むどころか、毎日練習があります",
+              "accepted_answers": [
+                "週末は休むどころか、毎日練習があります",
+                "しゅうまつはやすむどころか、まいにちれんしゅうがあります",
+                "週末は休むどころか毎日れんしゅうがあります",
+                "週末は休むどころかまいにち練習があります",
+                "週末は休むどころかまいにちれんしゅうがあります",
+                "週末はやすむどころか毎日練習があります",
+                "週末はやすむどころか毎日れんしゅうがあります",
+                "週末はやすむどころかまいにち練習があります",
+                "週末はやすむどころかまいにちれんしゅうがあります",
+                "しゅうまつは休むどころか毎日練習があります",
+                "しゅうまつは休むどころか毎日れんしゅうがあります",
+                "しゅうまつは休むどころかまいにち練習があります",
+                "しゅうまつは休むどころかまいにちれんしゅうがあります",
+                "しゅうまつはやすむどころか毎日練習があります",
+                "しゅうまつはやすむどころか毎日れんしゅうがあります",
+                "しゅうまつはやすむどころかまいにち練習があります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "週末は休みますどころか、毎日練習があります。"
+              ],
+              "feedback": "週末は休むどころか、毎日練習があります。\n周末别说休息了，每天都有练习。\n「どころか」前用普通形（辞书形），不用ます形：「休むどころか」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:4eca3cbbb10fb37e92e6d2cc0c00bb02",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "休みますどころか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1333520:しゅうまつ:jmdict:1333520:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1559160:れんしゅう:jmdict:1559160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:dokoroka"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_life"
+              }
+            },
+            {
+              "prompt": "夜になっても、風は弱くなるのどころか、もっと強くなりました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "夜になっても、風は弱くなるどころか、もっと強くなりました",
+              "accepted_answers": [
+                "夜になっても、風は弱くなるどころか、もっと強くなりました",
+                "よるになっても、かぜはよわくなるどころか、もっとつよくなりました",
+                "夜になっても風は弱くなるどころかもっとつよくなりました",
+                "夜になっても風はよわくなるどころかもっと強くなりました",
+                "夜になっても風はよわくなるどころかもっとつよくなりました",
+                "夜になってもかぜは弱くなるどころかもっと強くなりました",
+                "夜になってもかぜは弱くなるどころかもっとつよくなりました",
+                "夜になってもかぜはよわくなるどころかもっと強くなりました",
+                "夜になってもかぜはよわくなるどころかもっとつよくなりました",
+                "よるになっても風は弱くなるどころかもっと強くなりました",
+                "よるになっても風は弱くなるどころかもっとつよくなりました",
+                "よるになっても風はよわくなるどころかもっと強くなりました",
+                "よるになっても風はよわくなるどころかもっとつよくなりました",
+                "よるになってもかぜは弱くなるどころかもっと強くなりました",
+                "よるになってもかぜは弱くなるどころかもっとつよくなりました",
+                "よるになってもかぜはよわくなるどころかもっと強くなりました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "夜になっても、風は弱くなるのどころか、もっと強くなりました。"
+              ],
+              "feedback": "夜になっても、風は弱くなるどころか、もっと強くなりました。\n到了晚上，风不但没变小，反而更大了。\n动词辞书形直接接「どころか」，中间不加「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:ed765c951d3a511c63cc053d416c9663",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "quote": "弱くなるのどころか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_mo:additive",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012620:もっと:jmdict:1012620:sense:1",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1324520:よわい:jmdict:1324520:sense:1",
+                  "word:jmdict:1499720:かぜ:jmdict:1499720:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:dokoroka"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "weather_seasons"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3329,6 +3545,18 @@
             "background_glosses": []
           },
           "24af65c20fd8605bfa9238b4ae7f84d889f77c7c2af0cd64b7353c48ce83a896": {
+            "background_glosses": []
+          },
+          "d2dfca3e799ef33f073df1b3d8f7bc82b9ec8641fabde9df2276d00c084c5683": {
+            "background_glosses": []
+          },
+          "6e49079b262613b5d2e44e6769c7b1e97ed84cbaeffe0ed01e59408ead4c2ec4": {
+            "background_glosses": []
+          },
+          "ca63330527410a89fe1e9644fe11792f266ab09b905ed8c01af21071e4bc32e9": {
+            "background_glosses": []
+          },
+          "ec3178b9e6c3c3253dc5ec36356f8b60333e75d94cbbfe43429c3495f2b770a3": {
             "background_glosses": []
           }
         }

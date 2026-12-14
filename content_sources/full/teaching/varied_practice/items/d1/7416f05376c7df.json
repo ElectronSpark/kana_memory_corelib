@@ -1963,6 +1963,138 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "advice_worries"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "薬を飲んで少し休んだら、足の（　）がなくなりました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "痛み",
+              "choices": [
+                "痛み",
+                "痛さ",
+                "痛い",
+                "痛く"
+              ],
+              "feedback": "身体切身感受到的“疼痛”习惯用词汇化名词「痛み」（痛い→痛み），而不用程度名词「痛さ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:97305de078882e3f2c26d3a2df5fd113",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conditional:tara",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1404630:あし:jmdict:1404630:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1529550:なくなる:jmdict:1529550:sense:1",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:nominalization:mi"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "休みの日に家族とお茶を飲むのが、父の（　）です。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "楽しみ",
+              "choices": [
+                "楽しみ",
+                "楽しさ",
+                "楽しい",
+                "楽しく"
+              ],
+              "feedback": "具体令人期待的“乐事、乐趣”固定用「楽しみ」（楽しい→楽しみ）；「楽しさ」则指抽象快乐程度。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:ea384a976ec184d45efbb2c1151b81af",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1207250:たのしみ:jmdict:1207250:sense:2",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:nominalization:mi"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "お茶の（　）が口に残っています。",
+              "task": "补全句子：苦涩的味道（把「苦い」接本课词尾名词化，不用「さ」）",
+              "answer": "苦み",
+              "accepted_answers": [
+                "苦み",
+                "にがみ",
+                "苦味"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": true,
+              "safe": false,
+              "feedback": "お茶の苦みが口に残っています。\n茶的苦味还留在嘴里。\n只有部分形容词能接み，表示体验到的性质或部分，不能随意推广。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:69e3419dec143f07511ab702496fc453",
+                "example_id": "example:2f44428907a5c2e27765b0a84bd832c1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:te_iru:result",
+                  "grammar:verb:masu",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1275640:くち:jmdict:1275640:sense:1",
+                  "word:jmdict:1304510:のこる:jmdict:1304510:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2607,6 +2739,125 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "cooking_home"
               }
+            },
+            {
+              "prompt": "肉と一緒に煮ると、野菜の甘いが出ます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "肉と一緒に煮ると、野菜の甘みが出ます",
+              "accepted_answers": [
+                "肉と一緒に煮ると、野菜の甘みが出ます",
+                "にくといっしょににると、やさいのあまみがでます",
+                "肉と一緒に煮ると野菜の甘みがでます",
+                "肉と一緒に煮ると野菜のあまみが出ます",
+                "肉と一緒に煮ると野菜のあまみがでます",
+                "肉と一緒に煮るとやさいの甘みが出ます",
+                "肉と一緒に煮るとやさいの甘みがでます",
+                "肉と一緒に煮るとやさいのあまみが出ます",
+                "肉と一緒に煮るとやさいのあまみがでます",
+                "肉と一緒ににると野菜の甘みが出ます",
+                "肉と一緒ににると野菜の甘みがでます",
+                "肉と一緒ににると野菜のあまみが出ます",
+                "肉と一緒ににると野菜のあまみがでます",
+                "肉と一緒ににるとやさいの甘みが出ます",
+                "肉と一緒ににるとやさいの甘みがでます",
+                "肉と一緒ににるとやさいのあまみが出ます",
+                "肉と一緒ににるとやさいのあまみがでます",
+                "肉といっしょに煮ると野菜の甘みが出ます",
+                "肉といっしょに煮ると野菜の甘みがでます",
+                "肉といっしょに煮ると野菜のあまみが出ます",
+                "肉といっしょに煮ると野菜のあまみがでます",
+                "肉といっしょに煮るとやさいの甘みが出ます",
+                "肉といっしょに煮るとやさいの甘みがでます",
+                "肉といっしょに煮るとやさいのあまみが出ます",
+                "肉といっしょに煮るとやさいのあまみがでます",
+                "肉といっしょににると野菜の甘みが出ます",
+                "肉といっしょににると野菜の甘みがでます",
+                "肉といっしょににると野菜のあまみが出ます",
+                "肉といっしょににると野菜のあまみがでます",
+                "肉といっしょににるとやさいの甘みが出ます",
+                "肉といっしょににるとやさいの甘みがでます",
+                "肉といっしょににるとやさいのあまみが出ます",
+                "肉といっしょににるとやさいのあまみがでます",
+                "にくと一緒に煮ると野菜の甘みが出ます",
+                "にくと一緒に煮ると野菜の甘みがでます",
+                "にくと一緒に煮ると野菜のあまみが出ます",
+                "にくと一緒に煮ると野菜のあまみがでます",
+                "にくと一緒に煮るとやさいの甘みが出ます",
+                "にくと一緒に煮るとやさいの甘みがでます",
+                "にくと一緒に煮るとやさいのあまみが出ます",
+                "にくと一緒に煮るとやさいのあまみがでます",
+                "にくと一緒ににると野菜の甘みが出ます",
+                "にくと一緒ににると野菜の甘みがでます",
+                "にくと一緒ににると野菜のあまみが出ます",
+                "にくと一緒ににると野菜のあまみがでます",
+                "にくと一緒ににるとやさいの甘みが出ます",
+                "にくと一緒ににるとやさいの甘みがでます",
+                "にくと一緒ににるとやさいのあまみが出ます",
+                "にくと一緒ににるとやさいのあまみがでます",
+                "にくといっしょに煮ると野菜の甘みが出ます",
+                "にくといっしょに煮ると野菜の甘みがでます",
+                "にくといっしょに煮ると野菜のあまみが出ます",
+                "にくといっしょに煮ると野菜のあまみがでます",
+                "にくといっしょに煮るとやさいの甘みが出ます",
+                "にくといっしょに煮るとやさいの甘みがでます",
+                "にくといっしょに煮るとやさいのあまみが出ます",
+                "にくといっしょに煮るとやさいのあまみがでます",
+                "にくといっしょににると野菜の甘みが出ます",
+                "にくといっしょににると野菜の甘みがでます",
+                "にくといっしょににると野菜のあまみが出ます",
+                "にくといっしょににると野菜のあまみがでます",
+                "にくといっしょににるとやさいの甘みが出ます",
+                "にくといっしょににるとやさいの甘みがでます",
+                "にくといっしょににるとやさいのあまみが出ます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "肉と一緒に煮ると、野菜の甘いが出ます。"
+              ],
+              "feedback": "肉と一緒に煮ると、野菜の甘みが出ます。\n和肉一起煮，蔬菜的甜味就出来了。\n「の」后面和「が」前面要用名词：形容词「甘い」要改成み名词「甘み」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:bbb15174c094d06121dce91a93e28160",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 14,
+                    "quote": "甘い"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conditional:to",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:masu",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1322540:にる:jmdict:1322540:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:nominalization:mi"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "cooking_home"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2993,6 +3244,18 @@
             "background_glosses": []
           },
           "500762fd69f34b354bf5cdb838263e8a085b700150a7b0ad3a65e3e1e1b6876c": {
+            "background_glosses": []
+          },
+          "280c178d73db93f349659d529eac2f050ac6d641c99bd2c5e6cbb1352fdb2111": {
+            "background_glosses": []
+          },
+          "4a5408ed75661664f3402a10bf9f604ae858d1a36c873a3f7c7bef21a6c4c862": {
+            "background_glosses": []
+          },
+          "c77c21709b09705895ba4c27b6bd10b4cf2bb4ca62349a61f48c2696f4fd95a9": {
+            "background_glosses": []
+          },
+          "395046ce9dd5a7086b273387be9c96c03a77e4f4cfd117b4501a345bc01f7559": {
             "background_glosses": []
           }
         }

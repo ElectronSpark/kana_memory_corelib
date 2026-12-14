@@ -919,6 +919,49 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "formal_speech"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この町には、古い図書館をはじめ、静かでいい場所がたくさんあります。",
+              "task": "句中「古い図書館をはじめ」的作用是什么？",
+              "answer": "先举出最具代表性的“老图书馆”，再带出其他同类好地方（“以……为首／为代表”）",
+              "choices": [
+                "先举出最具代表性的“老图书馆”，再带出其他同类好地方（“以……为首／为代表”）",
+                "表示这个镇上只有一座老图书馆",
+                "说明从今天开始正式建造老图书馆",
+                "把老图书馆排除在好地方之外"
+              ],
+              "feedback": "この町には、古い図書館をはじめ、静かでいい場所がたくさんあります。\n这座小镇里，以古老的图书馆为代表，有许多安静又美好的地方。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:4edea5a9d9759290e27d982e6f7f8fb2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 15,
+                    "quote": "図書館をはじめ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1265070:ふるい:jmdict:1265070:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_hajime"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2139,6 +2182,51 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "sightseeing"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "パーティーには田中先生（　）、たくさんの友達が来てくれました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "をはじめ",
+              "choices": [
+                "をはじめ",
+                "に限り",
+                "を問わず",
+                "に反して"
+              ],
+              "feedback": "「代表项名词＋をはじめ（として）」先举出最具代表性的核心人物（田中老师），再带出其余同类成员。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:c1f24108afb7bf447b548e0702006b50",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:giving:kureru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1100760:パーティー:jmdict:1100760:sense:1",
+                  "word:jmdict:1269130:くれる:jmdict:1269130:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_hajime"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2718,6 +2806,54 @@
               },
               "hint": "下周的聚会，以町里各位为首，从东京也会来很多人。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "この店では、 ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "この店では、パンをはじめ、いろいろな食べ物を売っています。",
+              "choices": [
+                "この店では、",
+                "パンをはじめ、",
+                "いろいろな食べ物を",
+                "売っています。"
+              ],
+              "strict": true,
+              "feedback": "「パンをはじめ、いろいろな食べ物を売っています」：以面包为首要代表，售卖各类食品。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:cce21676c69093003218959788b97a87",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "この店では、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1473950:うる:jmdict:1473950:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1587850:いろいろ:jmdict:1587850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_hajime"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2902,6 +3038,92 @@
             {
               "prompt": "家族をはじめる多くの人に、助けていただきました。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "家族をはじめとする多くの人に、助けていただきました",
+              "accepted_answers": [
+                "家族をはじめとする多くの人に、助けていただきました",
+                "かぞくをはじめとするおおくのひとに、たすけていただきました",
+                "家族をはじめ、多くの人に、助けていただきました",
+                "かぞくをはじめ、おおくのひとに、たすけていただきました",
+                "家族をはじめとする多くの人にたすけていただきました",
+                "家族をはじめとする多くのひとに助けていただきました",
+                "家族をはじめとする多くのひとにたすけていただきました",
+                "家族をはじめとするおおくの人に助けていただきました",
+                "家族をはじめとするおおくの人にたすけていただきました",
+                "家族をはじめとするおおくのひとに助けていただきました",
+                "家族をはじめとするおおくのひとにたすけていただきました",
+                "かぞくをはじめとする多くの人に助けていただきました",
+                "かぞくをはじめとする多くの人にたすけていただきました",
+                "かぞくをはじめとする多くのひとに助けていただきました",
+                "かぞくをはじめとする多くのひとにたすけていただきました",
+                "かぞくをはじめとするおおくの人に助けていただきました",
+                "かぞくをはじめとするおおくの人にたすけていただきました",
+                "かぞくをはじめとするおおくのひとに助けていただきました",
+                "家族をはじめ多くの人にたすけていただきました",
+                "家族をはじめ多くのひとに助けていただきました",
+                "家族をはじめ多くのひとにたすけていただきました",
+                "家族をはじめおおくの人に助けていただきました",
+                "家族をはじめおおくの人にたすけていただきました",
+                "家族をはじめおおくのひとに助けていただきました",
+                "家族をはじめおおくのひとにたすけていただきました",
+                "かぞくをはじめ多くの人に助けていただきました",
+                "かぞくをはじめ多くの人にたすけていただきました",
+                "かぞくをはじめ多くのひとに助けていただきました",
+                "かぞくをはじめ多くのひとにたすけていただきました",
+                "かぞくをはじめおおくの人に助けていただきました",
+                "かぞくをはじめおおくの人にたすけていただきました",
+                "かぞくをはじめおおくのひとに助けていただきました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "家族をはじめる多くの人に、助けていただきました。"
+              ],
+              "feedback": "家族をはじめとする多くの人に、助けていただきました。\n我得到了以家人为首的许多人的帮助。\n修饰名词要用「をはじめとする」；「をはじめる」是动词“开始”，不能表示举代表。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:9c9aa94d9bad769755f34ce06f6be3a9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "家族をはじめる"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:humble:te_itadaku",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1307550:はじめる:jmdict:1307550:sense:1",
+                  "word:jmdict:1344410:たすける:jmdict:1344410:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_hajime"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "formal_speech"
+              }
+            },
+            {
+              "prompt": "家族をはじめる多くの人に、助けていただきました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "家族をはじめとする多くの人に、助けていただきました",
               "accepted_answers": [
                 "家族をはじめとする多くの人に、助けていただきました",
@@ -3491,6 +3713,18 @@
             "background_glosses": []
           },
           "01c9a5405ae6523c0f7d2715022e7a4f689a8a93bbd19d2617ef28ed7ef95a22": {
+            "background_glosses": []
+          },
+          "4170f9da30865ad3c05755b0de470b37498732dd8ed286c3a93a7fdc3910093d": {
+            "background_glosses": []
+          },
+          "4a4798ae242dbec0b9ae60eeb3332bec504ef09bc6f6ace45b5d5c0448e15448": {
+            "background_glosses": []
+          },
+          "4afc070b1749363a4f85a038591839a45d19ff3ad48b7c7c7de12c0478560273": {
+            "background_glosses": []
+          },
+          "05c8917084e542d99298e3ef9e8e36f92621a7482d94925260a5e59ad316def2": {
             "background_glosses": []
           }
         }

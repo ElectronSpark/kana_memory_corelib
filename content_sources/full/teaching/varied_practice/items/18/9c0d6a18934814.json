@@ -3015,6 +3015,50 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "sightseeing"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "毎朝、六時に（　）、朝ご飯を食べます。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "起きて",
+              "choices": [
+                "起きて",
+                "起きる",
+                "起きた",
+                "起きます"
+              ],
+              "feedback": "按先后顺序连接两个连续动作（“起床后吃早饭”）时，前项动词用て形「起きて」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:e0b173b327bbd5ad9992651995fa758b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:masu",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1585310:ろく:jmdict:1585310:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:sequence:te"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -4438,6 +4482,158 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "sightseeing"
               }
+            },
+            {
+              "prompt": "家に帰る、晩ご飯を食べました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "家に帰って、晩ご飯を食べました",
+              "accepted_answers": [
+                "家に帰って、晩ご飯を食べました",
+                "いえにかえって、ばんごはんをたべました",
+                "うちにかえって、ばんごはんをたべました",
+                "家に帰って晩ご飯をたべました",
+                "家に帰ってばんごはんを食べました",
+                "家に帰ってばんごはんをたべました",
+                "家にかえって晩ご飯を食べました",
+                "家にかえって晩ご飯をたべました",
+                "家にかえってばんごはんを食べました",
+                "家にかえってばんごはんをたべました",
+                "いえに帰って晩ご飯を食べました",
+                "いえに帰って晩ご飯をたべました",
+                "いえに帰ってばんごはんを食べました",
+                "いえに帰ってばんごはんをたべました",
+                "いえにかえって晩ご飯を食べました",
+                "いえにかえって晩ご飯をたべました",
+                "いえにかえってばんごはんを食べました",
+                "いえにかえってばんご飯をたべました",
+                "いえにかえってばんご飯を食べました",
+                "いえにかえって晩ごはんをたべました",
+                "いえにかえって晩ごはんを食べました",
+                "いえに帰ってばんご飯をたべました",
+                "いえに帰ってばんご飯を食べました",
+                "いえに帰って晩ごはんをたべました",
+                "いえに帰って晩ごはんを食べました",
+                "家にかえってばんご飯をたべました",
+                "家にかえってばんご飯を食べました",
+                "家にかえって晩ごはんをたべました",
+                "家にかえって晩ごはんを食べました",
+                "家に帰ってばんご飯をたべました",
+                "家に帰ってばんご飯を食べました",
+                "家に帰って晩ごはんをたべました",
+                "家に帰って晩ごはんを食べました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "家に帰る、晩ご飯を食べました。"
+              ],
+              "feedback": "家に帰って、晩ご飯を食べました。\n回到家，然后吃了晚饭。\n两个先后动作连成一句时，前一个动作用て形；词典形「帰る」不能直接接后面的动作。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:bb3100506ac36c0a53f1b8c78f27b111",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "帰る"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1601340:ばんごはん:jmdict:1601340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:sequence:te"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "古い町を歩いた、ホテルに帰りました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "古い町を歩いて、ホテルに帰りました",
+              "accepted_answers": [
+                "古い町を歩いて、ホテルに帰りました",
+                "ふるいまちをあるいて、ホテルにかえりました",
+                "古い町を歩いてホテルにかえりました",
+                "古い町をあるいてホテルに帰りました",
+                "古い町をあるいてホテルにかえりました",
+                "古いまちを歩いてホテルに帰りました",
+                "古いまちを歩いてホテルにかえりました",
+                "古いまちをあるいてホテルに帰りました",
+                "古いまちをあるいてホテルにかえりました",
+                "ふるい町を歩いてホテルに帰りました",
+                "ふるい町を歩いてホテルにかえりました",
+                "ふるい町をあるいてホテルに帰りました",
+                "ふるい町をあるいてホテルにかえりました",
+                "ふるいまちを歩いてホテルに帰りました",
+                "ふるいまちを歩いてホテルにかえりました",
+                "ふるいまちをあるいてホテルに帰りました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "古い町を歩いた、ホテルに帰りました。"
+              ],
+              "feedback": "古い町を歩いて、ホテルに帰りました。\n在老街走了走，然后回了酒店。\n连接先后动作要用て形「歩いて」；た形「歩いた」不能直接接后面的动作，过去时由句尾「帰りました」表示。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3c110507d5cd15f80529833759c722d2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "歩いた"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1265070:ふるい:jmdict:1265070:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:sequence:te"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "sightseeing"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5105,6 +5301,15 @@
             "background_glosses": []
           },
           "df26f70f81f442c1640aa9c66e985e8f0ac8653bfd3ed6b92e50696a8bfe7413": {
+            "background_glosses": []
+          },
+          "69c6ca9cb7335340b4837b83dbbb8a567aedb16f00020b216527eec5c98c7086": {
+            "background_glosses": []
+          },
+          "47738199d03798c9831a8335d4f356f252b392329a88f3ae0509fd659dd2ad83": {
+            "background_glosses": []
+          },
+          "1ab81955ea24f345f506582f13d7c469a6a369964a736399da3240ac113e5c4a": {
             "background_glosses": []
           }
         },

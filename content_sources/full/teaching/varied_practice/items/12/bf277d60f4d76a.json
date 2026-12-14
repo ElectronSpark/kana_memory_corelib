@@ -756,6 +756,48 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "memories_past"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "一人で歩けるものなら歩いてみたいが、足が痛くてまだ立てない。",
+              "task": "句中「歩けるものなら」隐含了怎样的真实处境？",
+              "answer": "实际上眼下根本走不了（“要是真能自己走的话我早想走了……”）",
+              "choices": [
+                "实际上眼下根本走不了（“要是真能自己走的话我早想走了……”）",
+                "已经完全康复可以随时独立散步了",
+                "只要有人陪着就拒绝自己走路",
+                "向医生保证明天一定能独立行走"
+              ],
+              "feedback": "一人で歩けるものなら歩いてみたいが、足が痛くてまだ立てない。\n要是真能一个人走的话我也想试试走，可脚疼得还站不起来。\n「可能形＋ものなら」专门对几乎不可能实现的愿望发出感叹“倘若真能做得到的话……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:09536b8bc337d67e654ee33c810ca09b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 10,
+                    "quote": "歩けるものなら"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "word:jmdict:1404630:あし:jmdict:1404630:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1597040:たつ:jmdict:1597040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_nara"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2556,6 +2598,131 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "戻るものなら、子供のころに戻りたいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "戻れるものなら、子供のころに戻りたいです",
+              "accepted_answers": [
+                "戻れるものなら、子供のころに戻りたいです",
+                "もどれるものなら、こどものころにもどりたいです",
+                "戻れるものなら子供のころにもどりたいです",
+                "戻れるものならこどものころに戻りたいです",
+                "戻れるものならこどものころにもどりたいです",
+                "もどれるものなら子供のころに戻りたいです",
+                "もどれるものなら子供のころにもどりたいです",
+                "もどれるものならこどものころに戻りたいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "戻るものなら、子供のころに戻りたいです。"
+              ],
+              "feedback": "戻れるものなら、子供のころに戻りたいです。\n如果真能回去，我想回到小时候。\n本课形式是可能形＋ものなら：戻る→「戻れる」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:a7f9041cd6c96bec1bf11548cb63095d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "戻るものなら"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:desire:tai",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1535880:もどる:jmdict:1535880:sense:2",
+                  "word:jmdict:1579080:ころ:jmdict:1579080:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_nara"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "memories_past"
+              }
+            },
+            {
+              "prompt": "休められるものなら、明日の試験を休みたいよ。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "休めるものなら、明日の試験を休みたいよ",
+              "accepted_answers": [
+                "休めるものなら、明日の試験を休みたいよ",
+                "やすめるものなら、あしたのしけんをやすみたいよ",
+                "休めるものなら明日の試験をやすみたいよ",
+                "休めるものなら明日のしけんを休みたいよ",
+                "休めるものなら明日のしけんをやすみたいよ",
+                "休めるものならあしたの試験を休みたいよ",
+                "休めるものならあしたの試験をやすみたいよ",
+                "休めるものならあしたのしけんを休みたいよ",
+                "休めるものならあしたのしけんをやすみたいよ",
+                "やすめるものなら明日の試験を休みたいよ",
+                "やすめるものなら明日の試験をやすみたいよ",
+                "やすめるものなら明日のしけんを休みたいよ",
+                "やすめるものなら明日のしけんをやすみたいよ",
+                "やすめるものならあしたの試験を休みたいよ",
+                "やすめるものならあしたの試験をやすみたいよ",
+                "やすめるものならあしたのしけんを休みたいよ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "休められるものなら、明日の試験を休みたいよ。"
+              ],
+              "feedback": "休めるものなら、明日の試験を休みたいよ。\n要是可以的话，真想不去明天的考试。\n休む是五段动词，可能形是「休める」，不是「休められる」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e3993c0c502c2222d570cdbc7c3fe3be",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "休められるものなら"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:conversation:yo",
+                  "grammar:desire:tai",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:passive:form",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1227570:やすめる:jmdict:1227570:sense:1",
+                  "word:jmdict:1312350:しけん:jmdict:1312350:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_nara"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2982,6 +3149,15 @@
             "background_glosses": []
           },
           "6bbd0861cf20d477ccf9f62308821c12aae093846e49a8980944d9f10def46c9": {
+            "background_glosses": []
+          },
+          "f8877f84e41b81e0f1c6c989e3a80023e50bfebbc764eb1158fd6339caf9893e": {
+            "background_glosses": []
+          },
+          "5ca28702291efc7a555c0a7424e3d585503032a4292b90175cd20bf364e6bcbc": {
+            "background_glosses": []
+          },
+          "4543ca846908444651f501a30869085f8893ebd70f7477727e711e6eca87a6cd": {
             "background_glosses": []
           }
         }

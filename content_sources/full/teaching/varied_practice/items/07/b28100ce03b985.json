@@ -1796,6 +1796,51 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "電車の中で、隣の人にかばんを（　）困りました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "押されて",
+              "choices": [
+                "押されて",
+                "押して",
+                "押させて",
+                "押せれて"
+              ],
+              "feedback": "五段动词「押す」的受身形是把词尾「す」变为「される」（押される→押されて），表示“包被旁边的人挤到”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:44a8b963f091b0309f3f7133d0e74081",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1180470:おす:jmdict:1180470:sense:1",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1289590:こまる:jmdict:1289590:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:passive:form"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2256,6 +2301,51 @@
               },
               "hint": "这个词在东京经常被使用。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "この本は ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "この本は今でもたくさんの人に読まれています。",
+              "choices": [
+                "この本は",
+                "今でも",
+                "たくさんの人に",
+                "読まれています。"
+              ],
+              "strict": true,
+              "feedback": "五段动词「読む」的受身形为「読まれる」；「たくさんの人に読まれています」表示“至今仍被许多人阅读”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:032143a0c9ece642e690464d0b8231fb",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "この本は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:passive:form"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2418,6 +2508,128 @@
             {
               "prompt": "私は姉に笑いました。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "私は姉に笑われました",
+              "accepted_answers": [
+                "私は姉に笑われました",
+                "わたしはあねにわらわれました",
+                "わたしはあねに笑われました",
+                "わたしは姉にわらわれました",
+                "わたしは姉に笑われました",
+                "私はあねにわらわれました",
+                "私はあねに笑われました",
+                "私は姉にわらわれました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "私は姉に笑いました。"
+              ],
+              "feedback": "私は姉に笑われました。\n我被姐姐笑话了。\n「姉に」是动作者，“我”是承受者，要用被动：笑う→笑われる（う变わ）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:5c6950e3f13777c902e38d981b047a48",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "笑いました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1351360:わらう:jmdict:1351360:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:passive:form"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "町の人は彼に救いました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "町の人は彼に救われました",
+              "accepted_answers": [
+                "町の人は彼に救われました",
+                "まちのひとはかれにすくわれました",
+                "町の人は彼にすくわれました",
+                "町の人はかれに救われました",
+                "町の人はかれにすくわれました",
+                "町のひとは彼に救われました",
+                "町のひとは彼にすくわれました",
+                "町のひとはかれに救われました",
+                "町のひとはかれにすくわれました",
+                "まちの人は彼に救われました",
+                "まちの人は彼にすくわれました",
+                "まちの人はかれに救われました",
+                "まちの人はかれにすくわれました",
+                "まちのひとは彼に救われました",
+                "まちのひとは彼にすくわれました",
+                "まちのひとはかれに救われました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "町の人は彼に救いました。"
+              ],
+              "feedback": "町の人は彼に救われました。\n城里的人被他救了。\n「彼に」表示动作者，主语「町の人」是承受者，动词要用被动：救う→救われる。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:92d23895352d4678ac5efbaa798a9157",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "quote": "救いました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1229060:すくう:jmdict:1229060:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:passive:form"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "stories_media"
+              }
+            },
+            {
+              "prompt": "私は姉に笑いました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "私は姉に笑われました",
               "accepted_answers": [
                 "私は姉に笑われました",
@@ -2727,6 +2939,18 @@
             "background_glosses": []
           },
           "6a6d27af7f3b7e487eae2f908103c9f9edbb2ab46b62939e79b3add0c5056142": {
+            "background_glosses": []
+          },
+          "04ad7c6047fb30264526e7036d931b20b3f2f6355f5c74a44f5ea5e06854dbff": {
+            "background_glosses": []
+          },
+          "a4fda3195e8ccff6e04087c59258fd835849834fb5caec18a034f5c738386f83": {
+            "background_glosses": []
+          },
+          "1306f001c1d04e478a50e7d00ddfcbd33c62ac4362a49afc399bd0b647334385": {
+            "background_glosses": []
+          },
+          "6e0119b53c9084773df372165f3243377e224881353266900657d5779db96848": {
             "background_glosses": []
           }
         }

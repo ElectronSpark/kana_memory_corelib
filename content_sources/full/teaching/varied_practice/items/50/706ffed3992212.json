@@ -923,6 +923,41 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "図書館で大きい声で話すものではありません。",
+              "choices": [
+                "表示按常理与公共礼仪不应当在图书馆大声说话",
+                "表示以前从来没有在图书馆大声说过话",
+                "表示因为图书馆太安静而没听清对方的话",
+                "表示打算去图书馆练习大声朗读"
+              ],
+              "answer": "表示按常理与公共礼仪不应当在图书馆大声说话",
+              "feedback": "図書館で大きい声で話すものではありません。\n在图书馆是不应该大声说话的。\n动词基本形接「ものではない／ものではありません」，表达社会常识上的一般性劝诫。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:0d3144978bd376991606c45440b6cb1b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 20,
+                    "quote": "ものではありません"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1380440:こえ:jmdict:1380440:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:norm:monodewanai"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2842,6 +2877,135 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "advice_worries"
               }
+            },
+            {
+              "prompt": "兄の机を黙って使ったものではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "兄の机を黙って使うものではありません",
+              "accepted_answers": [
+                "兄の机を黙って使うものではありません",
+                "あにのつくえをだまってつかうものではありません",
+                "兄の机を黙ってつかうものではありません",
+                "兄の机をだまって使うものではありません",
+                "兄の机をだまってつかうものではありません",
+                "兄のつくえを黙って使うものではありません",
+                "兄のつくえを黙ってつかうものではありません",
+                "兄のつくえをだまって使うものではありません",
+                "兄のつくえをだまってつかうものではありません",
+                "あにの机を黙って使うものではありません",
+                "あにの机を黙ってつかうものではありません",
+                "あにの机をだまって使うものではありません",
+                "あにの机をだまってつかうものではありません",
+                "あにのつくえを黙って使うものではありません",
+                "あにのつくえを黙ってつかうものではありません",
+                "あにのつくえをだまって使うものではありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "兄の机を黙って使ったものではありません。"
+              ],
+              "feedback": "兄の机を黙って使うものではありません。\n不该一声不吭就用哥哥的书桌。\n劝诫用「动词辞书形＋ものではない」：使った→使う；「た形＋ものだ」是回忆过去的说法。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:ff68dbd726f66f67794b7dab61266179",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 19,
+                    "quote": "使ったものではありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1534930:だまる:jmdict:1534930:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:norm:monodewanai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "人の失敗を笑うものがありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "人の失敗を笑うものではありません",
+              "accepted_answers": [
+                "人の失敗を笑うものではありません",
+                "ひとのしっぱいをわらうものではありません",
+                "人の失敗をわらうものではありません",
+                "人のしっぱいを笑うものではありません",
+                "人のしっぱいをわらうものではありません",
+                "ひとの失敗を笑うものではありません",
+                "ひとの失敗をわらうものではありません",
+                "ひとのしっぱいを笑うものではありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "人の失敗を笑うものがありません。"
+              ],
+              "feedback": "人の失敗を笑うものではありません。\n不该嘲笑别人的失败。\n本课句型是「ものではありません」，不是「ものがありません」（那是“没有东西”）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:45e26e998dd8095491a5550b502b12fa",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 15,
+                    "quote": "笑うものがありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masen",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1320140:しっぱい:jmdict:1320140:sense:1",
+                  "word:jmdict:1351360:わらう:jmdict:1351360:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:norm:monodewanai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "advice_worries"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3181,6 +3345,15 @@
             "background_glosses": []
           },
           "947f85617defeb0209ea2622a41ceb9f65c850f3504fb325039acfa94a6fa25c": {
+            "background_glosses": []
+          },
+          "e8103daa7c11a9397263e669aec6a237bba85500ad4588a2f6473ad5e02df4cb": {
+            "background_glosses": []
+          },
+          "df1ea8a12e788b1f6a8452e9189a400e4a049cac93e0ce568ffeb64947d7fa48": {
+            "background_glosses": []
+          },
+          "4a2a2ae9637a0a40e5b69fd3ab64b7045890911c88437aed5522c95f8e2498ab": {
             "background_glosses": []
           }
         }

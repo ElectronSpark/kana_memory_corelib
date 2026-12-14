@@ -813,6 +813,42 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "trouble_apology"
               }
+            },
+            {
+              "prompt": "電車が止まったにしても、電話で伝えることはできたはずです。",
+              "choices": [
+                "退一步承认电车停运属实，但认为即便如此也本该打个电话说一声",
+                "表示因为电车停运，连打电话的办法也完全没有了",
+                "表示只有等电车停运之后才能打电话通知对方",
+                "表示听说电车停运了，所以特意打电话去确认"
+              ],
+              "answer": "退一步承认电车停运属实，但认为即便如此也本该打个电话说一声",
+              "feedback": "電車が止まったにしても、電話で伝えることはできたはずです。\n就算电车停运了，也本该能打个电话告知一声的。\n「普通形＋にしても」先退一步承认前项事实或理由，再指出即便如此后项也理应成立。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:1457dbc5ea8f95f24189773949f4802c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "にしても"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1310620:とまる:jmdict:1310620:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1441870:つたえる:jmdict:1441870:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ni_shitemo"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2420,6 +2456,125 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "discussion_opinion"
               }
+            },
+            {
+              "prompt": "行きますにしても、予約できるかどうか調べておこう。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "行くにしても、予約できるかどうか調べておこう",
+              "accepted_answers": [
+                "行くにしても、予約できるかどうか調べておこう",
+                "いくにしても、よやくできるかどうかしらべておこう",
+                "行くにしても予約できるかどうかしらべておこう",
+                "行くにしてもよやくできるかどうか調べておこう",
+                "行くにしてもよやくできるかどうかしらべておこう",
+                "いくにしても予約できるかどうか調べておこう",
+                "いくにしても予約できるかどうかしらべておこう",
+                "いくにしてもよやくできるかどうか調べておこう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "行きますにしても、予約できるかどうか調べておこう。"
+              ],
+              "feedback": "行くにしても、予約できるかどうか調べておこう。\n就算要去，也先查查能不能预约吧。\n「にしても」前用普通形，不用ます形：「行きます」→「行く」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:2b46dc909aef212adbe282240d90da4d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "行きますにしても"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:aspect:te_oku",
+                  "grammar:embedded_question:ka_douka",
+                  "grammar:verb:masu",
+                  "grammar:volitional:form",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1429060:しらべる:jmdict:1429060:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ni_shitemo"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "invitation_plans"
+              }
+            },
+            {
+              "prompt": "正しいだにしても、すべて変えるのは難しい。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "正しいにしても、すべて変えるのは難しい",
+              "accepted_answers": [
+                "正しいにしても、すべて変えるのは難しい",
+                "ただしいにしても、すべてかえるのはむずかしい",
+                "正しいにしてもすべて変えるのはむずかしい",
+                "正しいにしてもすべてかえるのは難しい",
+                "正しいにしてもすべてかえるのはむずかしい",
+                "ただしいにしてもすべて変えるのは難しい",
+                "ただしいにしてもすべて変えるのはむずかしい",
+                "ただしいにしてもすべてかえるのは難しい"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "正しいだにしても、すべて変えるのは難しい。"
+              ],
+              "feedback": "正しいにしても、すべて変えるのは難しい。\n就算是对的，全部改也很难。\nい形容词直接接「にしても」，中间不加「だ」：「正しいだ」→「正しい」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:1922193e77c22c62f5c978df67ca0d30",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "正しいだにしても"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_mo:additive",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:topic:wa",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1376600:ただしい:jmdict:1376600:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1510650:かえる:jmdict:1510650:sense:1",
+                  "word:jmdict:1595730:すべて:jmdict:1595730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ni_shitemo"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "discussion_opinion"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2817,6 +2972,15 @@
             "background_glosses": []
           },
           "7469e6c5476771a56ff286a78380efb96e78977c94beac86af0d1e81e1a62c9e": {
+            "background_glosses": []
+          },
+          "7b4e4ca1bfc486d72df0ee1a71c48d63370761c5c9afc1db1e3cc86be294cc4b": {
+            "background_glosses": []
+          },
+          "31e2762cc3816f9438d232186a078725852fbdee39c0ddeddfea79c384d241e0": {
+            "background_glosses": []
+          },
+          "9b501d7a87417d9aaec1eff3ab26d209fa093f09104859ff5b24100e0c32f055": {
             "background_glosses": []
           }
         }

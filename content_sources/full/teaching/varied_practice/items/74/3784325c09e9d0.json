@@ -2720,6 +2720,106 @@
                 "reviewed": true,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "日本語の本を読むて、少し分かりました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "日本語の本を読んで、少し分かりました",
+              "accepted_answers": [
+                "日本語の本を読んで、少し分かりました",
+                "にほんごのほんをよんで、すこしわかりました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "日本語の本を読むて、少し分かりました。"
+              ],
+              "feedback": "日本語の本を読んで、少し分かりました。\n读了日语书，懂了一点。\n「読む」是む结尾的五段动词，て形是「読んで」，不能直接加て。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b77b6b7b4dfc5d00abc96f8fb81f747b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "読むて"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_form:godan_mu"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
+            },
+            {
+              "prompt": "駅で少し飲むて、帰りました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "駅で少し飲んで、帰りました",
+              "accepted_answers": [
+                "駅で少し飲んで、帰りました",
+                "えきですこしのんで、かえりました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "駅で少し飲むて、帰りました。"
+              ],
+              "feedback": "駅で少し飲んで、帰りました。\n在车站喝了点东西，然后回去了。\n「飲む」→「飲んで」；む结尾的五段动词改んで。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8723c66d6260577dd723102e495e7f15",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "飲むて"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_form:godan_mu"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4589,6 +4689,12 @@
               "任何动词后面直接加て": "并非所有动词都能直接接「て」，五段动词需依词尾发生相应音便。",
               "五段动词む结尾改成むて": "「む」结尾的五段动词必须拨音便成「んで」，写成「休むて」是错误变形。"
             }
+          },
+          "0002e7a2d5961e1add0f6458652f3c1a71a738f14427f56c590934e4975df083": {
+            "background_glosses": []
+          },
+          "58090f4a4dc0ac4de19eab0c54f04a390ebd20c8f678c522972ac2453bb9f60f": {
+            "background_glosses": []
           }
         }
       }

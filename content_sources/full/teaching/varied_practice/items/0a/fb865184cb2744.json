@@ -42,6 +42,51 @@
                 "reviewed": true,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "今日はとくに忙しいです。",
+              "task": "句中「とくに」在本课中的意思是？",
+              "answer": "特别；尤其",
+              "choices": [
+                "特别；尤其",
+                "例如；比如",
+                "完全（不）；根本",
+                "少许；稍微"
+              ],
+              "option_notes": {
+                "特别；尤其": "正确：「とくに」（特に）在本课中的意思是“特别；尤其”。",
+                "例如；比如": "“例如”是「例えば（たとえば）」。",
+                "完全（不）；根本": "“完全（不）”是「全然（ぜんぜん）」。",
+                "少许；稍微": "“稍微”是「少し（すこし）」。"
+              },
+              "feedback": "今日はとくに忙しいです。\n今天特别忙。\n「とくに」（写作「特に」）在本课中表示“特别；尤其”。副词，读「とくに」，修饰动词或形容词表示“特别、尤其”；「特にない」表“没什么特别的”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:0f2301b8552f609a182a4c000c946cf2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "とくに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1519290:いそがしい:jmdict:1519290:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1454670:とくに:jmdict:1454670:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_orthography": [
@@ -538,6 +583,38 @@
                 "scenario_id": "daily_routine"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "特に",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "とくに",
+              "accepted_answers": [
+                "とくに"
+              ],
+              "strict": true,
+              "feedback": "「特に」意思是“特别；尤其”，本课目标读音为「とくに」。\n共 3 拍（と・く・に）：音读「特（とく）」＋送假名「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:5406d27087b9a688c068042c3ab4b38b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "特に"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1454670:とくに:jmdict:1454670:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -551,10 +628,22 @@
             }
           },
           "91ed51d548abfdea5e97f82e3b97c4ab377cae956b2293c2b9abc28a0ecf937f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "特に": "正确：句中「とくに」写作「特に」（特别；尤其）。",
+              "先に": "「先に」读作「さきに」（先；前头），不是「とくに」的写法。",
+              "最後に": "「最後に」读作「さいごに」（最后；末尾），不是「とくに」的写法。",
+              "一緒に": "「一緒に」读作「いっしょに」（一起；一同），不是「とくに」的写法。"
+            }
           },
           "d0b11622d680a3189bc181bad14a1ec593d3d17345c6f44e2e5e8d51087fe295": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "特に": "正确：句中「とくに」写作「特に」（特别；尤其）。",
+              "先に": "「先に」读作「さきに」（先；前头），不是「とくに」的写法。",
+              "最初に": "「最初に」读作「さいしょに」（最初；开始），不是「とくに」的写法。",
+              "一緒に": "「一緒に」读作「いっしょに」（一起；一同），不是「とくに」的写法。"
+            }
           },
           "ea62bf29926715f11e3c3f635e48f2af08fa1612eb9405e91f6f58d06b51e5e4": {
             "background_glosses": []
@@ -581,6 +670,18 @@
             "background_glosses": []
           },
           "3f77371b04a8edaef2c849373858738d7e2e3e00bae881534cbe769f18c3a2b5": {
+            "background_glosses": [],
+            "option_notes": {
+              "先に": "「先に」读作「さきに」（先；前头），不是「とくに」的写法。",
+              "次に": "「次に」读作「つぎに」（下一个；接下来），不是「とくに」的写法。",
+              "本当に": "「本当に」读作「ほんとうに」（真的；真实），不是「とくに」的写法。",
+              "特に": "正确：句中「とくに」写作「特に」（特别；尤其）。"
+            }
+          },
+          "b6ea2e41cb5b07973e9cddb17b4bcd5a9a5b79e252291d851f3c39325387dcf2": {
+            "background_glosses": []
+          },
+          "0a5bc9cedf21cd08a5ea6a70b5a3819536a64198ee1ca941a16cc38edc5082aa": {
             "background_glosses": []
           }
         }

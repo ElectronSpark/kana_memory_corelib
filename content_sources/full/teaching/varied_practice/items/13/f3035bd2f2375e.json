@@ -3914,6 +3914,110 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "bus_taxi"
               }
+            },
+            {
+              "prompt": "次の駅で降りるください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "次の駅で降りてください",
+              "accepted_answers": [
+                "次の駅で降りてください",
+                "つぎのえきでおりてください",
+                "次の駅でおりてください",
+                "次のえきで降りてください",
+                "次のえきでおりてください",
+                "つぎの駅で降りてください",
+                "つぎの駅でおりてください",
+                "つぎのえきで降りてください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "次の駅で降りるください。"
+              ],
+              "feedback": "次の駅で降りてください。\n请在下一站下车。\nください前不能用词典形，要用て形：降りる是一段动词，去る加て→「降りて」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:1c4c9cb42ef5253b1bcb859929a9e9e4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "quote": "るください"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1316380:つぎ:jmdict:1316380:sense:1",
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:request:te_kudasai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "bus_taxi"
+              }
+            },
+            {
+              "prompt": "空港まで行くください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "空港まで行ってください",
+              "accepted_answers": [
+                "空港まで行ってください",
+                "くうこうまでいってください",
+                "空港までいってください",
+                "くうこうまで行ってください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "空港まで行くください。"
+              ],
+              "feedback": "空港まで行ってください。\n请到机场。\nください前要用て形；行く的て形是例外「行って」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:89adeab866cc169c96ad1eac14bc349f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "くください"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "word:jmdict:1245570:くうこう:jmdict:1245570:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:request:te_kudasai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "bus_taxi"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4589,6 +4693,12 @@
             "background_glosses": []
           },
           "3f9ec83a2bdf6341e7a4dfb8601b1e69f6ce7808aa4efba6fb28181d1a2f3857": {
+            "background_glosses": []
+          },
+          "c1ff13eac01eee7110f67c1823348cd4ab21528f5ab32f36992099227075c9de": {
+            "background_glosses": []
+          },
+          "bab31df3516a1316f75379b71ade5b58abe68cbbfa51a9937722fca94362a064": {
             "background_glosses": []
           }
         },

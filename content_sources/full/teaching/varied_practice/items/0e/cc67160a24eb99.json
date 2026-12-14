@@ -2077,6 +2077,49 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "明日の予定が（　）次第、すぐにお電話で伝えます。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "決まり",
+              "choices": [
+                "決まり",
+                "決まる",
+                "決まった",
+                "決まって"
+              ],
+              "feedback": "表示“一等前项确定就立刻做后项”时，「次第」前接**动词ます形词干**（「決まり＋次第」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:964faf93d79c197435ec259fe98b19c7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1430620:すぐに:jmdict:1430620:sense:1",
+                  "word:jmdict:1441870:つたえる:jmdict:1441870:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1543240:よてい:jmdict:1543240:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1591420:きまる:jmdict:1591420:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:shidai_immediate"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2818,6 +2861,153 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "messages_online"
               }
+            },
+            {
+              "prompt": "資料が届いたとたん、すぐにお送りします。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "資料が届き次第、すぐにお送りします",
+              "accepted_answers": [
+                "資料が届き次第、すぐにお送りします",
+                "しりょうがとどきしだい、すぐにおおくりします",
+                "資料が届き次第すぐにおおくりします",
+                "資料が届きしだいすぐにお送りします",
+                "資料が届きしだいすぐにおおくりします",
+                "資料がとどき次第すぐにお送りします",
+                "資料がとどき次第すぐにおおくりします",
+                "資料がとどきしだいすぐにお送りします",
+                "資料がとどきしだいすぐにおおくりします",
+                "しりょうが届き次第すぐにお送りします",
+                "しりょうが届き次第すぐにおおくりします",
+                "しりょうが届きしだいすぐにお送りします",
+                "しりょうが届きしだいすぐにおおくりします",
+                "しりょうがとどき次第すぐにお送りします",
+                "しりょうがとどき次第すぐにおおくりします",
+                "しりょうがとどきしだいすぐにお送りします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "資料が届いたとたん、すぐにお送りします。"
+              ],
+              "feedback": "資料が届き次第、すぐにお送りします。\n资料一到，马上给您寄去。\n后项「お送りします」是说话人的承诺，要用「届き次第」；「たとたん」只用来叙述意外发生的事。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:f4d3dcc7a5b522ec98f6733bdc006702",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "quote": "届いたとたん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1312820:しりょう:jmdict:1312820:sense:1",
+                  "word:jmdict:1402730:おくる:jmdict:1402730:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1457200:とどく:jmdict:1457200:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:shidai_immediate"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "business_mail"
+              }
+            },
+            {
+              "prompt": "家に帰る次第、写真を送るね。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "家に帰り次第、写真を送るね",
+              "accepted_answers": [
+                "家に帰り次第、写真を送るね",
+                "いえにかえりしだい、しゃしんをおくるね",
+                "家に帰り次第写真をおくるね",
+                "家に帰り次第しゃしんを送るね",
+                "家に帰り次第しゃしんをおくるね",
+                "家に帰りしだい写真を送るね",
+                "家に帰りしだい写真をおくるね",
+                "家に帰りしだいしゃしんを送るね",
+                "家に帰りしだいしゃしんをおくるね",
+                "家にかえり次第写真を送るね",
+                "家にかえり次第写真をおくるね",
+                "家にかえり次第しゃしんを送るね",
+                "家にかえり次第しゃしんをおくるね",
+                "家にかえりしだい写真を送るね",
+                "家にかえりしだい写真をおくるね",
+                "家にかえりしだいしゃしんを送るね",
+                "家にかえりしだいしゃしんをおくるね",
+                "いえに帰り次第写真を送るね",
+                "いえに帰り次第写真をおくるね",
+                "いえに帰り次第しゃしんを送るね",
+                "いえに帰り次第しゃしんをおくるね",
+                "いえに帰りしだい写真を送るね",
+                "いえに帰りしだい写真をおくるね",
+                "いえに帰りしだいしゃしんを送るね",
+                "いえに帰りしだいしゃしんをおくるね",
+                "いえにかえり次第写真を送るね",
+                "いえにかえり次第写真をおくるね",
+                "いえにかえり次第しゃしんを送るね",
+                "いえにかえり次第しゃしんをおくるね",
+                "いえにかえりしだい写真を送るね",
+                "いえにかえりしだい写真をおくるね",
+                "いえにかえりしだいしゃしんを送るね"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "家に帰る次第、写真を送るね。"
+              ],
+              "feedback": "家に帰り次第、写真を送るね。\n一到家就把照片发给你哦。\n「次第」前要用ます形去掉ます：帰ります→「帰り次第」，不能用词典形「帰る」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:10b5b284c32d064cf0503161c3333de0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "帰る次第"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1402730:おくる:jmdict:1402730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:shidai_immediate"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "messages_online"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3161,6 +3351,15 @@
                 "meaning": "施工"
               }
             ]
+          },
+          "c2f213663c38c231c8498c26811153d869ce241b6f3a61c3b1a8ec8aed25f12f": {
+            "background_glosses": []
+          },
+          "1563687fb78e2517d1fb2a82e699cfe135cfe8fe54223217249e0b0e4162a563": {
+            "background_glosses": []
+          },
+          "7647a056d5631ef7f496de68c27656d3e2a4006aede184666278ac5fac6b57da": {
+            "background_glosses": []
           }
         }
       }

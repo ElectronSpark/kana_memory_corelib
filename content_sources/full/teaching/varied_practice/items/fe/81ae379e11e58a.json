@@ -3238,6 +3238,92 @@
                 "reviewed": true,
                 "scenario_id": "error_fix_particle"
               }
+            },
+            {
+              "prompt": "今は新しい鞄がほしいではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "いまはあたらしいかばんがほしくないです",
+              "accepted_answers": [
+                "いまはあたらしいかばんがほしくないです",
+                "今は新しい鞄がほしくないです",
+                "今は新しい鞄がほしくありません",
+                "いまはあたらしいかばんがほしくありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今は新しい鞄がほしいではありません。"
+              ],
+              "feedback": "今は新しい鞄がほしくないです。\n我现在不想要新包。\n「ほしい」是い形容词，否定不能加「ではありません」，要改成「ほしくないです」或「ほしくありません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:753ed71c8fb1516a85dfc9360ea8101c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 17,
+                    "quote": "ほしいではありません"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:desire:hoshii"
+                ],
+                "reviewed": true,
+                "scenario_id": "error_fix_neg"
+              }
+            },
+            {
+              "prompt": "私は新しい靴をほしいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "わたしはあたらしいくつがほしいです",
+              "accepted_answers": [
+                "わたしはあたらしいくつがほしいです",
+                "私は新しい靴がほしいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は新しい靴をほしいです。"
+              ],
+              "feedback": "私は新しい靴がほしいです。\n我想要新鞋。\n「ほしい」的对象助词固定用「が」，不用表示动作宾语的「を」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8aea15bc370fccc4e88bd70ba1ec5c9c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 7,
+                    "quote": "を"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:desire:hoshii"
+                ],
+                "reviewed": true,
+                "scenario_id": "error_fix_particle"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3577,6 +3663,12 @@
             "background_glosses": []
           },
           "1b70d4f94581f14897eff4101a837d9f5a2efed85b50c0d5540d0570b97d5875": {
+            "background_glosses": []
+          },
+          "4e1e871530ffe2eb4e9a1a2108c760171dd1cdd4000fd46edb453aa81c7afe38": {
+            "background_glosses": []
+          },
+          "a01a4f20bb30fb1bdd8dfc037f307d7a46168cc36ce39fae6b164179eda622fa": {
             "background_glosses": []
           }
         },

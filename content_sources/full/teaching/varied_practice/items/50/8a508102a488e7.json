@@ -878,6 +878,66 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "住所を間違えたので、封筒を書き直しました。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "地址写错了，所以把信封重新写一遍",
+              "choices": [
+                "地址写错了，所以把信封重新写一遍",
+                "说话人突然开始在信封上写字",
+                "信封上写错的地址保持原样，没有改",
+                "试着在信封上随便写了几笔"
+              ],
+              "feedback": "本句中：地址写错了，所以把信封重新写一遍。\nます形去ます＋直す，表示为纠正或改善而再做一次；直す按五段动词活用。\n因为地址写错了，我重新写了信封。\n不等于物品坏了才修理，也不只是继续原动作。考え直す等可改变原来的判断。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c4a8045a6a5c1b5697ed736459b9eebf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "quote": "書き直しました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "説明が分かりにくかったので、短く言い直しました。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "说明不好懂，所以换成简短的话重新说",
+              "choices": [
+                "说明不好懂，所以换成简短的话重新说",
+                "说话人突然开始向对方作说明",
+                "说明保持原来那种难懂的说法，一个字也没改",
+                "说话人试着简单说明了一下"
+              ],
+              "feedback": "本句中：说明不好懂，所以换成简短的话重新说。\nます形去ます＋直す，表示为纠正或改善而再做一次；直す按五段动词活用。\n因为刚才的说明不好懂，我用简短的话重新说了一遍。\n不等于物品坏了才修理，也不只是继续原动作。考え直す等可改变原来的判断。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ecab1db3fe67256ae6902d8364dd50f4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 23,
+                    "quote": "言い直しました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1781,6 +1841,52 @@
                 "直たし",
                 "直すし"
               ]
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "答えが合っているか心配だったので、もう一度（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "調べ直しました",
+              "choices": [
+                "調べ直しました",
+                "調べる直しました",
+                "調べて直しました",
+                "調べ切りました"
+              ],
+              "feedback": "「动词ます形词干＋直す」（調べ直す）表示为了纠正或确认而“重新再查一遍”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:4bb4a776b46787287d8f2cd81f057213",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:past",
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:reason:node",
+                  "grammar:te_iru:result",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1284430:あう:jmdict:1284430:sense:2",
+                  "word:jmdict:1360930:しんぱい:jmdict:1360930:sense:1",
+                  "word:jmdict:1429060:しらべる:jmdict:1429060:sense:1",
+                  "word:jmdict:1449530:こたえ:jmdict:1449530:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:2005860:もういちど:jmdict:2005860:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:compound_naosu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2456,6 +2562,159 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "phone_call"
               }
+            },
+            {
+              "prompt": "試験の前に、日本語を勉強して直しました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "試験の前に、日本語を勉強し直しました",
+              "accepted_answers": [
+                "試験の前に、日本語を勉強し直しました",
+                "しけんのまえに、にほんごをべんきょうしなおしました",
+                "試験の前に日本語を勉強しなおしました",
+                "試験の前に日本語をべんきょうし直しました",
+                "試験の前に日本語をべんきょうしなおしました",
+                "試験の前ににほんごを勉強し直しました",
+                "試験の前ににほんごを勉強しなおしました",
+                "試験の前ににほんごをべんきょうし直しました",
+                "試験の前ににほんごをべんきょうしなおしました",
+                "試験のまえに日本語を勉強し直しました",
+                "試験のまえに日本語を勉強しなおしました",
+                "試験のまえに日本語をべんきょうし直しました",
+                "試験のまえに日本語をべんきょうしなおしました",
+                "試験のまえににほんごを勉強し直しました",
+                "試験のまえににほんごを勉強しなおしました",
+                "試験のまえににほんごをべんきょうし直しました",
+                "試験のまえににほんごをべんきょうしなおしました",
+                "しけんの前に日本語を勉強し直しました",
+                "しけんの前に日本語を勉強しなおしました",
+                "しけんの前に日本語をべんきょうし直しました",
+                "しけんの前に日本語をべんきょうしなおしました",
+                "しけんの前ににほんごを勉強し直しました",
+                "しけんの前ににほんごを勉強しなおしました",
+                "しけんの前ににほんごをべんきょうし直しました",
+                "しけんの前ににほんごをべんきょうしなおしました",
+                "しけんのまえに日本語を勉強し直しました",
+                "しけんのまえに日本語を勉強しなおしました",
+                "しけんのまえに日本語をべんきょうし直しました",
+                "しけんのまえに日本語をべんきょうしなおしました",
+                "しけんのまえににほんごを勉強し直しました",
+                "しけんのまえににほんごを勉強しなおしました",
+                "しけんのまえににほんごをべんきょうし直しました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "試験の前に、日本語を勉強して直しました。"
+              ],
+              "feedback": "試験の前に、日本語を勉強し直しました。\n考试前，把日语重新学了一遍。\n直す前面接ます词干，不接て形：「勉強して直しました」→「勉強し直しました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:932ee30da6aed67743bc2f9a11e9a7d7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 19,
+                    "quote": "勉強して直しました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:location:relative",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1312350:しけん:jmdict:1312350:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:compound_naosu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "番号が合っていなかったので、電話をかける直しました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "番号が合っていなかったので、電話をかけ直しました",
+              "accepted_answers": [
+                "番号が合っていなかったので、電話をかけ直しました",
+                "ばんごうがあっていなかったので、でんわをかけなおしました",
+                "番号が合っていなかったので電話をかけなおしました",
+                "番号が合っていなかったのででんわをかけ直しました",
+                "番号が合っていなかったのででんわをかけなおしました",
+                "番号があっていなかったので電話をかけ直しました",
+                "番号があっていなかったので電話をかけなおしました",
+                "番号があっていなかったのででんわをかけ直しました",
+                "番号があっていなかったのででんわをかけなおしました",
+                "ばんごうが合っていなかったので電話をかけ直しました",
+                "ばんごうが合っていなかったので電話をかけなおしました",
+                "ばんごうが合っていなかったのででんわをかけ直しました",
+                "ばんごうが合っていなかったのででんわをかけなおしました",
+                "ばんごうがあっていなかったので電話をかけ直しました",
+                "ばんごうがあっていなかったので電話をかけなおしました",
+                "ばんごうがあっていなかったのででんわをかけ直しました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "番号が合っていなかったので、電話をかける直しました。"
+              ],
+              "feedback": "番号が合っていなかったので、電話をかけ直しました。\n号码不对，所以重新打了电话。\n直す前面要用ます词干：「かける」→「かけ」，所以是「かけ直しました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b25bac09b6e923f4c8c86fd2e673f988",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 25,
+                    "quote": "かける直しました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:reason:node",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "grammar:verb:nakatta",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1207610:かける:jmdict:1207610:sense:4",
+                  "word:jmdict:1284430:あう:jmdict:1284430:sense:2",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1482290:ばんごう:jmdict:1482290:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:compound_naosu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "phone_call"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2763,6 +3022,21 @@
             "background_glosses": []
           },
           "c0c94142df27ba89f0788187c8a8292686389be06329c8e08039a0118ebaa4b4": {
+            "background_glosses": []
+          },
+          "db10ebbafecad63fb83397bd3152f657fcbec551ff0a64d37867113003c4b5c6": {
+            "background_glosses": []
+          },
+          "01449b5ce16baf6a75ad2e98919cf5a3bd7197df94091c72da64b588f9785c3a": {
+            "background_glosses": []
+          },
+          "f6591099bfa1ed9c86b232d3f99875b08fc5ece7ff4d6397bc95a97150dde7a7": {
+            "background_glosses": []
+          },
+          "d12a05338efe6777d823959aa8eb1f6b9df17569196c2d99dde2cc511db38cc5": {
+            "background_glosses": []
+          },
+          "53059975cf68f459698c4b88c5dbfe4e5b2381269997dd4538af00fdc4fdf639": {
             "background_glosses": []
           }
         }

@@ -501,6 +501,84 @@
                 "reviewed": true,
                 "scenario_id": "l2a_u256_w"
               }
+            },
+            {
+              "prompt": "佐藤さんはチームに大きく こうけん しました。",
+              "task": "选出标记词的写法。",
+              "answer": "貢献",
+              "choices": [
+                "貢献",
+                "研究",
+                "経験",
+                "練習"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "貢献": "「こうけん」（贡献）写作「貢献」。",
+                "研究": "这个词读けんきゅう，是研究的意思，不是こうけん。",
+                "経験": "「経験」读けいけん，是经验的意思，不是こうけん。",
+                "練習": "「練習」读れんしゅう，是练习的意思，不是こうけん。"
+              },
+              "feedback": "佐藤さんはチームに大きく貢献しました。\n佐藤为团队做出了很大贡献。\n「こうけん」写作「貢献」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:cc93f615c3b20f7f72c85112c94ef0a7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "quote": "こうけん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1282410:こうけん:jmdict:1282410:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u256_w"
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "貢献",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "こうけん",
+              "accepted_answers": [
+                "こうけん"
+              ],
+              "strict": true,
+              "feedback": "「貢献」意思是“贡献”，本课目标读音为「こうけん」。\n共 4 拍（こ・う・け・ん）：长音「貢（こう）」＋清音「献（けん）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:99d6111f8f36a44abecedef28e40cbd9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "貢献"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1282410:こうけん:jmdict:1282410:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -539,6 +617,12 @@
             "background_glosses": []
           },
           "87c5d36ff7828d8ea52641381906ecadde63e07b30a61f89a08d5b3faa2149fe": {
+            "background_glosses": []
+          },
+          "e6abb8d1f9472b2ba590ba36a884929fe4c5691847fc87b50e737effc23ee66a": {
+            "background_glosses": []
+          },
+          "6986c5eb0dd2012cf52f829cc8211513503a06c5e6432ac40a18c5a78751fab8": {
             "background_glosses": []
           }
         }

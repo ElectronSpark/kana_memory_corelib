@@ -2703,6 +2703,128 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "一度、先生と話してみるください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "一度、先生と話してみてください",
+              "accepted_answers": [
+                "一度、先生と話してみてください",
+                "いちど、せんせいとはなしてみてください",
+                "一度先生とはなしてみてください",
+                "一度せんせいと話してみてください",
+                "一度せんせいとはなしてみてください",
+                "いちど先生と話してみてください",
+                "いちど先生とはなしてみてください",
+                "いちどせんせいと話してみてください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "一度、先生と話してみるください。"
+              ],
+              "feedback": "一度、先生と話してみてください。\n你试着跟老师谈一次吧。\nください前要用て形：「みる」→「みて」：「話してみてください」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c026db2e7e5e76561d36728700322de9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 15,
+                    "quote": "話してみるください"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_to:companionship",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1576250:いちど:jmdict:1576250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:aspect:te_miru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "advice_worries"
+              }
+            },
+            {
+              "prompt": "昨日、この店の魚を食べたみました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "昨日、この店の魚を食べてみました",
+              "accepted_answers": [
+                "昨日、この店の魚を食べてみました",
+                "きのう、このみせのさかなをたべてみました",
+                "昨日この店の魚をたべてみました",
+                "昨日この店のさかなを食べてみました",
+                "昨日この店のさかなをたべてみました",
+                "昨日このみせの魚を食べてみました",
+                "昨日このみせの魚をたべてみました",
+                "昨日このみせのさかなを食べてみました",
+                "昨日このみせのさかなをたべてみました",
+                "きのうこの店の魚を食べてみました",
+                "きのうこの店の魚をたべてみました",
+                "きのうこの店のさかなを食べてみました",
+                "きのうこの店のさかなをたべてみました",
+                "きのうこのみせの魚を食べてみました",
+                "きのうこのみせの魚をたべてみました",
+                "きのうこのみせのさかなを食べてみました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "昨日、この店の魚を食べたみました。"
+              ],
+              "feedback": "昨日、この店の魚を食べてみました。\n昨天我尝了尝这家店的鱼。\n「みる」前要用て形「食べて」，过去由「みました」表示。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e156c539d7b2547b4d0afd869003eade",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 16,
+                    "quote": "食べたみました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:aspect:te_miru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "restaurant"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3089,6 +3211,12 @@
             "background_glosses": []
           },
           "b5c3cdd9a441d065667241298072640d96ab154f46729a1c6ab63edba1152d4d": {
+            "background_glosses": []
+          },
+          "1310aa706da27c43de899f68463e699cab07492b5af91a4378dd21a1c54253d6": {
+            "background_glosses": []
+          },
+          "e8958f21063476df6f6aa9a1b105f11456f42c18bdbb88f199fbe441d1f23993": {
             "background_glosses": []
           }
         }

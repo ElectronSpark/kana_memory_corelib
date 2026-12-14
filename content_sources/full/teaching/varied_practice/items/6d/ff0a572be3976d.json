@@ -2634,6 +2634,62 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "今、面白い本を読んてるよ。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今、面白い本を読んでるよ",
+              "accepted_answers": [
+                "今、面白い本を読んでるよ",
+                "いま、おもしろいほんをよんでるよ",
+                "今面白い本をよんでるよ",
+                "今面白いほんを読んでるよ",
+                "今面白いほんをよんでるよ",
+                "いまおもしろい本を読んでるよ",
+                "いまおもしろい本をよんでるよ",
+                "いまおもしろいほんを読んでるよ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今、面白い本を読んてるよ。"
+              ],
+              "feedback": "今、面白い本を読んでるよ。\n我现在在看一本有意思的书。\n「読む」的て形是「読んで」，所以缩约形是「読んでる」，不是「読んてる」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:9e3090146e0f6319fead42b88c6468e8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "読んてる"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:teru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3154,6 +3210,9 @@
             }
           },
           "908ec4a6c0b6eb3a23bc90732c64e9e48db9a9b403cd9f1b7322895745fffe5c": {
+            "background_glosses": []
+          },
+          "682a004ea93ec6875f63147b54dd5f6611b9a130ee7f812e6dd74c2f79fd49b0": {
             "background_glosses": []
           }
         }

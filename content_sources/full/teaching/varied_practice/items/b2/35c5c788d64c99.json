@@ -968,6 +968,142 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "meeting_work"
               }
+            },
+            {
+              "prompt": "先生は学生からの質問をもとに、新しい説明の紙を作りました。",
+              "choices": [
+                "表示老师以学生提出的问题为素材编写了新的说明讲义",
+                "表示老师代替学生回答了讲义上的全部问题",
+                "表示老师对提出问题的学生给予了表扬",
+                "表示老师在发完讲义之后才开始接受提问"
+              ],
+              "answer": "表示老师以学生提出的问题为素材编写了新的说明讲义",
+              "feedback": "先生は学生からの質問をもとに、新しい説明の紙を作りました。\n老师以学生提出的问题为基础，制作了新的说明材料。\n「名词＋をもとに（して）」表示以某材料、经验或事实为蓝本进行创作或制作。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:32bc8822db0ccecd659ba12023e42628",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "quote": "をもとに"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1",
+                  "word:jmdict:1320760:しつもん:jmdict:1320760:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_motoni"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：この歌、いいですね。\nB：ええ。歌った人の子供の時の経験をもとに作ったそうです。",
+              "task": "句中「経験をもとに」在这句话里表达什么？",
+              "answer": "B说歌是以歌手儿时经历为素材写的",
+              "choices": [
+                "B说歌是以歌手儿时经历为素材写的",
+                "B说这首歌是歌手小时候唱过的老歌",
+                "B说歌手现在要把这些往事拍成电影",
+                "B说这首歌讲的全是别人编出来的事"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この歌、いいですね。\nB：ええ。歌った人の子供の時の経験をもとに作ったそうです。\nA：这首歌真好听。B：是啊，听说是以唱歌的人小时候的经历为素材写的。\n「経験＋をもとに」：把小时候的经历当作素材，创作成歌。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d6b2246c59c18de129c69d77727eae42",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 34,
+                    "quote": "経験をもとに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:evidence:sou_hearsay",
+                  "grammar:particle_no:possession",
+                  "grammar:time:toki",
+                  "grammar:verb:ta",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1193180:うた:jmdict:1193180:sense:1",
+                  "word:jmdict:1251270:けいけん:jmdict:1251270:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1588120:うたう:jmdict:1588120:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "stories_media"
+              }
+            },
+            {
+              "prompt": "A：この魚の料理、初めて食べました。\nB：テレビで見た料理をもとに、少し変えて作ったんです。",
+              "task": "句中「料理をもとに」在这句话里表达什么？",
+              "answer": "B以电视上的菜为基础改着做的",
+              "choices": [
+                "B以电视上的菜为基础改着做的",
+                "B照着电视上的菜一点不差地做",
+                "B说这道菜是在电视台吃到的",
+                "B说电视上教的做法完全不对"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この魚の料理、初めて食べました。\nB：テレビで見た料理をもとに、少し変えて作ったんです。\nA：这道鱼我还是第一次吃。B：是以电视上看到的菜为基础，稍微改了改做的。\n「をもとに」：电视上的菜是基础素材，B在上面做了改动。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1c50c6d3156acfc433a9d50004d0dbb6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 33,
+                    "quote": "料理をもとに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_de:means",
+                  "grammar:particle_no:possession",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1080510:テレビ:jmdict:1080510:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1342550:はじめて:jmdict:1342550:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1510650:かえる:jmdict:1510650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "cooking_home"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2169,6 +2305,91 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "日本で働いた経験（　）、彼は新しい本を書きました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "をもとに",
+              "choices": [
+                "をもとに",
+                "につれて",
+                "を問わず",
+                "に限り"
+              ],
+              "feedback": "「名词＋をもとに（して）」表示以某项素材、经历或事实为蓝本进行创作或加工。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:eec3b0301a1de3d1965833faabeebe52",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1251270:けいけん:jmdict:1251270:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_motoni"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "旅行で見たこと（　）、楽しい話を書きました。",
+              "choices": [
+                "をもとに",
+                "にすぎず",
+                "どころか",
+                "かぎりに"
+              ],
+              "answer": "をもとに",
+              "feedback": "旅行で見たことをもとに、楽しい話を書きました。\n以旅行中的见闻为素材，写下了有趣的故事。\n以亲身见闻或素材为基础写文章、做作品，用「名词＋をもとに」。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:9760f4c35419075e00b7ffe0c9650e56",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1207240:たのしい:jmdict:1207240:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_motoni"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2734,6 +2955,52 @@
               },
               "hint": "这部电影是以祖母小时候见过的事为素材拍成的。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "この映画は ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "この映画は本当にあった話をもとにして作られました。",
+              "choices": [
+                "この映画は",
+                "本当にあった話を",
+                "もとにして",
+                "作られました。"
+              ],
+              "strict": true,
+              "feedback": "「本当にあった話をもとにして作られました」：以真实故事为原型改编拍摄。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:ba83a19203a55a7d662eabceff742ef5",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "この映画は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:passive:form",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_motoni"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2972,6 +3239,245 @@
             {
               "prompt": "これは皆さんの意見をもとに計画です。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "これは皆さんの意見をもとにした計画です",
+              "accepted_answers": [
+                "これは皆さんの意見をもとにした計画です",
+                "これはみなさんのいけんをもとにしたけいかくです",
+                "これは皆さんの意見をもとにしたけいかくです",
+                "これは皆さんのいけんをもとにした計画です",
+                "これは皆さんのいけんをもとにしたけいかくです",
+                "これはみなさんの意見をもとにした計画です",
+                "これはみなさんの意見をもとにしたけいかくです",
+                "これはみなさんのいけんをもとにした計画です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "これは皆さんの意見をもとに計画です。"
+              ],
+              "feedback": "これは皆さんの意見をもとにした計画です。\n这是以大家的意见为基础的计划。\n后面紧接名词「計画」，要用修饰名词的「をもとにした」；「をもとに」后面接动词。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e2e911847458113f9b11dd28d784ea96",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 15,
+                    "quote": "をもとに計画"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1156530:いけん:jmdict:1156530:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1202170:みなさん:jmdict:1202170:sense:1",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_motoni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "meeting_work"
+              }
+            },
+            {
+              "prompt": "祖母の料理の本にとって新しい料理を作りました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "祖母の料理の本をもとに新しい料理を作りました",
+              "accepted_answers": [
+                "祖母の料理の本をもとに新しい料理を作りました",
+                "祖母の料理の本をもとにして新しい料理を作りました",
+                "そぼのりょうりのほんをもとにあたらしいりょうりをつくりました",
+                "そぼのりょうりのほんをもとにしてあたらしいりょうりをつくりました",
+                "祖母の料理の本をもとに新しい料理をつくりました",
+                "祖母の料理の本をもとに新しいりょうりを作りました",
+                "祖母の料理の本をもとに新しいりょうりをつくりました",
+                "祖母の料理の本をもとにあたらしい料理を作りました",
+                "祖母の料理の本をもとにあたらしい料理をつくりました",
+                "祖母の料理の本をもとにあたらしいりょうりを作りました",
+                "祖母の料理の本をもとにあたらしいりょうりをつくりました",
+                "祖母の料理のほんをもとに新しい料理を作りました",
+                "祖母の料理のほんをもとに新しい料理をつくりました",
+                "祖母の料理のほんをもとに新しいりょうりを作りました",
+                "祖母の料理のほんをもとに新しいりょうりをつくりました",
+                "祖母の料理のほんをもとにあたらしい料理を作りました",
+                "祖母の料理のほんをもとにあたらしい料理をつくりました",
+                "祖母の料理のほんをもとにあたらしいりょうりを作りました",
+                "祖母の料理のほんをもとにあたらしいりょうりをつくりました",
+                "祖母のりょうりの本をもとに新しい料理を作りました",
+                "祖母のりょうりの本をもとに新しい料理をつくりました",
+                "祖母のりょうりの本をもとに新しいりょうりを作りました",
+                "祖母のりょうりの本をもとに新しいりょうりをつくりました",
+                "祖母のりょうりの本をもとにあたらしい料理を作りました",
+                "祖母のりょうりの本をもとにあたらしい料理をつくりました",
+                "祖母のりょうりの本をもとにあたらしいりょうりを作りました",
+                "祖母のりょうりの本をもとにあたらしいりょうりをつくりました",
+                "祖母のりょうりのほんをもとに新しい料理を作りました",
+                "祖母のりょうりのほんをもとに新しい料理をつくりました",
+                "祖母のりょうりのほんをもとに新しいりょうりを作りました",
+                "祖母のりょうりのほんをもとに新しいりょうりをつくりました",
+                "祖母のりょうりのほんをもとにあたらしい料理を作りました",
+                "祖母のりょうりのほんをもとにあたらしい料理をつくりました",
+                "祖母のりょうりのほんをもとにあたらしいりょうりを作りました",
+                "祖母のりょうりのほんをもとにあたらしいりょうりをつくりました",
+                "そぼの料理の本をもとに新しい料理を作りました",
+                "そぼの料理の本をもとに新しい料理をつくりました",
+                "そぼの料理の本をもとに新しいりょうりを作りました",
+                "そぼの料理の本をもとに新しいりょうりをつくりました",
+                "そぼの料理の本をもとにあたらしい料理を作りました",
+                "そぼの料理の本をもとにあたらしい料理をつくりました",
+                "そぼの料理の本をもとにあたらしいりょうりを作りました",
+                "そぼの料理の本をもとにあたらしいりょうりをつくりました",
+                "そぼの料理のほんをもとに新しい料理を作りました",
+                "そぼの料理のほんをもとに新しい料理をつくりました",
+                "そぼの料理のほんをもとに新しいりょうりを作りました",
+                "そぼの料理のほんをもとに新しいりょうりをつくりました",
+                "そぼの料理のほんをもとにあたらしい料理を作りました",
+                "そぼの料理のほんをもとにあたらしい料理をつくりました",
+                "そぼの料理のほんをもとにあたらしいりょうりを作りました",
+                "そぼの料理のほんをもとにあたらしいりょうりをつくりました",
+                "そぼのりょうりの本をもとに新しい料理を作りました",
+                "そぼのりょうりの本をもとに新しい料理をつくりました",
+                "そぼのりょうりの本をもとに新しいりょうりを作りました",
+                "そぼのりょうりの本をもとに新しいりょうりをつくりました",
+                "そぼのりょうりの本をもとにあたらしい料理を作りました",
+                "そぼのりょうりの本をもとにあたらしい料理をつくりました",
+                "そぼのりょうりの本をもとにあたらしいりょうりを作りました",
+                "そぼのりょうりの本をもとにあたらしいりょうりをつくりました",
+                "そぼのりょうりのほんをもとに新しい料理を作りました",
+                "そぼのりょうりのほんをもとに新しい料理をつくりました",
+                "そぼのりょうりのほんをもとに新しいりょうりを作りました",
+                "そぼのりょうりのほんをもとに新しいりょうりをつくりました",
+                "そぼのりょうりのほんをもとにあたらしい料理を作りました",
+                "そぼのりょうりのほんをもとにあたらしい料理をつくりました",
+                "そぼのりょうりのほんをもとにあたらしいりょうりを作りました",
+                "祖母の料理の本をもとにして新しい料理をつくりました",
+                "祖母の料理の本をもとにして新しいりょうりを作りました",
+                "祖母の料理の本をもとにして新しいりょうりをつくりました",
+                "祖母の料理の本をもとにしてあたらしい料理を作りました",
+                "祖母の料理の本をもとにしてあたらしい料理をつくりました",
+                "祖母の料理の本をもとにしてあたらしいりょうりを作りました",
+                "祖母の料理の本をもとにしてあたらしいりょうりをつくりました",
+                "祖母の料理のほんをもとにして新しい料理を作りました",
+                "祖母の料理のほんをもとにして新しい料理をつくりました",
+                "祖母の料理のほんをもとにして新しいりょうりを作りました",
+                "祖母の料理のほんをもとにして新しいりょうりをつくりました",
+                "祖母の料理のほんをもとにしてあたらしい料理を作りました",
+                "祖母の料理のほんをもとにしてあたらしい料理をつくりました",
+                "祖母の料理のほんをもとにしてあたらしいりょうりを作りました",
+                "祖母の料理のほんをもとにしてあたらしいりょうりをつくりました",
+                "祖母のりょうりの本をもとにして新しい料理を作りました",
+                "祖母のりょうりの本をもとにして新しい料理をつくりました",
+                "祖母のりょうりの本をもとにして新しいりょうりを作りました",
+                "祖母のりょうりの本をもとにして新しいりょうりをつくりました",
+                "祖母のりょうりの本をもとにしてあたらしい料理を作りました",
+                "祖母のりょうりの本をもとにしてあたらしい料理をつくりました",
+                "祖母のりょうりの本をもとにしてあたらしいりょうりを作りました",
+                "祖母のりょうりの本をもとにしてあたらしいりょうりをつくりました",
+                "祖母のりょうりのほんをもとにして新しい料理を作りました",
+                "祖母のりょうりのほんをもとにして新しい料理をつくりました",
+                "祖母のりょうりのほんをもとにして新しいりょうりを作りました",
+                "祖母のりょうりのほんをもとにして新しいりょうりをつくりました",
+                "祖母のりょうりのほんをもとにしてあたらしい料理を作りました",
+                "祖母のりょうりのほんをもとにしてあたらしい料理をつくりました",
+                "祖母のりょうりのほんをもとにしてあたらしいりょうりを作りました",
+                "祖母のりょうりのほんをもとにしてあたらしいりょうりをつくりました",
+                "そぼの料理の本をもとにして新しい料理を作りました",
+                "そぼの料理の本をもとにして新しい料理をつくりました",
+                "そぼの料理の本をもとにして新しいりょうりを作りました",
+                "そぼの料理の本をもとにして新しいりょうりをつくりました",
+                "そぼの料理の本をもとにしてあたらしい料理を作りました",
+                "そぼの料理の本をもとにしてあたらしい料理をつくりました",
+                "そぼの料理の本をもとにしてあたらしいりょうりを作りました",
+                "そぼの料理の本をもとにしてあたらしいりょうりをつくりました",
+                "そぼの料理のほんをもとにして新しい料理を作りました",
+                "そぼの料理のほんをもとにして新しい料理をつくりました",
+                "そぼの料理のほんをもとにして新しいりょうりを作りました",
+                "そぼの料理のほんをもとにして新しいりょうりをつくりました",
+                "そぼの料理のほんをもとにしてあたらしい料理を作りました",
+                "そぼの料理のほんをもとにしてあたらしい料理をつくりました",
+                "そぼの料理のほんをもとにしてあたらしいりょうりを作りました",
+                "そぼの料理のほんをもとにしてあたらしいりょうりをつくりました",
+                "そぼのりょうりの本をもとにして新しい料理を作りました",
+                "そぼのりょうりの本をもとにして新しい料理をつくりました",
+                "そぼのりょうりの本をもとにして新しいりょうりを作りました",
+                "そぼのりょうりの本をもとにして新しいりょうりをつくりました",
+                "そぼのりょうりの本をもとにしてあたらしい料理を作りました",
+                "そぼのりょうりの本をもとにしてあたらしい料理をつくりました",
+                "そぼのりょうりの本をもとにしてあたらしいりょうりを作りました",
+                "そぼのりょうりの本をもとにしてあたらしいりょうりをつくりました",
+                "そぼのりょうりのほんをもとにして新しい料理を作りました",
+                "そぼのりょうりのほんをもとにして新しい料理をつくりました",
+                "そぼのりょうりのほんをもとにして新しいりょうりを作りました",
+                "そぼのりょうりのほんをもとにして新しいりょうりをつくりました",
+                "そぼのりょうりのほんをもとにしてあたらしい料理を作りました",
+                "そぼのりょうりのほんをもとにしてあたらしい料理をつくりました",
+                "そぼのりょうりのほんをもとにしてあたらしいりょうりを作りました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "祖母の料理の本にとって新しい料理を作りました。"
+              ],
+              "feedback": "祖母の料理の本をもとに新しい料理を作りました。\n以祖母的料理书为基础做了新菜。\n做新菜的基础是料理书，要用「名词＋をもとに」；「にとって」表示评价立场（对……来说），这里意思不通。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:5e08bcf947abea450df33ad185a39084",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "quote": "本にとって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "grammar:viewpoint:ni_totte",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1396860:そぼ:jmdict:1396860:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_motoni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cooking_home"
+              }
+            },
+            {
+              "prompt": "これは皆さんの意見をもとに計画です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "これは皆さんの意見をもとにした計画です",
               "accepted_answers": [
                 "これは皆さんの意見をもとにした計画です",
@@ -3486,6 +3992,30 @@
                 "meaning": "食谱"
               }
             ]
+          },
+          "03507138a30f7bbc9a8e21aceb400c81bf62604d103c97d378873b896fc34ec3": {
+            "background_glosses": []
+          },
+          "875001cb22522750fda2fe1695202cb23058890c2965282aa7d2e81f0c239580": {
+            "background_glosses": []
+          },
+          "56a18e1fb8f786fd19a04b552029506de023fcbaf779d56cb5b961a7574ac96b": {
+            "background_glosses": []
+          },
+          "70bfd548da4ba7417647e48c2b070d0aea442b90f90a47600e6b1ca120355247": {
+            "background_glosses": []
+          },
+          "3603afb1d5ec56598015d3d7c5549b4151a517579b469d9775169a6bd7156e18": {
+            "background_glosses": []
+          },
+          "9e557bd7ed7fc9db046662bae8f60b4d6c1e3cc88396c6ee5c15371ed22ae4d9": {
+            "background_glosses": []
+          },
+          "057e2f9bcc87a0fe610006e9a11ad2d452d7ab029b7b3397b1f0c6d6c9d36bb1": {
+            "background_glosses": []
+          },
+          "be02f7cd4b0776c6c6e2962af645d589ed500296b281ea5f1d1c6c65a00850a2": {
+            "background_glosses": []
           }
         }
       }

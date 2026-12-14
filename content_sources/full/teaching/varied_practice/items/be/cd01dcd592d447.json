@@ -364,6 +364,76 @@
                 "reviewed": true,
                 "scenario_id": "judge_joubu_husband_error"
               }
+            },
+            {
+              "prompt": "友達に「この靴は軽くて丈夫ですよ。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，用「丈夫」准确夸赞鞋子结实耐穿",
+              "choices": [
+                "得体，用「丈夫」准确夸赞鞋子结实耐穿",
+                "不妥，「丈夫」只能指人，不能用来形容鞋子",
+                "不妥，夸鞋子结实应当改用「夫」才对"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，用「丈夫」准确夸赞鞋子结实耐穿": "「丈夫」正适合用来夸赞包、鞋、椅子等结实耐用，也可用在人身上表身体硬朗。",
+                "不妥，「丈夫」只能指人，不能用来形容鞋子": "日语「丈夫」既可指人身体强健，也极其常用来形容包和鞋等日用品结实耐用。",
+                "不妥，夸鞋子结实应当改用「夫」才对": "「夫」只指已婚女性的配偶丈夫，不能用来形容物品结实。"
+              },
+              "feedback": "友達に「この靴は軽くて丈夫ですよ。」と言った。\n对朋友说道“这双鞋又轻又结实哦”。\n用「丈夫」夸包或鞋结实耐用是地道日语表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:153bb644a0cee16b7ad0311c7a37187a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 13,
+                    "quote": "丈夫"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_sturdy_shoes"
+              }
+            },
+            {
+              "prompt": "友達に「私の丈夫は先生です。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，对外称自己的配偶丈夫应说「夫」，不用「丈夫」",
+              "choices": [
+                "不妥，对外称自己的配偶丈夫应说「夫」，不用「丈夫」",
+                "得体，这样说正好说明自己丈夫是位老师",
+                "不妥，应该改成「私の娘は先生です」才对"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，对外称自己的配偶丈夫应说「夫」，不用「丈夫」": "日语「丈夫」指结实、健壮，不能表示配偶丈夫；想说自己丈夫是老师必须用「夫」。",
+                "得体，这样说正好说明自己丈夫是位老师": "这正是把中文“丈夫”直接套进日语造成的典型错句，日本人听不懂“我的结实是老师”。",
+                "不妥，应该改成「私の娘は先生です」才对": "「娘」的意思是“女儿”，若想介绍配偶丈夫，对应词应该是「夫」而不是女儿。"
+              },
+              "feedback": "友達に「私の夫は先生です。」と言った。\n对朋友说道“我丈夫是老师”。\n对外介绍配偶用「夫」，「丈夫」只指结实健壮。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:9f743f311b0dc7318de89f5763c50702",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 8,
+                    "quote": "丈夫"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_joubu_husband_error"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1155,6 +1225,12 @@
             "background_glosses": []
           },
           "0adad145540ef01c4579badf8dfec771e0d187704c42272f8f597e20d62a4569": {
+            "background_glosses": []
+          },
+          "04415464b139740126afb18bb8c4ea0d5072d1cef74810e4f0ff832ca2899418": {
+            "background_glosses": []
+          },
+          "ba4fa5c5f91d547dd108fdbca47ec16c5aa3ff14afa03878dc09da67a4194480": {
             "background_glosses": []
           }
         }

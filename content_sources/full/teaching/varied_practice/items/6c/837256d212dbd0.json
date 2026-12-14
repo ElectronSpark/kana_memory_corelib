@@ -197,6 +197,65 @@
                 "reviewed": true,
                 "scenario_id": "post_bank"
               }
+            },
+            {
+              "prompt": "ほんにんが来られないときは、家族が来てください。",
+              "task": "选出标记词的写法。",
+              "answer": "本人",
+              "choices": [
+                "本人",
+                "友人",
+                "先生",
+                "店員"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "本人が来られないときは、家族が来てください。\n本人来不了的时候，请家人来。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:13ab699f5c1243fb01794e53f0df2b56",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "ほんにん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:contrast:kedo",
+                  "grammar:particle_ga:subject",
+                  "grammar:passive:form",
+                  "grammar:request:te_kudasai",
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1540150:ゆうじん:jmdict:1540150:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1522750:ほんにん:jmdict:1522750:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "post_bank"
+              },
+              "option_notes": {
+                "本人": "正确：句中「ほんにん」写作「本人」（本人；当事人）。",
+                "友人": "「友人」读作「ゆうじん」（朋友），不是「ほんにん」的写法。",
+                "先生": "「先生」读作「せんせい」（老师），不是「ほんにん」的写法。",
+                "店員": "「店員」读作「てんいん」（店员），不是「ほんにん」的写法。"
+              }
             }
           ],
           "vocab_usage": [
@@ -320,6 +379,38 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "本人",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "ほんにん",
+              "accepted_answers": [
+                "ほんにん"
+              ],
+              "strict": true,
+              "feedback": "「本人」意思是“本人；当事人”，日语读音为「ほんにん」。\n共 4 拍（ほ・ん・に・ん）：「本（ほん）」＋吴音「人（にん）」，注意中间 `ん＋に` 分明。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:ef95016a991267f418f8665e9405a535",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "本人"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1522750:ほんにん:jmdict:1522750:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -327,7 +418,13 @@
             "background_glosses": []
           },
           "4e38c08f9122d1c88c0c8c56903a0f29a61fbd5d700204dc0f9793964190fb67": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "本人": "正确：句中「ほんにん」写作「本人」（本人；当事人）。",
+              "友人": "「友人」读作「ゆうじん」（朋友），不是「ほんにん」的写法。",
+              "一人": "「一人」读作「ひとり」（一个人），不是「ほんにん」的写法。",
+              "店員": "「店員」读作「てんいん」（店员），不是「ほんにん」的写法。"
+            }
           },
           "3f9edcefea695b5cb4cb8e0e8829b1f94b07174c5b695588d2cd9f8c2d4fcc57": {
             "background_glosses": []
@@ -342,6 +439,18 @@
             "background_glosses": []
           },
           "31f89d7704b2717889a7cfa95c27b666ef21b35a049b67f5e543e706d0086ce5": {
+            "background_glosses": [],
+            "option_notes": {
+              "自分": "「自分」读作「じぶん」（自己），不是「ほんにん」的写法。",
+              "店員": "「店員」读作「てんいん」（店员），不是「ほんにん」的写法。",
+              "確認": "「確認」读作「かくにん」（确认；核实），不是「ほんにん」的写法。",
+              "本人": "正确：句中「ほんにん」写作「本人」（本人；当事人）。"
+            }
+          },
+          "2c9f55da6272425a72932f73f9cf05c950333aa6e9c13f41e2c84f3f1eb3432d": {
+            "background_glosses": []
+          },
+          "017ee4a7a536977f9e50f6aa77749a21bcf1c7a6e2aff259f5a4cc45da850604": {
             "background_glosses": []
           }
         },

@@ -3778,6 +3778,304 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "ニュースで聞きましたが、明日は雪そうです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "ニュースで聞きましたが、明日は雪だそうです",
+              "accepted_answers": [
+                "ニュースで聞きましたが、明日は雪だそうです",
+                "ニュースでききましたが、あしたはゆきだそうです",
+                "ニュースでききましたがあしたは雪だそうです",
+                "ニュースでききましたが明日はゆきだそうです",
+                "ニュースでききましたが明日は雪だそうです",
+                "ニュースで聞きましたがあしたはゆきだそうです",
+                "ニュースで聞きましたがあしたは雪だそうです",
+                "ニュースで聞きましたが明日はゆきだそうです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "ニュースで聞きましたが、明日は雪そうです。"
+              ],
+              "feedback": "ニュースで聞きましたが、明日は雪だそうです。\n我听新闻说，明天会下雪。\n名词接传闻そうです时要加だ：雪そうです→雪だそうです。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e1833d141e30074f079db9fb0d746d0f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 20,
+                    "quote": "雪そうです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:particle_de:location",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1",
+                  "word:jmdict:1386500:ゆき:jmdict:1386500:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:sou_hearsay"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "prompt": "兄の話では、新しい駅は便利そうだ。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "兄の話では、新しい駅は便利だそうだ",
+              "accepted_answers": [
+                "兄の話では、新しい駅は便利だそうだ",
+                "あにのはなしでは、あたらしいえきはべんりだそうだ",
+                "兄の話では新しい駅はべんりだそうだ",
+                "兄の話では新しいえきは便利だそうだ",
+                "兄の話では新しいえきはべんりだそうだ",
+                "兄の話ではあたらしい駅は便利だそうだ",
+                "兄の話ではあたらしい駅はべんりだそうだ",
+                "兄の話ではあたらしいえきは便利だそうだ",
+                "兄の話ではあたらしいえきはべんりだそうだ",
+                "兄のはなしでは新しい駅は便利だそうだ",
+                "兄のはなしでは新しい駅はべんりだそうだ",
+                "兄のはなしでは新しいえきは便利だそうだ",
+                "兄のはなしでは新しいえきはべんりだそうだ",
+                "兄のはなしではあたらしい駅は便利だそうだ",
+                "兄のはなしではあたらしい駅はべんりだそうだ",
+                "兄のはなしではあたらしいえきは便利だそうだ",
+                "兄のはなしではあたらしいえきはべんりだそうだ",
+                "あにの話では新しい駅は便利だそうだ",
+                "あにの話では新しい駅はべんりだそうだ",
+                "あにの話では新しいえきは便利だそうだ",
+                "あにの話では新しいえきはべんりだそうだ",
+                "あにの話ではあたらしい駅は便利だそうだ",
+                "あにの話ではあたらしい駅はべんりだそうだ",
+                "あにの話ではあたらしいえきは便利だそうだ",
+                "あにの話ではあたらしいえきはべんりだそうだ",
+                "あにのはなしでは新しい駅は便利だそうだ",
+                "あにのはなしでは新しい駅はべんりだそうだ",
+                "あにのはなしでは新しいえきは便利だそうだ",
+                "あにのはなしでは新しいえきはべんりだそうだ",
+                "あにのはなしではあたらしい駅は便利だそうだ",
+                "あにのはなしではあたらしい駅はべんりだそうだ",
+                "あにのはなしではあたらしいえきは便利だそうだ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "兄の話では、新しい駅は便利そうだ。"
+              ],
+              "feedback": "兄の話では、新しい駅は便利だそうだ。\n听哥哥说，新车站很方便。\n有消息来源「兄の話では」，要用传闻：な形容词＋だ＋そうだ；「便利そうだ」是样态，只表示看起来方便。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:bbc4a3d770abef036e8de282ee66128e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "quote": "便利そうだ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:sou_hearsay"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "駅の人の話では、電車はちょっと遅れますそうです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "駅の人の話では、電車はちょっと遅れるそうです",
+              "accepted_answers": [
+                "駅の人の話では、電車はちょっと遅れるそうです",
+                "えきのひとのはなしでは、でんしゃはちょっとおくれるそうです",
+                "駅の人の話では電車はちょっとおくれるそうです",
+                "駅の人の話ではでんしゃはちょっと遅れるそうです",
+                "駅の人の話ではでんしゃはちょっとおくれるそうです",
+                "駅の人のはなしでは電車はちょっと遅れるそうです",
+                "駅の人のはなしでは電車はちょっとおくれるそうです",
+                "駅の人のはなしではでんしゃはちょっと遅れるそうです",
+                "駅の人のはなしではでんしゃはちょっとおくれるそうです",
+                "駅のひとの話では電車はちょっと遅れるそうです",
+                "駅のひとの話では電車はちょっとおくれるそうです",
+                "駅のひとの話ではでんしゃはちょっと遅れるそうです",
+                "駅のひとの話ではでんしゃはちょっとおくれるそうです",
+                "駅のひとのはなしでは電車はちょっと遅れるそうです",
+                "駅のひとのはなしでは電車はちょっとおくれるそうです",
+                "駅のひとのはなしではでんしゃはちょっと遅れるそうです",
+                "駅のひとのはなしではでんしゃはちょっとおくれるそうです",
+                "えきの人の話では電車はちょっと遅れるそうです",
+                "えきの人の話では電車はちょっとおくれるそうです",
+                "えきの人の話ではでんしゃはちょっと遅れるそうです",
+                "えきの人の話ではでんしゃはちょっとおくれるそうです",
+                "えきの人のはなしでは電車はちょっと遅れるそうです",
+                "えきの人のはなしでは電車はちょっとおくれるそうです",
+                "えきの人のはなしではでんしゃはちょっと遅れるそうです",
+                "えきの人のはなしではでんしゃはちょっとおくれるそうです",
+                "えきのひとの話では電車はちょっと遅れるそうです",
+                "えきのひとの話では電車はちょっとおくれるそうです",
+                "えきのひとの話ではでんしゃはちょっと遅れるそうです",
+                "えきのひとの話ではでんしゃはちょっとおくれるそうです",
+                "えきのひとのはなしでは電車はちょっと遅れるそうです",
+                "えきのひとのはなしでは電車はちょっとおくれるそうです",
+                "えきのひとのはなしではでんしゃはちょっと遅れるそうです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "駅の人の話では、電車はちょっと遅れますそうです。"
+              ],
+              "feedback": "駅の人の話では、電車はちょっと遅れるそうです。\n听车站的人说，电车会晚一点。\n传闻そうです前要用普通形：遅れます→遅れる。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:2d4becab7ba3f5ffa446f9d271ee887c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 23,
+                    "quote": "遅れますそうです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:sou_hearsay"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "友達の話では、あの映画はとても面白そうです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "友達の話では、あの映画はとても面白いそうです",
+              "accepted_answers": [
+                "友達の話では、あの映画はとても面白いそうです",
+                "ともだちのはなしでは、あのえいがはとてもおもしろいそうです",
+                "友達の話ではあの映画はとてもおもしろいそうです",
+                "友達の話ではあのえいがはとても面白いそうです",
+                "友達の話ではあのえいがはとてもおもしろいそうです",
+                "友達のはなしではあの映画はとても面白いそうです",
+                "友達のはなしではあの映画はとてもおもしろいそうです",
+                "友達のはなしではあのえいがはとても面白いそうです",
+                "友達のはなしではあのえいがはとてもおもしろいそうです",
+                "ともだちの話ではあの映画はとても面白いそうです",
+                "ともだちの話ではあの映画はとてもおもしろいそうです",
+                "ともだちの話ではあのえいがはとても面白いそうです",
+                "ともだちの話ではあのえいがはとてもおもしろいそうです",
+                "ともだちのはなしではあの映画はとても面白いそうです",
+                "ともだちのはなしではあの映画はとてもおもしろいそうです",
+                "ともだちのはなしではあのえいがはとても面白いそうです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "友達の話では、あの映画はとても面白そうです。"
+              ],
+              "feedback": "友達の話では、あの映画はとても面白いそうです。\n听朋友说，那部电影很有意思。\n「友達の話では」表示消息来源，后面要用传闻：完整的「面白い」＋そうです；「面白そう」是自己看了预告等得出的印象。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:51ec27661812a847e6db0db05e849193",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 21,
+                    "quote": "面白そうです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:sou_hearsay"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4248,6 +4546,18 @@
             "background_glosses": []
           },
           "e36d11e6c9402daf17cb098d17a8b2d8877df38066894832c011fb5a5659d626": {
+            "background_glosses": []
+          },
+          "8f95e7393165a8a4e3830521efaa3f59f14bcb21fb30845a25d19409b4a6469a": {
+            "background_glosses": []
+          },
+          "e47f9f307d967790b2ea428b7a60c19d7ab51893ae49a1cc706498f4c34465e0": {
+            "background_glosses": []
+          },
+          "9d3cb3cae9bfcfe885e168b92d008db3cdc14262f4c902de323ea048a37b6a76": {
+            "background_glosses": []
+          },
+          "dc24f2fa6f7f997563be4ab6ae668382c6f424051547b8f0ca99c2dcabce7d69": {
             "background_glosses": []
           }
         }

@@ -889,6 +889,57 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "その映画が本当に面白かったので、会う人に話さずにはいられません。",
+              "task": "句中「話さずにはいられません」在这句话里表达什么？",
+              "answer": "忍不住跟见到的人讲这部电影",
+              "choices": [
+                "忍不住跟见到的人讲这部电影",
+                "电影公司要他向见到的人介绍",
+                "很想讲，可是见到人就说不出话",
+                "怕剧透，所以对谁都不提这部电影"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "その映画が本当に面白かったので、会う人に話さずにはいられません。\n那部电影真的很有趣，我见到人就忍不住要讲。\n「話さ＋ずにはいられません」：电影太好看，自己憋不住，见到人就想讲。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1f6cd8635884e9ea658be4eb80edded2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 31,
+                    "quote": "話さずにはいられません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:negative:zu_ni",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:reason:node",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "stories_media"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2902,6 +2953,136 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "stories_media"
               }
+            },
+            {
+              "prompt": "おいしそうなケーキを見て、注文しずにはいられなかった。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "おいしそうなケーキを見て注文せずにはいられなかった",
+              "accepted_answers": [
+                "おいしそうなケーキを見て注文せずにはいられなかった",
+                "おいしそうなケーキをみてちゅうもんせずにはいられなかった",
+                "おいしそうなケーキを見てちゅうもんせずにはいられなかった",
+                "おいしそうなケーキをみて注文せずにはいられなかった"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "おいしそうなケーキを見て、注文しずにはいられなかった。"
+              ],
+              "feedback": "おいしそうなケーキを見て、注文せずにはいられなかった。\n看到好像很好吃的蛋糕，我忍不住点了。\nする接「ずにはいられない」时要变成「せずにはいられない」，不能说「しずには」：「注文せずにはいられなかった」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:5118cbf3e97731449e09ff4e6817c3db",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 19,
+                    "quote": "注文しずには"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:evidence:sou_appearance",
+                  "grammar:existence:aru_iru",
+                  "grammar:negative:zu_ni",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "grammar:plain:copula",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:nakatta",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1426650:ちゅうもん:jmdict:1426650:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:compulsion:zuniwa_irarenai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "最後にみんなが救われて、喜びずにはいられなかった。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "最後にみんなが救われて喜ばずにはいられなかった",
+              "accepted_answers": [
+                "最後にみんなが救われて喜ばずにはいられなかった",
+                "さいごにみんながすくわれてよろこばずにはいられなかった",
+                "最後にみんなが救われてよろこばずにはいられなかった",
+                "最後にみんながすくわれて喜ばずにはいられなかった",
+                "最後にみんながすくわれてよろこばずにはいられなかった",
+                "さいごにみんなが救われて喜ばずにはいられなかった",
+                "さいごにみんなが救われてよろこばずにはいられなかった",
+                "さいごにみんながすくわれて喜ばずにはいられなかった"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "最後にみんなが救われて、喜びずにはいられなかった。"
+              ],
+              "feedback": "最後にみんなが救われて、喜ばずにはいられなかった。\n最后大家都得救了，我忍不住高兴起来。\n「ずにはいられない」接在ない形去掉ない的部分上：喜ぶ→喜ばない→「喜ばずには」。「喜び」是ます形的词干，不能接「ずには」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c807d01919049a566f3839c20b2c3893",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "quote": "喜びずには"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:existence:aru_iru",
+                  "grammar:negative:zu_ni",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_ni:time",
+                  "grammar:passive:form",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:nakatta",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1218760:よろこぶ:jmdict:1218760:sense:1",
+                  "word:jmdict:1229060:すくう:jmdict:1229060:sense:1",
+                  "word:jmdict:1293810:さいご:jmdict:1293810:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:compulsion:zuniwa_irarenai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "stories_media"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3466,6 +3647,15 @@
             "background_glosses": []
           },
           "ec710e0d97b351c2bceae5de4e71e08a265cb2506bb6f10ce5efbb0428a6ca94": {
+            "background_glosses": []
+          },
+          "af9ea0c535fb52f66cabd79d36e1e5d03f283c576e7a9ff2c5ba08cabe0abdfa": {
+            "background_glosses": []
+          },
+          "5754e8ef8b6df1de4908c4fac23733e55282144e333af449787151d5cb5f4e56": {
+            "background_glosses": []
+          },
+          "4835388262578d3e031f93d0581d1ecbd0213bf16ddaaa688e021bc50bff83b3": {
             "background_glosses": []
           }
         }

@@ -384,6 +384,52 @@
                 "reviewed": true,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "すいようびの朝、駅へ行きます。",
+              "task": "选出标记词的写法。",
+              "answer": "水曜日",
+              "choices": [
+                "水曜日",
+                "火曜日",
+                "月曜日",
+                "毎日"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "水曜日": "すいようび 写作「水曜日」。",
+                "火曜日": "「火曜日」：读 かようび，是星期二。",
+                "月曜日": "「月曜日」：读 げつようび，是星期一。",
+                "毎日": "「毎日」：读 まいにち，是每天，和标出的假名读音不同。"
+              },
+              "feedback": "水曜日の朝、駅へ行きます。\n星期三早上去车站。\nすいようび 写作「水曜日」；「水」在这里读 すい。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:8da8badf680f07e788cb5f8a87744dc3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "すいようび"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1372190:すいようび:jmdict:1372190:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
             }
           ],
           "vocab_usage": [
@@ -671,6 +717,38 @@
                 "scenario_id": "daily_routine"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "水曜日",
+              "task": "写出对应的日语假名读音。",
+              "answer": "すいようび",
+              "accepted_answers": [
+                "すいようび"
+              ],
+              "strict": true,
+              "feedback": "「水曜日」的日语假名读音为「すいようび」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:cbd5d12608d11365ee5a331170416932",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "水曜日"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1372190:すいようび:jmdict:1372190:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -684,10 +762,22 @@
             "background_glosses": []
           },
           "1fe17419de367c094c32f757cc9e79b446afa16e7ab5e9439674b3d62c39bef8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "水曜日": "正确：句中「すいようび」写作「水曜日」（星期三）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「すいようび」的写法。",
+              "木曜": "「木曜」读作「もくよう」（星期四；周四），不是「すいようび」的写法。",
+              "平日": "「平日」读作「へいじつ」（平日；工作日），不是「すいようび」的写法。"
+            }
           },
           "6b5356dfed5094573f2c599911e26050e3fbda422fa8acd7232d63e82d8fde4f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "水曜日": "正确：句中「すいようび」写作「水曜日」（星期三）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「すいようび」的写法。",
+              "金曜": "「金曜」读作「きんよう」（星期五；周五），不是「すいようび」的写法。",
+              "祝日": "「祝日」读作「しゅくじつ」（法定节假日），不是「すいようび」的写法。"
+            }
           },
           "cd4bd522c38eabe323eafa730c99a6acc8a1136f00c7464fa5b4b84210e818c9": {
             "background_glosses": []
@@ -717,6 +807,12 @@
             "background_glosses": []
           },
           "184bf61a72f13101646880295c7e246ffff92130395385c93ee1e498861ec1c6": {
+            "background_glosses": []
+          },
+          "4319a700d75b2f5a62ab0347309fdd11cfe33376a5c896504ab97cb419aefa05": {
+            "background_glosses": []
+          },
+          "864ef3a25cab0338e7bf5eacb9f26911eb5da16d33960e972d3b26674ffe09b0": {
             "background_glosses": []
           }
         },

@@ -4006,6 +4006,53 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "これを買います。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "それを買います",
+              "accepted_answers": [
+                "それを買います",
+                "それをかいます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "これを買います。"
+              ],
+              "feedback": "それを買います。\n我买（你手边的）那个。\n东西在店员（听话人）手边，要用「それ」；「これ」指说话人自己手边的东西。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:d2f9d91d04a63d62de87e7e3211bbe72",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "これ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:pronouns"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4723,6 +4770,9 @@
             "background_glosses": []
           },
           "6ec7afb8b4508b599a1adc3ff302b1156e2e603364cf7be819454347a54d3800": {
+            "background_glosses": []
+          },
+          "57a9cf787e48124d47dd8c81b41db97fa98963595b20a1ea78405ecca8f882a2": {
             "background_glosses": []
           }
         },

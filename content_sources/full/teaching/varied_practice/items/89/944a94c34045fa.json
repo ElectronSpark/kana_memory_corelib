@@ -1717,6 +1717,43 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "姉は日本語の先生（　）、大学で教えています。",
+              "choices": [
+                "として",
+                "にとって",
+                "について",
+                "に対して"
+              ],
+              "answer": "として",
+              "feedback": "姉は日本語の先生として、大学で教えています。\n姐姐作为日语老师在大学任教。\n「名词＋として」明确主体在动作中所处的身份、职业或资格（“作为……”）。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:3b377a7d5681b976e7d448cda0aabb19",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1236900:おしえる:jmdict:1236900:sense:1",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:role:toshite"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2705,6 +2742,9 @@
                 "meaning": "田中（姓）"
               }
             ]
+          },
+          "18f049e6989b59222e7216b625597cc2211d1d7c4f9391a15ebc320868e0f07f": {
+            "background_glosses": []
           }
         }
       }

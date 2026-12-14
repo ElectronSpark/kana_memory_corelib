@@ -976,6 +976,124 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "news_report"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "新しい駅ができるのに伴って、周りにも店が増えてきました。",
+              "task": "句中「のに伴って」表示什么关系？",
+              "answer": "随着新站建成，周边商店也相应多起来了",
+              "choices": [
+                "随着新站建成，周边商店也相应多起来了",
+                "虽然建成了新站，周边却没有任何商店",
+                "为了建新站，把周边的商店全部关掉了",
+                "不论建不建新站，周边商店都一样多"
+              ],
+              "feedback": "「动词词典形＋のに伴って／名词＋に伴って」多用于书面语，表示伴随规模较大或正式的变化而同时发生相应改变。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:909712208cb767f35f3ddb0641c2591d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 13,
+                    "quote": "のに伴って"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:aspect:te_kuru",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:existence",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1602440:ふえる:jmdict:1602440:sense:1",
+                  "word:jmdict:1604290:まわり:jmdict:1604290:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:ni_tomonatte"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "車が増えるのに伴って、危ない道も多くなりました。",
+              "choices": [
+                "表示随着车辆增多，危险路段也相应变多了",
+                "表示不论车辆多少，这条路一直很危险",
+                "表示代替开车改走更安全的道路",
+                "表示关于车辆增多的问题大家正在商量"
+              ],
+              "answer": "表示随着车辆增多，危险路段也相应变多了",
+              "feedback": "車が増えるのに伴って、危ない道も多くなりました。\n随着车辆增多，危险的路也变多了。\n「动词基本形＋のに伴って」表示伴随前项的变动，后项也相应发生变化。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:f02b3060575a4f0f30e0b6e94679898f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 10,
+                    "quote": "に伴って"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1218380:あぶない:jmdict:1218380:sense:1",
+                  "word:jmdict:1323080:くるま:jmdict:1323080:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1602440:ふえる:jmdict:1602440:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:ni_tomonatte"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "時代が変わるのに伴って、皆の生活も変わってきました。",
+              "choices": [
+                "表示伴随时代变迁，大家的生活也随之改变",
+                "表示即使时代变了，大家的生活也丝毫未变",
+                "表示站在现代人的立场上评价过去的生活",
+                "表示只了解自己所处时代的生活方式"
+              ],
+              "answer": "表示伴随时代变迁，大家的生活也随之改变",
+              "feedback": "時代が変わるのに伴って、皆の生活も変わってきました。\n随着时代变化，大家的生活也跟着改变了。\n两项宏观变化同步推进时常用「のに伴って」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:3096bfe65d2ede6d89985868750de470",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "に伴って"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1316300:じだい:jmdict:1316300:sense:1",
+                  "word:jmdict:1378860:せいかつ:jmdict:1378860:sense:1",
+                  "word:jmdict:1510790:かわる:jmdict:1510790:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:ni_tomonatte"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2125,6 +2243,139 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "新しい駅ができるの（　）、この町に住む人が増えました。",
+              "task": "表达“伴随着新车的建成，住在这个镇上的人增加了”，应填哪项？",
+              "answer": "に伴って",
+              "choices": [
+                "に伴って",
+                "について",
+                "にとって",
+                "に限り"
+              ],
+              "feedback": "新しい駅ができるのに伴って、この町に住む人が増えました。\n伴随着新车站的建成，住在这个镇上的人增加了。\n「Vる＋のに伴って／Nに伴って」表伴随某一变化同时发生另一规模变化。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:19eec6bb92fa63868099902d181b5082",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1602440:ふえる:jmdict:1602440:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:ni_tomonatte"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "仕事が忙しくなるの（　）、家族と話す時間が少なくなった。",
+              "task": "表达“随着工作变忙，和家人聊天的时间变少了”，选出恰当项。",
+              "answer": "に伴って",
+              "choices": [
+                "に伴って",
+                "をめぐって",
+                "に基づいて",
+                "にかかわらず"
+              ],
+              "feedback": "仕事が忙しくなるのに伴って、家族と話す時間が少なくなった。\n随着工作变得繁忙，和家人交谈的时间变少了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:0f1ed026957d0c4822ae405b587c1806",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1348910:すくない:jmdict:1348910:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1519290:いそがしい:jmdict:1519290:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:ni_tomonatte"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "この町に住む人が増える（　）、新しい学校も作られました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "のに伴って",
+              "choices": [
+                "のに伴って",
+                "にかかわらず",
+                "のに対して",
+                "とは限らず"
+              ],
+              "feedback": "动词词典形接「に伴って」时中间必须加形式名词「の」→「増えるのに伴って」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:c0d633eb5d9d7fdd5c9b03508b3f138b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:existence",
+                  "grammar:passive:form",
+                  "grammar:relative:verb_noun",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1602440:ふえる:jmdict:1602440:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:ni_tomonatte"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2928,6 +3179,186 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "news_report"
               }
+            },
+            {
+              "prompt": "会議の時間が変更に伴って、資料も変えました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "会議の時間の変更に伴って、資料も変えました",
+              "accepted_answers": [
+                "会議の時間の変更に伴って、資料も変えました",
+                "かいぎのじかんのへんこうにともなって、しりょうもかえました",
+                "会議の時間の変更に伴って資料もかえました",
+                "会議の時間の変更に伴ってしりょうも変えました",
+                "会議の時間の変更に伴ってしりょうもかえました",
+                "会議の時間の変更にともなって資料も変えました",
+                "会議の時間の変更にともなって資料もかえました",
+                "会議の時間の変更にともなってしりょうも変えました",
+                "会議の時間の変更にともなってしりょうもかえました",
+                "会議の時間のへんこうに伴って資料も変えました",
+                "会議の時間のへんこうに伴って資料もかえました",
+                "会議の時間のへんこうに伴ってしりょうも変えました",
+                "会議の時間のへんこうに伴ってしりょうもかえました",
+                "会議の時間のへんこうにともなって資料も変えました",
+                "会議の時間のへんこうにともなって資料もかえました",
+                "会議の時間のへんこうにともなってしりょうも変えました",
+                "会議の時間のへんこうにともなってしりょうもかえました",
+                "会議のじかんの変更に伴って資料も変えました",
+                "会議のじかんの変更に伴って資料もかえました",
+                "会議のじかんの変更に伴ってしりょうも変えました",
+                "会議のじかんの変更に伴ってしりょうもかえました",
+                "会議のじかんの変更にともなって資料も変えました",
+                "会議のじかんの変更にともなって資料もかえました",
+                "会議のじかんの変更にともなってしりょうも変えました",
+                "会議のじかんの変更にともなってしりょうもかえました",
+                "会議のじかんのへんこうに伴って資料も変えました",
+                "会議のじかんのへんこうに伴って資料もかえました",
+                "会議のじかんのへんこうに伴ってしりょうも変えました",
+                "会議のじかんのへんこうに伴ってしりょうもかえました",
+                "会議のじかんのへんこうにともなって資料も変えました",
+                "会議のじかんのへんこうにともなって資料もかえました",
+                "会議のじかんのへんこうにともなってしりょうも変えました",
+                "会議のじかんのへんこうにともなってしりょうもかえました",
+                "かいぎの時間の変更に伴って資料も変えました",
+                "かいぎの時間の変更に伴って資料もかえました",
+                "かいぎの時間の変更に伴ってしりょうも変えました",
+                "かいぎの時間の変更に伴ってしりょうもかえました",
+                "かいぎの時間の変更にともなって資料も変えました",
+                "かいぎの時間の変更にともなって資料もかえました",
+                "かいぎの時間の変更にともなってしりょうも変えました",
+                "かいぎの時間の変更にともなってしりょうもかえました",
+                "かいぎの時間のへんこうに伴って資料も変えました",
+                "かいぎの時間のへんこうに伴って資料もかえました",
+                "かいぎの時間のへんこうに伴ってしりょうも変えました",
+                "かいぎの時間のへんこうに伴ってしりょうもかえました",
+                "かいぎの時間のへんこうにともなって資料も変えました",
+                "かいぎの時間のへんこうにともなって資料もかえました",
+                "かいぎの時間のへんこうにともなってしりょうも変えました",
+                "かいぎの時間のへんこうにともなってしりょうもかえました",
+                "かいぎのじかんの変更に伴って資料も変えました",
+                "かいぎのじかんの変更に伴って資料もかえました",
+                "かいぎのじかんの変更に伴ってしりょうも変えました",
+                "かいぎのじかんの変更に伴ってしりょうもかえました",
+                "かいぎのじかんの変更にともなって資料も変えました",
+                "かいぎのじかんの変更にともなって資料もかえました",
+                "かいぎのじかんの変更にともなってしりょうも変えました",
+                "かいぎのじかんの変更にともなってしりょうもかえました",
+                "かいぎのじかんのへんこうに伴って資料も変えました",
+                "かいぎのじかんのへんこうに伴って資料もかえました",
+                "かいぎのじかんのへんこうに伴ってしりょうも変えました",
+                "かいぎのじかんのへんこうに伴ってしりょうもかえました",
+                "かいぎのじかんのへんこうにともなって資料も変えました",
+                "かいぎのじかんのへんこうにともなって資料もかえました",
+                "かいぎのじかんのへんこうにともなってしりょうも変えました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "会議の時間が変更に伴って、資料も変えました。"
+              ],
+              "feedback": "会議の時間の変更に伴って、資料も変えました。\n随着会议时间的变更，资料也改了。\n「に伴って」前面是名词「変更」时，要用「時間の変更」这样的名词短语，不能用「が」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:7b7909ec0ea0843c3822b2c9295ce2c5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "quote": "時間が変更に伴って"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1312820:しりょう:jmdict:1312820:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1510650:かえる:jmdict:1510650:sense:1",
+                  "word:jmdict:1511040:へんこう:jmdict:1511040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:ni_tomonatte"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "business_mail"
+              }
+            },
+            {
+              "prompt": "これは、社会の変化に伴って問題です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "これは、社会の変化に伴う問題です",
+              "accepted_answers": [
+                "これは、社会の変化に伴う問題です",
+                "これは、しゃかいのへんかにともなうもんだいです",
+                "これは社会の変化に伴うもんだいです",
+                "これは社会の変化にともなう問題です",
+                "これは社会の変化にともなうもんだいです",
+                "これは社会のへんかに伴う問題です",
+                "これは社会のへんかに伴うもんだいです",
+                "これは社会のへんかにともなう問題です",
+                "これは社会のへんかにともなうもんだいです",
+                "これはしゃかいの変化に伴う問題です",
+                "これはしゃかいの変化に伴うもんだいです",
+                "これはしゃかいの変化にともなう問題です",
+                "これはしゃかいの変化にともなうもんだいです",
+                "これはしゃかいのへんかに伴う問題です",
+                "これはしゃかいのへんかに伴うもんだいです",
+                "これはしゃかいのへんかにともなう問題です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "これは、社会の変化に伴って問題です。"
+              ],
+              "feedback": "これは、社会の変化に伴う問題です。\n这是伴随社会变化而来的问题。\n后面紧接名词「問題」，要用修饰名词的「に伴う」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8c40b3a68e7ec744539950622a87347c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 15,
+                    "quote": "に伴って問題"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1322700:しゃかい:jmdict:1322700:sense:1",
+                  "word:jmdict:1510890:へんか:jmdict:1510890:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:ni_tomonatte"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "news_report"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3463,6 +3894,30 @@
                 "meaning": "疑问"
               }
             ]
+          },
+          "6bc7fc3c3973adeca1f7246f9e6ee5e4ca3c79ac465a252285df567cedd3de0b": {
+            "background_glosses": []
+          },
+          "12c9e21de01a76c467738511daecf82debf10a70c56ee82db9daff9dfe88d584": {
+            "background_glosses": []
+          },
+          "8050784ec350031db2bd393ce935bd7cfa5de4f96e91b019a8af73887e7ed6b3": {
+            "background_glosses": []
+          },
+          "bf7376fc8b457900747e5146c6f55922ff696f6d586a9b1fccf76221e0fbff31": {
+            "background_glosses": []
+          },
+          "81ebee1a1285178f7221ac833602557bd1e39667429aec008db6ba2b849fad9e": {
+            "background_glosses": []
+          },
+          "269cb8158ff1c13df8105dc704ea75ef90278f8061cc05b4a7df408046422b75": {
+            "background_glosses": []
+          },
+          "946cb936e7a86947a7b7b0589fa625178527666afe5244bb8156f3cd83cf1312": {
+            "background_glosses": []
+          },
+          "a9accc5d43fe10382e9a2202ec3a42645af0461eccbfd9679dd3e8ed634c467e": {
+            "background_glosses": []
           }
         }
       }

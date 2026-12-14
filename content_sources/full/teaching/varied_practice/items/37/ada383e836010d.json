@@ -430,6 +430,92 @@
                 "reviewed": true,
                 "scenario_id": "clinic_hospital"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "くすり",
+              "task": "「くすり」在本课中的意思是？",
+              "answer": "药",
+              "choices": [
+                "药",
+                "水（尤指凉水）",
+                "医生",
+                "茶"
+              ],
+              "option_notes": {
+                "药": "正确：「くすり」（薬）在本课中的意思是“药”。",
+                "水（尤指凉水）": "“水”是「水（みず）」。",
+                "医生": "“医生”是「医者（いしゃ）」。",
+                "茶": "“茶”是「お茶（おちゃ）」。"
+              },
+              "feedback": "くすり＝薬（药）\n例：水で薬を飲みます。（用水吃药。）\n读训读「くすり」；注意日语“吃药（内服药）”固定搭配动词「飲む」（薬を飲む），不说“薬を食べる”！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:7ab8d9f377e81e7f3074982b295c4581",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "くすり"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "水でくすりを飲みます。",
+              "task": "句中「くすり」在本课中的意思是？",
+              "answer": "药",
+              "choices": [
+                "药",
+                "水（尤指凉水）",
+                "医生",
+                "茶"
+              ],
+              "option_notes": {
+                "药": "正确：「くすり」（薬）在本课中的意思是“药”。",
+                "水（尤指凉水）": "“水”是「水（みず）」。",
+                "医生": "“医生”是「医者（いしゃ）」。",
+                "茶": "“茶”是「お茶（おちゃ）」。"
+              },
+              "feedback": "水でくすりを飲みます。\n用水吃药。\n「くすり」（写作「薬」）在本课中表示“药”。读训读「くすり」；注意日语“吃药（内服药）”固定搭配动词「飲む」（薬を飲む），不说“薬を食べる”！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:3720c12878ad7f92962437142eeee0b4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "くすり"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -2427,6 +2513,38 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "药",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "くすり",
+              "accepted_answers": [
+                "くすり"
+              ],
+              "choices": [],
+              "feedback": "薬：くすり\n三拍訓読「くすり」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:4f4f449a1129e62324a4df9ed3224c40",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "药"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -2474,7 +2592,13 @@
             "background_glosses": []
           },
           "9c206178159b6de6ecc84273a51dd5db97db66913204d3421dd314301159fd68": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "薬": "正确：句中「くすり」写作「薬」（药）。",
+              "医者": "「医者」读作「いしゃ」（医生），不是「くすり」的写法。",
+              "水": "「水」读作「みず」（水），不是「くすり」的写法。",
+              "昼": "「昼」读作「ひる」（中午），不是「くすり」的写法。"
+            }
           },
           "20879b8723fe7dfbf49147138a58657305969432e2a0184a21f3377ac69009ec": {
             "background_glosses": [
@@ -2504,7 +2628,13 @@
             "background_glosses": []
           },
           "2e68ad33fd1544e159b916b4bfdb1c4ee16b6651666154d3fbb3210ecf1c4683": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "薬": "正确：句中「くすり」写作「薬」（药）。",
+              "医者": "「医者」读作「いしゃ」（医生），不是「くすり」的写法。",
+              "水": "「水」读作「みず」（水），不是「くすり」的写法。",
+              "昼": "「昼」读作「ひる」（中午），不是「くすり」的写法。"
+            }
           },
           "4b9e10a8cad00c8be911dfee28ce5eb3323d8f9bb7e14b0c202d0eaf5c6b8676": {
             "background_glosses": []
@@ -2516,7 +2646,13 @@
             "background_glosses": []
           },
           "186bd5c9ba90d80f8f019bf616056944fca8e908e01d59247d5457d6c7bd8c34": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "薬": "正确：句中「くすり」写作「薬」（药）。",
+              "医者": "「医者」读作「いしゃ」（医生），不是「くすり」的写法。",
+              "水": "「水」读作「みず」（水），不是「くすり」的写法。",
+              "昼": "「昼」读作「ひる」（中午），不是「くすり」的写法。"
+            }
           },
           "7eacc3d2ea0dbc8f13f19f5ee3d760aa7b950345bce36ab7e0f3d8a956b823f9": {
             "background_glosses": []
@@ -2528,7 +2664,13 @@
             "background_glosses": []
           },
           "78f85949cbf633b1d1e409fd86b140e23856750700f08cfceed3724a44cfd225": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "薬": "正确：句中「くすり」写作「薬」（药）。",
+              "医者": "「医者」读作「いしゃ」（医生），不是「くすり」的写法。",
+              "水": "「水」读作「みず」（水），不是「くすり」的写法。",
+              "昼": "「昼」读作「ひる」（中午），不是「くすり」的写法。"
+            }
           },
           "f5525c37d23b2a1686e1196ee6038f64ac0bd87eb68d84e2b48a2f8c8d78f9e9": {
             "background_glosses": []
@@ -2606,6 +2748,15 @@
             "background_glosses": []
           },
           "4a6dc2089c765ca8263e12a12a1005bb16a72857b915f2591a25641023ba5599": {
+            "background_glosses": []
+          },
+          "0a72f9f9e0c0672ba1344132ec81a5ae3f1a195db2afea89c88bb2479fc45365": {
+            "background_glosses": []
+          },
+          "c2fa067178f831067b7cf508f56c819580c940a722ad9f8b6f1b244475b9c002": {
+            "background_glosses": []
+          },
+          "f984a06aa548bea97422d2a016aefbdf342ee2aa6c286f9b4aff335f416dcd78": {
             "background_glosses": []
           }
         },

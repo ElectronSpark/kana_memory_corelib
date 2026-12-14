@@ -266,6 +266,110 @@
                   "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
                 ]
               }
+            },
+            {
+              "prompt": "彼はにほんごの学生です。",
+              "task": "选出标记词的写法。",
+              "answer": "日本語",
+              "choices": [
+                "先生",
+                "学校",
+                "友達",
+                "日本語"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "彼は日本語の学生です。\n他是学日语的学生。\nにほんご写作「日本語」；先生＝せんせい，学生＝がくせい，友達＝ともだち。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:c3af71c16920588454af4dc8f93b1245",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "にほんご"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              },
+              "option_notes": {
+                "先生": "「先生」读作「せんせい」（老师），不是「にほんご」的写法。",
+                "学校": "「学校」读作「がっこう」（学校），不是「にほんご」的写法。",
+                "友達": "「友達」读作「ともだち」（朋友），不是「にほんご」的写法。",
+                "日本語": "正确：句中「にほんご」写作「日本語」（日语）。"
+              }
+            },
+            {
+              "prompt": "にほんごの本を買いました。",
+              "task": "选出标记词的写法。",
+              "answer": "日本語",
+              "choices": [
+                "日本語",
+                "今日",
+                "英語",
+                "名前"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "日本語の本を買いました。\n买了日语书。\n「日本語」表示“日语”，对应句中的「にほんご」；「今日」是“今天”，「英語」是“英语”，「本」是“书”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:c42586d1622ddbaa295d446993728046",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "にほんご"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1174420:えいご:jmdict:1174420:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true,
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ]
+              },
+              "option_notes": {
+                "日本語": "正确：句中「にほんご」写作「日本語」（日语）。",
+                "今日": "「今日」读作「きょう」（今天），不是「にほんご」的写法。",
+                "英語": "「英語」读作「えいご」（英语），不是「にほんご」的写法。",
+                "名前": "「名前」读作「なまえ」（名字；姓名），不是「にほんご」的写法。"
+              }
             }
           ],
           "vocab_usage": [
@@ -1175,6 +1279,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "（　）は、ちょっと……。",
+              "task": "用本课表示“日语”的单词补全（可用汉字或平假名作答）。",
+              "answer": "日本語",
+              "accepted_answers": [
+                "日本語",
+                "にほんご",
+                "にっぽんご"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "日本語は、ちょっと……。\n日语嘛，我不太行……\n「〜はちょっと……」是委婉地说“不太行”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:43d663fa58f2c15dd92ec67eb14ce43f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
             }
           ],
           "vocab_meaning": [
@@ -1205,6 +1352,124 @@
                   }
                 ],
                 "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "にほんご",
+              "task": "「にほんご」在本课中的意思是？",
+              "answer": "日语",
+              "choices": [
+                "日语",
+                "英语",
+                "日本",
+                "日本人"
+              ],
+              "option_notes": {
+                "日语": "正确：「にほんご」（日本語）在本课中的意思是“日语”。",
+                "英语": "“英语”是「英語（えいご）」。",
+                "日本": "国名“日本”是「日本（にほん）」。",
+                "日本人": "“日本人”是「日本人（にほんじん）」。"
+              },
+              "feedback": "にほんご＝日本語（日语）\n例：毎日、日本語を勉強します。（每天学习日语。）\n国名「日本（にほん）」加语言接尾词「語（ご）」构成「日本語（にほんご）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:96313fe271cc92067e87c33f4bbecfdf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "にほんご"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "学校でにほんごを勉強します。",
+              "task": "句中「にほんご」在本课中的意思是？",
+              "answer": "日语",
+              "choices": [
+                "日语",
+                "英语",
+                "日本",
+                "日本人"
+              ],
+              "option_notes": {
+                "日语": "正确：「にほんご」（日本語）在本课中的意思是“日语”。",
+                "英语": "“英语”是「英語（えいご）」。",
+                "日本": "国名“日本”是「日本（にほん）」。",
+                "日本人": "“日本人”是「日本人（にほんじん）」。"
+              },
+              "feedback": "学校でにほんごを勉強します。\n在学校学习日语。\n「にほんご」（写作「日本語」）在本课中表示“日语”。国名「日本（にほん）」加语言接尾词「語（ご）」构成「日本語（にほんご）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:60f234c7c822be69961516595c3d894f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "にほんご"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "日本語",
+              "task": "写出对应的日语假名读音。",
+              "answer": "にほんご",
+              "accepted_answers": [
+                "にほんご"
+              ],
+              "strict": true,
+              "feedback": "「日本語」的日语假名读音为「にほんご」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:9404a286b232b371a7eafcbd5d8609d8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "日本語"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
                 "reviewed": true
               }
             }
@@ -1278,7 +1543,13 @@
             "background_glosses": []
           },
           "a7760644cbd2c050f662118abbfc1684e307a43bb8b7f0605ce428499a24122d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "日本語": "正确：句中「にほんご」写作「日本語」（日语）。",
+              "先生": "「先生」读作「せんせい」（老师），不是「にほんご」的写法。",
+              "学生": "「学生」读作「がくせい」（学生），不是「にほんご」的写法。",
+              "友達": "「友達」读作「ともだち」（朋友），不是「にほんご」的写法。"
+            }
           },
           "780703ba0ab283a9986a96b48567a8e7aabb3bdd8d9b73bb6f5f95b608a4645c": {
             "background_glosses": [
@@ -1302,7 +1573,13 @@
             "background_glosses": []
           },
           "3ea17fa21ad3235a7c644f020d68492be54faece83bf69bd5f51981e7e1bf416": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "本": "「本」读作「ほん」（书；书籍），不是「にほんご」的写法。",
+              "英語": "「英語」读作「えいご」（英语），不是「にほんご」的写法。",
+              "今日": "「今日」读作「きょう」（今天），不是「にほんご」的写法。",
+              "日本語": "正确：句中「にほんご」写作「日本語」（日语）。"
+            }
           },
           "abf5cf1430cf30b4888e8519dc1d9573c89319ba9f9c92ebc268bdc2473f1f3c": {
             "background_glosses": [],
@@ -1321,6 +1598,33 @@
               "研究": "读作けんきゅう，意为“研究”，不是语言名称，不符合“表示日语”的题意。",
               "効果": "读作こうか，意为“效果”，通常不直接作「勉強しています」的对象，也不指日语。"
             }
+          },
+          "67c76b89af504a6424efaa721f76ee920661cfe47f67f9cd65d25c87dc35cc40": {
+            "background_glosses": [
+              {
+                "start": 5,
+                "end": 9,
+                "surface": "ちょっと",
+                "reading": "ちょっと",
+                "meaning": "一点",
+                "target_id": "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1"
+              }
+            ]
+          },
+          "342fdaf596435d674d96124c83af4cf3fc41abc3fca836e377bb2ba5ead481d5": {
+            "background_glosses": []
+          },
+          "b0d35a4984c8d02683c54b46f6a88ed9a5d650d60e2c37945a4482bfc2a8007c": {
+            "background_glosses": []
+          },
+          "e8bf86d0deebcb01fc824638c0f4a3037631d3eb2c3ec354a1f40c7b7d12d83c": {
+            "background_glosses": []
+          },
+          "b6d611a661e8a758c5ae03b9f272c8f3d239d3b50d79fe077037f6319fb19b3c": {
+            "background_glosses": []
+          },
+          "9a1476fe8c33083464a35f53d99d2ccfdffacd44ef02ca72f97cac134fbd8fc5": {
+            "background_glosses": []
           }
         },
         "history": {

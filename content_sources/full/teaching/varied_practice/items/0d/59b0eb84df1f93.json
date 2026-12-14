@@ -3916,6 +3916,48 @@
                 "reviewed": true,
                 "scenario_id": "omou_masu_error_corr"
               }
+            },
+            {
+              "prompt": "大学で英語を勉強しますと思います。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "だいがくでえいごをべんきょうしようとおもいます",
+              "accepted_answers": [
+                "だいがくでえいごをべんきょうしようとおもいます",
+                "大学で英語を勉強しようと思います"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "大学で英語を勉強しますと思います。"
+              ],
+              "feedback": "大学で英語を勉強しようと思います。\n我打算在大学学英语。\n「と思います」前面只能用普通体的意向形「勉強しよう」，不能直接把礼貌形「勉強します」接在前面。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8c258488985f76cd024017c07b15db20",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 16,
+                    "quote": "勉強しますと思います"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:intention:you_to_omou"
+                ],
+                "reviewed": true,
+                "scenario_id": "omou_masu_error_corr"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4426,6 +4468,9 @@
             "background_glosses": []
           },
           "0c0f22113fdfc8d84cc6874c598e2259bb0f7d20f7613daef7937f723e460146": {
+            "background_glosses": []
+          },
+          "607e368dd52afa44affc4045893ec42625106ba0492ee46ef3b2b455f79aade4": {
             "background_glosses": []
           }
         },

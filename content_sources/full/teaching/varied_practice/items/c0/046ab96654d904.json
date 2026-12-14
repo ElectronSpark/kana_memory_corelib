@@ -296,6 +296,154 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "店员问「袋いりますか」，你不需要袋子回「大丈夫です」。对不对？",
+              "task": "这种说法对不对？",
+              "answer": "对，礼貌婉拒不需要袋子",
+              "choices": [
+                "对，礼貌婉拒不需要袋子",
+                "不对，这样回表示要两个袋子",
+                "不对，只能沉默摇头不说话"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，礼貌婉拒不需要袋子": "「大丈夫です」在结账时常作礼貌婉拒，表示不用袋子。",
+                "不对，这样回表示要两个袋子": "需要袋子应说「お願いします」，「大丈夫です」是不用。",
+                "不对，只能沉默摇头不说话": "清楚说一句「大丈夫です」比光摇头更礼貌明确。"
+              },
+              "feedback": "A：袋いりますか。　B：いえ、大丈夫です。\nA：需要塑料袋吗？　B：不用了。\n不需要购物袋时，回复「大丈夫です」最简单自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:f8b205b328ab8526b3bee4f6f9357569",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:daijoubu_desu"
+                ],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "你作为顾客想向店员要袋子，对店员问「袋いりますか」。对不对？",
+              "task": "这种说法对不对？",
+              "answer": "不对，这是店员问顾客的话",
+              "choices": [
+                "对，顾客主动要袋子这样问",
+                "不对，这是店员问顾客的话",
+                "对，意思是问袋子多少钱"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，这是店员问顾客的话": "顾客要袋子应说「お願いします」或「ください」，不能反问店员。",
+                "对，顾客主动要袋子这样问": "这样问等于反问“店员你需要袋子吗”，角色说反了。",
+                "对，意思是问袋子多少钱": "问价钱是「いくらですか」，这句只是问需不需要。"
+              },
+              "feedback": "すみません、袋をお願いします。\n打扰一下，麻烦给我一个袋子。\n「袋いりますか」是店员问顾客的句子，顾客只需听懂并回应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:7b1c199be421eb126ec7dcdcaf121944",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 24,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "店员问「袋いりますか」，要袋子怎么回？",
+              "task": "选出符合题意的说法。",
+              "answer": "お願いします",
+              "choices": [
+                "お願いします",
+                "大丈夫です",
+                "すみません"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "お願いします": "要袋子说「お願いします」，礼貌又清楚。",
+                "大丈夫です": "便利店场景里「大丈夫です」指不用，意思相反。",
+                "すみません": "单说不好意思，店员分不清要不要袋子。"
+              },
+              "feedback": "A：袋いりますか。　B：お願いします。\nA：需要袋子吗？　B：麻烦给我一个。\n要袋子回「お願いします」，不用回「大丈夫です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:fc6ecfa61e4bc67368c4b3dda2d96eed",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:daijoubu_desu",
+                  "grammar:expression:onegai_shimasu",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "在「袋いりますか」里，「いります」是什么意思？",
+              "task": "选出符合题意的说法。",
+              "answer": "表示“需要”，不是“在”",
+              "choices": [
+                "表示“在里面”，指袋中有人",
+                "表示“需要”，不是“在”",
+                "表示“进入”，指请进店里"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示“需要”，不是“在”": "这里的动词是表示“需要”的「いる」，整句问要不要袋子。",
+                "表示“在里面”，指袋中有人": "字典形虽同为「いる」，但“存在”的礼貌形是「います」，并非「いります」。",
+                "表示“进入”，指请进店里": "“进入”是「入ります」，读音和含义都与本句不同。"
+              },
+              "feedback": "袋いりますか。\n需要塑料袋吗？\n句中「いります」意为“需要”，听到后别和表示存在的「います」混淆。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:b76c61164f9aceb85c88cc41341f208d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "quote": "袋いりますか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru"
+                ],
+                "reviewed": true,
+                "scenario_id": "customer_service"
+              }
             }
           ]
         },
@@ -322,6 +470,18 @@
             "background_glosses": []
           },
           "b46d69ccaac0cada2118ddb9f17bb7ffc39b1cf4dbf435161cca9e0098b3f087": {
+            "background_glosses": []
+          },
+          "499542b8a8fd6cb16b160cfd5647fb629959b787f93abfa038a76fd061a4201b": {
+            "background_glosses": []
+          },
+          "7753d8c61c7e30fdfb8e6992d9134d15faca9df0fa94d5f61ac94cf07c9f3a16": {
+            "background_glosses": []
+          },
+          "3895aa8dccbde4e10c404f5b65c4b3d7ce7a8549d4a0c0843737b166d4bbd63f": {
+            "background_glosses": []
+          },
+          "8d267193e2305ce9219ab9c6091c0b61de5baebd8366731e1ce32289d6e2ea23": {
             "background_glosses": []
           }
         },

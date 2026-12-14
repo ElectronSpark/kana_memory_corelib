@@ -133,6 +133,52 @@
                 "reviewed": true,
                 "scenario_id": "l1b_u217_w"
               }
+            },
+            {
+              "prompt": "きょねんの夏、家族と海へ行きました。",
+              "task": "选出标记词的写法。",
+              "answer": "去年",
+              "choices": [
+                "去年",
+                "今年",
+                "昨日",
+                "今日"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "去年": "句中「きょねん」（去年）写作「去年」。",
+                "今年": "这个词读作「ことし」，表示今年，不是「きょねん」。",
+                "昨日": "「昨日」读作「きのう」，表示昨天，与「きょねん」不同。",
+                "今日": "「今日」读作「きょう」，表示今天，不符合句中读音。"
+              },
+              "feedback": "「きょねん」写作「去年」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:f7255194de7269ac6bc34e93ec8c9f87",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "きょねん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1231690:きょねん:jmdict:1231690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l1b_u217_w"
+              }
             }
           ],
           "vocab_usage": [
@@ -550,6 +596,38 @@
                 "scenario_id": "l1b_u217_w"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "去年",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "きょねん",
+              "accepted_answers": [
+                "きょねん"
+              ],
+              "strict": true,
+              "feedback": "「去年」意思是“去年”，日语读音为「きょねん」。\n共 3 拍（きょ・ね・ん）：「去」读短音「きょ」，绝对没有长音「う」（区别于「今日（きょう）」）！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:49f16cb176ecaed4c559906848f5e8e3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "去年"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1231690:きょねん:jmdict:1231690:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -590,6 +668,12 @@
             "background_glosses": []
           },
           "d1242bcee7f5939c01235a6834aa7fd800a9395ad851532e126aae1f4129eb60": {
+            "background_glosses": []
+          },
+          "ead5fc5961dd30264741bf4cbb3f528d93d2ee265c49ec6602b95b228bf65fd8": {
+            "background_glosses": []
+          },
+          "31b0c5002b3b55be0c3c153fe18388699f69edf3e66c9d9069cac34b8381fff3": {
             "background_glosses": []
           }
         }

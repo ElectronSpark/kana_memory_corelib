@@ -102,6 +102,108 @@
                 "夜": "这个字读作「よる」，意思是夜间，汉字读法不是「ばん」。",
                 "朝": "这个字读作「あさ」，意思是早上，与「早く寝ました」（早早睡了）时点不符。"
               }
+            },
+            {
+              "prompt": "ばんに友達から電話がありました。",
+              "task": "选出标记词的写法。",
+              "answer": "晩",
+              "choices": [
+                "朝",
+                "晩ご飯",
+                "夜",
+                "晩"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "晩に友達から電話がありました。\n晚上朋友打来了电话。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:9ac54c42322291c25d470fa98b717832",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "ばん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:existence",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1601340:ばんごはん:jmdict:1601340:sense:1"
+                ],
+                "reviewed": true,
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1482110:ばん:jmdict:1482110:sense:1"
+                ]
+              },
+              "option_notes": {
+                "朝": "「朝」读作「あさ」，意思是“早上”，不是表示晚上的「ばん」。",
+                "晩ご飯": "「晩ご飯」读作「ばんごはん」，意思是“晚饭”，带了「ご飯」并不是单字「ばん」。",
+                "夜": "这个字读作「よる」，虽然也指夜间，但读音并不是「ばん」。",
+                "晩": "句中「ばん」（晚上）写作「晩」。"
+              }
+            },
+            {
+              "prompt": "そのばんは早く寝ました。",
+              "task": "选出标记词的写法。",
+              "answer": "晩",
+              "choices": [
+                "晩ご飯",
+                "夜",
+                "晩",
+                "朝"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "その晩は早く寝ました。\n那天晚上很早就睡了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:ee1c3409c86eeedfb865abb0a16f09d3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "ばん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1601340:ばんごはん:jmdict:1601340:sense:1"
+                ],
+                "reviewed": true,
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1482110:ばん:jmdict:1482110:sense:1"
+                ]
+              },
+              "option_notes": {
+                "晩ご飯": "「晩ご飯」读作「ばんごはん」，指吃的晚饭，不能放在「その〜は早く寝ました」中。",
+                "夜": "这个字读作「よる」，意思是夜间，汉字读法不是「ばん」。",
+                "晩": "句中「ばん」（晚上）写作「晩」。",
+                "朝": "「朝」读作「あさ」，意思是早上，与「早く寝ました」（早早睡了）时点不符。"
+              }
             }
           ],
           "vocab_usage": [
@@ -716,6 +818,38 @@
                 "scenario_id": "evening_call"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "晩",
+              "task": "写出该词（名词“晚上”）对应的日语平假名读音。",
+              "answer": "ばん",
+              "accepted_answers": [
+                "ばん"
+              ],
+              "strict": true,
+              "feedback": "「晩」意思是“晚上”，本课目标读音为「ばん」。\n通用音读 2 拍「ばん」（ば・ん，首拍浊音）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:e76d47616b332e56217e2fde0dbeda93",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "晩"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1482110:ばん:jmdict:1482110:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -768,6 +902,15 @@
             "background_glosses": []
           },
           "a6b9a46af65537e03ad9ef3d4e7571153cf6f4e74fd98e6e8c18e8097494e216": {
+            "background_glosses": []
+          },
+          "09a3be73b8fa9260e2274cbb21597f2297e8c1638279d78a7df2366b2f8642b4": {
+            "background_glosses": []
+          },
+          "e64b2e4109a73a67500d45db1853882e0406146f142f4d473960aff0657561ce": {
+            "background_glosses": []
+          },
+          "17bffdb61dc3ae0a1796068be188843392dc90bb3f2a0130392e85bd1a175099": {
             "background_glosses": []
           }
         },

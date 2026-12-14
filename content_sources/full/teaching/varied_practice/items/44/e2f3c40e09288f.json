@@ -941,6 +941,46 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "discussion_opinion"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "初めての場所では、誰でも少し疲れるものだ。",
+              "task": "句中「疲れるものだ」表达怎样的语气？",
+              "answer": "道出人之常情与普遍规律（“本来就会……”）",
+              "choices": [
+                "道出人之常情与普遍规律（“本来就会……”）",
+                "命令对方立刻去休息",
+                "回忆自己昨天第一次去了那里",
+                "强烈否定有人会感到疲倦"
+              ],
+              "feedback": "初めての場所では、誰でも少し疲れるものだ。\n在初次去的地方，任谁都会有些累的（人之常情）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:e600117e00075ec7c07ef573277eb534",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 20,
+                    "quote": "疲れるものだ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1342550:はじめて:jmdict:1342550:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1483740:つかれる:jmdict:1483740:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:generalization:mono"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2583,6 +2623,158 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "advice_worries"
               }
+            },
+            {
+              "prompt": "年を取ると、昔のことをよく思い出すのものです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "年を取ると、昔のことをよく思い出すものです",
+              "accepted_answers": [
+                "年を取ると、昔のことをよく思い出すものです",
+                "としをとると、むかしのことをよくおもいだすものです",
+                "年を取ると昔のことをよくおもいだすものです",
+                "年を取るとむかしのことをよく思い出すものです",
+                "年を取るとむかしのことをよくおもいだすものです",
+                "年をとると昔のことをよく思い出すものです",
+                "年をとると昔のことをよくおもいだすものです",
+                "年をとるとむかしのことをよく思い出すものです",
+                "年をとるとむかしのことをよくおもいだすものです",
+                "としを取ると昔のことをよく思い出すものです",
+                "としを取ると昔のことをよくおもいだすものです",
+                "としを取るとむかしのことをよく思い出すものです",
+                "としを取るとむかしのことをよくおもいだすものです",
+                "としをとると昔のことをよく思い出すものです",
+                "としをとると昔のことをよくおもいだすものです",
+                "としをとるとむかしのことをよく思い出すものです",
+                "としをとるとむかしのことをよくおもい出すものです",
+                "としをとるとむかしのことをよく思いだすものです",
+                "としをとると昔のことをよくおもい出すものです",
+                "としをとると昔のことをよく思いだすものです",
+                "としを取るとむかしのことをよくおもい出すものです",
+                "としを取るとむかしのことをよく思いだすものです",
+                "としを取ると昔のことをよくおもい出すものです",
+                "としを取ると昔のことをよく思いだすものです",
+                "年をとるとむかしのことをよくおもい出すものです",
+                "年をとるとむかしのことをよく思いだすものです",
+                "年をとると昔のことをよくおもい出すものです",
+                "年をとると昔のことをよく思いだすものです",
+                "年を取るとむかしのことをよくおもい出すものです",
+                "年を取るとむかしのことをよく思いだすものです",
+                "年を取ると昔のことをよくおもい出すものです",
+                "年を取ると昔のことをよく思いだすものです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "年を取ると、昔のことをよく思い出すのものです。"
+              ],
+              "feedback": "年を取ると、昔のことをよく思い出すものです。\n人上了年纪，就常常会想起以前的事。\n动词辞书形直接接「ものです」，中间不加「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:f30220ff8b2a0dd581aa9575b49ba876",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 22,
+                    "quote": "思い出すのものです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conditional:to",
+                  "grammar:copula:polite",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1309260:おもいだす:jmdict:1309260:sense:1",
+                  "word:jmdict:1326980:とる:jmdict:1326980:sense:1",
+                  "word:jmdict:1382370:むかし:jmdict:1382370:sense:1",
+                  "word:jmdict:1468060:とし:jmdict:1468060:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:generalization:mono"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "memories_past"
+              }
+            },
+            {
+              "prompt": "初めての場所は、少し怖いなものです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "初めての場所は、少し怖いものです",
+              "accepted_answers": [
+                "初めての場所は、少し怖いものです",
+                "はじめてのばしょは、すこしこわいものです",
+                "初めての場所は少しこわいものです",
+                "初めての場所はすこし怖いものです",
+                "初めての場所はすこしこわいものです",
+                "初めてのばしょは少し怖いものです",
+                "初めてのばしょは少しこわいものです",
+                "初めてのばしょはすこし怖いものです",
+                "初めてのばしょはすこしこわいものです",
+                "はじめての場所は少し怖いものです",
+                "はじめての場所は少しこわいものです",
+                "はじめての場所はすこし怖いものです",
+                "はじめての場所はすこしこわいものです",
+                "はじめてのばしょは少し怖いものです",
+                "はじめてのばしょは少しこわいものです",
+                "はじめてのばしょはすこし怖いものです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "初めての場所は、少し怖いなものです。"
+              ],
+              "feedback": "初めての場所は、少し怖いものです。\n第一次去的地方，总是有点可怕的。\nい形容词直接接「ものです」，不加「な」：怖い＋ものです。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:0db4b63ef8da331a6313633c8d9b74b6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 17,
+                    "quote": "怖いなものです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1342550:はじめて:jmdict:1342550:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1593480:こわい:jmdict:1593480:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:generalization:mono"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "advice_worries"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2915,6 +3107,15 @@
                 "meaning": "积累"
               }
             ]
+          },
+          "f9f70db15fa9c7a942cfe294acd34576720d176d2c22d3726b7d93696d4e0b2c": {
+            "background_glosses": []
+          },
+          "54605464dfa79bf43c2752225777eac2e73bad17811629b5986e6362993b59c4": {
+            "background_glosses": []
+          },
+          "5f908f705466265e685e177cdc01ac82e31fcbb40db5a17f2b49276597f3d30c": {
+            "background_glosses": []
           }
         }
       }

@@ -4852,6 +4852,191 @@
                 "reviewed": true,
                 "scenario_id": "future_dreams"
               }
+            },
+            {
+              "prompt": "昨日はあの店のケーキが食べたいでした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "昨日はあの店のケーキが食べたかったです",
+              "accepted_answers": [
+                "昨日はあの店のケーキが食べたかったです",
+                "きのうはあのみせのケーキがたべたかったです",
+                "昨日はあの店のケーキがたべたかったです",
+                "昨日はあのみせのケーキが食べたかったです",
+                "昨日はあのみせのケーキがたべたかったです",
+                "きのうはあの店のケーキが食べたかったです",
+                "きのうはあの店のケーキがたべたかったです",
+                "きのうはあのみせのケーキが食べたかったです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "昨日はあの店のケーキが食べたいでした。"
+              ],
+              "feedback": "昨日はあの店のケーキが食べたかったです。\n昨天很想吃那家店的蛋糕。\nたい按い形容词变过去：たかった＋です，不能说「たいでした」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:271b53d796cedac1b677d89b831c1e98",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 18,
+                    "quote": "いでした"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:past",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:desire:tai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "旅行では、きれいな海で泳ぐたいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "旅行では、きれいな海で泳ぎたいです",
+              "accepted_answers": [
+                "旅行では、きれいな海で泳ぎたいです",
+                "旅行ではきれいな海で泳ぎたいです",
+                "りょこうでは、きれいなうみでおよぎたいです",
+                "りょこうではきれいなうみでおよぎたいです",
+                "旅行ではきれいな海でおよぎたいです",
+                "旅行ではきれいなうみで泳ぎたいです",
+                "旅行ではきれいなうみでおよぎたいです",
+                "りょこうではきれいな海で泳ぎたいです",
+                "りょこうではきれいな海でおよぎたいです",
+                "りょこうではきれいなうみで泳ぎたいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "旅行では、きれいな海で泳ぐたいです。"
+              ],
+              "feedback": "旅行では、きれいな海で泳ぎたいです。\n旅行时想在漂亮的海里游泳。\nたい接在ます形词干后：泳ぎ＋たい，不接词典形。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3a8dc507876cb36edb6367d5d6064be0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "ぐたい"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:location",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1174340:およぐ:jmdict:1174340:sense:1",
+                  "word:jmdict:1201190:うみ:jmdict:1201190:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:desire:tai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "travel_hotel"
+              }
+            },
+            {
+              "prompt": "私は会社では働きたいません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は会社では働きたくないです",
+              "accepted_answers": [
+                "私は会社では働きたくないです",
+                "わたしはかいしゃでははたらきたくないです",
+                "私は会社では働きたくありません",
+                "わたしはかいしゃでははたらきたくありません",
+                "私は会社でははたらきたくないです",
+                "私はかいしゃでは働きたくないです",
+                "私はかいしゃでははたらきたくないです",
+                "わたしは会社では働きたくないです",
+                "わたしは会社でははたらきたくないです",
+                "わたしはかいしゃでは働きたくないです",
+                "私は会社でははたらきたくありません",
+                "私はかいしゃでは働きたくありません",
+                "私はかいしゃでははたらきたくありません",
+                "わたしは会社では働きたくありません",
+                "わたしは会社でははたらきたくありません",
+                "わたしはかいしゃでは働きたくありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は会社では働きたいません。"
+              ],
+              "feedback": "私は会社では働きたくないです。\n我不想在公司上班。\nたい的否定是「たくない（です）」或「たくありません」，不能直接加「ません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:665d498c53c7bf0918ff7a47e24ce3e3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 13,
+                    "quote": "たいません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_de:location",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:desire:tai"
+                ],
+                "reviewed": true,
+                "scenario_id": "future_dreams"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -6282,6 +6467,15 @@
             "background_glosses": []
           },
           "72859c39043195f40bde81b876ad9f3b28db285589b30d93ce78a142e03ce446": {
+            "background_glosses": []
+          },
+          "86984cb0c9aa785a956f3581f3778ab30daa4debe157d6933c8f7eb2177859a4": {
+            "background_glosses": []
+          },
+          "bd0f27660793ecbe66d42eeb9c421f6e4c4bb6bc57f989681e453e5877275344": {
+            "background_glosses": []
+          },
+          "e2ab3fdf918b275fd46cee494f22006fe8fc6e75435ed95b59a34738c6d67e55": {
             "background_glosses": []
           }
         }

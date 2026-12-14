@@ -178,6 +178,76 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "meeting_work"
               }
+            },
+            {
+              "prompt": "仕事が進んで、田中さんは「うまくいった！」と笑った。",
+              "task": "这种说法对不对？",
+              "answer": "对，顺利推进这样说",
+              "choices": [
+                "对，顺利推进这样说",
+                "不对，只能用「上手だ」",
+                "不对，句意在抱怨好累"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，顺利推进这样说": "事情顺利完成时笑着说うまくいった很自然。",
+                "不对，只能用「上手だ」": "上手だ夸技能好，事情顺利正该用うまくいく。",
+                "不对，句意在抱怨好累": "うまくいった表达成功的喜悦，不是抱怨。"
+              },
+              "feedback": "仕事が進んで、田中さんは「うまくいった！」と笑った。\n工作顺利推进，田中笑着说“成功了！”。\n事情顺利时口语常用「うまくいった！」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:6ded7befdca7d67fdb4131647b8da27c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "quote": "うまくいった！"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "meeting_work"
+              }
+            },
+            {
+              "prompt": "道が分からないとき、山田さんは「うまくいきました。」と言った。",
+              "task": "这种说法对不对？",
+              "answer": "不对，问路不能这样用",
+              "choices": [
+                "不对，问路不能这样用",
+                "对，表正在去车站路上",
+                "不对，意思请人买车票"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，问路不能这样用": "うまくいきました意为顺利了，不用于问路。",
+                "对，表正在去车站路上": "うまくいく不表示去某地，只指事情顺利。",
+                "不对，意思请人买车票": "うまくいきました表成功顺利，无关买车票。"
+              },
+              "feedback": "道が分からないとき、山田さんは「うまくいきました。」と言った。\n迷路问路时不能用「うまくいきました」。\n它只形容事情顺利，不表走到某处。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:04f155ad16d9e59400f31f83ca1dcc78",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 25,
+                    "quote": "うまくいきました。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "asking_way"
+              }
             }
           ],
           "grammar_cloze": [
@@ -416,6 +486,12 @@
             "background_glosses": []
           },
           "f29ef9ef5b7501ed5474cc2bdd5b2ffeb581e0c1b44893691ab05a59aeb3919c": {
+            "background_glosses": []
+          },
+          "20cccf834e6bc662257343f320140af8f27a30fde64cc0ac80e5e594582a9f0a": {
+            "background_glosses": []
+          },
+          "5addf1a5e7c0f2c2f9475f77bb085b6ef54d7ae2faeda32206a4def512d6611f": {
             "background_glosses": []
           }
         }

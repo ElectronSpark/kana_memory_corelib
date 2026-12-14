@@ -2458,6 +2458,39 @@
               },
               "hint": "忘了把钥匙放哪儿了。（用「どこに置いたか」）",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "鍵を（　）忘れました。",
+              "task": "用假名补全句子。",
+              "answer": "どこにおいたか",
+              "accepted_answers": [
+                "どこにおいたか",
+                "どこに置いたか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "鍵をどこに置いたか忘れました。\n我忘了把钥匙放在哪儿了。\n过去动作的疑问嵌入「忘れました」前，用「どこに＋た形＋か」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:00072db40af80360c15ad07ad78de663",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "lost_and_found"
+              },
+              "hint": "忘了把钥匙放哪儿了。（用「疑问词＋过去普通形＋か」）",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_reorder": [
@@ -3494,6 +3527,244 @@
                 "reviewed": true,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "鍵をどこに置きましたか分かりません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "鍵をどこに置いたか分かりません",
+              "accepted_answers": [
+                "鍵をどこに置いたか分かりません",
+                "かぎをどこにおいたかわかりません",
+                "鍵をどこに置いたのか分かりません",
+                "かぎをどこにおいたのかわかりません",
+                "鍵をどこに置いたかわかりません",
+                "鍵をどこにおいたか分かりません",
+                "鍵をどこにおいたかわかりません",
+                "かぎをどこに置いたか分かりません",
+                "かぎをどこに置いたかわかりません",
+                "かぎをどこにおいたか分かりません",
+                "鍵をどこに置いたのかわかりません",
+                "鍵をどこにおいたのか分かりません",
+                "鍵をどこにおいたのかわかりません",
+                "かぎをどこに置いたのか分かりません",
+                "かぎをどこに置いたのかわかりません",
+                "かぎをどこにおいたのか分かりません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "鍵をどこに置きましたか分かりません。"
+              ],
+              "feedback": "鍵をどこに置いたか分かりません。\n不知道把钥匙放在哪里了。\n嵌入句中的问题不用礼貌形「置きましたか」，要用普通形：置いた＋か。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:f0c4ac23e67cfb1f4bc7babff4bd22dd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "置きましたか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masen",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1421850:おく:jmdict:1421850:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:embedded_question:ka"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "地図を見ても、駅がどこにある分かりません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "地図を見ても、駅がどこにあるか分かりません",
+              "accepted_answers": [
+                "地図を見ても、駅がどこにあるか分かりません",
+                "ちずをみても、えきがどこにあるかわかりません",
+                "地図を見ても、駅がどこにあるのか分かりません",
+                "ちずをみても、えきがどこにあるのかわかりません",
+                "地図を見ても駅がどこにあるかわかりません",
+                "地図を見てもえきがどこにあるか分かりません",
+                "地図を見てもえきがどこにあるかわかりません",
+                "地図をみても駅がどこにあるか分かりません",
+                "地図をみても駅がどこにあるかわかりません",
+                "地図をみてもえきがどこにあるか分かりません",
+                "地図をみてもえきがどこにあるかわかりません",
+                "ちずを見ても駅がどこにあるか分かりません",
+                "ちずを見ても駅がどこにあるかわかりません",
+                "ちずを見てもえきがどこにあるか分かりません",
+                "ちずを見てもえきがどこにあるかわかりません",
+                "ちずをみても駅がどこにあるか分かりません",
+                "ちずをみても駅がどこにあるかわかりません",
+                "ちずをみてもえきがどこにあるか分かりません",
+                "地図を見ても駅がどこにあるのかわかりません",
+                "地図を見てもえきがどこにあるのか分かりません",
+                "地図を見てもえきがどこにあるのかわかりません",
+                "地図をみても駅がどこにあるのか分かりません",
+                "地図をみても駅がどこにあるのかわかりません",
+                "地図をみてもえきがどこにあるのか分かりません",
+                "地図をみてもえきがどこにあるのかわかりません",
+                "ちずを見ても駅がどこにあるのか分かりません",
+                "ちずを見ても駅がどこにあるのかわかりません",
+                "ちずを見てもえきがどこにあるのか分かりません",
+                "ちずを見てもえきがどこにあるのかわかりません",
+                "ちずをみても駅がどこにあるのか分かりません",
+                "ちずをみても駅がどこにあるのかわかりません",
+                "ちずをみてもえきがどこにあるのか分かりません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "地図を見ても、駅がどこにある分かりません。"
+              ],
+              "feedback": "地図を見ても、駅がどこにあるか分かりません。\n就算看了地图，也不知道车站在哪里。\n问题「どこにある」要加「か」才能放进句子，作「分かりません」的内容。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:6c8e55bfe29f4edd8806e52df8943f3c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "quote": "どこにある"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:verb:masen",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1421290:ちず:jmdict:1421290:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:embedded_question:ka"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "asking_way"
+              }
+            },
+            {
+              "prompt": "あの人が誰ですか知りません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "あのひとがだれかしりません",
+              "accepted_answers": [
+                "あのひとがだれかしりません",
+                "あの人が誰か知りません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "あの人が誰ですか知りません。"
+              ],
+              "feedback": "あの人が誰か知りません。\n我不知道那个人是谁。\n嵌入疑问内部不保留礼貌体「です」，名词直接接「か」（也不加「だ」）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:01d268f7934dbc77857fcd78f7236828",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "誰ですか"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:embedded_question:ka"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
+            },
+            {
+              "prompt": "次の電車がいつ来ますか分かりません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "つぎのでんしゃがいつくるかわかりません",
+              "accepted_answers": [
+                "つぎのでんしゃがいつくるかわかりません",
+                "次の電車がいつ来るか分かりません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "次の電車がいつ来ますか分かりません。"
+              ],
+              "feedback": "次の電車がいつ来るか分かりません。\n不知道下一班电车什么时候来。\n嵌入句中时，动词要把「来ますか」改为普通形「来るか」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:78a9384569d005cf79f4ea6b9f07c8e1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "来ますか"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:embedded_question:ka"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3813,6 +4084,45 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "shopping_money"
               }
+            },
+            {
+              "prompt": "先生は、昨日誰が本を（　）聞きました。",
+              "task": "补全句子：读了（把「読む」变成过去普通形再接嵌入疑问助词，用假名作答）",
+              "answer": "よんだか",
+              "accepted_answers": [
+                "よんだか",
+                "読んだか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生は、昨日誰が本を読んだか聞きました。\n老师问了昨天谁读了书。\n过去时态的嵌入疑问用「た形＋か」，即「読んだか」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:607e14893257951993339c7866146f44",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 19,
+                    "quote": "先生は、昨日誰が本を（　）聞きました。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:embedded_question:ka"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
             }
           ]
         },
@@ -4082,6 +4392,24 @@
             "background_glosses": []
           },
           "a46e09c596344854f2e53b318776db7b360db34e7ea190683675f4e20fd0b3a1": {
+            "background_glosses": []
+          },
+          "2e8ef29f9661acc46dffc98ea556189f86032a9f1198537245c89780be1d78aa": {
+            "background_glosses": []
+          },
+          "db41e446439795bf09ce17741fe9fc33eda5b32bcf411ed6f00be03f6c8ce210": {
+            "background_glosses": []
+          },
+          "7dd842be327e1ca5ec8e5f073c7c833e34d4193c11f47d28a9fab0faa9d78eb8": {
+            "background_glosses": []
+          },
+          "9997a88fe866955dead881621849ed198886e7c3af9714f4771516d658ca89b3": {
+            "background_glosses": []
+          },
+          "c9e733f16985a06c59a7e8646249a6b3f4cf0811a6871e4bbf65b8e5376f7c5c": {
+            "background_glosses": []
+          },
+          "7a6eb8d90fda0e68bf10bdb0d2d0a56692c2550f11fa2c3f82913fc9964571bc": {
             "background_glosses": []
           }
         },

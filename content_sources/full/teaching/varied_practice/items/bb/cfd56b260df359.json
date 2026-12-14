@@ -954,6 +954,66 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "先生が学生に話をしました。ご自身の経験について詳しく話されました。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "抬高老师“讲述”这一动作，表达敬意",
+              "choices": [
+                "抬高老师“讲述”这一动作，表达敬意",
+                "老师的经历被学生讲了出来",
+                "老师能讲自己的经历，但这次没讲",
+                "有人强迫老师开口讲述自己的经历"
+              ],
+              "feedback": "本句中：抬高老师“讲述”这一动作，表达敬意。\nれる／られる也可以抬高做动作的人：先生が話される。形态与受身相同，须核对动作是主体自己做，还是主体被别人作用。\n老师向学生作了讲述，详细谈了自己的经历；后一句使用尊敬表达。\n称呼为先生并不足以单独判尊敬：先生が生徒に質問された也可能是老师被学生提问。不要把同形自动当受身或可能。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6a9ec04e591199f8aa9ae936e94cb7e7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 32,
+                    "quote": "話されました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "挨拶をする担当は部長です。明日の式典で挨拶をされます。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "抬高部长“致辞”这一动作，表达敬意",
+              "choices": [
+                "抬高部长“致辞”这一动作，表达敬意",
+                "部长受到别人的致辞问候",
+                "部长能致辞，但明天不致辞",
+                "有人强迫部长在式典上开口致辞"
+              ],
+              "feedback": "本句中：抬高部长“致辞”这一动作，表达敬意。\nれる／られる也可以抬高做动作的人：先生が話される。形态与受身相同，须核对动作是主体自己做，还是主体被别人作用。\n致辞由部长负责，他将在明天典礼上致辞；后一句使用尊敬表达。\n称呼为先生并不足以单独判尊敬：先生が生徒に質問された也可能是老师被学生提问。不要把同形自动当受身或可能。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:80245d0d27d803cdd0ee3bb48bec92e9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 26,
+                    "quote": "挨拶をされます"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2064,6 +2124,91 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "先生は毎朝七時に学校へ（　）そうです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "来られる",
+              "choices": [
+                "来られる",
+                "来れる",
+                "来させる",
+                "来ている"
+              ],
+              "feedback": "不规则动词「来る（くる）」的れる／られる尊敬形是「来られる（こられる）」，用于提高对动作主体（老师）的敬意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:791983520ac8169910c6eac90621a7f5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1319210:なな:jmdict:1319210:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:rareru_respect"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "A：先生はもう（　）か。\nB：ええ、さっき帰られましたよ。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "帰られました",
+              "choices": [
+                "帰られました",
+                "帰りました",
+                "帰らせました",
+                "帰っていました"
+              ],
+              "feedback": "五段动词「帰る（かえる）」变尊敬形时，把「る」变为「られる」→「帰られました」，与答句敬语保持一致。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:a7b096586840538f4cda45c0fa260e42",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:rareru_respect"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2800,6 +2945,92 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "先生は毎朝早く学校に来らせます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "先生は毎朝早く学校に来られます",
+              "accepted_answers": [
+                "先生は毎朝早く学校に来られます",
+                "せんせいはまいあさはやくがっこうにこられます",
+                "先生は毎朝早く学校にこられます",
+                "先生は毎朝早くがっこうに来られます",
+                "先生は毎朝早くがっこうにこられます",
+                "先生は毎朝はやく学校に来られます",
+                "先生は毎朝はやく学校にこられます",
+                "先生は毎朝はやくがっこうに来られます",
+                "先生は毎朝はやくがっこうにこられます",
+                "先生はまいあさ早く学校に来られます",
+                "先生はまいあさ早く学校にこられます",
+                "先生はまいあさ早くがっこうに来られます",
+                "先生はまいあさ早くがっこうにこられます",
+                "先生はまいあさはやく学校に来られます",
+                "先生はまいあさはやく学校にこられます",
+                "先生はまいあさはやくがっこうに来られます",
+                "先生はまいあさはやくがっこうにこられます",
+                "せんせいは毎朝早く学校に来られます",
+                "せんせいは毎朝早く学校にこられます",
+                "せんせいは毎朝早くがっこうに来られます",
+                "せんせいは毎朝早くがっこうにこられます",
+                "せんせいは毎朝はやく学校に来られます",
+                "せんせいは毎朝はやく学校にこられます",
+                "せんせいは毎朝はやくがっこうに来られます",
+                "せんせいは毎朝はやくがっこうにこられます",
+                "せんせいはまいあさ早く学校に来られます",
+                "せんせいはまいあさ早く学校にこられます",
+                "せんせいはまいあさ早くがっこうに来られます",
+                "せんせいはまいあさ早くがっこうにこられます",
+                "せんせいはまいあさはやく学校に来られます",
+                "せんせいはまいあさはやく学校にこられます",
+                "せんせいはまいあさはやくがっこうに来られます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "先生は毎朝早く学校に来らせます。"
+              ],
+              "feedback": "先生は毎朝早く学校に来られます。\n老师每天早上很早就到学校。\n来る的尊敬形是「来られる」；「来らせ」不是正确形式，使役应是「来させる」，而且这里是老师自己来。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c3aa06d2dd9a23356c646ce30307124a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "quote": "来らせます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:causative:form",
+                  "grammar:particle_ni:destination",
+                  "grammar:passive:form",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:rareru_respect"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3239,6 +3470,21 @@
             "background_glosses": []
           },
           "8f86f5efd8f3fd14ba73628fe1f641e8e97ac6b663289ddc648d08a6887242d3": {
+            "background_glosses": []
+          },
+          "a0a4addd083041bb7c9874f8a0e9e1f12e11193891f966577899308687aa5f50": {
+            "background_glosses": []
+          },
+          "f536e790aff8a4a7a8ac41ac3d409df4c60137e17466afcfed16d46be43a335c": {
+            "background_glosses": []
+          },
+          "707d90bedd1730b91d6ccb7bc8a067d101756ed8fcf7d1d62c3870158d76b628": {
+            "background_glosses": []
+          },
+          "4e7ca6e5e66b6beb73471cbbe370a14eb8a347d2240e452292fbca09931b7efe": {
+            "background_glosses": []
+          },
+          "fc8d66bfb3b3705c5d65b406ed36057b29f279ca69d922a641c153653520ae5e": {
             "background_glosses": []
           }
         }

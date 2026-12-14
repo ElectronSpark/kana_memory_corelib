@@ -343,6 +343,63 @@
                 "reviewed": true,
                 "scenario_id": "meeting_work"
               }
+            },
+            {
+              "prompt": "ぶちょうは、今、電話をしています。",
+              "task": "选出标记词的写法。",
+              "answer": "部長",
+              "choices": [
+                "部長",
+                "部屋",
+                "店員",
+                "受付"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "部長は、今、電話をしています。\n部长现在在打电话。\nぶちょう写作「部長」；部屋＝へや，店員＝てんいん，受付＝うけつけ。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:79280bd79356bf84a87de2a5803a87af",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "ぶちょう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1588060:うけつけ:jmdict:1588060:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1499460:ぶちょう:jmdict:1499460:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              },
+              "option_notes": {
+                "部長": "句中「ぶちょう」（部长；部门主管；社团社长）写作「部長」。",
+                "部屋": "「部屋」读「へや」指房间，不是主管。",
+                "店員": "「店員」读「てんいん」指店员，非主管。",
+                "受付": "「受付」读「うけつけ」指前台，非主管。"
+              }
             }
           ],
           "vocab_usage": [
@@ -755,6 +812,38 @@
                 "scenario_id": "buchou_reading_new_gloss"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "部長",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "ぶちょう",
+              "accepted_answers": [
+                "ぶちょう"
+              ],
+              "strict": true,
+              "feedback": "「部長」意思是“部长；部门主管；社团社长”，本课目标读音为「ぶちょう」。\n共 3 拍（ぶ・ちょ・う）：短音浊音「部（ぶ）」＋拗长音「長（ちょう）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:557d73988f7e3e5e0e56ecfc967b3abb",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "部長"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1499460:ぶちょう:jmdict:1499460:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -807,6 +896,12 @@
             "background_glosses": []
           },
           "cffeac08dfd0b36ef1b5435549fabbf030953227906ecab0e51b702b057194e2": {
+            "background_glosses": []
+          },
+          "397a9e458e8ebf854382bd6fa26c5a2f623f9b70954f0100eedd9c26af6ea0fc": {
+            "background_glosses": []
+          },
+          "b8c2c1f8eb50db58cad317465b67ba1700824f8aaddcb05c804e53a8aa959d16": {
             "background_glosses": []
           }
         },

@@ -340,6 +340,52 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "妹はかぜです。今日は家にいます。",
+              "task": "选出标记词的写法。",
+              "answer": "風邪",
+              "choices": [
+                "風邪",
+                "元気",
+                "天気",
+                "電気"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "風邪": "“感冒”的「かぜ」写作「風邪」。",
+                "元気": "「元気」：读音为「げんき」，是“有精神”，读音不同。",
+                "天気": "「天気」：读音为「てんき」，是“天气”，读音不同。",
+                "電気": "「電気」：读音为「でんき」，是“电灯”，读音不同。"
+              },
+              "feedback": "妹は風邪です。今日は家にいます。\n妹妹感冒了，今天在家。\n“感冒”写作「風邪」，读「かぜ」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:d75d109349f6c6c1656c759741e47135",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "かぜ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1583720:かぜ:jmdict:1583720:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "vocab_usage": [
@@ -506,6 +552,38 @@
                 "scenario_id": "health_pharmacy"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "風邪",
+              "task": "写出对应的日语假名读音。",
+              "answer": "かぜ",
+              "accepted_answers": [
+                "かぜ"
+              ],
+              "strict": true,
+              "feedback": "「風邪」的日语假名读音为「かぜ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:1ef5bec1f5b9a4c81afca2c9f62b0980",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "風邪"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1583720:かぜ:jmdict:1583720:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -522,10 +600,22 @@
             "background_glosses": []
           },
           "ca738d52b09e594495c18b111f8bdf741b7919b317b7ce754525a13aa2f1f3fe": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "風邪": "正确：句中「かぜ」写作「風邪」（感冒）。",
+              "風": "「風」读作「かぜ」（风），不是「かぜ」的写法。",
+              "病気": "「病気」读作「びょうき」（疾病；生病），不是「かぜ」的写法。",
+              "元気": "「元気」读作「げんき」（有精神；精力充沛），不是「かぜ」的写法。"
+            }
           },
           "297d8ee40b966c502c8fd954edcff5f0cf2402a08a12ef59a8aece60a11bd5cd": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "風邪": "正确：句中「かぜ」写作「風邪」（感冒）。",
+              "病気": "「病気」读作「びょうき」（疾病；生病），不是「かぜ」的写法。",
+              "野菜": "「野菜」读作「やさい」（蔬菜），不是「かぜ」的写法。",
+              "元気": "「元気」读作「げんき」（有精神；精力充沛），不是「かぜ」的写法。"
+            }
           },
           "b8971c4c7a0cad551bf89be3adb7fa43331084cdb2805b4fd430bc1d7e9fd034": {
             "background_glosses": []
@@ -540,6 +630,12 @@
             "background_glosses": []
           },
           "a4e900e756661d000f3329d896bf48830d4bc7083eb7ef71680c370b2b22e0ec": {
+            "background_glosses": []
+          },
+          "dd8e0cf4f5e18a2a3f20ba8e745d6651979fc8c6a0901b827931501b86a3063c": {
+            "background_glosses": []
+          },
+          "11e6359b8b3bb2094bf800b2c612ebfb53b3e4aaaeeb6639ba1cbadce62547dd": {
             "background_glosses": []
           }
         }

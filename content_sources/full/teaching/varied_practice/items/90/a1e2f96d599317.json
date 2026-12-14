@@ -855,6 +855,149 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "A：あの映画、どこがよかった？\nB：「友達を置いて逃げるものか」と言って、戻るところだよ。",
+              "task": "句中「逃げるものか」在这句话里表达什么？",
+              "answer": "人物表示绝不丢下朋友逃走",
+              "choices": [
+                "人物表示绝不丢下朋友逃走",
+                "他想和大家商量下一步怎么办",
+                "他决定一个人先离开那里",
+                "他说逃走或许才是对的"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：あの映画、どこがよかった？\nB：「友達を置いて逃げるものか」と言って、戻るところだよ。\nA：那部电影哪里好？B：他说“怎么能丢下朋友逃走！”然后折回去的那一段。\n「逃げる＋ものか」：用反问强烈否定“逃走”这一行动，所以人物后来「戻る」（折回去）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2cfa546f53b90db18eebe45853ff11ac",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 31,
+                    "quote": "逃げるものか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:phase:tokoro",
+                  "grammar:plain:copula",
+                  "grammar:quotation:to",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_uru_tsu",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1421850:おく:jmdict:1421850:sense:1",
+                  "word:jmdict:1450330:にげる:jmdict:1450330:sense:1",
+                  "word:jmdict:1535880:もどる:jmdict:1535880:sense:2",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1605820:よい:jmdict:1605820:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "stories_media"
+              }
+            },
+            {
+              "prompt": "A：昨日の試合、負けちゃったね。\nB：うん。でも、あんなに練習したんだ。ここでやめるものか。",
+              "task": "句中「やめるものか」在这句话里表达什么？",
+              "answer": "练了那么多，绝不就此放弃",
+              "choices": [
+                "练了那么多，绝不就此放弃",
+                "练习太累了，想就此不干了",
+                "问A要不要一起放弃练习",
+                "说还没想好要不要继续练"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：昨日の試合、負けちゃったね。\nB：うん。でも、あんなに練習したんだ。ここでやめるものか。\nA：昨天的比赛输了啊。B：嗯。不过练了那么多，怎么能在这里放弃！\n「やめる＋ものか」：强烈否定“放弃”（口语也说もんか）；前面「あんなに練習したんだ」是理由。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2b0e6d0bdd9f7cdbefd5b8fb03703e56",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 39,
+                    "end": 45,
+                    "quote": "やめるものか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conversation:chau",
+                  "grammar:conversation:ne",
+                  "grammar:demonstrative:places",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:verb:ta",
+                  "word:jmdict:1000590:あんな:jmdict:1000590:sense:1",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1310680:やめる:jmdict:1310680:sense:1",
+                  "word:jmdict:1312420:しあい:jmdict:1312420:sense:1",
+                  "word:jmdict:1497980:まける:jmdict:1497980:sense:1",
+                  "word:jmdict:1559160:れんしゅう:jmdict:1559160:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "hobby_sports"
+              }
+            },
+            {
+              "prompt": "A：この問題、一人でできる？\nB：こんな難しい問題、私にできるものか。",
+              "task": "句中「できるものか」在这句话里表达什么？",
+              "answer": "B认为自己根本做不到",
+              "choices": [
+                "B认为自己根本做不到",
+                "B在认真地问A自己能不能做",
+                "B说这种题自己马上就能做完",
+                "B说只要有人帮忙就能做好"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この問題、一人でできる？\nB：こんな難しい問題、私にできるものか。\nA：这道题你一个人能做吗？B：这么难的题，我怎么做得出来！\n「できる＋ものか」：不是在提问，而是用反问强烈否定“能做到”这一判断。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:7b6fb73303c134c8908d20461a838e6e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 34,
+                    "quote": "できるものか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:time",
+                  "word:jmdict:1004880:こんな:jmdict:1004880:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2569,6 +2712,149 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "あんな店、もう行かないものか。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "あんな店もう行くものか",
+              "accepted_answers": [
+                "あんな店もう行くものか",
+                "あんなみせもういくものか",
+                "あんな店もう行くもんか",
+                "あんなみせもういくもんか",
+                "あんな店もういくものか",
+                "あんなみせもう行くものか",
+                "あんな店もういくもんか",
+                "あんなみせもう行くもんか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "あんな店、もう行かないものか。"
+              ],
+              "feedback": "あんな店、もう行くものか。\n那种店，我再也不去了！\nものか本身就表示强烈否定，前面要用肯定形：「行く＋ものか」=“绝不去”。「行かないものか」意思反了。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c03e537d61b98d395777a6e665fc5b0f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "quote": "行かないものか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1000590:あんな:jmdict:1000590:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_ka"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "泳ぐのが簡単ものか。毎日練習しているんだよ。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "泳ぐのが簡単なものか毎日練習しているんだよ",
+              "accepted_answers": [
+                "泳ぐのが簡単なものか毎日練習しているんだよ",
+                "およぐのがかんたんなものかまいにちれんしゅうしているんだよ",
+                "泳ぐのが簡単なもんか毎日練習しているんだよ",
+                "およぐのがかんたんなもんかまいにちれんしゅうしているんだよ",
+                "泳ぐのが簡単なものか毎日れんしゅうしているんだよ",
+                "泳ぐのが簡単なものかまいにち練習しているんだよ",
+                "泳ぐのが簡単なものかまいにちれんしゅうしているんだよ",
+                "泳ぐのがかんたんなものか毎日練習しているんだよ",
+                "泳ぐのがかんたんなものか毎日れんしゅうしているんだよ",
+                "泳ぐのがかんたんなものかまいにち練習しているんだよ",
+                "泳ぐのがかんたんなものかまいにちれんしゅうしているんだよ",
+                "およぐのが簡単なものか毎日練習しているんだよ",
+                "およぐのが簡単なものか毎日れんしゅうしているんだよ",
+                "およぐのが簡単なものかまいにち練習しているんだよ",
+                "およぐのが簡単なものかまいにちれんしゅうしているんだよ",
+                "およぐのがかんたんなものか毎日練習しているんだよ",
+                "およぐのがかんたんなものか毎日れんしゅうしているんだよ",
+                "およぐのがかんたんなものかまいにち練習しているんだよ",
+                "泳ぐのが簡単なもんか毎日れんしゅうしているんだよ",
+                "泳ぐのが簡単なもんかまいにち練習しているんだよ",
+                "泳ぐのが簡単なもんかまいにちれんしゅうしているんだよ",
+                "泳ぐのがかんたんなもんか毎日練習しているんだよ",
+                "泳ぐのがかんたんなもんか毎日れんしゅうしているんだよ",
+                "泳ぐのがかんたんなもんかまいにち練習しているんだよ",
+                "泳ぐのがかんたんなもんかまいにちれんしゅうしているんだよ",
+                "およぐのが簡単なもんか毎日練習しているんだよ",
+                "およぐのが簡単なもんか毎日れんしゅうしているんだよ",
+                "およぐのが簡単なもんかまいにち練習しているんだよ",
+                "およぐのが簡単なもんかまいにちれんしゅうしているんだよ",
+                "およぐのがかんたんなもんか毎日練習しているんだよ",
+                "およぐのがかんたんなもんか毎日れんしゅうしているんだよ",
+                "およぐのがかんたんなもんかまいにち練習しているんだよ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "泳ぐのが簡単ものか。毎日練習しているんだよ。"
+              ],
+              "feedback": "泳ぐのが簡単なものか。毎日練習しているんだよ。\n游泳哪有那么简单！我每天都在练习呢。\n「簡単」是な形容词，接ものか要加「な」：「簡単なものか」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:1ca6c8d60193d0cd0ed136a17ce965ae",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "簡単ものか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conversation:yo",
+                  "grammar:embedded_question:ka",
+                  "grammar:explanation:n_da",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:plain:copula",
+                  "grammar:question:ka",
+                  "grammar:te_iru:progressive",
+                  "word:jmdict:1174340:およぐ:jmdict:1174340:sense:1",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1559160:れんしゅう:jmdict:1559160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_ka"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "hobby_sports"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2841,6 +3127,21 @@
                 "meaning": "接受；信服"
               }
             ]
+          },
+          "82a4f271626254578dc86d21aacd79123d2c77252bd7a6df4b631f1ebd06cfd4": {
+            "background_glosses": []
+          },
+          "10f6a72a123af403956b0de93d5062f168054b3e82cd2c48b8b20814c4d43073": {
+            "background_glosses": []
+          },
+          "44348ffc2dfe0fc1ac89ad151a7536e5cb468fd3b7d6db2ae4ccd3f2ebf8bcb9": {
+            "background_glosses": []
+          },
+          "07f971637ddb3ce6d0a18f540fa5df87f615bbc7756cddee72e07a1690a58fc9": {
+            "background_glosses": []
+          },
+          "40d977f53857e5fecd9173e8fc30b9ab04530f42a8dab884f72c68db512a9d63": {
+            "background_glosses": []
           }
         }
       }

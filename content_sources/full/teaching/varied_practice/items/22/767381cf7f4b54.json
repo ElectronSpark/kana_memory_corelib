@@ -4439,6 +4439,183 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "bus_taxi"
               }
+            },
+            {
+              "prompt": "名前を日本語を書きました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "名前を日本語で書きました",
+              "accepted_answers": [
+                "名前を日本語で書きました",
+                "なまえをにほんごでかきました",
+                "名前を日本語でかきました",
+                "名前をにほんごで書きました",
+                "名前をにほんごでかきました",
+                "なまえを日本語で書きました",
+                "なまえを日本語でかきました",
+                "なまえをにほんごで書きました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "名前を日本語を書きました。"
+              ],
+              "feedback": "名前を日本語で書きました。\n用日语写了名字。\n写的对象是「名前」；用哪种文字写要用で，不能出现两个を。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:4474420df4e805b7b0bf650dd37994f3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 7,
+                    "quote": "を"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "私は歩くで駅へ行きます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は歩いて駅へ行きます",
+              "accepted_answers": [
+                "私は歩いて駅へ行きます",
+                "わたしはあるいてえきへいきます",
+                "私は歩いて駅へいきます",
+                "私は歩いてえきへ行きます",
+                "私は歩いてえきへいきます",
+                "私はあるいて駅へ行きます",
+                "私はあるいて駅へいきます",
+                "私はあるいてえきへ行きます",
+                "私はあるいてえきへいきます",
+                "わたしは歩いて駅へ行きます",
+                "わたしは歩いて駅へいきます",
+                "わたしは歩いてえきへ行きます",
+                "わたしは歩いてえきへいきます",
+                "わたしはあるいて駅へ行きます",
+                "わたしはあるいて駅へいきます",
+                "わたしはあるいてえきへ行きます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は歩くで駅へ行きます。"
+              ],
+              "feedback": "私は歩いて駅へ行きます。\n我走路去车站。\nで只接名词（工具、交通工具、语言）；走路的方式用「歩いて」，不说「歩くで」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:aebaf8dd183ae0dc623a618444794a99",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "歩くで"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "空港までタクシーに行きます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "空港までタクシーで行きます",
+              "accepted_answers": [
+                "空港までタクシーで行きます",
+                "くうこうまでたくしーでいきます",
+                "くうこうまでタクシーで行きます",
+                "空港までタクシーでいきます",
+                "くうこうまでタクシーでいきます",
+                "空港までたくしーで行きます",
+                "くうこうまでたくしーで行きます",
+                "空港までたくしーでいきます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "空港までタクシーに行きます。"
+              ],
+              "feedback": "空港までタクシーで行きます。\n打车去机场。\n「行く」时交通工具是手段，用で；「タクシーに乗る」才用に。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:fc4b8e8bc11108ca10acfb4dde8b72f8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 9,
+                    "quote": "に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1076190:タクシー:jmdict:1076190:sense:1",
+                  "word:jmdict:1245570:くうこう:jmdict:1245570:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "bus_taxi"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5374,6 +5551,15 @@
             "background_glosses": []
           },
           "7eba152d03710b35077efc3377cf4b940114cb1fdd6d8c931000deb1ef00d097": {
+            "background_glosses": []
+          },
+          "0eb4942d593f2a8d24e488e4fdcf7f01609f379c3da0affd33c65e9e67611118": {
+            "background_glosses": []
+          },
+          "c4afe116e8d563d66a48a5d189acb508fe292dd18cf3b8fbd51b4026cdddcea1": {
+            "background_glosses": []
+          },
+          "4cc6f0cb1e347fb731ce3736dcaeb2342254bd0093be267fe1942500e8e40d26": {
             "background_glosses": []
           }
         },

@@ -957,6 +957,126 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "community_events"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "明日の会議は、大学の広い教室において開きます。",
+              "task": "书面通知中「教室において」的作用是什么？",
+              "answer": "正式标明会议举行的场所（书面版「で」）",
+              "choices": [
+                "正式标明会议举行的场所（书面版「で」）",
+                "表示会议改到教室外面举行",
+                "说明不准使用大学的教室",
+                "列举教室里有哪些桌椅"
+              ],
+              "feedback": "明日の会議は、大学の広い教室において開きます。\n明天的会议将在大学的宽敞教室召开。\n「において」是「で／に」的正式书面表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:97ff613f620450c7aedd45067e1ff304",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "quote": "教室において"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "日本語の勉強においては、毎日少しずつ続けることが大切です。",
+              "task": "句中「勉強においては」表达什么？",
+              "answer": "点明“在日语学习这一领域／方面”",
+              "choices": [
+                "点明“在日语学习这一领域／方面”",
+                "表示已经结束了日语学习",
+                "说明除了学习以外什么都不重要",
+                "询问对方在哪里学习日语"
+              ],
+              "feedback": "日本語の勉強においては、毎日少しずつ続けることが大切です。\n在日语学习方面，每天坚持一点点是很重要的。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:5bc51e1b6746773d9948e2d40653c272",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "quote": "勉強においては"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1405800:つづける:jmdict:1405800:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "学校だけでなく、家や会社の生活においても約束は大切です。",
+              "choices": [
+                "表示在家和公司的生活领域里遵守约定也同样重要",
+                "表示把家和公司的约定放在第一位",
+                "表示只谈论与家和公司生活有关的话题",
+                "表示随着工作变忙更重视家里的约定"
+              ],
+              "answer": "表示在家和公司的生活领域里遵守约定也同样重要",
+              "feedback": "学校だけでなく、家や会社の生活においても約束は大切です。\n不仅在学校，在家和公司的生活中，遵守约定也很重要。\n「名词＋において（も）」是「で（も）」的正式书面表达，标出事态成立的场所或领域。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:249d933b69f594b1582e041deaecc4d4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 20,
+                    "quote": "においても"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1378860:せいかつ:jmdict:1378860:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1835,6 +1955,176 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "formal_speech"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "来週の試合は、町の広い公園（　）開かれます。",
+              "task": "正式通知比赛举办场地“在镇上的大公园举行”，选出最恰当的书面表达。",
+              "answer": "において",
+              "choices": [
+                "において",
+                "について",
+                "にとって",
+                "によって"
+              ],
+              "feedback": "来週の試合は、町の広い公園において開かれます。\n下周的比赛将在镇上的宽敞公园举行。\n「において」标明正式活动举行的场所。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:f499172a00667eca6859a10724c99f17",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1312420:しあい:jmdict:1312420:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この学校（　）は、学生が自分で計画を決めることを大切にしています。",
+              "task": "正式介绍办学特色“在本校范围内／在本校”，应填哪项？",
+              "answer": "において",
+              "choices": [
+                "において",
+                "をめぐって",
+                "につれて",
+                "に先立って"
+              ],
+              "feedback": "この学校においては、学生が自分で計画を決めることを大切にしています。\n在本校，非常重视学生自己制定计划。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:c3d23b75d3e4b3dcf98a3d0411bd1cdc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この地域（　）いちばん大きい問題は、バスが少ないことです。",
+              "task": "「において」直接修饰后面的名词「いちばん大きい問題」时，必须用哪种连体形式？",
+              "answer": "における",
+              "choices": [
+                "における",
+                "においての",
+                "においた",
+                "におく"
+              ],
+              "feedback": "この地域におけるいちばん大きい問題は、バスが少ないことです。\n本地区最大的问题是公交车班次少。\n「において」修饰名词时固定变为「N＋における＋N」，不说「×においての」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:6040fa92cb248a8046110463a9c43ea6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1348910:すくない:jmdict:1348910:sense:1",
+                  "word:jmdict:1420800:ちいき:jmdict:1420800:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "今の時代（　）、自分で考える力はとても大切です。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "において",
+              "choices": [
+                "において",
+                "につれて",
+                "によって",
+                "をこめて"
+              ],
+              "feedback": "「名词＋において」在正式书面语中标示时代、领域或场合（“在当今时代，独立思考的能力非常重要”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:d9849bbe073b5ebffab5a688d719504b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:means",
+                  "grammar:particle_no:possession",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1316300:じだい:jmdict:1316300:sense:1",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1554820:ちから:jmdict:1554820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2357,6 +2647,52 @@
               },
               "hint": "地区会议将于明天下午在公园入口举行。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "明日のテストは ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "明日のテストは大学の教室において朝九時から始まります。",
+              "choices": [
+                "明日のテストは",
+                "大学の教室において",
+                "朝九時から",
+                "始まります。"
+              ],
+              "strict": true,
+              "feedback": "「大学の教室において朝九時から始まります」：正式通知中用「场所＋において」替代口语的「で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:c32c31969b51f6a06376b48f62237407",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "明日のテストは ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1079760:テスト:jmdict:1079760:sense:1",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1307500:はじまる:jmdict:1307500:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1578150:きゅう:jmdict:1578150:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2792,6 +3128,144 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "reading_essays"
               }
+            },
+            {
+              "prompt": "次の会議は、二階の部屋における開かれます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "次の会議は、二階の部屋において開かれます",
+              "accepted_answers": [
+                "次の会議は、二階の部屋において開かれます",
+                "つぎのかいぎは、にかいのへやにおいてひらかれます",
+                "次の会議は二階の部屋においてひらかれます",
+                "次の会議は二階のへやにおいて開かれます",
+                "次の会議は二階のへやにおいてひらかれます",
+                "次の会議はにかいの部屋において開かれます",
+                "次の会議はにかいの部屋においてひらかれます",
+                "次の会議はにかいのへやにおいて開かれます",
+                "次の会議はにかいのへやにおいてひらかれます",
+                "次のかいぎは二階の部屋において開かれます",
+                "次のかいぎは二階の部屋においてひらかれます",
+                "次のかいぎは二階のへやにおいて開かれます",
+                "次のかいぎは二階のへやにおいてひらかれます",
+                "次のかいぎはにかいの部屋において開かれます",
+                "次のかいぎはにかいの部屋においてひらかれます",
+                "次のかいぎはにかいのへやにおいて開かれます",
+                "次のかいぎはにかいのへやにおいてひらかれます",
+                "つぎの会議は二階の部屋において開かれます",
+                "つぎの会議は二階の部屋においてひらかれます",
+                "つぎの会議は二階のへやにおいて開かれます",
+                "つぎの会議は二階のへやにおいてひらかれます",
+                "つぎの会議はにかいの部屋において開かれます",
+                "つぎの会議はにかいの部屋においてひらかれます",
+                "つぎの会議はにかいのへやにおいて開かれます",
+                "つぎの会議はにかいのへやにおいてひらかれます",
+                "つぎのかいぎは二階の部屋において開かれます",
+                "つぎのかいぎは二階の部屋においてひらかれます",
+                "つぎのかいぎは二階のへやにおいて開かれます",
+                "つぎのかいぎは二階のへやにおいてひらかれます",
+                "つぎのかいぎはにかいの部屋において開かれます",
+                "つぎのかいぎはにかいの部屋においてひらかれます",
+                "つぎのかいぎはにかいのへやにおいて開かれます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "次の会議は、二階の部屋における開かれます。"
+              ],
+              "feedback": "次の会議は、二階の部屋において開かれます。\n下次会议在二楼的房间召开。\n后面是动词「開かれます」，要用「において」；「における」只能修饰名词。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:70f431e35342daaa2089983b457bb63f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 15,
+                    "quote": "部屋における"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:passive:form",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1316380:つぎ:jmdict:1316380:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "formal_speech"
+              }
+            },
+            {
+              "prompt": "社会における、インターネットはますます大切になっている。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "社会において、インターネットはますます大切になっている",
+              "accepted_answers": [
+                "社会において、インターネットはますます大切になっている",
+                "しゃかいにおいて、インターネットはますますたいせつになっている",
+                "社会においてインターネットはますますたいせつになっている",
+                "しゃかいにおいてインターネットはますます大切になっている"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "社会における、インターネットはますます大切になっている。"
+              ],
+              "feedback": "社会において、インターネットはますます大切になっている。\n在社会中，网络变得越来越重要。\n这里不是修饰名词，而是标明整句的范围，要用「において」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:546faed032d2ff4c910c1b2633eff74e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "社会における"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:change:naru",
+                  "grammar:plain:copula",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1022880:インターネット:jmdict:1022880:sense:1",
+                  "word:jmdict:1322700:しゃかい:jmdict:1322700:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1603950:ますます:jmdict:1603950:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:setting:ni_oite"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "reading_essays"
+              }
             }
           ]
         },
@@ -2980,6 +3454,36 @@
             "background_glosses": []
           },
           "f84149a75870405aa5065f1026b8934cee41d06f7d5526aa3830b1047cf5ead9": {
+            "background_glosses": []
+          },
+          "d227d7ed6e9d950369d82bc5a844a5fc49ea8a66abefb44c2587eaa348e075f9": {
+            "background_glosses": []
+          },
+          "ea03e59f019fa5efef48a230e777fa676fabe3d52586e725eebff0b7d28ba521": {
+            "background_glosses": []
+          },
+          "b9d983f7658367763f14c35ceca38c681337bdad4a2f949fc27d1940ae35cc6a": {
+            "background_glosses": []
+          },
+          "8cd690b4f9ae6939566edafdc9073a739e1337a0de9c26269d20ae08c4af3709": {
+            "background_glosses": []
+          },
+          "92bd53b0ac667b7dfec36807d1219501ddbb00e604c4c5c8866c0a683cbfdf90": {
+            "background_glosses": []
+          },
+          "45433a6e4f6dd47111699ce9d3e2af737bbc53bc077a92a83dad21d79c4a93fd": {
+            "background_glosses": []
+          },
+          "1b817de98f50db99b02357e1061477bcea44cd322433ac26a42742428491314e": {
+            "background_glosses": []
+          },
+          "15aac881db95460280a8a09891308728858691a960be65389e4f2ff2d3ee1ee2": {
+            "background_glosses": []
+          },
+          "0069b81e43a37184f6a60c4cb8e3d9e0f3f594a8c2a0dfbafaa97d762e34d041": {
+            "background_glosses": []
+          },
+          "934fd7f922693c5aed607de9cea4de272f00808c06a526006cd108899b0c36a4": {
             "background_glosses": []
           }
         }

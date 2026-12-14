@@ -945,6 +945,239 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "phone_call"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "駅前の新しい店は、来週の月曜日に開くということだ。",
+              "task": "句中「開くということだ」在这里表达什么？",
+              "answer": "客观转述听来的消息（“听说将于下周一开业”）",
+              "choices": [
+                "客观转述听来的消息（“听说将于下周一开业”）",
+                "命令店员必须在下周一开门",
+                "后悔上周一没有去那家新店",
+                "表示那家店绝不可能在下周一开业"
+              ],
+              "feedback": "駅前の新しい店は、来週の月曜日に開くということだ。\n听说车站前的新店将于下周一开业。\n传闻用法的「ということだ」相当于较正式的「〜そうだ／〜とのことだ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:d016272d3aff9a557f871b771b719e17",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 24,
+                    "quote": "開くということだ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1255890:げつようび:jmdict:1255890:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_hearsay"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "先生からの連絡によると、明日の朝は十時に集まるということです。",
+              "task": "句末「ということです」在这里起什么作用？",
+              "answer": "正式转述从老师通知里得知的消息",
+              "choices": [
+                "正式转述从老师通知里得知的消息",
+                "向老师提出更改集合时间的请求",
+                "表达自己不想在十点钟去集合",
+                "猜测老师可能忘了发集合通知"
+              ],
+              "feedback": "前有「～によると」，句末「普通形＋ということだ／ということです」用于客观、郑重地转述传闻信息。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:6b1010707447d8a28093aaa882244e50",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 30,
+                    "quote": "集まるということです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:source:ni_yoruto",
+                  "grammar:topic:wa",
+                  "word:jmdict:1333550:あつまる:jmdict:1333550:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1559900:れんらく:jmdict:1559900:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_hearsay"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "友達の話では、駅前の古い店は今年で終わるということだ。",
+              "task": "说话人是怎么知道这家老店今年要停业的？",
+              "answer": "是从朋友那里听说并转述的",
+              "choices": [
+                "是从朋友那里听说并转述的",
+                "因为自己就是那家老店的店长",
+                "亲眼看见老店今天已经拆掉了",
+                "这只是说话人毫无根据的幻想"
+              ],
+              "feedback": "搭配「～の話では」，句末「ということだ」标明整句内容是听来的间接传闻。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:85dbf8d68c59f32c0f4d8c9eb9e6c7d1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 26,
+                    "quote": "終わるということだ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:particle_de:means",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1265070:ふるい:jmdict:1265070:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1579130:ことし:jmdict:1579130:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_hearsay"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "店の人の話では、新しい本は明日来るということです。",
+              "choices": [
+                "客观转述店员告知的消息：新书明天会到",
+                "命令店员必须在明天之前把新书送到",
+                "表示自己亲眼看见新书刚刚摆上书架",
+                "感叹新书居然拖到明天才来实在太慢"
+              ],
+              "answer": "客观转述店员告知的消息：新书明天会到",
+              "feedback": "店の人の話では、新しい本は明日来るということです。\n据店里的人说，新书明天到。\n句首有「〜の話では／〜によると」，句尾「ということだ／ということです」表示忠实转述听来的信息。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:de0d142fd8d2c9db8f5399a2e04726b8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 24,
+                    "quote": "ということです"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_hearsay"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "管理人の話では、来月から入口が変わるということです。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "客观转述管理员提供的信息：下月起入口改变",
+              "choices": [
+                "客观转述管理员提供的信息：下月起入口改变",
+                "说话人由已知事实推导出，下个月入口会改变",
+                "说话人根据现场情况判断，入口好像会改变",
+                "说话人推测入口大概下个月会改变"
+              ],
+              "feedback": "本句中：客观转述管理员提供的信息：下月起入口改变。\n普通形＋ということだ，接在报道、通知或他人提供的信息后，用较客观的方式转述其内容。\n据管理员说，下个月起入口会改变。\n需要来源语境；同形也可表示推导结论，不能仅凭句尾就认定传闻。与そうだ都是转述，不代表说话者亲自核实。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d9694530a7dbfcafa1009b21802a4d2c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 25,
+                    "quote": "ということです"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "案内によると、当日は予約が必要だということです。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "客观转述通知内容：当天需要预约",
+              "choices": [
+                "客观转述通知内容：当天需要预约",
+                "说话人由已知事实推导出需要预约",
+                "说话人根据情况判断，当天好像需要预约",
+                "说话人推测当天大概需要预约"
+              ],
+              "feedback": "本句中：客观转述通知内容：当天需要预约。\n普通形＋ということだ，接在报道、通知或他人提供的信息后，用较客观的方式转述其内容。\n根据通知，当天需要预约。\n需要来源语境；同形也可表示推导结论，不能仅凭句尾就认定传闻。与そうだ都是转述，不代表说话者亲自核实。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:14eaef17807a2e75e7028c60e59e9eb1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 23,
+                    "quote": "ということです"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2028,6 +2261,88 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "病院からの電話によると、父はもうすぐ元気になる（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ということです",
+              "choices": [
+                "ということです",
+                "ことにしています",
+                "わけにはいきません",
+                "どころではありません"
+              ],
+              "feedback": "与消息来源「病院からの電話によると」呼应，客观转述院方告知的情况用「ということです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:91c0502d7b1d2786e47cdc40c1b85ec4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:change:naru",
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:source:ni_yoruto",
+                  "grammar:topic:wa",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:2015610:もうすぐ:jmdict:2015610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_hearsay"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "学校からの連絡によると、明日は休みになる（　）。",
+              "choices": [
+                "ということです",
+                "ものだからです",
+                "ところでした",
+                "べきだそうです"
+              ],
+              "answer": "ということです",
+              "feedback": "学校からの連絡によると、明日は休みになるということです。\n据学校发来的通知说，明天放假。\n与「〜によると」搭配，用「ということです」正式、客观地转达通知内容。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:a4a9d3143d7d249435adc0122448a1f0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1559900:れんらく:jmdict:1559900:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_hearsay"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2563,6 +2878,54 @@
               },
               "hint": "妈妈来了消息，说今天会晚回来。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "テレビの話によると、 ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "テレビの話によると、明日は朝から強い雨が降るということです。",
+              "choices": [
+                "テレビの話によると、",
+                "明日は朝から",
+                "強い雨が降る",
+                "ということです。"
+              ],
+              "strict": true,
+              "feedback": "「テレビの話によると、明日は朝から強い雨が降るということです」：用「によると…ということです」准确转述天气消息。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:287b6102709fa2f367d118d7421c0156",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 19,
+                    "quote": "テレビの話によると、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:source:ni_yoruto",
+                  "grammar:topic:wa",
+                  "word:jmdict:1080510:テレビ:jmdict:1080510:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_hearsay"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2724,6 +3087,124 @@
             {
               "prompt": "ニュースによると、この道路は今日も危険なということです。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "ニュースによるとこの道路は今日も危険だということです",
+              "accepted_answers": [
+                "ニュースによるとこの道路は今日も危険だということです",
+                "ニュースによるとこのどうろはきょうもきけんだということです",
+                "ニュースによるとこの道路は今日もきけんだということです",
+                "ニュースによるとこの道路はきょうも危険だということです",
+                "ニュースによるとこの道路はきょうもきけんだということです",
+                "ニュースによるとこのどうろは今日も危険だということです",
+                "ニュースによるとこのどうろは今日もきけんだということです",
+                "ニュースによるとこのどうろはきょうも危険だということです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "ニュースによると、この道路は今日も危険なということです。"
+              ],
+              "feedback": "ニュースによると、この道路は今日も危険だということです。\n据新闻说，这条路今天也很危险。\nな形容词接「ということです」时用普通形「危険だ」，不能用修饰名词的「危険な」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:1cc64d8fefc4f781558b8ed0cc457744",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "危険な"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:plain:copula",
+                  "grammar:source:ni_yoruto",
+                  "grammar:topic:wa",
+                  "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1",
+                  "word:jmdict:1218560:きけん:jmdict:1218560:sense:1",
+                  "word:jmdict:1454290:どうろ:jmdict:1454290:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_hearsay"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "news_report"
+              }
+            },
+            {
+              "prompt": "予約の変更は、明日までできますということです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "予約の変更は明日までできるということです",
+              "accepted_answers": [
+                "予約の変更は明日までできるということです",
+                "よやくのへんこうはあしたまでできるということです",
+                "予約の変更はあしたまでできるということです",
+                "予約のへんこうは明日までできるということです",
+                "予約のへんこうはあしたまでできるということです",
+                "よやくの変更は明日までできるということです",
+                "よやくの変更はあしたまでできるということです",
+                "よやくのへんこうは明日までできるということです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "予約の変更は、明日までできますということです。"
+              ],
+              "feedback": "予約の変更は、明日までできるということです。\n据说预约明天之前都可以改。\n「ということです」前面要用普通形：「できます」→「できる」。礼貌只体现在句尾的「です」上。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c42311d73cb23e534e3a6730f0e4d947",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "quote": "できます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1511040:へんこう:jmdict:1511040:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_hearsay"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "customer_service"
+              }
+            },
+            {
+              "prompt": "ニュースによると、この道路は今日も危険なということです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "ニュースによるとこの道路は今日も危険だということです",
               "accepted_answers": [
                 "ニュースによるとこの道路は今日も危険だということです",
@@ -3420,6 +3901,39 @@
                 "meaning": "推迟"
               }
             ]
+          },
+          "816b9af269d49ff264a1c5134013fbfc03051a06874eee4b0374e82063913257": {
+            "background_glosses": []
+          },
+          "fbaffe96728bdd56b8d318d3b490feefda25164aa991f0f022b85686da95b81d": {
+            "background_glosses": []
+          },
+          "e5bd243da7715f374995c22c57cfc95203e3394d0843b0cae64d3ecac6b7f956": {
+            "background_glosses": []
+          },
+          "93c0fccc4e33daa5df4abe74847e4e7d66c547aea2a631c799a05febe8e79043": {
+            "background_glosses": []
+          },
+          "b63380ba02166b2f3ed7ddc79c97a890012adc5bae562fec80561d885bdf55fb": {
+            "background_glosses": []
+          },
+          "8a40f11dd85c51782c3b13688ba1db2d6e8d661641209fdb2dc9f9a5c5cde976": {
+            "background_glosses": []
+          },
+          "b6b2c1d911cce27439dd8de4ac0acb0b5d87a4f289b624052aec2671d75b7eb3": {
+            "background_glosses": []
+          },
+          "f6f8c6f5a309cff5f9742a0f58077f74f7d05929895bbb673214410001edf4d2": {
+            "background_glosses": []
+          },
+          "e0bdce7b958645d485a0e77cc795bbacb014beb35716f3dbc3b8834e6ee10647": {
+            "background_glosses": []
+          },
+          "51bd5082fcec86fe284a3ce214f2045a0ecd0f82028610a1ca25e57e91219423": {
+            "background_glosses": []
+          },
+          "28bace86a161cde2a5e3272db813e6acbca73c61178babbebbae9eefccd4e67e": {
+            "background_glosses": []
           }
         }
       }

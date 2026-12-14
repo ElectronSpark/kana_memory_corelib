@@ -993,6 +993,66 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "clinic_hospital"
               }
+            },
+            {
+              "prompt": "説明を読んでからでないと、操作を始められません。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "读完说明是开始操作的必要前提，否则不能操作",
+              "choices": [
+                "读完说明是开始操作的必要前提，否则不能操作",
+                "可以一边读说明书，一边同时动手操作机器",
+                "不看说明书也无妨，可以直接开始操作",
+                "先直接动手把机器用起来，说明手册等以后有空再看"
+              ],
+              "feedback": "本句中：读完说明是开始操作的必要前提，否则不能操作。\n动词て形＋からでないと／からでなければ＋否定结果，把完成前项设为后项的必要前提。\n不先读说明，就不能开始操作。\n不是普通的动作排序；后项说明未做前项就不行。不能把必要条件误解成“只要做了就保证成功”的充分条件。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:152eb8d69285a093762a7273e1e1778f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "quote": "読んでからでないと"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "本人を確認してからでなければ、書類は渡せません。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "核实本人是交付文件的必要前提，否则不能交",
+              "choices": [
+                "核实本人是交付文件的必要前提，否则不能交",
+                "可以一边核实本人身份，一边同时交出文件",
+                "不先验明本人身份也无妨，文件可以直接交给对方",
+                "材料可以先递过去，本人身份等回头再查验"
+              ],
+              "feedback": "本句中：核实本人是交付文件的必要前提，否则不能交。\n动词て形＋からでないと／からでなければ＋否定结果，把完成前项设为后项的必要前提。\n不先核实本人身份，就不能交付文件。\n不是普通的动作排序；后项说明未做前项就不行。不能把必要条件误解成“只要做了就保证成功”的充分条件。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c6818abf455dc2ee3c015b857165b262",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 14,
+                    "quote": "確認してからでなければ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2262,6 +2322,89 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "rules_notices"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "自分の目でよく（　）からでないと、本当かどうかは言えません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "見て",
+              "choices": [
+                "見て",
+                "見る",
+                "見た",
+                "見ない"
+              ],
+              "feedback": "「动词て形＋からでないと…ない」强调先后必要前提：“必须先亲眼看清楚之后，才能判断真假”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:8c699517c2ea8f51464b802d15fe82df",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:particle_de:means",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:1604890:め:jmdict:1604890:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:te_kara_denaito"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "親とよく（　）、この話は言えません。",
+              "choices": [
+                "相談してからでないと",
+                "相談したとたんに",
+                "相談するどころか",
+                "相談しつつも"
+              ],
+              "answer": "相談してからでないと",
+              "feedback": "親とよく相談してからでないと、この話は言えません。\n不先跟父母好好商量过，这件事就没法往外说。\n「て形＋からでないと」后接否定（言えません），强调必须先完成前项工序，后项才有可能进行。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:24da88842470641817439a132763a352",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1365040:おや:jmdict:1365040:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:te_kara_denaito"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3213,6 +3356,156 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "post_bank"
               }
+            },
+            {
+              "prompt": "この機械は、説明を読んでからでないと、使えます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この機械は、説明を読んでからでないと、使えません",
+              "accepted_answers": [
+                "この機械は、説明を読んでからでないと、使えません",
+                "このきかいは、せつめいをよんでからでないと、つかえません",
+                "この機械は説明を読んでからでないとつかえません",
+                "この機械は説明をよんでからでないと使えません",
+                "この機械は説明をよんでからでないとつかえません",
+                "この機械はせつめいを読んでからでないと使えません",
+                "この機械はせつめいを読んでからでないとつかえません",
+                "この機械はせつめいをよんでからでないと使えません",
+                "この機械はせつめいをよんでからでないとつかえません",
+                "このきかいは説明を読んでからでないと使えません",
+                "このきかいは説明を読んでからでないとつかえません",
+                "このきかいは説明をよんでからでないと使えません",
+                "このきかいは説明をよんでからでないとつかえません",
+                "このきかいはせつめいを読んでからでないと使えません",
+                "このきかいはせつめいを読んでからでないとつかえません",
+                "このきかいはせつめいをよんでからでないと使えません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この機械は、説明を読んでからでないと、使えます。"
+              ],
+              "feedback": "この機械は、説明を読んでからでないと、使えません。\n这台机器，不先读说明就不能用。\n「からでないと」后面要接否定结果：「使えません」；接肯定「使えます」意思不通。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:cb0e02c83a7f18048d2f617c9fad2e1e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 23,
+                    "quote": "使えます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1220810:きかい:jmdict:1220810:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:te_kara_denaito"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "rules_notices"
+              }
+            },
+            {
+              "prompt": "番号を確かめてから、荷物は渡せません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "番号を確かめてからでないと、荷物は渡せません",
+              "accepted_answers": [
+                "番号を確かめてからでないと、荷物は渡せません",
+                "ばんごうをたしかめてからでないと、にもつはわたせません",
+                "番号を確かめてからでなければ、荷物は渡せません",
+                "ばんごうをたしかめてからでなければ、にもつはわたせません",
+                "番号を確かめてからでないと荷物はわたせません",
+                "番号を確かめてからでないとにもつは渡せません",
+                "番号を確かめてからでないとにもつはわたせません",
+                "番号をたしかめてからでないと荷物は渡せません",
+                "番号をたしかめてからでないと荷物はわたせません",
+                "番号をたしかめてからでないとにもつは渡せません",
+                "番号をたしかめてからでないとにもつはわたせません",
+                "ばんごうを確かめてからでないと荷物は渡せません",
+                "ばんごうを確かめてからでないと荷物はわたせません",
+                "ばんごうを確かめてからでないとにもつは渡せません",
+                "ばんごうを確かめてからでないとにもつはわたせません",
+                "ばんごうをたしかめてからでないと荷物は渡せません",
+                "ばんごうをたしかめてからでないと荷物はわたせません",
+                "ばんごうをたしかめてからでないとにもつは渡せません",
+                "番号を確かめてからでなければ荷物はわたせません",
+                "番号を確かめてからでなければにもつは渡せません",
+                "番号を確かめてからでなければにもつはわたせません",
+                "番号をたしかめてからでなければ荷物は渡せません",
+                "番号をたしかめてからでなければ荷物はわたせません",
+                "番号をたしかめてからでなければにもつは渡せません",
+                "番号をたしかめてからでなければにもつはわたせません",
+                "ばんごうを確かめてからでなければ荷物は渡せません",
+                "ばんごうを確かめてからでなければ荷物はわたせません",
+                "ばんごうを確かめてからでなければにもつは渡せません",
+                "ばんごうを確かめてからでなければにもつはわたせません",
+                "ばんごうをたしかめてからでなければ荷物は渡せません",
+                "ばんごうをたしかめてからでなければ荷物はわたせません",
+                "ばんごうをたしかめてからでなければにもつは渡せません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "番号を確かめてから、荷物は渡せません。"
+              ],
+              "feedback": "番号を確かめてからでないと、荷物は渡せません。\n不先核对号码，就不能把包裹交给您。\n只说「確かめてから」是普通的先后顺序，接「渡せません」意思不通；表示必要前提要用「確かめてからでないと」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:2db0803e48897f7754092d395a50af65",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "quote": "確かめてから"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te_kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1195430:にもつ:jmdict:1195430:sense:1",
+                  "word:jmdict:1205780:たしかめる:jmdict:1205780:sense:1",
+                  "word:jmdict:1444610:わたす:jmdict:1444610:sense:3",
+                  "word:jmdict:1482290:ばんごう:jmdict:1482290:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:te_kara_denaito"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "post_bank"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3658,6 +3951,24 @@
             "background_glosses": []
           },
           "0bd149c5df54c7d91b28fe9a96e3ffb7158f4689d5ef2e6748eb044bf97b4f5f": {
+            "background_glosses": []
+          },
+          "b0a127c290d50ff3cb0614c1ffaeb31b58025a59f3504000308c2270dca9ed13": {
+            "background_glosses": []
+          },
+          "c4a15235b4e77d0078dc59216868186e35928c415941d5d787e7ccc9ebded2c2": {
+            "background_glosses": []
+          },
+          "eb25ed364494f5ee2eb4faf65ad38d06f6bf4073c70de476e4423363e319bd6e": {
+            "background_glosses": []
+          },
+          "dfde7774219a1ef4349f75d009bbd64cef8276d04bebf62dd6cb1e904d7a581f": {
+            "background_glosses": []
+          },
+          "da40eec37c443b32bafb9b9dbfb600a62856ff808baf2a955106e0d7c80a108d": {
+            "background_glosses": []
+          },
+          "4512526a54c316c8c7ddc9a5335991b429fd8f69a341c0cb03600c60b9135b5c": {
             "background_glosses": []
           }
         }

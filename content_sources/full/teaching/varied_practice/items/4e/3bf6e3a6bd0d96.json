@@ -4922,6 +4922,214 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "invitation_plans"
               }
+            },
+            {
+              "prompt": "毎朝に七時半に朝ご飯を食べます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "毎朝七時半に朝ご飯を食べます",
+              "accepted_answers": [
+                "毎朝七時半に朝ご飯を食べます",
+                "まいあさしちじはんにあさごはんをたべます",
+                "毎朝七時半に朝ご飯をたべます",
+                "毎朝七時半にあさごはんを食べます",
+                "毎朝七時半にあさごはんをたべます",
+                "毎朝しちじはんに朝ご飯を食べます",
+                "毎朝しちじはんに朝ご飯をたべます",
+                "毎朝しちじはんにあさごはんを食べます",
+                "毎朝しちじはんにあさごはんをたべます",
+                "まいあさ七時半に朝ご飯を食べます",
+                "まいあさ七時半に朝ご飯をたべます",
+                "まいあさ七時半にあさごはんを食べます",
+                "まいあさ七時半にあさごはんをたべます",
+                "まいあさしちじはんに朝ご飯を食べます",
+                "まいあさしちじはんに朝ご飯をたべます",
+                "まいあさしちじはんにあさごはんを食べます",
+                "まいあさしちじはんにあさご飯をたべます",
+                "まいあさしちじはんにあさご飯を食べます",
+                "まいあさしちじはんに朝ごはんをたべます",
+                "まいあさしちじはんに朝ごはんを食べます",
+                "まいあさ七時半にあさご飯をたべます",
+                "まいあさ七時半にあさご飯を食べます",
+                "まいあさ七時半に朝ごはんをたべます",
+                "まいあさ七時半に朝ごはんを食べます",
+                "毎朝しちじはんにあさご飯をたべます",
+                "毎朝しちじはんにあさご飯を食べます",
+                "毎朝しちじはんに朝ごはんをたべます",
+                "毎朝しちじはんに朝ごはんを食べます",
+                "毎朝七時半にあさご飯をたべます",
+                "毎朝七時半にあさご飯を食べます",
+                "毎朝七時半に朝ごはんをたべます",
+                "毎朝七時半に朝ごはんを食べます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "毎朝に七時半に朝ご飯を食べます。"
+              ],
+              "feedback": "毎朝七時半に朝ご飯を食べます。\n每天早上七点半吃早饭。\n「毎朝」表示每天早上，后面不加に；具体钟点「七時半」才加に。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:bc5a631be9a53abafe163208e73fd2eb",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "毎朝に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:verb:masu",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:time"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "私は昨日に日本語を読みました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は昨日日本語を読みました",
+              "accepted_answers": [
+                "私は昨日日本語を読みました",
+                "私は昨日、日本語を読みました",
+                "わたしはきのうにほんごをよみました",
+                "わたしはきのう、にほんごをよみました",
+                "私は昨日日本語をよみました",
+                "私はきのうにほんごを読みました",
+                "私はきのうにほんごをよみました",
+                "わたしは昨日日本語を読みました",
+                "わたしは昨日日本語をよみました",
+                "わたしはきのうにほんごを読みました",
+                "私は昨日にほんごを読みました",
+                "私は昨日にほんごをよみました",
+                "私はきのう日本語を読みました",
+                "私はきのう日本語をよみました",
+                "わたしは昨日にほんごを読みました",
+                "わたしは昨日にほんごをよみました",
+                "わたしはきのう日本語を読みました",
+                "わたしはきのう日本語をよみました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は昨日に日本語を読みました。"
+              ],
+              "feedback": "私は昨日、日本語を読みました。\n我昨天读了日语。\n「昨日」「今日」「明日」这类相对时间词直接用，不加に。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:ac866212d543a67646977e1001047f05",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "昨日に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:time"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "明日に映画を見ましょう。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "明日映画を見ましょう",
+              "accepted_answers": [
+                "明日映画を見ましょう",
+                "明日、映画を見ましょう",
+                "あしたえいがをみましょう",
+                "あした、えいがをみましょう",
+                "明日映画をみましょう",
+                "あしたえいがを見ましょう",
+                "明日えいがを見ましょう",
+                "明日えいがをみましょう",
+                "あした映画を見ましょう",
+                "あした映画をみましょう",
+                "あす映画を見ましょう",
+                "あす、映画を見ましょう",
+                "あす映画をみましょう",
+                "あすえいがを見ましょう",
+                "あすえいがをみましょう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "明日に映画を見ましょう。"
+              ],
+              "feedback": "明日、映画を見ましょう。\n明天去看电影吧。\n「明日」是相对时间词，直接用，不加に。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:82ee4b0bb9d9199ecc6b73cb385cfffd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "明日に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:mashou",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:time"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "invitation_plans"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5255,6 +5463,79 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "invitation_plans"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生は朝に日本語を読みました。",
+              "task": "把句中的「朝に」换成昨天「昨日」，保持原有的礼貌过去时态，写出改后的完整日语句子（注意助词去留）。",
+              "answer": "先生は昨日日本語を読みました。",
+              "accepted_answers": [
+                "先生は昨日日本語を読みました。",
+                "先生は昨日日本語を読みました",
+                "先生は昨日日本語をよみました",
+                "先生は昨日にほんごを読みました",
+                "先生は昨日にほんごをよみました",
+                "先生は昨日、日本語を読みました",
+                "先生は昨日、日本語をよみました",
+                "先生は昨日、にほんごを読みました",
+                "先生は昨日、にほんごをよみました",
+                "先生はきのう日本語を読みました",
+                "先生はきのう日本語をよみました",
+                "先生はきのうにほんごを読みました",
+                "先生はきのうにほんごをよみました",
+                "先生はきのう、日本語を読みました",
+                "先生はきのう、日本語をよみました",
+                "先生はきのう、にほんごを読みました",
+                "先生はきのう、にほんごをよみました",
+                "せんせいは昨日日本語を読みました",
+                "せんせいは昨日日本語をよみました",
+                "せんせいは昨日にほんごを読みました",
+                "せんせいは昨日にほんごをよみました",
+                "せんせいは昨日、日本語を読みました",
+                "せんせいは昨日、日本語をよみました",
+                "せんせいは昨日、にほんごを読みました",
+                "せんせいは昨日、にほんごをよみました",
+                "せんせいはきのう日本語を読みました",
+                "せんせいはきのう日本語をよみました",
+                "せんせいはきのうにほんごを読みました",
+                "せんせいはきのうにほんごをよみました",
+                "せんせいはきのう、日本語を読みました",
+                "せんせいはきのう、日本語をよみました",
+                "せんせいはきのう、にほんごを読みました",
+                "せんせいはきのう、にほんごをよみました"
+              ],
+              "choices": [],
+              "feedback": "先生は昨日日本語を読みました。（或加逗号：先生は昨日、日本語を読みました。）\n老师昨天读了日语。\n两点核对：①「昨日」是相对时间词，后面不加「に」（与可加「に」的时段/钟点不同）；② 昨天的事句尾保持过去式「読みました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "time_expression_and_tense_rewrite",
+                "context_id": "context:6489dd8c8ae0a384e9d97a2afc99ca91",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 5,
+                    "quote": "朝に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:time"
+                ],
+                "reviewed": true
               }
             }
           ]
@@ -6081,6 +6362,18 @@
             "background_glosses": []
           },
           "fb6d55c275dbf9470542f8e19b39266adba547f7dcf32bebf9d096b6bf62caba": {
+            "background_glosses": []
+          },
+          "1132e45ee677db45578397d5c79cd968c1397b96497b50df5bdc722201f980e6": {
+            "background_glosses": []
+          },
+          "95f038787c02f00a9a19416ddd7f6af22074bfd81b66d711ed599d7331ff9908": {
+            "background_glosses": []
+          },
+          "08f0c3a230ba75e73215986baa6fcad6891aa2202e6a9bd040869c37faefab20": {
+            "background_glosses": []
+          },
+          "6dbd232b4749adc65f36b6ce4c5280843c7091cffacec10c59489d075a3ef0f0": {
             "background_glosses": []
           }
         },

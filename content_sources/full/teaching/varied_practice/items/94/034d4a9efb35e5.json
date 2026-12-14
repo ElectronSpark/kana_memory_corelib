@@ -408,6 +408,129 @@
                 "reviewed": true,
                 "scenario_id": "work_study"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "朝十時から会社でかいぎがあります。",
+              "task": "句中「かいぎ」的意思是？",
+              "answer": "会议",
+              "choices": [
+                "会议",
+                "旅行",
+                "休假",
+                "医院"
+              ],
+              "feedback": "朝十時から会社で会議があります。\n早上十点起在公司有会议。\n「会議（かいぎ）」指开会、会议。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:6e8f6209483381669d5eb673eeb0e59c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "かいぎ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_de:location",
+                  "grammar:particle_kara_made:range",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "先生は今、部屋でかいぎをしています。",
+              "task": "句中「かいぎ」的意思是？",
+              "answer": "会议",
+              "choices": [
+                "会议",
+                "做饭",
+                "散步",
+                "买东西"
+              ],
+              "feedback": "先生は今、部屋で会議をしています。\n老师现在正在房间里开会。\n「会議をする」表示“开会”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:45325a951d85494b30e1fab812e81784",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "かいぎ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:te_iru:progressive",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "かいぎ",
+              "task": "「かいぎ」在本课中的意思是？",
+              "answer": "会议",
+              "choices": [
+                "会议",
+                "课；上课",
+                "资料",
+                "参加；参与"
+              ],
+              "option_notes": {
+                "会议": "正确：「かいぎ」（会議）在本课中的意思是“会议”。",
+                "课；上课": "“上课”是「授業（じゅぎょう）」。",
+                "资料": "“资料”是「資料（しりょう）」。",
+                "参加；参与": "“参加”是「参加（さんか）」。"
+              },
+              "feedback": "かいぎ＝会議（会议）\n例：午後から会議があります。（下午起有会议。）\n名词/する动词，读音读「かいぎ」（尾拍浊音短音「ぎ」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:8972661898595c8982f37e81db499bdf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "かいぎ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_orthography": [
@@ -501,6 +624,190 @@
                 "説明": "这个词读作「せつめい」，意思是“说明；讲解”，不是「かいぎ」。",
                 "回": "这个词读作「かい」，表示次数，不是“会议”的「かいぎ」。"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "朝九時から会社でかいぎがあります。",
+              "task": "选出标记词的写法。",
+              "answer": "会議",
+              "choices": [
+                "会議",
+                "会社",
+                "相談",
+                "準備"
+              ],
+              "feedback": "朝九時から会社で会議があります。\n早上九点起在公司有会议。\nかいぎ写作「会議」；会社＝かいしゃ，相談＝そうだん，準備＝じゅんび。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:2f277368742c5f19c87083b3dcf80f59",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "かいぎ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1341670:じゅんび:jmdict:1341670:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1578150:きゅう:jmdict:1578150:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "かいぎで新しい計画を話しました。",
+              "task": "选出标记词的写法。",
+              "answer": "会議",
+              "choices": [
+                "会社",
+                "説明",
+                "会議",
+                "回"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "会議で新しい計画を話しました。\n在会上谈了新计划。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:19fae12e228a6636caeff13792ebfadb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "かいぎ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1199330:かい:jmdict:1199330:sense:1",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "会社": "「会社」读作「かいしゃ」，意思是“公司”，不是「かいぎ」。",
+                "説明": "「説明」读作「せつめい」，意思是“说明；讲解”，不是「かいぎ」。",
+                "会議": "句中「かいぎ」（会议）写作「会議」。",
+                "回": "「回」读作「かい」，表示次数，不是“会议”的「かいぎ」。"
+              }
+            },
+            {
+              "prompt": "かいぎは午後二時からです。",
+              "task": "选出标记词的写法。",
+              "answer": "会議",
+              "choices": [
+                "会社",
+                "説明",
+                "回",
+                "会議"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "会議は午後二時からです。\n会议下午两点开始。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:da73148f8ea69dc5c0e30bae23911e15",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "かいぎ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:quantity:counters",
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1199330:かい:jmdict:1199330:sense:1",
+                  "word:jmdict:1268990:ごご:jmdict:1268990:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "会社": "「会社」读作「かいしゃ」，意思是“公司”，不是「かいぎ」。",
+                "説明": "「説明」读作「せつめい」，意思是“说明；讲解”，不是「かいぎ」。",
+                "回": "「回」读作「かい」，表示次数，不是“会议”的「かいぎ」。",
+                "会議": "句中「かいぎ」（会议）写作「会議」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "朝九時から会社でかいぎがあります。",
+              "task": "选出标记词的写法。",
+              "answer": "会議",
+              "choices": [
+                "会議",
+                "仕事",
+                "相談",
+                "準備"
+              ],
+              "feedback": "朝九時から会社で会議があります。\n早上九点起在公司有会议。\nかいぎ写作「会議」；会社＝かいしゃ，相談＝そうだん，準備＝じゅんび。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:2f277368742c5f19c87083b3dcf80f59",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "かいぎ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1341670:じゅんび:jmdict:1341670:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1578150:きゅう:jmdict:1578150:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "会議": "正确：句中「かいぎ」写作「会議」（会议）。",
+                "仕事": "「仕事」读作「しごと」（工作；职业任务），不是「かいぎ」的写法。",
+                "相談": "「相談」读作「そうだん」（商量；咨询），不是「かいぎ」的写法。",
+                "準備": "「準備」读作「じゅんび」（准备），不是「かいぎ」的写法。"
+              }
             }
           ],
           "vocab_reading": [
@@ -580,6 +887,38 @@
                 "scenario_id": "work_study"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "会议",
+              "task": "写出对应的日语假名读音。",
+              "answer": "かいぎ",
+              "accepted_answers": [
+                "かいぎ"
+              ],
+              "strict": true,
+              "feedback": "「会議」的日语假名读音为「かいぎ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:5c24ef777573289d224951bdece203ed",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "会议"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -623,6 +962,30 @@
             "background_glosses": []
           },
           "9ac9d288667a869b3fad16555c14714f4c15c3d46d3fd85b1ddb60d44ce3edc7": {
+            "background_glosses": []
+          },
+          "35124c85f643585b98e3dcb049ba3a424cd7be0eeacf9231af322d545a1c0ea0": {
+            "background_glosses": []
+          },
+          "1cfa8d4ac016203999b9c9c479546c076b8c252708f26e9195c09ef27f6a2a68": {
+            "background_glosses": []
+          },
+          "e07e80cf980e0503ceb641887cdbacae3690ddb8e8f39a4fe787376dba68d9cf": {
+            "background_glosses": []
+          },
+          "55528eb7817f087bbbd1ca7a27c119e5cd6584f4ff1920191509ac97ce5bfb1c": {
+            "background_glosses": []
+          },
+          "45e92bc19da9af241681276ceb8ae2f774085685695e323d6d36380b6fe852c4": {
+            "background_glosses": []
+          },
+          "eafe1581fe701faae9e03b7916e955fda4b6a08522e6f48bfbedda6a10d78178": {
+            "background_glosses": []
+          },
+          "95371a41eade5ac0bd8897bd4572fa6f1f21d67d919cbd20d917953267f8141a": {
+            "background_glosses": []
+          },
+          "eef68e1e18c2add69e0e21f5f295a35c5ae37ed455154156e24e6b23c035f3eb": {
             "background_glosses": []
           }
         }

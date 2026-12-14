@@ -874,6 +874,91 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "lost_and_found"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "彼は昨日から旅行に行っているから、今家にいるはずがない。",
+              "task": "句中「いるはずがない」表达说话人怎样的判断？",
+              "answer": "有充分理由断定“绝对不可能在家”",
+              "choices": [
+                "有充分理由断定“绝对不可能在家”",
+                "觉得他也许正好在家里休息",
+                "抱怨他不应该待在家里",
+                "规定他今天不准留在家里"
+              ],
+              "feedback": "彼は昨日から旅行に行っているから、今家にいるはずがない。\n他从昨天起就去旅行了，现在绝不可能在家。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:56ff27e017870e882d5949389e201f28",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 27,
+                    "quote": "いるはずがない"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:reason:kara",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expectation:hazu_negative"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "毎日勉強している学生が、こんな簡単な問題を知らないはずがありません。",
+              "task": "句中「知らないはずがありません」是什么意思？",
+              "answer": "按常理推断绝不可能不知道这么简单的问题",
+              "choices": [
+                "按常理推断绝不可能不知道这么简单的问题",
+                "也许并不清楚这道简单的问题",
+                "不必去了解这么简单的问题",
+                "被禁止回答这么简单的问题"
+              ],
+              "feedback": "毎日勉強している学生が、こんな簡単な問題を知らないはずがありません。\n每天学习的学生，绝不可能不知道这么简单的问题。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:0b2f549a6e5722decc3cc56545cc8ca9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 33,
+                    "quote": "知らないはずがありません"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1004880:こんな:jmdict:1004880:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expectation:hazu_negative"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2666,6 +2751,127 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "今日は家から出ていないから、駅で鍵を落としましたはずがない。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今日は家から出ていないから、駅で鍵を落としたはずがない",
+              "accepted_answers": [
+                "今日は家から出ていないから、駅で鍵を落としたはずがない",
+                "きょうはいえからでていないから、えきでかぎをおとしたはずがない",
+                "今日は家から出ていないから駅で鍵をおとしたはずがない",
+                "今日は家から出ていないから駅でかぎを落としたはずがない",
+                "今日は家から出ていないから駅でかぎをおとしたはずがない",
+                "今日は家から出ていないからえきで鍵を落としたはずがない",
+                "今日は家から出ていないからえきで鍵をおとしたはずがない",
+                "今日は家から出ていないからえきでかぎを落としたはずがない",
+                "今日は家から出ていないからえきでかぎをおとしたはずがない",
+                "今日は家からでていないから駅で鍵を落としたはずがない",
+                "今日は家からでていないから駅で鍵をおとしたはずがない",
+                "今日は家からでていないから駅でかぎを落としたはずがない",
+                "今日は家からでていないから駅でかぎをおとしたはずがない",
+                "今日は家からでていないからえきで鍵を落としたはずがない",
+                "今日は家からでていないからえきで鍵をおとしたはずがない",
+                "今日は家からでていないからえきでかぎを落としたはずがない",
+                "今日は家からでていないからえきでかぎをおとしたはずがない",
+                "今日はいえから出ていないから駅で鍵を落としたはずがない",
+                "今日はいえから出ていないから駅で鍵をおとしたはずがない",
+                "今日はいえから出ていないから駅でかぎを落としたはずがない",
+                "今日はいえから出ていないから駅でかぎをおとしたはずがない",
+                "今日はいえから出ていないからえきで鍵を落としたはずがない",
+                "今日はいえから出ていないからえきで鍵をおとしたはずがない",
+                "今日はいえから出ていないからえきでかぎを落としたはずがない",
+                "今日はいえから出ていないからえきでかぎをおとしたはずがない",
+                "今日はいえからでていないから駅で鍵を落としたはずがない",
+                "今日はいえからでていないから駅で鍵をおとしたはずがない",
+                "今日はいえからでていないから駅でかぎを落としたはずがない",
+                "今日はいえからでていないから駅でかぎをおとしたはずがない",
+                "今日はいえからでていないからえきで鍵を落としたはずがない",
+                "今日はいえからでていないからえきで鍵をおとしたはずがない",
+                "今日はいえからでていないからえきでかぎを落としたはずがない",
+                "今日はいえからでていないからえきでかぎをおとしたはずがない",
+                "きょうは家から出ていないから駅で鍵を落としたはずがない",
+                "きょうは家から出ていないから駅で鍵をおとしたはずがない",
+                "きょうは家から出ていないから駅でかぎを落としたはずがない",
+                "きょうは家から出ていないから駅でかぎをおとしたはずがない",
+                "きょうは家から出ていないからえきで鍵を落としたはずがない",
+                "きょうは家から出ていないからえきで鍵をおとしたはずがない",
+                "きょうは家から出ていないからえきでかぎを落としたはずがない",
+                "きょうは家から出ていないからえきでかぎをおとしたはずがない",
+                "きょうは家からでていないから駅で鍵を落としたはずがない",
+                "きょうは家からでていないから駅で鍵をおとしたはずがない",
+                "きょうは家からでていないから駅でかぎを落としたはずがない",
+                "きょうは家からでていないから駅でかぎをおとしたはずがない",
+                "きょうは家からでていないからえきで鍵を落としたはずがない",
+                "きょうは家からでていないからえきで鍵をおとしたはずがない",
+                "きょうは家からでていないからえきでかぎを落としたはずがない",
+                "きょうは家からでていないからえきでかぎをおとしたはずがない",
+                "きょうはいえから出ていないから駅で鍵を落としたはずがない",
+                "きょうはいえから出ていないから駅で鍵をおとしたはずがない",
+                "きょうはいえから出ていないから駅でかぎを落としたはずがない",
+                "きょうはいえから出ていないから駅でかぎをおとしたはずがない",
+                "きょうはいえから出ていないからえきで鍵を落としたはずがない",
+                "きょうはいえから出ていないからえきで鍵をおとしたはずがない",
+                "きょうはいえから出ていないからえきでかぎを落としたはずがない",
+                "きょうはいえから出ていないからえきでかぎをおとしたはずがない",
+                "きょうはいえからでていないから駅で鍵を落としたはずがない",
+                "きょうはいえからでていないから駅で鍵をおとしたはずがない",
+                "きょうはいえからでていないから駅でかぎを落としたはずがない",
+                "きょうはいえからでていないから駅でかぎをおとしたはずがない",
+                "きょうはいえからでていないからえきで鍵を落としたはずがない",
+                "きょうはいえからでていないからえきで鍵をおとしたはずがない",
+                "きょうはいえからでていないからえきでかぎを落としたはずがない"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "今日は家から出ていないから、駅で鍵を落としましたはずがない。"
+              ],
+              "feedback": "今日は家から出ていないから、駅で鍵を落としたはずがない。\n我今天没出门，不可能在车站把钥匙弄丢。\nはずがない前面要用普通形：「落としました」→「落とした」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:27aec3740e12f5316245a99aaf05a4ec",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 29,
+                    "quote": "落としましたはずがない"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:te_iru:result",
+                  "grammar:particle_de:location",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1589260:おとす:jmdict:1589260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expectation:hazu_negative"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3019,6 +3225,15 @@
             "background_glosses": []
           },
           "efe6bbe80c1d72115a77a0dac0f37e47432ef4452e6e84246346a15ea20d5d2e": {
+            "background_glosses": []
+          },
+          "df1069ea42b6a1386dd49238a6df0c5a40235fef627fa4326e4e2f32c85cee72": {
+            "background_glosses": []
+          },
+          "4d78fe5a219b53a8c83caba661d631c06075efd6a2d1401a2b095d0f46289baa": {
+            "background_glosses": []
+          },
+          "d7bc0df60ff1bb8b7eca15c2cc2583274b7c58a3582d9bb4198110127502d5b9": {
             "background_glosses": []
           }
         }

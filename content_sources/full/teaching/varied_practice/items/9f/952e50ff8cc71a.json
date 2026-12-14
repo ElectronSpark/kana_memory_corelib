@@ -921,6 +921,133 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "post_bank"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "病院へ行く際に、この薬の名前を書いた紙を持っていってください。",
+              "task": "句中「病院へ行く際に」是什么意思？",
+              "answer": "去医院的时候（比「とき」更郑重正式的说法）",
+              "choices": [
+                "去医院的时候（比「とき」更郑重正式的说法）",
+                "去完医院回来很长时间以后",
+                "因为不去医院所以把纸收好",
+                "代替别人去医院看病的时候"
+              ],
+              "feedback": "病院へ行く際に、この薬の名前を書いた紙を持っていってください。\n去医院之际，请带上写有这种药名称的纸。\n「Vる／Vた／Nの＋際に」是「ときに」的正式得体说法。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:cc0431b2c2eff2ac929a03e972883855",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "行く際に"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "予約を変更する際は、前の日までに電話で伝えてください。",
+              "task": "服务说明中「変更する際は」表达什么？",
+              "answer": "在变更预约的时候（提示办事时机与注意事项）",
+              "choices": [
+                "在变更预约的时候（提示办事时机与注意事项）",
+                "绝对不允许变更任何预约",
+                "变更预约之后就不必再打电话",
+                "因为变更了预约而受到处罚"
+              ],
+              "feedback": "予約を変更する際は、前の日までに電話で伝えてください。\n在变更预约时，请提前一天电话告知。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:6955ba26fe518131989d83eaa455a244",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "quote": "変更する際は"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1441870:つたえる:jmdict:1441870:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1511040:へんこう:jmdict:1511040:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "部屋を出る際は、電気を消したか確認してください。",
+              "task": "句中「部屋を出る際は」在通知里是什么意思？",
+              "answer": "离开房间的时候（正式提醒）",
+              "choices": [
+                "离开房间的时候（正式提醒）",
+                "离开房间的原因",
+                "只在房间里面",
+                "不管出不出房间"
+              ],
+              "feedback": "「动词词典形／た形／名词＋の＋際（に／は）」是「とき」的正式书面表达，常见于公共告示与指南。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:eee65bf964e8c8e6ba4935c4298900a6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "部屋を出る際は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:request:te_kudasai",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1205900:かくにん:jmdict:1205900:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1350110:けす:jmdict:1350110:sense:2",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sai"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2130,6 +2257,92 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "バスを降りる（　）は、荷物や傘をよく確認してください。",
+              "task": "车内广播礼貌提醒“下车之际请仔细确认行李和雨伞”，应填哪项？",
+              "answer": "際",
+              "choices": [
+                "際",
+                "末",
+                "最中",
+                "一方"
+              ],
+              "feedback": "バスを降りる際は、荷物や傘をよく確認してください。\n下公交车之际，请仔细确认行李和雨伞。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:c9e2a456f51bcf4b436571afe172508e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1195430:にもつ:jmdict:1195430:sense:1",
+                  "word:jmdict:1205900:かくにん:jmdict:1205900:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "病院へ行く（　）は、この紙を忘れないで持ってきてください。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "際",
+              "choices": [
+                "際",
+                "反面",
+                "最中",
+                "一方"
+              ],
+              "feedback": "动词词典形后接「際（は／に）」表示正式场合下的时机（“前往医院之际，请勿忘携带这张单子”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:b82030c48567fdd435b9d17448a32919",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "grammar:sequence:naide",
+                  "grammar:topic:wa",
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1",
+                  "word:jmdict:1519210:わすれる:jmdict:1519210:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sai"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2594,6 +2807,49 @@
               },
               "hint": "大件行李请在登机时托运。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "電車を降りる際は、 ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "電車を降りる際は、傘や鞄を忘れないでください。",
+              "choices": [
+                "電車を降りる際は、",
+                "傘や鞄を",
+                "忘れないで",
+                "ください。"
+              ],
+              "strict": true,
+              "feedback": "「電車を降りる際は、傘や鞄を忘れないでください」：车站广播常见正式提示用语。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:07a06cf19f67453534751ad20e048db4",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "電車を降りる際は、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:listing:to_ya",
+                  "grammar:particle_o:object",
+                  "grammar:request:naide",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1519210:わすれる:jmdict:1519210:sense:1",
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sai"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2790,6 +3046,154 @@
             {
               "prompt": "銀行を利用するの際には、番号を確認してください。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "銀行を利用する際には、番号を確認してください",
+              "accepted_answers": [
+                "銀行を利用する際には、番号を確認してください",
+                "ぎんこうをりようするさいには、ばんごうをかくにんしてください",
+                "銀行を利用する際には番号をかくにんしてください",
+                "銀行を利用する際にはばんごうを確認してください",
+                "銀行を利用する際にはばんごうをかくにんしてください",
+                "銀行を利用するさいには番号を確認してください",
+                "銀行を利用するさいには番号をかくにんしてください",
+                "銀行を利用するさいにはばんごうを確認してください",
+                "銀行を利用するさいにはばんごうをかくにんしてください",
+                "銀行をりようする際には番号を確認してください",
+                "銀行をりようする際には番号をかくにんしてください",
+                "銀行をりようする際にはばんごうを確認してください",
+                "銀行をりようする際にはばんごうをかくにんしてください",
+                "銀行をりようするさいには番号を確認してください",
+                "銀行をりようするさいには番号をかくにんしてください",
+                "銀行をりようするさいにはばんごうを確認してください",
+                "銀行をりようするさいにはばんごうをかくにんしてください",
+                "ぎんこうを利用する際には番号を確認してください",
+                "ぎんこうを利用する際には番号をかくにんしてください",
+                "ぎんこうを利用する際にはばんごうを確認してください",
+                "ぎんこうを利用する際にはばんごうをかくにんしてください",
+                "ぎんこうを利用するさいには番号を確認してください",
+                "ぎんこうを利用するさいには番号をかくにんしてください",
+                "ぎんこうを利用するさいにはばんごうを確認してください",
+                "ぎんこうを利用するさいにはばんごうをかくにんしてください",
+                "ぎんこうをりようする際には番号を確認してください",
+                "ぎんこうをりようする際には番号をかくにんしてください",
+                "ぎんこうをりようする際にはばんごうを確認してください",
+                "ぎんこうをりようする際にはばんごうをかくにんしてください",
+                "ぎんこうをりようするさいには番号を確認してください",
+                "ぎんこうをりようするさいには番号をかくにんしてください",
+                "ぎんこうをりようするさいにはばんごうを確認してください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "銀行を利用するの際には、番号を確認してください。"
+              ],
+              "feedback": "銀行を利用する際には、番号を確認してください。\n使用银行时，请确认号码。\n动词辞书形「利用する」直接接「際には」，中间不加の；の只用在名词后面（利用の際には）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:79a15e7052995eb7ceff83601ef87b4a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "利用するの際には"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "grammar:topic:wa",
+                  "word:jmdict:1205900:かくにん:jmdict:1205900:sense:1",
+                  "word:jmdict:1243490:ぎんこう:jmdict:1243490:sense:1",
+                  "word:jmdict:1482290:ばんごう:jmdict:1482290:sense:1",
+                  "word:jmdict:1549660:りよう:jmdict:1549660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "post_bank"
+              }
+            },
+            {
+              "prompt": "飛行機に乗るの際に、チケットを見せてください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "飛行機に乗る際に、チケットを見せてください",
+              "accepted_answers": [
+                "飛行機に乗る際に、チケットを見せてください",
+                "ひこうきにのるさいに、チケットをみせてください",
+                "飛行機に乗る際にチケットをみせてください",
+                "飛行機に乗るさいにチケットを見せてください",
+                "飛行機に乗るさいにチケットをみせてください",
+                "飛行機にのる際にチケットを見せてください",
+                "飛行機にのる際にチケットをみせてください",
+                "飛行機にのるさいにチケットを見せてください",
+                "飛行機にのるさいにチケットをみせてください",
+                "ひこうきに乗る際にチケットを見せてください",
+                "ひこうきに乗る際にチケットをみせてください",
+                "ひこうきに乗るさいにチケットを見せてください",
+                "ひこうきに乗るさいにチケットをみせてください",
+                "ひこうきにのる際にチケットを見せてください",
+                "ひこうきにのる際にチケットをみせてください",
+                "ひこうきにのるさいにチケットを見せてください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "飛行機に乗るの際に、チケットを見せてください。"
+              ],
+              "feedback": "飛行機に乗る際に、チケットを見せてください。\n登机时，请出示机票。\n动词辞书形直接接「際に」，不加の；只有名词才用「の際に」（出発の際に）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c1c97fb3c9e2464cb2c056950198dab2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "乗るの際に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1077720:チケット:jmdict:1077720:sense:1",
+                  "word:jmdict:1259210:みせる:jmdict:1259210:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1485470:ひこうき:jmdict:1485470:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "airport_flight"
+              }
+            },
+            {
+              "prompt": "銀行を利用するの際には、番号を確認してください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "銀行を利用する際には、番号を確認してください",
               "accepted_answers": [
                 "銀行を利用する際には、番号を確認してください",
@@ -3425,6 +3829,30 @@
                 "meaning": "电源开关"
               }
             ]
+          },
+          "16569b22b793e4ec75c6a33f4b8c3f77f4453fe0b219a317ba1a3271526c4514": {
+            "background_glosses": []
+          },
+          "27e29546a09ea8f00a6a6496870156c5880c02be4873173a20fc42fef69c2c91": {
+            "background_glosses": []
+          },
+          "5a4ec2496632d653b1d3c5b06856c1984a8cd1c48e4d091d0ada7206d8915ff5": {
+            "background_glosses": []
+          },
+          "38f8956012b9e7b9a490f4c2d09fc3e86adfb0398ed8ecdd2723128707a641e1": {
+            "background_glosses": []
+          },
+          "48385f7c8c4252d9d9bb83ca09fd7df59890c5d577ba4822412ae7c31c2817ae": {
+            "background_glosses": []
+          },
+          "3e9295ca79a2f22ed2634ae5c0d8a7b0fd288b3ff3f749900a20135c8127024d": {
+            "background_glosses": []
+          },
+          "7070a97e998e13602674b4cf27be3ee62c40c5281a7beba9b665209b95ffa3dc": {
+            "background_glosses": []
+          },
+          "5f4e95e89ad35ee7548ba78370d86dee05a11495e8a04e3bc81e08a9df753212": {
+            "background_glosses": []
           }
         }
       }

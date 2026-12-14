@@ -1968,6 +1968,51 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "travel_hotel"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "重そうですね。その箱、駅までお（　）しましょうか。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "持ち",
+              "choices": [
+                "持ち",
+                "持つ",
+                "持って",
+                "持った"
+              ],
+              "feedback": "谦让句型「お〜する」用「お＋和语动词ます形词干＋する」（お持ちしましょうか＝我来帮您拿到车站吧）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:3bbe34fddb1d4fab247db897a50a00ce",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:evidence:sou_appearance",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_kara_made:range",
+                  "grammar:question:ka",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1335750:おもい:jmdict:1335750:sense:1",
+                  "word:jmdict:1585650:はこ:jmdict:1585650:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:humble:o_suru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2416,6 +2461,49 @@
               },
               "hint": "会开完后，我来联系您。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "明日の予定を ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "明日の予定を先生にご説明しました。",
+              "choices": [
+                "明日の予定を",
+                "先生に",
+                "ご説明",
+                "しました。"
+              ],
+              "strict": true,
+              "feedback": "汉语サ变动词（説明）构成谦让语时用「ご＋汉语词＋する」（先生にご説明しました）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:91bf416e0050b009c0377e5b959da4bc",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "明日の予定を ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1543240:よてい:jmdict:1543240:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:humble:o_suru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2578,6 +2666,139 @@
             {
               "prompt": "その資料は、私から先生にお説明します。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "その資料は、私から先生にご説明します",
+              "accepted_answers": [
+                "その資料は、私から先生にご説明します",
+                "そのしりょうは、わたしからせんせいにごせつめいします",
+                "そのしりょうはわたしからせんせいにご説明します",
+                "そのしりょうはわたしから先生にごせつめいします",
+                "そのしりょうはわたしから先生にご説明します",
+                "そのしりょうは私からせんせいにごせつめいします",
+                "そのしりょうは私からせんせいにご説明します",
+                "そのしりょうは私から先生にごせつめいします",
+                "そのしりょうは私から先生にご説明します",
+                "その資料はわたしからせんせいにごせつめいします",
+                "その資料はわたしからせんせいにご説明します",
+                "その資料はわたしから先生にごせつめいします",
+                "その資料はわたしから先生にご説明します",
+                "その資料は私からせんせいにごせつめいします",
+                "その資料は私からせんせいにご説明します",
+                "その資料は私から先生にごせつめいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "その資料は、私から先生にお説明します。"
+              ],
+              "feedback": "その資料は、私から先生にご説明します。\n那份资料由我向老师说明。\n「説明」是汉语词，谦让形式用「ご」：「ご説明します」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:d7005dce9a392b764a846413159f9780",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 18,
+                    "quote": "お説明します"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:recipient",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1312820:しりょう:jmdict:1312820:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:humble:o_suru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "office_daily"
+              }
+            },
+            {
+              "prompt": "先生、私は受付でお待ちになります。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "先生、私は受付でお待ちします",
+              "accepted_answers": [
+                "先生、私は受付でお待ちします",
+                "せんせい、わたしはうけつけでおまちします",
+                "せんせいわたしはうけつけでお待ちします",
+                "せんせいわたしは受付でおまちします",
+                "せんせいわたしは受付でお待ちします",
+                "せんせい私はうけつけでおまちします",
+                "せんせい私はうけつけでお待ちします",
+                "せんせい私は受付でおまちします",
+                "せんせい私は受付でお待ちします",
+                "先生わたしはうけつけでおまちします",
+                "先生わたしはうけつけでお待ちします",
+                "先生わたしは受付でおまちします",
+                "先生わたしは受付でお待ちします",
+                "先生私はうけつけでおまちします",
+                "先生私はうけつけでお待ちします",
+                "先生私は受付でおまちします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "先生、私は受付でお待ちになります。"
+              ],
+              "feedback": "先生、私は受付でお待ちします。\n老师，我在前台等您。\n等的人是「私」，要用谦让形式「お待ちします」；「お〜になる」是抬高别人的尊敬形式。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:15d731fc58eee17c2f9a56a458e92249",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 16,
+                    "quote": "お待ちになります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:change:naru",
+                  "grammar:particle_de:location",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1588060:うけつけ:jmdict:1588060:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:humble:o_suru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "office_daily"
+              }
+            },
+            {
+              "prompt": "その資料は、私から先生にお説明します。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "その資料は、私から先生にご説明します",
               "accepted_answers": [
                 "その資料は、私から先生にご説明します",
@@ -2928,6 +3149,18 @@
             "background_glosses": []
           },
           "086e1cce65155a1598840212e583e6068042369bee54af3969a416e33b2738e8": {
+            "background_glosses": []
+          },
+          "11d8ef2bfb00c3152b1598888fd0a0e6a790a2ec1daf50df914b59a397d0b757": {
+            "background_glosses": []
+          },
+          "e7684a50f3b6932121ba9374d54644aca1ae67462d16043a6318ce83fc2ad812": {
+            "background_glosses": []
+          },
+          "32c9434ac9ca986c76adad0cd5dcccbc186a4ccdaef226348e59de41c85c67e6": {
+            "background_glosses": []
+          },
+          "e67d98e521e761270fe265c07f236843ccecac4046c8d260ff0521970fe094cf": {
             "background_glosses": []
           }
         }

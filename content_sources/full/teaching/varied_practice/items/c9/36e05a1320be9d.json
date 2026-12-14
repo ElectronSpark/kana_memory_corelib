@@ -894,6 +894,123 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "やるからには、最後まで頑張りたいです。",
+              "task": "句中「やるからには」表达什么态度？",
+              "answer": "既然决定要做，就想全力坚持到底",
+              "choices": [
+                "既然决定要做，就想全力坚持到底",
+                "因为太难了所以不打算做了",
+                "只有别人都做完我才去做",
+                "做不做其实都无所谓"
+              ],
+              "feedback": "「普通形＋からには」表示“既然已经……，就理应拿出相应的决心或行动”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:3add99ba46c3695e33c55b86520e3876",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "やるからには"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:desire:tai",
+                  "grammar:particle_kara_made:range",
+                  "word:jmdict:1012980:やる:jmdict:1012980:sense:1",
+                  "word:jmdict:1217700:がんばる:jmdict:1217700:sense:1",
+                  "word:jmdict:1293810:さいご:jmdict:1293810:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:commitment:karaniwa"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "友達と約束したからには、絶対に行きます。",
+              "task": "句中「約束したからには」表达什么意思？",
+              "answer": "既然和朋友约好了，就一定会去",
+              "choices": [
+                "既然和朋友约好了，就一定会去",
+                "虽然约好了但打算临时取消",
+                "还没跟朋友约好去不去",
+                "去过之后才跟朋友约时间"
+              ],
+              "feedback": "「約束したからには」强调既定承诺带来的责任感：“既然约好了，就必须守约前去”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:2abb69e74b5bca5579fa42fbc329c619",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "約束したからには"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1386840:ぜったい:jmdict:1386840:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:commitment:karaniwa"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "この学校に入ったからには、日本語が上手になるまで頑張ります。",
+              "choices": [
+                "表示既然进了这所学校，就下定决心努力把日语学好",
+                "表示刚进这所学校没多久就想放弃了",
+                "表示只有在日语变好之后才能进这所学校",
+                "表示听说这所学校的日语课非常轻松"
+              ],
+              "answer": "表示既然进了这所学校，就下定决心努力把日语学好",
+              "feedback": "この学校に入ったからには、日本語が上手になるまで頑張ります。\n既然进了这所学校，就要努力到把日语学好为止。\n「た形／基本形＋からには」表示既然前提既定，就理应尽全力完成相应目标。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:c2906815efa4e96bb78b1cc50995d48d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "quote": "からには"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1217700:がんばる:jmdict:1217700:sense:1",
+                  "word:jmdict:1353320:じょうず:jmdict:1353320:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:commitment:karaniwa"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1880,6 +1997,53 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "job_hunting"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "日本で働く（　）、日本語をもっと上手に話せるようになりたいです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "からには",
+              "choices": [
+                "からには",
+                "ところで",
+                "せいで",
+                "ばかりか"
+              ],
+              "feedback": "「日本で働くからには」表示“既然要在日本工作，就想把日语练得更流利”，后接意志、希望或义务表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:f1e925ac4a03a7650eb269dc1ed7044f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:na",
+                  "grammar:aspect:you_ni_naru",
+                  "grammar:copula:polite",
+                  "grammar:desire:tai",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1012620:もっと:jmdict:1012620:sense:1",
+                  "word:jmdict:1353320:じょうず:jmdict:1353320:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:commitment:karaniwa"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2336,6 +2500,50 @@
               },
               "hint": "既然选择了这份工作，就应该早点学会。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "やると言ったからには、 ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "やると言ったからには、絶対に最後まで頑張ります。",
+              "choices": [
+                "やると言ったからには、",
+                "絶対に",
+                "最後まで",
+                "頑張ります。"
+              ],
+              "strict": true,
+              "feedback": "「やると言ったからには、絶対に最後まで頑張ります」：既然说出口要做，就一定坚持到底。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:f2fb8b089585764b18cc134a92bf4df9",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 20,
+                    "quote": "やると言ったからには、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:time",
+                  "grammar:quotation:to",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1012980:やる:jmdict:1012980:sense:1",
+                  "word:jmdict:1217700:がんばる:jmdict:1217700:sense:1",
+                  "word:jmdict:1293810:さいご:jmdict:1293810:sense:1",
+                  "word:jmdict:1386840:ぜったい:jmdict:1386840:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:commitment:karaniwa"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2440,6 +2648,91 @@
             {
               "prompt": "将来の計画を決めたからに、必ず頑張ります。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "将来の計画を決めたからには、必ず頑張ります",
+              "accepted_answers": [
+                "将来の計画を決めたからには、必ず頑張ります",
+                "しょうらいのけいかくをきめたからには、かならずがんばります",
+                "将来の計画を決めたからには必ずがんばります",
+                "将来の計画を決めたからにはかならず頑張ります",
+                "将来の計画を決めたからにはかならずがんばります",
+                "将来の計画をきめたからには必ず頑張ります",
+                "将来の計画をきめたからには必ずがんばります",
+                "将来の計画をきめたからにはかならず頑張ります",
+                "将来の計画をきめたからにはかならずがんばります",
+                "将来のけいかくを決めたからには必ず頑張ります",
+                "将来のけいかくを決めたからには必ずがんばります",
+                "将来のけいかくを決めたからにはかならず頑張ります",
+                "将来のけいかくを決めたからにはかならずがんばります",
+                "将来のけいかくをきめたからには必ず頑張ります",
+                "将来のけいかくをきめたからには必ずがんばります",
+                "将来のけいかくをきめたからにはかならず頑張ります",
+                "将来のけいかくをきめたからにはかならずがんばります",
+                "しょうらいの計画を決めたからには必ず頑張ります",
+                "しょうらいの計画を決めたからには必ずがんばります",
+                "しょうらいの計画を決めたからにはかならず頑張ります",
+                "しょうらいの計画を決めたからにはかならずがんばります",
+                "しょうらいの計画をきめたからには必ず頑張ります",
+                "しょうらいの計画をきめたからには必ずがんばります",
+                "しょうらいの計画をきめたからにはかならず頑張ります",
+                "しょうらいの計画をきめたからにはかならずがんばります",
+                "しょうらいのけいかくを決めたからには必ず頑張ります",
+                "しょうらいのけいかくを決めたからには必ずがんばります",
+                "しょうらいのけいかくを決めたからにはかならず頑張ります",
+                "しょうらいのけいかくを決めたからにはかならずがんばります",
+                "しょうらいのけいかくをきめたからには必ず頑張ります",
+                "しょうらいのけいかくをきめたからには必ずがんばります",
+                "しょうらいのけいかくをきめたからにはかならず頑張ります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "将来の計画を決めたからに、必ず頑張ります。"
+              ],
+              "feedback": "将来の計画を決めたからには、必ず頑張ります。\n既然定下了将来的计划，就一定会努力。\n本课句型是「からには」，不能省掉「は」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:712edd078286b601dbe0240f14918157",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 12,
+                    "quote": "決めたからに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1217700:がんばる:jmdict:1217700:sense:1",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1347710:しょうらい:jmdict:1347710:sense:1",
+                  "word:jmdict:1487400:かならず:jmdict:1487400:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:commitment:karaniwa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "future_dreams"
+              }
+            },
+            {
+              "prompt": "将来の計画を決めたからに、必ず頑張ります。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "将来の計画を決めたからには、必ず頑張ります",
               "accepted_answers": [
                 "将来の計画を決めたからには、必ず頑張ります",
@@ -2833,6 +3126,24 @@
             "background_glosses": []
           },
           "cbba22b7f5436c63d80411ec404993ecc2625695dd51ebedf469a5852c10a718": {
+            "background_glosses": []
+          },
+          "9a28b4dde31362424d7c60ccb6f5de9ba6b791f71724ad024758383544c0a608": {
+            "background_glosses": []
+          },
+          "145f354d3e62ba65f0045943ef5bffc0cbfa5f81dda227bef16796e551bca654": {
+            "background_glosses": []
+          },
+          "2c2084b5e3688a469406deacf24951abf9a3cc456f776036fbf9fca8cf5fddf2": {
+            "background_glosses": []
+          },
+          "a9f334d897d25d015dc369bb65bffd69962f9af5662f17e92b93dc09f9f8ed48": {
+            "background_glosses": []
+          },
+          "4d1e906a9c6794c4591ce70e8930df98c19e9a7bd87357160890fe960d0a576b": {
+            "background_glosses": []
+          },
+          "54992c4d74681f59b960f52d76ba82a53dc8b4329b5bb3130489ddec724af59f": {
             "background_glosses": []
           }
         }

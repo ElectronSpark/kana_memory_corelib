@@ -1033,6 +1033,46 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "rules_notices"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この図書館では、借りた本は受付に置くことになっています。",
+              "task": "句中「ことになっています」表达什么？",
+              "answer": "图书馆的既有规定与制度安排",
+              "choices": [
+                "图书馆的既有规定与制度安排",
+                "说话人今天临时起意的个人决定",
+                "差一点儿就要去借书了",
+                "以前曾经去图书馆借过书"
+              ],
+              "feedback": "この図書館では、借りた本は受付に置くことになっています。\n在这座图书馆，按规定借过的书要放在服务台。\n外部规章制度用「ことになっている」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:69d98f6ae47948dae440a85f86537ddf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 27,
+                    "quote": "ことになっています"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1323560:かりる:jmdict:1323560:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1421850:おく:jmdict:1421850:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1588060:うけつけ:jmdict:1588060:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:rule:koto_ni_natteiru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2136,6 +2176,91 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "rules_notices"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この学校では、教室で昼ご飯を食べない（　）。",
+              "task": "说明学校的校规“按规定不在教室吃午饭”，选出正确项。",
+              "answer": "ことになっています",
+              "choices": [
+                "ことになっています",
+                "ことにしています",
+                "ところでした",
+                "ばかりです"
+              ],
+              "feedback": "この学校では、教室で昼ご飯を食べないことになっています。\n这所学校规定不在教室吃午饭。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:00a08df983c41b3a49fb3f5f17013d1d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1602340:ひるごはん:jmdict:1602340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:rule:koto_ni_natteiru"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "この図書館では、食べ物を食べてはいけない（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ことになっています",
+              "choices": [
+                "ことになっています",
+                "ことにしています",
+                "ところでした",
+                "ばかりです"
+              ],
+              "feedback": "图书馆、学校或公司的客观规章制度用「ことになっている」（个人主观习惯才用「ことにしている」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:7117b8dc47132aee9ce8efba0f63b9f8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:prohibition:te_wa",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:rule:koto_ni_natteiru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2655,6 +2780,54 @@
               },
               "hint": "飞机起飞时规定要打开舷窗遮光板。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "明日は ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "明日は九時に駅前に集まることになっています。",
+              "choices": [
+                "明日は",
+                "九時に駅前に",
+                "集まることに",
+                "なっています。"
+              ],
+              "strict": true,
+              "feedback": "「九時に駅前に集まることになっています」：团体已经商定好的日程安排也用「ことになっている」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:4e6016d7a5336fb7c9d8e2b59f86ec82",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "明日は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:time",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1333550:あつまる:jmdict:1333550:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1578150:きゅう:jmdict:1578150:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:rule:koto_ni_natteiru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2812,6 +2985,182 @@
             {
               "prompt": "この町では古い新聞は金曜の朝に出すのことになっています。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "この町では古い新聞は金曜の朝に出すことになっています",
+              "accepted_answers": [
+                "この町では古い新聞は金曜の朝に出すことになっています",
+                "このまちではふるいしんぶんはきんようのあさにだすことになっています",
+                "この町では古い新聞は金曜の朝にだすことになっています",
+                "この町では古い新聞は金曜のあさに出すことになっています",
+                "この町では古い新聞は金曜のあさにだすことになっています",
+                "この町では古い新聞はきんようの朝に出すことになっています",
+                "この町では古い新聞はきんようの朝にだすことになっています",
+                "この町では古い新聞はきんようのあさに出すことになっています",
+                "この町では古い新聞はきんようのあさにだすことになっています",
+                "この町では古いしんぶんは金曜の朝に出すことになっています",
+                "この町では古いしんぶんは金曜の朝にだすことになっています",
+                "この町では古いしんぶんは金曜のあさに出すことになっています",
+                "この町では古いしんぶんは金曜のあさにだすことになっています",
+                "この町では古いしんぶんはきんようの朝に出すことになっています",
+                "この町では古いしんぶんはきんようの朝にだすことになっています",
+                "この町では古いしんぶんはきんようのあさに出すことになっています",
+                "この町では古いしんぶんはきんようのあさにだすことになっています",
+                "この町ではふるい新聞は金曜の朝に出すことになっています",
+                "この町ではふるい新聞は金曜の朝にだすことになっています",
+                "この町ではふるい新聞は金曜のあさに出すことになっています",
+                "この町ではふるい新聞は金曜のあさにだすことになっています",
+                "この町ではふるい新聞はきんようの朝に出すことになっています",
+                "この町ではふるい新聞はきんようの朝にだすことになっています",
+                "この町ではふるい新聞はきんようのあさに出すことになっています",
+                "この町ではふるい新聞はきんようのあさにだすことになっています",
+                "この町ではふるいしんぶんは金曜の朝に出すことになっています",
+                "この町ではふるいしんぶんは金曜の朝にだすことになっています",
+                "この町ではふるいしんぶんは金曜のあさに出すことになっています",
+                "この町ではふるいしんぶんは金曜のあさにだすことになっています",
+                "この町ではふるいしんぶんはきんようの朝に出すことになっています",
+                "この町ではふるいしんぶんはきんようの朝にだすことになっています",
+                "この町ではふるいしんぶんはきんようのあさに出すことになっています",
+                "この町ではふるいしんぶんはきんようのあさにだすことになっています",
+                "このまちでは古い新聞は金曜の朝に出すことになっています",
+                "このまちでは古い新聞は金曜の朝にだすことになっています",
+                "このまちでは古い新聞は金曜のあさに出すことになっています",
+                "このまちでは古い新聞は金曜のあさにだすことになっています",
+                "このまちでは古い新聞はきんようの朝に出すことになっています",
+                "このまちでは古い新聞はきんようの朝にだすことになっています",
+                "このまちでは古い新聞はきんようのあさに出すことになっています",
+                "このまちでは古い新聞はきんようのあさにだすことになっています",
+                "このまちでは古いしんぶんは金曜の朝に出すことになっています",
+                "このまちでは古いしんぶんは金曜の朝にだすことになっています",
+                "このまちでは古いしんぶんは金曜のあさに出すことになっています",
+                "このまちでは古いしんぶんは金曜のあさにだすことになっています",
+                "このまちでは古いしんぶんはきんようの朝に出すことになっています",
+                "このまちでは古いしんぶんはきんようの朝にだすことになっています",
+                "このまちでは古いしんぶんはきんようのあさに出すことになっています",
+                "このまちでは古いしんぶんはきんようのあさにだすことになっています",
+                "このまちではふるい新聞は金曜の朝に出すことになっています",
+                "このまちではふるい新聞は金曜の朝にだすことになっています",
+                "このまちではふるい新聞は金曜のあさに出すことになっています",
+                "このまちではふるい新聞は金曜のあさにだすことになっています",
+                "このまちではふるい新聞はきんようの朝に出すことになっています",
+                "このまちではふるい新聞はきんようの朝にだすことになっています",
+                "このまちではふるい新聞はきんようのあさに出すことになっています",
+                "このまちではふるい新聞はきんようのあさにだすことになっています",
+                "このまちではふるいしんぶんは金曜の朝に出すことになっています",
+                "このまちではふるいしんぶんは金曜の朝にだすことになっています",
+                "このまちではふるいしんぶんは金曜のあさに出すことになっています",
+                "このまちではふるいしんぶんは金曜のあさにだすことになっています",
+                "このまちではふるいしんぶんはきんようの朝に出すことになっています",
+                "このまちではふるいしんぶんはきんようの朝にだすことになっています",
+                "このまちではふるいしんぶんはきんようのあさに出すことになっています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この町では古い新聞は金曜の朝に出すのことになっています。"
+              ],
+              "feedback": "この町では古い新聞は金曜の朝に出すことになっています。\n这个町规定旧报纸在星期五早上拿出去。\n动词辞书形直接接「こと」，中间不加「の」：出す＋ことになっています。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:a10f9cd321737624c1451cee22c87212",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 27,
+                    "quote": "出すのことになっています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1243310:きんよう:jmdict:1243310:sense:1",
+                  "word:jmdict:1265070:ふるい:jmdict:1265070:sense:1",
+                  "word:jmdict:1338180:だす:jmdict:1338180:sense:1",
+                  "word:jmdict:1362360:しんぶん:jmdict:1362360:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:rule:koto_ni_natteiru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "housework"
+              }
+            },
+            {
+              "prompt": "このプールでは子供だけで入りませんことになっています。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "このプールでは子供だけで入らないことになっています",
+              "accepted_answers": [
+                "このプールでは子供だけで入らないことになっています",
+                "このプールではこどもだけではいらないことになっています",
+                "このプールでは子供だけではいらないことになっています",
+                "このプールではこどもだけで入らないことになっています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "このプールでは子供だけで入りませんことになっています。"
+              ],
+              "feedback": "このプールでは子供だけで入らないことになっています。\n这个泳池规定小孩不能单独进入。\n「こと」前面要用普通体：ます形「入りません」要改成ない形「入らない」，再接「ことになっています」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:d4f0861aa6c62358e7e99d7c2b4ceba1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 26,
+                    "quote": "入りませんことになっています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:focus:dake",
+                  "grammar:particle_de:location",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1115150:プール:jmdict:1115150:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:rule:koto_ni_natteiru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "rules_notices"
+              }
+            },
+            {
+              "prompt": "この町では古い新聞は金曜の朝に出すのことになっています。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "この町では古い新聞は金曜の朝に出すことになっています",
               "accepted_answers": [
                 "この町では古い新聞は金曜の朝に出すことになっています",
@@ -3345,6 +3694,24 @@
             "background_glosses": []
           },
           "1bb9a662a9cc0fe02279c6393d35da0aa5190b609e2da2b6c18089019602ee7a": {
+            "background_glosses": []
+          },
+          "8e8f55d49a6f9a57dddad5925f2a627b95ce675ae2e9ee1b1cae87de664a3be2": {
+            "background_glosses": []
+          },
+          "4917965d45e77b8bf54d5ffe00814c669671e68c097fe3eda7a25b007a072121": {
+            "background_glosses": []
+          },
+          "30ab823406b4acbede0a13844d39f71db64bbe47631572dfee84af1ce4e9982b": {
+            "background_glosses": []
+          },
+          "38376943bce58e6485a935e15587fac7a9bb73f62874a6aa2e006f6f4633960a": {
+            "background_glosses": []
+          },
+          "c5b0ed4f75d7f49e01b62291dd150be045dd014a620c0ab5d6db9f5ff46bc72f": {
+            "background_glosses": []
+          },
+          "6ff3311eff4c01749672ddfcf0551ae759c5af82f738339ea62e267f1c7cf29e": {
             "background_glosses": []
           }
         }

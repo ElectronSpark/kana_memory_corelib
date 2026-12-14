@@ -147,6 +147,76 @@
                 "reviewed": true,
                 "scenario_id": "judge_wrong_careful"
               }
+            },
+            {
+              "prompt": "友達が遅れたとき、私は「全然気にしていないよ。」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，对朋友用普通体表不介意",
+              "choices": [
+                "得体，对朋友用普通体表不介意",
+                "不妥，对朋友禁用「気にする」",
+                "不妥，必须说「気をつけて」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，对朋友用普通体表不介意": "对熟人用普通体否定表不介意，自然亲切。",
+                "不妥，对朋友禁用「気にする」": "普通体「気にしていない」常用于朋友之间。",
+                "不妥，必须说「気をつけて」": "「気をつけて」表小心安全，不用于回应迟到。"
+              },
+              "feedback": "「全然気にしていないよ。」\n我完全不介意哦。\n对朋友表示不在意时，用普通体很自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:c883245f1ef3703561108aa17bd3a3e9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 21,
+                    "quote": "気にしていない"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_ok_late"
+              }
+            },
+            {
+              "prompt": "道が暗いとき、友達に「車に気にしてね。」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，提醒小心要用「気をつけて」",
+              "choices": [
+                "不妥，提醒小心要用「気をつけて」",
+                "得体，可用它叮嘱小心车辆",
+                "不妥，把「に」改成「が」即可"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，提醒小心要用「気をつけて」": "提醒留神危险用「気をつけて」，不用本词。",
+                "得体，可用它叮嘱小心车辆": "「気にする」指放在心上，不表提醒小心。",
+                "不妥，把「に」改成「が」即可": "此处用错了核心动词，改助词也仍然不对。"
+              },
+              "feedback": "道が暗いときは「車に気をつけてね。」\n提醒小心用「〜に気をつける」，不用「気にする」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:0fec5f4e985ba8c565a580d829f99d1a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "quote": "気にして"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_wrong_careful"
+              }
             }
           ],
           "grammar_cloze": [
@@ -448,6 +518,48 @@
                 "reviewed": true,
                 "scenario_id": "correction_particle"
               }
+            },
+            {
+              "prompt": "友達の言葉が気にしています。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "ともだちのことばをきにしています",
+              "accepted_answers": [
+                "ともだちのことばをきにしています",
+                "友達の言葉を気にしています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "友達の言葉が気にしています。"
+              ],
+              "feedback": "友達の言葉を気にしています。\n很在意朋友说的话。\n「気にする」介意某事时用助词「を」，不用「が」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:925c43193f408221e4de31ca0c1afa3d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "が"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:ki_ni_suru"
+                ],
+                "reviewed": true,
+                "scenario_id": "correction_particle"
+              }
             }
           ]
         },
@@ -486,6 +598,15 @@
             "background_glosses": []
           },
           "dd4b76a57195faec31aa5999c2e7c0e3b399094cbcb2d78435d1c793399c9ee6": {
+            "background_glosses": []
+          },
+          "f341eb1655db5f0d0cc1b810ac5a6bc4df594be13d7cf8d494eb6049ffd22ffb": {
+            "background_glosses": []
+          },
+          "04b5bf56ba2fa1c4ba17c1bf138a7fbc72cb6d95c6e0db88b66c9aff06dd9828": {
+            "background_glosses": []
+          },
+          "fbf61e77cbb6d3ab50c9d3e4f506dcb443f0d7ff2077d90e4fe6d342b61e58b9": {
             "background_glosses": []
           }
         }

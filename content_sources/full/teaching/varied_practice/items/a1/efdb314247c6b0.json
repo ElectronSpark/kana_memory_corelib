@@ -942,6 +942,66 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "job_hunting"
               }
+            },
+            {
+              "prompt": "許可をいただいたので、この写真を資料に使わせていただきます。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "获得许可后谦逊地表示将使用照片，视为受惠",
+              "choices": [
+                "获得许可后谦逊地表示将使用照片，视为受惠",
+                "说话人强制别人把照片用进资料",
+                "抬高对方使用这张照片的动作",
+                "说话人请对方把照片放进资料里"
+              ],
+              "feedback": "本句中：获得许可后谦逊地表示将使用照片，视为受惠。\n动词使役て形＋いただく，基本上把自己在对方或第三者许可下做某事，视为自己得到的方便或机会。\n已经获得许可，因此容我把这张照片用于资料。\n不是所有“我做”都必须加此形式。许可、受益在语境中可以是明确的，也可由礼貌关系推定；不能脱离关系只按词形判敬语正确。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3015b3db3c31518d7672499570c2a79d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 29,
+                    "quote": "使わせていただきます"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "発表の機会をありがとうございます。私から説明させていただきます。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "获得机会后谦逊地表示由我作说明",
+              "choices": [
+                "获得机会后谦逊地表示由我作说明",
+                "说话人强制别人上台作说明",
+                "抬高对方作说明的动作",
+                "说话人请对方来讲解说明"
+              ],
+              "feedback": "本句中：获得机会后谦逊地表示由我作说明。\n动词使役て形＋いただく，基本上把自己在对方或第三者许可下做某事，视为自己得到的方便或机会。\n感谢给予发表机会，容我先作说明。\n不是所有“我做”都必须加此形式。许可、受益在语境中可以是明确的，也可由礼貌关系推定；不能脱离关系只按词形判敬语正确。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d9f53bdaf7f8d9b96e03ca1a905b4dc3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 31,
+                    "quote": "説明させていただきます"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2029,6 +2089,41 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "すみません、この本を少し（　）いただきます。",
+              "choices": [
+                "読ませて",
+                "読みたくて",
+                "読まないで",
+                "読むように"
+              ],
+              "answer": "読ませて",
+              "feedback": "すみません、この本を少し読ませていただきます。\n不好意思，请允许我稍微读一下这本书。\n五段动词「読む」的使役て形「読ませて」接「いただきます」，礼貌表达请求获准做某事。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:74a0d6eb77b7b129bd8b00a87b9fa04f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:sasete_itadaku"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2770,6 +2865,132 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "job_hunting"
               }
+            },
+            {
+              "prompt": "私から少し説明されていただきます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私から少し説明させていただきます",
+              "accepted_answers": [
+                "私から少し説明させていただきます",
+                "わたしからすこしせつめいさせていただきます",
+                "わたしからすこし説明させていただきます",
+                "わたしから少しせつめいさせていただきます",
+                "わたしから少し説明させていただきます",
+                "私からすこしせつめいさせていただきます",
+                "私からすこし説明させていただきます",
+                "私から少しせつめいさせていただきます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "私から少し説明されていただきます。"
+              ],
+              "feedback": "私から少し説明させていただきます。\n请允许我来稍作说明。\nいただく前要用使役て形「説明させて」；「説明されて」是尊敬或被动，不能用于自己要做的事。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:35e9041e3e6812ae538474398c7c19fa",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 16,
+                    "quote": "説明されていただきます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:humble:te_itadaku",
+                  "grammar:particle_kara_made:range",
+                  "grammar:passive:form",
+                  "grammar:verb:masu",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:sasete_itadaku"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "office_daily"
+              }
+            },
+            {
+              "prompt": "私は明日からこの店で働いていただきます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は明日からこの店で働かせていただきます",
+              "accepted_answers": [
+                "私は明日からこの店で働かせていただきます",
+                "わたしはあしたからこのみせではたらかせていただきます",
+                "わたしはあすからこのみせではたらかせていただきます",
+                "わたしはあしたからこのみせで働かせていただきます",
+                "わたしはあしたからこの店ではたらかせていただきます",
+                "わたしはあしたからこの店で働かせていただきます",
+                "わたしは明日からこのみせではたらかせていただきます",
+                "わたしは明日からこのみせで働かせていただきます",
+                "わたしは明日からこの店ではたらかせていただきます",
+                "わたしは明日からこの店で働かせていただきます",
+                "私はあしたからこのみせではたらかせていただきます",
+                "私はあしたからこのみせで働かせていただきます",
+                "私はあしたからこの店ではたらかせていただきます",
+                "私はあしたからこの店で働かせていただきます",
+                "私は明日からこのみせではたらかせていただきます",
+                "私は明日からこのみせで働かせていただきます",
+                "私は明日からこの店ではたらかせていただきます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "私は明日からこの店で働いていただきます。"
+              ],
+              "feedback": "私は明日からこの店で働かせていただきます。\n从明天起请允许我在这家店工作。\n工作的是「私」自己，要用使役て形「働かせて」＋いただきます；「働いていただきます」是请别人工作，和「私は」矛盾。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:af10790e591af58ef55d8e63b17afbd1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 19,
+                    "quote": "働いていただきます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:humble:te_itadaku",
+                  "grammar:particle_de:location",
+                  "grammar:particle_kara_made:range",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:sasete_itadaku"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "job_hunting"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3045,6 +3266,21 @@
             "background_glosses": []
           },
           "7f74d41e8f352e2e675ecfb4e53912b5bfce712fa3c486f9a78cfa65ab870099": {
+            "background_glosses": []
+          },
+          "149763de74285ccde99e32fd56833b8fa5d622485e554e1c73c0dff9645022b6": {
+            "background_glosses": []
+          },
+          "ed45ac02fb0d96083cc1e8f6e2201e55560020036f008a54af1f808f9e44350c": {
+            "background_glosses": []
+          },
+          "a47f6056b0af44713883dc70bbc673aeb2d8d952aa8785b4739a85dfb5efac42": {
+            "background_glosses": []
+          },
+          "505569612bbb696c9afaef13559d8ffc6de2706891521b879666138478d44d32": {
+            "background_glosses": []
+          },
+          "8cd6c81541ebf70cf41649aa53862acf286dfc016235372ec5ad86cf3d47d40f": {
             "background_glosses": []
           }
         }

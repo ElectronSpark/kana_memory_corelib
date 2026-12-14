@@ -2884,6 +2884,47 @@
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "意味が（　）、先生に質問します。",
+              "task": "穴埋め · 动词否定接「とき」（不懂意思的时候，向老师提问。）",
+              "answer": "分からないとき",
+              "choices": [
+                "分からないとき",
+                "分からないのとき",
+                "分からなくてとき",
+                "分からないなとき"
+              ],
+              "feedback": "意味が分からないとき、先生に質問します。\n不懂意思的时候，向老师提问。\n「ない形（分からない）」修饰名词「とき」时直接相接，中间不加「の」或「な」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:cc2f631be7c5167cf878b1eb6da4debb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1320760:しつもん:jmdict:1320760:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:toki"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -4530,6 +4571,187 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "memories_past"
               }
+            },
+            {
+              "prompt": "病気なとき、学校を休みました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "病気のとき、学校を休みました",
+              "accepted_answers": [
+                "病気のとき、学校を休みました",
+                "びょうきのとき、がっこうをやすみました",
+                "病気だったとき、学校を休みました",
+                "びょうきだったとき、がっこうをやすみました",
+                "病気のとき学校をやすみました",
+                "病気のときがっこうを休みました",
+                "病気のときがっこうをやすみました",
+                "びょうきのとき学校を休みました",
+                "びょうきのとき学校をやすみました",
+                "びょうきのときがっこうを休みました",
+                "病気だったとき学校をやすみました",
+                "病気だったときがっこうを休みました",
+                "病気だったときがっこうをやすみました",
+                "びょうきだったとき学校を休みました",
+                "びょうきだったとき学校をやすみました",
+                "びょうきだったときがっこうを休みました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "病気なとき、学校を休みました。"
+              ],
+              "feedback": "病気のとき、学校を休みました。\n生病的时候，没去上学。\n「病気」是名词，接とき要用「の」（或过去的「だった」），不用「な」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:32bd1cafd55346ebf77738343a4adf29",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 3,
+                    "quote": "な"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:plain:copula",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1490230:びょうき:jmdict:1490230:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:toki"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "clinic_hospital"
+              }
+            },
+            {
+              "prompt": "元気のとき、祖父は毎日公園を歩きました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "元気なとき、祖父は毎日公園を歩きました",
+              "accepted_answers": [
+                "元気なとき、祖父は毎日公園を歩きました",
+                "げんきなとき、そふはまいにちこうえんをあるきました",
+                "元気だったとき、祖父は毎日公園を歩きました",
+                "げんきだったとき、そふはまいにちこうえんをあるきました",
+                "元気なとき祖父は毎日公園をあるきました",
+                "元気なとき祖父は毎日こうえんを歩きました",
+                "元気なとき祖父は毎日こうえんをあるきました",
+                "元気なとき祖父はまいにち公園を歩きました",
+                "元気なとき祖父はまいにち公園をあるきました",
+                "元気なとき祖父はまいにちこうえんを歩きました",
+                "元気なとき祖父はまいにちこうえんをあるきました",
+                "元気なときそふは毎日公園を歩きました",
+                "元気なときそふは毎日公園をあるきました",
+                "元気なときそふは毎日こうえんを歩きました",
+                "元気なときそふは毎日こうえんをあるきました",
+                "元気なときそふはまいにち公園を歩きました",
+                "元気なときそふはまいにち公園をあるきました",
+                "元気なときそふはまいにちこうえんを歩きました",
+                "元気なときそふはまいにちこうえんをあるきました",
+                "げんきなとき祖父は毎日公園を歩きました",
+                "げんきなとき祖父は毎日公園をあるきました",
+                "げんきなとき祖父は毎日こうえんを歩きました",
+                "げんきなとき祖父は毎日こうえんをあるきました",
+                "げんきなとき祖父はまいにち公園を歩きました",
+                "げんきなとき祖父はまいにち公園をあるきました",
+                "げんきなとき祖父はまいにちこうえんを歩きました",
+                "げんきなとき祖父はまいにちこうえんをあるきました",
+                "げんきなときそふは毎日公園を歩きました",
+                "げんきなときそふは毎日公園をあるきました",
+                "げんきなときそふは毎日こうえんを歩きました",
+                "げんきなときそふは毎日こうえんをあるきました",
+                "げんきなときそふはまいにち公園を歩きました",
+                "げんきなときそふはまいにち公園をあるきました",
+                "げんきなときそふはまいにちこうえんを歩きました",
+                "元気だったとき祖父は毎日公園をあるきました",
+                "元気だったとき祖父は毎日こうえんを歩きました",
+                "元気だったとき祖父は毎日こうえんをあるきました",
+                "元気だったとき祖父はまいにち公園を歩きました",
+                "元気だったとき祖父はまいにち公園をあるきました",
+                "元気だったとき祖父はまいにちこうえんを歩きました",
+                "元気だったとき祖父はまいにちこうえんをあるきました",
+                "元気だったときそふは毎日公園を歩きました",
+                "元気だったときそふは毎日公園をあるきました",
+                "元気だったときそふは毎日こうえんを歩きました",
+                "元気だったときそふは毎日こうえんをあるきました",
+                "元気だったときそふはまいにち公園を歩きました",
+                "元気だったときそふはまいにち公園をあるきました",
+                "元気だったときそふはまいにちこうえんを歩きました",
+                "元気だったときそふはまいにちこうえんをあるきました",
+                "げんきだったとき祖父は毎日公園を歩きました",
+                "げんきだったとき祖父は毎日公園をあるきました",
+                "げんきだったとき祖父は毎日こうえんを歩きました",
+                "げんきだったとき祖父は毎日こうえんをあるきました",
+                "げんきだったとき祖父はまいにち公園を歩きました",
+                "げんきだったとき祖父はまいにち公園をあるきました",
+                "げんきだったとき祖父はまいにちこうえんを歩きました",
+                "げんきだったとき祖父はまいにちこうえんをあるきました",
+                "げんきだったときそふは毎日公園を歩きました",
+                "げんきだったときそふは毎日公園をあるきました",
+                "げんきだったときそふは毎日こうえんを歩きました",
+                "げんきだったときそふは毎日こうえんをあるきました",
+                "げんきだったときそふはまいにち公園を歩きました",
+                "げんきだったときそふはまいにち公園をあるきました",
+                "げんきだったときそふはまいにちこうえんを歩きました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "元気のとき、祖父は毎日公園を歩きました。"
+              ],
+              "feedback": "元気なとき、祖父は毎日公園を歩きました。\n身体好的时候，祖父每天在公园散步。\n「元気」是な形容词，接とき用「な」：元気なとき（说过去也可以用「元気だったとき」）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b3d4fa95e965d3f8cdf19962732d35cc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 3,
+                    "quote": "の"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1396840:そふ:jmdict:1396840:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:toki"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "memories_past"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5878,6 +6100,15 @@
             "background_glosses": []
           },
           "00095d1a89401c8c72c7748b7442f4c7bb93be937383e8372171659cdffeda33": {
+            "background_glosses": []
+          },
+          "9b8fed4e5680b19847444443e3b5065f11d4d24d25379034d9eeab303680d30f": {
+            "background_glosses": []
+          },
+          "734784acb6eb98e52c670934c925f7fda78ecd30da6f29e67b5b8662a2960410": {
+            "background_glosses": []
+          },
+          "7bc7e2c04dda0fb3157ddaaee0be99adec513fac0ef40be15aa643e1cbcea8c5": {
             "background_glosses": []
           }
         }

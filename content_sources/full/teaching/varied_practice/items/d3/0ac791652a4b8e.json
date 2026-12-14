@@ -293,6 +293,64 @@
                 "忙しみ",
                 "呼しみ"
               ]
+            },
+            {
+              "prompt": "明日の旅行が、たのしみです。",
+              "task": "选出标记词的写法。",
+              "answer": "楽しみ",
+              "choices": [
+                "楽しみ",
+                "休み",
+                "仕事",
+                "練習"
+              ],
+              "option_notes": {
+                "楽しみ": "正确：句中「たのしみ」写作「楽しみ」（期待；盼望）。",
+                "休み": "「休み」读作「やすみ」（休假；休息日；暂停营业），不是「たのしみ」的写法。",
+                "仕事": "「仕事」读作「しごと」（工作；职业任务），不是「たのしみ」的写法。",
+                "練習": "「練習」读作「れんしゅう」（练习），不是「たのしみ」的写法。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "明日の旅行が、楽しみです。\n很期待明天的旅行。\n句中「たのしみ」写作「楽しみ」；「休み」读「やすみ」（休假；休息日；暂停营业），「仕事」读「しごと」（工作；职业任务），「練習」读「れんしゅう」（练习）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:8369fb5b6cc820129d06a297eed0ffe0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "たのしみ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1207240:たのしい:jmdict:1207240:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1541620:ゆうめい:jmdict:1541620:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:1559160:れんしゅう:jmdict:1559160:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1207250:たのしみ:jmdict:1207250:sense:2"
+                ],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "vocab_usage": [
@@ -657,6 +715,82 @@
                 "reviewed": true,
                 "scenario_id": "invitation_plans"
               }
+            },
+            {
+              "prompt": "家族と旅行です。（　）です。",
+              "task": "用本课表示“期待；盼望”的单词补全（可用汉字或平假名作答）。",
+              "answer": "楽しみ",
+              "accepted_answers": [
+                "楽しみ",
+                "たのしみ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "家族と旅行です。楽しみです。\n要和家人去旅行。好期待！\n「楽しみ」＝期待；盼望。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:5ad7fcf035e05004c18ba39773f32b8f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_to:companionship",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1207250:たのしみ:jmdict:1207250:sense:2"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "楽しみ",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "たのしみ",
+              "accepted_answers": [
+                "たのしみ"
+              ],
+              "strict": true,
+              "feedback": "「楽しみ」意思是“期待；盼望”，本课目标读音为「たのしみ」。\n共 4 拍（た・の・し・み）：汉字「楽」读「たの」，接送假名「しみ」读「たのしみ」（期待、乐趣）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:6fa179d625d06b7807359aecfaafdeaf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "楽しみ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1207250:たのしみ:jmdict:1207250:sense:2"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -737,6 +871,15 @@
             }
           },
           "faa1bcac0f34628fe53d8bbd82a751602d258f796328308b42d0d1d2cc0ef76d": {
+            "background_glosses": []
+          },
+          "c338cc8f668ec8c5ca69fbe1d00e35303cc78d6ce6c42e2e04946ab3033910af": {
+            "background_glosses": []
+          },
+          "3e3e4525f896f9fc770982822acaed0cfea2354c68db7e00af584e134e148ee8": {
+            "background_glosses": []
+          },
+          "9562c6d3af0e9d61592da7f9b803b861a642423b0ffb6b366a35fd30fd45ffa5": {
             "background_glosses": []
           }
         }

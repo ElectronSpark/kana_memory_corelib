@@ -3127,6 +3127,133 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "lost_and_found"
               }
+            },
+            {
+              "prompt": "仕事が早く終わったら、パーティーに行けますかもしれません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "仕事が早く終わったら、パーティーに行けるかもしれません",
+              "accepted_answers": [
+                "仕事が早く終わったら、パーティーに行けるかもしれません",
+                "しごとがはやくおわったら、パーティーにいけるかもしれません",
+                "仕事が早く終わったらパーティーにいけるかもしれません",
+                "仕事が早くおわったらパーティーに行けるかもしれません",
+                "仕事が早くおわったらパーティーにいけるかもしれません",
+                "仕事がはやく終わったらパーティーに行けるかもしれません",
+                "仕事がはやく終わったらパーティーにいけるかもしれません",
+                "仕事がはやくおわったらパーティーに行けるかもしれません",
+                "仕事がはやくおわったらパーティーにいけるかもしれません",
+                "しごとが早く終わったらパーティーに行けるかもしれません",
+                "しごとが早く終わったらパーティーにいけるかもしれません",
+                "しごとが早くおわったらパーティーに行けるかもしれません",
+                "しごとが早くおわったらパーティーにいけるかもしれません",
+                "しごとがはやく終わったらパーティーに行けるかもしれません",
+                "しごとがはやく終わったらパーティーにいけるかもしれません",
+                "しごとがはやくおわったらパーティーに行けるかもしれません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "仕事が早く終わったら、パーティーに行けますかもしれません。"
+              ],
+              "feedback": "仕事が早く終わったら、パーティーに行けるかもしれません。\n工作早点结束的话，也许能去聚会。\nかもしれません前要用普通形：行けます→行ける。「行ける」表示能去，「かもしれません」表示有这种可能，两者合在一起是“也许能去”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:46ad9ce8e6b0cb303f29935e83bcf02e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 21,
+                    "quote": "ます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1100760:パーティー:jmdict:1100760:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:inference:kamoshirenai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "invitation_plans"
+              }
+            },
+            {
+              "prompt": "傘は昨日、バスに忘れるかもしれません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "傘は昨日、バスに忘れたかもしれません",
+              "accepted_answers": [
+                "傘は昨日、バスに忘れたかもしれません",
+                "かさはきのう、バスにわすれたかもしれません",
+                "傘は昨日バスにわすれたかもしれません",
+                "傘はきのうバスに忘れたかもしれません",
+                "傘はきのうバスにわすれたかもしれません",
+                "かさは昨日バスに忘れたかもしれません",
+                "かさは昨日バスにわすれたかもしれません",
+                "かさはきのうバスに忘れたかもしれません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "傘は昨日、バスに忘れるかもしれません。"
+              ],
+              "feedback": "傘は昨日、バスに忘れたかもしれません。\n伞可能是昨天忘在公交车上了。\n说的是昨天已经发生的事，要用过去形接かもしれません：忘れる→忘れた。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:d1055bac85d41613d8800921af87b201",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 18,
+                    "quote": "るかもしれません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:ta",
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1519210:わすれる:jmdict:1519210:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:inference:kamoshirenai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "lost_and_found"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3499,6 +3626,12 @@
             "background_glosses": []
           },
           "a925a1a7289e4363ebedd5699a841d0065dc7e8513dae0206daee5e4b9706213": {
+            "background_glosses": []
+          },
+          "54b046d502200f7494edd97c9d03cd40c2f5aba970f6601c492759f8b1f2a922": {
+            "background_glosses": []
+          },
+          "a1a8acc29ae69948fae023683698cc83aeb91d210f8acd9a7d04caf60411608a": {
             "background_glosses": []
           }
         },

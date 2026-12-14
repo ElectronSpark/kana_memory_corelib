@@ -275,6 +275,65 @@
                 "泳らす",
                 "浴らす"
               ]
+            },
+            {
+              "prompt": "父は、山の家でくらすつもりです。",
+              "task": "选出标记词的写法。",
+              "answer": "暮らす",
+              "choices": [
+                "暮らす",
+                "話す",
+                "出す",
+                "起こす"
+              ],
+              "option_notes": {
+                "暮らす": "正确：句中「くらす」写作「暮らす」（生活；过日子）。",
+                "話す": "「話す」读作「はなす」（交谈；说话），不是「くらす」的写法。",
+                "出す": "「出す」读作「だす」（拿出），不是「くらす」的写法。",
+                "起こす": "「起こす」读作「おこす」（叫醒），不是「くらす」的写法。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "父は、山の家で暮らすつもりです。\n父亲打算在山里的家生活。\n句中「くらす」写作「暮らす」；「話す」读「はなす」（交谈；说话），「出す」读「だす」（拿出），「起こす」读「おこす」（叫醒）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:368fb1c7644f6ba36e5e9099fa38937e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "くらす"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:intention:tsumori",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1223660:おこす:jmdict:1223660:sense:2",
+                  "word:jmdict:1302680:やま:jmdict:1302680:sense:1",
+                  "word:jmdict:1338180:だす:jmdict:1338180:sense:1",
+                  "word:jmdict:1411160:かす:jmdict:1411160:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514940:くらす:jmdict:1514940:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "home_rent_move"
+              }
             }
           ],
           "vocab_usage": [
@@ -323,6 +382,38 @@
                 "scenario_id": "home_rent_move"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "暮らす",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "くらす",
+              "accepted_answers": [
+                "くらす"
+              ],
+              "strict": true,
+              "feedback": "「暮らす」意思是“生活；过日子”，本课目标读音为「くらす」。\n共 3 拍（く・ら・す）：五段动词，「暮（く）」＋送假名「らす」（过日子、生活）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "ctx_41ca57c7124f31ed",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "暮らす"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514940:くらす:jmdict:1514940:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -342,6 +433,12 @@
             "background_glosses": []
           },
           "4ba413ea4ff3fbc9d98e83de90d0be9ba9e937f931ae868bba595d2b92a374a8": {
+            "background_glosses": []
+          },
+          "afd2804e378202cf5db17e0eaa05eb2280bf54d88b249238f2f3d4737dc0ad6d": {
+            "background_glosses": []
+          },
+          "dd5a9ba8a8365be6137bc6c53044b1c9ee37c99a56e000187b97f8a2f697ed89": {
             "background_glosses": []
           }
         }

@@ -990,6 +990,166 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "trouble_apology"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "急いだので、電車に遅れるところだったけど、乗れました。",
+              "task": "句中「遅れるところだった」表达什么？",
+              "answer": "差一点就要赶不上电车了（实际赶上了）",
+              "choices": [
+                "差一点就要赶不上电车了（实际赶上了）",
+                "已经没赶上那趟电车",
+                "正在车站等下一趟电车",
+                "平时经常赶不上电车"
+              ],
+              "feedback": "急いだので、電車に遅れるところだったけど、乗れました。\n因为赶了路，差点儿误了电车，不过最后坐上了。\n「辞书形＋ところだった」表示险些发生（实际未发生）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:5271ae99682a298109f1db9b884b865e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "quote": "遅れるところだった"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:reason:node",
+                  "word:jmdict:1228650:いそぐ:jmdict:1228650:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:near_miss:tokorodatta"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "急いで走ったから、大切な傘を落とすところでした。",
+              "task": "句中「落とすところでした」说明了什么情况？",
+              "answer": "没有掉，差一点儿就把重要的伞弄掉了",
+              "choices": [
+                "没有掉，差一点儿就把重要的伞弄掉了",
+                "已经把伞掉在路上了",
+                "故意没有带伞出门",
+                "正打算去买一把新伞"
+              ],
+              "feedback": "急いで走ったから、大切な傘を落とすところでした。\n因为急着跑，差一点儿就把重要的伞弄掉了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:aa3335db6545b7d5cce94511e5d5dbad",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 23,
+                    "quote": "落とすところでした"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:reason:kara",
+                  "word:jmdict:1228650:いそぐ:jmdict:1228650:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1402540:はしる:jmdict:1402540:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1589260:おとす:jmdict:1589260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:near_miss:tokorodatta"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "もう少しで大切な手紙を捨てるところでした。",
+              "task": "句中「捨てるところでした」说明了什么情况？",
+              "answer": "差一点就把重要的信扔掉了（幸好没扔）",
+              "choices": [
+                "差一点就把重要的信扔掉了（幸好没扔）",
+                "已经把重要的信扔掉了",
+                "刚刚把重要的信寄了出去",
+                "决定把这封信收好后再扔"
+              ],
+              "feedback": "もう少しで大切な手紙を捨てるところでした。\n差一点儿就把重要的信扔掉了。\n常与「もう少しで」呼应，表险些发生。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:3e14a4a55e9f49957abee366ced6e3cf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 20,
+                    "quote": "捨てるところでした"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1322320:すてる:jmdict:1322320:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:tegami:letter"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:near_miss:tokorodatta"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "危ない道を一人で歩くところだった。",
+              "task": "句中「歩くところだった」在这里表示什么？",
+              "answer": "险些独自走上那条危险的路",
+              "choices": [
+                "险些独自走上那条危险的路",
+                "正在那条危险的路上走着",
+                "以前常常走那条危险的路",
+                "刚刚走完了那条危险的路"
+              ],
+              "feedback": "危ない道を一人で歩くところだった。\n差点儿就一个人走上危险的路了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:4fab866c74497ac94dfc92ee569dad59",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 16,
+                    "quote": "歩くところだった"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1218380:あぶない:jmdict:1218380:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:near_miss:tokorodatta"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1967,6 +2127,163 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "もう少しでお金を落とす（　）。",
+              "task": "填入表示“差一点儿就把钱弄掉了（好险没掉）”的表达。",
+              "answer": "ところだった",
+              "choices": [
+                "ところだった",
+                "ことになった",
+                "ものだった",
+                "はずだった"
+              ],
+              "feedback": "もう少しでお金を落とすところだった。\n差一点儿就把钱弄掉了。\n「辞书形＋ところだった」表险些发生；其余三项分别为客观决定、过去常做、按理本该。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:86c113c276070f85afbf37c18145fae1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1001820:おかね:jmdict:1001820:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1589260:おとす:jmdict:1589260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:near_miss:tokorodatta"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "時計を見なかったら、会議に遅れる（　）でした。",
+              "task": "填入最自然的一项，表达“要不是看了表，差点就开会迟到了”。",
+              "answer": "ところ",
+              "choices": [
+                "ところ",
+                "ばかり",
+                "とおり",
+                "つもり"
+              ],
+              "feedback": "時計を見なかったら、会議に遅れるところでした。\n要不是看了表，差点儿开会就迟到了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:f7075de3c85829d078ba30af3d9352bf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conditional:tara",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:near_miss:tokorodatta"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "友達が教えてくれなければ、違う電車に（　）ところだった。",
+              "task": "选出正确接续的一项（“差点坐上错的电车”）。",
+              "answer": "乗る",
+              "choices": [
+                "乗る",
+                "乗った",
+                "乗っている",
+                "乗ろう"
+              ],
+              "feedback": "友達が教えてくれなければ、違う電車に乗るところだった。\n要是朋友没提醒，我差点就坐错电车了。\n表“险些发生”时，「ところだった」前接动词辞书形「乗る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:6b2e2ce037bc89efb12a48d87a1e57ac",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_kureru",
+                  "grammar:conditional:ba",
+                  "word:jmdict:1158880:ちがう:jmdict:1158880:sense:1",
+                  "word:jmdict:1236900:おしえる:jmdict:1236900:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:near_miss:tokorodatta"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "朝遅く起きて、もう少しで電車に乗れない（　）。",
+              "choices": [
+                "ところでした",
+                "ことがあります",
+                "ようになりました",
+                "ことにしています"
+              ],
+              "answer": "ところでした",
+              "feedback": "朝遅く起きて、もう少しで電車に乗れないところでした。\n早上起晚了，差一点就没坐上电车。\n「もう少しで＋ない形／基本形＋ところでした」表示险些发生某事但实际未发生。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:029c1682ac521ebd658251272fd0eb53",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1421970:おそい:jmdict:1421970:sense:2",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:near_miss:tokorodatta"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2661,6 +2978,60 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "bus_taxi"
               }
+            },
+            {
+              "prompt": "危うくバスに遅れたところでした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "危うくバスに遅れるところでした",
+              "accepted_answers": [
+                "危うくバスに遅れるところでした",
+                "あやうくバスにおくれるところでした",
+                "危うくバスにおくれるところでした",
+                "あやうくバスに遅れるところでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "危うくバスに遅れたところでした。"
+              ],
+              "feedback": "危うくバスに遅れるところでした。\n差点没赶上公交车。\n表示“险些”时，ところでした前用辞书形，不用た形：「遅れるところでした」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:955f22a0301a184f9de9f7c353966ade",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 15,
+                    "quote": "遅れたところでした"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:past",
+                  "grammar:particle_ni:time",
+                  "grammar:phase:tokoro",
+                  "grammar:verb:ta",
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1218370:あやうく:jmdict:1218370:sense:2",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:near_miss:tokorodatta"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "bus_taxi"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2979,6 +3350,33 @@
             "background_glosses": []
           },
           "16057b945b56bce3b68cfc0dfd8f0a2acce43afb3bb368dc5bcbb452aecfccbf": {
+            "background_glosses": []
+          },
+          "bb3be33eec18de4f79e5987245c9fdbc2b097481795fc8dfb393f7b4eb9bf2b5": {
+            "background_glosses": []
+          },
+          "8b431e56f783509ffb0ff580edb47c0d03ee288d38d186824e788cdd1bed6c29": {
+            "background_glosses": []
+          },
+          "10d73e0243d92e57dc0a95c08bd86bebdd8b2c72cd78dc8d62def895dad37cb0": {
+            "background_glosses": []
+          },
+          "bb6dd3f45d6a94a76062740280c68260e89d5c0adc20c94e8d27912a24a58ba4": {
+            "background_glosses": []
+          },
+          "858dbc036c4b2784868b85abd075b5f18eacf27add9c343068537ee9ed788807": {
+            "background_glosses": []
+          },
+          "6c2de5ff0e907d6bd13a32bd34797f0f45f0ea5626b5a0402731b960f4f39f0b": {
+            "background_glosses": []
+          },
+          "e1fc0b4279f032a2e44f7b02d5700819d018f1afe58ecbdc70a7cdd711038f81": {
+            "background_glosses": []
+          },
+          "60fa11ea3dbdce7c0a5309462e507c80509a6ebdbbd398a42d48a86c879141c5": {
+            "background_glosses": []
+          },
+          "916ccc26b394606ee21918e96788f1d5cec57fb636cf800079a19c5d1fdacefa": {
             "background_glosses": []
           }
         }

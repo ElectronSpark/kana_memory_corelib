@@ -940,6 +940,109 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "長い本を三日で読み切りました。",
+              "task": "句中「読み切りました」表达什么意思？",
+              "answer": "把一本很长的书彻底读完了",
+              "choices": [
+                "把一本很长的书彻底读完了",
+                "只读了书开头的一小部分",
+                "读到一半就放弃不读了",
+                "打算三天后再开始读书"
+              ],
+              "feedback": "「动词ます形词干＋切る」（読み切る）表示把动作从头到尾彻底做完、不留剩余。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:6b1658c9383fedcd27ffe1fee9cb19c1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "quote": "読み切りました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:means",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1384830:きる:jmdict:1384830:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1579350:さん:jmdict:1579350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:compound_kiru"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "長い小説を、週末に最後まで読み切りました。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "长篇小说从头到尾全部读完",
+              "choices": [
+                "长篇小说从头到尾全部读完",
+                "那本长篇小说突然开始读起来了",
+                "请对方去读那本长篇小说",
+                "有能力读那本小说，但实际还没读"
+              ],
+              "feedback": "本句中：长篇小说从头到尾全部读完。\nます形去ます＋切る，表示把有终点或总量的动作做到底；否定可能形切れない表示没法全部完成。\n周末把那部长篇小说从头到尾读完了。\n这里不是用刀切。疲れ切る等表示完全进入状态，是相关用法；切る与抜く可能都成立，不能仅按中文“完”判错。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e3ffc75c463d8bb5bfc4ada03b3584f5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "quote": "読み切りました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "残っていた紙を、今日すべて使い切りました。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "剩下的纸全部用到一张不剩",
+              "choices": [
+                "剩下的纸全部用到一张不剩",
+                "剩下的纸突然开始被用起来",
+                "请对方去用剩下的那些纸",
+                "那些纸能用，但实际上一张没用"
+              ],
+              "feedback": "本句中：剩下的纸全部用到一张不剩。\nます形去ます＋切る，表示把有终点或总量的动作做到底；否定可能形切れない表示没法全部完成。\n今天把剩下的纸全部用光了。\n这里不是用刀切。疲れ切る等表示完全进入状态，是相关用法；切る与抜く可能都成立，不能仅按中文“完”判错。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3b3406833e19102fc09ba5cda7a9b974",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "quote": "使い切りました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2617,6 +2720,154 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "図書館の本を三日で読む切りました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "図書館の本を三日で読み切りました",
+              "accepted_answers": [
+                "図書館の本を三日で読み切りました",
+                "としょかんのほんをみっかでよみきりました",
+                "図書館の本を三日で読みきりました",
+                "図書館の本を三日でよみ切りました",
+                "図書館の本を三日でよみきりました",
+                "図書館の本をみっかで読み切りました",
+                "図書館の本をみっかで読みきりました",
+                "図書館の本をみっかでよみ切りました",
+                "図書館の本をみっかでよみきりました",
+                "図書館のほんを三日で読み切りました",
+                "図書館のほんを三日で読みきりました",
+                "図書館のほんを三日でよみ切りました",
+                "図書館のほんを三日でよみきりました",
+                "図書館のほんをみっかで読み切りました",
+                "図書館のほんをみっかで読みきりました",
+                "図書館のほんをみっかでよみ切りました",
+                "図書館のほんをみっかでよみきりました",
+                "としょかんの本を三日で読み切りました",
+                "としょかんの本を三日で読みきりました",
+                "としょかんの本を三日でよみ切りました",
+                "としょかんの本を三日でよみきりました",
+                "としょかんの本をみっかで読み切りました",
+                "としょかんの本をみっかで読みきりました",
+                "としょかんの本をみっかでよみ切りました",
+                "としょかんの本をみっかでよみきりました",
+                "としょかんのほんを三日で読み切りました",
+                "としょかんのほんを三日で読みきりました",
+                "としょかんのほんを三日でよみ切りました",
+                "としょかんのほんを三日でよみきりました",
+                "としょかんのほんをみっかで読み切りました",
+                "としょかんのほんをみっかで読みきりました",
+                "としょかんのほんをみっかでよみ切りました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "図書館の本を三日で読む切りました。"
+              ],
+              "feedback": "図書館の本を三日で読み切りました。\n三天就把图书馆的书读完了。\n切る前面接ます词干：「読む」→「読み」，所以是「読み切りました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:17eae0a54640303fa90c0f42cdba80fd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 16,
+                    "quote": "読む切りました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:compound_kiru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "library_reading"
+              }
+            },
+            {
+              "prompt": "この牛乳は一人で飲め切りません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この牛乳は一人で飲み切れません",
+              "accepted_answers": [
+                "この牛乳は一人で飲み切れません",
+                "このぎゅうにゅうはひとりでのみきれません",
+                "この牛乳は一人で飲みきれません",
+                "この牛乳は一人でのみ切れません",
+                "この牛乳は一人でのみきれません",
+                "この牛乳はひとりで飲み切れません",
+                "この牛乳はひとりで飲みきれません",
+                "この牛乳はひとりでのみ切れません",
+                "この牛乳はひとりでのみきれません",
+                "このぎゅうにゅうは一人で飲み切れません",
+                "このぎゅうにゅうは一人で飲みきれません",
+                "このぎゅうにゅうは一人でのみ切れません",
+                "このぎゅうにゅうは一人でのみきれません",
+                "このぎゅうにゅうはひとりで飲み切れません",
+                "このぎゅうにゅうはひとりで飲みきれません",
+                "このぎゅうにゅうはひとりでのみ切れません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この牛乳は一人で飲め切りません。"
+              ],
+              "feedback": "この牛乳は一人で飲み切れません。\n这瓶牛奶一个人喝不完。\n“没法全部喝完”要把可能形放在切る上：前面用ます词干「飲み」，后面用「切れません」；「飲め切りません」→「飲み切れません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:36a64c9f5536a46b6a1ac7d6f8709181",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 15,
+                    "quote": "飲め切りません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:command:imperative",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1231590:ぎゅうにゅう:jmdict:1231590:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:compound_kiru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "store_shopping"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2941,6 +3192,21 @@
             "background_glosses": []
           },
           "825895ab504eb5dee6fe389547da947756a60873f0430a7e6b7394fc1dc0e889": {
+            "background_glosses": []
+          },
+          "b7a04e3e7d7a24ab8320bcb8a6f831f8957ba31a89ff9e41c3d18ba780e2a4a7": {
+            "background_glosses": []
+          },
+          "e3c51c690a103dd077b2f129b351ae78745df35a1d0723649fb31ce9626b01d2": {
+            "background_glosses": []
+          },
+          "4a2e4670e98c1e419d843079e82c82c7b10c6cb19183fbaf5b0602fc9a78d634": {
+            "background_glosses": []
+          },
+          "769dcf5db6ee6eb25fa4f4f39efbcd774a339dbe63a52ca1649c993347adcff2": {
+            "background_glosses": []
+          },
+          "c584bc4a4da5c7ada973b16092a6d72cf795c478c6c41f35e35808557d9fb96e": {
             "background_glosses": []
           }
         }

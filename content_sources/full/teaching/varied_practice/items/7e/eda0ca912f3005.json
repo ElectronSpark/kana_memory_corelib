@@ -3105,6 +3105,78 @@
                 "reviewed": true,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "田中先生（　）。",
+              "task": "穴埋め · 礼貌肯定（是田中老师。）",
+              "answer": "です",
+              "choices": [
+                "です",
+                "か",
+                "の",
+                "も"
+              ],
+              "feedback": "田中先生です。\n（这位）是田中老师。\n名词后接「です」构成礼貌体肯定判断句。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c83d3089db23823161247a870eeeeaad",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:copula:polite"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：山田先生。\nB：山田（　）。",
+              "task": "穴埋め · 礼貌自我介绍（我是山田。）",
+              "answer": "です",
+              "choices": [
+                "です",
+                "は",
+                "を",
+                "に"
+              ],
+              "feedback": "A：山田先生。\nB：山田です。\nA：山田老师。B：我是山田。\n自报姓名时在名字后加「です」即可礼貌表达“我是……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:fcb83739bd4cc04d7e8a6d2890095f6a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:copula:polite"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -4316,6 +4388,134 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "私は今、学生でした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は今、学生です",
+              "accepted_answers": [
+                "私は今、学生です",
+                "私は今、がくせいです",
+                "私は今学生です",
+                "私は今がくせいです",
+                "私はいま、学生です",
+                "私はいま、がくせいです",
+                "私はいま学生です",
+                "私はいまがくせいです",
+                "わたしは今、学生です",
+                "わたしは今、がくせいです",
+                "わたしは今学生です",
+                "わたしは今がくせいです",
+                "わたしはいま、学生です",
+                "わたしはいま、がくせいです",
+                "わたしはいま学生です",
+                "わたしはいまがくせいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は今、学生でした。"
+              ],
+              "feedback": "私は今、学生です。\n我现在是学生。\n说现在的身份用です；でした是过去，和「今」矛盾。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:24e4a9960ccac6e2c482ea8edb1988b0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "でした"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:copula:polite"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "先生、あの人は私の兄だです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "先生、あの人は私の兄です",
+              "accepted_answers": [
+                "先生、あの人は私の兄です",
+                "せんせい、あのひとはわたしのあにです",
+                "先生あの人は私のあにです",
+                "先生あの人はわたしの兄です",
+                "先生あの人はわたしのあにです",
+                "先生あのひとは私の兄です",
+                "先生あのひとは私のあにです",
+                "先生あのひとはわたしの兄です",
+                "先生あのひとはわたしのあにです",
+                "せんせいあの人は私の兄です",
+                "せんせいあの人は私のあにです",
+                "せんせいあの人はわたしの兄です",
+                "せんせいあの人はわたしのあにです",
+                "せんせいあのひとは私の兄です",
+                "せんせいあのひとは私のあにです",
+                "せんせいあのひとはわたしの兄です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "先生、あの人は私の兄だです。"
+              ],
+              "feedback": "先生、あの人は私の兄です。\n老师，那个人是我哥哥。\n「だ」和「です」都表示判断，只是语体不同，不能叠在一起用；对老师说话，名词后面直接接「です」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c16df6a932c0f9dd2f20c808de47320b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "だです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:copula:polite"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5363,6 +5563,18 @@
                 "target_id": "word:jmdict:1421290:ちず:jmdict:1421290:sense:1"
               }
             ]
+          },
+          "61666a05291ae691db34ad13bd42fe8fa45877134b6134dad5561ae5e0f8c786": {
+            "background_glosses": []
+          },
+          "29f30effda165837941ae11191a1c7f41a4d255a278eef7b1e70899537987dfc": {
+            "background_glosses": []
+          },
+          "51b5152dbc4439505097dd45d2fb41f98c3f587022d7fcaead29b8f50f5b8e36": {
+            "background_glosses": []
+          },
+          "26102f7b3e8c20f1a5564369629e79c65755cd0eac120fca1e24c74619540ebd": {
+            "background_glosses": []
           }
         },
         "history": {

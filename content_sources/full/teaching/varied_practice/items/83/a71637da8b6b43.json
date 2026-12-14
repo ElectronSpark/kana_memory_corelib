@@ -334,6 +334,92 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "としょかん",
+              "task": "「としょかん」在本课中的意思是？",
+              "answer": "图书馆",
+              "choices": [
+                "图书馆",
+                "医院",
+                "车站（铁路）",
+                "教室"
+              ],
+              "option_notes": {
+                "图书馆": "正确：「としょかん」（図書館）在本课中的意思是“图书馆”。",
+                "医院": "“医院”是「病院（びょういん）」。",
+                "车站（铁路）": "“车站”是「駅（えき）」。",
+                "教室": "“教室”是「教室（きょうしつ）」。"
+              },
+              "feedback": "としょかん＝図書館（图书馆）\n例：図書館で本を読みます。（在图书馆看书。）\n名词，读「としょかん」（注意「図（と）」「書（しょ）」均为短音）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:8f785ce3a9452307bbc7d5e44deedab3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "としょかん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "としょかんで本を読みます。",
+              "task": "句中「としょかん」在本课中的意思是？",
+              "answer": "图书馆",
+              "choices": [
+                "图书馆",
+                "医院",
+                "车站（铁路）",
+                "教室"
+              ],
+              "option_notes": {
+                "图书馆": "正确：「としょかん」（図書館）在本课中的意思是“图书馆”。",
+                "医院": "“医院”是「病院（びょういん）」。",
+                "车站（铁路）": "“车站”是「駅（えき）」。",
+                "教室": "“教室”是「教室（きょうしつ）」。"
+              },
+              "feedback": "としょかんで本を読みます。\n在图书馆看书。\n「としょかん」（写作「図書館」）在本课中表示“图书馆”。名词，读「としょかん」（注意「図（と）」「書（しょ）」均为短音）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:3ec9b7331a4f3557e0439076463243c8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "としょかん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -2896,6 +2982,36 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "图书馆",
+              "task": "写出对应的日语假名读音。",
+              "answer": "としょかん",
+              "accepted_answers": [
+                "としょかん"
+              ],
+              "strict": true,
+              "feedback": "「図書館」的日语假名读音为「としょかん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:111d24a3b41c9c7a0988ecbc2a88b394",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "图书馆"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -2940,7 +3056,13 @@
             "background_glosses": []
           },
           "ee0422bf54f4d8b0718d04b98e11f2f6b62dc7934ab20c11dfe264711801f7e3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "図書館": "正确：句中「としょかん」写作「図書館」（图书馆）。",
+              "薬": "「薬」读作「くすり」（药），不是「としょかん」的写法。",
+              "医者": "「医者」读作「いしゃ」（医生），不是「としょかん」的写法。",
+              "水": "「水」读作「みず」（水），不是「としょかん」的写法。"
+            }
           },
           "a0e658cd4f523f824b92bc3350c6d86dae93d92cbbaa6ca87da221df38ba017e": {
             "background_glosses": []
@@ -2964,7 +3086,13 @@
             "background_glosses": []
           },
           "0f2a6a4372a1dd097ada78ee639dbcfb3ff6b6569be76c00fbc2b7c9fc991e05": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "図書館": "正确：句中「としょかん」写作「図書館」（图书馆）。",
+              "薬": "「薬」读作「くすり」（药），不是「としょかん」的写法。",
+              "医者": "「医者」读作「いしゃ」（医生），不是「としょかん」的写法。",
+              "水": "「水」读作「みず」（水），不是「としょかん」的写法。"
+            }
           },
           "6beb17db2df8056705a3bfc54cb59824469de0b0538293b7cb241b671d6421be": {
             "background_glosses": []
@@ -3087,18 +3215,45 @@
             "background_glosses": []
           },
           "125d1b3efe9fc7772a357d7af1db67ca0415b3be10c592183fe770db4ff6bcd4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "図書館": "正确：句中「としょかん」写作「図書館」（图书馆）。",
+              "薬": "「薬」读作「くすり」（药），不是「としょかん」的写法。",
+              "医者": "「医者」读作「いしゃ」（医生），不是「としょかん」的写法。",
+              "水": "「水」读作「みず」（水），不是「としょかん」的写法。"
+            }
           },
           "21133101213a7aaaaddd92f60a1aaf72b569d84c3667a96597f7d4e52b5e0e04": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "図書館": "正确：句中「としょかん」写作「図書館」（图书馆）。",
+              "薬": "「薬」读作「くすり」（药），不是「としょかん」的写法。",
+              "医者": "「医者」读作「いしゃ」（医生），不是「としょかん」的写法。",
+              "水": "「水」读作「みず」（水），不是「としょかん」的写法。"
+            }
           },
           "cf400663ea280c9459d8f50ec7e5010fcd57fb83f9141f3ef8f81f10b6cfd442": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "図書館": "正确：句中「としょかん」写作「図書館」（图书馆）。",
+              "大学": "「大学」读作「だいがく」（大学），不是「としょかん」的写法。",
+              "学校": "「学校」读作「がっこう」（学校），不是「としょかん」的写法。",
+              "旅行": "「旅行」读作「りょこう」（旅行），不是「としょかん」的写法。"
+            }
           },
           "775d1656b5041b76e4f7b0262aa19d5330456627f15aa63f4fe0159738377b81": {
             "background_glosses": []
           },
           "274a0c3af3ba4863cec9f7ad3b1e1f3d9d3cb6a2cc531777135ac22307e1485d": {
+            "background_glosses": []
+          },
+          "53486edf10039bd9b42afa22942a2b312d33a4be99dedef040b62462e425290e": {
+            "background_glosses": []
+          },
+          "c0d31f447726753258aa43f80457fa4ac362b329fc8aa8331f2e472903cb9139": {
+            "background_glosses": []
+          },
+          "fa57a81406320cc4a1c3e57a3595b628df1f68fb5864207a8d7c11655d40f256": {
             "background_glosses": []
           }
         },

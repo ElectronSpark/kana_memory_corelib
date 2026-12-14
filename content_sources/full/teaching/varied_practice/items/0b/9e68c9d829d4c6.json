@@ -177,6 +177,98 @@
                 "reviewed": true,
                 "scenario_id": "ortho_ayamaru_watch"
               }
+            },
+            {
+              "prompt": "会社に遅れたので、すぐ部長にあやまります。",
+              "task": "选出标记词的写法。",
+              "answer": "謝ります",
+              "choices": [
+                "謝ります",
+                "作ります",
+                "取ります",
+                "送ります"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "謝ります": "「謝ります」：原形为「謝る」，读作「あやまる」，意思是道歉、认错。",
+                "作ります": "「作ります」：原形为「作る」，读作「つくる」，意思是制作、做。",
+                "取ります": "「取ります」：原形为「取る」，读作「とる」，意思是拿取、拍照等。",
+                "送ります": "「送ります」：原形为「送る」，读作「おくる」，意思是寄送、送行。"
+              },
+              "feedback": "会社に遅れたので、すぐ部長に謝ります。\n因为上班迟到了，马上向部长道歉。\n注意日语「謝る」专指道歉认错，并非中文感谢的意思。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:08e5822f6e42b94fcb99c8095b213412",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 20,
+                    "quote": "あやまります"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "ortho_ayamarimasu_late"
+              }
+            },
+            {
+              "prompt": "友達に借りた時計を壊したので、すぐにあやまるつもりです。",
+              "task": "选出标记词的写法。",
+              "answer": "謝る",
+              "choices": [
+                "謝る",
+                "作る",
+                "取る",
+                "売る"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "謝る": "「謝る」读作「あやまる」，意思是道歉、赔不是。",
+                "作る": "「作る」读作「つくる」，意思是制作、做。",
+                "取る": "「取る」读作「とる」，意思是拿取、拍照等。",
+                "売る": "「売る」读作「うる」，意思是出售、卖。"
+              },
+              "feedback": "友達に借りた時計を壊したので、すぐに謝るつもりです。\n因为弄坏了向朋友借的手表，打算马上道歉。\n「謝る」读作「あやまる」，注意不要与中文「谢谢」混淆。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:e520d4c3e5383fdbae0fde517d0db9a5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 22,
+                    "quote": "あやまる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "ortho_ayamaru_watch"
+              }
             }
           ],
           "vocab_usage": [
@@ -527,6 +619,38 @@
                 "scenario_id": "read_ayamarimashita_late"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "謝る",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "あやまる",
+              "accepted_answers": [
+                "あやまる"
+              ],
+              "strict": true,
+              "feedback": "「謝る」意思是“道歉”，本课目标读音为「あやまる」。\n共 4 拍（あ・や・ま・る）：汉字「謝」固有训读为三拍「あやま」，接五段词尾「る」读「あやまる」（道歉）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "ctx_fc93cacb95b32217",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "謝る"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323010:あやまる:jmdict:1323010:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -564,6 +688,15 @@
             "background_glosses": []
           },
           "7327f7f7f6de83817522d962bd808deee826769154f4039fbef63c0222443d02": {
+            "background_glosses": []
+          },
+          "64022cd63375928355705711f645de786241abf8c94429fa8fa4d86202b06a1e": {
+            "background_glosses": []
+          },
+          "1c654e1c3857b604bffcf863c2a3a80233a3584705293bc87b6ab2e8324684e8": {
+            "background_glosses": []
+          },
+          "2bddcf5c445b80ff6f1014d11096d0f8eb6e7761c350f2974b39b974ec5927e8": {
             "background_glosses": []
           }
         }

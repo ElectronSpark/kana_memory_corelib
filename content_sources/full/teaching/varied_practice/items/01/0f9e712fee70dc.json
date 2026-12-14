@@ -814,6 +814,48 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "memories_past"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "この写真を見るたびに、楽しかった旅行を思い出します。",
+              "task": "句中「見るたびに」表达什么意思？",
+              "answer": "每次看到这张照片，都会想起愉快的旅行",
+              "choices": [
+                "每次看到这张照片，都会想起愉快的旅行",
+                "只看过一次这张旅行照片",
+                "再也不想看到这张照片了",
+                "看照片之前完全忘了去过旅行"
+              ],
+              "feedback": "「动词词典形／名词＋の＋たびに」表示“每当……的时候，总是毫无例外地……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:e4f146372a76b136cb3300bbfae8df1d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "見るたびに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1207240:たのしい:jmdict:1207240:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1309260:おもいだす:jmdict:1309260:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:tabi_ni"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1551,6 +1593,96 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "memories_past"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "彼女は会う（　）、新しい本を紹介してくれます。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "たびに",
+              "choices": [
+                "たびに",
+                "うちに",
+                "最中に",
+                "ばかりに"
+              ],
+              "feedback": "「会うたびに」（动词词典形＋たびに）表示“每次见面她都会给我介绍新书”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:5a93964a9c4ef375ee6e023c1be43488",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:giving:kureru",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1269130:くれる:jmdict:1269130:sense:1",
+                  "word:jmdict:1351430:しょうかい:jmdict:1351430:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1483150:かのじょ:jmdict:1483150:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:tabi_ni"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "テスト（　）たびに、分からない言葉が少なくなりました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "の",
+              "choices": [
+                "の",
+                "な",
+                "を",
+                "で"
+              ],
+              "feedback": "名词接「たびに」时中间必须加「の」（「テストのたびに」＝每次测验）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:ee9fb7ce3774fae06c7e41adebf52080",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:relative:verb_noun",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1079760:テスト:jmdict:1079760:sense:1",
+                  "word:jmdict:1264540:ことば:jmdict:1264540:sense:2",
+                  "word:jmdict:1348910:すくない:jmdict:1348910:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:tabi_ni"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2028,6 +2160,49 @@
               },
               "hint": "每次来这家酒店，都预订同一个房间。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "あの音楽を ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "あの音楽を聞くたびに、学生のときを思い出します。",
+              "choices": [
+                "あの音楽を",
+                "聞くたびに、",
+                "学生のときを",
+                "思い出します。"
+              ],
+              "strict": true,
+              "feedback": "「あの音楽を聞くたびに、学生のときを思い出します」：每当听到那首音乐就会回想起学生时代。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:9836461f99318bda4e1155921d5c597f",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "あの音楽を ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:time:toki",
+                  "grammar:verb:masu",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1309260:おもいだす:jmdict:1309260:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:tabi_ni"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2215,6 +2390,174 @@
             {
               "prompt": "母は、私が帰るのたびに、料理を作ってくれる。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "母は、私が帰るたびに、料理を作ってくれる",
+              "accepted_answers": [
+                "母は、私が帰るたびに、料理を作ってくれる",
+                "ははは、わたしがかえるたびに、りょうりをつくってくれる",
+                "母は私が帰るたびに料理をつくってくれる",
+                "母は私が帰るたびにりょうりを作ってくれる",
+                "母は私が帰るたびにりょうりをつくってくれる",
+                "母は私がかえるたびに料理を作ってくれる",
+                "母は私がかえるたびに料理をつくってくれる",
+                "母は私がかえるたびにりょうりを作ってくれる",
+                "母は私がかえるたびにりょうりをつくってくれる",
+                "母はわたしが帰るたびに料理を作ってくれる",
+                "母はわたしが帰るたびに料理をつくってくれる",
+                "母はわたしが帰るたびにりょうりを作ってくれる",
+                "母はわたしが帰るたびにりょうりをつくってくれる",
+                "母はわたしがかえるたびに料理を作ってくれる",
+                "母はわたしがかえるたびに料理をつくってくれる",
+                "母はわたしがかえるたびにりょうりを作ってくれる",
+                "母はわたしがかえるたびにりょうりをつくってくれる",
+                "ははは私が帰るたびに料理を作ってくれる",
+                "ははは私が帰るたびに料理をつくってくれる",
+                "ははは私が帰るたびにりょうりを作ってくれる",
+                "ははは私が帰るたびにりょうりをつくってくれる",
+                "ははは私がかえるたびに料理を作ってくれる",
+                "ははは私がかえるたびに料理をつくってくれる",
+                "ははは私がかえるたびにりょうりを作ってくれる",
+                "ははは私がかえるたびにりょうりをつくってくれる",
+                "はははわたしが帰るたびに料理を作ってくれる",
+                "はははわたしが帰るたびに料理をつくってくれる",
+                "はははわたしが帰るたびにりょうりを作ってくれる",
+                "はははわたしが帰るたびにりょうりをつくってくれる",
+                "はははわたしがかえるたびに料理を作ってくれる",
+                "はははわたしがかえるたびに料理をつくってくれる",
+                "はははわたしがかえるたびにりょうりを作ってくれる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "母は、私が帰るのたびに、料理を作ってくれる。"
+              ],
+              "feedback": "母は、私が帰るたびに、料理を作ってくれる。\n每次我回家，妈妈都会给我做饭。\n动词辞书形后直接接「たびに」，中间不加「の」；「の」只用在名词后。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:82b2f3fb40595b9c8f0e29a7e9fa96f8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "帰るのたびに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_kureru",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:tabi_ni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "祖父の家に行ったたびに、川で遊びました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "祖父の家に行くたびに、川で遊びました",
+              "accepted_answers": [
+                "祖父の家に行くたびに、川で遊びました",
+                "そふのいえにいくたびに、かわであそびました",
+                "祖父の家に行くたびに川であそびました",
+                "祖父の家に行くたびにかわで遊びました",
+                "祖父の家に行くたびにかわであそびました",
+                "祖父の家にいくたびに川で遊びました",
+                "祖父の家にいくたびに川であそびました",
+                "祖父の家にいくたびにかわで遊びました",
+                "祖父の家にいくたびにかわであそびました",
+                "祖父のいえに行くたびに川で遊びました",
+                "祖父のいえに行くたびに川であそびました",
+                "祖父のいえに行くたびにかわで遊びました",
+                "祖父のいえに行くたびにかわであそびました",
+                "祖父のいえにいくたびに川で遊びました",
+                "祖父のいえにいくたびに川であそびました",
+                "祖父のいえにいくたびにかわで遊びました",
+                "祖父のいえにいくたびにかわであそびました",
+                "そふの家に行くたびに川で遊びました",
+                "そふの家に行くたびに川であそびました",
+                "そふの家に行くたびにかわで遊びました",
+                "そふの家に行くたびにかわであそびました",
+                "そふの家にいくたびに川で遊びました",
+                "そふの家にいくたびに川であそびました",
+                "そふの家にいくたびにかわで遊びました",
+                "そふの家にいくたびにかわであそびました",
+                "そふのいえに行くたびに川で遊びました",
+                "そふのいえに行くたびに川であそびました",
+                "そふのいえに行くたびにかわで遊びました",
+                "そふのいえに行くたびにかわであそびました",
+                "そふのいえにいくたびに川で遊びました",
+                "そふのいえにいくたびに川であそびました",
+                "そふのいえにいくたびにかわで遊びました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "祖父の家に行ったたびに、川で遊びました。"
+              ],
+              "feedback": "祖父の家に行くたびに、川で遊びました。\n每次去爷爷家，都在河里玩。\n「たびに」前用动词辞书形「行く」；说过去的事，过去时放在句尾「遊びました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b07e2c652bfcea9865423c4c8331fa4c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "行ったたびに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1390020:かわ:jmdict:1390020:sense:1",
+                  "word:jmdict:1396840:そふ:jmdict:1396840:sense:1",
+                  "word:jmdict:1542160:あそぶ:jmdict:1542160:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:tabi_ni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "memories_past"
+              }
+            },
+            {
+              "prompt": "母は、私が帰るのたびに、料理を作ってくれる。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "母は、私が帰るたびに、料理を作ってくれる",
               "accepted_answers": [
                 "母は、私が帰るたびに、料理を作ってくれる",
@@ -2874,6 +3217,24 @@
             "background_glosses": []
           },
           "973aa2b56140060480df65892d2726ef966236e2cf0247fe101c46f880e27d95": {
+            "background_glosses": []
+          },
+          "ed55144df3005f9d588b4537fd4686529c4d0a2a3115c41dcebe5f352f157283": {
+            "background_glosses": []
+          },
+          "26bfbb61682bbee6fe72d8b367f00e000aedba04af9059baed0f494e187dc4a7": {
+            "background_glosses": []
+          },
+          "7906d660b6b8f436084cd9ccadf0e6ce76b649284472679edd92290512f9c12b": {
+            "background_glosses": []
+          },
+          "45f403678b75df9c1f1c43b30a08d4481e333e292aaebd29d4f7388cd9035a0a": {
+            "background_glosses": []
+          },
+          "4c3f78bfe3c0c7d642b696af375820b2ec07a039300a8bc4eaef5c3ca577e589": {
+            "background_glosses": []
+          },
+          "6662d3277fbf35f7251a8a790f049245ea0259cbfa82a6f28fa580a93854e23a": {
             "background_glosses": []
           }
         }

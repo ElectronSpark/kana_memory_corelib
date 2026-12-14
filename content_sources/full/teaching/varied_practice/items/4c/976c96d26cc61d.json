@@ -353,6 +353,93 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "ふく",
+              "task": "「ふく」在本课中的意思是？",
+              "answer": "衣服",
+              "choices": [
+                "衣服",
+                "鞋",
+                "眼镜",
+                "伞"
+              ],
+              "option_notes": {
+                "衣服": "正确：「ふく」（服）在本课中的意思是“衣服”。",
+                "鞋": "“鞋”是「靴（くつ）」。",
+                "眼镜": "“眼镜”是「眼鏡（めがね）」。",
+                "伞": "“伞”是「傘（かさ）」。"
+              },
+              "feedback": "ふく＝服（衣服）\n例：店で新しい服を買います。（在店里买新衣服。）\n读音读「ふく」；穿衣服搭配动词「着る（きる）」（服を着る）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:3ea90643d3eed3447f2c71a689616d29",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "ふく"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "店で新しいふくを買います。",
+              "task": "句中「ふく」在本课中的意思是？",
+              "answer": "衣服",
+              "choices": [
+                "衣服",
+                "鞋",
+                "眼镜",
+                "伞"
+              ],
+              "option_notes": {
+                "衣服": "正确：「ふく」（服）在本课中的意思是“衣服”。",
+                "鞋": "“鞋”是「靴（くつ）」。",
+                "眼镜": "“眼镜”是「眼鏡（めがね）」。",
+                "伞": "“伞”是「傘（かさ）」。"
+              },
+              "feedback": "店で新しいふくを買います。\n在店里买新衣服。\n「ふく」（写作「服」）在本课中表示“衣服”。读音读「ふく」；穿衣服搭配动词「着る（きる）」（服を着る）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:f0f26644330ee8a033c9802bfb81714b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "ふく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -2755,6 +2842,99 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "この店の（　）は、きれいです。",
+              "task": "用本课表示“衣服”的单词补全（可用汉字或平假名作答）。",
+              "answer": "服",
+              "accepted_answers": [
+                "服",
+                "ふく"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "この店の服は、きれいです。\n这家店的衣服很漂亮。\n「服」读ふく，＝衣服。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:aa51811f5cc503e62a3373ca8f913fe3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "この（　）は、少し大きいです。",
+              "task": "用本课表示“衣服”的单词补全（可用汉字或平假名作答）。",
+              "answer": "服",
+              "accepted_answers": [
+                "服",
+                "ふく"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "この服は、少し大きいです。\n这件衣服有点大。\n「服」＝衣服。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:9b9616eb545e35aa9e955f3d4b31dd53",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clothes_shopping"
+              }
             }
           ],
           "vocab_orthography": [
@@ -3172,6 +3352,104 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "姉のふくは部屋にあります。",
+              "task": "选出标记词的写法。",
+              "answer": "服",
+              "choices": [
+                "服",
+                "本",
+                "箱",
+                "鍵"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "服": "「ふく」写作「服」，意思是衣服。",
+                "本": "「本」读「ほん」，意思是书，不是「ふく」。",
+                "箱": "读「はこ」，意思是箱子，不是「ふく」。",
+                "鍵": "「鍵」读「かぎ」，意思是钥匙，不是「ふく」。"
+              },
+              "feedback": "姉の服は部屋にあります。\n姐姐的衣服在房间里。\n「ふく」写作「服」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:f0fbbe736a365122d2675ca03c5f186c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "ふく"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "私は雨に降られて、ふくがぬれました。",
+              "task": "选出标记词的写法。",
+              "answer": "服",
+              "choices": [
+                "服",
+                "日",
+                "靴",
+                "公園"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "私は雨に降られて、服がぬれました。\n我淋了雨，衣服湿了。\n「服」表示“衣服”，对应句中的「ふく」。错项中，「日」表示“日子；天；太阳”，「雨」是“雨”，「公園」是“公园”，读音与词义均不符。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:0ffc6a07dd71e7ca50f02ebd54d731aa",
+                "example_id": "example:2cee61364f23ffc80edbdc0331226efc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 11,
+                    "quote": "ふく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:passive:form",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1467620:ぬれる:jmdict:1467620:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "服": "正确：句中「ふく」写作「服」（衣服）。",
+                "日": "「日」读作「ひ」（日；一天），不是「ふく」的写法。",
+                "靴": "「靴」读作「くつ」（鞋），不是「ふく」的写法。",
+                "公園": "「公園」读作「こうえん」（公园），不是「ふく」的写法。"
+              }
             }
           ],
           "vocab_recall": [
@@ -3387,6 +3665,36 @@
                 "reviewed": true,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "服",
+              "task": "写出该词（单独名词“衣服”）对应的日语平假名读音。",
+              "answer": "ふく",
+              "accepted_answers": [
+                "ふく"
+              ],
+              "strict": true,
+              "feedback": "「服」（单独名词“衣服”）的日语读音为「ふく」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:baf2136842b5e99b67d45631a6e7b03b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "服"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -3503,7 +3811,13 @@
             "background_glosses": []
           },
           "4d693955554ae6e11130ae9e1218637d9544d387d19cc037b1ce93e3ce925834": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "服": "正确：句中「ふく」写作「服」（衣服）。",
+              "日": "「日」读作「ひ」（日；一天），不是「ふく」的写法。",
+              "雨": "「雨」读作「あめ」（雨），不是「ふく」的写法。",
+              "公園": "「公園」读作「こうえん」（公园），不是「ふく」的写法。"
+            }
           },
           "db34853e1f60f9375fb68b8ae234bfe49fbb387d1e1dcd1dce544dbcfd0eb777": {
             "background_glosses": []
@@ -3653,16 +3967,34 @@
             "background_glosses": []
           },
           "80b02b28186a2ef4ce8a7ce6463de1aaa48940c8b9f91ae26a67af080ae2f133": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "服": "正确：句中「ふく」写作「服」（衣服）。",
+              "日": "「日」读作「ひ」（日；一天），不是「ふく」的写法。",
+              "雨": "「雨」读作「あめ」（雨），不是「ふく」的写法。",
+              "公園": "「公園」读作「こうえん」（公园），不是「ふく」的写法。"
+            }
           },
           "880be0c764b7eaefd4b28de48231e970daa2e59f9c5daff21fa8ff895c6d472c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "服": "正确：句中「ふく」写作「服」（衣服）。",
+              "日": "「日」读作「ひ」（日；一天），不是「ふく」的写法。",
+              "雨": "「雨」读作「あめ」（雨），不是「ふく」的写法。",
+              "公園": "「公園」读作「こうえん」（公园），不是「ふく」的写法。"
+            }
           },
           "56f63fb66e5c8b124f75d13f4435821e5631aba3e893860fb511ca4f9db8e257": {
             "background_glosses": []
           },
           "0b352b116891d69782bc5e95a9161efeb881ddefad71e604e89c4e5824394024": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "服": "正确：句中「ふく」写作「服」（衣服）。",
+              "靴": "「靴」读作「くつ」（鞋），不是「ふく」的写法。",
+              "傘": "「傘」读作「かさ」（伞），不是「ふく」的写法。",
+              "鍵": "「鍵」读作「かぎ」（钥匙），不是「ふく」的写法。"
+            }
           },
           "44c5c25cbe9d29991173e629b152e1834c6eaced9b43d2dbbd403404937b48a5": {
             "background_glosses": []
@@ -3683,6 +4015,27 @@
             "background_glosses": []
           },
           "07a024ae25ad55ff0ee29abc2b949296ee329b8335a8e7548fb7c1552e8af46d": {
+            "background_glosses": []
+          },
+          "06aa5f67ca2cbe56035d15f0b08211bb52c2c34ead6a963ae8cd1e336339ef0b": {
+            "background_glosses": []
+          },
+          "bba2f2b3653b1c7471272b7d52b0e4d117ff8905e0b72ec969f86469eecd0be9": {
+            "background_glosses": []
+          },
+          "dd515d8ac8218d2ebd485fa6382a7a015b2d9f2815b1374e6ae4b88d8cb9f592": {
+            "background_glosses": []
+          },
+          "df566c77d10d3e70269d35f6a92b90cdbfb9e612e238919088508ceb02e6f6d4": {
+            "background_glosses": []
+          },
+          "8164f2d59647922cb0e180cffcc390d245507277a20fead1376be4b92b74cfb8": {
+            "background_glosses": []
+          },
+          "affb2e2e3c8267e94908b7088e028e61d8491e0c31afe2b98264831adba6bc25": {
+            "background_glosses": []
+          },
+          "8efa62dd0559ef85bd90ada47228a6693e0d62581d9709c43f78f7d62d614a7f": {
             "background_glosses": []
           }
         },

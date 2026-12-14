@@ -2080,6 +2080,54 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "新しい靴を買った（　）、足に合わなくてあまり履いていません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ものの",
+              "choices": [
+                "ものの",
+                "おかげで",
+                "につれて",
+                "たびに"
+              ],
+              "feedback": "「普通形＋ものの」是书面让步转折：“虽然买了新鞋，却因不合脚没怎么穿”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:671675e6e9d0c28656a6d0095535239e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masen",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:ta",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1284430:あう:jmdict:1284430:sense:2",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1404630:あし:jmdict:1404630:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2",
+                  "word:jmdict:1607260:はく:jmdict:1607260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:concession:monono"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2739,6 +2787,135 @@
             {
               "prompt": "準備はするものの、上手に話せませんでした。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "準備はしたものの、上手に話せませんでした",
+              "accepted_answers": [
+                "準備はしたものの、上手に話せませんでした",
+                "じゅんびはしたものの、じょうずにはなせませんでした",
+                "準備はしたものの上手にはなせませんでした",
+                "準備はしたもののじょうずに話せませんでした",
+                "準備はしたもののじょうずにはなせませんでした",
+                "じゅんびはしたものの上手に話せませんでした",
+                "じゅんびはしたものの上手にはなせませんでした",
+                "じゅんびはしたもののじょうずに話せませんでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "準備はするものの、上手に話せませんでした。"
+              ],
+              "feedback": "準備はしたものの、上手に話せませんでした。\n虽然准备了，却没能说好。\n准备是已经发生的事，要用た形「した」再接「ものの」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:bdaa62b1ecdb6e1ccbe8c1d2e02ef74e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "quote": "するものの"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1341670:じゅんび:jmdict:1341670:sense:1",
+                  "word:jmdict:1353320:じょうず:jmdict:1353320:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:concession:monono"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "job_hunting"
+              }
+            },
+            {
+              "prompt": "この方法は簡単ものの、問題も多い。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この方法は簡単なものの、問題も多い",
+              "accepted_answers": [
+                "この方法は簡単なものの、問題も多い",
+                "このほうほうはかんたんなものの、もんだいもおおい",
+                "この方法は簡単なものの問題もおおい",
+                "この方法は簡単なもののもんだいも多い",
+                "この方法は簡単なもののもんだいもおおい",
+                "この方法はかんたんなものの問題も多い",
+                "この方法はかんたんなものの問題もおおい",
+                "この方法はかんたんなもののもんだいも多い",
+                "この方法はかんたんなもののもんだいもおおい",
+                "このほうほうは簡単なものの問題も多い",
+                "このほうほうは簡単なものの問題もおおい",
+                "このほうほうは簡単なもののもんだいも多い",
+                "このほうほうは簡単なもののもんだいもおおい",
+                "このほうほうはかんたんなものの問題も多い",
+                "このほうほうはかんたんなものの問題もおおい",
+                "このほうほうはかんたんなもののもんだいも多い"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この方法は簡単ものの、問題も多い。"
+              ],
+              "feedback": "この方法は簡単なものの、問題も多い。\n这个方法虽然简单，问题也多。\n な形容词后面要加「な」再接「ものの」：「簡単なものの」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:f2f84f171ff5c82753c7c6c10d3e34e9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "簡単ものの"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1517090:ほうほう:jmdict:1517090:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:concession:monono"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "reading_essays"
+              }
+            },
+            {
+              "prompt": "準備はするものの、上手に話せませんでした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "準備はしたものの、上手に話せませんでした",
               "accepted_answers": [
                 "準備はしたものの、上手に話せませんでした",
@@ -3607,6 +3784,15 @@
             "background_glosses": []
           },
           "3ff0b4a872f444301e9b496c2ddfed53e130adf7f289e6755570ccb8a1f5ab28": {
+            "background_glosses": []
+          },
+          "5075f26531d2a19bfb0c76b2444fb10b5e93f5598f3eb2b29b08dd297db4e715": {
+            "background_glosses": []
+          },
+          "80baf3cb37756eedec3962969bf389086db817017ee1645bc4149d0882f540ca": {
+            "background_glosses": []
+          },
+          "5e8882f05910fabcb8f8006c3174b89c655f01619dffae63101f3e3f4cb202b2": {
             "background_glosses": []
           }
         }

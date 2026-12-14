@@ -438,6 +438,111 @@
                 "reviewed": true,
                 "scenario_id": "judge_customer_inappropriate"
               }
+            },
+            {
+              "prompt": "友達に「やばい、電車が遅れている！」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，朋友之间遇到突发延误脱口说「やばい」很自然",
+              "choices": [
+                "得体，朋友之间遇到突发延误脱口说「やばい」很自然",
+                "不妥，就算是好朋友之间也禁止说「やばい」",
+                "不妥，「やばい」只能用于夸赞美食，不能说电车晚点"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，朋友之间遇到突发延误脱口说「やばい」很自然": "对熟人或朋友发现电车晚点时脱口喊出「やばい」，非常符合该词日常随意感叹的语域。",
+                "不妥，就算是好朋友之间也禁止说「やばい」": "该表达在朋友与同辈日常口语中极高频，禁用的只是对上司、老师等正式场合。",
+                "不妥，「やばい」只能用于夸赞美食，不能说电车晚点": "恰恰相反，“糟了、不妙”才是「やばい」最原本的负面核心意思。"
+              },
+              "feedback": "友達に「やばい、電車が遅れている！」と言った。\n对朋友说道“糟了，电车晚点了！”。\n在朋友间随口表达危机或惊叹，「やばい」既常见又自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:7578ec9a47458f2e8e69a1aa646ba31f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "やばい"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_friend_casual"
+              }
+            },
+            {
+              "prompt": "会社で部長に「仕事が遅れて、やばいです！」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，对上司汇报工作不能用随意的「やばい」",
+              "choices": [
+                "不妥，对上司汇报工作不能用随意的「やばい」",
+                "得体，后面只要加上「です」就能对部长使用",
+                "不妥，对部长应该直接去掉「です」只说「やばい」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，对上司汇报工作不能用随意的「やばい」": "「やばい」是随便的年轻人流行语，在公司对部长汇报工作进度延迟时使用极不专业失礼，应改说「大変です」。",
+                "得体，后面只要加上「です」就能对部长使用": "即使加上礼貌词尾「です」，词汇本身的俚俗感依然不变，职场正式汇报绝不可用。",
+                "不妥，对部长应该直接去掉「です」只说「やばい」": "对部长去掉「です」直接说普通体「やばい」会更加失礼粗鲁。"
+              },
+              "feedback": "会社で部長には「仕事が遅れています。すみません。」と話す。\n在公司应对部长说“工作进度延迟了，非常抱歉”。\n即使加了「です」，「やばい」仍属于正式场合禁用口语。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:b4fbc318655747a39feac9cb4fc3f9a0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 19,
+                    "quote": "やばいです"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_boss_inappropriate"
+              }
+            },
+            {
+              "prompt": "店で店員がお客様に「この料理、おいしくてやばいですよ！」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，店员面对顾客不能用俚俗的「やばい」推荐",
+              "choices": [
+                "不妥，店员面对顾客不能用俚俗的「やばい」推荐",
+                "得体，年轻店员用流行语向客人推荐菜品更亲切",
+                "不妥，因为「やばい」从来没有“好吃”的褒义用法"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，店员面对顾客不能用俚俗的「やばい」推荐": "店员在正式待客场合服务顾客，即使想赞美菜品美味，也应说「とてもおいしいですよ」，不可用「やばい」。",
+                "得体，年轻店员用流行语向客人推荐菜品更亲切": "在服务业面对陌生顾客使用过于随意的年轻人俚语，容易让客人觉得不够端庄礼貌。",
+                "不妥，因为「やばい」从来没有“好吃”的褒义用法": "现代年轻人朋友间确实常说「おいしくてやばい」，错的是对着顾客使用的场合不对。"
+              },
+              "feedback": "店員はお客様に「この料理はとてもおいしいですよ。」と言う。\n店员应对顾客说“这道菜非常美味哦”。\n褒义「やばい」只限熟人之间使用，接待顾客与对师长一样禁用。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:5630c877f4a7e455bd1ef363da3534b1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 26,
+                    "quote": "やばいですよ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_customer_inappropriate"
+              }
             }
           ]
         },
@@ -476,6 +581,15 @@
             "background_glosses": []
           },
           "502904f085f0a6d79d3e9d067b8859bfba9a910a47e37eabbbb1a0c5cd07d678": {
+            "background_glosses": []
+          },
+          "7c84f8126d3c216da1147570c2234855ae9c984b0e0ae791d90da1a56c8ce331": {
+            "background_glosses": []
+          },
+          "f1bcf8d9395054eeb7b99013c2c960f664e420b97780ec5694d95b1cfd0cded2": {
+            "background_glosses": []
+          },
+          "14ffdb6b3a72048c2170d59780bf1eaa07c2fd0dcbeb59b5bf5fc9a20abbbfd7": {
             "background_glosses": []
           }
         }

@@ -213,6 +213,52 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "この仕事は、誰にたのみましたか。",
+              "task": "选出标记词的写法。",
+              "answer": "頼みました",
+              "choices": [
+                "頼みました",
+                "読みました",
+                "飲みました",
+                "住みました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "頼みました": "「たのみました」是“拜托了”，写作「頼みました」。",
+                "読みました": "「読みました」：读音为「よみました」，是“读了”，读音不同。",
+                "飲みました": "「飲みました」：读音为「のみました」，是“喝了”，读音不同。",
+                "住みました": "「住みました」：读音为「すみました」，是“住了”，读音不同。"
+              },
+              "feedback": "この仕事は、誰に頼みましたか。\n这项工作拜托给谁了？\n「たのみました」写作「頼みました」，词典形是「頼む」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:0eb49f37dbdad0ef2cf1242dbd39a5f8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "quote": "たのみました"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1548370:たのむ:jmdict:1548370:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              }
             }
           ],
           "vocab_usage": [
@@ -1020,6 +1066,92 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "たのむ",
+              "task": "「たのむ」在本课中的意思是？",
+              "answer": "请求；拜托",
+              "choices": [
+                "请求；拜托",
+                "享受；玩得开心",
+                "递给；交给",
+                "寻找"
+              ],
+              "option_notes": {
+                "请求；拜托": "正确：「たのむ」（頼む）在本课中的意思是“请求；拜托”。",
+                "享受；玩得开心": "形态相近的「楽しむ（たのしむ）」是“享受”。",
+                "递给；交给": "“递给”是「渡す（わたす）」。",
+                "寻找": "“寻找”是「探す（さがす）」。"
+              },
+              "feedback": "たのむ＝頼む（请求；拜托）\n例：兄に仕事を頼みます。（拜托哥哥做事。）\n五段他动词，读训读「たのむ」（ます形「頼みます」、て形拨音便「頼んで」），也可指在餐厅点餐。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:3aecc2ee66f119319ac8061277168327",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "たのむ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1548370:たのむ:jmdict:1548370:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "友達に本をたのみます。",
+              "task": "句中「たのみます」在本课中的意思是？",
+              "answer": "请求；拜托",
+              "choices": [
+                "请求；拜托",
+                "享受；玩得开心",
+                "递给；交给",
+                "寻找"
+              ],
+              "option_notes": {
+                "请求；拜托": "正确：「たのむ」（頼む）在本课中的意思是“请求；拜托”。",
+                "享受；玩得开心": "形态相近的「楽しむ（たのしむ）」是“享受”。",
+                "递给；交给": "“递给”是「渡す（わたす）」。",
+                "寻找": "“寻找”是「探す（さがす）」。"
+              },
+              "feedback": "友達に本をたのみます。\n拜托朋友（带/买）书。\n「たのむ」（写作「頼む」）在本课中表示“请求；拜托”。五段他动词，读训读「たのむ」（ます形「頼みます」、て形拨音便「頼んで」），也可指在餐厅点餐。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:2f9f0a43be6c61070ea1719f676d6248",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "たのみます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1548370:たのむ:jmdict:1548370:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -1177,6 +1309,38 @@
                 "scenario_id": "store_shopping"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "頼む",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "たのむ",
+              "accepted_answers": [
+                "たのむ"
+              ],
+              "strict": true,
+              "feedback": "「頼む」意思是“请求；拜托”，本课目标读音为「たのむ」。\n共 3 拍（た・の・む）：汉字「頼」训读为两拍「たの」，接词尾「む」读「たのむ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:5c2701db62d21e0b02ecf28a9da177c8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "頼む"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1548370:たのむ:jmdict:1548370:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -1247,10 +1411,22 @@
             "background_glosses": []
           },
           "2e87bbb27f0bee79348e4f21175be8f9f5618a696d5016ec36ffb2edbbc680e1": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "頼みました": "正确：句中「たのみました」写作「頼みました」（请求；拜托）。",
+              "読みました": "「読みました」读作「よみました」（读；阅读），不是「たのみました」的写法。",
+              "飲みました": "「飲みました」读作「のみました」（喝），不是「たのみました」的写法。",
+              "休みました": "「休みました」读作「やすみました」（休息），不是「たのみました」的写法。"
+            }
           },
           "4f45d5dc891f3cf790652ef46f8ff36c8a5b58a5723825bb1291ef2414b7a974": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "読んで": "「読んで」读作「よんで」（读；阅读），不是「たのんで」的写法。",
+              "頼んで": "正确：句中「たのんで」写作「頼んで」（请求；拜托）。",
+              "飲んで": "「飲んで」读作「のんで」（喝），不是「たのんで」的写法。",
+              "休んで": "「休んで」读作「やすんで」（休息），不是「たのんで」的写法。"
+            }
           },
           "a633e9cd87fc665c6af1d457d578aa441309fa6bdcd9dc8457903ce4fa5e7f99": {
             "background_glosses": [],
@@ -1301,6 +1477,18 @@
             "background_glosses": []
           },
           "3d82781d8587b378a9c67e83ff185f22a12f535286bdabe86cc610b275b587c6": {
+            "background_glosses": []
+          },
+          "e25aeefd45f8c0513f7afafc1146544151a40f9917a9c69d88a779328cfa8af8": {
+            "background_glosses": []
+          },
+          "a6002dbc0eb07c49132d979cadbf401141085b11e9a2dbd36ba321846eeb22b5": {
+            "background_glosses": []
+          },
+          "f8cde84ee205b9096367b2d62178639627d4f41f083725ea398abbae29ee5736": {
+            "background_glosses": []
+          },
+          "1b8212b92e81582e8f8e6e860ce91090c9a211fb243e66eedca1916cf3b32290": {
             "background_glosses": []
           }
         },

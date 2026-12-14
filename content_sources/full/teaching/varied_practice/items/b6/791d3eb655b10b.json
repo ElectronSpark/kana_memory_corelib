@@ -2975,6 +2975,89 @@
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この傘は（　）です。安いです。",
+              "task": "穴埋め · い形容词否定（这把伞不贵。）",
+              "answer": "高くない",
+              "choices": [
+                "高くない",
+                "高いじゃない",
+                "高いない",
+                "高ではない"
+              ],
+              "feedback": "この傘は高くないです。安いです。\n这把伞不贵，很便宜。\nい形容词变否定时，把词尾「い」改为「くない」：「高い→高くない」（不能直接接じゃない／ではない）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:6b7ef4086deaccfcb56a4f444af222f3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:i_negative"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：大学は遠いですか。\nB：いいえ、（　）です。近いです。",
+              "task": "穴埋め · い形容词否定（不，不远。）",
+              "answer": "遠くない",
+              "choices": [
+                "遠くない",
+                "遠いではない",
+                "遠くありませんか",
+                "遠いない"
+              ],
+              "feedback": "A：大学は遠いですか。\nB：いいえ、遠くないです。近いです。\n「遠い」去词尾「い」加「くない」变为「遠くないです」（或「遠くありません」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:d27be799eb7d2fe3ce7cbabcd8f4b74d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1177800:とおい:jmdict:1177800:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:i_negative"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -4399,6 +4482,168 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "この靴は大きいではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この靴は大きくないです",
+              "accepted_answers": [
+                "この靴は大きくないです",
+                "このくつはおおきくないです",
+                "この靴は大きくありません",
+                "このくつはおおきくありません",
+                "この靴はおおきくないです",
+                "このくつは大きくないです",
+                "この靴はおおきくありません",
+                "このくつは大きくありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "この靴は大きいではありません。"
+              ],
+              "feedback": "この靴は大きくないです。\n这双鞋不大。\nい形容词否定去い加「くない（です）」或「くありません」，不接「ではありません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:adb5c24b8bbcaf78883d4ed8db72d881",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 14,
+                    "quote": "いではありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:i_negative"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "今日は暖かいではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今日は暖かくないです",
+              "accepted_answers": [
+                "今日は暖かくないです",
+                "きょうはあたたかくないです",
+                "今日は暖かくありません",
+                "きょうはあたたかくありません",
+                "今日はあたたかくないです",
+                "きょうは暖かくないです",
+                "今日はあたたかくありません",
+                "きょうは暖かくありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今日は暖かいではありません。"
+              ],
+              "feedback": "今日は暖かくないです。\n今天不暖和。\nい形容词「暖かい」的否定是「暖かくない」，不接「ではありません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:614a4e0ee79b5a034ee909be6f4f243b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 13,
+                    "quote": "いではありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1586420:あたたかい:jmdict:1586420:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:i_negative"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "prompt": "このケーキは甘いではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "このケーキは甘くないです",
+              "accepted_answers": [
+                "このケーキは甘くないです",
+                "このケーキはあまくないです",
+                "このケーキは甘くありません",
+                "このケーキはあまくありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "このケーキは甘いではありません。"
+              ],
+              "feedback": "このケーキは甘くないです。\n这个蛋糕不甜。\n「甘い」的否定是「甘くない（です）」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3923fceb263229192d5c4533b2619c75",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 15,
+                    "quote": "いではありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:i_negative"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
+              }
             }
           ],
           "grammar_transform": [
@@ -5421,6 +5666,21 @@
             "background_glosses": []
           },
           "845c689279dd9a727d470d1c3c8343cd07d5f333c45c4b6ca365796b0e2c8e56": {
+            "background_glosses": []
+          },
+          "936d9fec85b3528b9c141f93143c5c5922634542c75e3d25cbf8ee80e42eb8c3": {
+            "background_glosses": []
+          },
+          "4c119d03e8127eb6f9fc226c25b8132217378c7cc903317dd804af1680a9fb2d": {
+            "background_glosses": []
+          },
+          "cc1fa397706d9c49a6fa423e27f59c094060b2afa36d49fde91cd22159dc5755": {
+            "background_glosses": []
+          },
+          "332f2e3dd7e160e019b2e65c7d4ca7fabf584f34312a79213772663d8414db07": {
+            "background_glosses": []
+          },
+          "6033ae587acbe9be22f8ea6aac35ed4e3bfc4f9458eebd552e756ba8ec47af05": {
             "background_glosses": []
           }
         }

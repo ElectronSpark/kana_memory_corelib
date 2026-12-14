@@ -328,6 +328,52 @@
                 "reviewed": true,
                 "scenario_id": "invitation_plans"
               }
+            },
+            {
+              "prompt": "弟は、なんじに日本語の本を読みますか。",
+              "task": "选出标记词的写法。",
+              "answer": "何時",
+              "choices": [
+                "何時",
+                "何",
+                "時",
+                "名前"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "何時": "「なんじ」写作「何時」，意思是几点。",
+                "何": "「何」读「なに／なん」，意思是什么，少了「時」。",
+                "時": "「時」：单独读「じ」，表示…点，少了「何」。",
+                "名前": "「名前」读「なまえ」，意思是名字。"
+              },
+              "feedback": "弟は、何時に日本語の本を読みますか。\n弟弟几点读日语书？\n「なんじ」写作「何時」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:22dac6a9e7b81f0764635f64f175c9a2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "なんじ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1188770:なんじ:jmdict:1188770:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "invitation_plans"
+              }
             }
           ],
           "vocab_usage": [
@@ -533,6 +579,38 @@
                 "scenario_id": "asking_way"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "何時",
+              "task": "写出对应的日语假名读音。",
+              "answer": "なんじ",
+              "accepted_answers": [
+                "なんじ"
+              ],
+              "strict": true,
+              "feedback": "「何時」的日语假名读音为「なんじ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:ba09da52c06a3e3078e86770ea32024f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "何時"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1188770:なんじ:jmdict:1188770:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -546,7 +624,13 @@
             "background_glosses": []
           },
           "63b6d9780893b9ad27daffb9da2081c04f3008c89130460db3f946b638308265": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "何時": "正确：句中「なんじ」写作「何時」（几点）。",
+              "何度": "「何度」读作「なんど」（几次；多少次），不是「なんじ」的写法。",
+              "時間": "「時間」读作「じかん」（时间），不是「なんじ」的写法。",
+              "時刻": "「時刻」读作「じこく」（时刻；时间点），不是「なんじ」的写法。"
+            }
           },
           "2031987c4c66c01b379ac49da87bcc381bd19ccef44212161481ea2537683c55": {
             "background_glosses": []
@@ -570,6 +654,12 @@
             "background_glosses": []
           },
           "624ecfe2314392b6654b900ac6f0f22e93bab6b61e1e36fb662b2d426a47331b": {
+            "background_glosses": []
+          },
+          "9b3f578530da3b6376752245516e5fa0b5815da7375c9840a955a2ce4b4db79a": {
+            "background_glosses": []
+          },
+          "bd1f7b52d1ebda4759809150743c49563494c56b4c8edde37df15654f0bf835d": {
             "background_glosses": []
           }
         }

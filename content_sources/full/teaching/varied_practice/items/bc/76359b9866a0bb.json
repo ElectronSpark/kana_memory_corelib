@@ -795,6 +795,106 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "A：今日は寒いですね。\nB：ええ。暖かい服を着てこなかった日に限って、寒くなるんですよ。",
+              "task": "句中「着てこなかった日に限って」在这句话里表达什么？",
+              "answer": "B抱怨偏偏没穿暖和衣服那天变冷",
+              "choices": [
+                "B抱怨偏偏没穿暖和衣服那天变冷",
+                "B说今天穿得很暖一点也不觉得冷",
+                "B说冷的日子不用穿太多的衣服",
+                "B建议A明天多穿一件衣服再出门"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：今日は寒いですね。\nB：ええ。暖かい服を着てこなかった日に限って、寒くなるんですよ。\nA：今天真冷啊。B：是啊，偏偏没穿暖和衣服的日子就变冷。\n「日＋に限って」：B抱怨运气不好，偏偏在没准备的那天变冷。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ba560d8346109b98af1848f504134c57",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 34,
+                    "quote": "着てこなかった日に限って"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:aspect:te_kuru",
+                  "grammar:change:naru",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "grammar:verb:nakatta",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1586420:あたたかい:jmdict:1586420:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "prompt": "A：財布、見つかりましたか。\nB：いいえ。大事な物が入っている日に限って、落としてしまうんです。",
+              "task": "句中「入っている日に限って」在这句话里表达什么？",
+              "answer": "B抱怨偏偏装着要紧东西那天弄丢",
+              "choices": [
+                "B抱怨偏偏装着要紧东西那天弄丢",
+                "B说钱包里一直什么都没有装过",
+                "B说重要的东西都另外放在家里",
+                "B说钱包已经在派出所找到了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：財布、見つかりましたか。\nB：いいえ。大事な物が入っている日に限って、落としてしまうんです。\nA：钱包找到了吗？B：没有。偏偏在里面装着重要东西的那天弄丢了。\n「日＋に限って」：偏偏在最不该丢的日子丢了，带着懊恼的语气。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f021a1a1bf67bb9ad30b080fff62c7b3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 36,
+                    "quote": "入っている日に限って"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:aspect:te_shimau_completion",
+                  "grammar:copula:polite",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1413940:だいじ:jmdict:1413940:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1589260:おとす:jmdict:1589260:sense:1",
+                  "word:jmdict:1604550:みつかる:jmdict:1604550:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "lost_and_found"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2399,6 +2499,88 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "lost_and_found"
               }
+            },
+            {
+              "prompt": "急いでいる日にとって財布を落としました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "急いでいる日に限って財布を落としました",
+              "accepted_answers": [
+                "急いでいる日に限って財布を落としました",
+                "いそいでいるひにかぎってさいふをおとしました",
+                "急いでいる日に限って財布をおとしました",
+                "急いでいる日に限ってさいふを落としました",
+                "急いでいる日に限ってさいふをおとしました",
+                "急いでいる日にかぎって財布を落としました",
+                "急いでいる日にかぎって財布をおとしました",
+                "急いでいる日にかぎってさいふを落としました",
+                "急いでいる日にかぎってさいふをおとしました",
+                "急いでいるひに限って財布を落としました",
+                "急いでいるひに限って財布をおとしました",
+                "急いでいるひに限ってさいふを落としました",
+                "急いでいるひに限ってさいふをおとしました",
+                "急いでいるひにかぎって財布を落としました",
+                "急いでいるひにかぎって財布をおとしました",
+                "急いでいるひにかぎってさいふを落としました",
+                "急いでいるひにかぎってさいふをおとしました",
+                "いそいでいる日に限って財布を落としました",
+                "いそいでいる日に限って財布をおとしました",
+                "いそいでいる日に限ってさいふを落としました",
+                "いそいでいる日に限ってさいふをおとしました",
+                "いそいでいる日にかぎって財布を落としました",
+                "いそいでいる日にかぎって財布をおとしました",
+                "いそいでいる日にかぎってさいふを落としました",
+                "いそいでいる日にかぎってさいふをおとしました",
+                "いそいでいるひに限って財布を落としました",
+                "いそいでいるひに限って財布をおとしました",
+                "いそいでいるひに限ってさいふを落としました",
+                "いそいでいるひに限ってさいふをおとしました",
+                "いそいでいるひにかぎって財布を落としました",
+                "いそいでいるひにかぎって財布をおとしました",
+                "いそいでいるひにかぎってさいふを落としました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "急いでいる日にとって財布を落としました。"
+              ],
+              "feedback": "急いでいる日に限って財布を落としました。\n偏偏在赶时间的那天把钱包弄丢了。\n突出“偏偏在这天”出了麻烦，要用「に限って」；「にとって」表示评价立场（对……来说），这里意思不通。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:064efb057b8048fd09478c1d9bfa2d36",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "日にとって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:polite_past",
+                  "grammar:viewpoint:ni_totte",
+                  "word:jmdict:1228650:いそぐ:jmdict:1228650:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1589260:おとす:jmdict:1589260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exception:ni_kagitte"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "lost_and_found"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2742,6 +2924,15 @@
             "background_glosses": []
           },
           "0c03a05976f7d8bcd18249cda198c541026ccc15e0a78deb05add35dca69e496": {
+            "background_glosses": []
+          },
+          "15877177ad3a33a0dac4848d5c0368461999cf1677fb0cd2d016fe62aff30106": {
+            "background_glosses": []
+          },
+          "64a6e40dee73097fb36cb743f7e568f084707cae3830178e9aaa977454b00882": {
+            "background_glosses": []
+          },
+          "a3f07dbf04b8b5d4e6601974ebb58f56b778650c8b4711c52abda20014befb2b": {
             "background_glosses": []
           }
         }

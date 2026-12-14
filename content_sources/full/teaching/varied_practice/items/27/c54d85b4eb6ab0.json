@@ -457,6 +457,321 @@
                 "reviewed": true,
                 "scenario_id": "judge_kuroi_note"
               }
+            },
+            {
+              "prompt": "駅で友達に「地図はここです。」と書いた。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，正确写出了日语新字体「地図」",
+              "choices": [
+                "得体，正确写出了日语新字体「地図」",
+                "不妥，日语里必须写成传统繁体「圖」才行",
+                "不妥，「図」框内应当改成中文的「冬」字"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，正确写出了日语新字体「地図」": "在车站指路写出规范日本新字体「地図」（「図」框内为4笔结构），完全正确。",
+                "不妥，日语里必须写成传统繁体「圖」才行": "现代标准日语早已推行新字体「図」，不用旧字「圖」。",
+                "不妥，「図」框内应当改成中文的「冬」字": "框内写「冬」属于中文简体错混红线，在日语里是错字。"
+              },
+              "feedback": "駅で友達に「地図はここです。」と書いた。\n在车站给朋友写下“地图在这里”。\n现代日语标准写法就是「地図」，既非简体「冬」框也非繁体「圖」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:218d550ebcce01bc68165f6c8081f357",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 8,
+                    "quote": "地図"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_chizu_4strokes"
+              }
+            },
+            {
+              "prompt": "「払う」を書くとき、はらうと打って選んだ。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，坚持用假名拼读选字不会混出中文错字",
+              "choices": [
+                "得体，坚持用假名拼读选字不会混出中文错字",
+                "不妥，日语「払う」应当直接按中文拼音打拂",
+                "不妥，提手旁右侧在日语里必须写成「弗」字"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，坚持用假名拼读选字不会混出中文错字": "遇到「払う」「黒い」等微差字时，打假名「はらう」选出正确新字体是最可靠的做法。",
+                "不妥，日语「払う」应当直接按中文拼音打拂": "用中文输入法打拼音会直接输出中文「拂」或简体错字，在日语里是错的。",
+                "不妥，提手旁右侧在日语里必须写成「弗」字": "「払」是日本标准新字体，右侧直接写两笔折点，不写「弗」。"
+              },
+              "feedback": "「払う」を書くとき、はらうと打って選んだ。\n写「払う」时先打假名「はらう」再选字。\n用假名输入法选字可 100% 避开中文简繁混字错误。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:a482f8fefa6cf5f6690ba91716faad22",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 3,
+                    "quote": "払う"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_harau_kana_input"
+              }
+            },
+            {
+              "prompt": "友達に「毎日、英語の本を読む。」と書いた。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，近繁言字旁与微差「毎」字形全正确",
+              "choices": [
+                "得体，近繁言字旁与微差「毎」字形全正确",
+                "不妥，「毎」下面中间那一竖应当断开写两点",
+                "不妥，「英語」「読む」的言字旁必须简写才行"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，近繁言字旁与微差「毎」字形全正确": "「毎日」中一竖贯通，且「英語」「読む」保留近繁言字旁，整句书写规范。",
+                "不妥，「毎」下面中间那一竖应当断开写两点": "中间断开写成两点是中文写法；日本新字体「毎」中竖一笔贯通到底。",
+                "不妥，「英語」「読む」的言字旁必须简写才行": "在日语里把言字旁写成中文简体两笔会直接变成错别字。"
+              },
+              "feedback": "友達に「毎日、英語の本を読む。」と書いた。\n给朋友写道“每天读英语书”。\n兼顾②类近繁偏旁与③类独有微差即可写出地道日文。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:7daf439793f3d50d179335e3187ab7da",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "quote": "英語の本を読む"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_eigo_yomu"
+              }
+            },
+            {
+              "prompt": "友達に「黒い鞄を買います。」と書いた。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，正确使用了「黒」与贝字旁的「買」",
+              "choices": [
+                "得体，正确使用了「黒」与贝字旁的「買」",
+                "不妥，「黒」字上方「里」框里漏掉了两点",
+                "不妥，「買」字在日语里必须改用简体贝字旁"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，正确使用了「黒」与贝字旁的「買」": "日本新字体「黒」上方「里」部内框本就无点、下留四点，「買」保留近繁贝字旁，完全规范。",
+                "不妥，「黒」字上方「里」框里漏掉了两点": "框内多加两点反而是中文写法！日文「黒」的「里」框内部保持干净无点。",
+                "不妥，「買」字在日语里必须改用简体贝字旁": "日语「買」绝不写成中文简体贝字旁，必须保留完整贝字轮廓。"
+              },
+              "feedback": "友達に「黒い鞄を買います。」と書いた。\n给朋友写道“要买黑色的包”。\n牢记「黒」里部无点、「買」保近繁贝字旁。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:21cd65f5b2cef67ba57f12f05bf3f8b0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "黒い"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_kuroi_note"
+              }
+            },
+            {
+              "prompt": "「学校・先生・国」と「駅・英語・電車」",
+              "task": "其中「駅・英語・電車」在日语汉字字形上有什么特点？",
+              "answer": "保留近繁偏旁的②类字，不可混成简体偏旁",
+              "choices": [
+                "保留近繁偏旁的②类字，不可混成简体偏旁",
+                "和中文简体写法完全相同的①类同形汉字",
+                "日本新创且汉语里完全找不到偏旁的字"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "保留近繁偏旁的②类字，不可混成简体偏旁": "前组「学校・先生・国」与简体同形；后组「駅・英語・電車」保留马/言/车近繁偏旁。",
+                "和中文简体写法完全相同的①类同形汉字": "「駅・英語・電車」的偏旁在简体里都已简化，绝非与简体同形。",
+                "日本新创且汉语里完全找不到偏旁的字": "这些字的马、言、车偏旁只是保留传统轮廓，并非无源新造字。"
+              },
+              "feedback": "「学校・先生・国」／「駅・英語・電車」\n①同形字／②近繁偏旁字\n看到马、言、车、贝字旁时，留心其保留了繁体式的完整笔画。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:3fa17229b3c583142317d08dc95762ec",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "quote": "駅・英語・電車"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_cat1_vs_cat2"
+              }
+            },
+            {
+              "prompt": "「広い・変わる」と「歩く・毎日」",
+              "task": "其中「広い・変わる」在日语汉字字形上有什么特点？",
+              "answer": "与后组同属③类独有新字体，各有独有微差",
+              "choices": [
+                "与后组同属③类独有新字体，各有独有微差",
+                "前组完全同中文简体，后组完全同中文繁体",
+                "前组都是名词词性，后组都是动词词性"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "与后组同属③类独有新字体，各有独有微差": "这四个字全是既非中文简体又非传统繁体的日本独有微差字（広・変・歩・毎）。",
+                "前组完全同中文简体，后组完全同中文繁体": "四个字全部存在日本独有字形微差，无一与中文简繁完全相同。",
+                "前组都是名词词性，后组都是动词词性": "「広い」是い形容词、「毎日」是名词/时间副词，并非前名后动。"
+              },
+              "feedback": "「広い・変わる」／「歩く・毎日」\n同属③类日本独有微差新字体。\n认清各自微差部件，键盘一律靠假名拼读选字即可避错。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:14370ace4b3e801914f2c76d22d9975e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 7,
+                    "quote": "広い・変わる"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_hiroi_aruku"
+              }
+            },
+            {
+              "prompt": "「図書館・地図」と「黒い・払う」",
+              "task": "其中「図書館・地図」在日语汉字字形上有什么特点？",
+              "answer": "「図」框内为4笔结构，切勿写成冬字框",
+              "choices": [
+                "「図」框内为4笔结构，切勿写成冬字框",
+                "「図」字形与中文简体完全一致，无需注意",
+                "「館」字左半边已简化成中文的食字旁"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "「図」框内为4笔结构，切勿写成冬字框": "「図」是③类独有微差（4笔框内结构），「館」也保留近繁食字旁；后组「黒い・払う」同样独有微差。",
+                "「図」字形与中文简体完全一致，无需注意": "中文简体的“图”框内是冬字，与日文「図」字形完全不同，极易混错。",
+                "「館」字左半边已简化成中文的食字旁": "「図書館」的「館」左部保持完整食字旁笔画，并没有简化成中文简体偏旁。"
+              },
+              "feedback": "「図書館・地図」／「黒い・払う」\n「図」框内两点加交叉撇点（4笔）；「黒」里内无点、底四点。\n用假名打「としょかん」「ちず」「くろい」「はらう」最稳妥。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:f112a148a9fd93e571423ee84d2cb2a1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 7,
+                    "quote": "図書館・地図"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_toshokan_kuroi"
+              }
+            },
+            {
+              "prompt": "「読む・買う」と「学校・先生」",
+              "task": "其中「読む・買う」在日语汉字字形上有什么特点？",
+              "answer": "言字旁与贝字旁保持近繁完整笔画的②类字",
+              "choices": [
+                "言字旁与贝字旁保持近繁完整笔画的②类字",
+                "字形与中文简体完全相同，可直接照抄简体",
+                "属于日本自造、中文里没有读音的特殊新字"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "言字旁与贝字旁保持近繁完整笔画的②类字": "「読む」保言字旁、「買う」保贝字旁，与完全同简体的「学校・先生」不同。",
+                "字形与中文简体完全相同，可直接照抄简体": "若照抄中文简体写出简化言字旁或简体贝字，在日文中全属错字。",
+                "属于日本自造、中文里没有读音的特殊新字": "「読」「買」都是汉字系统传承的近繁字形，并非日本自造国字。"
+              },
+              "feedback": "「読む・買う」／「学校・先生」\n②近繁偏旁字／①中日同形字\n日文中的言字旁与贝字旁绝不写成中文简体。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:8e571a3ce9e8e7287d9224f6ef46bed1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 6,
+                    "quote": "読む・買う"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_yomu_kau"
+              }
+            },
+            {
+              "prompt": "「電車・駅」と「歩く・毎日」",
+              "task": "其中「歩く・毎日」在日语汉字字形上有什么特点？",
+              "answer": "微差在局部笔画（少字底、母一竖贯通）的③类字",
+              "choices": [
+                "微差在局部笔画（少字底、母一竖贯通）的③类字",
+                "只看偏旁就能辨认、和简体完全无差的字",
+                "把底部四点全省略成一横的传统繁体字"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "微差在局部笔画（少字底、母一竖贯通）的③类字": "「電車・駅」看车马旁轮廓即可认，「歩く・毎日」则是容易看漏细节笔画的③类微差字。",
+                "只看偏旁就能辨认、和简体完全无差的字": "「歩」下部多右下一点、「毎」母内一竖贯通，都和中文简体不同。",
+                "把底部四点全省略成一横的传统繁体字": "这里涉及的是「歩」「毎」局部结构，并非四点变一横。"
+              },
+              "feedback": "「電車・駅」／「歩く・毎日」\n②近繁偏旁／③局部微差新字体\n「歩」下为完整少字，「毎」母中一竖到底。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:3656e4ccc5ff23ccbc8d65ed65d8ef0b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 13,
+                    "quote": "歩く・毎日"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_densha_aruku"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1155,6 +1470,33 @@
             "background_glosses": []
           },
           "c41a7c0b4ffc7a00422023c22b3f758ffe335d964afb6f579a511ac7baa3ab50": {
+            "background_glosses": []
+          },
+          "eefaee8086402c4a50ee6d07085ce33f40ea68fee8208d7fd3d7f829ccbddde1": {
+            "background_glosses": []
+          },
+          "2e29f1e37d465583019fff9f1a75dcc28a463bacbab96d3fb6daf4b39e7e4def": {
+            "background_glosses": []
+          },
+          "19cc68e088d5f54d522c5d251c168ff49c9749a6113a184bb4011603c2ec3e77": {
+            "background_glosses": []
+          },
+          "ef79e001d6e8ef4ab28c312cf200fafdce72744bdc47c1b1edcfff087b57745c": {
+            "background_glosses": []
+          },
+          "444ef8fcec2400946bb31ea063441a88c9361dba9a5613b972438ade27088119": {
+            "background_glosses": []
+          },
+          "bc83304c6a65ee931ad0ff35743c9a2e8cb420ac4551900a0247a9651815595a": {
+            "background_glosses": []
+          },
+          "f2c536c6d1b3c3f227cc3cd2e85d1bc9cfaa7ba30aeca699553ea66fe1a2c714": {
+            "background_glosses": []
+          },
+          "e9e90ebd022f9a5acd7390e72b67cc2d6f8db0d04d0389a163db9d81a9617adb": {
+            "background_glosses": []
+          },
+          "a77a6a94bb9c7898ab29dad6e6ea8d6467cd09708b01964a12970076e68f863f": {
             "background_glosses": []
           }
         }

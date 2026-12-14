@@ -3753,6 +3753,42 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "transform_no_run"
               }
+            },
+            {
+              "prompt": "医者は私に「今日は走らないでください」と言いました。医者は私に今日は（　）ように言いました。",
+              "task": "补全句子：把直接引语的否定请求改写为间接转述叮嘱",
+              "answer": "はしらない",
+              "accepted_answers": [
+                "はしらない",
+                "走らない"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "医者は私に今日は走らないように言いました。\n医生嘱咐我今天不要跑步。\n把禁止请求「走らないでください」转述时，去掉「でください」用ない形「走らない」接「ように」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:873e4c3ccc6be58a9e67f7964cfbaf05",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 34,
+                    "end": 37,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "transform_no_run"
+              }
             }
           ],
           "targeted_correction": [
@@ -4035,6 +4071,95 @@
             {
               "prompt": "医者は私に、毎日この薬を飲みますように言いました。",
               "task": "只修正标出部分，写出完整句子。",
+              "answer": "いしゃはわたしに、まいにちこのくすりをのむようにいいました",
+              "accepted_answers": [
+                "いしゃはわたしに、まいにちこのくすりをのむようにいいました",
+                "医者は私に、毎日この薬を飲むように言いました",
+                "医者は私に毎日この薬を飲むように言いました",
+                "いしゃはわたしにまいにちこのくすりをのむようにいいました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "医者は私に、毎日この薬を飲みますように言いました。"
+              ],
+              "feedback": "医者は私に、毎日この薬を飲むように言いました。\n医生让我每天吃这种药。\n「ように言いました」前面必须接动词辞书形「飲む」，不能用ます形「飲みます」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:76e779e8980b5e616923ba0b4198e32c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 16,
+                    "quote": "飲みます"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:you_ni_iu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "correction_drink_masu"
+              }
+            },
+            {
+              "prompt": "先生は学生に、本を読みますように言いました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "せんせいはがくせいに、ほんをよむようにいいました",
+              "accepted_answers": [
+                "せんせいはがくせいに、ほんをよむようにいいました",
+                "先生は学生に、本を読むように言いました",
+                "先生は学生に本を読むように言いました",
+                "せんせいはがくせいにほんをよむようにいいました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "先生は学生に、本を読みますように言いました。"
+              ],
+              "feedback": "先生は学生に、本を読むように言いました。\n老师叫学生看书。\n「ように言いました」前不能用礼貌形「読みます」，须用普通体辞书形「読む」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b95c7b29ef401f3a20a6f2b7901a5a30",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "quote": "読みます"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:you_ni_iu"
+                ],
+                "reviewed": true,
+                "scenario_id": "correction_read_masu"
+              }
+            },
+            {
+              "prompt": "医者は私に、毎日この薬を飲みますように言いました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "いしゃはわたしに、まいにちこのくすりをのむようにいいました",
               "accepted_answers": [
                 "いしゃはわたしに、まいにちこのくすりをのむようにいいました",
@@ -5015,6 +5140,15 @@
             "background_glosses": []
           },
           "74bdc3363cfd8ae1c9ff954c92f5fc58019ca1ae5f5201806e2312abe6ba7574": {
+            "background_glosses": []
+          },
+          "1f736bd36a61d33e6ad195debe567b060db1c78e78bf33e5124ba12b3d53fcdd": {
+            "background_glosses": []
+          },
+          "8dbf68a6ab176069358c4053c4cefa8c1e6a61d6e7dd8857415052df87902777": {
+            "background_glosses": []
+          },
+          "197bdd0ea9bd2a2a08697336e10418e1420ecf305068388e56c53dadfcf62764": {
             "background_glosses": []
           }
         },

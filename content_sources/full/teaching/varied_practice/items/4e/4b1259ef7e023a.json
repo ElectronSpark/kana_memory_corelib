@@ -937,6 +937,36 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "この灰色は、光の下では少し白っぽく見えます。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "灰色在光下给人发白的印象",
+              "choices": [
+                "灰色在光下给人发白的印象",
+                "看征兆判断灰色快要变白",
+                "据传闻，这种灰色会发白",
+                "这种灰色在光下必须发白才行"
+              ],
+              "feedback": "本句中：灰色在光下给人发白的印象。\n部分名词、颜色词或ます词干接っぽい，形成い形容词：子供っぽい、白っぽい、忘れっぽい。\n这种灰色在光线下看起来有些发白。\n表示像某种样子或容易如此，不是严密分类。未必都是贬义；搭配有词汇限制，与样态そうだ不能任意替换。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6d29a1d1a2a2aa0098653a7d77b8abbd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "quote": "白っぽく"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1829,6 +1859,44 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "最近（　）なったので、大事な予定は紙に書いています。",
+              "choices": [
+                "忘れっぽく",
+                "忘れらしく",
+                "忘れるべきに",
+                "忘れかねなく"
+              ],
+              "answer": "忘れっぽく",
+              "feedback": "最近忘れっぽくなったので、大事な予定は紙に書いています。\n最近变得爱忘事了，所以把重要的安排写在纸上。\n动词ます形词干接「っぽい」构成い形容词「忘れっぽい」（健忘的），连用形变「忘れっぽく＋なる」。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:c4c0b15cded5636d34fca6080b701993",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1293780:さいきん:jmdict:1293780:sense:1",
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1413940:だいじ:jmdict:1413940:sense:1",
+                  "word:jmdict:1519210:わすれる:jmdict:1519210:sense:1",
+                  "word:jmdict:1543240:よてい:jmdict:1543240:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:suffix_ppoi"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2570,6 +2638,140 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "prompt": "最近、忘れっぽい、よく傘を電車に忘れます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "最近、忘れっぽくて、よく傘を電車に忘れます",
+              "accepted_answers": [
+                "最近、忘れっぽくて、よく傘を電車に忘れます",
+                "さいきん、わすれっぽくて、よくかさをでんしゃにわすれます",
+                "最近忘れっぽくてよく傘を電車にわすれます",
+                "最近忘れっぽくてよく傘をでんしゃに忘れます",
+                "最近忘れっぽくてよく傘をでんしゃにわすれます",
+                "最近忘れっぽくてよくかさを電車に忘れます",
+                "最近忘れっぽくてよくかさを電車にわすれます",
+                "最近忘れっぽくてよくかさをでんしゃに忘れます",
+                "最近忘れっぽくてよくかさをでんしゃにわすれます",
+                "最近わすれっぽくてよく傘を電車に忘れます",
+                "最近わすれっぽくてよく傘を電車にわすれます",
+                "最近わすれっぽくてよく傘をでんしゃに忘れます",
+                "最近わすれっぽくてよく傘をでんしゃにわすれます",
+                "最近わすれっぽくてよくかさを電車に忘れます",
+                "最近わすれっぽくてよくかさを電車にわすれます",
+                "最近わすれっぽくてよくかさをでんしゃに忘れます",
+                "最近わすれっぽくてよくかさをでんしゃにわすれます",
+                "さいきん忘れっぽくてよく傘を電車に忘れます",
+                "さいきん忘れっぽくてよく傘を電車にわすれます",
+                "さいきん忘れっぽくてよく傘をでんしゃに忘れます",
+                "さいきん忘れっぽくてよく傘をでんしゃにわすれます",
+                "さいきん忘れっぽくてよくかさを電車に忘れます",
+                "さいきん忘れっぽくてよくかさを電車にわすれます",
+                "さいきん忘れっぽくてよくかさをでんしゃに忘れます",
+                "さいきん忘れっぽくてよくかさをでんしゃにわすれます",
+                "さいきんわすれっぽくてよく傘を電車に忘れます",
+                "さいきんわすれっぽくてよく傘を電車にわすれます",
+                "さいきんわすれっぽくてよく傘をでんしゃに忘れます",
+                "さいきんわすれっぽくてよく傘をでんしゃにわすれます",
+                "さいきんわすれっぽくてよくかさを電車に忘れます",
+                "さいきんわすれっぽくてよくかさを電車にわすれます",
+                "さいきんわすれっぽくてよくかさをでんしゃに忘れます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "最近、忘れっぽい、よく傘を電車に忘れます。"
+              ],
+              "feedback": "最近、忘れっぽくて、よく傘を電車に忘れます。\n最近老忘事，常把伞忘在电车上。\nっぽい是い形容词，接后句要用て形「忘れっぽくて」，原形不能直接连接。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8374a7bd9e54c843fa4e5a2cc49a4a91",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "quote": "忘れっぽい"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1293780:さいきん:jmdict:1293780:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1519210:わすれる:jmdict:1519210:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:suffix_ppoi"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "このセーターは白っぽく色です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "このセーターは白っぽい色です",
+              "accepted_answers": [
+                "このセーターは白っぽい色です",
+                "このセーターはしろっぽいいろです",
+                "このセーターは白っぽいいろです",
+                "このセーターはしろっぽい色です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "このセーターは白っぽく色です。"
+              ],
+              "feedback": "このセーターは白っぽい色です。\n这件毛衣是偏白的颜色。\n修饰名词「色」要用原形「白っぽい」，く形「白っぽく」用来修饰动词。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:7db7496bcf19992d4f78d46c3677839b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "白っぽく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1074270:セーター:jmdict:1074270:sense:1",
+                  "word:jmdict:1357600:いろ:jmdict:1357600:sense:1",
+                  "word:jmdict:1474900:しろ:jmdict:1474900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:suffix_ppoi"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "clothes_shopping"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2898,6 +3100,18 @@
             "background_glosses": []
           },
           "3a539a856f41b68ae2c79be1d2bae89b68e8b8ccbaf307e762af04d3ba9cfc24": {
+            "background_glosses": []
+          },
+          "96ce84f07b66e7248fb8c7f4712fde4a57666688d662a316a9fcd1316901f1ea": {
+            "background_glosses": []
+          },
+          "10c9853a6f6986f3ce22516205aedf8c084662619fd9aec95262020559dcee1a": {
+            "background_glosses": []
+          },
+          "867dd25db98f1e934562d40327fa1144ecf9cffcc9d838cf6a91b691eb861e76": {
+            "background_glosses": []
+          },
+          "abbd8f588fc198f8c592a31b9c50acbc19e7a5c3966667012171a621f5be83ca": {
             "background_glosses": []
           }
         }

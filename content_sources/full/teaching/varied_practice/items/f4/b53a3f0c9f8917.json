@@ -2252,6 +2252,50 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "A：これから駅に行きます。\nB：駅に行く（　）、この傘を持っていってください。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "なら",
+              "choices": [
+                "なら",
+                "たら",
+                "ので",
+                "し"
+              ],
+              "feedback": "承接对方刚提到的前提（“如果你接下来要去车站的话”）并提出建议或请求时，最自然的是「なら」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:19be8c3bdaba75ec7a69a249ac45b3c9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conditional:nara"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3610,6 +3654,141 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "advice_worries"
               }
+            },
+            {
+              "prompt": "安い店だなら、駅の前にあります。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "安い店なら、駅の前にあります",
+              "accepted_answers": [
+                "安い店なら、駅の前にあります",
+                "やすいみせなら、えきのまえにあります",
+                "安い店なら駅のまえにあります",
+                "安い店ならえきの前にあります",
+                "安い店ならえきのまえにあります",
+                "安いみせなら駅の前にあります",
+                "安いみせなら駅のまえにあります",
+                "安いみせならえきの前にあります",
+                "安いみせならえきのまえにあります",
+                "やすい店なら駅の前にあります",
+                "やすい店なら駅のまえにあります",
+                "やすい店ならえきの前にあります",
+                "やすい店ならえきのまえにあります",
+                "やすいみせなら駅の前にあります",
+                "やすいみせなら駅のまえにあります",
+                "やすいみせならえきの前にあります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "安い店だなら、駅の前にあります。"
+              ],
+              "feedback": "安い店なら、駅の前にあります。\n要便宜的店的话，车站前面就有。\n名词接なら时不保留だ：「店だなら」→「店なら」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:80eaf6a4bd6ff1b2cf3a34162a9b13d9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "だなら"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:existence:aru_iru",
+                  "grammar:location:relative",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conditional:nara"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "大丈夫だなら、明日は学校へ来てください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "大丈夫なら、明日は学校へ来てください",
+              "accepted_answers": [
+                "大丈夫なら、明日は学校へ来てください",
+                "だいじょうぶなら、あしたはがっこうへきてください",
+                "大丈夫なら明日は学校へきてください",
+                "大丈夫なら明日はがっこうへ来てください",
+                "大丈夫なら明日はがっこうへきてください",
+                "大丈夫ならあしたは学校へ来てください",
+                "大丈夫ならあしたは学校へきてください",
+                "大丈夫ならあしたはがっこうへ来てください",
+                "大丈夫ならあしたはがっこうへきてください",
+                "だいじょうぶなら明日は学校へ来てください",
+                "だいじょうぶなら明日は学校へきてください",
+                "だいじょうぶなら明日はがっこうへ来てください",
+                "だいじょうぶなら明日はがっこうへきてください",
+                "だいじょうぶならあしたは学校へ来てください",
+                "だいじょうぶならあしたは学校へきてください",
+                "だいじょうぶならあしたはがっこうへ来てください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "大丈夫だなら、明日は学校へ来てください。"
+              ],
+              "feedback": "大丈夫なら、明日は学校へ来てください。\n没事的话，明天请来学校。\nな形容词接なら时不保留だ：「大丈夫だなら」→「大丈夫なら」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:824ba68ecabdbe09c1f30dadb84a0266",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "だなら"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_ni:destination",
+                  "grammar:plain:copula",
+                  "grammar:request:te_kudasai",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conditional:nara"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "advice_worries"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4171,6 +4350,15 @@
             "background_glosses": []
           },
           "c049789e4f0f226fc612baf30ff11ba9a32ae8e23f26a73432d27ae50a1dc141": {
+            "background_glosses": []
+          },
+          "7b16688e316ea6891814cfd4ccf609c5fed466503b395a8c92cd5976f461d73d": {
+            "background_glosses": []
+          },
+          "90a5e3dbb09f80b6fd711bcc4b979509ec9ef09a2fbb95381ae0750927c6d278": {
+            "background_glosses": []
+          },
+          "9cfce3cae52802f1f191ef3ecf6956407f1126620d4f5aba4e55e9b3ee85b8e3": {
             "background_glosses": []
           }
         },

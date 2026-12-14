@@ -462,6 +462,52 @@
                 "reviewed": true,
                 "scenario_id": "home_pet"
               }
+            },
+            {
+              "prompt": "田中さんは家で犬をかうつもりです。",
+              "task": "选出标记词的写法。",
+              "answer": "飼う",
+              "choices": [
+                "飼う",
+                "使う",
+                "洗う",
+                "歌う"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "飼う": "正确，表示“养（动物）”的「かう」写作「飼う」。",
+                "使う": "「使う」读作「つかう」，意思是“使用”，不能说使用狗。",
+                "洗う": "「洗う」读作「あらう」，意思是“洗”，不是养动物。",
+                "歌う": "「歌う」读作「うたう」，意思是“唱（歌）”，与养狗无关。"
+              },
+              "feedback": "田中さんは家で犬を飼うつもりです。\n田中打算在家里养狗。\n养动物的「かう」写作「飼う」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:a9f55a7a84138908a0ecccd3229b1213",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 11,
+                    "quote": "かう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1312970:かう:jmdict:1312970:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "home_pet"
+              }
             }
           ],
           "vocab_recall": [
@@ -503,6 +549,36 @@
                 "reviewed": true,
                 "scenario_id": "home_pet"
               }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "飼う",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "かう",
+              "accepted_answers": [
+                "かう"
+              ],
+              "strict": true,
+              "feedback": "「飼う」意思是“养”，本课目标读音为「かう」。\n共 2 拍（か・う）：表示“饲养动物”的五段他动词「飼う」与「買う」同音，读「かう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "ctx_ee40709d2c0b0e47",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "飼う"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1312970:かう:jmdict:1312970:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -541,6 +617,12 @@
             "background_glosses": []
           },
           "b83e0ec6752f4f742f61b71860251c0bdcf3b12878e115543caf860f09caf7ed": {
+            "background_glosses": []
+          },
+          "41ed6fc8ea6b725039ae8eef9a8b0b6d11a1694440aa78082bad40eb588950fa": {
+            "background_glosses": []
+          },
+          "8bf54fda48c608caaabfbc08f03ddd60651917278d248ef4ed85bd0def090192": {
             "background_glosses": []
           }
         },

@@ -325,6 +325,51 @@
                 "reviewed": true,
                 "scenario_id": "discussion_opinion"
               }
+            },
+            {
+              "prompt": "田中さんの話は、（　）と思う。",
+              "task": "补全句子：我觉得田中说的是对的。（可以可用汉字或平假名作答）",
+              "answer": "正しい",
+              "accepted_answers": [
+                "正しい",
+                "ただしい"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "田中さんの話は、正しいと思う。\n我觉得田中说的是对的。\n“正确、对”用い形容词「正しい」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:c3a33e9d18f9c133b428e2e301d249c0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "word:jmdict:1589350:おもう:jmdict:1589350:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1376600:ただしい:jmdict:1376600:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "discussion_opinion"
+              }
             }
           ],
           "vocab_meaning": [
@@ -355,6 +400,91 @@
                   }
                 ],
                 "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "ただしい",
+              "task": "「ただしい」在本课中的意思是？",
+              "answer": "正确",
+              "choices": [
+                "正确",
+                "详细",
+                "可怕；恐怖",
+                "苦闷；难受"
+              ],
+              "option_notes": {
+                "正确": "正确：「ただしい」（正しい）在本课中的意思是“正确”。",
+                "详细": "“详细”是「詳しい（くわしい）」。",
+                "可怕；恐怖": "“可怕”是「恐ろしい（おそろしい）」。",
+                "苦闷；难受": "“难受”是「苦しい（くるしい）」。"
+              },
+              "feedback": "「ただしい」写作「正しい」，意思是“正确”。\n例：正しい答えを選んでください。（请选择正确的答案。）\nい形容词，读训读「ただしい」（4 拍：た・だ・し・い）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:f7de1cad455efd3e7f77e5247f537ec4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "ただしい"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1376600:ただしい:jmdict:1376600:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "ただしい使い方を確認します。",
+              "task": "句中「ただしい」在本课中的意思是？",
+              "answer": "正确",
+              "choices": [
+                "正确",
+                "详细",
+                "可怕；恐怖",
+                "苦闷；难受"
+              ],
+              "option_notes": {
+                "正确": "正确：「ただしい」（正しい）在本课中的意思是“正确”。",
+                "详细": "“详细”是「詳しい（くわしい）」。",
+                "可怕；恐怖": "“可怕”是「恐ろしい（おそろしい）」。",
+                "苦闷；难受": "“难受”是「苦しい（くるしい）」。"
+              },
+              "feedback": "ただしい使い方を確認します。\n确认正确的使用方法。\n「ただしい」（写作「正しい」）在本课中表示“正确”。い形容词，读训读「ただしい」（4 拍：た・だ・し・い）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:3297d0df35a8a0636fcb51050c62eba9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "ただしい"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1205900:かくにん:jmdict:1205900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1376600:ただしい:jmdict:1376600:sense:1"
+                ],
                 "reviewed": true
               }
             }
@@ -477,14 +607,58 @@
                 "scenario_id": "classroom"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "正しい",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "ただしい",
+              "accepted_answers": [
+                "ただしい"
+              ],
+              "strict": true,
+              "feedback": "「正しい」意思是“正确”，本课目标读音为「ただしい」。\n共 4 拍（た・だ・し・い）：汉字「正」在此训读为两拍「ただ」（第 2 拍浊音「だ」），接「しい」读「ただしい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "ctx_135dbccef197cf7a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "正しい"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1376600:ただしい:jmdict:1376600:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
           "75e1a23f238b0418cad8ed3cd04fd24b80f104d99bfcd8f257c58a68e53f0d05": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "正直": "「正直」读作「しょうじき」（诚实；坦率），不是「ただしい」的写法。",
+              "正しい": "正确：句中「ただしい」写作「正しい」（正确）。",
+              "楽しい": "「楽しい」读作「たのしい」（有趣；开心；令人愉快），不是「ただしい」的写法。",
+              "新しい": "「新しい」读作「あたらしい」（新的），不是「ただしい」的写法。"
+            }
           },
           "bd86db901aa55c806a56268e4134f38cff936b98b7f79c534d449d8b7d9db4c7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "正しい": "正确：句中「ただしい」写作「正しい」（正确）。",
+              "楽しい": "「楽しい」读作「たのしい」（有趣；开心；令人愉快），不是「ただしい」的写法。",
+              "正直": "「正直」读作「しょうじき」（诚实；坦率），不是「ただしい」的写法。",
+              "新しい": "「新しい」读作「あたらしい」（新的），不是「ただしい」的写法。"
+            }
           },
           "96ba4d8338ac77711e85188834572a8791f54bca85257e4823a346d5b3d2d72d": {
             "background_glosses": []
@@ -514,6 +688,18 @@
             "background_glosses": []
           },
           "d292101f30111e54e884b8a7d80473ea640a329ce859ad7a51fdde51d09a73fc": {
+            "background_glosses": []
+          },
+          "ae5292a95fd375b6e88fd5c67c90647861e3085839e3f09fa06305351132773f": {
+            "background_glosses": []
+          },
+          "49c81c713f5af01b35f53631d46ed2c080b7e36fff0a44fe7a88f4d48e89c009": {
+            "background_glosses": []
+          },
+          "6cc2688861d2ac23c3ccfc6e64db6900bd43abce70b13af924dc98e9394d7fb8": {
+            "background_glosses": []
+          },
+          "200a68dbf02a569e02b8129565860f341fd6efd8f1ddaa9fe20c42b84d935715": {
             "background_glosses": []
           }
         }

@@ -2300,6 +2300,53 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "朝起きて窓を（　）、外は雨が降っていました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "開けたら",
+              "choices": [
+                "開けたら",
+                "開けるなら",
+                "開ければ",
+                "開けようと"
+              ],
+              "feedback": "表示“做了前项动作后，意外发现后项既成情况”（打开窗户一看，外面正在下雨）时，用「たら」或「と」（不能用「なら」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:d9844a2faf4826272f3c33ba12bf94d2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1202450:あける:jmdict:1202450:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:conditional_discovery"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3050,6 +3097,162 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "電車を降りるなら、財布がありませんでした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "電車を降りたら、財布がありませんでした",
+              "accepted_answers": [
+                "電車を降りたら、財布がありませんでした",
+                "でんしゃをおりたら、さいふがありませんでした",
+                "電車を降りると、財布がありませんでした",
+                "でんしゃをおりると、さいふがありませんでした",
+                "電車を降りたらさいふがありませんでした",
+                "電車をおりたら財布がありませんでした",
+                "電車をおりたらさいふがありませんでした",
+                "でんしゃを降りたら財布がありませんでした",
+                "でんしゃを降りたらさいふがありませんでした",
+                "でんしゃをおりたら財布がありませんでした",
+                "電車を降りるとさいふがありませんでした",
+                "電車をおりると財布がありませんでした",
+                "電車をおりるとさいふがありませんでした",
+                "でんしゃを降りると財布がありませんでした",
+                "でんしゃを降りるとさいふがありませんでした",
+                "でんしゃをおりると財布がありませんでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "電車を降りるなら、財布がありませんでした。"
+              ],
+              "feedback": "電車を降りたら、財布がありませんでした。\n下了电车，发现钱包不见了。\n报告做了某事之后才发现的事实，用「た形＋ら」或「辞书形＋と」；「なら」承接对方的话或前提，不能这样用。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:0ea9d4b6f22eed1fb04a9c3a05a45d93",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "quote": "降りるなら"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conditional:nara",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:conditional_discovery"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "家に帰れば、知らない犬がいました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "家に帰ったら、知らない犬がいました",
+              "accepted_answers": [
+                "家に帰ったら、知らない犬がいました",
+                "いえにかえったら、しらないいぬがいました",
+                "うちにかえったら、しらないいぬがいました",
+                "家に帰ると、知らない犬がいました",
+                "いえにかえると、しらないいぬがいました",
+                "うちにかえると、しらないいぬがいました",
+                "家に帰ったら知らないいぬがいました",
+                "家に帰ったらしらない犬がいました",
+                "家に帰ったらしらないいぬがいました",
+                "家にかえったら知らない犬がいました",
+                "家にかえったら知らないいぬがいました",
+                "家にかえったらしらない犬がいました",
+                "家にかえったらしらないいぬがいました",
+                "いえに帰ったら知らない犬がいました",
+                "いえに帰ったら知らないいぬがいました",
+                "いえに帰ったらしらない犬がいました",
+                "いえに帰ったらしらないいぬがいました",
+                "いえにかえったら知らない犬がいました",
+                "いえにかえったら知らないいぬがいました",
+                "いえにかえったらしらない犬がいました",
+                "家に帰ると知らないいぬがいました",
+                "家に帰るとしらない犬がいました",
+                "家に帰るとしらないいぬがいました",
+                "家にかえると知らない犬がいました",
+                "家にかえると知らないいぬがいました",
+                "家にかえるとしらない犬がいました",
+                "家にかえるとしらないいぬがいました",
+                "いえに帰ると知らない犬がいました",
+                "いえに帰ると知らないいぬがいました",
+                "いえに帰るとしらない犬がいました",
+                "いえに帰るとしらないいぬがいました",
+                "いえにかえると知らない犬がいました",
+                "いえにかえると知らないいぬがいました",
+                "いえにかえるとしらない犬がいました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "家に帰れば、知らない犬がいました。"
+              ],
+              "feedback": "家に帰ったら、知らない犬がいました。\n回到家，发现有一只不认识的狗。\n报告过去一次性的发现，用「帰ったら」或「帰ると」；「ば」一般不这样引出过去的发现。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:7a12ec4ec416c1cefe70b42c002d493a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "帰れば"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:relative:verb_noun",
+                  "grammar:conditional:ba",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:ta",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:conditional_discovery"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3452,6 +3655,15 @@
             "background_glosses": []
           },
           "ec8989cf52de9f97a012601f62d2bd716af891ab2b50ed6bcec26f6e3496dbf9": {
+            "background_glosses": []
+          },
+          "c3a4c7ec74837d6013f2933394fe90550dad8733b6784e4dd2ca1d26b246a873": {
+            "background_glosses": []
+          },
+          "cc988d5d1506fbcf98e1f025e543ee47aeaeca090388a010b6f6e6189f1e3e79": {
+            "background_glosses": []
+          },
+          "cdfda62f7c8241e295353bf0ffa0207d2b258d6cdb678b731d17d0b4a58dbf73": {
             "background_glosses": []
           }
         }

@@ -151,6 +151,76 @@
                 "reviewed": true,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "住完酒店准备退房离开，向前台说「お世話になりました」。对不对？",
+              "task": "这种说法对不对？",
+              "answer": "对，退房时感谢入住照顾",
+              "choices": [
+                "对，退房时感谢入住照顾",
+                "不对，酒店前台不能说这句",
+                "不对，应该改说现在形才对"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，退房时感谢入住照顾": "住宿结束退房时用过去形道谢，显得非常有教养。",
+                "不对，酒店前台不能说这句": "旅馆、酒店退房时对工作人员说这句十分常见自然。",
+                "不对，应该改说现在形才对": "退房表示照顾已经结束，必须用过去形而非现在形。"
+              },
+              "feedback": "二日間、お世話になりました。ありがとうございました。\n这两天承蒙照顾了，非常感谢。\n退房离开时用「お世話になりました」感谢住宿期间的照料。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:6b8fa53051a525233a74a8f20f43f804",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 25,
+                    "quote": "お世話になりました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            },
+            {
+              "prompt": "新学期第一天刚认识老师，见面就说「お世話になりました」。对不对？",
+              "task": "这种说法对不对？",
+              "answer": "不对，刚见面还没结束照顾",
+              "choices": [
+                "对，见到老师都要说过去形",
+                "不对，刚见面还没结束照顾",
+                "对，表示自己很尊敬老师"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，刚见面还没结束照顾": "新学期刚开始应说现在形「お世話になります」，毕业才用过去形。",
+                "对，见到老师都要说过去形": "过去形只用于告别或总结，刚见面说会显得像马上要退学。",
+                "对，表示自己很尊敬老师": "尊敬不靠误用过去形表达，时态必须贴合当下阶段。"
+              },
+              "feedback": "先生、これからお世話になります。\n老师，今后承蒙您关照了。\n刚开学面向未来应说现在形，学期结束或毕业才用「お世話になりました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:8a8e893049011ac8d69d6e953f2cba33",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 26,
+                    "quote": "お世話になりました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
             }
           ],
           "grammar_cloze": [
@@ -286,6 +356,12 @@
           "37e0ca814a94179b0062cb09b0b64f78eb0a3a61ac7990f715146e0f62b04d29": {
             "background_glosses": [],
             "answer_display": "お世話になりました"
+          },
+          "c7a85f92e991cfa0feb4d34d16b534f1a7a4d207a5c823581ce86fc9589d7a0c": {
+            "background_glosses": []
+          },
+          "dfcd2d21e26d906cf68519766402678eaef4db4b16083efbe2ec3b35c1ad953d": {
+            "background_glosses": []
           }
         },
         "history": {

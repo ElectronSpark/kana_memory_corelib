@@ -4475,6 +4475,47 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：兄は行きますか。\nB：いいえ、兄は（　）。",
+              "task": "穴埋め · 礼貌非过去否定（不，我哥哥不去。）",
+              "answer": "行きません",
+              "choices": [
+                "行きません",
+                "行きます",
+                "行く",
+                "行き"
+              ],
+              "feedback": "A：兄は行きますか。\nB：いいえ、兄は行きません。\n礼貌体非过去否定将「行きます」的「ます」改为「ません」：「行きません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:5f83644aab6447d356c3846151daf456",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:masen"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -6394,6 +6435,156 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "A：明日、図書館に行きますか。\nB：いいえ、明日は行きます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "いいえ、明日は行きません",
+              "accepted_answers": [
+                "いいえ、明日は行きません",
+                "いいえ明日は行きません",
+                "いいえ、あしたはいきません",
+                "いいえあしたはいきません",
+                "いいえ、あすはいきません",
+                "いいえあすはいきません",
+                "いいえ明日はいきません",
+                "いいえあしたは行きません",
+                "いいえあすは行きません",
+                "いいえ、明日は行かないです",
+                "いいえ明日は行かないです",
+                "いいえ、あしたはいかないです",
+                "いいえあしたはいかないです",
+                "いいえ、あすはいかないです",
+                "いいえあすはいかないです",
+                "いいえ明日はいかないです",
+                "いいえあしたは行かないです",
+                "いいえあすは行かないです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "A：明日、図書館に行きますか。\nB：いいえ、明日は行きます。"
+              ],
+              "feedback": "A：明日、図書館に行きますか。\nB：いいえ、明日は行きません。\nA：明天去图书馆吗？B：不，明天不去。\nA问去不去，B用「いいえ」表示不去，后面要用礼貌否定「行きません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:42844705554df556410d2e6937993ea2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 29,
+                    "quote": "ます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:masen"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "私は辛い料理を食べませんか。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は辛い料理を食べません",
+              "accepted_answers": [
+                "私は辛い料理を食べません",
+                "わたしはからいりょうりをたべません",
+                "私は辛い料理は食べません",
+                "わたしはからいりょうりはたべません",
+                "私は辛い料理をたべません",
+                "私は辛いりょうりを食べません",
+                "私は辛いりょうりをたべません",
+                "私はからい料理を食べません",
+                "私はからい料理をたべません",
+                "私はからいりょうりを食べません",
+                "私はからいりょうりをたべません",
+                "わたしは辛い料理を食べません",
+                "わたしは辛い料理をたべません",
+                "わたしは辛いりょうりを食べません",
+                "わたしは辛いりょうりをたべません",
+                "わたしはからい料理を食べません",
+                "わたしはからい料理をたべません",
+                "わたしはからいりょうりを食べません",
+                "私は辛い料理はたべません",
+                "私は辛いりょうりは食べません",
+                "私は辛いりょうりはたべません",
+                "私はからい料理は食べません",
+                "私はからい料理はたべません",
+                "私はからいりょうりは食べません",
+                "私はからいりょうりはたべません",
+                "わたしは辛い料理は食べません",
+                "わたしは辛い料理はたべません",
+                "わたしは辛いりょうりは食べません",
+                "わたしは辛いりょうりはたべません",
+                "わたしはからい料理は食べません",
+                "わたしはからい料理はたべません",
+                "わたしはからいりょうりは食べません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は辛い料理を食べませんか。"
+              ],
+              "feedback": "私は辛い料理を食べません。\n我不吃辣的菜。\n说自己不吃用陈述否定「ません」；「ませんか」是邀请别人，用在这里不通。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:46b00ab3f43a97a233619c2aba7ec7b0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "quote": "ませんか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:invitation:masenka",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1365850:からい:jmdict:1365850:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:masen"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
+              }
             }
           ]
         },
@@ -7133,6 +7324,15 @@
             "background_glosses": []
           },
           "4d3d0cc0e91d9b68c057bc03c88b60ee1802b4b77c637dc6c6cb3881df62b749": {
+            "background_glosses": []
+          },
+          "8240db285896c2c371705e00e66bcac6426bb2c7f1a3810b6d9c5ba79f6944f7": {
+            "background_glosses": []
+          },
+          "d30711cfbf1d3d9fc7d270da7246d0fd9062340de025d780f0f0004726456068": {
+            "background_glosses": []
+          },
+          "31ece60fc9c0758c82f008e5c0a99346fcfb3d2d5952838fd4727a631ff0c006": {
             "background_glosses": []
           }
         },

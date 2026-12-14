@@ -963,6 +963,43 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "meeting_work"
               }
+            },
+            {
+              "prompt": "家族で夜のご飯を食べている最中に、電話が来ました。",
+              "choices": [
+                "表示正全家人吃着晚饭时突然来了电话",
+                "表示全家吃完晚饭之后才给朋友回了电话",
+                "表示为了接电话全家人决定提前吃晚饭",
+                "表示一边接电话一边准备全家人的晚饭"
+              ],
+              "answer": "表示正全家人吃着晚饭时突然来了电话",
+              "feedback": "家族で夜のご飯を食べている最中に、電話が来ました。\n正和家人吃着晚饭的时候，来了电话。\n「ている＋最中に」强调某个动作正处于进行中时，突然发生了意料之外打断它的事。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:fe8b8a19c07906ddf37f062a70eed4ef",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "最中に"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:saichuu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1990,6 +2027,177 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "cooking_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "大切な会議の（　）、部屋の電気が消えてしまった。",
+              "task": "表达“正在开重要会议的正当中，房间的灯灭了”，应填哪项？",
+              "answer": "最中に",
+              "choices": [
+                "最中に",
+                "末に",
+                "あとで",
+                "に先立って"
+              ],
+              "feedback": "大切な会議の最中に、部屋の電気が消えてしまった。\n正在开重要会议的正当中，房间的灯灭了。\n「Nの／Vている＋最中に」强调在动作进行得最酣畅时突然发生意外干扰。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:6c495b1581f0f7c4ba96918d3d3311d3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1350040:きえる:jmdict:1350040:sense:2",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:saichuu"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "家族で晩ご飯を（　）最中に、友達から電話がかかってきた。",
+              "task": "「最中に」前接动词时，括号中应选哪种形式？",
+              "answer": "食べている",
+              "choices": [
+                "食べている",
+                "食べた",
+                "食べる",
+                "食べよう"
+              ],
+              "feedback": "家族で晩ご飯を食べている最中に、友達から電話がかかってきた。\n全家人正吃晚饭的当口，朋友打来了电话。\n动词接「最中に」必须用持续进行态「Vている＋最中に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:5c21c5b98d327cabdbb478915eeb6f15",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1207590:かかる:jmdict:1207590:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1601340:ばんごはん:jmdict:1601340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:saichuu"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "大切な電話で（　）最中に、部屋の電気が消えました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "話している",
+              "choices": [
+                "話している",
+                "話した",
+                "話す",
+                "話さない"
+              ],
+              "feedback": "「最中に」前接动词时必须用**正在进行的「ている」形**（「話している最中に」），表示“正打着重要电话的时候突然停电了”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:90778ebc2ac8e1f6b9f2d380077017c2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1350040:きえる:jmdict:1350040:sense:2",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:saichuu"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "テスト（　）最中に、おなかが痛くなって困りました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "の",
+              "choices": [
+                "の",
+                "な",
+                "を",
+                "が"
+              ],
+              "feedback": "名词接「最中に」必须加「の」（「テストの最中に」＝正考试到一半的时候）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:493ee5556ed70ef89b6eb2fbc7ef6994",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:sequence:te",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1002610:おなか:jmdict:1002610:sense:1",
+                  "word:jmdict:1079760:テスト:jmdict:1079760:sense:1",
+                  "word:jmdict:1289590:こまる:jmdict:1289590:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:saichuu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2469,6 +2677,53 @@
               },
               "hint": "大家正一起商量计划的时候，社长进来了。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "家族で ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "家族でご飯を食べている最中に、友達から電話がありました。",
+              "choices": [
+                "家族で",
+                "ご飯を食べている最中に、",
+                "友達から電話が",
+                "ありました。"
+              ],
+              "strict": true,
+              "feedback": "「ご飯を食べている最中に、友達から電話がありました」：动作正进行到最高潮或中途时发生了意外打断。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:808ce7c02142bf84f74e0c45542a6594",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "家族で ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:saichuu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2788,6 +3043,182 @@
             {
               "prompt": "会議を最中に、電話がかかってきました。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "会議の最中に、電話がかかってきました",
+              "accepted_answers": [
+                "会議の最中に、電話がかかってきました",
+                "かいぎのさいちゅうに、でんわがかかってきました",
+                "会議の最中にでんわがかかってきました",
+                "会議のさいちゅうに電話がかかってきました",
+                "会議のさいちゅうにでんわがかかってきました",
+                "かいぎの最中に電話がかかってきました",
+                "かいぎの最中にでんわがかかってきました",
+                "かいぎのさいちゅうに電話がかかってきました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "会議を最中に、電話がかかってきました。"
+              ],
+              "feedback": "会議の最中に、電話がかかってきました。\n会议正在进行的时候，来了电话。\n名词接「最中」要用「の」：「会議の最中に」，不能用「を」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:2f913463ea4a741fcf6bc40292a3de2a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "会議を最中に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_kuru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1207590:かかる:jmdict:1207590:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:saichuu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "meeting_work"
+              }
+            },
+            {
+              "prompt": "野菜を切った最中に、子供が台所に入ってきました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "野菜を切っている最中に、子供が台所に入ってきました",
+              "accepted_answers": [
+                "野菜を切っている最中に、子供が台所に入ってきました",
+                "やさいをきっているさいちゅうに、こどもがだいどころにはいってきました",
+                "野菜を切っている最中に子供が台所にはいってきました",
+                "野菜を切っている最中に子供がだいどころに入ってきました",
+                "野菜を切っている最中に子供がだいどころにはいってきました",
+                "野菜を切っている最中にこどもが台所に入ってきました",
+                "野菜を切っている最中にこどもが台所にはいってきました",
+                "野菜を切っている最中にこどもがだいどころに入ってきました",
+                "野菜を切っている最中にこどもがだいどころにはいってきました",
+                "野菜を切っているさいちゅうに子供が台所に入ってきました",
+                "野菜を切っているさいちゅうに子供が台所にはいってきました",
+                "野菜を切っているさいちゅうに子供がだいどころに入ってきました",
+                "野菜を切っているさいちゅうに子供がだいどころにはいってきました",
+                "野菜を切っているさいちゅうにこどもが台所に入ってきました",
+                "野菜を切っているさいちゅうにこどもが台所にはいってきました",
+                "野菜を切っているさいちゅうにこどもがだいどころに入ってきました",
+                "野菜を切っているさいちゅうにこどもがだいどころにはいってきました",
+                "野菜をきっている最中に子供が台所に入ってきました",
+                "野菜をきっている最中に子供が台所にはいってきました",
+                "野菜をきっている最中に子供がだいどころに入ってきました",
+                "野菜をきっている最中に子供がだいどころにはいってきました",
+                "野菜をきっている最中にこどもが台所に入ってきました",
+                "野菜をきっている最中にこどもが台所にはいってきました",
+                "野菜をきっている最中にこどもがだいどころに入ってきました",
+                "野菜をきっている最中にこどもがだいどころにはいってきました",
+                "野菜をきっているさいちゅうに子供が台所に入ってきました",
+                "野菜をきっているさいちゅうに子供が台所にはいってきました",
+                "野菜をきっているさいちゅうに子供がだいどころに入ってきました",
+                "野菜をきっているさいちゅうに子供がだいどころにはいってきました",
+                "野菜をきっているさいちゅうにこどもが台所に入ってきました",
+                "野菜をきっているさいちゅうにこどもが台所にはいってきました",
+                "野菜をきっているさいちゅうにこどもがだいどころに入ってきました",
+                "野菜をきっているさいちゅうにこどもがだいどころにはいってきました",
+                "やさいを切っている最中に子供が台所に入ってきました",
+                "やさいを切っている最中に子供が台所にはいってきました",
+                "やさいを切っている最中に子供がだいどころに入ってきました",
+                "やさいを切っている最中に子供がだいどころにはいってきました",
+                "やさいを切っている最中にこどもが台所に入ってきました",
+                "やさいを切っている最中にこどもが台所にはいってきました",
+                "やさいを切っている最中にこどもがだいどころに入ってきました",
+                "やさいを切っている最中にこどもがだいどころにはいってきました",
+                "やさいを切っているさいちゅうに子供が台所に入ってきました",
+                "やさいを切っているさいちゅうに子供が台所にはいってきました",
+                "やさいを切っているさいちゅうに子供がだいどころに入ってきました",
+                "やさいを切っているさいちゅうに子供がだいどころにはいってきました",
+                "やさいを切っているさいちゅうにこどもが台所に入ってきました",
+                "やさいを切っているさいちゅうにこどもが台所にはいってきました",
+                "やさいを切っているさいちゅうにこどもがだいどころに入ってきました",
+                "やさいを切っているさいちゅうにこどもがだいどころにはいってきました",
+                "やさいをきっている最中に子供が台所に入ってきました",
+                "やさいをきっている最中に子供が台所にはいってきました",
+                "やさいをきっている最中に子供がだいどころに入ってきました",
+                "やさいをきっている最中に子供がだいどころにはいってきました",
+                "やさいをきっている最中にこどもが台所に入ってきました",
+                "やさいをきっている最中にこどもが台所にはいってきました",
+                "やさいをきっている最中にこどもがだいどころに入ってきました",
+                "やさいをきっている最中にこどもがだいどころにはいってきました",
+                "やさいをきっているさいちゅうに子供が台所に入ってきました",
+                "やさいをきっているさいちゅうに子供が台所にはいってきました",
+                "やさいをきっているさいちゅうに子供がだいどころに入ってきました",
+                "やさいをきっているさいちゅうに子供がだいどころにはいってきました",
+                "やさいをきっているさいちゅうにこどもが台所に入ってきました",
+                "やさいをきっているさいちゅうにこどもが台所にはいってきました",
+                "やさいをきっているさいちゅうにこどもがだいどころに入ってきました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "野菜を切った最中に、子供が台所に入ってきました。"
+              ],
+              "feedback": "野菜を切っている最中に、子供が台所に入ってきました。\n正切着菜的时候，孩子进了厨房。\n「最中」前的动词要用ている形，表示动作正在进行：「切っている最中に」；た形「切った」表示已经做完，不能接「最中」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:ec505c5101bb9816be022df3aed31346",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "quote": "切った最中に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_kuru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1384830:きる:jmdict:1384830:sense:1",
+                  "word:jmdict:1412640:だいどころ:jmdict:1412640:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:saichuu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cooking_home"
+              }
+            },
+            {
+              "prompt": "会議を最中に、電話がかかってきました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "会議の最中に、電話がかかってきました",
               "accepted_answers": [
                 "会議の最中に、電話がかかってきました",
@@ -3265,6 +3696,30 @@
             "background_glosses": []
           },
           "fdf4689b1e57cd1132432e3f5197aadbd2312c09ee6068d40427f0d38733ecd1": {
+            "background_glosses": []
+          },
+          "5536b31ed801ae7f3f3d9f7a0c4cbed0ff819164e8002cce787cfdff9bcdc46f": {
+            "background_glosses": []
+          },
+          "5df76ef689e9f90113b42142c3c1287a70ce4eb5eca1c2bee70ff4e960c6bf71": {
+            "background_glosses": []
+          },
+          "61290262b3a491a8824f8ffc6547f3a7768b18a8fd2e4fe85db8d83fedaa61d1": {
+            "background_glosses": []
+          },
+          "99b684e83b0e7662db57d9d18f4de616aa15c0e8f75f7595238f259ead763b25": {
+            "background_glosses": []
+          },
+          "fcccb3c9b11de90667615d8f973e0d7df44ee6bd617d3ff2e8878d5faf630e23": {
+            "background_glosses": []
+          },
+          "ff9ebcc346b5cef8b6391bbc9c63749c81fda4bbc8fa3b46c211601673785eb3": {
+            "background_glosses": []
+          },
+          "415adb250fe20fa1fdff5cd970c53b77ef76d805fe62ef8cc3fd623b300ea001": {
+            "background_glosses": []
+          },
+          "b3e07024d4751c54d7a0501278f9d442fd446a00aa21308034dcf29f10a24378": {
             "background_glosses": []
           }
         }

@@ -2706,6 +2706,94 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "私は雨が降られて、服が冷たくなりました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は雨に降られて服が冷たくなりました",
+              "accepted_answers": [
+                "私は雨に降られて服が冷たくなりました",
+                "わたしはあめにふられてふくがつめたくなりました",
+                "わたしはあめにふられてふくが冷たくなりました",
+                "わたしはあめにふられて服がつめたくなりました",
+                "わたしはあめにふられて服が冷たくなりました",
+                "わたしはあめに降られてふくがつめたくなりました",
+                "わたしはあめに降られてふくが冷たくなりました",
+                "わたしはあめに降られて服がつめたくなりました",
+                "わたしはあめに降られて服が冷たくなりました",
+                "わたしは雨にふられてふくがつめたくなりました",
+                "わたしは雨にふられてふくが冷たくなりました",
+                "わたしは雨にふられて服がつめたくなりました",
+                "わたしは雨にふられて服が冷たくなりました",
+                "わたしは雨に降られてふくがつめたくなりました",
+                "わたしは雨に降られてふくが冷たくなりました",
+                "わたしは雨に降られて服がつめたくなりました",
+                "わたしは雨に降られて服が冷たくなりました",
+                "私はあめにふられてふくがつめたくなりました",
+                "私はあめにふられてふくが冷たくなりました",
+                "私はあめにふられて服がつめたくなりました",
+                "私はあめにふられて服が冷たくなりました",
+                "私はあめに降られてふくがつめたくなりました",
+                "私はあめに降られてふくが冷たくなりました",
+                "私はあめに降られて服がつめたくなりました",
+                "私はあめに降られて服が冷たくなりました",
+                "私は雨にふられてふくがつめたくなりました",
+                "私は雨にふられてふくが冷たくなりました",
+                "私は雨にふられて服がつめたくなりました",
+                "私は雨にふられて服が冷たくなりました",
+                "私は雨に降られてふくがつめたくなりました",
+                "私は雨に降られてふくが冷たくなりました",
+                "私は雨に降られて服がつめたくなりました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "私は雨が降られて、服が冷たくなりました。"
+              ],
+              "feedback": "私は雨に降られて服が冷たくなりました。\n我被雨淋了，衣服都凉了。\n间接受身里，下雨的「雨」要用「に」：雨に降られる；「雨が降られて」不对。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:5051aaec57f9c29de07c0bc03a9a8ef0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "雨が"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
+                  "word:jmdict:1556730:つめたい:jmdict:1556730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:passive:adversity"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "weather_seasons"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3364,6 +3452,9 @@
                 "meaning": "打碎"
               }
             ]
+          },
+          "ecdcef84b1638a377ef90872d6de87c48aacfe70eb76358ce13febd2d3058052": {
+            "background_glosses": []
           }
         }
       }

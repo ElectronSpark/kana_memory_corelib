@@ -442,6 +442,46 @@
                 "reviewed": true,
                 "scenario_id": "daily_life"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "ゆうびんきょく",
+              "task": "「ゆうびんきょく」在本课中的意思是？",
+              "answer": "邮局",
+              "choices": [
+                "邮局",
+                "银行",
+                "医院",
+                "图书馆"
+              ],
+              "option_notes": {
+                "邮局": "正确：「ゆうびんきょく」（郵便局）在本课中的意思是“邮局”。",
+                "银行": "“银行”是「銀行（ぎんこう）」。",
+                "医院": "“医院”是「病院（びょういん）」。",
+                "图书馆": "“图书馆”是「図書館（としょかん）」。"
+              },
+              "feedback": "ゆうびんきょく＝郵便局（邮局）\n例：郵便局で手紙を出します。（在邮局寄信。）\n读音读「ゆうびんきょく」（首部长音「ゆう」，末尾拗音「きょく」无长音）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:ab295f1bec94f0009d1ffcc805e1928b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "ゆうびんきょく"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1542430:ゆうびんきょく:jmdict:1542430:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -2184,6 +2224,60 @@
                 "教室": "这个词读作「きょうしつ」，意思是“教室”，不读「ゆうびんきょく」。",
                 "場所": "这个词读作「ばしょ」，意思是“地方；场所”，并非「ゆうびんきょく」。"
               }
+            },
+            {
+              "prompt": "ゆうびんきょくで住所を書きました。",
+              "task": "选出标记词的写法。",
+              "answer": "郵便局",
+              "choices": [
+                "郵便局",
+                "図書館",
+                "教室",
+                "場所"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "郵便局で住所を書きました。\n我在邮局写了地址。\n「郵便局」表示“邮局”，对应句中的「ゆうびんきょく」。「図書館」是“图书馆”，「教室」是“教室”，「場所」是“地方、场所”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:4a2434598c3a2b9b1e04f8f2ce1ff780",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "ゆうびんきょく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1334080:じゅうしょ:jmdict:1334080:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1542430:ゆうびんきょく:jmdict:1542430:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "郵便局": "句中「ゆうびんきょく」（邮局）写作「郵便局」。",
+                "図書館": "「図書館」读作「としょかん」，意思是“图书馆”，不读「ゆうびんきょく」。",
+                "教室": "这个词读作「きょうしつ」，意思是“教室”，不读「ゆうびんきょく」。",
+                "場所": "「場所」读作「ばしょ」，意思是“地方；场所”，并非「ゆうびんきょく」。"
+              }
             }
           ],
           "vocab_recall": [
@@ -2291,6 +2385,36 @@
                     "start": 0,
                     "end": 3,
                     "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1542430:ゆうびんきょく:jmdict:1542430:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "邮局",
+              "task": "写出对应的日语假名读音。",
+              "answer": "ゆうびんきょく",
+              "accepted_answers": [
+                "ゆうびんきょく"
+              ],
+              "strict": true,
+              "feedback": "「郵便局」的日语假名读音为「ゆうびんきょく」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:c917b2fc3c095dab202e72fa02f68edf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "邮局"
                   }
                 ],
                 "background_ids": [],
@@ -2491,6 +2615,15 @@
             "background_glosses": []
           },
           "2d2da43281ddfd80ad8010cc716b2e4f37f9f73a60a2cfc79c0437fc72065db8": {
+            "background_glosses": []
+          },
+          "931f4c4bff0f44f9811c899f0e388bd330a77f632293140ca71661ffdcfc2e6c": {
+            "background_glosses": []
+          },
+          "46381f31fe7ad633272ab2197b1b9eed2dcaaf3f6bd3352be288deb097d91902": {
+            "background_glosses": []
+          },
+          "90aabb1eba16bff38578721497a444b82c4d0f70ad51a910732658bf06b9572e": {
             "background_glosses": []
           }
         }

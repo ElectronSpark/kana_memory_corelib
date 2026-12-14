@@ -3695,6 +3695,125 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "一段動詞：食（　）",
+              "task": "穴埋め · 选出「食べる」的词典形（基本形）词尾",
+              "answer": "べる",
+              "choices": [
+                "べる",
+                "べます",
+                "べ",
+                "べない"
+              ],
+              "feedback": "一段動詞：食べる\n「食べる」的词典形（原形）以「える」段的「べる」结尾；「べます」是礼貌形词尾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:744e6ed58d870cbf544b326a1a5c7279",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:groups"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "不規則動詞：（　）",
+              "task": "穴埋め · 选出属于“不规则动词（カ变动词）”的词典形",
+              "answer": "来る",
+              "choices": [
+                "来る",
+                "行く",
+                "食べる",
+                "この"
+              ],
+              "feedback": "不規則動詞：来る（くる）\n日语两大不规则动词是「する」与「来る（くる）」；「行く」是五段动词，「食べる」是一段动词。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:0f825514085c7719cd9da2affca26d5c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:groups"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "一段動詞の辞書形（基本形）：朝ご飯を食（　）。",
+              "task": "选出填入（　）构成该一段动词词典形（原形）的词尾。",
+              "answer": "べる",
+              "choices": [
+                "べる",
+                "べます",
+                "べない",
+                "べた"
+              ],
+              "option_notes": {
+                "べる": "正确：一段动词词典形（基本形）以「る」结尾，「食（た）＋べる」构成原形。",
+                "べます": "「べます」是礼貌形（ます形）词尾，不是词典形。",
+                "べない": "「べない」是普通否定形（ない形）词尾，不是词典形。",
+                "べた": "「べた」是普通过去形（た形）词尾，不是词典形。"
+              },
+              "feedback": "一段動詞の辞書形：朝ご飯を食べる。\n一段动词的词典形（原形）以「いる／える」段假名加「る」结尾；「べます」是礼貌形词尾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c81bcdc5bc7f38a60a9366d5b865d730",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:groups"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -5567,6 +5686,64 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "先生はもう教室に着ました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "先生はもう教室に着きました",
+              "accepted_answers": [
+                "先生はもう教室に着きました",
+                "せんせいはもうきょうしつにつきました",
+                "先生はもう教室につきました",
+                "先生はもうきょうしつに着きました",
+                "先生はもうきょうしつにつきました",
+                "せんせいはもう教室に着きました",
+                "せんせいはもう教室につきました",
+                "せんせいはもうきょうしつに着きました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "先生はもう教室に着ました。"
+              ],
+              "feedback": "先生はもう教室に着きました。\n老师已经到教室了。\n“到达”是五段动词着く，礼貌过去是着きました；着ました是一段动词着る（穿）的形式。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:f7b2d11c426bf741817cf02611e3c962",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "quote": "着ました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:time",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1422970:つく:jmdict:1422970:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:groups"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "classroom"
+              }
             }
           ]
         },
@@ -6222,6 +6399,18 @@
                 "target_id": "word:jmdict:1191730:いえ:jmdict:1191730:sense:1"
               }
             ]
+          },
+          "1fbf0456db2fd2646f97e23443e57e567a46f881fcb2152650d75f3df72f9078": {
+            "background_glosses": []
+          },
+          "104b727505bf04a6633d64579ad206f56c3a5e949ab891b5348769a4a63a7ca0": {
+            "background_glosses": []
+          },
+          "b574a8471cc1c683c32be54d188cedeb674bdd2ddfae2b50f81dcad15b28a663": {
+            "background_glosses": []
+          },
+          "01b3e5e27bda3c71a12e293862b39106e84919774d7d37d3e8e7e3198c72624f": {
+            "background_glosses": []
           }
         },
         "history": {

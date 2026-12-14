@@ -3398,6 +3398,48 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "この資料を見てもらいませんか。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "このしりょうをみてもらえませんか",
+              "accepted_answers": [
+                "このしりょうをみてもらえませんか",
+                "この資料を見てもらえませんか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "この資料を見てもらいませんか。"
+              ],
+              "feedback": "この資料を見てもらえませんか。\n能帮我看一下这份资料吗？\n请人帮忙时要用「もらう」的可能形「もらえませんか」；「見てもらいませんか」是邀请对方一起请别人看，意思不对。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b172dee31fe54f5eb7f913775d9bf57d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "quote": "もらいませんか"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:request_benefactive"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3766,6 +3808,9 @@
             "background_glosses": []
           },
           "0db8dcf6679455dac900a1759315d8f12195506357da79e036313a2aacfbdae7": {
+            "background_glosses": []
+          },
+          "d4eda3ccc8c6c0680aa7fa156b66a15a0dace039ee6725c6cb5f51e455bd0bfe": {
             "background_glosses": []
           }
         },

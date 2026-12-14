@@ -360,6 +360,111 @@
                 "reviewed": true,
                 "scenario_id": "judge_masu_in_modifier_error"
               }
+            },
+            {
+              "prompt": "友達に「昨日、駅の前の店で買った本を読みました。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，完美遵守左分支修饰、不加多余「の」与谓语殿后",
+              "choices": [
+                "得体，完美遵守左分支修饰、不加多余「の」与谓语殿后",
+                "不妥，在「買った」和「本」之间少加了一个「の」",
+                "不妥，应该把谓语「読みました」放到「昨日」后面"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，完美遵守左分支修饰、不加多余「の」与谓语殿后": "「駅の前の店」用「の」连名词，「買った本」动词直连不加「の」，谓语「読みました」压尾，三大支柱全对。",
+                "不妥，在「買った」和「本」之间少加了一个「の」": "如果加上「の」变成「買ったの本」，反而违背了日语动词直接修饰名词的铁律。",
+                "不妥，应该把谓语「読みました」放到「昨日」后面": "把动词提到「昨日」后面是中文语序直译，日语核心谓语必须留在句尾。"
+              },
+              "feedback": "友達に「昨日、駅の前の店で買った本を読みました。」と言った。\n对朋友说道“昨天读了在车站前的店里买的书”。\n左分支修饰全部放左边、动词直连不加「の」、核心谓语殿后。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:7b1326d25a74711c0f8ec849224560f0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "quote": "買った本"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_correct_left_branch"
+              }
+            },
+            {
+              "prompt": "友達に「昨日買ったの本を読みました。」と書いた。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，受中文“的”影响在动词普通体后多加了「の」",
+              "choices": [
+                "不妥，受中文“的”影响在动词普通体后多加了「の」",
+                "得体，「買った」后必须加「の」才能连接名词「本」",
+                "不妥，应该把「買った」改成礼貌体「買いましたの本」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，受中文“的”影响在动词普通体后多加了「の」": "动词普通体「買った」直接放在「本」前面即可修饰，受中文“昨天买的书”影响多加「の」是典型病句。",
+                "得体，「買った」后必须加「の」才能连接名词「本」": "名词修饰名词才加「の」，动词与い形容词修饰名词时「の」多余且不合语法。",
+                "不妥，应该把「買った」改成礼貌体「買いましたの本」": "修饰名词的从句不仅不能加「の」，动词还必须用普通体「買った」，不能用礼貌体「買いました」。"
+              },
+              "feedback": "友達に「昨日買った本を読みました。」と書いた。\n给朋友写道“读了昨天买的书”。\n记牢：动词普通体直连名词，「昨日買った本」绝不加「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:0b1659d38346905511eb9fbab40c3e08",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "quote": "買ったの本"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_extra_no_error"
+              }
+            },
+            {
+              "prompt": "友達に「姉が毎日使います時計はこれです。」と書いた。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，修饰名词的左分支从句要用普通体「使う」，不用「ます」",
+              "choices": [
+                "不妥，修饰名词的左分支从句要用普通体「使う」，不用「ます」",
+                "得体，在从句里用「使います」整句话会更有礼貌",
+                "不妥，只要在「使います」后面加上「の」就完全对了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，修饰名词的左分支从句要用普通体「使う」，不用「ます」": "全句的礼貌体只需压在句尾的「これです」上，左边修饰名词的从句内必须用普通体「使う」。",
+                "得体，在从句里用「使います」整句话会更有礼貌": "日语礼貌体只能放在句尾核心谓语，不能直接把「ます」塞进修饰名词的定语从句里。",
+                "不妥，只要在「使います」后面加上「の」就完全对了": "既不能在动词后用「ます」修名词，也不能乱加「の」，必须改用普通体「使う時計」。"
+              },
+              "feedback": "友達に「姉が毎日使う時計はこれです。」と書いた。\n给朋友写道“姐姐每天用的手表是这个”。\n定语从句用普通体「使う」，全句礼貌度由句尾谓语统一承担。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:81740aab994c5f8ab555baf3c809dd9f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "quote": "使います時計"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_masu_in_modifier_error"
+              }
             }
           ],
           "grammar_cloze": [
@@ -856,6 +961,90 @@
                 "reviewed": true,
                 "scenario_id": "correct_masu_modifier"
               }
+            },
+            {
+              "prompt": "昨日買ったの本を読みました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "きのうかったほんをよみました",
+              "accepted_answers": [
+                "きのうかったほんをよみました",
+                "昨日買った本を読みました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "昨日買ったの本を読みました。"
+              ],
+              "feedback": "昨日買った本を読みました。\n读了昨天买的书。\n动词普通体「買った」直接修饰名词「本」，不能受中文“的”影响多加「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:cd9a4c8a37bad919e3b1aa98d4ce22f2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "quote": "買ったの本"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:left_branching_order"
+                ],
+                "reviewed": true,
+                "scenario_id": "correct_extra_no"
+              }
+            },
+            {
+              "prompt": "姉が毎日使います時計はこれです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "あねがまいにちつかうとけいはこれです",
+              "accepted_answers": [
+                "あねがまいにちつかうとけいはこれです",
+                "姉が毎日使う時計はこれです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "姉が毎日使います時計はこれです。"
+              ],
+              "feedback": "姉が毎日使う時計はこれです。\n姐姐每天用的手表是这个。\n修饰名词的左分支从句必须使用普通体「使う」，礼貌体只留在句尾。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3c1e4602fd32409a791022fd11375581",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "quote": "使います時計"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:left_branching_order"
+                ],
+                "reviewed": true,
+                "scenario_id": "correct_masu_modifier"
+              }
             }
           ],
           "grammar_reorder": [
@@ -1201,6 +1390,21 @@
             "background_glosses": []
           },
           "8c02d18bcd21b0f737a2217148e19e3aac52c2414498ff1491c7cd20544babad": {
+            "background_glosses": []
+          },
+          "e2da34d8e0c2707d6a94364150da6e56c204ad28efb7e97ebd0964d3fbb33b4f": {
+            "background_glosses": []
+          },
+          "ce1e6d3134d8d83af0b504e4d55f0b998bd54732dbb9c42c4ccb5f92c57987d1": {
+            "background_glosses": []
+          },
+          "db05d9ffaf58bc76b62ac7a60433df5e0322fbf8b5b5937abb28a5bad3445540": {
+            "background_glosses": []
+          },
+          "5bf804589bb90f0878e9451c2602c1f114f97ebee7a10ae21b48ff4264bfe77c": {
+            "background_glosses": []
+          },
+          "8ad4c5d8b0a98fe7ffc015bb004942f07fccc21f02374ec9400678e819837f78": {
             "background_glosses": []
           }
         }

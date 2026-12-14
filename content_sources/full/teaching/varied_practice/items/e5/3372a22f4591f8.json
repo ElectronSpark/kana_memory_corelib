@@ -4865,6 +4865,191 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "今日は料理さない。母が作る。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今日は料理しない。母が作る",
+              "accepted_answers": [
+                "今日は料理しない。母が作る",
+                "きょうはりょうりしない。ははがつくる",
+                "今日は料理しない母がつくる",
+                "今日は料理しないははが作る",
+                "今日は料理しないははがつくる",
+                "今日はりょうりしない母が作る",
+                "今日はりょうりしない母がつくる",
+                "今日はりょうりしないははが作る",
+                "今日はりょうりしないははがつくる",
+                "きょうは料理しない母が作る",
+                "きょうは料理しない母がつくる",
+                "きょうは料理しないははが作る",
+                "きょうは料理しないははがつくる",
+                "きょうはりょうりしない母が作る",
+                "きょうはりょうりしない母がつくる",
+                "きょうはりょうりしないははが作る"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今日は料理さない。母が作る。"
+              ],
+              "feedback": "今日は料理しない。母が作る。\n今天我不做饭，妈妈做。\n「する」的否定是「しない」，不能按五段说成「さない」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:6e6e61611677503c2f0c41d4e404d82d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "さない"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:nai_ichidan_irregular"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "朝はパンを食べらない。ご飯を食べる。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "朝はパンを食べない。ご飯を食べる",
+              "accepted_answers": [
+                "朝はパンを食べない。ご飯を食べる",
+                "あさはパンをたべない。ごはんをたべる",
+                "朝はパンを食べないご飯をたべる",
+                "朝はパンを食べないごはんを食べる",
+                "朝はパンを食べないごはんをたべる",
+                "朝はパンをたべないご飯を食べる",
+                "朝はパンをたべないご飯をたべる",
+                "朝はパンをたべないごはんを食べる",
+                "朝はパンをたべないごはんをたべる",
+                "あさはパンを食べないご飯を食べる",
+                "あさはパンを食べないご飯をたべる",
+                "あさはパンを食べないごはんを食べる",
+                "あさはパンを食べないごはんをたべる",
+                "あさはパンをたべないご飯を食べる",
+                "あさはパンをたべないご飯をたべる",
+                "あさはパンをたべないごはんを食べる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "朝はパンを食べらない。ご飯を食べる。"
+              ],
+              "feedback": "朝はパンを食べない。ご飯を食べる。\n早上不吃面包，吃米饭。\n一段动词去る直接接ない：「食べない」，不加ら。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:97bb5e9c64d8648a548f06813c4181f0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "食べらない"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:nai_ichidan_irregular"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "このセーターは小さいから、もう着かない。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "このセーターは小さいから、もう着ない",
+              "accepted_answers": [
+                "このセーターは小さいから、もう着ない",
+                "このせーたーはちいさいから、もうきない",
+                "このセーターは小さいからもうきない",
+                "このセーターはちいさいからもう着ない",
+                "このセーターはちいさいからもうきない"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "このセーターは小さいから、もう着かない。"
+              ],
+              "feedback": "このセーターは小さいから、もう着ない。\n这件毛衣小了，不再穿了。\n“穿”是一段动词「着る」，去る加ない：「着ない」；「着かない」是五段动词「着く」（到达）的否定。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:2148e3a77fe1c6fd0648c184b16b2976",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "quote": "着かない"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1074270:セーター:jmdict:1074270:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1422970:つく:jmdict:1422970:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:nai_ichidan_irregular"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5774,6 +5959,15 @@
             "background_glosses": []
           },
           "11349caba2682271bc615291147c074dcb22c9540873fcdea30ed5dbdbd22dc2": {
+            "background_glosses": []
+          },
+          "ea29316bac86e9c7b7612b5aeed7872b30ffb7f3218c66484dbf0d041903582d": {
+            "background_glosses": []
+          },
+          "b2123ae537001adeb154d08b7b880388a398e439bbd99103c1d8fc440f4da90d": {
+            "background_glosses": []
+          },
+          "a856f22371e349948e30967a07d63ecd24920d52e077c58b5b824f620b454ed9": {
             "background_glosses": []
           }
         },

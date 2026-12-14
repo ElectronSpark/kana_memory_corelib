@@ -360,6 +360,146 @@
                 "reviewed": true,
                 "scenario_id": "judge_yasui_easy"
               }
+            },
+            {
+              "prompt": "友達が明るい道を歩いて、「この道はとても安いです。」と話した。",
+              "task": "这种说法对不对？",
+              "answer": "不对，「安い」只指价格便宜，表安全须说「安全です」",
+              "choices": [
+                "不对，「安い」只指价格便宜，表安全须说「安全です」",
+                "对，汉字「安」在日语里既指便宜也指安全",
+                "不对，表达安全应该改成「簡単です」才自然"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，「安い」只指价格便宜，表安全须说「安全です」": "「安い」在现代日语只保留“价格低”义，“道路很安全”必须用「この道は安全です」。",
+                "对，汉字「安」在日语里既指便宜也指安全": "这是典型的中文母语负迁移陷阱，「安い」绝不能用来形容安全。",
+                "不对，表达安全应该改成「簡単です」才自然": "「簡単」是简单、容易，说治安或通行安全要用「安全です」。"
+              },
+              "feedback": "この道は夜も明るくて安全です。\n这条路晚上也很明亮、很安全。\n表达安全用「安全」，表达便宜才用「安い」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:b7f8d02386d62c4d5f735f62ff4decc1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 24,
+                    "quote": "安いです"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_yasui_safe"
+              }
+            },
+            {
+              "prompt": "田中さんが「私は友達を約束しました。」と話した。",
+              "task": "这种说法对不对？",
+              "answer": "不对，「約束する」的约定对象须用「と」（友達と約束しました）",
+              "choices": [
+                "不对，「約束する」的约定对象须用「と」（友達と約束しました）",
+                "对，中文“约朋友”直接把「友達」用「を」连接就行",
+                "不对，只能说「友達に約束しました」才正确"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，「約束する」的约定对象须用「と」（友達と約束しました）": "「約束する」的约定伙伴必须用共同助词「と」锚定，不可照搬中文动宾结构用「を」。",
+                "对，中文“约朋友”直接把「友達」用「を」连接就行": "「〜を約束する」的「を」接的是约定内容，接约定对象（人）就会出错。",
+                "不对，只能说「友達に約束しました」才正确": "和某人双向立下约定用「〜と約束する」，而不用「に」。"
+              },
+              "feedback": "私は友達と約束しました。\n我和朋友约好了。\nサ变动词「約束する」表示和某人约定时对象用「と」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:818fddd6c432a2a8baf73c1b1e3e2ea5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 13,
+                    "quote": "友達を約束"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_yakusoku_wo"
+              }
+            },
+            {
+              "prompt": "山田さんが「先生に友達を紹介します。」と話した。",
+              "task": "这种说法对不对？",
+              "answer": "对，接收方用「に」（先生に）、被介绍人用「を」（友達を）",
+              "choices": [
+                "对，接收方用「に」（先生に）、被介绍人用「を」（友達を）",
+                "不对，应该说成「先生を紹介して友達にあげます」才对",
+                "不对，被介绍的朋友要用「と」，老师要用「を」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，接收方用「に」（先生に）、被介绍人用「を」（友達を）": "日语通过「に／を」锚定角色：「先生に」是介绍给谁，「友達を」是介绍谁，完全准确。",
+                "不对，应该说成「先生を紹介して友達にあげます」才对": "把人当作物品「あげる」既生硬又错位，地道说法正是「AにBを紹介する」。",
+                "不对，被介绍的朋友要用「と」，老师要用「を」": "这样会把接收方和被介绍人彻底颠倒，且「紹介する」也不用「と」标被介绍人。"
+              },
+              "feedback": "先生に友達を紹介します。\n把朋友介绍给老师。\n「介绍给A（に）＋把B（を）＋紹介する」助词分工明确。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:00d6caa6dfd0e5d538662d9beb8feccd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 14,
+                    "quote": "先生に友達を紹介"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_shoukai_ok"
+              }
+            },
+            {
+              "prompt": "友達が学校で「今日のテストはとても安いです。」と話した。",
+              "task": "这种说法对不对？",
+              "answer": "不对，「安い」只指便宜，表容易须用「簡単／やさしい」",
+              "choices": [
+                "不对，「安い」只指便宜，表容易须用「簡単／やさしい」",
+                "对，测试简单轻松也可以用「安いです」来形容",
+                "不对，这里应该把「安い」改成「安全です」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，「安い」只指便宜，表容易须用「簡単／やさしい」": "「安い」绝不表示难度低或容易，「テストが安い」听起来像说试卷价格便宜，极不成立。",
+                "对，测试简单轻松也可以用「安いです」来形容": "这是半假朋友典型误用，「安い」在日语里专管价格，不管难易。",
+                "不对，这里应该把「安い」改成「安全です」": "「安全」指没有危险，不指题目简单容易；说题目容易用「簡単／やさしい」。"
+              },
+              "feedback": "今日のテストはとても簡単です。\n今天的测验非常简单。\n「安い」管价格，「簡単／やさしい」才管难易。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:d21085feb93c36a2935f15d028a5dc1c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 21,
+                    "quote": "安いです"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_yasui_easy"
+              }
             }
           ],
           "grammar_cloze": [
@@ -771,6 +911,66 @@
                 "reviewed": true,
                 "scenario_id": "choice_shinpai_ga"
               }
+            },
+            {
+              "prompt": "駅の近くの（　）店で果物を買いました。",
+              "task": "补全句子：便宜的店（填表价格低的い形容词，注意勿与表平安的词混淆）",
+              "answer": "やすい",
+              "accepted_answers": [
+                "やすい",
+                "安い"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "駅の近くの安い店で果物を買いました。\n在车站附近便宜的店里买了水果。\n「安い（やすい）」专门表示价格便宜。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:0606e74667793d844cd3a69500c11f4b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "type_yasui_kana"
+              }
+            },
+            {
+              "prompt": "ここは夜も明るくて、とても（　）です。",
+              "task": "补全句子：平安无险的（不用「やすい」，填表没有危险的二字汉词）",
+              "answer": "あんぜん",
+              "accepted_answers": [
+                "あんぜん",
+                "安全"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ここは夜も明るくて、とても安全です。\n这里晚上也很明亮，非常安全。\n表安全要用「安全（あんぜん）」，不用表示便宜的「安い」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:7d684cca881bd66e4c5cf30c414dbf4e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "type_anzen_kana"
+              }
             }
           ],
           "targeted_correction": [
@@ -819,6 +1019,90 @@
             {
               "prompt": "私は先生と友達を紹介します。",
               "task": "（想说把朋友介绍给老师）只修正标出部分，写完整句子。",
+              "answer": "わたしはせんせいにともだちをしょうかいします",
+              "accepted_answers": [
+                "わたしはせんせいにともだちをしょうかいします",
+                "私は先生に友達を紹介します"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は先生と友達を紹介します。"
+              ],
+              "feedback": "私は先生に友達を紹介します。\n我把朋友介绍给老师。\n把某人介绍给接收方时，接收方用「に」、被介绍人用「を」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:98271355d7753c2d8eead9ccd87a390f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 5,
+                    "quote": "と"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:partial_cognates"
+                ],
+                "reviewed": true,
+                "scenario_id": "tc_shoukai_to"
+              }
+            },
+            {
+              "prompt": "私は友達を約束しました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "わたしはともだちとやくそくしました",
+              "accepted_answers": [
+                "わたしはともだちとやくそくしました",
+                "私は友達と約束しました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は友達を約束しました。"
+              ],
+              "feedback": "私は友達と約束しました。\n我和朋友约好了。\n「約束する」表示与某人约定，对方后面必须用「と」，不能用「を」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:4e4cb281173e8abdd1cb50a706695b29",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 5,
+                    "quote": "を"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:partial_cognates"
+                ],
+                "reviewed": true,
+                "scenario_id": "tc_yakusoku_wo"
+              }
+            },
+            {
+              "prompt": "私は先生と友達を紹介します。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "わたしはせんせいにともだちをしょうかいします",
               "accepted_answers": [
                 "わたしはせんせいにともだちをしょうかいします",
@@ -1148,6 +1432,30 @@
             "background_glosses": []
           },
           "98c5882e0ed7312992a1ae809a1434024295b52df343911668579e6ec447888b": {
+            "background_glosses": []
+          },
+          "5ea287cfdeaf3734afd5b14cc87b34b3cb7d172985a4e591e747b35dad3d5ea7": {
+            "background_glosses": []
+          },
+          "9162215513fd388b9e2947de5e29ec1bf3690915f2e0fb646a07087e8a2a2656": {
+            "background_glosses": []
+          },
+          "2b066f0cd4052fc6120928c2e8f2b7d22df79dd3dfe755aebf96bf1c35b9a6f5": {
+            "background_glosses": []
+          },
+          "d6504c1ad473af986d757cea07dff4b3c73e16487fe1f45e929494f6278eb19d": {
+            "background_glosses": []
+          },
+          "9cbba92d02eb40a57f80b8f8fff12f4e20503428faa6860436cc8710f15204f9": {
+            "background_glosses": []
+          },
+          "489ea55fa98addbf1082b2b67e52325763c40efac2ebcf2a133d8d18a1fe5526": {
+            "background_glosses": []
+          },
+          "6fd728595b5d38e7ca6a6c15940b52f579c496b7441106f3974a249f768f8076": {
+            "background_glosses": []
+          },
+          "f3d795f75f2495e759eaa88e8c45a98bb1dffbe84bffbec4fac908b7c2af6af2": {
             "background_glosses": []
           }
         }

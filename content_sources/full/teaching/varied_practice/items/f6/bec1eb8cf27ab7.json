@@ -338,6 +338,64 @@
                 "大切": "这个词读作 たいせつ，意思是重要，是な形容词，不能接「〜しました」。",
                 "簡単": "这个词读作 かんたん，意思是简单，读音和词义都与 はんたい 不符。"
               }
+            },
+            {
+              "prompt": "家族は皆、私の計画にはんたいしました。",
+              "task": "选出标记词的写法。",
+              "answer": "反対",
+              "choices": [
+                "体",
+                "反対",
+                "大切",
+                "簡単"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "家族は皆、私の計画に反対しました。\n家人都反对我的计划。\nはんたい写作「反対」；「体」、「大切」、「簡単」都不是这个词的写法。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:5e307d465ae941b6bd4d7af0a93236dc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "quote": "はんたい"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1409140:からだ:jmdict:1409140:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1480670:はんたい:jmdict:1480670:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "discussion_opinion"
+              },
+              "option_notes": {
+                "体": "这个字读作 からだ，意思是身体，不是名词兼サ变动词 はんたい。",
+                "反対": "句中「はんたい」（反对）写作「反対」。",
+                "大切": "「大切」读作 たいせつ，意思是重要，是な形容词，不能接「〜しました」。",
+                "簡単": "「簡単」读作 かんたん，意思是简单，读音和词义都与 はんたい 不符。"
+              }
             }
           ],
           "vocab_usage": [
@@ -669,6 +727,38 @@
                 "scenario_id": "l1c_u226_w"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "反対",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "はんたい",
+              "accepted_answers": [
+                "はんたい"
+              ],
+              "strict": true,
+              "feedback": "「反対」意思是“反对”，日语读音为「はんたい」。\n共 4 拍（は・ん・た・い）：「反（はん）」＋清音「対（たい）」（不连浊！）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:a327e36b6e9a457622934da6621b7694",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "反対"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1480670:はんたい:jmdict:1480670:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -715,6 +805,12 @@
             "background_glosses": []
           },
           "89f3894435495dc1bddb0a96c5d62f7036e127fbec042c8571349ca82f364abb": {
+            "background_glosses": []
+          },
+          "e77a3b872b96acb208b9f43a57b02c094cfeb47f40099225cc0809f7f07b2f39": {
+            "background_glosses": []
+          },
+          "bde2c72f4a28cdf189b21782bfcc62b8a794b3f75190bfadc4fd7f45c3a0c999": {
             "background_glosses": []
           }
         },

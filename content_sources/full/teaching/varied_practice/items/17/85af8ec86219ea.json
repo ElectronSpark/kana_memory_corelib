@@ -1204,6 +1204,401 @@
                 "reviewed": true,
                 "scenario_id": "judge_new_guest_name"
               }
+            },
+            {
+              "prompt": "友達に「山田さんの家、駅に近いんだっけ？」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，向熟人核实以前听过的朋友住处",
+              "choices": [
+                "得体，向熟人核实以前听过的朋友住处",
+                "不妥，问别人家的位置绝对不能用「っけ」",
+                "不妥，「近い」后面必须改说「近いだっけ」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，向熟人核实以前听过的朋友住处": "朋友间核对以前听说过、一时记不太清的信息，用「近いんだっけ？」自然又地道。",
+                "不妥，问别人家的位置绝对不能用「っけ」": "只要是曾经知道却忘了的信息，向熟人核实地点也完全可用「っけ」。",
+                "不妥，「近い」后面必须改说「近いだっけ」": "い形容词非过去形若与「んだ」合用正是「〜んだっけ」，不可说「近いだっけ」。"
+              },
+              "feedback": "友達に「山田さんの家、駅に近いんだっけ？」と話した。\n对朋友说“山田家是离车站很近来着吗？”。\n朋友间核对以前知道但有点模糊的信息，用「っけ」非常自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:18f710760b09a352c6ba265b08b7f489",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 19,
+                    "quote": "んだっけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_friend_phone"
+              }
+            },
+            {
+              "prompt": "学生が先生に「明日のテストは何時だっけ？」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，对老师用随意口语「だっけ」显失礼",
+              "choices": [
+                "不妥，对老师用随意口语「だっけ」显失礼",
+                "得体，在学校里问老师时间可以这样说",
+                "不妥，明天的考试只能说「何時たっけ」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，对老师用随意口语「だっけ」显失礼": "「っけ」属普通体轻松口语，对老师应礼貌地问「明日のテストは何時でしたか」。",
+                "得体，在学校里问老师时间可以这样说": "提问对象是老师时须用敬体，直接抛一句「何時だっけ？」很不礼貌。",
+                "不妥，明天的考试只能说「何時たっけ」": "名词接续本就是「何時だっけ」，不存在「何時たっけ」，错在对老师不礼貌。"
+              },
+              "feedback": "先生には「すみません、明日のテストは何時でしたか。」と確認する。\n对老师要礼貌地确认“请问明天的考试是几点？”。\n「っけ」仅限平辈、亲友或自言自语，不可对师长或客户用。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:b27477e38966b36a8ed26ec876d842b9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "だっけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_teacher_homework"
+              }
+            },
+            {
+              "prompt": "一人で出かけたとき「あれ、鍵を閉めたっけ？」と思った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，独自出门突然自问关没关门很自然",
+              "choices": [
+                "得体，独自出门突然自问关没关门很自然",
+                "不妥，心里自问时不能在句末加上「っけ」",
+                "不妥，必须换成「閉めますっけ」才正确"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，独自出门突然自问关没关门很自然": "「っけ」最经典的用法之一就是自己突然怀疑忘事、边走边自问追忆。",
+                "不妥，心里自问时不能在句末加上「っけ」": "「っけ」既可以向熟人发问，也极常用于一个人心里自问或自言自语回想。",
+                "不妥，必须换成「閉めますっけ」才正确": "「っけ」不能直接接在礼貌体「ます」后，动词须用普通体过去形「閉めたっけ」。"
+              },
+              "feedback": "一人で出かけたとき「あれ、鍵を閉めたっけ？」と思った。\n独自出门时心想“哎呀，我锁门来着吗？”。\n自问追忆刚刚有没有做过某事是「っけ」最高频场景之一。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:b0f90d0943cdb587e449349d7a4c5de2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "たっけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_self_key"
+              }
+            },
+            {
+              "prompt": "駅で知らない人に「電車は何時に出ますっけ？」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，向陌生人问新信息不可用「っけ」",
+              "choices": [
+                "不妥，向陌生人问新信息不可用「っけ」",
+                "得体，加上「ます」就足够礼貌问陌生人",
+                "得体，车站问路用「っけ」最显亲切"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，向陌生人问新信息不可用「っけ」": "「っけ」前提是本来就知道且限熟人；对陌生人也不接在「ます」后，应说「何時に出ますか」。",
+                "得体，加上「ます」就足够礼貌问陌生人": "礼貌询问未知发车时间应直接用「ますか」，「ますっけ」既别扭又不符合用法前提。",
+                "得体，车站问路用「っけ」最显亲切": "向陌生人打听全新信息没有“旧记忆”前提，用「っけ」会让对方摸不着头脑。"
+              },
+              "feedback": "知らない人には「すみません、電車は何時に出ますか。」と確認する。\n向陌生人要礼貌地确认“请问电车几点发车？”。\n「っけ」必须同时满足“曾知道”与“熟人/自问”两个前提。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:d0015376f69dc4c501fdb1dfc03de63e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 20,
+                    "quote": "っけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_stranger_station"
+              }
+            },
+            {
+              "prompt": "兄に「昨日の夜は、何を食べたっけ？」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，向哥哥回想昨晚一起吃过的饭很自然",
+              "choices": [
+                "得体，向哥哥回想昨晚一起吃过的饭很自然",
+                "不妥，昨晚吃过的事不能用「たっけ」问",
+                "不妥，对哥哥说话必须加上「ました」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，向哥哥回想昨晚一起吃过的饭很自然": "家人之间随口回忆昨晚吃过什么，过去形「食べた」加「っけ」非常生活化。",
+                "不妥，昨晚吃过的事不能用「たっけ」问": "昨晚吃过什么正是“经历过但一时想不起来”的典型记忆确认。",
+                "不妥，对哥哥说话必须加上「ました」": "亲近家人之间通常用普通体对话，「っけ」本身也是普通体，无需「ました」。"
+              },
+              "feedback": "兄に「昨日の夜は、何を食べたっけ？」と話した。\n对哥哥说“昨晚咱们吃什么来着？”。\n家人之间回忆共同经历的往事，用「〜たっけ？」十分自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:726cafd74dc51b5303eb11c2679bb15d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "たっけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_brother_menu"
+              }
+            },
+            {
+              "prompt": "初めて会った友達の兄に「仕事は何だっけ？」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，初见打听未知工作没有旧记忆前提",
+              "choices": [
+                "不妥，初见打听未知工作没有旧记忆前提",
+                "得体，刚见面问「だっけ」能拉近彼此关系",
+                "不妥，「仕事」后面不能接「だっけ」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，初见打听未知工作没有旧记忆前提": "第一次见面根本不知道对方工作，没有“曾经知道却忘了”的前提，应问「仕事は何ですか」。",
+                "得体，刚见面问「だっけ」能拉近彼此关系": "对初见的人用「何だっけ」会让对方误以为你以前问过却全忘了。",
+                "不妥，「仕事」后面不能接「だっけ」": "若以前听过后来忘了，问熟人「仕事は何だっけ」语法成立，错在“初见”场景。"
+              },
+              "feedback": "初めて会った人には「仕事は何ですか。」と確認する。\n对初见的人应确认“您是做什么工作的？”。\n没有“以前知道”的前提时，不能使用「っけ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:717e07c6e1e477767190af97cf5fd939",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "だっけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_new_classmate"
+              }
+            },
+            {
+              "prompt": "会社でお客様に「次の会議は水曜日だっけ？」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，面向客户说「だっけ」过于随便失礼",
+              "choices": [
+                "不妥，面向客户说「だっけ」过于随便失礼",
+                "得体，和客户确认日程用「だっけ」更轻松",
+                "不妥，星期名后面绝对不能用「だっけ」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，面向客户说「だっけ」过于随便失礼": "客户属于必须使用敬体的正式对象，确认日程应说「水曜日でしたでしょうか／水曜日ですか」。",
+                "得体，和客户确认日程用「だっけ」更轻松": "对客户用随口普通体「だっけ」会显得非常不专业且失礼。",
+                "不妥，星期名后面绝对不能用「だっけ」": "在朋友间问「水曜日だっけ？」语法完全正确，错误在于对象是客户。"
+              },
+              "feedback": "お客様には「次の会議は水曜日ですか。」と丁寧に確認する。\n对客户应礼貌确认“下次会议是周三吗？”。\n职场对外沟通应避开「っけ」，改用礼貌体确认。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:ec0901b9cdb64882ee1cab13c5fe4d8d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "だっけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_client_schedule"
+              }
+            },
+            {
+              "prompt": "妹に「旅行は日曜日だっけ？」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，向妹妹轻松核实记忆里的出游日期",
+              "choices": [
+                "得体，向妹妹轻松核实记忆里的出游日期",
+                "不妥，还没有出发的旅行不能用「だっけ」",
+                "不妥，对妹妹说话必须用礼貌的「ですか」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，向妹妹轻松核实记忆里的出游日期": "本就知道周日去旅行但有点拿不准，用「だっけ？」向亲近的妹妹确认很自然。",
+                "不妥，还没有出发的旅行不能用「だっけ」": "只要旅行日期是以前已经定下并知道的事，哪怕还没出发也能用「だっけ」回想。",
+                "不妥，对妹妹说话必须用礼貌的「ですか」": "「っけ」正适合家人和亲友之间随意核对记忆，不需要对妹妹改用敬体。"
+              },
+              "feedback": "妹に「旅行は日曜日だっけ？」と話した。\n对妹妹说“旅行是星期天来着吗？”。\n家人之间核对之前说好的日程，用「名词＋だっけ？」十分自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:bc129bba7a8b77dee462b9fed0debf87",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "だっけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_sister_trip"
+              }
+            },
+            {
+              "prompt": "初めて会った客に「名前は何だっけ？」と話した。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，初次见面不知姓名且对客人太失礼",
+              "choices": [
+                "不妥，初次见面不知姓名且对客人太失礼",
+                "得体，用轻松的语气更能拉近与客人的距离",
+                "不妥，疑问词「何」后面不能接「だっけ」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，初次见面不知姓名且对客人太失礼": "对初见的客人既没有“以前知道”的前提，而且「っけ」语体过于随便失礼。",
+                "得体，用轻松的语气更能拉近与客人的距离": "初次见面确认客人姓名须用敬体「お名前は何ですか」，绝不能用「だっけ」。",
+                "不妥，疑问词「何」后面不能接「だっけ」": "「何だっけ」在问熟人或自言自语时完全成立，本题错在初见与对客人不礼貌。"
+              },
+              "feedback": "初めて会った人には「お名前は何ですか。」と丁寧に確認する。\n对初次见面的人应礼貌确认“请问您叫什么名字？”。\n没有旧记忆前提且对象需要敬语时，不可使用「っけ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:1b63f4c3f8f21fe296822f4a34ea4461",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "だっけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_new_guest_name"
+              }
+            },
+            {
+              "prompt": "「宿題を出した。」と「宿題を出したっけ。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "加っけ变为追忆“交过来着？”",
+              "choices": [
+                "加っけ变为追忆“交过来着？”",
+                "加っけ变为强调已经交完",
+                "加っけ变为催促对方交作业"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "加っけ变为追忆“交过来着？”": "「出した」陈述事实，加「っけ」表记不清追问。",
+                "加っけ变为强调已经交完": "「っけ」表记忆模糊不确定，并非肯定强调。",
+                "加っけ变为催促对方交作业": "回想自己过去的动作，不含催促意味。"
+              },
+              "feedback": "「宿題を出した。」／「宿題を出したっけ。」\n我交了作业。／我交过来着吗？\n普通过去「た」陈述事实，加「っけ」转为模糊记忆追忆。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:3e316fc0a0b9932ac92c17071fcbf948",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "たっけ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:ta",
+                  "word:jmdict:1337270:しゅくだい:jmdict:1337270:sense:1",
+                  "word:jmdict:1338180:だす:jmdict:1338180:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "「三時だね。」と「三時だっけ。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "后句记不清，不如前句笃定",
+              "choices": [
+                "后句记不清，不如前句笃定",
+                "后句比前句更肯定更正式",
+                "两者完全相同只是方言差异"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "后句记不清，不如前句笃定": "「だね」较有把握求确认，「だっけ」是记不清。",
+                "后句比前句更肯定更正式": "恰恰更没把握，且同属随意口语非正式语。",
+                "两者完全相同只是方言差异": "并非方言替换，确定度与前提明显不同。"
+              },
+              "feedback": "「三時だね。」／「三時だっけ。」\n是三点对吧。／是三点来着吗？\n「だね」较笃定求确认，「だっけ」表记不清而追忆，非方言。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:91e33c1a1523ea36f9a3a0af095cb8c9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "だっけ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_to:companionship",
+                  "grammar:plain:copula",
+                  "grammar:quantity:counters"
+                ],
+                "reviewed": true,
+                "scenario_id": "invitation_plans"
+              }
             }
           ]
         },
@@ -1305,6 +1700,39 @@
             "background_glosses": []
           },
           "bed37102d3e52adeb6f70ccb2281eef9783b72915ed4680edb9ef3f3f71a7887": {
+            "background_glosses": []
+          },
+          "21b3ef17fee953fb383e71c3a13d1c3d7a9acea195060b1b7e01ea644e4905d9": {
+            "background_glosses": []
+          },
+          "1f89e0e21e465fc7be99225bb43edad658ca3ba65c91d823dba2cb5ba64e0c37": {
+            "background_glosses": []
+          },
+          "13959c05364baab5415ff8428464a4195d1f88fd4d5dca686f2b533d1bca53b7": {
+            "background_glosses": []
+          },
+          "a01b5c0b3b4bf057317d237232496dc7f8fb5260c4e3903a82fdb7d4da710376": {
+            "background_glosses": []
+          },
+          "c4fb83b7bbaa96185de9e32ff1b410de650c2431209a71d017c5b95a17269ec5": {
+            "background_glosses": []
+          },
+          "7710b1304cb5e7f4a49f850ae3a221afacc3029ce76bc9845742f54f10b61141": {
+            "background_glosses": []
+          },
+          "d7dc9e3d66b888bc832b6410fbf5efa38a8780a3769efc9e43bd15cd0006dd42": {
+            "background_glosses": []
+          },
+          "4c640dfb1faa754de5c3b2b837517aacbe040538604b8cc12c125a2004a2473c": {
+            "background_glosses": []
+          },
+          "dbc034b9a9456c8747a6b1c71f0a2480321ca6a1193d2706c01a7ac3b17cff85": {
+            "background_glosses": []
+          },
+          "9821d94a4e4960fd2aa9b53e187ea72f8e1be277fc445372730fdf9b81498e6b": {
+            "background_glosses": []
+          },
+          "fb2282a6b3ac0b0f55af1e28cb0b0dd6a4cec7b306a28d668ff4f2d43509399a": {
             "background_glosses": []
           }
         },

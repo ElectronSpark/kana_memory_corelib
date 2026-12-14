@@ -2944,6 +2944,115 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "この靴は丈夫なそうです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この靴は丈夫そうです",
+              "accepted_answers": [
+                "この靴は丈夫そうです",
+                "このくつはじょうぶそうです",
+                "この靴はじょうぶそうです",
+                "このくつは丈夫そうです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この靴は丈夫なそうです。"
+              ],
+              "feedback": "この靴は丈夫そうです。\n这双鞋看起来很结实。\nな形容词接样态そう时用词干，不加な：丈夫なそう→丈夫そう。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:68b45ce66a6e44247deb0ebb6352aac2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "丈夫なそう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jobu:robust"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:sou_appearance"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "子供はケーキをおいしいそうに食べました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "子供はケーキをおいしそうに食べました",
+              "accepted_answers": [
+                "子供はケーキをおいしそうに食べました",
+                "こどもはケーキをおいしそうにたべました",
+                "子供はケーキをおいしそうにたべました",
+                "こどもはケーキをおいしそうに食べました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "子供はケーキをおいしいそうに食べました。"
+              ],
+              "feedback": "子供はケーキをおいしそうに食べました。\n孩子吃蛋糕吃得很香的样子。\n样态そう接い形容词时要去掉い：おいしいそうに→おいしそうに。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b9aa0f3c3a9f9c86f18926c98184af26",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "quote": "おいしいそうに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:particle_o:object",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:sou_appearance"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "restaurant"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3299,6 +3408,12 @@
             "background_glosses": []
           },
           "7df169ed71bef28dd68bf4b4b7c35b6a01e31d463ccb9970cfe13517d31515c5": {
+            "background_glosses": []
+          },
+          "5d16fe4c307bddef36a2c3806c95d3c115975f0a7e1cfdde04332b36dd461c6e": {
+            "background_glosses": []
+          },
+          "60487e44045c1a8977134e462c27c1dbeafa4e2f657ffe36c74aa6fab8bbe7b0": {
             "background_glosses": []
           }
         }

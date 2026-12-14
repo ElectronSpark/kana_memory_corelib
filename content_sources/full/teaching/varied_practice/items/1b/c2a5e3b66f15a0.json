@@ -42,6 +42,54 @@
                 "reviewed": true,
                 "scenario_id": "asking_way"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "駅のまえで友達を待ちます。",
+              "task": "句中「まえ」在本课中的意思是？",
+              "answer": "前面",
+              "choices": [
+                "前面",
+                "后面；背后",
+                "右边",
+                "左边"
+              ],
+              "option_notes": {
+                "前面": "正确：「まえ」（前）在本课中的意思是“前面”。",
+                "后面；背后": "反义词“后面”是「後ろ（うしろ）」。",
+                "右边": "“右边”是「右（みぎ）」。",
+                "左边": "“左边”是「左（ひだり）」。"
+              },
+              "feedback": "駅のまえで友達を待ちます。\n在车站前等朋友。\n「まえ」（写作「前」）在本课中表示“前面”。方位/时间名词读训读「まえ」（2 拍：ま・え）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:bdb77449720fbfdc1b932fd76dea8c9c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "まえ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_orthography": [
@@ -727,6 +775,85 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "先生は教室の（　）にいます。",
+              "task": "用本课表示“前面”的单词补全（可用汉字或平假名作答）。",
+              "answer": "前",
+              "accepted_answers": [
+                "前",
+                "まえ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生は教室の前にいます。\n老师在教室的前面。\n「前」＝前面。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:6db29346b4d4e309c905b28481f12817",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "前",
+              "task": "写出该词（方位/时间名词“前面；之前”）对应的日语平假名读音。",
+              "answer": "まえ",
+              "accepted_answers": [
+                "まえ"
+              ],
+              "strict": true,
+              "feedback": "「前」（方位/时间名词“前面；之前”）的日语读音为「まえ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:4ef7fe57693a8f918cc227c65119c785",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "前"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -741,7 +868,13 @@
             }
           },
           "55b3cabdb15d66523297b72da54923821e1753f2bbacfb04d52886444f11a2f3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "前": "正确：句中「まえ」写作「前」（前面）。",
+              "先": "「先」读作「さき」（先；前头），不是「まえ」的写法。",
+              "次": "「次」读作「つぎ」（下一个；接下来），不是「まえ」的写法。",
+              "昔": "「昔」读作「むかし」（以前；从前），不是「まえ」的写法。"
+            }
           },
           "724d93d2685ad95077ba500d951bc05205361702bbb4c712db82448c0c7c853b": {
             "background_glosses": []
@@ -759,7 +892,13 @@
             "background_glosses": []
           },
           "2f565c178a10618f347ef5b185b83bdd694acaa393f9ed296c9cda2cecba1d6c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "前": "正确：句中「まえ」写作「前」（前面）。",
+              "今": "「今」读作「いま」（现在；此刻），不是「まえ」的写法。",
+              "朝": "「朝」读作「あさ」（早晨；早上），不是「まえ」的写法。",
+              "昨日": "「昨日」读作「きのう」（昨天），不是「まえ」的写法。"
+            }
           },
           "a54affaf9622e2f4e0f47bc810665cab262c1e30343f340cb86e0a295e437e45": {
             "background_glosses": []
@@ -780,9 +919,30 @@
             "background_glosses": []
           },
           "2be45600021d6d9d983990d66ae71f1f0396b09114f980ae260dd832c2f675fc": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "前": "正确：句中「まえ」写作「前」（前面）。",
+              "先": "「先」读作「さき」（先；前头），不是「まえ」的写法。",
+              "次": "「次」读作「つぎ」（下一个；接下来），不是「まえ」的写法。",
+              "今": "「今」读作「いま」（现在；此刻），不是「まえ」的写法。"
+            }
           },
           "ce15eb9ce8da202c9a30b06e909495a3ee24eac7f8eba0c108d5a5c6287332a0": {
+            "background_glosses": [],
+            "option_notes": {
+              "前": "正确：句中「まえ」写作「前」（前面）。",
+              "先": "「先」读作「さき」（先；前头），不是「まえ」的写法。",
+              "次": "「次」读作「つぎ」（下一个；接下来），不是「まえ」的写法。",
+              "昔": "「昔」读作「むかし」（以前；从前），不是「まえ」的写法。"
+            }
+          },
+          "032ba55c78371bd0eecd860b6f6c0186617d5e5decb344a7b30dbee6a83a5b73": {
+            "background_glosses": []
+          },
+          "a7efee67bacff5f533b976538443166269c7fa45253c9b2a8a562054c79f1fef": {
+            "background_glosses": []
+          },
+          "32861ed0bd411dc4af9614fb55507209081322ebd977c5a69abb63830cd156a1": {
             "background_glosses": []
           }
         }

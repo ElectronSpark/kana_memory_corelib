@@ -138,6 +138,52 @@
                 "reviewed": true,
                 "scenario_id": "campus_life"
               }
+            },
+            {
+              "prompt": "かようびは、何時から学校ですか。",
+              "task": "选出标记词的写法。",
+              "answer": "火曜日",
+              "choices": [
+                "火曜日",
+                "月曜日",
+                "今日",
+                "毎日"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "火曜日": "かようび 写作「火曜日」。",
+                "月曜日": "「月曜日」：读 げつようび，是星期一。",
+                "今日": "「今日」：读 きょう，是今天，和标出的假名读音不同。",
+                "毎日": "「毎日」：读 まいにち，是每天，和标出的假名读音不同。"
+              },
+              "feedback": "火曜日は、何時から学校ですか。\n星期二几点开始上学？\nかようび 写作「火曜日」；「火」在这里读 か。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:e8e3e2ef464af1857c63772ee3166aeb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "かようび"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1194290:かようび:jmdict:1194290:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
             }
           ],
           "vocab_usage": [
@@ -428,6 +474,90 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "かようび",
+              "task": "「かようび」在本课中的意思是？",
+              "answer": "星期二",
+              "choices": [
+                "星期二",
+                "明天",
+                "昨天",
+                "休假；休息日；暂停营业"
+              ],
+              "option_notes": {
+                "星期二": "正确：「かようび」（火曜日）在本课中的意思是“星期二”。",
+                "明天": "“明天”是「明日（あした）」。",
+                "昨天": "“昨天”是「昨日（きのう）」。",
+                "休假；休息日；暂停营业": "“休息日”是「休み（やすみ）」。"
+              },
+              "feedback": "かようび＝火曜日（星期二）\n例：火曜日に日本語の教室があります。（星期二有日语课。）\n七曜制中「火曜日（かようび）」对应“星期二”（月→一、火→二、水→三、木→四、金→五、土→六、日→日）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:b2f81fc911f8c94829c65122e35bf330",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "かようび"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1194290:かようび:jmdict:1194290:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "かようびは休みです。",
+              "task": "句中「かようび」在本课中的意思是？",
+              "answer": "星期二",
+              "choices": [
+                "星期二",
+                "明天",
+                "昨天",
+                "休假；休息日；暂停营业"
+              ],
+              "option_notes": {
+                "星期二": "正确：「かようび」（火曜日）在本课中的意思是“星期二”。",
+                "明天": "“明天”是「明日（あした）」。",
+                "昨天": "“昨天”是「昨日（きのう）」。",
+                "休假；休息日；暂停营业": "“休息日”是「休み（やすみ）」。"
+              },
+              "feedback": "かようびは休みです。\n星期二休息。\n「かようび」（写作「火曜日」）在本课中表示“星期二”。七曜制中「火曜日（かようび）」对应“星期二”（月→一、火→二、水→三、木→四、金→五、土→六、日→日）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:d2be1f4d088c03340bec11dafad4f0ef",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "かようび"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1194290:かようび:jmdict:1194290:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -545,14 +675,58 @@
                 "scenario_id": "library_reading"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "火曜日",
+              "task": "写出对应的日语假名读音。",
+              "answer": "かようび",
+              "accepted_answers": [
+                "かようび"
+              ],
+              "strict": true,
+              "feedback": "「火曜日」的日语假名读音为「かようび」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:c12f867af5808c6c15f133fc2f4d3650",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "火曜日"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1194290:かようび:jmdict:1194290:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
           "348f77d6fa56537f9d29627c8c2ac1b68141d10942525cc65f0f8996008f59f7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "火曜": "「火曜」读作「かよう」（星期二；周二），不是「かようび」的写法。",
+              "火": "「火」读作「ひ」（火），不是「かようび」的写法。",
+              "水曜": "「水曜」读作「すいよう」（星期三；周三），不是「かようび」的写法。",
+              "火曜日": "正确：句中「かようび」写作「火曜日」（星期二）。"
+            }
           },
           "8e2d25a686bceb5649e3e5619b0f0914f3ed4bf5da712ad7291bfb0886c5ecdc": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "水曜": "「水曜」读作「すいよう」（星期三；周三），不是「かようび」的写法。",
+              "火": "「火」读作「ひ」（火），不是「かようび」的写法。",
+              "火曜": "「火曜」读作「かよう」（星期二；周二），不是「かようび」的写法。",
+              "火曜日": "正确：句中「かようび」写作「火曜日」（星期二）。"
+            }
           },
           "d1ca554638ba4f33fbc764936fa4be0f61a8ef0a4ae3500ecb6209772ed05170": {
             "background_glosses": []
@@ -585,6 +759,18 @@
             "background_glosses": []
           },
           "d75528acc4f8ab5e1a482d09bb63dcd617e7893004086c4a0620e3a033f3f54d": {
+            "background_glosses": []
+          },
+          "2f25915add40c527b56f86e53f70090869129df5dfaedccc57d6f71919f5a194": {
+            "background_glosses": []
+          },
+          "52d53ec02c5ebb7f7a431653910641c29ffe0b8259291760d51ca22a15adcb1b": {
+            "background_glosses": []
+          },
+          "140ef1c6c5676539d04f6d072b348adb72106217ccfd6f81a234ac155f833b82": {
+            "background_glosses": []
+          },
+          "b9f00dbd76ce23e9d24babc797f2b2ab4407adcace319cf1df0c2d667cf39628": {
             "background_glosses": []
           }
         },

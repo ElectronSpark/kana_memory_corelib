@@ -1238,6 +1238,50 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "先生の話によると、今度のテストは少し難しいそうです。",
+              "task": "句中「先生の話によると」起什么作用？",
+              "answer": "点明“下次测验有点难”这一消息的来源",
+              "choices": [
+                "点明“下次测验有点难”这一消息的来源",
+                "表示不相信老师说的话",
+                "请老师降低下次测验的难度",
+                "说明自己已经考完下次测验了"
+              ],
+              "feedback": "「名词＋によると…そうだ／ということだ」用于交代传闻消息的出处（“据老师说……”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:2e2cffedd8a5126accaec4089ab4c42d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "先生の話によると"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:evidence:sou_hearsay",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1079760:テスト:jmdict:1079760:sense:1",
+                  "word:jmdict:1289370:こんど:jmdict:1289370:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:source:ni_yoruto"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2549,6 +2593,139 @@
                 "reviewed": true,
                 "scenario_id": "news_report"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "今朝のニュース（　）、午後は雨が降るそうです。",
+              "task": "标明传闻「〜そうです」的消息来源“据今早新闻报道”，应填哪项？",
+              "answer": "によると",
+              "choices": [
+                "によると",
+                "にとって",
+                "について",
+                "に対して"
+              ],
+              "feedback": "今朝のニュースによると、午後は雨が降るそうです。\n据今天早上的新闻报道，听说下午会下雨。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:673ffa8c2e662cd97d5eb7918cdd0d0a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1268990:ごご:jmdict:1268990:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1579100:けさ:jmdict:1579100:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:source:ni_yoruto"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "テレビの天気の話（　）、明日は朝から雨が降るそうです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "によると",
+              "choices": [
+                "によると",
+                "にとって",
+                "について",
+                "に対して"
+              ],
+              "feedback": "后句有传闻助动词「～そうです」，前句标明消息来源用「によると」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:fa0a39a8e49d0bab0568bb8376a27f50",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:evidence:sou_hearsay",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1080510:テレビ:jmdict:1080510:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1438690:てんき:jmdict:1438690:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:source:ni_yoruto"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "店員さんの説明（　）、この靴はとても軽くて歩きやすいそうです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "によると",
+              "choices": [
+                "によると",
+                "につれて",
+                "にかかわらず",
+                "に反して"
+              ],
+              "feedback": "「店員さんの説明によると…そうです」表示“据店员介绍，这双鞋很轻便好走”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:fc5913b84f86500ef37ccb7a4d5b9f84",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:evidence:sou_hearsay",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:source:ni_yoruto"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3172,6 +3349,53 @@
               },
               "hint": "听妹妹说，那部电影的结尾特别吓人。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "友達の話によると、 ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "友達の話によると、駅前の新しい店はとてもおいしいそうです。",
+              "choices": [
+                "友達の話によると、",
+                "駅前の新しい店は",
+                "とてもおいしい",
+                "そうです。"
+              ],
+              "strict": true,
+              "feedback": "「友達の話によると…そうです」：前句用「によると」引出消息来源，句末用传闻「そうです」呼应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:481c8f943a5e95804292335c815f5e40",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "友達の話によると、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:evidence:sou_hearsay",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:source:ni_yoruto"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -3596,6 +3820,285 @@
             {
               "prompt": "テレビによると、明日は風が強くなりそうです。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "テレビによると、明日は風が強くなるそうです",
+              "accepted_answers": [
+                "テレビによると、明日は風が強くなるそうです",
+                "テレビによると明日は風が強くなるそうです",
+                "テレビによると、あしたはかぜがつよくなるそうです",
+                "テレビによると、明日は風が強くなるらしいです",
+                "テレビによると明日は風が強くなるらしいです",
+                "テレビによると、あしたはかぜがつよくなるらしいです",
+                "テレビによると、明日は風が強くなるようです",
+                "テレビによると明日は風が強くなるようです",
+                "テレビによると、あしたはかぜがつよくなるようです",
+                "テレビによると、明日は風が強くなるみたいです",
+                "テレビによると明日は風が強くなるみたいです",
+                "テレビによると、あしたはかぜがつよくなるみたいです",
+                "テレビによると明日は風がつよくなるそうです",
+                "テレビによると明日はかぜが強くなるそうです",
+                "テレビによると明日はかぜがつよくなるそうです",
+                "テレビによるとあしたは風が強くなるそうです",
+                "テレビによるとあしたは風がつよくなるそうです",
+                "テレビによるとあしたはかぜが強くなるそうです",
+                "テレビによると明日は風がつよくなるらしいです",
+                "テレビによると明日はかぜが強くなるらしいです",
+                "テレビによると明日はかぜがつよくなるらしいです",
+                "テレビによるとあしたは風が強くなるらしいです",
+                "テレビによるとあしたは風がつよくなるらしいです",
+                "テレビによるとあしたはかぜが強くなるらしいです",
+                "テレビによると明日は風がつよくなるようです",
+                "テレビによると明日はかぜが強くなるようです",
+                "テレビによると明日はかぜがつよくなるようです",
+                "テレビによるとあしたは風が強くなるようです",
+                "テレビによるとあしたは風がつよくなるようです",
+                "テレビによるとあしたはかぜが強くなるようです",
+                "テレビによると明日は風がつよくなるみたいです",
+                "テレビによると明日はかぜが強くなるみたいです",
+                "テレビによると明日はかぜがつよくなるみたいです",
+                "テレビによるとあしたは風が強くなるみたいです",
+                "テレビによるとあしたは風がつよくなるみたいです",
+                "テレビによるとあしたはかぜが強くなるみたいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "テレビによると、明日は風が強くなりそうです。"
+              ],
+              "feedback": "テレビによると、明日は風が強くなるそうです。\n据电视说，明天风会变大。\n「によると」通常与传闻形式呼应，用「強くなるそうです」最自然；「なりそうです」是自己看样子的推测，与消息来源不搭。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:5340be1e05589e3bf02f825bb9b58ef1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 21,
+                    "quote": "強くなりそうです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:change:naru",
+                  "grammar:copula:polite",
+                  "grammar:evidence:sou_appearance",
+                  "grammar:evidence:sou_hearsay",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "word:jmdict:1080510:テレビ:jmdict:1080510:sense:1",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1499720:かぜ:jmdict:1499720:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:source:ni_yoruto"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "prompt": "新聞によると、町の古い橋が新しくなると思います。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "新聞によると、町の古い橋が新しくなるそうです",
+              "accepted_answers": [
+                "新聞によると、町の古い橋が新しくなるそうです",
+                "新聞によると町の古い橋が新しくなるそうです",
+                "しんぶんによると、まちのふるいはしがあたらしくなるそうです",
+                "新聞によると、町の古い橋が新しくなるらしいです",
+                "新聞によると町の古い橋が新しくなるらしいです",
+                "しんぶんによると、まちのふるいはしがあたらしくなるらしいです",
+                "新聞によると、町の古い橋が新しくなるようです",
+                "新聞によると町の古い橋が新しくなるようです",
+                "しんぶんによると、まちのふるいはしがあたらしくなるようです",
+                "新聞によると、町の古い橋が新しくなるみたいです",
+                "新聞によると町の古い橋が新しくなるみたいです",
+                "しんぶんによると、まちのふるいはしがあたらしくなるみたいです",
+                "新聞によると町の古い橋があたらしくなるそうです",
+                "新聞によると町の古いはしが新しくなるそうです",
+                "新聞によると町の古いはしがあたらしくなるそうです",
+                "新聞によると町のふるい橋が新しくなるそうです",
+                "新聞によると町のふるい橋があたらしくなるそうです",
+                "新聞によると町のふるいはしが新しくなるそうです",
+                "新聞によると町のふるいはしがあたらしくなるそうです",
+                "新聞によるとまちの古い橋が新しくなるそうです",
+                "新聞によるとまちの古い橋があたらしくなるそうです",
+                "新聞によるとまちの古いはしが新しくなるそうです",
+                "新聞によるとまちの古いはしがあたらしくなるそうです",
+                "新聞によるとまちのふるい橋が新しくなるそうです",
+                "新聞によるとまちのふるい橋があたらしくなるそうです",
+                "新聞によるとまちのふるいはしが新しくなるそうです",
+                "新聞によるとまちのふるいはしがあたらしくなるそうです",
+                "しんぶんによると町の古い橋が新しくなるそうです",
+                "しんぶんによると町の古い橋があたらしくなるそうです",
+                "しんぶんによると町の古いはしが新しくなるそうです",
+                "しんぶんによると町の古いはしがあたらしくなるそうです",
+                "しんぶんによると町のふるい橋が新しくなるそうです",
+                "しんぶんによると町のふるい橋があたらしくなるそうです",
+                "しんぶんによると町のふるいはしが新しくなるそうです",
+                "しんぶんによると町のふるいはしがあたらしくなるそうです",
+                "しんぶんによるとまちの古い橋が新しくなるそうです",
+                "しんぶんによるとまちの古い橋があたらしくなるそうです",
+                "しんぶんによるとまちの古いはしが新しくなるそうです",
+                "しんぶんによるとまちの古いはしがあたらしくなるそうです",
+                "しんぶんによるとまちのふるい橋が新しくなるそうです",
+                "しんぶんによるとまちのふるい橋があたらしくなるそうです",
+                "しんぶんによるとまちのふるいはしが新しくなるそうです",
+                "新聞によると町の古い橋があたらしくなるらしいです",
+                "新聞によると町の古いはしが新しくなるらしいです",
+                "新聞によると町の古いはしがあたらしくなるらしいです",
+                "新聞によると町のふるい橋が新しくなるらしいです",
+                "新聞によると町のふるい橋があたらしくなるらしいです",
+                "新聞によると町のふるいはしが新しくなるらしいです",
+                "新聞によると町のふるいはしがあたらしくなるらしいです",
+                "新聞によるとまちの古い橋が新しくなるらしいです",
+                "新聞によるとまちの古い橋があたらしくなるらしいです",
+                "新聞によるとまちの古いはしが新しくなるらしいです",
+                "新聞によるとまちの古いはしがあたらしくなるらしいです",
+                "新聞によるとまちのふるい橋が新しくなるらしいです",
+                "新聞によるとまちのふるい橋があたらしくなるらしいです",
+                "新聞によるとまちのふるいはしが新しくなるらしいです",
+                "新聞によるとまちのふるいはしがあたらしくなるらしいです",
+                "しんぶんによると町の古い橋が新しくなるらしいです",
+                "しんぶんによると町の古い橋があたらしくなるらしいです",
+                "しんぶんによると町の古いはしが新しくなるらしいです",
+                "しんぶんによると町の古いはしがあたらしくなるらしいです",
+                "しんぶんによると町のふるい橋が新しくなるらしいです",
+                "しんぶんによると町のふるい橋があたらしくなるらしいです",
+                "しんぶんによると町のふるいはしが新しくなるらしいです",
+                "しんぶんによると町のふるいはしがあたらしくなるらしいです",
+                "しんぶんによるとまちの古い橋が新しくなるらしいです",
+                "しんぶんによるとまちの古い橋があたらしくなるらしいです",
+                "しんぶんによるとまちの古いはしが新しくなるらしいです",
+                "しんぶんによるとまちの古いはしがあたらしくなるらしいです",
+                "しんぶんによるとまちのふるい橋が新しくなるらしいです",
+                "しんぶんによるとまちのふるい橋があたらしくなるらしいです",
+                "しんぶんによるとまちのふるいはしが新しくなるらしいです",
+                "新聞によると町の古い橋があたらしくなるようです",
+                "新聞によると町の古いはしが新しくなるようです",
+                "新聞によると町の古いはしがあたらしくなるようです",
+                "新聞によると町のふるい橋が新しくなるようです",
+                "新聞によると町のふるい橋があたらしくなるようです",
+                "新聞によると町のふるいはしが新しくなるようです",
+                "新聞によると町のふるいはしがあたらしくなるようです",
+                "新聞によるとまちの古い橋が新しくなるようです",
+                "新聞によるとまちの古い橋があたらしくなるようです",
+                "新聞によるとまちの古いはしが新しくなるようです",
+                "新聞によるとまちの古いはしがあたらしくなるようです",
+                "新聞によるとまちのふるい橋が新しくなるようです",
+                "新聞によるとまちのふるい橋があたらしくなるようです",
+                "新聞によるとまちのふるいはしが新しくなるようです",
+                "新聞によるとまちのふるいはしがあたらしくなるようです",
+                "しんぶんによると町の古い橋が新しくなるようです",
+                "しんぶんによると町の古い橋があたらしくなるようです",
+                "しんぶんによると町の古いはしが新しくなるようです",
+                "しんぶんによると町の古いはしがあたらしくなるようです",
+                "しんぶんによると町のふるい橋が新しくなるようです",
+                "しんぶんによると町のふるい橋があたらしくなるようです",
+                "しんぶんによると町のふるいはしが新しくなるようです",
+                "しんぶんによると町のふるいはしがあたらしくなるようです",
+                "しんぶんによるとまちの古い橋が新しくなるようです",
+                "しんぶんによるとまちの古い橋があたらしくなるようです",
+                "しんぶんによるとまちの古いはしが新しくなるようです",
+                "しんぶんによるとまちの古いはしがあたらしくなるようです",
+                "しんぶんによるとまちのふるい橋が新しくなるようです",
+                "しんぶんによるとまちのふるい橋があたらしくなるようです",
+                "しんぶんによるとまちのふるいはしが新しくなるようです",
+                "新聞によると町の古い橋があたらしくなるみたいです",
+                "新聞によると町の古いはしが新しくなるみたいです",
+                "新聞によると町の古いはしがあたらしくなるみたいです",
+                "新聞によると町のふるい橋が新しくなるみたいです",
+                "新聞によると町のふるい橋があたらしくなるみたいです",
+                "新聞によると町のふるいはしが新しくなるみたいです",
+                "新聞によると町のふるいはしがあたらしくなるみたいです",
+                "新聞によるとまちの古い橋が新しくなるみたいです",
+                "新聞によるとまちの古い橋があたらしくなるみたいです",
+                "新聞によるとまちの古いはしが新しくなるみたいです",
+                "新聞によるとまちの古いはしがあたらしくなるみたいです",
+                "新聞によるとまちのふるい橋が新しくなるみたいです",
+                "新聞によるとまちのふるい橋があたらしくなるみたいです",
+                "新聞によるとまちのふるいはしが新しくなるみたいです",
+                "新聞によるとまちのふるいはしがあたらしくなるみたいです",
+                "しんぶんによると町の古い橋が新しくなるみたいです",
+                "しんぶんによると町の古い橋があたらしくなるみたいです",
+                "しんぶんによると町の古いはしが新しくなるみたいです",
+                "しんぶんによると町の古いはしがあたらしくなるみたいです",
+                "しんぶんによると町のふるい橋が新しくなるみたいです",
+                "しんぶんによると町のふるい橋があたらしくなるみたいです",
+                "しんぶんによると町のふるいはしが新しくなるみたいです",
+                "しんぶんによると町のふるいはしがあたらしくなるみたいです",
+                "しんぶんによるとまちの古い橋が新しくなるみたいです",
+                "しんぶんによるとまちの古い橋があたらしくなるみたいです",
+                "しんぶんによるとまちの古いはしが新しくなるみたいです",
+                "しんぶんによるとまちの古いはしがあたらしくなるみたいです",
+                "しんぶんによるとまちのふるい橋が新しくなるみたいです",
+                "しんぶんによるとまちのふるい橋があたらしくなるみたいです",
+                "しんぶんによるとまちのふるいはしが新しくなるみたいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "新聞によると、町の古い橋が新しくなると思います。"
+              ],
+              "feedback": "新聞によると、町の古い橋が新しくなるそうです。\n据报纸说，镇上的旧桥要翻新。\n「によると」转述别处来的消息，句末通常用传闻「そうです」等，不用表示自己看法的「と思います」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:0036877f917c1df81851e35905eff862",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 23,
+                    "quote": "新しくなると思います"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:evidence:sou_hearsay",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:quotation:to",
+                  "grammar:verb:masu",
+                  "word:jmdict:1237410:はし:jmdict:1237410:sense:1",
+                  "word:jmdict:1265070:ふるい:jmdict:1265070:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1362360:しんぶん:jmdict:1362360:sense:1",
+                  "word:jmdict:1589350:おもう:jmdict:1589350:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:source:ni_yoruto"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "news_report"
+              }
+            },
+            {
+              "prompt": "テレビによると、明日は風が強くなりそうです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "テレビによると、明日は風が強くなるそうです",
               "accepted_answers": [
                 "テレビによると、明日は風が強くなるそうです",
@@ -4364,6 +4867,27 @@
             "background_glosses": []
           },
           "99633a234b519cf85090891f8e95c9a40ad66e3bc61a57dc6a8f44b6f9b32c91": {
+            "background_glosses": []
+          },
+          "d0a76b871a352c4a7e6c436a046d8d2b8ace05fd3cf1dff9d589058ae526a3f6": {
+            "background_glosses": []
+          },
+          "a4150e00c21ea4bef087a9c285dc41cda2276cc3714ad882592daa4d730a6889": {
+            "background_glosses": []
+          },
+          "f7e0a42a3b7676767d3b210c63a2c24649e83ea712ae23ca04f766b87c5e9d73": {
+            "background_glosses": []
+          },
+          "8a7b11e4384d9ac6d4428df5ceee967737b9a34bc85be86c41f102a5d2c4b515": {
+            "background_glosses": []
+          },
+          "b022e6f9bf1909b23884dd3bda7e3403eb4459a917016d73d2117fcf755f6e87": {
+            "background_glosses": []
+          },
+          "da81549129fbca991b8cf06d624545efa6840c149d3f111f52dfd85527374282": {
+            "background_glosses": []
+          },
+          "c2aafe52b7608dd6259fe87c26df383766a2e8ce17bea2c5efb566fd509cc276": {
             "background_glosses": []
           }
         }

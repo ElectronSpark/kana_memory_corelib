@@ -909,6 +909,105 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "A：この町の写真、どれもきれいだね。\nB：古い町だけあって、どこを撮ってもきれいなんだ。",
+              "task": "句中「古い町だけあって」在这句话里表达什么？",
+              "answer": "B认为古镇名不虚传，怎么拍都好看",
+              "choices": [
+                "B认为古镇名不虚传，怎么拍都好看",
+                "B觉得古镇其实没什么可拍的",
+                "B说照片好看是因为相机很新",
+                "B认为这么旧的镇子拍得这么好很意外"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この町の写真、どれもきれいだね。\nB：古い町だけあって、どこを撮ってもきれいなんだ。\nA：这个镇的照片，每张都很漂亮啊。B：不愧是古镇，怎么拍都好看。\n「古い町＋だけあって」：B把“怎么拍都好看”归于古镇本身的价值，结果正合预期；「どこを撮っても」是“不管拍哪里”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:0a9ff58f0bf4cb06e344e6191e81e9e1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 29,
+                    "quote": "古い町だけあって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:conversation:ne",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:plain:copula",
+                  "word:jmdict:1265070:ふるい:jmdict:1265070:sense:1",
+                  "word:jmdict:1298790:とる:jmdict:1298790:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "sightseeing"
+              }
+            },
+            {
+              "prompt": "A：今日の試合も勝ったね。\nB：強いチームだけあって、今年は一度も負けていないんだ。",
+              "task": "句中「強いチームだけあって」在这句话里表达什么？",
+              "answer": "不愧是强队，一直没输",
+              "choices": [
+                "不愧是强队，一直没输",
+                "强队今天也差一点就输了",
+                "B认为这支队其实并不算强",
+                "B说这次赢球完全是运气好"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：今日の試合も勝ったね。\nB：強いチームだけあって、今年は一度も負けていないんだ。\nA：今天的比赛也赢了啊。B：不愧是强队，今年一次都没输过。\n「強いチーム＋だけあって」：“今年一次都没输”正符合强队的身份，B带着认可的语气评价。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:10223ba5a64f3d9630b14698d4e5cc42",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 26,
+                    "quote": "強いチームだけあって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "grammar:verb:ta",
+                  "word:jmdict:1077360:チーム:jmdict:1077360:sense:1",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1312420:しあい:jmdict:1312420:sense:1",
+                  "word:jmdict:1346150:かつ:jmdict:1346150:sense:1",
+                  "word:jmdict:1497980:まける:jmdict:1497980:sense:1",
+                  "word:jmdict:1576250:いちど:jmdict:1576250:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1579130:ことし:jmdict:1579130:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "hobby_sports"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2168,6 +2267,83 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "job_hunting"
               }
+            },
+            {
+              "prompt": "日本に十年住んでいる（　）、彼は日本のことをよく知っています。",
+              "choices": [
+                "だけあって",
+                "どころか",
+                "とたんに",
+                "かぎりに"
+              ],
+              "answer": "だけあって",
+              "feedback": "日本に十年住んでいるだけあって、彼は日本のことをよく知っています。\n不愧在日本住了十年，他非常了解日本的情况。\n「普通形／名词＋だけあって」表示后项出色表现与前项经历相称（“不愧是……”）。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:fbf01405a33e431237da3f2ca17c8067",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1",
+                  "word:jmdict:2084840:ねん:jmdict:2084840:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:dake_atte"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "有名な店（　）、朝から客がたくさん来ています。",
+              "choices": [
+                "だけあって",
+                "どころでは",
+                "にすぎず",
+                "かぎりでは"
+              ],
+              "answer": "だけあって",
+              "feedback": "有名な店だけあって、朝から客がたくさん来ています。\n不愧是有名的店，一大早就来了很多客人。\n名词「店」直接接「だけあって」，赞叹其热闹程度确实名副其实。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:96ea40bc0d81ecad25bb83f7ffa55c09",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1226630:きゃく:jmdict:1226630:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1541620:ゆうめい:jmdict:1541620:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:dake_atte"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3126,6 +3302,68 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "job_hunting"
               }
+            },
+            {
+              "prompt": "この山は有名のだけあって、景色がとてもきれいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この山は有名なだけあって景色がとてもきれいです",
+              "accepted_answers": [
+                "この山は有名なだけあって景色がとてもきれいです",
+                "このやまはゆうめいなだけあってけしきがとてもきれいです",
+                "この山は有名なだけあってけしきがとてもきれいです",
+                "この山はゆうめいなだけあって景色がとてもきれいです",
+                "この山はゆうめいなだけあってけしきがとてもきれいです",
+                "このやまは有名なだけあって景色がとてもきれいです",
+                "このやまは有名なだけあってけしきがとてもきれいです",
+                "このやまはゆうめいなだけあって景色がとてもきれいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この山は有名のだけあって、景色がとてもきれいです。"
+              ],
+              "feedback": "この山は有名なだけあって、景色がとてもきれいです。\n这座山不愧有名，景色非常美。\n「有名」是な形容词，接だけあって要用「な」：「有名なだけあって」，不能用「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:f27ea3e3f6d4596ea67fa507982448fb",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 12,
+                    "quote": "有名のだけあって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1250870:けしき:jmdict:1250870:sense:1",
+                  "word:jmdict:1302680:やま:jmdict:1302680:sense:1",
+                  "word:jmdict:1541620:ゆうめい:jmdict:1541620:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:dake_atte"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "sightseeing"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3497,6 +3735,21 @@
                 "meaning": "铃木（姓）"
               }
             ]
+          },
+          "8c38c283ad590fe493c8eccd68e77fbbf4042c8e75050a937b922c50820250ce": {
+            "background_glosses": []
+          },
+          "ade10f229404a79344cc1a0f139617ea1a406886af146f17e96f4961814eb737": {
+            "background_glosses": []
+          },
+          "dbce2876f45280edeb5110babc8176fb39fa44cbe57ad3a4ddf2e625a509600e": {
+            "background_glosses": []
+          },
+          "b0730d15f0005315dd52615571d43d3318547bfd6ab6ff8ec5eaa5c080422fd9": {
+            "background_glosses": []
+          },
+          "6ec6a8597f3a436a8cc0a7c1f8bfb464e4b41f090ac6b4d2f6943e25da2b78cf": {
+            "background_glosses": []
           }
         }
       }

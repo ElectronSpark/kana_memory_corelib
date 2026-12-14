@@ -2910,6 +2910,130 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "prompt": "雨の日は、タクシーに乗るのほうが楽です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "雨の日は、タクシーに乗るほうが楽です",
+              "accepted_answers": [
+                "雨の日は、タクシーに乗るほうが楽です",
+                "あめのひは、タクシーにのるほうがらくです",
+                "雨の日はタクシーに乗るほうがらくです",
+                "雨の日はタクシーにのるほうが楽です",
+                "雨の日はタクシーにのるほうがらくです",
+                "雨のひはタクシーに乗るほうが楽です",
+                "雨のひはタクシーに乗るほうがらくです",
+                "雨のひはタクシーにのるほうが楽です",
+                "雨のひはタクシーにのるほうがらくです",
+                "あめの日はタクシーに乗るほうが楽です",
+                "あめの日はタクシーに乗るほうがらくです",
+                "あめの日はタクシーにのるほうが楽です",
+                "あめの日はタクシーにのるほうがらくです",
+                "あめのひはタクシーに乗るほうが楽です",
+                "あめのひはタクシーに乗るほうがらくです",
+                "あめのひはタクシーにのるほうが楽です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "雨の日は、タクシーに乗るのほうが楽です。"
+              ],
+              "feedback": "雨の日は、タクシーに乗るほうが楽です。\n下雨天坐出租车更轻松。\n动词普通形后直接接ほう，不加の：「乗るほうが」；只有名词才用「のほうが」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:4ad9e0a6dfbbeb5cdab641c4cc734d80",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "quote": "乗るのほうが"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1076190:タクシー:jmdict:1076190:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1207230:らく:jmdict:1207230:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:comparison:hou"
+                ],
+                "reviewed": true,
+                "scenario_id": "bus_taxi"
+              }
+            },
+            {
+              "prompt": "この靴より、あの靴ほうが丈夫です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この靴より、あの靴のほうが丈夫です",
+              "accepted_answers": [
+                "この靴より、あの靴のほうが丈夫です",
+                "このくつより、あのくつのほうがじょうぶです",
+                "この靴よりあの靴のほうがじょうぶです",
+                "この靴よりあのくつのほうが丈夫です",
+                "この靴よりあのくつのほうがじょうぶです",
+                "このくつよりあの靴のほうが丈夫です",
+                "このくつよりあの靴のほうがじょうぶです",
+                "このくつよりあのくつのほうが丈夫です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この靴より、あの靴ほうが丈夫です。"
+              ],
+              "feedback": "この靴より、あの靴のほうが丈夫です。\n比起这双鞋，那双鞋更结实。\n名词后要先加の再接ほう：「靴のほうが」；只有动词才直接接ほう。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8e95e0ae2aac2dc5137b2d63e85e3dbc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "quote": "靴ほうが"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jobu:robust"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:comparison:hou"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "clothes_shopping"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3398,6 +3522,12 @@
             "background_glosses": []
           },
           "daaeb5e255d7f558cda886fa391e7fbbadf014ef475f844a07b85ea811115a10": {
+            "background_glosses": []
+          },
+          "1416a615ca699b859a133cc9c5c4d93056bb127b275271c5ff9557d53d3517ce": {
+            "background_glosses": []
+          },
+          "7c3e8f6e3ee65b151b3673f5800e6405953c8dcd9e8410a2d785df90e4a9c881": {
             "background_glosses": []
           }
         },

@@ -437,6 +437,52 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "げつようびに、本を買いました。",
+              "task": "选出标记词的写法。",
+              "answer": "月曜日",
+              "choices": [
+                "月曜日",
+                "今日",
+                "昨日",
+                "明日"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "月曜日": "げつようび 写作「月曜日」。",
+                "今日": "「今日」：读 きょう，是今天，和标出的假名读音不同。",
+                "昨日": "「昨日」：读 きのう，是昨天，和标出的假名读音不同。",
+                "明日": "「明日」：读 あした，是明天，和标出的假名读音不同。"
+              },
+              "feedback": "月曜日に、本を買いました。\n星期一买了书。\nげつようび 写作「月曜日」；「月」在这里读 げつ。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:95817519b01c7f6736c182d001be770e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "げつようび"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1255890:げつようび:jmdict:1255890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
             }
           ],
           "vocab_usage": [
@@ -682,6 +728,38 @@
                 "scenario_id": "daily_routine"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "月曜日",
+              "task": "写出对应的日语假名读音。",
+              "answer": "げつようび",
+              "accepted_answers": [
+                "げつようび"
+              ],
+              "strict": true,
+              "feedback": "「月曜日」的日语假名读音为「げつようび」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:8cfc281b0a3bec477e5182efa2f9587b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "月曜日"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1255890:げつようび:jmdict:1255890:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -698,10 +776,22 @@
             "background_glosses": []
           },
           "97f1bb50b95784126b8ea5e7cb536a329d35c983ed64186e7ac6f82efbf1fa1a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "月曜日": "正确：句中「げつようび」写作「月曜日」（星期一）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「げつようび」的写法。",
+              "金曜": "「金曜」读作「きんよう」（星期五；周五），不是「げつようび」的写法。",
+              "祝日": "「祝日」读作「しゅくじつ」（法定节假日），不是「げつようび」的写法。"
+            }
           },
           "21ac7bf125100abe6948d208d6d808b2ed9710d3b3f76bb79c9769e3dfa2f62c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "月曜日": "正确：句中「げつようび」写作「月曜日」（星期一）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「げつようび」的写法。",
+              "平日": "「平日」读作「へいじつ」（平日；工作日），不是「げつようび」的写法。",
+              "水曜": "「水曜」读作「すいよう」（星期三；周三），不是「げつようび」的写法。"
+            }
           },
           "2a35c02df066cdc347e294e2c40ef0f3b60e27e943cef947c1752e6207404d65": {
             "background_glosses": []
@@ -728,6 +818,12 @@
             "background_glosses": []
           },
           "13a2b44f267cca2c1b31eef2f10f2ddba965b53da5ebdca9c934dfd788c9f5b9": {
+            "background_glosses": []
+          },
+          "db372c233278f7b07f41bee01110186a6ea8aad17ca5f1344a33a5c6c2ce9073": {
+            "background_glosses": []
+          },
+          "6d09d0fed1df0ded711afebd9070cb6e8dfd29c0bdacf9184d1a0dc9230a88e4": {
             "background_glosses": []
           }
         },

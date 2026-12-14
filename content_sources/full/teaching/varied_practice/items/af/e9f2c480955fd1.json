@@ -2932,6 +2932,76 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "discussion_opinion"
               }
+            },
+            {
+              "prompt": "甘い物が嫌いわけではありませんが、今日はいいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "甘い物が嫌いなわけではありませんが、今日はいいです",
+              "accepted_answers": [
+                "甘い物が嫌いなわけではありませんが、今日はいいです",
+                "あまいものがきらいなわけではありませんが、きょうはいいです",
+                "甘い物が嫌いなわけではありませんがきょうはいいです",
+                "甘い物がきらいなわけではありませんが今日はいいです",
+                "甘い物がきらいなわけではありませんがきょうはいいです",
+                "甘いものが嫌いなわけではありませんが今日はいいです",
+                "甘いものが嫌いなわけではありませんがきょうはいいです",
+                "甘いものがきらいなわけではありませんが今日はいいです",
+                "甘いものがきらいなわけではありませんがきょうはいいです",
+                "あまい物が嫌いなわけではありませんが今日はいいです",
+                "あまい物が嫌いなわけではありませんがきょうはいいです",
+                "あまい物がきらいなわけではありませんが今日はいいです",
+                "あまい物がきらいなわけではありませんがきょうはいいです",
+                "あまいものが嫌いなわけではありませんが今日はいいです",
+                "あまいものが嫌いなわけではありませんがきょうはいいです",
+                "あまいものがきらいなわけではありませんが今日はいいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "甘い物が嫌いわけではありませんが、今日はいいです。"
+              ],
+              "feedback": "甘い物が嫌いなわけではありませんが、今日はいいです。\n我并不是讨厌甜食，只是今天就不用了。\nな形容词接わけではない要加「な」：嫌いなわけではありません。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:677752af5e398532c0ca3f2db574ded3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "嫌いわけ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:plain:copula",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1257240:きらい:jmdict:1257240:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:explanation:wakedehanai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3246,6 +3316,9 @@
             "background_glosses": []
           },
           "9e719e7d8326d9d6ad2d217c54fbd6eb8a378a8445188cf93cc4df01818731e3": {
+            "background_glosses": []
+          },
+          "f44c5d7087aa9e16c8e9e1c01660d9c2b6baa8e246ac221852e44f5277efff33": {
             "background_glosses": []
           }
         }

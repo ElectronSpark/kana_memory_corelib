@@ -337,6 +337,105 @@
                 "reviewed": true,
                 "scenario_id": "w83_rework"
               }
+            },
+            {
+              "prompt": "昨日は、かいものをしませんでした。",
+              "task": "选出标记词的写法。",
+              "answer": "買い物",
+              "choices": [
+                "買い物",
+                "荷物",
+                "料理",
+                "予約"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日は、買い物をしませんでした。\n昨天没去买东西。\nかいもの写作「買い物」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:6b0dffd9057ff1e44afcf5710228f3e9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "かいもの"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1195430:にもつ:jmdict:1195430:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589730:かいもの:jmdict:1589730:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              },
+              "option_notes": {
+                "買い物": "句中「かいもの」（买东西；购物）写作「買い物」。",
+                "荷物": "「荷物」读作「にもつ」，意思是“行李”，不搭配「をする」。",
+                "料理": "这个词读作「りょうり」，意思是“料理；做菜”，不是「かいもの」。",
+                "予約": "「予約」读作「よやく」，意思是“预约”，不是「かいもの」。"
+              }
+            },
+            {
+              "prompt": "かいものは、いつも駅の近くの店でします。",
+              "task": "选出标记词的写法。",
+              "answer": "買い物",
+              "choices": [
+                "買い物",
+                "荷物",
+                "写真"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "買い物": "句中「かいもの」（买东西；购物）写作「買い物」。",
+                "荷物": "「荷物」读作「にもつ」，意思是“行李”，不是「かいもの」。",
+                "写真": "「写真」读作「しゃしん」，意思是“照片”，不是「かいもの」。"
+              },
+              "feedback": "買い物は、いつも駅の近くの店でします。\n我总是在车站附近的店里买东西。\nかいもの写作「買い物」（【買物】较少用，读音仍为 かいもの）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:3edb1f6312c73b50bd4383b33278dce5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "かいもの"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589730:かいもの:jmdict:1589730:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "w83_rework"
+              }
             }
           ],
           "vocab_usage": [
@@ -615,6 +714,38 @@
                 "scenario_id": "shopping"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "買い物",
+              "task": "写出该词（名词“买东西；购物”（标准四拍读音））对应的日语平假名读音。",
+              "answer": "かいもの",
+              "accepted_answers": [
+                "かいもの"
+              ],
+              "strict": true,
+              "feedback": "「買い物」意思是“买东西；购物”，本课目标读音为「かいもの」。\n本课指定标准四拍读音「かいもの」（か・い・も・の：「買い（かい）」＋训读「物（もの）」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "ctx_9ce33fbe8469d86e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "買い物"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589730:かいもの:jmdict:1589730:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -658,6 +789,15 @@
             "background_glosses": []
           },
           "41af116f81d9bb04f13673016a0f53798268a444f4ab95038f5f0d448a90b6c1": {
+            "background_glosses": []
+          },
+          "7a0f5f69fedb8be8014fce7ecd70b4a1943e87f9e294a80e5bcb161d656e252f": {
+            "background_glosses": []
+          },
+          "3a13d1dfeafa2bdcee5fd70d108534e9358db6a34f37275658a04a59058610cb": {
+            "background_glosses": []
+          },
+          "3edb89bf7e6a976652f9ce7fffb96fee9ddaf0054084489b1432e058887d5e19": {
             "background_glosses": []
           }
         },

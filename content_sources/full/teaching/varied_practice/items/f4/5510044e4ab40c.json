@@ -183,6 +183,66 @@
                 "reviewed": true,
                 "example_id": "example:ae52bf0900777a7758cc57138b8fc994"
               }
+            },
+            {
+              "prompt": "子供が椅子からおちて、足が痛いです。",
+              "task": "选出标记词的写法。",
+              "answer": "落ちて",
+              "choices": [
+                "落ちて",
+                "降りて",
+                "開けて",
+                "閉めて"
+              ],
+              "option_notes": {
+                "落ちて": "正确：句中「おちて」写作「落ちて」（掉落；落下）。",
+                "降りて": "「降りて」读作「おりて」（下车；下交通工具），不是「おちて」的写法。",
+                "開けて": "「開けて」读作「あけて」（打开（门窗等）），不是「おちて」的写法。",
+                "閉めて": "「閉めて」读作「しめて」（关上（门窗等）），不是「おちて」的写法。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "子供が椅子から落ちて、足が痛いです。\n孩子从椅子上掉下来，腿很疼。\n句中「おちて」写作「落ちて」；「降りて」读「おりて」（下车；下交通工具），「開けて」读「あけて」（打开（门窗等）），「閉めて」读「しめて」（关上（门窗等））。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:29c9780e94761e4894178aaa5592d01f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "おちて"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "word:jmdict:1157070:いす:jmdict:1157070:sense:1",
+                  "word:jmdict:1202450:あける:jmdict:1202450:sense:1",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1404630:あし:jmdict:1404630:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1508590:しめる:jmdict:1508590:sense:1",
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "reviewed": true,
+                "example_id": "example:d684715874667893f056d05dda9996f9",
+                "scenario_id": "housework"
+              }
             }
           ],
           "vocab_usage": [
@@ -692,6 +752,123 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "おちる",
+              "task": "「おちる」在本课中的意思是？",
+              "answer": "掉落；落下",
+              "choices": [
+                "掉落；落下",
+                "弄掉；弄丢",
+                "上升；上去",
+                "下降；降低"
+              ],
+              "option_notes": {
+                "掉落；落下": "正确：「おちる」（落ちる）在本课中的意思是“掉落；落下”。",
+                "弄掉；弄丢": "对应他动词“把……弄掉”是「落とす（おとす）」。",
+                "上升；上去": "“上升”是「上がる（あがる）」。",
+                "下降；降低": "“下降”是「下がる（さがる）」。"
+              },
+              "feedback": "おちる＝落ちる（掉落；落下）\n例：花が下に落ちます。（花落下来。）\n一段自动词，读「おちる」（ます形「落ちます」），表物体自然掉落或考试落榜。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:fe12e2fd0cadda65785df15c9b05504d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "おちる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1548550:おちる:jmdict:1548550:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "紙が下におちました。",
+              "task": "句中「おちました」在本课中的意思是？",
+              "answer": "掉落；落下",
+              "choices": [
+                "掉落；落下",
+                "弄掉；弄丢",
+                "上升；上去",
+                "下降；降低"
+              ],
+              "option_notes": {
+                "掉落；落下": "正确：「おちる」（落ちる）在本课中的意思是“掉落；落下”。",
+                "弄掉；弄丢": "对应他动词“把……弄掉”是「落とす（おとす）」。",
+                "上升；上去": "“上升”是「上がる（あがる）」。",
+                "下降；降低": "“下降”是「下がる（さがる）」。"
+              },
+              "feedback": "紙が下におちました。\n纸掉下来了。\n「おちる」（写作「落ちる」）在本课中表示“掉落；落下”。一段自动词，读「おちる」（ます形「落ちます」），表物体自然掉落或考试落榜。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:96cccb84347484e8a03be50b3abd3f55",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "おちました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1548550:おちる:jmdict:1548550:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "落ちる",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "おちる",
+              "accepted_answers": [
+                "おちる"
+              ],
+              "strict": true,
+              "feedback": "「落ちる」意思是“掉落；落下”，本课目标读音为「おちる」。\n共 3 拍（お・ち・る）：上一段自动词，「落（お）」＋「ちる」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:8c082b9cd411faf9eead442ba7f58476",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "落ちる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1548550:おちる:jmdict:1548550:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -757,6 +934,18 @@
             ]
           },
           "6fad56df7267fb43cc0eb76e0c153d329c250fe5c5a868e3abc413d3525c4d2e": {
+            "background_glosses": []
+          },
+          "4d130d8d46878e0f55040f6e1ce4d0ca9d1413454a906ffb84c410c76794e812": {
+            "background_glosses": []
+          },
+          "0532a54746dc883788ad064767961ee895825468840f5462d6819b306d7cfff0": {
+            "background_glosses": []
+          },
+          "5b110b97c386e5e7259bc08894d84e85ff30bcf8fece8db104ee36a7662fea88": {
+            "background_glosses": []
+          },
+          "34d65a1148e9e37e872c485ea8cd9bec63002c4866fa717a496cec5e47b5fe13": {
             "background_glosses": []
           }
         },

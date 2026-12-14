@@ -42,6 +42,53 @@
                 "reviewed": true,
                 "scenario_id": "travel_hotel"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "駅へ行くとちゅうで友達に会いました。",
+              "task": "句中「とちゅう」在本课中的意思是？",
+              "answer": "路上；途中",
+              "choices": [
+                "路上；途中",
+                "最初；开始",
+                "最后；末尾",
+                "附近"
+              ],
+              "option_notes": {
+                "路上；途中": "正确：「とちゅう」（途中）在本课中的意思是“路上；途中”。",
+                "最初；开始": "“最初”是「最初（さいしょ）」。",
+                "最后；末尾": "“最后”是「最後（さいご）」。",
+                "附近": "“附近”是「近く（ちかく）」。"
+              },
+              "feedback": "駅へ行くとちゅうで友達に会いました。\n在去车站的路上遇到了朋友。\n「とちゅう」（写作「途中」）在本课中表示“路上；途中”。读音读「とちゅう」（末尾拗长音「ちゅう」），指路途中间或做某事的中途（駅の途中で）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:f876d084433e4ec54349317722b02795",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "とちゅう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1582200:とちゅう:jmdict:1582200:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_orthography": [
@@ -505,6 +552,52 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "話の（　）で、田中さんが帰りました。",
+              "task": "补全句子：话说到一半，田中回去了。（可以可用汉字或平假名作答）",
+              "answer": "途中",
+              "accepted_answers": [
+                "途中",
+                "とちゅう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "話の途中で、田中さんが帰りました。\n话说到一半，田中回去了。\n“在……的中途”用「〜の途中で」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:b08533ff76604f22a7afd9e8a0e1df15",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1582200:とちゅう:jmdict:1582200:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              }
             }
           ],
           "vocab_reading": [
@@ -590,6 +683,40 @@
                 "scenario_id": "family_home"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "路上；途中",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "とちゅう",
+              "accepted_answers": [
+                "とちゅう"
+              ],
+              "choices": [],
+              "feedback": "途中：とちゅう\n「途」是短音「と」，「中」是拗长音「ちゅう」→「とちゅう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:c832b379983b3567747be934341e8c90",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "路上；途中"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1582200:とちゅう:jmdict:1582200:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -603,7 +730,13 @@
             }
           },
           "d26ad3bab1c72692791f6848a9650fd851de1630c97d48a8f9184b9a6fd37537": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "途中": "正确：句中「とちゅう」写作「途中」（路上；途中）。",
+              "最後": "「最後」读作「さいご」（最后；末尾），不是「とちゅう」的写法。",
+              "予定": "「予定」读作「よてい」（预定安排；计划），不是「とちゅう」的写法。",
+              "時刻": "「時刻」读作「じこく」（时刻；时间点），不是「とちゅう」的写法。"
+            }
           },
           "871a7a0bddeca077323a22dfbaf5aa5159a1f1e9950318110c7cda127c086437": {
             "background_glosses": []
@@ -621,7 +754,13 @@
             "background_glosses": []
           },
           "994f40db93520ef043c53fa523c7af2a91d39a0989a2e85b7e607904866be983": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "途中": "正确：句中「とちゅう」写作「途中」（路上；途中）。",
+              "最後": "「最後」读作「さいご」（最后；末尾），不是「とちゅう」的写法。",
+              "場所": "「場所」读作「ばしょ」（地方；地点），不是「とちゅう」的写法。",
+              "理由": "「理由」读作「りゆう」（理由；原因），不是「とちゅう」的写法。"
+            }
           },
           "44f92bed20acb6d8a0719903d9e195ce66a1662565475fa5b8be25cf87342e8e": {
             "background_glosses": []
@@ -636,6 +775,21 @@
             "background_glosses": []
           },
           "36de8f93ddf47ab9b46193b6a3b2f6f0df0573c4c77048af7d33ca1237945c5e": {
+            "background_glosses": [],
+            "option_notes": {
+              "途中": "正确：句中「とちゅう」写作「途中」（路上；途中）。",
+              "最後": "「最後」读作「さいご」（最后；末尾），不是「とちゅう」的写法。",
+              "予約": "「予約」读作「よやく」（预约；预订），不是「とちゅう」的写法。",
+              "時間": "「時間」读作「じかん」（时间），不是「とちゅう」的写法。"
+            }
+          },
+          "4e1c47ab70ec662a2e4ec2c4c9f34eeb14ffaf97d06e627b16876bf2714d9483": {
+            "background_glosses": []
+          },
+          "730b548e8d3b2141ea964ee183374d4f11917c96a1a7675a9cf44dace13f8f9c": {
+            "background_glosses": []
+          },
+          "e066951d64532741622775bb57107f3a6474dcacc8ee50ade24fa673cb95cf00": {
             "background_glosses": []
           }
         }

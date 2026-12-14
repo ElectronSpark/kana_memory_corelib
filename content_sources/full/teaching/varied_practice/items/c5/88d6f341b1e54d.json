@@ -42,6 +42,53 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "子供が外でないています。",
+              "task": "句中「ないています」在本课中的意思是？",
+              "answer": "哭；哭泣",
+              "choices": [
+                "哭；哭泣",
+                "笑",
+                "生气；发怒",
+                "唱（歌）"
+              ],
+              "option_notes": {
+                "哭；哭泣": "正确：「なく」（泣く）在本课中的意思是“哭；哭泣”。",
+                "笑": "反义词“笑”是「笑う（わらう）」。",
+                "生气；发怒": "“生气”是「怒る（おこる）」。",
+                "唱（歌）": "“唱歌”是「歌う（うたう）」。"
+              },
+              "feedback": "子供が外でないています。\n孩子在外面哭。\n「なく」（写作「泣く」）在本课中表示“哭；哭泣”。五段自动词，读训读「なく」（写「泣く」专指人流泪哭泣；鸟兽虫鸣叫写同音「鳴く」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:33542930f46171e9c7847df35ae54a67",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "ないています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masu",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1229840:なく:jmdict:1229840:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_orthography": [
@@ -610,6 +657,102 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "弟は、テストが悪かったので、部屋で（　）。",
+              "task": "用本课表示“哭”的单词补全（可用汉字或平假名作答）。",
+              "answer": "泣きました",
+              "accepted_answers": [
+                "泣きました",
+                "なきました",
+                "泣いた",
+                "ないた",
+                "泣いています",
+                "ないています",
+                "泣いている",
+                "ないている",
+                "泣いてる",
+                "ないてる",
+                "泣いていました",
+                "ないていました",
+                "泣いていた",
+                "ないていた",
+                "泣いてた",
+                "ないてた"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "弟は、テストが悪かったので、部屋で泣きました。\n弟弟考试没考好，在房间里哭了。\n「泣く」＝哭。哭过了用「泣きました／泣いた」，正在哭用「泣いています／泣いてる」，都可以。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:8c7014277beeaf9cbee24e989ea80587",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:node",
+                  "grammar:topic:wa",
+                  "word:jmdict:1079760:テスト:jmdict:1079760:sense:1",
+                  "word:jmdict:1151260:わるい:jmdict:1151260:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1229840:なく:jmdict:1229840:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "泣く",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "なく",
+              "accepted_answers": [
+                "なく"
+              ],
+              "strict": true,
+              "feedback": "「泣く」意思是“哭；哭泣”，本课目标读音为「なく」。\n共 2 拍（な・く）：「泣（な）」＋词尾「く」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:072cbfdcad382754e82ae2c0801b803d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "泣く"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1229840:なく:jmdict:1229840:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -624,7 +767,13 @@
             }
           },
           "cbe6c954a8330647e9dc2758cb8d21fc6b8d198af9ce49fef67599ffc5ebf2e1": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "泣く": "正确：句中「なく」写作「泣く」（哭；哭泣）。",
+              "置く": "「置く」读作「おく」（放置），不是「なく」的写法。",
+              "書く": "「書く」读作「かく」（写），不是「なく」的写法。",
+              "聞く": "「聞く」读作「きく」（听），不是「なく」的写法。"
+            }
           },
           "847998ef99e3ad5deb238c48d8e33637e244c737eccaac87a4c7c57c11bf1294": {
             "background_glosses": []
@@ -654,9 +803,24 @@
             "background_glosses": []
           },
           "4b10b8f7c042964760a8a1415df36462b48d293b88479458cbedcbb259086214": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "書きました": "「書きました」读作「かきました」（写），不是「なきました」的写法。",
+              "聞きました": "「聞きました」读作「ききました」（听），不是「なきました」的写法。",
+              "歩きました": "「歩きました」读作「あるきました」（步行；走路），不是「なきました」的写法。",
+              "泣きました": "正确：句中「なきました」写作「泣きました」（哭；哭泣）。"
+            }
           },
           "7dc0635590b28dd5798359236ee617c883fba56218d5e216ac2128d6936d306b": {
+            "background_glosses": []
+          },
+          "0d5f9ddc2cb37b4e55268d581416cd8c583759b87eecf58f1e41deeb8255750e": {
+            "background_glosses": []
+          },
+          "38e6c77dd05706ce602057aa5a187eec3e521e3aec34ccb839e3de981a83da5a": {
+            "background_glosses": []
+          },
+          "317ca1daaddb6fc591566bda4b0cbbf414b8c025fc6660991b655d401001597a": {
             "background_glosses": []
           }
         },

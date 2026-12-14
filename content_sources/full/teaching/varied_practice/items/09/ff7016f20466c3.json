@@ -1717,6 +1717,55 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "彼女は日本に五年住んでいたので、日本語がよく分かる（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "はずです",
+              "choices": [
+                "はずです",
+                "つもりです",
+                "ところです",
+                "わけです"
+              ],
+              "feedback": "根据可靠依据（“她在日本住过五年”）作出合乎情理的推断（“按理说应该很懂日语”）用「はずです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:3d19bb18494c8272760a368a6106e9b2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:reason:node",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1268060:ご:jmdict:1268060:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1483150:かのじょ:jmdict:1483150:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1",
+                  "word:jmdict:2084840:ねん:jmdict:2084840:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expectation:hazu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2194,6 +2243,51 @@
               },
               "hint": "田中周末按理没有安排，约约看吧。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "今日は休みだから、 ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "今日は休みだから、銀行は開いていないはずです。",
+              "choices": [
+                "今日は休みだから、",
+                "銀行は",
+                "開いていない",
+                "はずです。"
+              ],
+              "strict": true,
+              "feedback": "「今日は休みだから、銀行は開いていないはずです」：根据今天放假这一客观事实推断银行理应没开门。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:912764046c7e269e8d0e73b07c402876",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "今日は休みだから、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:plain:copula",
+                  "grammar:reason:kara",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1243490:ぎんこう:jmdict:1243490:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expectation:hazu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2292,6 +2386,72 @@
             {
               "prompt": "財布は鞄の中に入れたのはずです。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "財布は鞄の中に入れたはずです",
+              "accepted_answers": [
+                "財布は鞄の中に入れたはずです",
+                "さいふはかばんのなかにいれたはずです",
+                "財布は鞄の中にいれたはずです",
+                "財布は鞄のなかに入れたはずです",
+                "財布は鞄のなかにいれたはずです",
+                "財布はかばんの中に入れたはずです",
+                "財布はかばんの中にいれたはずです",
+                "財布はかばんのなかに入れたはずです",
+                "財布はかばんのなかにいれたはずです",
+                "さいふは鞄の中に入れたはずです",
+                "さいふは鞄の中にいれたはずです",
+                "さいふは鞄のなかに入れたはずです",
+                "さいふは鞄のなかにいれたはずです",
+                "さいふはかばんの中に入れたはずです",
+                "さいふはかばんの中にいれたはずです",
+                "さいふはかばんのなかに入れたはずです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "財布は鞄の中に入れたのはずです。"
+              ],
+              "feedback": "財布は鞄の中に入れたはずです。\n钱包应该是放进包里了。\n动词直接接はず：「入れたはず」，不加の；の只用在名词后面。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:38d8d5a917544e74607fff05c6ee54af",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "入れたのはず"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:location:relative",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expectation:hazu"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "財布は鞄の中に入れたのはずです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "財布は鞄の中に入れたはずです",
               "accepted_answers": [
                 "財布は鞄の中に入れたはずです",
@@ -2755,6 +2915,15 @@
             "background_glosses": []
           },
           "97306c7a84743f81aaf1e2f5020403e7b53ab64f7f5b4ec3beb381cb6901fa91": {
+            "background_glosses": []
+          },
+          "e7637ef682a418c3923e5bddc530a3e1284e74e153ed157a68834b5c64346067": {
+            "background_glosses": []
+          },
+          "c13753d05c2f5c93f44a9c1324db0cfe5efe91849095e7053a0f35b6da393b7e": {
+            "background_glosses": []
+          },
+          "7fe245ff03654bbee21b99961584b0a5a8cda80115e2b854f14c8b2fd57db387": {
             "background_glosses": []
           }
         }

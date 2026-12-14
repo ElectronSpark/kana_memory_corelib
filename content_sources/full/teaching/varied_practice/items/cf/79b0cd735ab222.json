@@ -254,6 +254,85 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "家から駅まで歩きます。",
+              "task": "句中「歩きます（原形：歩く）」在本课中的意思是？",
+              "answer": "步行；走路",
+              "choices": [
+                "步行；走路",
+                "奔跑；行驶",
+                "乘坐（交通工具）",
+                "回家；回去"
+              ],
+              "feedback": "家から駅まで歩きます。\n我从家步行到车站。\n「歩く（あるく）」是五段自动词“步行、走路”，ます形为「歩きます」；注意日语「走る（はしる）」才是“跑”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_word_meaning",
+                "context_id": "context:5d76eb5676d1ea069ed3c2bafe1a02a2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 10,
+                    "quote": "歩きます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "あるく",
+              "task": "「あるく」在本课中的意思是？",
+              "answer": "步行；走路",
+              "choices": [
+                "步行；走路",
+                "工作；劳动",
+                "等待",
+                "乘坐；上车"
+              ],
+              "option_notes": {
+                "步行；走路": "正确：「あるく」（歩く）在本课中的意思是“步行；走路”。",
+                "工作；劳动": "“工作”是「働く（はたらく）」。",
+                "等待": "“等待”是「待つ（まつ）」。",
+                "乘坐；上车": "“乘坐”是「乗る（のる）」。"
+              },
+              "feedback": "あるく＝歩く（步行；走路）\n例：家から駅まで歩きます。（从家步行到车站。）\n五段自动词，读训读「あるく」（ます形「歩きます」、て形イ音便「歩いて」＝步行）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:c0d1854504c71d171b7c112f1070ccce",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "あるく"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -2159,6 +2238,271 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "毎朝、家から駅まで（　）。",
+              "task": "填入本课动词“步行；走路”的礼貌非过去形（ます形，可用汉字或平假名）。",
+              "answer": "歩きます",
+              "accepted_answers": [
+                "歩きます",
+                "あるきます"
+              ],
+              "choices": [],
+              "feedback": "毎朝、家から駅まで歩きます。\n每天早上从家步行到车站。\n五段动词「歩く（あるく）」词尾「く」变い段「き」加「ます」→「歩きます（あるきます）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "polite_form_completion",
+                "context_id": "context:3e54564d6a2dd6768796be91d9cb33d7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "毎朝、公園を（　）。",
+              "task": "用本课表示“走路”的单词补全（可用汉字或平假名作答）。",
+              "answer": "歩く",
+              "accepted_answers": [
+                "歩く",
+                "あるく",
+                "歩きます",
+                "あるきます",
+                "歩いた",
+                "あるいた",
+                "歩きました",
+                "あるきました",
+                "歩いている",
+                "歩いています",
+                "歩いてる",
+                "歩いてます",
+                "あるいている",
+                "あるいています",
+                "あるいてる",
+                "あるいてます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "毎朝、公園を歩く。\n我每天早晨在公园里走路。\n「歩く」＝步行；走路。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:86ec5d0f3ee955054295b53c1481a3e3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "庭で遊んだ後、家族で川のそばを（　）。",
+              "task": "用本课表示“走路”的单词补全（可用汉字或平假名作答）。",
+              "answer": "歩きました",
+              "accepted_answers": [
+                "歩きました",
+                "あるきました",
+                "歩いた",
+                "あるいた",
+                "歩く",
+                "歩きます",
+                "歩いている",
+                "歩いています",
+                "歩いてる",
+                "歩いてます",
+                "あるく",
+                "あるきます",
+                "あるいている",
+                "あるいています",
+                "あるいてる",
+                "あるいてます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "庭で遊んだ後、家族で川のそばを歩きました。\n在院子里玩耍后，我们一家沿着河边走了走。\n「歩く」→「歩きました」：礼貌过去式。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a001fb5c2ffa47ed92b51f0842e89e62",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:plain:copula",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1390020:かわ:jmdict:1390020:sense:1",
+                  "word:jmdict:1436130:にわ:jmdict:1436130:sense:1",
+                  "word:jmdict:1542160:あそぶ:jmdict:1542160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "遊ぶ場所に着くまで、子供とゆっくり（　）。",
+              "task": "用本课表示“走路”的单词补全（可用汉字或平假名作答）。",
+              "answer": "歩きます",
+              "accepted_answers": [
+                "歩きます",
+                "あるきます",
+                "歩く",
+                "あるく",
+                "歩いた",
+                "あるいた",
+                "歩きました",
+                "あるきました",
+                "歩いている",
+                "歩いています",
+                "歩いてる",
+                "歩いてます",
+                "あるいている",
+                "あるいています",
+                "あるいてる",
+                "あるいてます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "遊ぶ場所に着くまで、子供とゆっくり歩きます。\n到玩耍的地方之前，我会陪孩子慢慢走。\n「歩く」→「歩きます」：礼貌非过去式。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:bd0ffb7628f64ddaac45b6cb412cf5b2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_to:companionship",
+                  "grammar:relative:verb_noun",
+                  "word:jmdict:1013050:ゆっくり:jmdict:1013050:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1422970:つく:jmdict:1422970:sense:1",
+                  "word:jmdict:1542160:あそぶ:jmdict:1542160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "昨日は、ちょっと（　）。",
+              "task": "用本课表示“走路（礼貌体过去）”的单词补全（可用汉字或平假名作答）。",
+              "answer": "歩きました",
+              "accepted_answers": [
+                "歩きました",
+                "あるきました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日は、ちょっと歩きました。\n昨天稍微走了走路。\n礼貌过去形「歩きました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:ae8267744f6fae74cebece45d4e64b32",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "vocab_orthography": [
@@ -2711,6 +3055,57 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "今日は外で遊べないので、部屋の中をあるくゲームをしました。",
+              "task": "选出标记词的写法。",
+              "choices": [
+                "歩く",
+                "書く",
+                "着く",
+                "聞く"
+              ],
+              "feedback": "今日は外で遊べないので、部屋の中を歩くゲームをしました。\n今天不能在外面玩，我们就在屋里玩了走路的游戏。\nあるく写作「歩く」；書く＝かく，着く＝つく，聞く＝きく。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "歩く",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:16e2012980bb18e9d49ba9c8515da911",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "あるく"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1422970:つく:jmdict:1422970:sense:1",
+                  "word:jmdict:1542160:あそぶ:jmdict:1542160:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "housework"
+              },
+              "option_notes": {
+                "歩く": "正确：句中「あるく」写作「歩く」（步行；走路）。",
+                "書く": "「書く」读作「かく」（写），不是「あるく」的写法。",
+                "着く": "「着く」读作「つく」（到达），不是「あるく」的写法。",
+                "聞く": "「聞く」读作「きく」（听），不是「あるく」的写法。"
+              }
             }
           ],
           "vocab_recall": [
@@ -2881,6 +3276,227 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "歩く",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "あるく",
+              "accepted_answers": [
+                "あるく"
+              ],
+              "strict": true,
+              "feedback": "「歩く」意思是“步行；走路”，本课目标读音为「あるく」。\n共 3 拍（あ・る・く）：汉字「歩」在此对应两拍「ある」，接词尾「く」读「あるく」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:25db8c915191220edfe3eabaade516ad",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "歩く"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "听到的动作词是什么意思？",
+              "audio_text": "あるく",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "步行；走路",
+              "choices": [
+                "步行；走路",
+                "跑步",
+                "买东西",
+                "写字"
+              ],
+              "feedback": "歩く（あるく）：步行；走路（五段动词，ます形「歩きます」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:22161f50b9df6b3e016e4dda844151a5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "listening_comprehension": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "听句子回答：说话人早上怎么去学校？",
+              "audio_text": "朝は家から学校まで歩きます。",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "从家步行去学校",
+              "choices": [
+                "从家步行去学校",
+                "从学校走回家",
+                "早上不去学校",
+                "坐电车去车站"
+              ],
+              "feedback": "朝は家から学校まで歩きます。\n早上从家步行到学校。\n「家から」（起点）＋「学校まで」（终点）＋句尾「歩きます」（步行）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "unseen_short_sentence_listening",
+                "context_id": "context:40dbbb489f024593b5b04918822f108e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "听未练过的新短句回答：说话人昨天步行去车站了吗？",
+              "audio_text": "昨日は雨でしたから、駅まで歩きませんでした。",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "没有步行去车站（因为下雨）",
+              "choices": [
+                "没有步行去车站（因为下雨）",
+                "冒雨走到了车站",
+                "今天打算走去车站",
+                "昨天没下雨所以走路去了"
+              ],
+              "feedback": "昨日は雨でしたから、駅まで歩きませんでした。\n因为昨天下雨，所以没有步行去车站。\n句尾「歩きませんでした」锁定“昨天没有走”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "unseen_short_sentence_listening",
+                "context_id": "context:7cd730cc61f2d1ef41034d52ea6d75cc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 3
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "听句子回答：说话人和母亲从哪里步行到哪里？",
+              "audio_text": "母と公園から家まで歩きました。",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "从公园步行回家",
+              "choices": [
+                "从公园步行回家",
+                "从家里步行去公园",
+                "坐电车从公园回家",
+                "没有步行回家"
+              ],
+              "feedback": "母と公園から家まで歩きました。\n和母亲从公园走回了家。\n「公園から」标起点“从公园”，「家まで」标终点“到家”，「歩きました」表步行了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "unseen_short_sentence_listening",
+                "context_id": "context:8b94f47c7fb4159a8d0f8971b3375cc9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -3018,13 +3634,31 @@
             }
           },
           "0a8f4b0f390118d0de80a3ef74684dcb6e9fd905c087ddce101b02e3aa39b1e6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "歩く": "正确：句中「あるく」写作「歩く」（步行；走路）。",
+              "書く": "「書く」读作「かく」（写），不是「あるく」的写法。",
+              "聞く": "「聞く」读作「きく」（听），不是「あるく」的写法。",
+              "行く": "「行く」读作「いく」（去），不是「あるく」的写法。"
+            }
           },
           "5bda4c62dc2d9cde69a0b1f418072453646c48fe29c30fd08c7bba87979e7b3b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "歩く": "正确：句中「あるく」写作「歩く」（步行；走路）。",
+              "書く": "「書く」读作「かく」（写），不是「あるく」的写法。",
+              "聞く": "「聞く」读作「きく」（听），不是「あるく」的写法。",
+              "行く": "「行く」读作「いく」（去），不是「あるく」的写法。"
+            }
           },
           "6b884178fff7937edc16a5bb2e3dd2ecc993b76e645d61e5f6fea8773fc6c6fc": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "歩きます": "正确：句中「あるきます」写作「歩きます」（步行；走路）。",
+              "書きます": "「書きます」读作「かきます」（写），不是「あるきます」的写法。",
+              "聞きます": "「聞きます」读作「ききます」（听），不是「あるきます」的写法。",
+              "行きます": "「行きます」读作「いきます」（去），不是「あるきます」的写法。"
+            }
           },
           "2118872315009d3170591edf868a667a756354fe9cbf1b2e2da0b66b1ccab68c": {
             "background_glosses": []
@@ -3075,10 +3709,22 @@
             "background_glosses": []
           },
           "6116a70e5de0e05482f99b1982a5d1d0f808f0d528350609e0d4f73791bf38a3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "書きます": "「書きます」读作「かきます」（写），不是「あるきます」的写法。",
+              "聞きます": "「聞きます」读作「ききます」（听），不是「あるきます」的写法。",
+              "行きます": "「行きます」读作「いきます」（去），不是「あるきます」的写法。",
+              "歩きます": "正确：句中「あるきます」写作「歩きます」（步行；走路）。"
+            }
           },
           "e79b179c431618e2fbae5b7b50452dbf9b4a62cd8629920dd1a42a069367e4f4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "書きます": "「書きます」读作「かきます」（写），不是「あるきます」的写法。",
+              "聞きます": "「聞きます」读作「ききます」（听），不是「あるきます」的写法。",
+              "行きます": "「行きます」读作「いきます」（去），不是「あるきます」的写法。",
+              "歩きます": "正确：句中「あるきます」写作「歩きます」（步行；走路）。"
+            }
           },
           "8d72d8c6ff23fd4c76c42a6ebd6659d49bcf0f245e806e36cf6689704bd403de": {
             "background_glosses": []
@@ -3154,6 +3800,93 @@
           },
           "120dca70d2cf756295a7d257c3894bae09e215fe3412654cc08c6919e43448dd": {
             "background_glosses": []
+          },
+          "9ccef8bbf8d7bb30fc58fbd6e7163a52ec642b02e33ad90637335e0497ac86ce": {
+            "background_glosses": []
+          },
+          "efca05741f08fc17267f1c8b69640237b26c241efa1beaec62a6c022ebcd3f23": {
+            "background_glosses": []
+          },
+          "9d9464d508b98412059ac7d71159578557933d5d84f9e1d400552b740e2a162e": {
+            "background_glosses": []
+          },
+          "71bae9f6971fb92e78676bc7ff3c64b1de093f1c7ee957fd0325b0be1b30c776": {
+            "background_glosses": []
+          },
+          "61d862faa3f68495630e4bff24c6d53bc52926057354ca07c8c631ad3de38c8c": {
+            "background_glosses": []
+          },
+          "fb3de15468d43e32adc6e951339da1691c2df5541687bb25e37f6bdb890b1632": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "毎朝",
+                "reading": "まいあさ",
+                "meaning": "每天早上",
+                "target_id": "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+              },
+              {
+                "start": 3,
+                "end": 5,
+                "surface": "公園",
+                "reading": "こうえん",
+                "meaning": "公园",
+                "target_id": "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1"
+              }
+            ]
+          },
+          "b7ad172201c9238985a184ae40f71cd6c594670ed09727255ceee5978be872a8": {
+            "background_glosses": []
+          },
+          "8fa2c2976055ee8fd6042d58d869b1cc18f2ddb37033e905aed3bf4a4f448e3a": {
+            "background_glosses": []
+          },
+          "47b774f7d645ce19100970729db03d45d81a79b5a020d3bd3721a5b1e71b01c0": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "昨日",
+                "reading": "きのう",
+                "meaning": "昨天",
+                "target_id": "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+              },
+              {
+                "start": 4,
+                "end": 8,
+                "surface": "ちょっと",
+                "reading": "ちょっと",
+                "meaning": "一点",
+                "target_id": "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1"
+              }
+            ]
+          },
+          "a2d2491614f19d13d8b81856b96ddc9547bfdf601c0bf27fcbc7556582909239": {
+            "background_glosses": [],
+            "option_notes": {
+              "从公园步行回家": "起点「公園から」到终点「家まで」，句尾「歩きました」表示步行。",
+              "从家里步行去公园": "起点与终点听反了：「公園から家まで」是从公园到家，不是从家到公园。",
+              "坐电车从公园回家": "句尾动词是「歩きました」（步行），没有坐电车。",
+              "没有步行回家": "句尾是肯定过去「歩きました」，不是否定「歩きませんでした」。"
+            }
+          },
+          "58777f505f91beb8896a90e37ac18c7f96cbdb2afa5c5f2544d01885506e71b7": {
+            "background_glosses": []
+          },
+          "3cb2010d9d41e66b43c8830804fe19063bb1acf0f15b2fd5760a4aef291c7ce9": {
+            "background_glosses": []
+          },
+          "a755e2e84f280763d45dde072930176725cd753b601fdc66306beb2216c08c56": {
+            "background_glosses": [
+              {
+                "start": 20,
+                "end": 23,
+                "surface": "ゲーム",
+                "reading": "ゲーム",
+                "meaning": "游戏"
+              }
+            ]
           }
         },
         "history": {

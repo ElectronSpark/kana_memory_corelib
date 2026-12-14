@@ -829,6 +829,90 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "advice_worries"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "今から走って行ったところで、十時の電車にはもう乗れません。",
+              "task": "句中「走って行ったところで」表达什么判断？",
+              "answer": "就算现在跑着赶过去也无济于事（反正已经赶不上十点的电车了）",
+              "choices": [
+                "就算现在跑着赶过去也无济于事（反正已经赶不上十点的电车了）",
+                "刚跑到车站门口的时候正好十点钟",
+                "只要现在跑过去就一定能坐上电车",
+                "在跑去车站的半路上接到了电话"
+              ],
+              "feedback": "今から走って行ったところで、十時の電車にはもう乗れません。\n就算现在跑过去，也已经坐不上十点的电车了。\n「Vた形＋ところで＋否定/消极结论」表徒劳假定“即便做了也白搭、无济于事”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:27f08a20bae79e7dcfb0f5d8f013e4fd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 13,
+                    "quote": "行ったところで"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1402540:はしる:jmdict:1402540:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ta_tokorode"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "終わったことを今から考えたところで、結果は変わりません。",
+              "task": "句中「考えたところで、結果は変わりません」是什么意思？",
+              "answer": "已经结束的事就算现在再去想也没用，结果不会改变",
+              "choices": [
+                "已经结束的事就算现在再去想也没用，结果不会改变",
+                "正打算现在开始认真思考刚才的结果",
+                "多亏认真思考了过去的事，结果改变了",
+                "在思考结束的那一瞬间结果发生了变化"
+              ],
+              "feedback": "終わったことを今から考えたところで、結果は変わりません。\n已经结束的事，就算现在再去想也于事无补，结果不会改变。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:fdc91984c43eb471b28baa5ccabb49f3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 17,
+                    "quote": "考えたところで"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1254690:けっか:jmdict:1254690:sense:1",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1510790:かわる:jmdict:1510790:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ta_tokorode"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1970,6 +2054,143 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "trouble_apology"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "今から急いだ（　）、約束の時間にはもう着けません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ところで",
+              "choices": [
+                "ところで",
+                "おかげで",
+                "とたんに",
+                "ばかりに"
+              ],
+              "feedback": "「动词た形＋ところで」后接否定或消极判断，表示“就算现在赶去，也已经赶不上约定时间了（徒劳无功）”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:f00acc9f4fe5b8dede80b999c13781be",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1228650:いそぐ:jmdict:1228650:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1422970:つく:jmdict:1422970:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ta_tokorode"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "あの人に（　）ところで、いい方法は見つからないでしょう。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "相談した",
+              "choices": [
+                "相談した",
+                "相談する",
+                "相談して",
+                "相談しない"
+              ],
+              "feedback": "「～たところで」必须接在**动词た形**（「相談した」）之后，表示“即便去请教他，恐怕也找不到好办法”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:5f7265b0295352157df5abf4d7603837",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:inference:darou",
+                  "grammar:particle_ni:recipient",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:ta",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1517090:ほうほう:jmdict:1517090:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1604550:みつかる:jmdict:1604550:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ta_tokorode"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "終わったことを一人で心配した（　）、結果は変わりません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ところで",
+              "choices": [
+                "ところで",
+                "おかげで",
+                "とおりに",
+                "最中に"
+              ],
+              "feedback": "「心配したところで、結果は変わりません」表示对已结束的事再怎么独自担心，结果也不会改变。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:981434aeab47f110e673b8acb7e653ad",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:ta",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1254690:けっか:jmdict:1254690:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1360930:しんぱい:jmdict:1360930:sense:1",
+                  "word:jmdict:1510790:かわる:jmdict:1510790:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ta_tokorode"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2504,6 +2725,53 @@
               },
               "hint": "就算跑过去，也已经赶不上末班车了。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "今から ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "今から彼に聞いたところで、本当の理由は分からないでしょう。",
+              "choices": [
+                "今から",
+                "彼に聞いたところで、",
+                "本当の理由は",
+                "分からないでしょう。"
+              ],
+              "strict": true,
+              "feedback": "「今から彼に聞いたところで、本当の理由は分からないでしょう」：用「た形＋ところで」引出“即便问了也无济于事”的消极结论。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:b59eed9374fb1ee6d9938f5f6f89c81c",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "今から ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:inference:darou",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:ta",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1550140:りゆう:jmdict:1550140:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ta_tokorode"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2874,6 +3142,93 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "advice_worries"
               }
+            },
+            {
+              "prompt": "一人で考えたところに、答えは出ないと思います。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "一人で考えたところで、答えは出ないと思います",
+              "accepted_answers": [
+                "一人で考えたところで、答えは出ないと思います",
+                "ひとりでかんがえたところで、こたえはでないとおもいます",
+                "一人で考えたところで答えは出ないとおもいます",
+                "一人で考えたところで答えはでないと思います",
+                "一人で考えたところで答えはでないとおもいます",
+                "一人で考えたところでこたえは出ないと思います",
+                "一人で考えたところでこたえは出ないとおもいます",
+                "一人で考えたところでこたえはでないと思います",
+                "一人で考えたところでこたえはでないとおもいます",
+                "一人でかんがえたところで答えは出ないと思います",
+                "一人でかんがえたところで答えは出ないとおもいます",
+                "一人でかんがえたところで答えはでないと思います",
+                "一人でかんがえたところで答えはでないとおもいます",
+                "一人でかんがえたところでこたえは出ないと思います",
+                "一人でかんがえたところでこたえは出ないとおもいます",
+                "一人でかんがえたところでこたえはでないと思います",
+                "一人でかんがえたところでこたえはでないとおもいます",
+                "ひとりで考えたところで答えは出ないと思います",
+                "ひとりで考えたところで答えは出ないとおもいます",
+                "ひとりで考えたところで答えはでないと思います",
+                "ひとりで考えたところで答えはでないとおもいます",
+                "ひとりで考えたところでこたえは出ないと思います",
+                "ひとりで考えたところでこたえは出ないとおもいます",
+                "ひとりで考えたところでこたえはでないと思います",
+                "ひとりで考えたところでこたえはでないとおもいます",
+                "ひとりでかんがえたところで答えは出ないと思います",
+                "ひとりでかんがえたところで答えは出ないとおもいます",
+                "ひとりでかんがえたところで答えはでないと思います",
+                "ひとりでかんがえたところで答えはでないとおもいます",
+                "ひとりでかんがえたところでこたえは出ないと思います",
+                "ひとりでかんがえたところでこたえは出ないとおもいます",
+                "ひとりでかんがえたところでこたえはでないと思います"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "一人で考えたところに、答えは出ないと思います。"
+              ],
+              "feedback": "一人で考えたところで、答えは出ないと思います。\n一个人再怎么想，也想不出答案。\n表示“即使做了也没用”要用「ところで」，不是「ところに」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:ca879cf8d0eb8b5d5b782c4c528985cd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 10,
+                    "quote": "ところに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:time",
+                  "grammar:phase:tokoro",
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "grammar:verb:ta",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1449530:こたえ:jmdict:1449530:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1589350:おもう:jmdict:1589350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:ta_tokorode"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "advice_worries"
+              }
             }
           ]
         },
@@ -3136,6 +3491,27 @@
             "background_glosses": []
           },
           "f3b9f56338c15eac50bc563e420d5e9a334249cc391c455d7ce987e6d3c6c6dd": {
+            "background_glosses": []
+          },
+          "4a4b71ffb7177b75485d359567dc8d26388ed6dba95a98e7fb54bc5fbc99816a": {
+            "background_glosses": []
+          },
+          "4b5ca684d32f93606b3beb5f2e9d5240dce320a50eff6450b52af62271ab5c6f": {
+            "background_glosses": []
+          },
+          "9f8ef525a012819563a8e658ea66c4d982d9632e93319549bde2634dd5e84ef1": {
+            "background_glosses": []
+          },
+          "e0255cc807160465c27149769b2fdcc51fe5d7a65ce4053f6583b6fa59df6f74": {
+            "background_glosses": []
+          },
+          "cf4a8dc1675710a114e647e2b4f1ecff613daa82d2fa7f69a0e08fb590c09978": {
+            "background_glosses": []
+          },
+          "3622f66e2495e92f84fdd24ea2497230c0c769a8cf59a856ea722b0438dbef1e": {
+            "background_glosses": []
+          },
+          "0f0e78cbfbdbef32b0490cd3d243648dcdc3447658c57e2903b1f38e9dfcc5d9": {
             "background_glosses": []
           }
         }

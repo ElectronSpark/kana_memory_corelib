@@ -855,6 +855,131 @@
                 "reviewed": true,
                 "scenario_id": "lost_and_found"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "A：その本は？\nB：昨日もう読んじゃった。",
+              "task": "B说的「読んじゃった」表达什么？",
+              "answer": "口语说昨天已经把那本书读完了",
+              "choices": [
+                "口语说昨天已经把那本书读完了",
+                "说昨天还没开始读那本书",
+                "问A要不要一起去买那本书",
+                "请A把那本书先借给自己读"
+              ],
+              "feedback": "「読んじゃった」是「読んでしまった」的口语浊化缩约，搭配「もう」表示动作已经干脆利落地全部完成。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:db09963d8b6e5eb82885edd43508cfc8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 20,
+                    "quote": "読んじゃった"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_shimau_completion",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:chau"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "宿題も今日やっちゃおう。",
+              "task": "句中「やっちゃおう」在这句话里表达什么？",
+              "answer": "提议或决心今天把作业也一口气做完",
+              "choices": [
+                "提议或决心今天把作业也一口气做完",
+                "表示作业今天非交不可",
+                "说明有人替我们把作业做完了",
+                "试着先做一点作业看看"
+              ],
+              "feedback": "「やっちゃおう」是「やってしまおう」（てしまう＋意志形）的口语缩约，表达“干脆一口气做完吧”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:f54af40fb04a181bfe6e722640823ea8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "やっちゃおう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_shimau_completion",
+                  "grammar:particle_mo:additive",
+                  "grammar:volitional:form",
+                  "word:jmdict:1012980:やる:jmdict:1012980:sense:1",
+                  "word:jmdict:1337270:しゅくだい:jmdict:1337270:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:chau"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "A：このケーキ、おいしいね。もう一つ食べちゃおう。",
+              "task": "句中「食べちゃおう」在这句话里表达什么？",
+              "answer": "说干脆再吃一块，带点放纵的口气",
+              "choices": [
+                "说干脆再吃一块，带点放纵的口气",
+                "说自己已经吃不下任何东西了",
+                "劝对方别再点第二块蛋糕了",
+                "后悔刚才那块蛋糕吃得太快"
+              ],
+              "feedback": "「食べちゃおう」是「食べてしまおう」（てしまう＋意志形）的口语缩约，表达“干脆再吃一块吧”的轻松、略带放纵的决心或提议。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:f3e04c811377bce5d2abb910343f5d30",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 24,
+                    "quote": "食べちゃおう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:aspect:te_shimau_completion",
+                  "grammar:conversation:ne",
+                  "grammar:demonstrative:determiners",
+                  "grammar:volitional:form",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1160820:ひとつ:jmdict:1160820:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:chau"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2
+              }
             }
           ],
           "grammar_cloze": [
@@ -1731,6 +1856,51 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "A：お茶、まだある？\nB：ごめん、もう（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "飲んじゃった",
+              "choices": [
+                "飲んじゃった",
+                "飲みます",
+                "飲みたい",
+                "飲んでください"
+              ],
+              "feedback": "「飲んでしまった」在口语中浊化缩约为「飲んじゃった」，搭配「ごめん、もう」表达“不好意思，已经喝光了”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:c639db280aed294a8db72ee86c705c93",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_shimau_regret",
+                  "grammar:desire:tai",
+                  "grammar:existence:aru_iru",
+                  "grammar:request:te_kudasai",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1270670:ごめん:jmdict:1270670:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:chau"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -2634,6 +2804,61 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "犬が庭から逃げじゃった。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "犬が庭から逃げちゃった",
+              "accepted_answers": [
+                "犬が庭から逃げちゃった",
+                "いぬがにわからにげちゃった",
+                "犬が庭からにげちゃった",
+                "犬がにわから逃げちゃった",
+                "犬がにわからにげちゃった",
+                "いぬが庭から逃げちゃった",
+                "いぬが庭からにげちゃった",
+                "いぬがにわから逃げちゃった"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "犬が庭から逃げじゃった。"
+              ],
+              "feedback": "犬が庭から逃げちゃった。\n狗从院子里跑掉了。\n逃げる的て形是「逃げて」，「て＋しまう」缩约成ちゃう：「逃げちゃった」。只有て形是「で」（読んで、遊んで）时才用じゃう。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:91db62c8f781061af81d029083633b6b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "逃げじゃった"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1436130:にわ:jmdict:1436130:sense:1",
+                  "word:jmdict:1450330:にげる:jmdict:1450330:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:chau"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2984,6 +3209,21 @@
             "background_glosses": []
           },
           "570cbf96ba6e8af0d35faeedd13e165f30b1df52be203ec0c3139d8113838605": {
+            "background_glosses": []
+          },
+          "81750385200dc26fd166dd52f473213ebf7092f54731b40682be359d3f5ce982": {
+            "background_glosses": []
+          },
+          "213a366cbbc765d6c6f59a23280da9bd3c33ae3c88dd5ef259b89d07074992d1": {
+            "background_glosses": []
+          },
+          "db84e41ada1650275718ffb5ca946a730c3d968d91e5b0660374e57d9db64b2b": {
+            "background_glosses": []
+          },
+          "aa0e47352e3df9c49065184263a791dde8f79e29940c8b36941e82dbf86e514d": {
+            "background_glosses": []
+          },
+          "8f70aa52be58467021fb5516e30cc31aa6562151787a710e7c63ab64784566d2": {
             "background_glosses": []
           }
         },

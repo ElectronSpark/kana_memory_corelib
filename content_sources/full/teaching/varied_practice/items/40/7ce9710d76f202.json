@@ -676,6 +676,183 @@
                 "reviewed": true,
                 "scenario_id": "cooking_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "えっ、あの人が結婚した（　）、全然知らなかった。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "なんて",
+              "choices": [
+                "なんて",
+                "とか",
+                "より",
+                "だけ"
+              ],
+              "feedback": "「句子普通形＋なんて」对刚听说的内容表示意外或惊讶（“他居然结婚了，我完全不知道”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:6201ec9838cbb5c1b6f3fdcb3850c130",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:nakatta",
+                  "grammar:verb:ta",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1254790:けっこん:jmdict:1254790:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:nante_nanka"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "A：料理が上手ですね。\nB：いいえ、私（　）まだまだですよ。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "なんか",
+              "choices": [
+                "なんか",
+                "だけ",
+                "より",
+                "まで"
+              ],
+              "feedback": "「私なんか」在口语里用于自谦、轻描淡写地放低自己（“像我这种水平还差得远呢”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:2c48a6c9cd290cd8b04a0078ffc7b6ed",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1353320:じょうず:jmdict:1353320:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:nante_nanka"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "忙しいときは、簡単なパン（　）で済ませます。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "なんか",
+              "choices": [
+                "なんか",
+                "なんてを",
+                "より",
+                "しか"
+              ],
+              "feedback": "「パンなんかで」在口语中随手举出一个不隆重的例子（“拿面包之类的简单对付一下”），后接助词「で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:96d28ee88790cdcfb33a83d26915d656",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:particle_de:means",
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1295070:すむ:jmdict:1295070:sense:1",
+                  "word:jmdict:1519290:いそがしい:jmdict:1519290:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:nante_nanka"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "input_mode": "reorder",
+              "prompt": "あんな難しい問題が ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "あんな難しい問題が一人でできるなんて、本当にすごいですね。",
+              "choices": [
+                "あんな難しい問題が",
+                "一人でできるなんて、",
+                "本当に",
+                "すごいですね。"
+              ],
+              "strict": true,
+              "feedback": "「一人でできるなんて、本当にすごいですね」：用「～なんて」把令自己惊叹的事实提出来作评价。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:86c5e9ef6ac05ea9c0f675c333b3b42d",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "あんな難しい問題が ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1000590:あんな:jmdict:1000590:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:nante_nanka"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -726,6 +903,18 @@
             "background_glosses": []
           },
           "574480ffcf413db05e32ced5047b917dd8864b7a3657966f7673a9f29d22606f": {
+            "background_glosses": []
+          },
+          "ee41b3b2f2e5d04ee0130e19efb537bdbfb2d46fe84799fe6b9df327b22bdab6": {
+            "background_glosses": []
+          },
+          "5ffbe0fe77ca9bc548ca9d43dbf6213b20796e5376471f0b4b0e8d7d0d58b358": {
+            "background_glosses": []
+          },
+          "cf5b2af20db6247b1a6a1af009a9ef434ae5ca0021ac050cc346441e50b8b586": {
+            "background_glosses": []
+          },
+          "e4253f6b1efba658e1fc668776c3c1d78d6b85710656bd753620818ca60f1a2d": {
             "background_glosses": []
           }
         },

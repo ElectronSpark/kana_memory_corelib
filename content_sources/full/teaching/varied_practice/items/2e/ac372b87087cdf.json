@@ -1051,6 +1051,79 @@
                 "reviewed": true,
                 "scenario_id": "trouble_apology"
               }
+            },
+            {
+              "prompt": "友達が助けてくれたおかげで、仕事が早く終わりました。",
+              "choices": [
+                "带有感激语气，把工作早早做完归功于朋友帮忙",
+                "带有埋怨语气，怪朋友打扰导致工作没做完",
+                "表示为了帮朋友而把自己的工作推迟了",
+                "表示差点忘了感谢帮忙做完工作的朋友"
+              ],
+              "answer": "带有感激语气，把工作早早做完归功于朋友帮忙",
+              "feedback": "友達が助けてくれたおかげで、仕事が早く終わりました。\n多亏朋友帮忙，工作早早做完了。\n「おかげで」用于把积极、令人感激的好结果归因于前面的原因。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:ab21689e62f198d1391e60e7fee58f08",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "quote": "おかげで"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1344410:たすける:jmdict:1344410:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:cause:okage_sei"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "昨日遅くまで起きていたせいで、今日は朝から眠いです。",
+              "choices": [
+                "把今天一早犯困这一消极结果归咎于昨晚熬夜",
+                "庆幸昨晚睡得晚反而今天精神很好",
+                "表示为了不犯困今天打算早点起床",
+                "表示一边犯困一边坚持把早上的事做完"
+              ],
+              "answer": "把今天一早犯困这一消极结果归咎于昨晚熬夜",
+              "feedback": "昨日遅くまで起きていたせいで、今日は朝から眠いです。\n都怪昨天熬夜到很晚，今天一大早就很困。\n「せいで」用于把不理想、令人懊恼的坏结果归咎于前面的原因。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:b281849627e1fc2eedf5a16bb02b0f48",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "せいで"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1421970:おそい:jmdict:1421970:sense:2",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1529330:ねむい:jmdict:1529330:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:cause:okage_sei"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2192,6 +2265,96 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "先輩が優しく教えてくれた（　）、仕事に早く慣れました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "おかげで",
+              "choices": [
+                "おかげで",
+                "せいで",
+                "くせに",
+                "ところで"
+              ],
+              "feedback": "带来积极、令人感激的好结果（“很快适应了工作”）时用「おかげで」；「せいで」用于归咎坏结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:540b17e78dccdb3246ddbad8261cf137",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:giving:kureru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1212670:なれる:jmdict:1212670:sense:1",
+                  "word:jmdict:1236900:おしえる:jmdict:1236900:sense:1",
+                  "word:jmdict:1269130:くれる:jmdict:1269130:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1388410:せんぱい:jmdict:1388410:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1539040:やさしい:jmdict:1539040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:cause:okage_sei"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "電車が止まった（　）、約束の時間に着けませんでした。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "せいで",
+              "choices": [
+                "せいで",
+                "おかげで",
+                "ために",
+                "ように"
+              ],
+              "feedback": "导致消极、不理想的结果（“没能赶上约定时间”）并归因于电车停运时，用「せいで」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:bce70c62cb46946aa87bb947b3cc21c6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1310620:とまる:jmdict:1310620:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1422970:つく:jmdict:1422970:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:cause:okage_sei"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2825,6 +2988,65 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "trouble_apology"
               }
+            },
+            {
+              "prompt": "私のおかげで、皆さんに迷惑をかけてしまいました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私のせいで、皆さんに迷惑をかけてしまいました",
+              "accepted_answers": [
+                "私のせいで、皆さんに迷惑をかけてしまいました",
+                "わたしのせいで、みなさんにめいわくをかけてしまいました",
+                "私のせいで皆さんにめいわくをかけてしまいました",
+                "私のせいでみなさんに迷惑をかけてしまいました",
+                "私のせいでみなさんにめいわくをかけてしまいました",
+                "わたしのせいで皆さんに迷惑をかけてしまいました",
+                "わたしのせいで皆さんにめいわくをかけてしまいました",
+                "わたしのせいでみなさんに迷惑をかけてしまいました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "私のおかげで、皆さんに迷惑をかけてしまいました。"
+              ],
+              "feedback": "私のせいで、皆さんに迷惑をかけてしまいました。\n因为我，给大家添麻烦了。\n给别人添麻烦是坏结果，道歉时把责任归到自己身上，要用「私のせいで」；「おかげで」用于好结果。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e589e01becfd0fe5f03c7e4acc755b7a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "私のおかげで"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_shimau_completion",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1202170:みなさん:jmdict:1202170:sense:1",
+                  "word:jmdict:1207610:かける:jmdict:1207610:sense:4",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1532800:めいわく:jmdict:1532800:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:cause:okage_sei"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "trouble_apology"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3173,6 +3395,21 @@
             "background_glosses": []
           },
           "f442599ff75dfe5e93211d261596d4241569f89307ffe469f147c270b5a93ac5": {
+            "background_glosses": []
+          },
+          "29e9b972660e93cc1f3347ab8f2c22de50782ba0af99338a2c5d66c608a6fe0c": {
+            "background_glosses": []
+          },
+          "b396af3e628ea003e2119f05433c322b80886fc366d1ba0289b03a2811a1285d": {
+            "background_glosses": []
+          },
+          "e2fdac91330f98fc08d630c3757263bc7377b17942b0c5eee96e6e5eb6eb3a5c": {
+            "background_glosses": []
+          },
+          "d9fa98e1bd21713b8c8530e1d5311014807a8f081972dbadd388f3d205c8c4d4": {
+            "background_glosses": []
+          },
+          "904f1d6b12270cfe2fa8dc9f2c4ac83da848d8d73f567aac8ebfddf4d308100a": {
             "background_glosses": []
           }
         }

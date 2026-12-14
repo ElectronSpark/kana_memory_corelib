@@ -3352,6 +3352,90 @@
                 "reviewed": true,
                 "scenario_id": "tsumori_ikinai_error_corr"
               }
+            },
+            {
+              "prompt": "きょうはうちで本を読みますつもりです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "きょうはうちでほんをよむつもりです",
+              "accepted_answers": [
+                "きょうはうちでほんをよむつもりです",
+                "きょうはうちで本を読むつもりです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "きょうはうちで本を読みますつもりです。"
+              ],
+              "feedback": "きょうはうちで本を読むつもりです。\n我今天打算在家看书。\n「つもりです」前面必须接动词的普通体（词典形「読む」），不能直接加在礼貌形「読みます」后面。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:6b33727c6fe517e89c808ff18c4ca5c3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "quote": "読みますつもりです"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:intention:tsumori"
+                ],
+                "reviewed": true,
+                "scenario_id": "tsumori_masu_error_corr"
+              }
+            },
+            {
+              "prompt": "あしたは会社に行きないつもりです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "あしたはかいしゃにいかないつもりです",
+              "accepted_answers": [
+                "あしたはかいしゃにいかないつもりです",
+                "あしたは会社に行かないつもりです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "あしたは会社に行きないつもりです。"
+              ],
+              "feedback": "あしたは会社に行かないつもりです。\n明天我打算不去公司了。\n「行く」是五段动词，否定形「ない形」要把「く」变成あ段「か」再加「ない」，写作「行かない」，不是「行きない」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b7a3caaa51d5920ed54641b2c2372e20",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "行きない"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:intention:tsumori"
+                ],
+                "reviewed": true,
+                "scenario_id": "tsumori_ikinai_error_corr"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3799,6 +3883,12 @@
             "background_glosses": []
           },
           "6cab1929c56e3df8dcd02bfb267ca21c50c34354aac8d8986b4093eaff1b42a2": {
+            "background_glosses": []
+          },
+          "6a69e27e8de15375809acb0811a949a1f973dc658ece542e3820fe56bdc85d29": {
+            "background_glosses": []
+          },
+          "102451d6d63673ce6bef2acdc5794bbebbc050f2ac2a63e72e6d23e6120ab513": {
             "background_glosses": []
           }
         },

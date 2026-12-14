@@ -158,6 +158,76 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "刚住进朋友家准备借住三天，见面说「お世話になります」。对不对？",
+              "task": "这种说法对不对？",
+              "answer": "对，入住前预先感谢照料",
+              "choices": [
+                "对，入住前预先感谢照料",
+                "不对，这句只能在公司用",
+                "不对，刚到就要说过去形"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，入住前预先感谢照料": "即将借住受到照料，见面说现在形非常礼貌得体。",
+                "不对，这句只能在公司用": "寄宿、入住、住院等受人照料的场合同样常用。",
+                "不对，刚到就要说过去形": "刚到达还没结束住宿，必须用现在形而非过去形。"
+              },
+              "feedback": "三日間、お世話になります。\n这三天承蒙您照顾了。\n寄宿或入住刚开始时，用「お世話になります」预先表达谢意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:8d1904ade8837bcc5e03c8b5c32e5297",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 25,
+                    "quote": "お世話になります"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            },
+            {
+              "prompt": "今天辞职离开公司，告别时说「お世話になります」。对不对？",
+              "task": "这种说法对不对？",
+              "answer": "不对，离职告别应用过去形",
+              "choices": [
+                "对，离职时说这句最礼貌",
+                "不对，离职告别应用过去形",
+                "对，表示以后还要回来上班"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，离职告别应用过去形": "照顾已经告一段落，离职告别必须改说「お世話になりました」。",
+                "对，离职时说这句最礼貌": "现在形面向未来，离职时说会让人觉得时态错乱。",
+                "对，表示以后还要回来上班": "这句没有复职的含义，离职时用现在形不符合习惯。"
+              },
+              "feedback": "今まで本当にありがとうございました。お世話になりました。\n至今真的非常感谢。一直以来承蒙关照。\n离职告别面向已结束的照顾，应用过去形「お世話になりました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:aabd2bbc5a3dc3f60eb1af97f4088cd8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 22,
+                    "quote": "お世話になります"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              }
             }
           ],
           "grammar_cloze": [
@@ -298,6 +368,12 @@
           "8c21afa98ebda6bd2a55c816023287f18a9ba8de4eb1535aefbbeb1ab41faee7": {
             "background_glosses": [],
             "answer_display": "お世話になります"
+          },
+          "42ff47641dfc0d25967ff674829ff4cbb5355ec2f65abfada4eef82d55661cff": {
+            "background_glosses": []
+          },
+          "f22bf7cf68322d5093c165baf944b2313a17f94760f2337758c8ae49861bc438": {
+            "background_glosses": []
           }
         },
         "history": {

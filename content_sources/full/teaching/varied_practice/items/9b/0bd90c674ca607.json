@@ -259,6 +259,48 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "A：これはあなたの本ですか。\nB：いいえ、違います。",
+              "task": "句中「違います」正确的假名读音是什么？",
+              "answer": "ちがいます",
+              "choices": [
+                "ちがいます",
+                "ちかいます",
+                "ぢがいます",
+                "たがいます"
+              ],
+              "feedback": "A：これはあなたの本ですか。\nB：いいえ、違います（ちがいます）。\n「違」在此读「ちが」（第二拍带浊点），接「います」读作「ちがいます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_recognition",
+                "context_id": "context:5db0db33725382cdc443129d1f8bab6c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 25,
+                    "quote": "違います"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:chigaimasu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -861,6 +903,88 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "A：失礼ですが、田中先生ですか。\nB：いいえ、（　）。学生の山田です。",
+              "task": "别人把你认成了田中老师，选出最自然得体的礼貌否定。",
+              "answer": "違います",
+              "choices": [
+                "違います",
+                "そうです",
+                "同じです",
+                "分かりました"
+              ],
+              "feedback": "A：失礼ですが、田中先生ですか。\nB：いいえ、違います。学生の山田です。\nA：冒昧问一下，您是田中老师吗？B：不，不是的。我是学生山田。\n对方认错人时，用「違います」礼貌否定，再补上正确身份；「そうです」「分かりました」都是肯定或应承，「同じです」是“一样”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b5100325a3b5b36ff7e945bbc8c6ccce",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:chigaimasu"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：これは先生のかばんですか。\nB：いいえ、（　）います。私のです。",
+              "task": "用平假名补全「違います（ちがいます）」前面缺失的 2 个假名（后面的「います」已给出，勿重复输入）。",
+              "answer": "ちが",
+              "accepted_answers": [
+                "ちが",
+                "違"
+              ],
+              "choices": [],
+              "feedback": "A：これは先生のかばんですか。\nB：いいえ、違います（ちがいます）。私のです。\n「違います」前面两拍读作「ちが」，加上已给出的「います」构成「ちがいます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "initial_mora_completion",
+                "context_id": "context:6aef9b382054679ada7f1de92b50baf2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:chigaimasu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -1045,6 +1169,48 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：すみません、この電車は東京駅に行きますか。\nB：いいえ、（　）。",
+              "task": "车站月台上乘客问错了车，请用本课表达礼貌回答“不是的／不对”（可用汉字或平假名）。",
+              "answer": "違います",
+              "accepted_answers": [
+                "違います",
+                "ちがいます"
+              ],
+              "choices": [],
+              "feedback": "A：すみません、この電車は東京駅に行きますか。\nB：いいえ、違います。\nA：请问这趟电车去东京站吗？B：不，不是这趟。\n纠正对方认错车次或方向时，礼貌回答「（いいえ、）違います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "novel_dialogue_application",
+                "context_id": "context:308e2e57be1e8575be46953c4a71242f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 33,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:chigaimasu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2
+              }
             }
           ],
           "grammar_reorder": [
@@ -1178,6 +1344,47 @@
               },
               "hint": "不，不对。我是学生。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "いいえ、 ＿＿ ＿＿ ＿＿",
+              "task": "排成一句自然的话：不，那是不对的。",
+              "answer": "いいえ、それは違います。",
+              "accepted_answers": [
+                "いいえ、それは違います。"
+              ],
+              "choices": [
+                "いいえ、",
+                "それ",
+                "は",
+                "違います。"
+              ],
+              "feedback": "いいえ、それは違います。\n不，那是不对的（不是那样的）。\n单句结构清晰：「いいえ、」后接话题「それは」，句末用礼貌否定谓语「違います。」收尾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reorder",
+                "context_id": "context:b92e3961afb4ce570d96790179393fd0",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "いいえ、 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:chigaimasu"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1284,6 +1491,21 @@
             "background_glosses": []
           },
           "d13525db5b12bdbc7539e804f43f83df87fffd87491807d1885d36ff00058341": {
+            "background_glosses": []
+          },
+          "5a117251815784750c69f85fe799725787c2bb9684cde309b97c5fffbdf21f11": {
+            "background_glosses": []
+          },
+          "f7b59fd9242b91b7c8637ab50ae3c1a2ce545b9f6833fcb01d9fdb7186baac19": {
+            "background_glosses": []
+          },
+          "3ddf0d81ad0c7e9ef0bcc103d19c9a050fae5d9c5fa11f9d3837b768a8988d45": {
+            "background_glosses": []
+          },
+          "1db923d92be62516df2c66d6518a15b3880c8bce0815ed0cdd4f0208bf60f25d": {
+            "background_glosses": []
+          },
+          "2788042aa3289924a3656740aaa4d2ba3c8af25a2e558a1170d0108371dc33ca": {
             "background_glosses": []
           }
         },

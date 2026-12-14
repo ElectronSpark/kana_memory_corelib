@@ -251,6 +251,118 @@
                 "道": "该词读作「みち」，意为道路，不读作「せき」且不能预订。",
                 "窓": "该词读作「まど」，意为窗户，不是在电车里预订的座位。"
               }
+            },
+            {
+              "prompt": "せきに荷物を置いてもいいですか。",
+              "task": "选出标记词的写法。",
+              "answer": "席",
+              "choices": [
+                "席",
+                "机",
+                "店",
+                "箱"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "席に荷物を置いてもいいですか。\n可以把行李放在座位上吗？\nせき写作「席」；机＝つくえ，店＝みせ，箱＝はこ。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:60242d3fe26581c10f06e82d95238041",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "せき"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:question:ka",
+                  "word:jmdict:1195430:にもつ:jmdict:1195430:sense:1",
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1",
+                  "word:jmdict:1421850:おく:jmdict:1421850:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1585650:はこ:jmdict:1585650:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1382250:せき:jmdict:1382250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              },
+              "option_notes": {
+                "席": "句中「せき」（座位；席位）写作「席」。",
+                "机": "「机」读作「つくえ」，意为书桌、桌子，并不是「せき」。",
+                "店": "该词读作「みせ」，意为商店、店铺，不读作「せき」。",
+                "箱": "该词读作「はこ」，意为盒子、箱子，与「せき」读音不同。"
+              }
+            },
+            {
+              "prompt": "電車のせきを予約しました。",
+              "task": "选出标记词的写法。",
+              "answer": "席",
+              "choices": [
+                "席",
+                "駅",
+                "道",
+                "窓"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "電車の席を予約しました。\n订了电车的座位。\nせき写作「席」；駅＝えき，道＝みち，窓＝まど。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:b83eda354cd2cf2340380a48460563c2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 5,
+                    "quote": "せき"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1382250:せき:jmdict:1382250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              },
+              "option_notes": {
+                "席": "句中「せき」（座位；席位）写作「席」。",
+                "駅": "「駅」读作「えき」，意为车站，并非电车上预订的「せき（席）」。",
+                "道": "该词读作「みち」，意为道路，不读作「せき」且不能预订。",
+                "窓": "「窓」读作「まど」，意为窗户，不是在电车里预订的座位。"
+              }
             }
           ],
           "vocab_usage": [
@@ -454,6 +566,38 @@
                 "scenario_id": "l1b_u215_w"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "席",
+              "task": "写出该词（名词“座位；席位”）对应的日语平假名读音。",
+              "answer": "せき",
+              "accepted_answers": [
+                "せき"
+              ],
+              "strict": true,
+              "feedback": "「席」意思是“座位；席位”，本课目标读音为「せき」。\n通用音读短音 2 拍「せき」（せ・き）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:af266f7b300db387a1a84e3a92846744",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "席"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1382250:せき:jmdict:1382250:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -485,6 +629,15 @@
             "background_glosses": []
           },
           "66dc421cfd58501845de52bd2a2e22a481f48f9baedd02092f8744d931ab7d34": {
+            "background_glosses": []
+          },
+          "cfaf1407f4839e30b70ae18cba10b26e0201b39c0614bade8c8f5f06d270db17": {
+            "background_glosses": []
+          },
+          "6edb49457f6687b92f9272d9214bc3fc1df3271ffe7d29bd1ed05737b273a05c": {
+            "background_glosses": []
+          },
+          "1620b48f6b074d31afdc40f23d5ce87572c28d0b5a296e37a832aff6ce89e129": {
             "background_glosses": []
           }
         },

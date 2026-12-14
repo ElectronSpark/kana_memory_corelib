@@ -42,6 +42,53 @@
                 "reviewed": true,
                 "scenario_id": "stories_media"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "窓から朝のひかりが入ります。",
+              "task": "句中「ひかり」在本课中的意思是？",
+              "answer": "光；光线",
+              "choices": [
+                "光；光线",
+                "声音；声响",
+                "风",
+                "颜色"
+              ],
+              "option_notes": {
+                "光；光线": "正确：「ひかり」（光）在本课中的意思是“光；光线”。",
+                "声音；声响": "“声响”是「音（おと）」。",
+                "风": "“风”是「風（かぜ）」。",
+                "颜色": "“颜色”是「色（いろ）」。"
+              },
+              "feedback": "窓から朝のひかりが入ります。\n早上的光线从窗户照进来。\n「ひかり」（写作「光」）在本课中表示“光；光线”。单独作名词“光、光芒、光线”读训读「ひかり」（3 拍：ひ・か・り）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:70c943f64204f1515b4d7bba58dad7ad",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "ひかり"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1272780:ひかり:jmdict:1272780:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_orthography": [
@@ -598,6 +645,38 @@
                 "scenario_id": "home_rent_move"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "光",
+              "task": "写出该词（单独名词“光；光线”）对应的日语平假名读音。",
+              "answer": "ひかり",
+              "accepted_answers": [
+                "ひかり"
+              ],
+              "strict": true,
+              "feedback": "「光」（单独名词“光；光线”）的日语读音为「ひかり」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:eeda2cbe4cb96f9bc89bf1d4b8716b58",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "光"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1272780:ひかり:jmdict:1272780:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -611,10 +690,22 @@
             }
           },
           "f30d4859c596a4030a122a7fa747151797a1debce8f6944ddbcbe7d38d27599f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "光": "正确：句中「ひかり」写作「光」（光；光线）。",
+              "音": "「音」读作「おと」（声音；声响），不是「ひかり」的写法。",
+              "色": "「色」读作「いろ」（颜色），不是「ひかり」的写法。",
+              "声": "「声」读作「こえ」（声音），不是「ひかり」的写法。"
+            }
           },
           "07e2e6132ae4de833155b5a1dde5b3bf2340dddb892948a7d68e154333c4e4d7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "光": "正确：句中「ひかり」写作「光」（光；光线）。",
+              "音": "「音」读作「おと」（声音；声响），不是「ひかり」的写法。",
+              "声": "「声」读作「こえ」（声音），不是「ひかり」的写法。",
+              "顔": "「顔」读作「かお」（脸），不是「ひかり」的写法。"
+            }
           },
           "4ebba8ed27b0b4e4b3f274387f7fe487cc12a4d6a5cb8e4d1ff10df0dcb36dd8": {
             "background_glosses": []
@@ -647,6 +738,12 @@
             "background_glosses": []
           },
           "1ca808b2fee3d09a1bbab2e8977359a40a54d97cd285ee50443a1f287dde0788": {
+            "background_glosses": []
+          },
+          "73f7f64917c8d9a2cdea4924309a955c69742e19e2590eb1995581caa68be5c9": {
+            "background_glosses": []
+          },
+          "fd725dcb4461561d7114c277d0a0984d276a5072a809cf83b184a13f3e3f7416": {
             "background_glosses": []
           }
         },

@@ -960,6 +960,36 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "home_rent_move"
               }
+            },
+            {
+              "prompt": "卒業以来、彼とは会っていません。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "以毕业为起点，没见他的状态持续至今",
+              "choices": [
+                "以毕业为起点，没见他的状态持续至今",
+                "假如将来毕业，就不再和他见面",
+                "离校后偶尔碰到他，并非一次没见",
+                "说话人向来就和他不怎么来往，与毕业无关"
+              ],
+              "feedback": "本句中：以毕业为起点，没见他的状态持续至今。\n动词て形＋以来，以过去事件作为起点，后项说明持续至今的状态或习惯。名词可直接接以来。\n毕业以来，一直没有见过他。\n不是单纯先后顺序；后项需要有持续性。刚发生不久的一次动作之后，不宜机械地套用以来。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6ce2433f6174ab2040cbaf64fb56d71f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "卒業以来"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2210,6 +2240,175 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "home_rent_move"
               }
+            },
+            {
+              "prompt": "日本に（　）、毎日日本語でノートを書いています。",
+              "choices": [
+                "来て以来",
+                "来てからでなく",
+                "来るたびに",
+                "来るほど"
+              ],
+              "answer": "来て以来",
+              "feedback": "日本に来て以来、毎日日本語でノートを書いています。\n自打来到日本以来，每天都用日语写笔记。\n「て形＋以来」表示从过去那一刻起直到现在，某种状态或习惯一直持续未断。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:f8811273d76f9b367866fbca2b54d5a5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1093450:ノート:jmdict:1093450:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:te_irai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "卒業（　）、彼とは会っていません。",
+              "task": "补全句子：自打毕业起，就一直没见过他。（不用「てから」）",
+              "answer": "以来",
+              "accepted_answers": [
+                "以来",
+                "いらい",
+                "して以来",
+                "していらい",
+                "以降",
+                "いこう",
+                "以後",
+                "いご"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": true,
+              "safe": false,
+              "feedback": "卒業以来、彼とは会っていません。\n毕业以来，一直没有见过他。\n某过去事件之后一种状态或习惯持续下来",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4f38914ef536c0808e29914f8553035c",
+                "example_id": "example:b94cb25dd016dfc928d48def4e814661",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_to:companionship",
+                  "grammar:reason:kara",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1405890:そつぎょう:jmdict:1405890:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "日本語の勉強を始めて（　）、ずっと毎日ニュースを見ています。",
+              "task": "补全句子：自打那之后一直……（不用「てから」）",
+              "answer": "いらい",
+              "accepted_answers": [
+                "いらい",
+                "以来"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "日本語の勉強を始めて以来、ずっと毎日ニュースを見ています。\n自从开始学日语，一直每天看新闻。\nずっと～ています：从过去的起点持续至今，て形＋以来。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:77cad8ec6887d580a1a167fb9f939398",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masu",
+                  "word:jmdict:1006380:ずっと:jmdict:1006380:sense:1",
+                  "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1307550:はじめる:jmdict:1307550:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "あの店で財布を落として（　）、外出前に持ち物を確認しています。",
+              "task": "补全句子：自打那之后一直……（不用「てから」）",
+              "answer": "いらい",
+              "accepted_answers": [
+                "いらい",
+                "以来"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "あの店で財布を落としていらい、外出前に持ち物を確認しています。\n自从在那家店丢了钱包，出门前都会检查随身物品。\n丢失经历成为长期习惯的起点。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:e60abaea3e5a12e6a8499e6e1ca36527",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masu",
+                  "word:jmdict:1203800:がいしゅつ:jmdict:1203800:sense:1",
+                  "word:jmdict:1205900:かくにん:jmdict:1205900:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1589260:おとす:jmdict:1589260:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_reorder": [
@@ -3094,6 +3293,210 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "memories_past"
               }
+            },
+            {
+              "prompt": "この薬を飲んだ以来、頭が痛くなりません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この薬を飲んで以来、頭が痛くなりません",
+              "accepted_answers": [
+                "この薬を飲んで以来、頭が痛くなりません",
+                "このくすりをのんでいらい、あたまがいたくなりません",
+                "この薬を飲んで以来頭がいたくなりません",
+                "この薬を飲んで以来あたまが痛くなりません",
+                "この薬を飲んで以来あたまがいたくなりません",
+                "この薬を飲んでいらい頭が痛くなりません",
+                "この薬を飲んでいらい頭がいたくなりません",
+                "この薬を飲んでいらいあたまが痛くなりません",
+                "この薬を飲んでいらいあたまがいたくなりません",
+                "この薬をのんで以来頭が痛くなりません",
+                "この薬をのんで以来頭がいたくなりません",
+                "この薬をのんで以来あたまが痛くなりません",
+                "この薬をのんで以来あたまがいたくなりません",
+                "この薬をのんでいらい頭が痛くなりません",
+                "この薬をのんでいらい頭がいたくなりません",
+                "この薬をのんでいらいあたまが痛くなりません",
+                "この薬をのんでいらいあたまがいたくなりません",
+                "このくすりを飲んで以来頭が痛くなりません",
+                "このくすりを飲んで以来頭がいたくなりません",
+                "このくすりを飲んで以来あたまが痛くなりません",
+                "このくすりを飲んで以来あたまがいたくなりません",
+                "このくすりを飲んでいらい頭が痛くなりません",
+                "このくすりを飲んでいらい頭がいたくなりません",
+                "このくすりを飲んでいらいあたまが痛くなりません",
+                "このくすりを飲んでいらいあたまがいたくなりません",
+                "このくすりをのんで以来頭が痛くなりません",
+                "このくすりをのんで以来頭がいたくなりません",
+                "このくすりをのんで以来あたまが痛くなりません",
+                "このくすりをのんで以来あたまがいたくなりません",
+                "このくすりをのんでいらい頭が痛くなりません",
+                "このくすりをのんでいらい頭がいたくなりません",
+                "このくすりをのんでいらいあたまが痛くなりません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この薬を飲んだ以来、頭が痛くなりません。"
+              ],
+              "feedback": "この薬を飲んで以来、頭が痛くなりません。\n吃了这种药以后，头就不疼了。\n「以来」前要用动词て形：飲む→「飲んで以来」，不能用た形「飲んだ」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:747596fc792c845bc8edfc1d8a791c82",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "飲んだ以来"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:plain:copula",
+                  "grammar:verb:masen",
+                  "word:jmdict:1155210:いらい:jmdict:1155210:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1",
+                  "word:jmdict:1582310:あたま:jmdict:1582310:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:te_irai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "health_pharmacy"
+              }
+            },
+            {
+              "prompt": "大学を出て以来、ずっと同じ会社で働きました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "大学を出て以来、ずっと同じ会社で働いています",
+              "accepted_answers": [
+                "大学を出て以来、ずっと同じ会社で働いています",
+                "だいがくをでていらい、ずっとおなじかいしゃではたらいています",
+                "大学を出て以来ずっと同じ会社ではたらいています",
+                "大学を出て以来ずっと同じかいしゃで働いています",
+                "大学を出て以来ずっと同じかいしゃではたらいています",
+                "大学を出て以来ずっとおなじ会社で働いています",
+                "大学を出て以来ずっとおなじ会社ではたらいています",
+                "大学を出て以来ずっとおなじかいしゃで働いています",
+                "大学を出て以来ずっとおなじかいしゃではたらいています",
+                "大学を出ていらいずっと同じ会社で働いています",
+                "大学を出ていらいずっと同じ会社ではたらいています",
+                "大学を出ていらいずっと同じかいしゃで働いています",
+                "大学を出ていらいずっと同じかいしゃではたらいています",
+                "大学を出ていらいずっとおなじ会社で働いています",
+                "大学を出ていらいずっとおなじ会社ではたらいています",
+                "大学を出ていらいずっとおなじかいしゃで働いています",
+                "大学を出ていらいずっとおなじかいしゃではたらいています",
+                "大学をでて以来ずっと同じ会社で働いています",
+                "大学をでて以来ずっと同じ会社ではたらいています",
+                "大学をでて以来ずっと同じかいしゃで働いています",
+                "大学をでて以来ずっと同じかいしゃではたらいています",
+                "大学をでて以来ずっとおなじ会社で働いています",
+                "大学をでて以来ずっとおなじ会社ではたらいています",
+                "大学をでて以来ずっとおなじかいしゃで働いています",
+                "大学をでて以来ずっとおなじかいしゃではたらいています",
+                "大学をでていらいずっと同じ会社で働いています",
+                "大学をでていらいずっと同じ会社ではたらいています",
+                "大学をでていらいずっと同じかいしゃで働いています",
+                "大学をでていらいずっと同じかいしゃではたらいています",
+                "大学をでていらいずっとおなじ会社で働いています",
+                "大学をでていらいずっとおなじ会社ではたらいています",
+                "大学をでていらいずっとおなじかいしゃで働いています",
+                "大学をでていらいずっとおなじかいしゃではたらいています",
+                "だいがくを出て以来ずっと同じ会社で働いています",
+                "だいがくを出て以来ずっと同じ会社ではたらいています",
+                "だいがくを出て以来ずっと同じかいしゃで働いています",
+                "だいがくを出て以来ずっと同じかいしゃではたらいています",
+                "だいがくを出て以来ずっとおなじ会社で働いています",
+                "だいがくを出て以来ずっとおなじ会社ではたらいています",
+                "だいがくを出て以来ずっとおなじかいしゃで働いています",
+                "だいがくを出て以来ずっとおなじかいしゃではたらいています",
+                "だいがくを出ていらいずっと同じ会社で働いています",
+                "だいがくを出ていらいずっと同じ会社ではたらいています",
+                "だいがくを出ていらいずっと同じかいしゃで働いています",
+                "だいがくを出ていらいずっと同じかいしゃではたらいています",
+                "だいがくを出ていらいずっとおなじ会社で働いています",
+                "だいがくを出ていらいずっとおなじ会社ではたらいています",
+                "だいがくを出ていらいずっとおなじかいしゃで働いています",
+                "だいがくを出ていらいずっとおなじかいしゃではたらいています",
+                "だいがくをでて以来ずっと同じ会社で働いています",
+                "だいがくをでて以来ずっと同じ会社ではたらいています",
+                "だいがくをでて以来ずっと同じかいしゃで働いています",
+                "だいがくをでて以来ずっと同じかいしゃではたらいています",
+                "だいがくをでて以来ずっとおなじ会社で働いています",
+                "だいがくをでて以来ずっとおなじ会社ではたらいています",
+                "だいがくをでて以来ずっとおなじかいしゃで働いています",
+                "だいがくをでて以来ずっとおなじかいしゃではたらいています",
+                "だいがくをでていらいずっと同じ会社で働いています",
+                "だいがくをでていらいずっと同じ会社ではたらいています",
+                "だいがくをでていらいずっと同じかいしゃで働いています",
+                "だいがくをでていらいずっと同じかいしゃではたらいています",
+                "だいがくをでていらいずっとおなじ会社で働いています",
+                "だいがくをでていらいずっとおなじ会社ではたらいています",
+                "だいがくをでていらいずっとおなじかいしゃで働いています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "大学を出て以来、ずっと同じ会社で働きました。"
+              ],
+              "feedback": "大学を出て以来、ずっと同じ会社で働いています。\n大学毕业以后，一直在同一家公司工作。\n「て以来」的后项是持续到现在的状态，要用「働いています」；「働きました」只说过去做过，和「以来」不配。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:871005b898a3ae52a2186724153c94bc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 21,
+                    "quote": "働きました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1006380:ずっと:jmdict:1006380:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:te_irai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "memories_past"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3764,6 +4167,35 @@
             "background_glosses": []
           },
           "22bbc146d7cf5c1c51da7efb7dca79f6611e3a184233a3bf1e6188c31ae1b9f6": {
+            "background_glosses": []
+          },
+          "29f79fe2d362776c6cbd4a42abf5b07dfffbe7c78953885aa04a4c05784948bc": {
+            "background_glosses": []
+          },
+          "29e7adb9daf5309680eeb02dc3216216b743283a53cf701f3bfdaa3e37b84220": {
+            "background_glosses": []
+          },
+          "8e2d8bc88a36f39f4329291ee264d7d245045aaa2f869b21c20d1d48683324cf": {
+            "background_glosses": []
+          },
+          "02315d64e25318f053a71023e4088d37a1ebcce84618e3eec9afb9c1327da6c6": {
+            "background_glosses": []
+          },
+          "512a1580c18e0c766159885e8d6e8c9564c1dedf59e1eae12796b5b3e062be83": {
+            "background_glosses": []
+          },
+          "789c11e320bb5460165d1b4c78a2640af67ca077ef17d541c38de4cf30808fbe": {
+            "background_glosses": [
+              {
+                "start": 19,
+                "end": 22,
+                "surface": "持ち物",
+                "reading": "もちもの",
+                "meaning": "随身物品"
+              }
+            ]
+          },
+          "1a21d3d8a0b4a65b31f9c989a32e288edcd510fda5d100a593922af211465031": {
             "background_glosses": []
           }
         }

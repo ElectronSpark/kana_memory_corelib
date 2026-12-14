@@ -386,6 +386,95 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "にる",
+              "task": "「にる」在本课中的意思是？",
+              "answer": "像；相似",
+              "choices": [
+                "像；相似",
+                "不同；不对",
+                "分别；告别",
+                "相反；反过来"
+              ],
+              "option_notes": {
+                "像；相似": "正确：「にる」（似る）在本课中的意思是“像；相似”。",
+                "不同；不对": "反义词“不同”是「違う（ちがう）」。",
+                "分别；告别": "“分别”是「別れる（わかれる）」。",
+                "相反；反过来": "“相反”是「逆（ぎゃく）」。"
+              },
+              "feedback": "「にる」写作「似る」，意思是“像；相似”。\n例：妹は母によく似ています。（妹妹长得很像妈妈。）\n一段自动词，读训读「にる」（描述状态时通常用持续体「～に似ている」＝像……；注意与同音他动词“炖煮”「煮る（にる）」按助词「に／を」区分！）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:a0bebfeb23b886fd31471bb780fb172f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "にる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1314600:にる:jmdict:1314600:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "兄は父に顔がよくにています。",
+              "task": "句中「にて」在本课中的意思是？",
+              "answer": "像；相似",
+              "choices": [
+                "像；相似",
+                "不同；不对",
+                "分别；告别",
+                "相反；反过来"
+              ],
+              "option_notes": {
+                "像；相似": "正确：「にる」（似る）在本课中的意思是“像；相似”。",
+                "不同；不对": "反义词“不同”是「違う（ちがう）」。",
+                "分别；告别": "“分别”是「別れる（わかれる）」。",
+                "相反；反过来": "“相反”是「逆（ぎゃく）」。"
+              },
+              "feedback": "兄は父に顔がよくにています。\n哥哥的脸长得很像爸爸。\n「にる」（写作「似る」）在本课中表示“像；相似”。一段自动词，读训读「にる」（描述状态时通常用持续体「～に似ている」＝像……；注意与同音他动词“炖煮”「煮る（にる）」按助词「に／を」区分！）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:089b4038e0d4ed8ce43342fd76ada357",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 10,
+                    "quote": "にて"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1217730:かお:jmdict:1217730:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1314600:にる:jmdict:1314600:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -517,14 +606,58 @@
                 "scenario_id": "family_home"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "似る",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "にる",
+              "accepted_answers": [
+                "にる"
+              ],
+              "strict": true,
+              "feedback": "「似る」意思是“像；相似”，本课目标读音为「にる」。\n共 2 拍（に・る）：上一段自动词，「似（に）」＋「る」（相似、像）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "ctx_71ae0fccc6139943",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "似る"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1314600:にる:jmdict:1314600:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
           "fd1b6f4a026eb4f66657321afc161f522a25afe09efaacfe53a1c65cf07c9a8c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "着る": "「着る」读作「きる」（穿），不是「にる」的写法。",
+              "似る": "正确：句中「にる」写作「似る」（像；相似）。",
+              "見る": "「見る」读作「みる」（看；观看），不是「にる」的写法。",
+              "寝る": "「寝る」读作「ねる」（睡觉），不是「にる」的写法。"
+            }
           },
           "ac286ac7ab0bbb935a2b0b0a0df5a70e51edacbbcf16da0bd4a0530883c11680": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "似て": "正确：句中「にて」写作「似て」（像；相似）。",
+              "着て": "「着て」读作「きて」（穿），不是「にて」的写法。",
+              "見て": "「見て」读作「みて」（看；观看），不是「にて」的写法。",
+              "寝て": "「寝て」读作「ねて」（睡觉），不是「にて」的写法。"
+            }
           },
           "d1145babad9223da45d1f90baa2d583f9b9ff21d386347f8a4ce4edec6649777": {
             "background_glosses": []
@@ -554,6 +687,15 @@
             "background_glosses": []
           },
           "ac6fecdddd4481cac699d868a2219dab74a2839cd1027516e6b81508acbfcd5d": {
+            "background_glosses": []
+          },
+          "9971e88116502f5c000e63c29a73c486b5553cb2fde4a0cca08b65573f105ccb": {
+            "background_glosses": []
+          },
+          "72710b4973708c4ae2d71803f5e27e805658dd92b22dd0caa7dce4118162ce5e": {
+            "background_glosses": []
+          },
+          "8eec2a6ea85160cd0f4f6f3aea26065722672ed7f0dccff2ea6388292ab35278": {
             "background_glosses": []
           }
         }

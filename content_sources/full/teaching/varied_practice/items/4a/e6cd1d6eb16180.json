@@ -2800,6 +2800,88 @@
                 "reviewed": true,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "今日は風邪（　）、学校を休みます。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "なので",
+              "choices": [
+                "なので",
+                "だので",
+                "でので",
+                "なから"
+              ],
+              "feedback": "名词或な形容词接「ので」时，要把「だ」变为「な」→「風邪なので」（不能说「風邪だので」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:90f27bdb126510c0a6ada79b317d2c57",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1583720:かぜ:jmdict:1583720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:node"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "今日はとても疲れた（　）、家で休みます。",
+              "task": "穴埋め · 客观柔和地说明原因（因为今天很累，在家休息。）",
+              "answer": "ので",
+              "choices": [
+                "ので",
+                "のに",
+                "ても",
+                "たり"
+              ],
+              "feedback": "今日はとても疲れたので、家で休みます。\n因为今天很累，所以在家休息。\n动词普通体「疲れた」后直接接「ので」客观说明原因。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a059ac55e91d383a2b66dd264633fa13",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:ta",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1483740:つかれる:jmdict:1483740:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:node"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -4462,6 +4544,189 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "この部屋は静かので、好きです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この部屋は静かなので、好きです",
+              "accepted_answers": [
+                "この部屋は静かなので、好きです",
+                "このへやはしずかなので、すきです",
+                "この部屋は静かですので、好きです",
+                "このへやはしずかですので、すきです",
+                "この部屋は静かなのですきです",
+                "この部屋はしずかなので好きです",
+                "この部屋はしずかなのですきです",
+                "このへやは静かなので好きです",
+                "このへやは静かなのですきです",
+                "このへやはしずかなので好きです",
+                "この部屋は静かですのですきです",
+                "この部屋はしずかですので好きです",
+                "この部屋はしずかですのですきです",
+                "このへやは静かですので好きです",
+                "このへやは静かですのですきです",
+                "このへやはしずかですので好きです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "この部屋は静かので、好きです。"
+              ],
+              "feedback": "この部屋は静かなので、好きです。\n这个房间很安静，我喜欢。\nな形容词接ので要加な：静かなので（礼貌说法静かですので）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:57ce3a09297c959d6444221dab13150d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 9,
+                    "quote": "ので"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:node"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "今日は休みだので、電車に人が少ないです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今日は休みなので、電車に人が少ないです",
+              "accepted_answers": [
+                "今日は休みなので、電車に人が少ないです",
+                "きょうはやすみなので、でんしゃにひとがすくないです",
+                "今日は休みですので、電車に人が少ないです",
+                "きょうはやすみですので、でんしゃにひとがすくないです",
+                "今日は休みなので電車に人がすくないです",
+                "今日は休みなので電車にひとが少ないです",
+                "今日は休みなので電車にひとがすくないです",
+                "今日は休みなのででんしゃに人が少ないです",
+                "今日は休みなのででんしゃに人がすくないです",
+                "今日は休みなのででんしゃにひとが少ないです",
+                "今日は休みなのででんしゃにひとがすくないです",
+                "今日はやすみなので電車に人が少ないです",
+                "今日はやすみなので電車に人がすくないです",
+                "今日はやすみなので電車にひとが少ないです",
+                "今日はやすみなので電車にひとがすくないです",
+                "今日はやすみなのででんしゃに人が少ないです",
+                "今日はやすみなのででんしゃに人がすくないです",
+                "今日はやすみなのででんしゃにひとが少ないです",
+                "今日はやすみなのででんしゃにひとがすくないです",
+                "きょうは休みなので電車に人が少ないです",
+                "きょうは休みなので電車に人がすくないです",
+                "きょうは休みなので電車にひとが少ないです",
+                "きょうは休みなので電車にひとがすくないです",
+                "きょうは休みなのででんしゃに人が少ないです",
+                "きょうは休みなのででんしゃに人がすくないです",
+                "きょうは休みなのででんしゃにひとが少ないです",
+                "きょうは休みなのででんしゃにひとがすくないです",
+                "きょうはやすみなので電車に人が少ないです",
+                "きょうはやすみなので電車に人がすくないです",
+                "きょうはやすみなので電車にひとが少ないです",
+                "きょうはやすみなので電車にひとがすくないです",
+                "きょうはやすみなのででんしゃに人が少ないです",
+                "きょうはやすみなのででんしゃに人がすくないです",
+                "きょうはやすみなのででんしゃにひとが少ないです",
+                "今日は休みですので電車に人がすくないです",
+                "今日は休みですので電車にひとが少ないです",
+                "今日は休みですので電車にひとがすくないです",
+                "今日は休みですのででんしゃに人が少ないです",
+                "今日は休みですのででんしゃに人がすくないです",
+                "今日は休みですのででんしゃにひとが少ないです",
+                "今日は休みですのででんしゃにひとがすくないです",
+                "今日はやすみですので電車に人が少ないです",
+                "今日はやすみですので電車に人がすくないです",
+                "今日はやすみですので電車にひとが少ないです",
+                "今日はやすみですので電車にひとがすくないです",
+                "今日はやすみですのででんしゃに人が少ないです",
+                "今日はやすみですのででんしゃに人がすくないです",
+                "今日はやすみですのででんしゃにひとが少ないです",
+                "今日はやすみですのででんしゃにひとがすくないです",
+                "きょうは休みですので電車に人が少ないです",
+                "きょうは休みですので電車に人がすくないです",
+                "きょうは休みですので電車にひとが少ないです",
+                "きょうは休みですので電車にひとがすくないです",
+                "きょうは休みですのででんしゃに人が少ないです",
+                "きょうは休みですのででんしゃに人がすくないです",
+                "きょうは休みですのででんしゃにひとが少ないです",
+                "きょうは休みですのででんしゃにひとがすくないです",
+                "きょうはやすみですので電車に人が少ないです",
+                "きょうはやすみですので電車に人がすくないです",
+                "きょうはやすみですので電車にひとが少ないです",
+                "きょうはやすみですので電車にひとがすくないです",
+                "きょうはやすみですのででんしゃに人が少ないです",
+                "きょうはやすみですのででんしゃに人がすくないです",
+                "きょうはやすみですのででんしゃにひとが少ないです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今日は休みだので、電車に人が少ないです。"
+              ],
+              "feedback": "今日は休みなので、電車に人が少ないです。\n今天放假，电车上人少。\n名词接ので不用だ，要用な：休みなので（礼貌说法休みですので）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:52ab4f1551dc9743b0073e8fcde00835",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "だので"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1348910:すくない:jmdict:1348910:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:node"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "train_station"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5558,6 +5823,18 @@
             "background_glosses": []
           },
           "958ee9610995d3ee3b42d37ba2691f50078c6246b5814fa99a04481f5e45e3c3": {
+            "background_glosses": []
+          },
+          "f515fdb2adaf776dba192914ac8a873f57234428f4884c027efcc439e7e337df": {
+            "background_glosses": []
+          },
+          "dd6ea66f6ed91c872f7242fc7016f6c38e5122db69d1ea6210e869c0a549bb85": {
+            "background_glosses": []
+          },
+          "1314e3137e3ba34979a3f7ce9cda6b55122f1b604ffc375d962988d17ec04c78": {
+            "background_glosses": []
+          },
+          "3862162286b2be19049f17f722a8e3e54045eee7ec8145b7a82deacff8dbdcf2": {
             "background_glosses": []
           }
         },

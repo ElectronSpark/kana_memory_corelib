@@ -961,6 +961,47 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "家族とよく相談した上で、この大学を選びました。",
+              "task": "句中「相談した上で」表达什么关系？",
+              "answer": "先和家人充分商量之后，再在此基础上做出选择",
+              "choices": [
+                "先和家人充分商量之后，再在此基础上做出选择",
+                "一边和家人商量，一边去大学参观",
+                "没有和家人商量就独自选好了大学",
+                "尽管家人反对，还是选择了这所大学"
+              ],
+              "feedback": "家族とよく相談した上で、この大学を選びました。\n和家人充分商量之后，选择了这所大学。\n「动词た形＋上で」表示先完成前项必要准备，再以此为基础实施后项。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d86c21aa88aeba00049d3bd5c850ae7f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "相談した上で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:ta",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1588730:えらぶ:jmdict:1588730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uede"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1946,6 +1987,132 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "家族とよく相談した（　）、この大学を選びました。",
+              "task": "穴埋め · 先完成前项准备再行动",
+              "answer": "上で",
+              "choices": [
+                "上で",
+                "うちに",
+                "まま",
+                "ながら"
+              ],
+              "feedback": "家族とよく相談した上で、この大学を選びました。\n和家人充分商量之后，选择了这所大学。\n「动词た形＋上で」表示先完成前项必要步骤，在此基础上再做出后项决定或行动。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:353a4b0dad385f8f481a8e758f391a1b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:verb:ta",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1588730:えらぶ:jmdict:1588730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uede"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "説明をよく読んだ（　）、この薬を飲んでください。",
+              "task": "穴埋め · 先完成前项准备再行动",
+              "answer": "上で",
+              "choices": [
+                "上で",
+                "ながら",
+                "たり",
+                "のに"
+              ],
+              "feedback": "説明をよく読んだ上で、この薬を飲んでください。\n请仔细阅读说明之后再服用这个药。\n需要以前项“读完说明”为前提再做后项时，用「た形＋上で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:5f9712bd32acf96d0ae467f626db55ed",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:request:te_kudasai",
+                  "grammar:verb:ta",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uede"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "二つの店を見た（　）、安い店で傘を買いました。",
+              "task": "穴埋め · 先完成前项准备再行动",
+              "answer": "上で",
+              "choices": [
+                "上で",
+                "まま",
+                "ながら",
+                "のに"
+              ],
+              "feedback": "二つの店を見た上で、安い店で傘を買いました。\n看过两家店之后，在便宜的那家买了伞。\n先实地看过比较，再做购买决定，用「見た上で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9ad07b359ec23a61accc439964f040b3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1461160:ふたつ:jmdict:1461160:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uede"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2675,6 +2842,177 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "customer_service"
               }
+            },
+            {
+              "prompt": "部屋の窓を確かめる上で、決めたいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "部屋の窓を確かめた上で、決めたいです",
+              "accepted_answers": [
+                "部屋の窓を確かめた上で、決めたいです",
+                "へやのまどをたしかめたうえで、きめたいです",
+                "部屋の窓を確かめた上できめたいです",
+                "部屋の窓を確かめたうえで決めたいです",
+                "部屋の窓を確かめたうえできめたいです",
+                "部屋の窓をたしかめた上で決めたいです",
+                "部屋の窓をたしかめた上できめたいです",
+                "部屋の窓をたしかめたうえで決めたいです",
+                "部屋の窓をたしかめたうえできめたいです",
+                "部屋のまどを確かめた上で決めたいです",
+                "部屋のまどを確かめた上できめたいです",
+                "部屋のまどを確かめたうえで決めたいです",
+                "部屋のまどを確かめたうえできめたいです",
+                "部屋のまどをたしかめた上で決めたいです",
+                "部屋のまどをたしかめた上できめたいです",
+                "部屋のまどをたしかめたうえで決めたいです",
+                "部屋のまどをたしかめたうえできめたいです",
+                "へやの窓を確かめた上で決めたいです",
+                "へやの窓を確かめた上できめたいです",
+                "へやの窓を確かめたうえで決めたいです",
+                "へやの窓を確かめたうえできめたいです",
+                "へやの窓をたしかめた上で決めたいです",
+                "へやの窓をたしかめた上できめたいです",
+                "へやの窓をたしかめたうえで決めたいです",
+                "へやの窓をたしかめたうえできめたいです",
+                "へやのまどを確かめた上で決めたいです",
+                "へやのまどを確かめた上できめたいです",
+                "へやのまどを確かめたうえで決めたいです",
+                "へやのまどを確かめたうえできめたいです",
+                "へやのまどをたしかめた上で決めたいです",
+                "へやのまどをたしかめた上できめたいです",
+                "へやのまどをたしかめたうえで決めたいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "部屋の窓を確かめる上で、決めたいです。"
+              ],
+              "feedback": "部屋の窓を確かめた上で、決めたいです。\n我想确认了房间的窗户之后再决定。\n表示“先完成再行动”要用た形：「確かめた上で」；辞书形＋上で是另一种用法。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:889a8fe841c79eef1eba4612fc90c88d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "確かめる上で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:desire:tai",
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:ta",
+                  "word:jmdict:1205780:たしかめる:jmdict:1205780:sense:1",
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uede"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "説明を読んで上で、名前を書いてください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "説明を読んだ上で、名前を書いてください",
+              "accepted_answers": [
+                "説明を読んだ上で、名前を書いてください",
+                "せつめいをよんだうえで、なまえをかいてください",
+                "説明を読んだ上で名前をかいてください",
+                "説明を読んだ上でなまえを書いてください",
+                "説明を読んだ上でなまえをかいてください",
+                "説明を読んだうえで名前を書いてください",
+                "説明を読んだうえで名前をかいてください",
+                "説明を読んだうえでなまえを書いてください",
+                "説明を読んだうえでなまえをかいてください",
+                "説明をよんだ上で名前を書いてください",
+                "説明をよんだ上で名前をかいてください",
+                "説明をよんだ上でなまえを書いてください",
+                "説明をよんだ上でなまえをかいてください",
+                "説明をよんだうえで名前を書いてください",
+                "説明をよんだうえで名前をかいてください",
+                "説明をよんだうえでなまえを書いてください",
+                "説明をよんだうえでなまえをかいてください",
+                "せつめいを読んだ上で名前を書いてください",
+                "せつめいを読んだ上で名前をかいてください",
+                "せつめいを読んだ上でなまえを書いてください",
+                "せつめいを読んだ上でなまえをかいてください",
+                "せつめいを読んだうえで名前を書いてください",
+                "せつめいを読んだうえで名前をかいてください",
+                "せつめいを読んだうえでなまえを書いてください",
+                "せつめいを読んだうえでなまえをかいてください",
+                "せつめいをよんだ上で名前を書いてください",
+                "せつめいをよんだ上で名前をかいてください",
+                "せつめいをよんだ上でなまえを書いてください",
+                "せつめいをよんだ上でなまえをかいてください",
+                "せつめいをよんだうえで名前を書いてください",
+                "せつめいをよんだうえで名前をかいてください",
+                "せつめいをよんだうえでなまえを書いてください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "説明を読んで上で、名前を書いてください。"
+              ],
+              "feedback": "説明を読んだ上で、名前を書いてください。\n请读完说明后写上名字。\n「上で」前面接动词た形：「読んだ上で」，不能用て形「読んで」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:286a8be489f36c9a2b63e5af86cc1a8b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "quote": "読んで上で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:plain:copula",
+                  "grammar:request:te_kudasai",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_mu",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uede"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "customer_service"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3035,6 +3373,24 @@
                 "meaning": "重新制定"
               }
             ]
+          },
+          "f3d3aa7bac06a17c03e896d027f5c1d4eec75c87aaa9b06e4816d9038d6da146": {
+            "background_glosses": []
+          },
+          "5bbfbbdbb9299613329cc57b5376732a45018a72ee2430b9d9423732d05b8c86": {
+            "background_glosses": []
+          },
+          "7b550e28971180ee5360d2fa68de71b21dcf258b509f8af0e7f350bb99fd0ffa": {
+            "background_glosses": []
+          },
+          "a22665d6963728f73a8fbc477e761964121a02bcecd21c73b5b4f636e7fa6ddf": {
+            "background_glosses": []
+          },
+          "2d0984a7202079f76b57a7589e4bfd6aa5899acd989fa78e10663141bf3d61f1": {
+            "background_glosses": []
+          },
+          "dae23beda3c987efd256828671e471a581fe62743d4df5602c2e97a3f4efd301": {
+            "background_glosses": []
           }
         }
       }

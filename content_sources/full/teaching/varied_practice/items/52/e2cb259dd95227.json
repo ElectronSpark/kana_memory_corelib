@@ -2953,6 +2953,176 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "home_rent_move"
               }
+            },
+            {
+              "prompt": "このセーターはあのセーターと軽いです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "このセーターはあのセーターより軽いです",
+              "accepted_answers": [
+                "このセーターはあのセーターより軽いです",
+                "このセーターはあのセーターよりかるいです",
+                "このセーターはあのセーターよりも軽いです",
+                "このセーターはあのセーターよりもかるいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "このセーターはあのセーターと軽いです。"
+              ],
+              "feedback": "このセーターはあのセーターより軽いです。\n这件毛衣比那件轻。\n汉语说“跟…比”，日语表示比较基准要用「より」，不能用「と」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:7348aa2f81ddc1b854a1a1bdfb6e0ff8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "quote": "あのセーターと"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_to:companionship",
+                  "grammar:topic:wa",
+                  "word:jmdict:1074270:セーター:jmdict:1074270:sense:1",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:comparison:yori"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "この家は前の家から駅に近いです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この家は前の家より駅に近いです",
+              "accepted_answers": [
+                "この家は前の家より駅に近いです",
+                "このいえはまえのいえよりえきにちかいです",
+                "この家は前の家より駅にちかいです",
+                "この家は前の家よりえきに近いです",
+                "この家は前の家よりえきにちかいです",
+                "この家は前のいえより駅に近いです",
+                "この家は前のいえより駅にちかいです",
+                "この家は前のいえよりえきに近いです",
+                "この家は前のいえよりえきにちかいです",
+                "この家はまえの家より駅に近いです",
+                "この家はまえの家より駅にちかいです",
+                "この家はまえの家よりえきに近いです",
+                "この家はまえの家よりえきにちかいです",
+                "この家はまえのいえより駅に近いです",
+                "この家はまえのいえより駅にちかいです",
+                "この家はまえのいえよりえきに近いです",
+                "この家はまえのいえよりえきにちかいです",
+                "このいえは前の家より駅に近いです",
+                "このいえは前の家より駅にちかいです",
+                "このいえは前の家よりえきに近いです",
+                "このいえは前の家よりえきにちかいです",
+                "このいえは前のいえより駅に近いです",
+                "このいえは前のいえより駅にちかいです",
+                "このいえは前のいえよりえきに近いです",
+                "このいえは前のいえよりえきにちかいです",
+                "このいえはまえの家より駅に近いです",
+                "このいえはまえの家より駅にちかいです",
+                "このいえはまえの家よりえきに近いです",
+                "このいえはまえの家よりえきにちかいです",
+                "このいえはまえのいえより駅に近いです",
+                "このいえはまえのいえより駅にちかいです",
+                "このいえはまえのいえよりえきに近いです",
+                "この家は前の家よりも駅に近いです",
+                "このいえはまえのいえよりもえきにちかいです",
+                "この家は前の家よりも駅にちかいです",
+                "この家は前の家よりもえきに近いです",
+                "この家は前の家よりもえきにちかいです",
+                "この家は前のいえよりも駅に近いです",
+                "この家は前のいえよりも駅にちかいです",
+                "この家は前のいえよりもえきに近いです",
+                "この家は前のいえよりもえきにちかいです",
+                "この家はまえの家よりも駅に近いです",
+                "この家はまえの家よりも駅にちかいです",
+                "この家はまえの家よりもえきに近いです",
+                "この家はまえの家よりもえきにちかいです",
+                "この家はまえのいえよりも駅に近いです",
+                "この家はまえのいえよりも駅にちかいです",
+                "この家はまえのいえよりもえきに近いです",
+                "この家はまえのいえよりもえきにちかいです",
+                "このいえは前の家よりも駅に近いです",
+                "このいえは前の家よりも駅にちかいです",
+                "このいえは前の家よりもえきに近いです",
+                "このいえは前の家よりもえきにちかいです",
+                "このいえは前のいえよりも駅に近いです",
+                "このいえは前のいえよりも駅にちかいです",
+                "このいえは前のいえよりもえきに近いです",
+                "このいえは前のいえよりもえきにちかいです",
+                "このいえはまえの家よりも駅に近いです",
+                "このいえはまえの家よりも駅にちかいです",
+                "このいえはまえの家よりもえきに近いです",
+                "このいえはまえの家よりもえきにちかいです",
+                "このいえはまえのいえよりも駅に近いです",
+                "このいえはまえのいえよりも駅にちかいです",
+                "このいえはまえのいえよりもえきに近いです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この家は前の家から駅に近いです。"
+              ],
+              "feedback": "この家は前の家より駅に近いです。\n这个家比以前的家离车站近。\n比较基准用「より」；「から」表示起点，不表示“比”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:36c9c5254b08e90e2a10511eee255702",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "前の家から"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:location:relative",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:comparison:yori"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "home_rent_move"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3395,6 +3565,12 @@
             "background_glosses": []
           },
           "422976abdf27d77be6db19c7237db5eaee548042b0dd35e15cf74b4bcf971fc6": {
+            "background_glosses": []
+          },
+          "3ee40bb4f32dc671c8283989fc942682f60053f7b7539fbf1b8f19911f8a2f92": {
+            "background_glosses": []
+          },
+          "6d87b804b40b77315ec2e3a3d7665b50a7a92ec77dbab85232b12ab621b6b9e5": {
             "background_glosses": []
           }
         },

@@ -98,6 +98,104 @@
                 "時計": "这个词读作「とけい」，意思是“钟；表”，与「じこく」读音不同。",
                 "地図": "这个词读作「ちず」，意思是“地图”，不会和号码并列记下具体钟点。"
               }
+            },
+            {
+              "prompt": "切符にじこくがあります。",
+              "task": "选出标记词的写法。",
+              "answer": "時刻",
+              "choices": [
+                "時刻",
+                "地図",
+                "時計",
+                "時間"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "切符に時刻があります。\n车票上有时刻。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:aa1cbe02fcafef736cdbe20bdb6b026c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "じこく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
+                  "word:jmdict:1421290:ちず:jmdict:1421290:sense:1",
+                  "word:kippu:ticket"
+                ],
+                "reviewed": true,
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1316220:じこく:jmdict:1316220:sense:1"
+                ]
+              },
+              "option_notes": {
+                "時刻": "句中「じこく」（时刻；时间点）写作「時刻」。",
+                "地図": "「地図」读作「ちず」，意思是“地图”，车票上写的不是地图。",
+                "時計": "「時計」读作「とけい」，意思是“钟表”，不读作「じこく」。",
+                "時間": "「時間」读作「じかん」，表示“时间、时长”，与「じこく」读音不同。"
+              }
+            },
+            {
+              "prompt": "じこくと番号を書きます。",
+              "task": "选出标记词的写法。",
+              "answer": "時刻",
+              "choices": [
+                "時間",
+                "時計",
+                "地図",
+                "時刻"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "時刻と番号を書きます。\n写下时刻和号码。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:0d93037f517e76a79fb0c5c1673dab68",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "じこく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:masu",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1421290:ちず:jmdict:1421290:sense:1",
+                  "word:jmdict:1482290:ばんごう:jmdict:1482290:sense:1"
+                ],
+                "reviewed": true,
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1316220:じこく:jmdict:1316220:sense:1"
+                ]
+              },
+              "option_notes": {
+                "時間": "「時間」读作「じかん」，表示时长，不读作「じこく」。",
+                "時計": "「時計」读作「とけい」，意思是“钟；表”，与「じこく」读音不同。",
+                "地図": "「地図」读作「ちず」，意思是“地图”，不会和号码并列记下具体钟点。",
+                "時刻": "句中「じこく」（时刻；时间点）写作「時刻」。"
+              }
             }
           ],
           "vocab_usage": [
@@ -471,6 +569,92 @@
                 "reviewed": true,
                 "scenario_id": "travel"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "じこく",
+              "task": "「じこく」在本课中的意思是？",
+              "answer": "时刻；时间点",
+              "choices": [
+                "时刻；时间点",
+                "时代；时期",
+                "周末",
+                "月末；月底"
+              ],
+              "option_notes": {
+                "时刻；时间点": "正确：「じこく」（時刻）在本课中的意思是“时刻；时间点”。",
+                "时代；时期": "宏观“时代”是「時代（じだい）」。",
+                "周末": "“周末”是「週末（しゅうまつ）」。",
+                "月末；月底": "“月底”是「月末（げつまつ）」。"
+              },
+              "feedback": "「じこく」写作「時刻」，意思是“时刻；时间点”。\n例：電車の時刻を確認します。（确认电车的发车时刻。）\n读音读「じこく」（3 拍：じ・こ・く），专指精确的时间点（如时刻表「時刻表」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:cc78739c35b508ef967cdf5de7f57a83",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "じこく"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1316220:じこく:jmdict:1316220:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "出発のじこくを調べます。",
+              "task": "句中「じこく」在本课中的意思是？",
+              "answer": "时刻；时间点",
+              "choices": [
+                "时刻；时间点",
+                "时代；时期",
+                "周末",
+                "月末；月底"
+              ],
+              "option_notes": {
+                "时刻；时间点": "正确：「じこく」（時刻）在本课中的意思是“时刻；时间点”。",
+                "时代；时期": "宏观“时代”是「時代（じだい）」。",
+                "周末": "“周末”是「週末（しゅうまつ）」。",
+                "月末；月底": "“月底”是「月末（げつまつ）」。"
+              },
+              "feedback": "出発のじこくを調べます。\n查询出发时刻。\n「じこく」（写作「時刻」）在本课中表示“时刻；时间点”。读音读「じこく」（3 拍：じ・こ・く），专指精确的时间点（如时刻表「時刻表」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:2f1d550b23b39eff9727a894b5cfe240",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "じこく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1340000:しゅっぱつ:jmdict:1340000:sense:1",
+                  "word:jmdict:1429060:しらべる:jmdict:1429060:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1316220:じこく:jmdict:1316220:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -550,6 +734,38 @@
                 "scenario_id": "travel"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "時刻",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "じこく",
+              "accepted_answers": [
+                "じこく"
+              ],
+              "strict": true,
+              "feedback": "「時刻」意思是“时刻；时间点”，日语读音为「じこく」。\n共 3 拍（じ・こ・く）：「時（じ）」＋短音「刻（こく）」（无长音）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:e0cf1eb754becb43160fc4cb658b62eb",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "時刻"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1316220:じこく:jmdict:1316220:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -590,6 +806,21 @@
             "background_glosses": []
           },
           "6db9bda61529649a91012402440ff9f7d42bd87ab03c3ed107df9a2b5ab2b6a5": {
+            "background_glosses": []
+          },
+          "d854eef03888a2a6bb10a1f8d16303c665d413b336fd9428a8444470ecb544b8": {
+            "background_glosses": []
+          },
+          "8aaa8ed844058c75f1f51f0277c69f04c449e9dcaf3ff97feaf4418e1989f5db": {
+            "background_glosses": []
+          },
+          "b7b97d9a8125233a24d61bf0c72a6864aa58f03233f1f5c2f8e76d884edcb565": {
+            "background_glosses": []
+          },
+          "467424534704baae4c7a398e6cd62bb161100e72df64b4e32018796acd7bb513": {
+            "background_glosses": []
+          },
+          "9558584c8913fcca881a3233d4022f4fbb7b03721292ffb9d469d508c7fd46f2": {
             "background_glosses": []
           }
         }

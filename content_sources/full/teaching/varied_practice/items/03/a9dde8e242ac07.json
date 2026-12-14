@@ -329,6 +329,52 @@
                 "reviewed": true,
                 "scenario_id": "summer_sea"
               }
+            },
+            {
+              "prompt": "なつは、海で泳ぎたいです。",
+              "task": "选出标记词的写法。",
+              "answer": "夏",
+              "choices": [
+                "夏",
+                "夜",
+                "朝",
+                "雪"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "夏": "读作「なつ」，意思是夏天，符合去海里游泳的语境。",
+                "夜": "「夜」读作「よる」，意思是晚上，不读「なつ」。",
+                "朝": "「朝」读作「あさ」，意思是早上，不是夏天。",
+                "雪": "这个字读作「ゆき」，意思是雪，与「なつ」无关。"
+              },
+              "feedback": "夏は、海で泳ぎたいです。\n夏天想去海里游泳。\n「なつ」写作「夏」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:1a620e560e76461c35be2fda2b68e804",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "なつ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1191320:なつ:jmdict:1191320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "summer_sea"
+              }
             }
           ],
           "vocab_usage": [
@@ -693,6 +739,38 @@
                 "scenario_id": "weather_seasons"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "夏",
+              "task": "写出该词（名词“夏天”）对应的日语平假名读音。",
+              "answer": "なつ",
+              "accepted_answers": [
+                "なつ"
+              ],
+              "strict": true,
+              "feedback": "「夏」意思是“夏天”，本课目标读音为「なつ」。\n季节名“夏天”读训读 2 拍「なつ」（な・つ）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:c67ff2177a7b54d4c93868b1070e026c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "夏"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1191320:なつ:jmdict:1191320:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -748,6 +826,12 @@
             "background_glosses": []
           },
           "e6523f6d9d299d40bfeed19428c4ccd38b232f8a2cb33b8aaa4f493967b34664": {
+            "background_glosses": []
+          },
+          "8bb037a1e32e9459532ee2df64e7ee5a076c51a402dabf181583f506fad67b39": {
+            "background_glosses": []
+          },
+          "7b62c09b7c47396d71890ad6f93754b95c5400a8c93e4beb63c3f46f8401525c": {
             "background_glosses": []
           }
         },

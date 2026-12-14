@@ -1206,6 +1206,335 @@
                 "reviewed": true,
                 "scenario_id": "contrast_move_hayaku"
               }
+            },
+            {
+              "prompt": "一人で「今日は寒いなあ。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，适合独白感叹",
+              "choices": [
+                "得体，适合独白感叹",
+                "不妥，独处不能用なあ",
+                "不妥，寒い后须加だ"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，适合独白感叹": "独自感叹天气冷用「寒いなあ」最地道。",
+                "不妥，独处不能用なあ": "自言自语恰是「なあ」最典型的用法。",
+                "不妥，寒い后须加だ": "い形容词直接接「なあ」，绝不加「だ」。"
+              },
+              "feedback": "一人で「今日は寒いなあ。」と言った。\n独自说“今天真冷啊”。\n独白感叹正是「なあ」地道用法，い形容词直接接无需加だ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:9639c27b5e5be33e894b5187e11c5f79",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 11,
+                    "quote": "なあ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "prompt": "友達に「明日のテスト、難しいな？」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，适合用升调な向朋友轻度确认",
+              "choices": [
+                "得体，适合用升调な向朋友轻度确认",
+                "不妥，い形容词后漏了「だ」",
+                "不妥，升调な只接动词辞书形"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，适合用升调な向朋友轻度确认": "平辈朋友之间用升调「難しいな？」确认共识，语法接续和语气都非常自然。",
+                "不妥，い形容词后漏了「だ」": "い形容词普通形直接接「な」，绝不能在い形容词后面再加「だ」。",
+                "不妥，升调な只接动词辞书形": "动词辞书形＋降调「な」表禁止；升调确认「な↗」可接名词、形容词及动词。"
+              },
+              "feedback": "友達に「明日のテスト、難しいな？」と言った。\n对朋友说“明天的考试挺难的吧？”。\n升调「な↗」常由男性用来向平辈轻度确认，い形容词直接接即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:f94f61fb2ceee26cc4da8fda32bd5e37",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 15,
+                    "quote": "な"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "usage_confirm_peer"
+              }
+            },
+            {
+              "prompt": "一人で「明日は雨だかな。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，名词接かな前须去掉「だ」",
+              "choices": [
+                "不妥，名词接かな前须去掉「だ」",
+                "得体，自言自语猜测必须保留だ",
+                "不妥，独处自问不能使用かな"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，名词接かな前须去掉「だ」": "「かな」接在名词或な形容词后时必须去掉「だ」，应说「明日は雨かな」。",
+                "得体，自言自语猜测必须保留だ": "保留「だ」的是「なあ／な↗」（雨だなあ），「かな」前必须省去「だ」。",
+                "不妥，独处自问不能使用かな": "独处自言自语猜测恰恰是「かな」最核心的用法，错在多留了「だ」。"
+              },
+              "feedback": "一人で「明日は雨だかな。」と言った。\n一个人说“明天会不会下雨呢”。\n名词和な形容词接「かな」前必须去掉「だ」，正确说法是「雨かな／大丈夫かな」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:31f20d53d1ceb5927afc28bb8e2f92b2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "だかな"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "usage_kana_da"
+              }
+            },
+            {
+              "prompt": "先生に「今は教室に入るな！」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，V辞书形＋な是粗放禁止命令",
+              "choices": [
+                "不妥，V辞书形＋な是粗放禁止命令",
+                "得体，提醒老师等一下很有礼貌",
+                "不妥，入るな表达的是赞叹而非禁止"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，V辞书形＋な是粗放禁止命令": "「入るな！」是“别进来！”的强硬禁止命令，对老师用极其失礼，应改礼貌否定请求。",
+                "得体，提醒老师等一下很有礼貌": "「动词辞书形＋な」语气生硬带命令色彩，绝不能用在老师或长辈身上。",
+                "不妥，入るな表达的是赞叹而非禁止": "「入るな！」正是禁止命令；问题出在把这么粗放的禁令对着老师说。"
+              },
+              "feedback": "先生に「今は教室に入るな！」と言った。\n对老师说“现在先别进教室！”。\n「动词辞书形＋な」是直接粗放的禁止命令，对长辈和老师须改用礼貌表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:12aa092b399d3e9b82152e11ed8957f6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "入るな"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "usage_prohibit_teacher"
+              }
+            },
+            {
+              "prompt": "「明日来るか。」と「明日来るかな。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "比「か」柔和带猜测感",
+              "choices": [
+                "比「か」柔和带猜测感",
+                "比「か」强硬带审问感",
+                "与「か」相反表拒绝"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "比「か」柔和带猜测感": "普通体「か」较生硬，「かな」柔和委婉。",
+                "比「か」强硬带审问感": "恰恰相反，生硬带审问感的是「来るか」。",
+                "与「か」相反表拒绝": "仍在猜测或询问来不来，并不表拒绝。"
+              },
+              "feedback": "「明日来るか。」／「明日来るかな。」\n明天来吗？／明天会来吗？\n「かな」比普通体「か」柔和并带自问猜测，不强硬非拒绝。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:fc82d270e7a6d718f9430e8bfbd59e4a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 16,
+                    "quote": "かな"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_to:companionship",
+                  "grammar:question:ka",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "invitation_plans"
+              }
+            },
+            {
+              "prompt": "「速く走るなあ。」と「ここで走るな！」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "前句拉长感叹跑得快，后句短促表禁止",
+              "choices": [
+                "前句拉长感叹跑得快，后句短促表禁止",
+                "两句话都是称赞对方跑步姿势好",
+                "前句表命令而后句是向朋友确认"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "前句拉长感叹跑得快，后句短促表禁止": "同在动词「走る」后，拉长「なあ」是赞叹跑得快，短促「な！」则是禁止奔跑。",
+                "两句话都是称赞对方跑步姿势好": "后句「走るな！」带短促降调「な」接在辞书形后，意思是“不许跑！”。",
+                "前句表命令而后句是向朋友确认": "恰好相反：前句拉长「なあ」表感叹，后句短促「な！」表禁止命令。"
+              },
+              "feedback": "「速く走るなあ。」／「ここで走るな！」\n跑得真快啊。／别在这里跑！\n区分感叹和禁止，一看前面是否动词辞书形，二听「な」是拉长还是短促降调。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:53117eedaa45f9b1c59b90e63c65b1d4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 17,
+                    "quote": "ここで走るな"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_run"
+              }
+            },
+            {
+              "prompt": "「明日も仕事だね。」と「明日も仕事だな？」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "「だな？」比「だね」略偏男性确认口吻",
+              "choices": [
+                "「だな？」比「だね」略偏男性确认口吻",
+                "「だな？」把陈述改成了严厉禁止",
+                "「だな？」更加正式适合对社长说"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "「だな？」比「だね」略偏男性确认口吻": "两者都用于确认共识，但「ね」男女通用柔和，「な↗」更偏男性与平辈随口核对。",
+                "「だな？」把陈述改成了严厉禁止": "名词加「だな？」没有禁止义，禁止只接在动词辞书形后面。",
+                "「だな？」更加正式适合对社长说": "普通体「だな？」十分随意，绝不比礼貌体或「ね」更正式，不能对上级说。"
+              },
+              "feedback": "「明日も仕事だね。」／「明日も仕事だな？」\n明天也要上班呢。／明天也要上班，对吧？\n升调「な↗」在平辈确认时与「ね」相近，但语气更偏男性随性。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:6d1023ce600956fa1d4169d43dff76ce",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 19,
+                    "quote": "だな"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_na_ne"
+              }
+            },
+            {
+              "prompt": "「もう時間だな。」と「もう時間かな。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "前句偏确认感叹，后句偏不确定自问",
+              "choices": [
+                "前句偏确认感叹，后句偏不确定自问",
+                "前句表严厉禁止，后句表强烈命令",
+                "两句都用来对陌生人礼貌问几点"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "前句偏确认感叹，后句偏不确定自问": "「時間だな」带着确认或感叹（保留だ），「時間かな」则表“是不是到点了呢”（去掉だ）。",
+                "前句表严厉禁止，后句表强烈命令": "两句均接在名词后，既非禁止也非命令，而是确认感叹与自问推测之别。",
+                "两句都用来对陌生人礼貌问几点": "两句都是普通体随意语气，且并未直接向陌生人问几点，不可用于正式询问。"
+              },
+              "feedback": "「もう時間だな。」／「もう時間かな。」\n已经到时间了呀。／是不是到时间了呢？\n「だな」表感叹或确认，留「だ」；「かな」表不确定猜测，去「だ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:0d384dd18056bfd4451ef269f423b39c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 17,
+                    "quote": "かな"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_na_kana"
+              }
+            },
+            {
+              "prompt": "「速く動くなあ。」と「動くな！」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "前句拉长感叹，后句短促禁止",
+              "choices": [
+                "前句拉长感叹，后句短促禁止",
+                "两句都表示严厉禁止",
+                "前句禁止，后句夸奖"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "前句拉长感叹，后句短促禁止": "拉长「なあ」感叹，短促表禁止。",
+                "两句都表示严厉禁止": "前句拉长「なあ」表感叹。",
+                "前句禁止，后句夸奖": "短促「動くな！」才是禁止。"
+              },
+              "feedback": "「速く動くなあ。」／「動くな！」\n动得真快呀。／别动！\n拉长「なあ」感叹，短促降调禁止。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:369e78738576156b16de5511864fdc45",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "quote": "動くな！"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_move_hayaku"
+              }
             }
           ]
         },
@@ -1304,6 +1633,33 @@
             "background_glosses": []
           },
           "d0f18e1fce3fe74d71ed582bb32321fce36b5227355e6b1797196ff17906eb0b": {
+            "background_glosses": []
+          },
+          "19066eee37e14b7036a5d727987ffb377fb2acfb8f5035033c67d688b4ba683f": {
+            "background_glosses": []
+          },
+          "5842f04eb304e80516bdc94e4a01bb35e4b44239ffbb1fa8763cdd1b1b4e3335": {
+            "background_glosses": []
+          },
+          "a39005d7350de66aa1be728887f61fcbd4d18955d7dad88dd65e94a8cd7dc3a7": {
+            "background_glosses": []
+          },
+          "e0305e76fe80c728d419642870110f5c2d5573ecefbe9fb9c7365e77544533dd": {
+            "background_glosses": []
+          },
+          "d03e538f6d6dd82a527aa7ddc3da1c8a2c87f3e55c8059a3dae65d6b3cfdd399": {
+            "background_glosses": []
+          },
+          "f72aa420ff094bb337d9739e5cb29156fdc5015520f8da77e430554b8fbb370e": {
+            "background_glosses": []
+          },
+          "0d04ff03739bd4c24cccdc72d3a7fd5d1faef54f1e48ca74763298fb673bf926": {
+            "background_glosses": []
+          },
+          "8c75ad46d2eb1b7d0b737a3a552faeacfaff65c0b25e69f705969d72e6d094eb": {
+            "background_glosses": []
+          },
+          "7361d0531fa0b42a8300de7462202fe32dc9807816344bbc2c18938b6a5b1707": {
             "background_glosses": []
           }
         },

@@ -385,6 +385,52 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "にちようびに、日本語の本を読みました。",
+              "task": "选出标记词的写法。",
+              "answer": "日曜日",
+              "choices": [
+                "日曜日",
+                "月曜日",
+                "土曜日",
+                "毎日"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "日曜日": "にちようび 写作「日曜日」。",
+                "月曜日": "「月曜日」：读 げつようび，是星期一。",
+                "土曜日": "「土曜日」：读 どようび，是星期六。",
+                "毎日": "「毎日」：读 まいにち，是每天，和标出的假名读音不同。"
+              },
+              "feedback": "日曜日に、日本語の本を読みました。\n星期日读了日语书。\nにちようび 写作「日曜日」；第一个「日」读 にち，第二个读 び。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:ddc4779db36aa8cd40dde96b5ea0f7a6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "にちようび"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
             }
           ],
           "vocab_usage": [
@@ -628,6 +674,38 @@
                 "scenario_id": "library_reading"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "日曜日",
+              "task": "写出对应的日语假名读音。",
+              "answer": "にちようび",
+              "accepted_answers": [
+                "にちようび"
+              ],
+              "strict": true,
+              "feedback": "「日曜日」的日语假名读音为「にちようび」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:f4b7b144dc504d422257d21086e5af09",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "日曜日"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -641,10 +719,22 @@
             "background_glosses": []
           },
           "1c6715b0e9a180da319009774fbdd4577612bbd67712aceee12be53902d77741": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "日曜日": "正确：句中「にちようび」写作「日曜日」（星期日）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「にちようび」的写法。",
+              "毎日": "「毎日」读作「まいにち」（每天），不是「にちようび」的写法。",
+              "祝日": "「祝日」读作「しゅくじつ」（法定节假日），不是「にちようび」的写法。"
+            }
           },
           "f7cb60bdad83e0dd96f81e065bea8129c116d5f68a48cbfe5b1a50af362aa7ee": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "日曜日": "正确：句中「にちようび」写作「日曜日」（星期日）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「にちようび」的写法。",
+              "今日": "「今日」读作「きょう」（今天），不是「にちようび」的写法。",
+              "平日": "「平日」读作「へいじつ」（平日；工作日），不是「にちようび」的写法。"
+            }
           },
           "8a811b0eb813e5b15ebe99c6ca73ff44f33fc887b5319e70b8c9a5e203d2e750": {
             "background_glosses": []
@@ -671,6 +761,12 @@
             "background_glosses": []
           },
           "8519d8639853dd9c60792ead00e557c68de3d43ecdf2f9611ba0c7c6d1852e60": {
+            "background_glosses": []
+          },
+          "b85524e6cee308f83b73a5b5e71c7369b3e30a86b055f277952ea97cfecfc09d": {
+            "background_glosses": []
+          },
+          "0ce9f94a0ab32fa7e25c94eb504d4a62641b3d57f7daad3bd83a03b59676783d": {
             "background_glosses": []
           }
         },

@@ -3085,6 +3085,113 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "prompt": "この本は読むやすいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この本は読みやすいです",
+              "accepted_answers": [
+                "この本は読みやすいです",
+                "このほんはよみやすいです",
+                "この本はよみやすいです",
+                "このほんは読みやすいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この本は読むやすいです。"
+              ],
+              "feedback": "この本は読みやすいです。\n这本书很好读。\n「やすい」接在ます形词干后：読む→読み＋やすい，不接词典形。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:bed8bb455ca523b7ea15cc75df9f012a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "読むやすい"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:ease:yasui_nikui"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "この靴は歩きやすいではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この靴は歩きやすくないです",
+              "accepted_answers": [
+                "この靴は歩きやすくないです",
+                "この靴は歩きやすくありません",
+                "このくつはあるきやすくないです",
+                "このくつはあるきやすくありません",
+                "この靴はあるきやすくないです",
+                "このくつは歩きやすくないです",
+                "この靴はあるきやすくありません",
+                "このくつは歩きやすくありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この靴は歩きやすいではありません。"
+              ],
+              "feedback": "この靴は歩きやすくないです。\n这双鞋不好走。\n「～やすい」是い形容词，否定用「～やすくない」，不用「ではありません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:11d70d1b0fa82d673ed60060952a0560",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 16,
+                    "quote": "歩きやすいではありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:ease:yasui_nikui"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "clothes_shopping"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3576,6 +3683,12 @@
             "background_glosses": []
           },
           "cce4a206fe92042aa0facb5537b3c7828c78f969b147cf94348f62e3ba959986": {
+            "background_glosses": []
+          },
+          "62c5871249b9f693c8d7590d390c98b43b91feafc91a07279083ac6cca6b7ff8": {
+            "background_glosses": []
+          },
+          "a2314613ae96319f9f727d026838cc8f4728c2f6a4d5a06370ee88c47bca0d28": {
             "background_glosses": []
           }
         }

@@ -309,6 +309,76 @@
                 "reviewed": true,
                 "scenario_id": "judge_ng_teacher"
               }
+            },
+            {
+              "prompt": "好きな飲み物はなかったけど、ほかの飲み物もおいしかったので、私は「まあいいか。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，没买到最喜欢的但替代品也满意，这样宽慰自己很自然",
+              "choices": [
+                "得体，没买到最喜欢的但替代品也满意，这样宽慰自己很自然",
+                "不妥，只能用来在生气吵架时拒绝别人",
+                "不妥，自言自语的时候不能说「まあいいか」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，没买到最喜欢的但替代品也满意，这样宽慰自己很自然": "有小遗憾但无伤大雅，自言自语很贴切。",
+                "不妥，只能用来在生气吵架时拒绝别人": "它是轻松释然的自我宽慰，并非愤怒拒绝。",
+                "不妥，自言自语的时候不能说「まあいいか」": "恰恰相反，自言自语正是常见用法。"
+              },
+              "feedback": "好きな飲み物はなかったけど、ほかの飲み物もおいしかったので、私は「まあいいか。」と言った。\n没有喜欢的饮料，不过别的也挺好喝，于是我说了句“算了吧”。\n退而求其次也很满意时，用「まあいいか」很自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:d752fd894668f7c8daca8065dcea6bef",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 33,
+                    "end": 39,
+                    "quote": "まあいいか。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_ok_drink"
+              }
+            },
+            {
+              "prompt": "先生が「明日までにお願いします」と言ったので、私は「まあいいか。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，对老师郑重交代的事情这样说太敷衍，应说「わかりました」",
+              "choices": [
+                "不妥，对老师郑重交代的事情这样说太敷衍，应说「わかりました」",
+                "得体，用轻松口吻答应老师的安排会显得很亲切",
+                "不妥，此时应该高兴地说「いいですよ」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，对老师郑重交代的事情这样说太敷衍，应说「わかりました」": "面对老师交代任务应答「わかりました」。",
+                "得体，用轻松口吻答应老师的安排会显得很亲切": "对师长说“算了也行”显得非常失礼。",
+                "不妥，此时应该高兴地说「いいですよ」": "「いいですよ」用于答应平辈或请求。"
+              },
+              "feedback": "先生が「明日までにお願いします」と言ったときは、「わかりました」と答えます。\n老师说“拜托明天之前交”时，要回答“明白了”。\n正式场合回应师长或上司的安排不能用随意的「まあいいか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:c8563eef46bb5df491497fc19aa6b630",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 32,
+                    "quote": "まあいいか。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_ng_teacher"
+              }
             }
           ],
           "grammar_cloze": [
@@ -544,6 +614,12 @@
             "background_glosses": []
           },
           "a746ac3e69bf94a09a85795a4a84cbfbf52be294cc1b86f2ef8b29315c6e28a4": {
+            "background_glosses": []
+          },
+          "540b44c6fda5482e2cf060fb5f4d65ab166c54c484579684747142376f59fa27": {
+            "background_glosses": []
+          },
+          "7d269484d42401b0322cdf34ebb47b3f53c04131d74b751275cbeb547a7e2cf1": {
             "background_glosses": []
           }
         },

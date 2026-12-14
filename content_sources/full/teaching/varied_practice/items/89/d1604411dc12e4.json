@@ -210,6 +210,133 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "毎朝、日本語の本を読みます。",
+              "task": "句中「読みます（原形：読む）」在本课中的意思是？",
+              "answer": "读；阅读",
+              "choices": [
+                "读；阅读",
+                "写；书写",
+                "喝；饮用",
+                "买；购买"
+              ],
+              "feedback": "毎朝、日本語の本を読みます。\n每天早上读日语书。\n五段他动词「読む（よむ）」词尾「む」变い段「み」接「ます」→「読みます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_word_meaning",
+                "context_id": "context:fe83d97766c137b0a59a23060389b56b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "quote": "読みます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "よむ",
+              "task": "「よむ」在本课中的意思是？",
+              "answer": "读；阅读",
+              "choices": [
+                "读；阅读",
+                "写；书写",
+                "听；询问",
+                "说"
+              ],
+              "option_notes": {
+                "读；阅读": "正确：「よむ」（読む）在本课中的意思是“读；阅读”。",
+                "写；书写": "“写”是「書く（かく）」。",
+                "听；询问": "“听”是「聞く（きく）」。",
+                "说": "“说”是「言う（いう）」或「話す（はなす）」。"
+              },
+              "feedback": "よむ＝読む（读；阅读）\n例：図書館で本を読みます。（在图书馆读书。）\n五段他动词，ます形「読みます（よみます）」、て形拨音便「読んで（よんで）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:c299898fa48e260ed78d95b5c4f95db5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "よむ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "図書館で本をよみます。",
+              "task": "句中「よみます」在本课中的意思是？",
+              "answer": "读；阅读",
+              "choices": [
+                "读；阅读",
+                "写；书写",
+                "听；询问",
+                "说"
+              ],
+              "option_notes": {
+                "读；阅读": "正确：「よむ」（読む）在本课中的意思是“读；阅读”。",
+                "写；书写": "“写”是「書く（かく）」。",
+                "听；询问": "“听”是「聞く（きく）」。",
+                "说": "“说”是「言う（いう）」或「話す（はなす）」。"
+              },
+              "feedback": "図書館で本をよみます。\n在图书馆读书。\n「よむ」（写作「読む」）在本课中表示“读；阅读”。五段他动词，ます形「読みます（よみます）」、て形拨音便「読んで（よんで）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:9738e34c1c3ff8d4661d802407c07337",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 10,
+                    "quote": "よみます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -2253,6 +2380,106 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "漢字は（　）が、まだ上手に書けません。",
+              "task": "用本课表示“读（能）”的单词补全（可用汉字或平假名作答）。",
+              "answer": "読めます",
+              "accepted_answers": [
+                "読めます",
+                "よめます",
+                "読める",
+                "よめる",
+                "読めました",
+                "よめました",
+                "読めた",
+                "よめた"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "漢字は読めますが、まだ上手に書けません。\n我认得这些汉字，但还写不好。\n「読む」→「読めます」：能读。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f98dc7a59d9fc201ebdff2d631725715",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:contrast:kedo",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1213170:かんじ:jmdict:1213170:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1353320:じょうず:jmdict:1353320:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "彼は、朝、日本語を（　）。",
+              "task": "用本课表示“读（用词典形）”的单词补全（可用汉字或平假名作答）。",
+              "answer": "読む",
+              "accepted_answers": [
+                "読む",
+                "よむ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "彼は、朝、日本語を読む。\n他早上读日语。\n「読む」读よむ。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:dab614519a04e7d2af1d1bdd72525220",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "vocab_orthography": [
@@ -2685,6 +2912,256 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "毎朝、新聞をよむ。",
+              "task": "选出标记词的写法。",
+              "answer": "読む",
+              "choices": [
+                "読む",
+                "書く",
+                "買う",
+                "見る"
+              ],
+              "option_notes": {
+                "読む": "正确：句中「よむ」写作「読む」（读；阅读）。",
+                "書く": "「書く」读作「かく」（写），不是「よむ」的写法。",
+                "買う": "「買う」读作「かう」（买；购买），不是「よむ」的写法。",
+                "見る": "「見る」读作「みる」（看；观看），不是「よむ」的写法。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "毎朝、新聞を読む。\n我每天早晨读报。\n句中「よむ」写作「読む」；「書く」读「かく」（写），「買う」读「かう」（买；购买），「見る」读「みる」（看；观看）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:f50e09fa8cf05fce371046d0457a14e9",
+                "example_id": "example:768ca0112b01db032ddb5a54c899d78a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 8,
+                    "quote": "よむ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "紙に書くときは、後でよむ人のことも考えます。",
+              "task": "选出标记词的写法。",
+              "answer": "読む",
+              "choices": [
+                "読む",
+                "書く",
+                "買う",
+                "見る"
+              ],
+              "option_notes": {
+                "読む": "正确：句中「よむ」写作「読む」（读；阅读）。",
+                "書く": "「書く」读作「かく」（写），不是「よむ」的写法。",
+                "買う": "「買う」读作「かう」（买；购买），不是「よむ」的写法。",
+                "見る": "「見る」读作「みる」（看；观看），不是「よむ」的写法。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "紙に書くときは、後で読む人のことも考えます。\n写在纸上时，我也会考虑之后阅读的人。\n句中「よむ」写作「読む」；「書く」读「かく」（写），「買う」读「かう」（买；购买），「見る」读「みる」（看；观看）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:7c7a476dbb2f488c0921a75e6299a5d9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 12,
+                    "quote": "よむ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "図書館で本をよむ。",
+              "task": "选出标记词的写法。",
+              "answer": "読む",
+              "choices": [
+                "読む",
+                "書く",
+                "買う",
+                "見る"
+              ],
+              "option_notes": {
+                "読む": "正确：句中「よむ」写作「読む」（读；阅读）。",
+                "書く": "「書く」读作「かく」（写），不是「よむ」的写法。",
+                "買う": "「買う」读作「かう」（买；购买），不是「よむ」的写法。",
+                "見る": "「見る」读作「みる」（看；观看），不是「よむ」的写法。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "図書館で本を読む。\n我在图书馆读书。\n句中「よむ」写作「読む」；「書く」读「かく」（写），「買う」读「かう」（买；购买），「見る」读「みる」（看；观看）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:f082affda33e6a4e987de22bd373e545",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 8,
+                    "quote": "よむ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
+            },
+            {
+              "prompt": "本をよんでから、感想を書きます。",
+              "task": "选出标记词的写法。",
+              "answer": "読んで",
+              "choices": [
+                "読んで",
+                "飲んで",
+                "遊んで",
+                "書いて"
+              ],
+              "option_notes": {
+                "読んで": "正确：句中「よんで」写作「読んで」（读；阅读）。",
+                "飲んで": "「飲んで」读作「のんで」（喝），不是「よんで」的写法。",
+                "遊んで": "「遊んで」读作「あそんで」（玩耍），不是「よんで」的写法。",
+                "書いて": "「書いて」读作「かいて」（写），不是「よんで」的写法。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "本を読んでから、感想を書きます。\n我读完书后写感想。\n句中「よんで」写作「読んで」；「飲んで」读「のんで」（喝），「遊んで」读「あそんで」（玩耍），「書いて」读「かいて」（写）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:5e5234cd5e3039f66d0f8fc78f214aca",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "よんで"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1542160:あそぶ:jmdict:1542160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "紙に書くときは、後でよむ人のことも考えます。",
+              "task": "选出标记词的写法。",
+              "answer": "読む",
+              "choices": [
+                "読む",
+                "聞く",
+                "買う",
+                "見る"
+              ],
+              "option_notes": {
+                "読む": "正确：句中「よむ」写作「読む」（读；阅读）。",
+                "聞く": "「聞く」读作「きく」（听），不是「よむ」的写法。",
+                "買う": "「買う」读作「かう」（买；购买），不是「よむ」的写法。",
+                "見る": "「見る」读作「みる」（看；观看），不是「よむ」的写法。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "紙に書くときは、後で読む人のことも考えます。\n写在纸上时，我也会考虑之后阅读的人。\n句中「よむ」写作「読む」；「書く」读「かく」（写），「買う」读「かう」（买；购买），「見る」读「みる」（看；观看）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:7c7a476dbb2f488c0921a75e6299a5d9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 12,
+                    "quote": "よむ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "vocab_recall": [
@@ -2876,6 +3353,36 @@
                 ],
                 "background_ids": [
                   "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "読む",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "よむ",
+              "accepted_answers": [
+                "よむ"
+              ],
+              "strict": true,
+              "feedback": "「読む」意思是“读；阅读”，本课目标读音为「よむ」。\n共 2 拍（よ・む）：「読（よ）」＋词尾「む」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:01dcb62167d883828c016694b6715935",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "読む"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
                 ],
                 "reviewed": true
               }
@@ -3106,6 +3613,64 @@
           "7254b8f0cec5df26ac61a4cb37a11706f4f1656ce258e7701a9bdfcb22d13cf2": {
             "background_glosses": [],
             "answer_display": "読みます"
+          },
+          "d39878686c72eca3b94ae52bf4d7cffd2ef2a90b6d6596bc34463bdbbf133e17": {
+            "background_glosses": []
+          },
+          "dda1382207eccc08151695410050e6c25c5bf2bcd2c1ae357efe9fb3051237e1": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "漢字",
+                "reading": "かんじ",
+                "meaning": "汉字",
+                "target_id": "word:jmdict:1213170:かんじ:jmdict:1213170:sense:1"
+              },
+              {
+                "start": 10,
+                "end": 12,
+                "surface": "上手",
+                "reading": "じょうず",
+                "meaning": "擅长",
+                "target_id": "word:jmdict:1353320:じょうず:jmdict:1353320:sense:1"
+              }
+            ]
+          },
+          "7564b99380766d38591538c03387af5cf0cc2e2f4cf26b60d882f4e304db5f5c": {
+            "background_glosses": []
+          },
+          "e419c772986b74131fec181290fda31292a2818c0fc570aaaab7792a5affb5cd": {
+            "background_glosses": []
+          },
+          "6ee41265eefa9593b49db250336eeb177946dc772bd0e7c4b07505ec2c00b143": {
+            "background_glosses": []
+          },
+          "1010ced9f89672fec3b713bc1fc98d9c8da2b75a8826efea3ba2d9e6533033cb": {
+            "background_glosses": []
+          },
+          "81a8b3cb84344c8812dc7779c30615c8f6fe6fdbb28215695da3875bccbaab5f": {
+            "background_glosses": []
+          },
+          "e04cae89a028be837ba35ee20d05c0e360b9c66d5c4364b64c9577cb9c2c4d07": {
+            "background_glosses": []
+          },
+          "22e5313be91536410805eb4d8b981a0227e807499af2f88f690d0ed7c397541a": {
+            "background_glosses": [
+              {
+                "start": 8,
+                "end": 10,
+                "surface": "感想",
+                "reading": "かんそう",
+                "meaning": "读后感；感受"
+              }
+            ]
+          },
+          "272c45cbd1ec213f3ec7970162bfa587e4ca3c4a33f789a3f2ab10a90d58bcd3": {
+            "background_glosses": []
+          },
+          "d80fbda1d7582d3c5b1e52460ea7e0c3bd1965c736a2087536c6e402e1e8a229": {
+            "background_glosses": []
           }
         },
         "history": {

@@ -2092,6 +2092,92 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "集めた意見（　）、来週の新しい計画を作りました。",
+              "task": "表达“以收集到的意见为依据制定了新计划”，应填哪项？",
+              "answer": "に基づいて",
+              "choices": [
+                "に基づいて",
+                "につれて",
+                "をめぐって",
+                "にかかわらず"
+              ],
+              "feedback": "集めた意見に基づいて、来週の新しい計画を作りました。\n依据收集上来的意见，制定了下周的新计划。\n「N＋に基づいて」表示以数据、调查、意见或法律为根据。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:61675e5ac76005fbde5ae4d02a399ca1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1156530:いけん:jmdict:1156530:sense:1",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1333560:あつめる:jmdict:1333560:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:basis:ni_motozuite"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "自分で調べた結果（　）、新しい方法を考えました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "に基づいて",
+              "choices": [
+                "に基づいて",
+                "につれて",
+                "にかかわらず",
+                "に反して"
+              ],
+              "feedback": "「名词＋に基づいて」表示以调查结果、事实或数据为依据开展下一步行动。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:ea3c6e353b1929032b5aa3de10a076a4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:means",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1254690:けっか:jmdict:1254690:sense:1",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1429060:しらべる:jmdict:1429060:sense:1",
+                  "word:jmdict:1517090:ほうほう:jmdict:1517090:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:basis:ni_motozuite"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2547,6 +2633,50 @@
               },
               "hint": "根据大家的意见，变更了使用时间。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "これまでの ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "これまでの経験に基づいて、安全な方法を選びました。",
+              "choices": [
+                "これまでの",
+                "経験に基づいて、",
+                "安全な方法を",
+                "選びました。"
+              ],
+              "strict": true,
+              "feedback": "「これまでの経験に基づいて、安全な方法を選びました」：以既有经验为依据作出选择。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:10c28a6046039f13d5049a3e5d0391c1",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "これまでの ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1153930:あんぜん:jmdict:1153930:sense:1",
+                  "word:jmdict:1251270:けいけん:jmdict:1251270:sense:1",
+                  "word:jmdict:1517090:ほうほう:jmdict:1517090:sense:1",
+                  "word:jmdict:1588730:えらぶ:jmdict:1588730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:basis:ni_motozuite"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2666,6 +2796,154 @@
             {
               "prompt": "この映画は、昔の話に基づく作られました。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "この映画は、昔の話に基づいて作られました",
+              "accepted_answers": [
+                "この映画は、昔の話に基づいて作られました",
+                "このえいがは、むかしのはなしにもとづいてつくられました",
+                "この映画は昔の話に基づいてつくられました",
+                "この映画は昔の話にもとづいて作られました",
+                "この映画は昔の話にもとづいてつくられました",
+                "この映画は昔のはなしに基づいて作られました",
+                "この映画は昔のはなしに基づいてつくられました",
+                "この映画は昔のはなしにもとづいて作られました",
+                "この映画は昔のはなしにもとづいてつくられました",
+                "この映画はむかしの話に基づいて作られました",
+                "この映画はむかしの話に基づいてつくられました",
+                "この映画はむかしの話にもとづいて作られました",
+                "この映画はむかしの話にもとづいてつくられました",
+                "この映画はむかしのはなしに基づいて作られました",
+                "この映画はむかしのはなしに基づいてつくられました",
+                "この映画はむかしのはなしにもとづいて作られました",
+                "この映画はむかしのはなしにもとづいてつくられました",
+                "このえいがは昔の話に基づいて作られました",
+                "このえいがは昔の話に基づいてつくられました",
+                "このえいがは昔の話にもとづいて作られました",
+                "このえいがは昔の話にもとづいてつくられました",
+                "このえいがは昔のはなしに基づいて作られました",
+                "このえいがは昔のはなしに基づいてつくられました",
+                "このえいがは昔のはなしにもとづいて作られました",
+                "このえいがは昔のはなしにもとづいてつくられました",
+                "このえいがはむかしの話に基づいて作られました",
+                "このえいがはむかしの話に基づいてつくられました",
+                "このえいがはむかしの話にもとづいて作られました",
+                "このえいがはむかしの話にもとづいてつくられました",
+                "このえいがはむかしのはなしに基づいて作られました",
+                "このえいがはむかしのはなしに基づいてつくられました",
+                "このえいがはむかしのはなしにもとづいて作られました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この映画は、昔の話に基づく作られました。"
+              ],
+              "feedback": "この映画は、昔の話に基づいて作られました。\n这部电影是根据从前的故事拍成的。\n后面接动词「作られました」，要用「に基づいて」；「に基づく」只用来修饰名词。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:ca4bc42b016581d2a3d85374eeadcd5c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "quote": "に基づく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:passive:form",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1382370:むかし:jmdict:1382370:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:basis:ni_motozuite"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "stories_media"
+              }
+            },
+            {
+              "prompt": "これは調査の結果に基づいて計画です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "これは調査の結果に基づく計画です",
+              "accepted_answers": [
+                "これは調査の結果に基づく計画です",
+                "これはちょうさのけっかにもとづくけいかくです",
+                "これは調査の結果に基づくけいかくです",
+                "これは調査の結果にもとづく計画です",
+                "これは調査の結果にもとづくけいかくです",
+                "これは調査のけっかに基づく計画です",
+                "これは調査のけっかに基づくけいかくです",
+                "これは調査のけっかにもとづく計画です",
+                "これは調査のけっかにもとづくけいかくです",
+                "これはちょうさの結果に基づく計画です",
+                "これはちょうさの結果に基づくけいかくです",
+                "これはちょうさの結果にもとづく計画です",
+                "これはちょうさの結果にもとづくけいかくです",
+                "これはちょうさのけっかに基づく計画です",
+                "これはちょうさのけっかに基づくけいかくです",
+                "これはちょうさのけっかにもとづく計画です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "これは調査の結果に基づいて計画です。"
+              ],
+              "feedback": "これは調査の結果に基づく計画です。\n这是以调查结果为依据的计划。\n后面紧接名词「計画」，要用修饰名词的「に基づく」；「に基づいて」后面接动词。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:a43e6f1f6641d9b235ea1414b5a3ed13",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 15,
+                    "quote": "に基づいて計画"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1254690:けっか:jmdict:1254690:sense:1",
+                  "word:jmdict:1429120:ちょうさ:jmdict:1429120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:basis:ni_motozuite"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "meeting_work"
+              }
+            },
+            {
+              "prompt": "この映画は、昔の話に基づく作られました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "この映画は、昔の話に基づいて作られました",
               "accepted_answers": [
                 "この映画は、昔の話に基づいて作られました",
@@ -3206,6 +3484,21 @@
                 "meaning": "让人信服的力量"
               }
             ]
+          },
+          "cf55789fb9a343323b52566684e21c380c12a96620d4897073fb9cb6ef8cb6e1": {
+            "background_glosses": []
+          },
+          "c0d0f291eccd892f692122f7d63bf0a4587833605ba8d569bf4cc5e0cab77c3a": {
+            "background_glosses": []
+          },
+          "2fd9627dbb91d22a7c54d9bdff535be4312c4a0057ad2538bcde9d8699ed0dfe": {
+            "background_glosses": []
+          },
+          "ee0a6b9e54f36002b67b0d59fb3b0302ca883bce6e0578c5b5d747e7fbb1bf95": {
+            "background_glosses": []
+          },
+          "b54167abe7ba8e68be3d2b676d356d7e29b0853bd5dd757961fc2cdc126241b6": {
+            "background_glosses": []
           }
         }
       }

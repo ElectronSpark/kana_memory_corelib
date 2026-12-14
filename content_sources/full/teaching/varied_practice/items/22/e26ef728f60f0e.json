@@ -2558,6 +2558,47 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：明日は日曜日です（　）。\nB：はい、そうです。",
+              "task": "穴埋め · 向对方确认双方都知道的信息（明天是周日吧。）",
+              "answer": "ね",
+              "choices": [
+                "ね",
+                "を",
+                "に",
+                "へ"
+              ],
+              "feedback": "A：明日は日曜日ですね。\nB：はい、そうです。\n向对方确认共同知晓的事实、征求共鸣时，句末加终助词「ね」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:1bc3d252e48fc0f7815260cf4cd61aaa",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:ne"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3848,6 +3889,61 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "今日は寒いだね。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今日は寒いね",
+              "accepted_answers": [
+                "今日は寒いね",
+                "きょうはさむいね",
+                "今日は寒いですね",
+                "きょうはさむいですね",
+                "今日はさむいね",
+                "きょうは寒いね",
+                "今日はさむいですね",
+                "きょうは寒いですね"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今日は寒いだね。"
+              ],
+              "feedback": "今日は寒いね。\n今天真冷啊。\nい形容词普通体直接加ね：寒いね（礼貌体是寒いですね）；い形容词后面不能加だ。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3bcbade4df5ee08b7fed3359103e4f35",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "だね"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:ne"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "weather_seasons"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4462,6 +4558,12 @@
             "background_glosses": []
           },
           "8aad3494bc4f3fa24ed44481efdbae3bd85df4d0d45acd2f58eaa30d0c552e38": {
+            "background_glosses": []
+          },
+          "6c9dc40115365c702ecd25faa20055d0c9352115789c5f9d5a145e2fa98c5f9a": {
+            "background_glosses": []
+          },
+          "feb80bd5dd3ef91107e57cd9310756bec505be894925812c00647ecbd4eceb6f": {
             "background_glosses": []
           }
         },

@@ -776,6 +776,42 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "買った本を全部読み終わりました。",
+              "choices": [
+                "表示把买来的书全部读完了",
+                "表示刚刚翻开买来的书准备开始读",
+                "表示读到一半决定不再继续往下读",
+                "表示一边买新书一边重读旧书"
+              ],
+              "answer": "表示把买来的书全部读完了",
+              "feedback": "買った本を全部読み終わりました。\n把买来的书全都读完了。\n动词ます形词干「読み」接「終わる／終わりました」，表示有过程的动作进行完毕。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:18c9ffb05adc45095d976793b5cbe67f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 15,
+                    "quote": "読み終わりました"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:phase:hajimeru_owaru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1526,6 +1562,51 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "さっき雨が（　）から、傘を持っていきましょう。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "降り始めた",
+              "choices": [
+                "降り始めた",
+                "降る始めた",
+                "降って始めた",
+                "降り終わった"
+              ],
+              "feedback": "「～始める」接在**动词ます形词干**后（「降り＋始める」）；后面说“带伞去吧”，说明刚才“开始下雨了”（降り始めた）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:f52c4cbb7c4ca979b161e28416d202e5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:mashou",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:verb:ta",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1307550:はじめる:jmdict:1307550:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:phase:hajimeru_owaru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2083,6 +2164,63 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "去年からプールで泳ぎ始まりました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "去年からプールで泳ぎ始めました",
+              "accepted_answers": [
+                "去年からプールで泳ぎ始めました",
+                "きょねんからプールでおよぎはじめました",
+                "去年からプールで泳ぎはじめました",
+                "去年からプールでおよぎ始めました",
+                "去年からプールでおよぎはじめました",
+                "きょねんからプールで泳ぎ始めました",
+                "きょねんからプールで泳ぎはじめました",
+                "きょねんからプールでおよぎ始めました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "去年からプールで泳ぎ始まりました。"
+              ],
+              "feedback": "去年からプールで泳ぎ始めました。\n我从去年开始在游泳池游泳。\n接在动词ます词干后面表示“开始做”，要用「始める」：泳ぎ始めました；「始まる」是自动词，不能这样接。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:17e872fbfb08a29d3517bd5153dc6510",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 16,
+                    "quote": "泳ぎ始まりました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_kara_made:range",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1115150:プール:jmdict:1115150:sense:1",
+                  "word:jmdict:1174340:およぐ:jmdict:1174340:sense:1",
+                  "word:jmdict:1231690:きょねん:jmdict:1231690:sense:1",
+                  "word:jmdict:1307500:はじまる:jmdict:1307500:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:phase:hajimeru_owaru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "hobby_sports"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2454,6 +2592,15 @@
             "background_glosses": []
           },
           "7ee996aa9b4a33a73e8a38944675cb7ddc31f0d1d7f6fabc51c76b7d8e721483": {
+            "background_glosses": []
+          },
+          "32b5c5842fce95c21ccfb314abedc24e514d3a5c40d7cad88670befa8808253a": {
+            "background_glosses": []
+          },
+          "8103b34decb3b69fe523c3378f70a1325d56e3f836fd152c638985ceeb149b8b": {
+            "background_glosses": []
+          },
+          "5534675a0ea5450692593c18992126c2e2824e64343117177869f803fb3c67d2": {
             "background_glosses": []
           }
         }

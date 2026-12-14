@@ -828,6 +828,49 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "travel_hotel"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "母が店でパンを買っている間に、私は駅でチケットを買いました。",
+              "task": "句中为什么用「間に」而不是不带「に」的「間」？",
+              "answer": "“买好车票”是在妈妈买面包那段持续时间内的空档里完成的单次动作",
+              "choices": [
+                "“买好车票”是在妈妈买面包那段持续时间内的空档里完成的单次动作",
+                "因为等妈妈买完面包以后我才去买票",
+                "因为妈妈买了面包所以我不用买票",
+                "表示两人自始至终每一刻都在做同一件事"
+              ],
+              "feedback": "母が店でパンを買っている間に、私は駅でチケットを買いました。\n趁着妈妈在店里买面包的工夫，我在车站把票买好了。\n「間に」指在一段持续期间内的某个时间点完成单次动作。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:ba1edd1e1b5ab07cb4168a31cd779e46",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 14,
+                    "quote": "買っている間に"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1077720:チケット:jmdict:1077720:sense:1",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1215230:あいだ:jmdict:1215230:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:aida_aidani"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1657,6 +1700,52 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "子供が寝ている（　）、明日の準備をしておきました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "間に",
+              "choices": [
+                "間に",
+                "間",
+                "まで",
+                "ごろ"
+              ],
+              "feedback": "后项动作（把明天的准备工作先做好）发生在“孩子睡着期间的某一段时间里”，用带「に」的「間に」；若动作贯穿整个时段始终不间断则用「間」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:7249765d340d388db90831b1318c5db9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_oku",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1215230:あいだ:jmdict:1215230:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1341670:じゅんび:jmdict:1341670:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:aida_aidani"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2367,6 +2456,134 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "campus_life"
               }
+            },
+            {
+              "prompt": "授業の間に、ずっと寝ていました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "授業の間、ずっと寝ていました",
+              "accepted_answers": [
+                "授業の間、ずっと寝ていました",
+                "じゅぎょうのあいだ、ずっとねていました",
+                "授業の間ずっとねていました",
+                "授業のあいだずっと寝ていました",
+                "授業のあいだずっとねていました",
+                "じゅぎょうの間ずっと寝ていました",
+                "じゅぎょうの間ずっとねていました",
+                "じゅぎょうのあいだずっと寝ていました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "授業の間に、ずっと寝ていました。"
+              ],
+              "feedback": "授業の間、ずっと寝ていました。\n上课期间一直在睡觉。\n后面是「ずっと…ていました」，持续了整节课，所以用「間」，不加「に」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:717a1e186d1f97fac643b82ac1f46139",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "授業の間に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:location:relative",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1006380:ずっと:jmdict:1006380:sense:1",
+                  "word:jmdict:1330290:じゅぎょう:jmdict:1330290:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:aida_aidani"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_life"
+              }
+            },
+            {
+              "prompt": "図書館が静かの間に、宿題をしておきました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "図書館が静かな間に、宿題をしておきました",
+              "accepted_answers": [
+                "図書館が静かな間に、宿題をしておきました",
+                "としょかんがしずかなあいだに、しゅくだいをしておきました",
+                "図書館が静かな間にしゅくだいをしておきました",
+                "図書館が静かなあいだに宿題をしておきました",
+                "図書館が静かなあいだにしゅくだいをしておきました",
+                "図書館がしずかな間に宿題をしておきました",
+                "図書館がしずかな間にしゅくだいをしておきました",
+                "図書館がしずかなあいだに宿題をしておきました",
+                "図書館がしずかなあいだにしゅくだいをしておきました",
+                "としょかんが静かな間に宿題をしておきました",
+                "としょかんが静かな間にしゅくだいをしておきました",
+                "としょかんが静かなあいだに宿題をしておきました",
+                "としょかんが静かなあいだにしゅくだいをしておきました",
+                "としょかんがしずかな間に宿題をしておきました",
+                "としょかんがしずかな間にしゅくだいをしておきました",
+                "としょかんがしずかなあいだに宿題をしておきました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "図書館が静かの間に、宿題をしておきました。"
+              ],
+              "feedback": "図書館が静かな間に、宿題をしておきました。\n趁图书馆安静的时候，先把作业做好了。\nな形容词后接「間に」要用「な」：「静かな間に」，不用「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:17d8df0d04c2058490524ffb18d1e2cb",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "静かの間に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:aspect:te_oku",
+                  "grammar:location:relative",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1337270:しゅくだい:jmdict:1337270:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:aida_aidani"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "campus_life"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2782,6 +2999,18 @@
             "background_glosses": []
           },
           "d6c59ec83197b467e16aa8e0a3deb7b17513590ef46d72f24cf2804d5e05fa52": {
+            "background_glosses": []
+          },
+          "dd6ea44748560e34b72532fd518100f0fd673dba34e87b210ade2e0d83538acc": {
+            "background_glosses": []
+          },
+          "38266de1a6a30983f454e98bd76ab24356049accf4db14c1512e535c98c0a9b0": {
+            "background_glosses": []
+          },
+          "a6a25f234b9d39b7cff60cc21794bdbd418fc916dfa06ce5524c0e8c425144d2": {
+            "background_glosses": []
+          },
+          "db7cef519c7dbda96ec432fb7ad222eb131470ba5e99088583ed8515aea8c640": {
             "background_glosses": []
           }
         }

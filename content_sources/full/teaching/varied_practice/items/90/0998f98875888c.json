@@ -2362,6 +2362,99 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "home_rent_move"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "この部屋は駅から近くていい（　）、外が少しうるさいです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "反面",
+              "choices": [
+                "反面",
+                "おかげで",
+                "せいで",
+                "とたん"
+              ],
+              "feedback": "「反面」用于指出**同一事物**兼有的正反两个侧面：离车站近固然好，但另一面外面有点吵。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:60f5fa0a4bc3e863f539ed75ae84759b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1481920:うるさい:jmdict:1481920:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:hanmen"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "新しい車は中が広くて乗りやすい（　）、値段がとても高いです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "反面",
+              "choices": [
+                "反面",
+                "ために",
+                "につれて",
+                "ばかりか"
+              ],
+              "feedback": "同一辆新车既有“空间宽敞好坐”的优点，又有“价格很贵”的另一面，用「い形容词普通形＋反面」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:f03f549150dc04998e9afa48d7add548",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:location:relative",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1323080:くるま:jmdict:1323080:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:hanmen"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2858,6 +2951,52 @@
               },
               "hint": "旧房子价格便宜，但另一方面东西常常坏。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "この店は ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "この店は料理がおいしい反面、駅から少し遠いです。",
+              "choices": [
+                "この店は",
+                "料理がおいしい反面、",
+                "駅から少し",
+                "遠いです。"
+              ],
+              "strict": true,
+              "feedback": "「料理がおいしい反面、駅から少し遠いです」：客观指出同一家店优缺点并存的两面。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:2fcf80b6c703ea3aa219422eb2d89497",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "この店は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1177800:とおい:jmdict:1177800:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:hanmen"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -3111,6 +3250,175 @@
             {
               "prompt": "インターネットは便利な道具な反面、問題も多いです。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "インターネットは便利な道具である反面、問題も多いです",
+              "accepted_answers": [
+                "インターネットは便利な道具である反面、問題も多いです",
+                "インターネットはべんりなどうぐであるはんめん、もんだいもおおいです",
+                "インターネットは便利な道具である反面問題もおおいです",
+                "インターネットは便利な道具である反面もんだいも多いです",
+                "インターネットは便利な道具である反面もんだいもおおいです",
+                "インターネットは便利な道具であるはんめん問題も多いです",
+                "インターネットは便利な道具であるはんめん問題もおおいです",
+                "インターネットは便利な道具であるはんめんもんだいも多いです",
+                "インターネットは便利な道具であるはんめんもんだいもおおいです",
+                "インターネットは便利などうぐである反面問題も多いです",
+                "インターネットは便利などうぐである反面問題もおおいです",
+                "インターネットは便利などうぐである反面もんだいも多いです",
+                "インターネットは便利などうぐである反面もんだいもおおいです",
+                "インターネットは便利などうぐであるはんめん問題も多いです",
+                "インターネットは便利などうぐであるはんめん問題もおおいです",
+                "インターネットは便利などうぐであるはんめんもんだいも多いです",
+                "インターネットは便利などうぐであるはんめんもんだいもおおいです",
+                "インターネットはべんりな道具である反面問題も多いです",
+                "インターネットはべんりな道具である反面問題もおおいです",
+                "インターネットはべんりな道具である反面もんだいも多いです",
+                "インターネットはべんりな道具である反面もんだいもおおいです",
+                "インターネットはべんりな道具であるはんめん問題も多いです",
+                "インターネットはべんりな道具であるはんめん問題もおおいです",
+                "インターネットはべんりな道具であるはんめんもんだいも多いです",
+                "インターネットはべんりな道具であるはんめんもんだいもおおいです",
+                "インターネットはべんりなどうぐである反面問題も多いです",
+                "インターネットはべんりなどうぐである反面問題もおおいです",
+                "インターネットはべんりなどうぐである反面もんだいも多いです",
+                "インターネットはべんりなどうぐである反面もんだいもおおいです",
+                "インターネットはべんりなどうぐであるはんめん問題も多いです",
+                "インターネットはべんりなどうぐであるはんめん問題もおおいです",
+                "インターネットはべんりなどうぐであるはんめんもんだいも多いです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "インターネットは便利な道具な反面、問題も多いです。"
+              ],
+              "feedback": "インターネットは便利な道具である反面、問題も多いです。\n网络是方便的工具，但另一方面问题也很多。\n名词接「反面」用「名词＋である」：「道具である反面」；「な」只接在な形容词后面。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:02c05058085d09bfd06d1728257be43c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "quote": "道具な反面"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_mo:additive",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1022880:インターネット:jmdict:1022880:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1454180:どうぐ:jmdict:1454180:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:hanmen"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "discussion_opinion"
+              }
+            },
+            {
+              "prompt": "この部屋は広いな反面、値段が高いです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この部屋は広い反面、値段が高いです",
+              "accepted_answers": [
+                "この部屋は広い反面、値段が高いです",
+                "このへやはひろいはんめん、ねだんがたかいです",
+                "この部屋は広い反面値段がたかいです",
+                "この部屋は広い反面ねだんが高いです",
+                "この部屋は広い反面ねだんがたかいです",
+                "この部屋は広いはんめん値段が高いです",
+                "この部屋は広いはんめん値段がたかいです",
+                "この部屋は広いはんめんねだんが高いです",
+                "この部屋は広いはんめんねだんがたかいです",
+                "この部屋はひろい反面値段が高いです",
+                "この部屋はひろい反面値段がたかいです",
+                "この部屋はひろい反面ねだんが高いです",
+                "この部屋はひろい反面ねだんがたかいです",
+                "この部屋はひろいはんめん値段が高いです",
+                "この部屋はひろいはんめん値段がたかいです",
+                "この部屋はひろいはんめんねだんが高いです",
+                "この部屋はひろいはんめんねだんがたかいです",
+                "このへやは広い反面値段が高いです",
+                "このへやは広い反面値段がたかいです",
+                "このへやは広い反面ねだんが高いです",
+                "このへやは広い反面ねだんがたかいです",
+                "このへやは広いはんめん値段が高いです",
+                "このへやは広いはんめん値段がたかいです",
+                "このへやは広いはんめんねだんが高いです",
+                "このへやは広いはんめんねだんがたかいです",
+                "このへやはひろい反面値段が高いです",
+                "このへやはひろい反面値段がたかいです",
+                "このへやはひろい反面ねだんが高いです",
+                "このへやはひろい反面ねだんがたかいです",
+                "このへやはひろいはんめん値段が高いです",
+                "このへやはひろいはんめん値段がたかいです",
+                "このへやはひろいはんめんねだんが高いです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この部屋は広いな反面、値段が高いです。"
+              ],
+              "feedback": "この部屋は広い反面、値段が高いです。\n这个房间宽敞，但另一方面价格贵。\n「広い」是い形容词，直接接「反面」，不加「な」；加「な」的是な形容词，如「静かな反面」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:15e76cef243f03641e004cbc8ca73f2b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "広いな反面"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:hanmen"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "インターネットは便利な道具な反面、問題も多いです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "インターネットは便利な道具である反面、問題も多いです",
               "accepted_answers": [
                 "インターネットは便利な道具である反面、問題も多いです",
@@ -3575,6 +3883,21 @@
             "background_glosses": []
           },
           "8855dcb074cdf63562191ebc9c1a4b396c8271697d7cec3a894bf5259c50037a": {
+            "background_glosses": []
+          },
+          "85c18b918bf301c92560f24e92ff0f7bfb93a990a3d9b95a7b2e392e9988b162": {
+            "background_glosses": []
+          },
+          "b37f9b7876e9d1b25bfbabe89930ee2ae5b8a1e3e9f3a6ec4d157f9006b48e1c": {
+            "background_glosses": []
+          },
+          "99f4b0923fb9db0de7211b26135fe3fe59408d9fc82e97af96e945301bacdfde": {
+            "background_glosses": []
+          },
+          "a816baf02686cfe21ea6643da64b243fc02a73df6961a36716b4271180505981": {
+            "background_glosses": []
+          },
+          "9cbc5cd8e6c54763bcb1f631152c182b82f3a0f2eb8987950341e373ae293de1": {
             "background_glosses": []
           }
         }

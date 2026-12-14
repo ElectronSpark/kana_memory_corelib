@@ -404,6 +404,115 @@
                 "場所": "这个词读作「ばしょ」，泛指场所地点，不读作「だいどころ」。",
                 "部屋": "这个词读作「へや」，意思是“房间”，读音不是「だいどころ」。"
               }
+            },
+            {
+              "prompt": "だいどころで、お茶を入れます。",
+              "task": "选出标记词的写法。",
+              "answer": "台所",
+              "choices": [
+                "台所",
+                "住所",
+                "場所",
+                "教室"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "台所で、お茶を入れます。\n在厨房泡茶。\nだいどころ写作「台所」；同样带「所」的 住所＝じゅうしょ，場所＝ばしょ。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:194ce75af6e14609698cdde4823aebaf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "だいどころ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:plain:copula",
+                  "grammar:verb:masu",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1334080:じゅうしょ:jmdict:1334080:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1412640:だいどころ:jmdict:1412640:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "cooking_home"
+              },
+              "option_notes": {
+                "台所": "句中「だいどころ」（厨房）写作「台所」。",
+                "住所": "「住所」读作「じゅうしょ」，意思是“住址；地址”，而不是「だいどころ」。",
+                "場所": "「場所」读作「ばしょ」，意思是“场所；地方”，「所」在此读「しょ」。",
+                "教室": "这个词读作「きょうしつ」，意思是“教室”，并非家里泡茶的厨房。"
+              }
+            },
+            {
+              "prompt": "だいどころに、ちょっと来てください。",
+              "task": "选出标记词的写法。",
+              "answer": "台所",
+              "choices": [
+                "台所",
+                "住所",
+                "場所",
+                "部屋"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "台所に、ちょっと来てください。\n请来厨房一下。\nだいどころ写作「台所」；「所」在这里读浊音 どころ。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:f27f757caf25dad4d964c79bc1339d83",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "だいどころ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1334080:じゅうしょ:jmdict:1334080:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1412640:だいどころ:jmdict:1412640:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              },
+              "option_notes": {
+                "台所": "句中「だいどころ」（厨房）写作「台所」。",
+                "住所": "这个词读作「じゅうしょ」，指居住地址，不能叫人来到「住所」。",
+                "場所": "「場所」读作「ばしょ」，泛指场所地点，不读作「だいどころ」。",
+                "部屋": "「部屋」读作「へや」，意思是“房间”，读音不是「だいどころ」。"
+              }
             }
           ],
           "vocab_usage": [
@@ -611,6 +720,36 @@
                 "reviewed": true,
                 "scenario_id": "core_recall"
               }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "台所",
+              "task": "写出该词（名词“厨房”（标准五拍读音））对应的日语平假名读音。",
+              "answer": "だいどころ",
+              "accepted_answers": [
+                "だいどころ"
+              ],
+              "strict": true,
+              "feedback": "「台所」意思是“厨房”，本课目标读音为「だいどころ」。\n本课指定掌握完整标准五拍读音「だいどころ」（だ・い・ど・こ・ろ；日常口语虽偶省尾拍说「だいどこ」，标准书写与词条以「だいどころ」为准）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:b69280f89b47690d505e6df276ecf87c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "台所"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1412640:だいどころ:jmdict:1412640:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -652,6 +791,15 @@
             "background_glosses": []
           },
           "e5482d1d7ca30751a2d1dfce69358a0626f91097fe44eb60cacb66a47548902a": {
+            "background_glosses": []
+          },
+          "23ac62866d27262cf136b1d84a1399ed62cdc86577618f628e3422e7a4ecdcdb": {
+            "background_glosses": []
+          },
+          "3eeb0a0c013adf3268da93431c8270d0d4f1f1884dae4d73f6b3525190bcb921": {
+            "background_glosses": []
+          },
+          "3b898d8460efa5d3bbfffbad78b1b351ef988e3d9f147fe8e7bf4ded43251468": {
             "background_glosses": []
           }
         },

@@ -341,6 +341,52 @@
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "明日はてんきが悪いですよ。",
+              "task": "选出标记词的写法。",
+              "answer": "天気",
+              "choices": [
+                "天気",
+                "電気",
+                "電車",
+                "時計"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "天気": "「てんき」写作「天気」，意思是天气。",
+                "電気": "「電気」读「でんき」，是电、电灯，和天气不同。",
+                "電車": "「電車」读「でんしゃ」，是电车。",
+                "時計": "「時計」读「とけい」，是钟表，和天气无关。"
+              },
+              "feedback": "明日は天気が悪いですよ。\n明天天气不好哦。\n「てんき」写作「天気」，注意和读音相近的「電気」区分。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:f1cc9e4f2b6bbd60d736f6da59517219",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "てんき"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1438690:てんき:jmdict:1438690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "weather_seasons"
+              }
             }
           ],
           "vocab_usage": [
@@ -630,6 +676,38 @@
                 "scenario_id": "weather_seasons"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "天気",
+              "task": "写出对应的日语假名读音。",
+              "answer": "てんき",
+              "accepted_answers": [
+                "てんき"
+              ],
+              "strict": true,
+              "feedback": "「天気」的日语假名读音为「てんき」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:58620eca572b04eac6a3e2568df34dee",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "天気"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1438690:てんき:jmdict:1438690:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -637,10 +715,22 @@
             "background_glosses": []
           },
           "a088f80373108b0a8d03073a5442e4ef7c06a7e2adc7b2c3df4f345f47ba0ead": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "天気": "正确：句中「てんき」写作「天気」（天气）。",
+              "元気": "「元気」读作「げんき」（有精神；精力充沛），不是「てんき」的写法。",
+              "病気": "「病気」读作「びょうき」（疾病；生病），不是「てんき」的写法。",
+              "時計": "「時計」读作「とけい」（钟；表），不是「てんき」的写法。"
+            }
           },
           "1ea555163089977f1efe82fd8d7e014bee847882668d9eeb105e162660312d6e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "天気": "正确：句中「てんき」写作「天気」（天气）。",
+              "元気": "「元気」读作「げんき」（有精神；精力充沛），不是「てんき」的写法。",
+              "病気": "「病気」读作「びょうき」（疾病；生病），不是「てんき」的写法。",
+              "予定": "「予定」读作「よてい」（预定安排；计划），不是「てんき」的写法。"
+            }
           },
           "497cce9b2e013449f46bdb6d5d9f26298dbf065dd9bc02ce0c9c3ed743582107": {
             "background_glosses": []
@@ -652,7 +742,13 @@
             "background_glosses": []
           },
           "278e0699168ce8434766249293c31a2f20b3efc8053f3c3e348505caac1990c3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "店員": "「店員」读作「てんいん」（店员），不是「てんき」的写法。",
+              "店": "「店」读作「みせ」（店；商店），不是「てんき」的写法。",
+              "大丈夫": "「大丈夫」读作「だいじょうぶ」（没问题；没关系），不是「てんき」的写法。",
+              "天気": "正确：句中「てんき」写作「天気」（天气）。"
+            }
           },
           "419ce88a2774ad1c86ffbac56da6730fd251d4f9af4a5ae16b52a8994a2ec560": {
             "background_glosses": []
@@ -673,6 +769,12 @@
             "background_glosses": []
           },
           "b616a1a5c94b3ef4f66d3d3ef5a90a44785ee4232e5e01e4daf03dce8d4fee4b": {
+            "background_glosses": []
+          },
+          "b3c95d109cb8a33679ff1a8480f441eb323cfd26f1e7a1828c4aa4d80317c284": {
+            "background_glosses": []
+          },
+          "e194e376cbac9d0fd25570de89bbc7abf99d6f1b300bd71095f8fe9b11369b07": {
             "background_glosses": []
           }
         },

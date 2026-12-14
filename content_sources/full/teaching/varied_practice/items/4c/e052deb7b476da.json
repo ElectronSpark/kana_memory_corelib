@@ -1204,6 +1204,446 @@
                 "reviewed": true,
                 "scenario_id": "contrast_nai_nee"
               }
+            },
+            {
+              "prompt": "店の人に「早く開けてくれ、時間ねえよ。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，对店员用极其粗鲁",
+              "choices": [
+                "不妥，对店员用极其粗鲁",
+                "得体，赶时间催促很正常",
+                "不妥，開けて只接やる"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，对店员用极其粗鲁": "对陌生店员用强口语与粗口极失礼，应换敬体。",
+                "得体，赶时间催促很正常": "再赶时间对店员也应说「開けてください」。",
+                "不妥，開けて只接やる": "求别人开用「くれる／ください」，错在粗鲁。"
+              },
+              "feedback": "店の人に「早く開けてくれ、時間ねえよ。」と言った。\n对店员说“快给我开，没工夫了”。\n「てくれ」与「ねえ」均粗放，绝不可对店员等陌生人使用。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:ad8822bdf5158eb447d79802e20aff8a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "てくれ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:benefactive:te_kureru",
+                  "grammar:command:imperative",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:quotation:to",
+                  "grammar:verb:ta",
+                  "word:jmdict:1202450:あける:jmdict:1202450:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "女の人が危ない時に「誰か、早く助けてくれ！」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，危急求助时男女都可用てくれ",
+              "choices": [
+                "得体，危急求助时男女都可用てくれ",
+                "不妥，因为女性绝不能说出「てくれ」",
+                "不妥，危急时刻只能说「助けていただけますか」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，危急求助时男女都可用てくれ": "「〜てくれ」平时偏男性对平辈晚辈，但在紧急危难关头男女皆可用它发出强烈呼救。",
+                "不妥，因为女性绝不能说出「てくれ」": "平时日常女性较少用「〜てくれ」，然而面临生命或紧急危险时完全可以喊「助けてくれ！」。",
+                "不妥，危急时刻只能说「助けていただけますか」": "危急关头说冗长极客气的敬语反而违背常理，直接喊「助けて！／助けてくれ！」才真实。"
+              },
+              "feedback": "女の人が危ない時に「誰か、早く助けてくれ！」と言った。\n女孩子遇到危险时大喊“谁来快救救我！”。\n危急时刻的强烈恳求与呼救，男女均可使用「〜てくれ！」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:ac29f74f8ef866bf7bf72a87ac46d8ac",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "てくれ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "usage_emergency"
+              }
+            },
+            {
+              "prompt": "先生に「先生の話はすげえですね！」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，すげえ属粗放口语不可对老师说",
+              "choices": [
+                "不妥，すげえ属粗放口语不可对老师说",
+                "得体，后面接了ですね所以很礼貌",
+                "不妥，すげえ的意思是不怎么样"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，すげえ属粗放口语不可对老师说": "「すげえ」是非常粗放的男性口语，对老师或长辈必须用标准形「すごいですね」。",
+                "得体，后面接了ですね所以很礼貌": "粗口音变词即使后面硬接「ですね」，依然极不协调且显得十分失礼。",
+                "不妥，すげえ的意思是不怎么样": "「すげえ」语义和「すごい」（很厉害）完全相同，问题出在语体粗放失礼。"
+              },
+              "feedback": "先生に「先生の話はすげえですね！」と言った。\n对老师说“老师您讲得太牛了！”。\n元音融合的粗口词绝不可对老师、长辈或陌生人使用，须还原为「すごい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:63804b7218fd7e5175c96c5d92482cad",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "すげえ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "usage_teacher_sugee"
+              }
+            },
+            {
+              "prompt": "客に「そんなこと、俺は知らねえよ。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，对客人用俺和ねえ极其粗鲁",
+              "choices": [
+                "不妥，对客人用俺和ねえ极其粗鲁",
+                "得体，直接干脆能很快打发客人",
+                "不妥，知らねえ表示自己早就知道了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，对客人用俺和ねえ极其粗鲁": "对顾客说话用粗俗自称「俺」与融合否定「知らねえ」属严重失礼，应说「分かりません」。",
+                "得体，直接干脆能很快打发客人": "服务行业或面对任何陌生人、客人都必须保持礼貌，绝对禁用粗口连音。",
+                "不妥，知らねえ表示自己早就知道了": "「知らねえ」是「知らない」（不知道）的音变，并不是“早就知道”。"
+              },
+              "feedback": "客に「そんなこと、俺は知らねえよ。」と言った。\n对客人说“那种事我才不知道呢”。\n「知らねえ」语义同「知らない」但极其粗鲁，切勿用于客人或陌生人。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:f2c0b898439a01047c8c0f9a85031dac",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "quote": "知らねえ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "usage_customer_shiranee"
+              }
+            },
+            {
+              "prompt": "男の友達に「この料理、すげえうめえな！」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，亲密男生之间大赞好吃很自然",
+              "choices": [
+                "得体，亲密男生之间大赞好吃很自然",
+                "不妥，吃饭时绝不能说「うめえ」",
+                "不妥，两个融合词不能连在一起说"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，亲密男生之间大赞好吃很自然": "关系铁的男生朋友一起吃饭时大赞「すげえうめえな！」（真香、太牛了）非常生动地道。",
+                "不妥，吃饭时绝不能说「うめえ」": "「うめえ」来自「うまい」（好吃），在同辈男性朋友聚餐时其实非常常用。",
+                "不妥，两个融合词不能连在一起说": "「すげえうめえ」「すげえあちい」这样连用反而是日常与动漫粗放口语里的典型表现。"
+              },
+              "feedback": "男の友達に「この料理、すげえうめえな！」と言った。\n对男生朋友说“这道菜太好吃了吧！”。\n在亲密男性朋友之间，连用「すげえ」「うめえ」赞美食物十分地道。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:77373897a2e91309b779267104e2eca5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 17,
+                    "quote": "すげえうめえ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "usage_friend_umee"
+              }
+            },
+            {
+              "prompt": "部長に「この資料を早く読んでくれ。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，对上司用命令形てくれ极其失礼",
+              "choices": [
+                "不妥，对上司用命令形てくれ极其失礼",
+                "得体，工作急的时候直接催很有效",
+                "不妥，読む不能接在てくれ前面"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，对上司用命令形てくれ极其失礼": "「〜てくれ」是「くれる」的命令形，只能对同辈、晚辈用，对部长极其无礼。",
+                "得体，工作急的时候直接催很有效": "哪怕工作再紧急，对上司也不能用粗放的「〜てくれ」，应改用礼貌请求表达。",
+                "不妥，読む不能接在てくれ前面": "语法上「読んでくれ」完全正确，错在把对平辈晚辈的语气用在部长身上。"
+              },
+              "feedback": "部長に「この資料を早く読んでくれ。」と言った。\n对部长说“快点把这份资料看了”。\n「〜てくれ」带命令要求色彩，日常绝不可对上司、长辈使用。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:91c7bb70abc509462930ebb96b79daad",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "でくれ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "usage_boss_tekure"
+              }
+            },
+            {
+              "prompt": "「手伝ってください。」と「手伝ってくれ。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "てくれ更直接，不宜礼貌场合",
+              "choices": [
+                "てくれ更直接，不宜礼貌场合",
+                "てくれ比てください更客气",
+                "てくれ表自己主动帮对方"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "てくれ更直接，不宜礼貌场合": "前者礼貌敬体，后者直接粗放。",
+                "てくれ比てください更客气": "命令形请求远不如敬体客气。",
+                "てくれ表自己主动帮对方": "两句均请对方帮忙，礼貌度不同。"
+              },
+              "feedback": "「手伝ってください。」／「手伝ってくれ。」\n请帮帮我。／帮我一把！\n「てくれ」比「てください」直接粗放，只宜挚友或危急时。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:16beac9c0b30755b81c4decc7cc7af37",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "てくれ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_kureru",
+                  "grammar:command:imperative",
+                  "grammar:particle_to:companionship",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1328190:てつだう:jmdict:1328190:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              }
+            },
+            {
+              "prompt": "「助けてくれる？」と「助けてくれ！」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "前者朋友柔和请求，后者危急或粗放恳求",
+              "choices": [
+                "前者朋友柔和请求，后者危急或粗放恳求",
+                "前者只能对陌生人说，后者对老师说",
+                "两者都是命令对方不许帮助自己"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "前者朋友柔和请求，后者危急或粗放恳求": "「〜てくれる？」用疑问升调柔和商量；「〜てくれ！」是命令形，更直接紧迫。",
+                "前者只能对陌生人说，后者对老师说": "两句均属于普通体口语，既不能对老师用「〜てくれ！」，也少对陌生人用。",
+                "两者都是命令对方不许帮助自己": "两句都是向对方求助“帮帮我”，并非禁止别人帮忙。"
+              },
+              "feedback": "「助けてくれる？」／「助けてくれ！」\n能帮帮我吗？／快帮帮我！\n从日常柔和商量「〜てくれる？」到命令形「〜てくれ！」，紧迫与直接度逐级上升。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:38472648c5234ad0680166ce1718ebe2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 17,
+                    "quote": "てくれ！"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_ladder"
+              }
+            },
+            {
+              "prompt": "「食べないでください。」と「食べないでくれ。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "后者比前者直接粗放，只对熟人或急用",
+              "choices": [
+                "后者比前者直接粗放，只对熟人或急用",
+                "后者比前者更客气适合用来招待客人",
+                "后者从“不要吃”变成了“已经吃完了”"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "后者比前者直接粗放，只对熟人或急用": "「〜ないでください」是标准礼貌否定请求；「〜ないでくれ」则更粗放迫切，适合伙伴或急境。",
+                "后者比前者更客气适合用来招待客人": "「〜ないでくれ」绝不比「〜ないでください」客气，不能对客人使用。",
+                "后者从“不要吃”变成了“已经吃完了”": "两句都表达请求对方“不要吃”，仅礼貌度与迫切感有别，时态与极性都没变。"
+              },
+              "feedback": "「食べないでください。」／「食べないでくれ。」\n请不要吃。／别吃啊！\n否定请求「〜ないでくれ」对应礼貌的「〜ないでください」，仅语域更粗放直接。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:ca4239d159b0255386a5605121c566a9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 21,
+                    "quote": "ないでくれ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_naide"
+              }
+            },
+            {
+              "prompt": "「眠いですね。」と「ねみいな。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "语义相同都表困倦，但后者粗放随意",
+              "choices": [
+                "语义相同都表困倦，但后者粗放随意",
+                "后者音变后意思变成了精神很好",
+                "后者是关西对长辈使用的标准敬语"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "语义相同都表困倦，但后者粗放随意": "「眠い」按 ui→ii 融合为「ねみい」，加上「な」仅使口吻变得随性粗放，原意不变。",
+                "后者音变后意思变成了精神很好": "元音融合只改变发音与语域，绝不会把“困”反转为“不困或精神好”。",
+                "后者是关西对长辈使用的标准敬语": "「ねみいな」属非常随意的男性口语，并非对长辈使用的标准敬语。"
+              },
+              "feedback": "「眠いですね。」／「ねみいな。」\n好困呢。／好困啊。\n「ねみい」就是「眠い」的 ui→ii 元音融合，语义不变而社交礼貌度大幅下降。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:6e2e1ef6c0508f0a888501d1189a64e6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "ねみい"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_nemui"
+              }
+            },
+            {
+              "prompt": "「電車が遅いですね。」と「電車おせえな。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "意思相同都嫌电车慢，后者语气粗暴",
+              "choices": [
+                "意思相同都嫌电车慢，后者语气粗暴",
+                "后者是在夸奖这趟电车速度特别快",
+                "后者说明自己已经顺利赶上电车了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "意思相同都嫌电车慢，后者语气粗暴": "「おせえ」来自「おそい（遅い）」的 oi→ee 融合，仅情绪更急躁粗放，词义未变。",
+                "后者是在夸奖这趟电车速度特别快": "「おせえ」并不是夸奖速度快的词，它由「遅い」音变而来。",
+                "后者说明自己已经顺利赶上电车了": "句子只是吐槽电车太慢，没有说到已经顺利乘上车。"
+              },
+              "feedback": "「電車が遅いですね。」／「電車おせえな。」\n电车真慢啊。／这破电车怎么这么慢！\n「おせえ」由「遅い」按 oi→ee 融合而成，保留原义但带明显的抱怨粗口感。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:b03bca94ab36d9ef7cfb48734d91aeef",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "おせえ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_osoi"
+              }
+            },
+            {
+              "prompt": "「時間がない。」と「時間ねえ。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "意思相同，但后者更粗放",
+              "choices": [
+                "意思相同，但后者更粗放",
+                "音变后意思变成“还有空”",
+                "后者是更客气的高级敬语"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "意思相同，但后者更粗放": "融合不改原意，社交用标准形。",
+                "音变后意思变成“还有空”": "不改原意，两句都表没时间。",
+                "后者是更客气的高级敬语": "「ねえ」粗放，非高级敬语。"
+              },
+              "feedback": "「時間がない。」／「時間ねえ。」\n没时间了。／没工夫啦！\n「ねえ」由「ない」融合，义同但粗放。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:3b65a3cb3a58364b5ae55b4fb16eb74f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 14,
+                    "quote": "ねえ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_nai_nee"
+              }
             }
           ]
         },
@@ -1302,6 +1742,42 @@
             "background_glosses": []
           },
           "4124dd12e10dd0d0776d8ecce336b7965a30401f6f6f9eac08c62d5b167f6c5d": {
+            "background_glosses": []
+          },
+          "a32db3142e0564f95eeb59c543bc34a06d6034db27828e75243d87ad0eac4258": {
+            "background_glosses": []
+          },
+          "66cf437f01b25048074c3e9574510ae5a436545e49e5a33bed1746b9d4db779f": {
+            "background_glosses": []
+          },
+          "f99aaf6908c7877187fe6da56272114fe4df166f03862cf59428a47b8c797ba0": {
+            "background_glosses": []
+          },
+          "58bbd796086d41a5194c05cf0e3e2907f001a527d265c33e65ea582d1aecb72b": {
+            "background_glosses": []
+          },
+          "a057c0697fef9d792ef5fa72fa25b1c4abb99e4e5b3e0fd25cb060d7af88220b": {
+            "background_glosses": []
+          },
+          "b0983993df8224d237afd34c81df3bb6ccd492e34623ab6e925222ef486ffb1d": {
+            "background_glosses": []
+          },
+          "b717524c6c9c4a028cea28c21ef05371f05f604bb17e8ccbc5f97a0f8408f250": {
+            "background_glosses": []
+          },
+          "20c305854551697680c1782908fb8e20cc803385418d5f9652414e09e5864447": {
+            "background_glosses": []
+          },
+          "0420e6c913db0ae6dc3276951799a963cf87c2f02337866c8adc6a48b5f6a769": {
+            "background_glosses": []
+          },
+          "9ac19b535f1e9153348e8b4c0e50a08c0677b9fa5f3d4189adedeb77b5eb8c94": {
+            "background_glosses": []
+          },
+          "351dbc7c283327dcc420ded565fd9d9c942bc019c89df56226facc9364042abc": {
+            "background_glosses": []
+          },
+          "2f749715331194180e6111bc5a79445da7da7689173f5012a72f6785f16b616d": {
             "background_glosses": []
           }
         },

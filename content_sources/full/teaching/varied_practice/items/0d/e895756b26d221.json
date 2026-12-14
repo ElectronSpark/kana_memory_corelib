@@ -973,6 +973,283 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "trouble_apology"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "朝から頭が痛かったものだから、今日は家で休みました。",
+              "task": "句中「ものだから」表达什么语气？",
+              "answer": "为自己今天在家休息的结果解释不得已的个人原因",
+              "choices": [
+                "为自己今天在家休息的结果解释不得已的个人原因",
+                "假定如果明天头疼就在家休息",
+                "虽然从早上起头就很疼但还是去了学校",
+                "劝告对方头疼的时候最好在家休息"
+              ],
+              "feedback": "朝から頭が痛かったものだから、今日は家で休みました。\n因为从早上起头就很疼，所以今天在家休息了。\n「ものだから」用于为已经发生的个人结果说明客观上情有可原的理由。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:fea74f1ae4aa6fc6d59bde258b96e359",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "quote": "ものだから"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1582310:あたま:jmdict:1582310:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_dakara"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：週末、一緒に映画を見ない？\nB：ごめん。週末は母が来るものだから、ちょっと…。",
+              "task": "句中「母が来るものだから」在这句话里表达什么？",
+              "answer": "B说明去不了的原因：妈妈要来",
+              "choices": [
+                "B说明去不了的原因：妈妈要来",
+                "B说妈妈不准他周末出去看电影",
+                "B想约妈妈和A周末一起去看电影",
+                "B说周末电影院里人总是特别多"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：週末、一緒に映画を見ない？\nB：ごめん。週末は母が来るものだから、ちょっと…。\nA：周末一起去看电影吧？B：抱歉。周末我妈妈要来，所以有点……。\n「来る＋ものだから」：B用个人情况（妈妈要来）解释为什么不能接受邀请，后面「ちょっと…」委婉拒绝。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:24f593f0be8db6ca3fa4688cd1228c63",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 34,
+                    "quote": "母が来るものだから"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1270670:ごめん:jmdict:1270670:sense:1",
+                  "word:jmdict:1333520:しゅうまつ:jmdict:1333520:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "invitation_plans"
+              }
+            },
+            {
+              "prompt": "A：ずいぶん早く帰るんだね。\nB：うん、家で犬が待っているものだから。",
+              "task": "句中「待っているものだから」在这句话里表达什么？",
+              "answer": "B说明早回家的原因：家里的狗在等他",
+              "choices": [
+                "B说明早回家的原因：家里的狗在等他",
+                "B说养了狗的人都应该早一点回家",
+                "B说狗是他家里最重要的东西",
+                "B劝A也早点回家去陪家人"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：ずいぶん早く帰るんだね。\nB：うん、家で犬が待っているものだから。\nA：你这么早就回去啊。B：嗯，因为家里的狗在等我。\n「待っている＋ものだから」：B说的是自己的个人理由，不是“养狗的人都该早回家”这种普遍道理；这里的もの也不是“东西”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ea6ebabd230b5c36433e0dd9c4b3e5f8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 34,
+                    "quote": "待っているものだから"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:plain:copula",
+                  "grammar:te_iru:progressive",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1372800:ずいぶん:jmdict:1372800:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "すみません。約束を忘れていたものですから、ご連絡できませんでした。",
+              "task": "句中「忘れていたものですから」在这句话里表达什么？",
+              "answer": "为没能联系对方辩解：把约定忘了",
+              "choices": [
+                "为没能联系对方辩解：把约定忘了",
+                "说约定这种事本来谁都容易忘记",
+                "怪对方事先没有提醒自己有约定",
+                "说自己故意没有联系对方"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "すみません。約束を忘れていたものですから、ご連絡できませんでした。\n对不起。因为我把约定给忘了，所以没能跟您联系。\n「忘れていた＋ものですから」：说话人承认忘了约定，用ものですから说明没联系的原因，带辩解语气。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c96225f44b77b309d901e4a2f62d36c9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 20,
+                    "quote": "忘れていたものですから"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1519210:わすれる:jmdict:1519210:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1",
+                  "word:jmdict:1559900:れんらく:jmdict:1559900:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "trouble_apology"
+              }
+            },
+            {
+              "prompt": "祖母：みんなが来るものだから、料理を作りすぎてしまったよ。",
+              "task": "句中「みんなが来るものだから」在这句话里表达什么？",
+              "answer": "奶奶解释菜做多了的原因：大家要来",
+              "choices": [
+                "奶奶解释菜做多了的原因：大家要来",
+                "奶奶说每次家里来客人都得多做些菜",
+                "奶奶说她做菜用的东西太多了",
+                "奶奶请大家下次别再来家里了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "祖母：みんなが来るものだから、料理を作りすぎてしまったよ。\n奶奶：因为大家都要来，我把菜做多了。\n「来る＋ものだから」：奶奶解释自己“做多了”（作りすぎてしまった）的原因，是对自己做法的说明。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:8a00752a9fcd9fa59a838f0d6409fe4d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 14,
+                    "quote": "みんなが来るものだから"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:degree:sugiru",
+                  "grammar:aspect:te_shimau_completion",
+                  "grammar:conversation:yo",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:verb:ta",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1396860:そぼ:jmdict:1396860:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "A：どうしてこの部屋の鍵を持っていないんですか。\nB：すみません。家に忘れてきたものですから…。",
+              "task": "句中「忘れてきたものですから」在这句话里表达什么？",
+              "answer": "B为没带钥匙辩解：落在家里了",
+              "choices": [
+                "B为没带钥匙辩解：落在家里了",
+                "B说钥匙不是他该保管的东西",
+                "B说这个房间本来就不需要用钥匙",
+                "B怪A没有提醒他带钥匙来"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：どうしてこの部屋の鍵を持っていないんですか。\nB：すみません。家に忘れてきたものですから…。\nA：你怎么没带这个房间的钥匙？B：对不起。我把它忘在家里了……。\n「忘れてきた＋ものですから」：B承认把钥匙忘在家里，用ものですから为自己辩解，后半句省略。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:345fbe38787f9259b41cf503d8bafeb9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 35,
+                    "end": 46,
+                    "quote": "忘れてきたものですから"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_kuru",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "grammar:verb:ta",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1519210:わすれる:jmdict:1519210:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "trouble_apology"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2018,6 +2295,135 @@
                 "reviewed": true,
                 "scenario_id": "invitation_plans"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "すみません。雨で電車が止まった（　）、時間がかかりました。",
+              "task": "穴埋め · 为既成结果解释个人缘由",
+              "answer": "ものですから",
+              "choices": [
+                "ものですから",
+                "ものなら",
+                "ものの",
+                "ものか"
+              ],
+              "feedback": "すみません。雨で電車が止まったものですから、時間がかかりました。\n不好意思，因为下雨电车停了，所以花了不少时间。\n为迟到、耽搁等既成结果向对方礼貌解释客观缘由时，用「ものですから」（口语普通体为「ものだから」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:db8722ed4e59736d975b6544a27d73c7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1207590:かかる:jmdict:1207590:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1310620:とまる:jmdict:1310620:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_dakara"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "朝から頭が痛かった（　）、今日は家で休みました。",
+              "task": "穴埋め · 为既成结果解释个人缘由",
+              "answer": "ものだから",
+              "choices": [
+                "ものだから",
+                "ものなら",
+                "ものの",
+                "ところで"
+              ],
+              "feedback": "朝から頭が痛かったものだから、今日は家で休みました。\n因为从早上起头就很疼，所以今天在家休息了。\n说明个人不得已的原因、带有辩解或解释语气时，用普通体「痛かった＋ものだから」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a50813d0a24f315571faca5741697dd4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1582310:あたま:jmdict:1582310:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_dakara"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この店の料理がとてもおいしかった（　）、たくさん食べてしまいました。",
+              "task": "穴埋め · 为既成结果解释个人缘由",
+              "answer": "ものだから",
+              "choices": [
+                "ものだから",
+                "ものなら",
+                "ものの",
+                "ばかりに"
+              ],
+              "feedback": "この店の料理がとてもおいしかったものだから、たくさん食べてしまいました。\n因为这家店的菜太好吃了，不知不觉就吃多了。\n解释自己为什么会做出后项（不由自主多吃了）的个人缘由，用「ものだから」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:425961ed9552d6825a9381511a4dde83",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:aspect:te_shimau_completion",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_dakara"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2751,6 +3157,154 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "trouble_apology"
               }
+            },
+            {
+              "prompt": "弟が病気ものですから、今日は早く帰ります。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "弟が病気なものですから今日は早く帰ります",
+              "accepted_answers": [
+                "弟が病気なものですから今日は早く帰ります",
+                "おとうとがびょうきなものですからきょうははやくかえります",
+                "弟が病気なものですから今日は早くかえります",
+                "弟が病気なものですから今日ははやく帰ります",
+                "弟が病気なものですから今日ははやくかえります",
+                "弟が病気なものですからきょうは早く帰ります",
+                "弟が病気なものですからきょうは早くかえります",
+                "弟が病気なものですからきょうははやく帰ります",
+                "弟が病気なものですからきょうははやくかえります",
+                "弟がびょうきなものですから今日は早く帰ります",
+                "弟がびょうきなものですから今日は早くかえります",
+                "弟がびょうきなものですから今日ははやく帰ります",
+                "弟がびょうきなものですから今日ははやくかえります",
+                "弟がびょうきなものですからきょうは早く帰ります",
+                "弟がびょうきなものですからきょうは早くかえります",
+                "弟がびょうきなものですからきょうははやく帰ります",
+                "弟がびょうきなものですからきょうははやくかえります",
+                "おとうとが病気なものですから今日は早く帰ります",
+                "おとうとが病気なものですから今日は早くかえります",
+                "おとうとが病気なものですから今日ははやく帰ります",
+                "おとうとが病気なものですから今日ははやくかえります",
+                "おとうとが病気なものですからきょうは早く帰ります",
+                "おとうとが病気なものですからきょうは早くかえります",
+                "おとうとが病気なものですからきょうははやく帰ります",
+                "おとうとが病気なものですからきょうははやくかえります",
+                "おとうとがびょうきなものですから今日は早く帰ります",
+                "おとうとがびょうきなものですから今日は早くかえります",
+                "おとうとがびょうきなものですから今日ははやく帰ります",
+                "おとうとがびょうきなものですから今日ははやくかえります",
+                "おとうとがびょうきなものですからきょうは早く帰ります",
+                "おとうとがびょうきなものですからきょうは早くかえります",
+                "おとうとがびょうきなものですからきょうははやく帰ります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "弟が病気ものですから、今日は早く帰ります。"
+              ],
+              "feedback": "弟が病気なものですから、今日は早く帰ります。\n因为弟弟生病了，我今天早点回去。\n名词接ものですから要加「な」：「病気＋な＋ものですから」，不能直接说「病気ものですから」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:d4deb12f5a67865537ada04ffd083dca",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 10,
+                    "quote": "病気ものですから"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:plain:copula",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1490230:びょうき:jmdict:1490230:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_dakara"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "すみません。電車が遅れるものですから、遅くなりました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "すみません電車が遅れたものですから遅くなりました",
+              "accepted_answers": [
+                "すみません電車が遅れたものですから遅くなりました",
+                "すみませんでんしゃがおくれたものですからおそくなりました",
+                "すみません電車が遅れたものですからおそくなりました",
+                "すみません電車がおくれたものですから遅くなりました",
+                "すみません電車がおくれたものですからおそくなりました",
+                "すみませんでんしゃが遅れたものですから遅くなりました",
+                "すみませんでんしゃが遅れたものですからおそくなりました",
+                "すみませんでんしゃがおくれたものですから遅くなりました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "すみません。電車が遅れるものですから、遅くなりました。"
+              ],
+              "feedback": "すみません。電車が遅れたものですから、遅くなりました。\n对不起。因为电车晚点了，所以来晚了。\n电车晚点是已经发生的事，ものですから前面要用过去形「遅れた」；「遅れる」听起来像是将来或一般情况。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:2b64c84de17f0663115498948f2dba81",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "quote": "遅れるものですから"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1421970:おそい:jmdict:1421970:sense:2",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:mono_dakara"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "trouble_apology"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3222,6 +3776,39 @@
             "background_glosses": []
           },
           "ec77c47195fda64a1963b304b2901ca6ace8cc886fdbcfda8e930019f19df184": {
+            "background_glosses": []
+          },
+          "9e0e4996b6702ef373f5aa74547b9019b1379bd5826b63a59ab40f90350ade61": {
+            "background_glosses": []
+          },
+          "5d7c7e564e07b52f32cb6d9d0ef43fc1ff7df85654283e39b7b0096bcb38f83a": {
+            "background_glosses": []
+          },
+          "e3e7747409ab0cbb28a987f849bb511728e4642c94e7fce2edd74154f9f42b43": {
+            "background_glosses": []
+          },
+          "b8cf43ac3eb7c6e41efc89928b56d18085ec3e30bcaded198b01ce263e7e6cc3": {
+            "background_glosses": []
+          },
+          "14417cfd7be56be456eba4b4885e790333a25cf18655c800148a34ce7c90a684": {
+            "background_glosses": []
+          },
+          "8a60cacaca7f2be5b3b0c4e5c24d2e75e924387c57059f174d7d75ce3c729747": {
+            "background_glosses": []
+          },
+          "ff42fcf694a07d0eb3a49290b6d825f0804757ece55d18aac7f4de0902459499": {
+            "background_glosses": []
+          },
+          "fe35f10ef3a6483d6673b8434f16425444c0033fdce3852efb2cd20c7320cd5e": {
+            "background_glosses": []
+          },
+          "bbc5858a32a9fae9a6579f127b99162111dbe254be0f9ab375b76083f968fed9": {
+            "background_glosses": []
+          },
+          "5643497d0ea558bf180e1eb0b67746b12824ecf6834a8d857ececfbfc200900a": {
+            "background_glosses": []
+          },
+          "0448ba058d18c76079f4a2790a15629f082782b2f0359c6740aa2fd3aa7cd4b3": {
             "background_glosses": []
           }
         }

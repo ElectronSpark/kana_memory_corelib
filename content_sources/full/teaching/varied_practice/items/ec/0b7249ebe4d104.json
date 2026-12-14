@@ -4955,6 +4955,47 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：誰が来ますか。\nB：先生（　）来ます。",
+              "task": "穴埋め · 回答疑问词主语「誰が」",
+              "answer": "が",
+              "choices": [
+                "が",
+                "は",
+                "の",
+                "か"
+              ],
+              "feedback": "A：誰が来ますか。\nB：先生が来ます。\nA：谁会来？B：老师会来。\n回答「誰が〜」时，答句中点出的新信息主语用「が」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:5476c7a94c39042c9445e5bb2fc08950",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -6753,6 +6794,212 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "私はスポーツを好きです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私はスポーツが好きです",
+              "accepted_answers": [
+                "私はスポーツが好きです",
+                "わたしはスポーツがすきです",
+                "私はスポーツがすきです",
+                "わたしはスポーツが好きです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私はスポーツを好きです。"
+              ],
+              "feedback": "私はスポーツが好きです。\n我喜欢运动。\n「好き」不是动作动词，喜欢的对象用が：「スポーツが」；中文“喜欢运动”是动宾结构，容易误用を。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:481fd384efd42dc2ef033e1f8c8ef487",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 7,
+                    "quote": "を"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1073210:スポーツ:jmdict:1073210:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：誰は医者ですか。\nB：あの人です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "誰が医者ですか",
+              "accepted_answers": [
+                "誰が医者ですか",
+                "だれがいしゃですか",
+                "誰がいしゃですか",
+                "だれが医者ですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "A：誰は医者ですか。\nB：あの人です。"
+              ],
+              "feedback": "A：誰が医者ですか。\nB：あの人です。\nA：谁是医生？B：是那个人。\n疑问词做主语时用が，不用は：「誰が」；中文“谁是…”里的“谁”在日语里不能当话题。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:89e0fd1b1489f8eb3c96fba415404dfa",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：誰が来ましたか。\nB：先生は来ました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "先生が来ました",
+              "accepted_answers": [
+                "先生が来ました",
+                "せんせいがきました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "A：誰が来ましたか。\nB：先生は来ました。"
+              ],
+              "feedback": "A：誰が来ましたか。　B：先生が来ました。\nA：谁来了？　B：老师来了。\n回答“谁”的提问时，B句点出新信息主语要用「が」，不用「は」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:252819cf2de2b812ec0f9e853f8451d8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 16,
+                    "quote": "は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：誰が買いましたか。\nB：彼は買いました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "彼が買いました",
+              "accepted_answers": [
+                "彼が買いました",
+                "かれがかいました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "A：誰が買いましたか。\nB：彼は買いました。"
+              ],
+              "feedback": "A：誰が買いましたか。　B：彼が買いました。\nA：是谁买的？　B：是他买的。\n回答“是谁买的”时，新信息主语后要用「が」，不用「は」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8e3af865d678c64028d5a7f076daeac3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 16,
+                    "quote": "は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
             }
           ],
           "grammar_transform": [
@@ -7176,6 +7423,180 @@
                 "reviewed": true,
                 "opens_after_reviews": 6,
                 "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：誰が読みますか。\nB：［友達は］読みます。",
+              "task": "B 要回答 A 的提问“谁来读？”，请把方括号里的「友達は」改成焦点主语写法，只输出改后的「友達＋助词」（不要输入问句里的「誰が」）。",
+              "answer": "友達が",
+              "accepted_answers": [
+                "友達が",
+                "ともだちが"
+              ],
+              "choices": [],
+              "feedback": "A：誰が読みますか。\nB：友達が読みます。\nA：谁来读？B：我朋友来读。\n回答疑问词主语「誰が」时，答句中被点出的具体人物要用助词「が」（友達が），不用话题「は」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "focus_subject_particle_rewrite",
+                "context_id": "context:3a70942a0266c25b7380a8f40643e978",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "quote": "［友達は］"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：誰が来ますか。\nB：［先生は］来ます。",
+              "task": "B 要回答 A 的提问“谁会来？”，请把方括号里的「先生は」改成焦点主语写法，只输出改后的「先生＋助词」。",
+              "answer": "先生が",
+              "accepted_answers": [
+                "先生が",
+                "せんせいが"
+              ],
+              "choices": [],
+              "feedback": "A：誰が来ますか。\nB：先生が来ます。\nA：谁会来？B：老师会来。\n填补「誰が」未知焦点的主语用「が」：「先生が」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "focus_subject_particle_rewrite",
+                "context_id": "context:7d3c0406b9d9553d5bde09e6f83d04a9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "quote": "［先生は］"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 1
+              }
+            },
+            {
+              "prompt": "A：誰が読みますか。\nB：（　）読みます。\n（原句：友達は読みます。）",
+              "task": "根据 A 的提问「誰が…」，把原句中的「友達は」改写后填入（　）（只填改后的主语＋助词）。",
+              "answer": "友達が",
+              "accepted_answers": [
+                "友達が",
+                "ともだちが"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "A：誰が読みますか。\nB：友達が読みます。\n（谁读？——我朋友读。）\n回答疑问词「誰が」提出的新焦点主语时，要把原句的话题助词「は」换成主格助词「が」→「友達が」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:bfcea1c3f1d250b551958593a827ab25",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：誰が読みますか。\nB：（　）読みます。\n（原句：友達は読みます。）",
+              "task": "按 A 的提问改写原句的「友達は」填入（　）（只写主语＋助词）。",
+              "answer": "友達が",
+              "accepted_answers": [
+                "友達が",
+                "ともだちが"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：誰が読みますか。\nB：友達が読みます。\n（谁读？——我朋友读。）\n回答「誰が」的新信息主语必须用「が」标出动作者→「友達が」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:8701d174322f7b9329ef9f5c74c53016",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
               }
             }
           ],
@@ -8841,6 +9262,33 @@
             "background_glosses": []
           },
           "2fc079d841353b9cea4e09b4731527537f7f6c6b28b95e9e74a19ab54b33b719": {
+            "background_glosses": []
+          },
+          "beb21d662651ff74fb88afba566a1acf690e9e93fab5fe1d04e36867a725e63e": {
+            "background_glosses": []
+          },
+          "7304c72f2c00d742ca136463ca054109c71507190635df14cf895feecf1d5c7c": {
+            "background_glosses": []
+          },
+          "fe2f1a04aa001a4a455a252a398207495d0055d8937b0676dbea50d385cdb038": {
+            "background_glosses": []
+          },
+          "8980a7ed5b32e7027513189428efb59aed1e9add335861269842eac506b30f6c": {
+            "background_glosses": []
+          },
+          "07881ed461b33da9feb2a1affe558e1dccbb54682b932f1c4c4ed5a456c06823": {
+            "background_glosses": []
+          },
+          "bc2b9a312dab80ec89543ad57952af0c1a7d4cdb199c662c90537ae0e2e63f69": {
+            "background_glosses": []
+          },
+          "2fef8d27713e66f5281a92cf4c55853cac4d6bec752efccbda02d9cee1236dee": {
+            "background_glosses": []
+          },
+          "9a54fdc754622019ae6d1225f4849068c4eac50f00c57da3e6ef2cb4b382b62a": {
+            "background_glosses": []
+          },
+          "b31947400bf8b7c58b42495e07a5c422d8d98bb1ae524b39c8d8eacca947bdad": {
             "background_glosses": []
           }
         },

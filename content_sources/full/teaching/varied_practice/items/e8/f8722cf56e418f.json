@@ -4293,6 +4293,116 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "これは新しいの本です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "これは新しい本です",
+              "accepted_answers": [
+                "これは新しい本です",
+                "これはあたらしいほんです",
+                "これは新しいほんです",
+                "これはあたらしい本です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "これは新しいの本です。"
+              ],
+              "feedback": "これは新しい本です。\n这是新书。\nい形容词直接修饰名词，中间不加「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c18fef4cb869a829562852e798169930",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "新しいの"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "これは先週読んだの本です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "これは先週読んだ本です",
+              "accepted_answers": [
+                "これは先週読んだ本です",
+                "これはせんしゅうよんだほんです",
+                "これは先週読んだほんです",
+                "これは先週よんだ本です",
+                "これは先週よんだほんです",
+                "これはせんしゅう読んだ本です",
+                "これはせんしゅう読んだほんです",
+                "これはせんしゅうよんだ本です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "これは先週読んだの本です。"
+              ],
+              "feedback": "これは先週読んだ本です。\n这是上周读的书。\n动词「読んだ」直接修饰「本」，中间不加の；中文“读的书”里的“的”不能换成の。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:0e1c997e4699f5261270237bcc3e8c37",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "読んだの"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:relative:verb_noun",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387870:せんしゅう:jmdict:1387870:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5580,6 +5690,12 @@
             "background_glosses": []
           },
           "197a54e00eabf827bab586176c161de4074481c058331e05129a91a5f4ebbdf8": {
+            "background_glosses": []
+          },
+          "e4a3c6f6ea9101ec391cbe77201eb1f5820aebf4edeb2ebfa49e8c254c0b79fe": {
+            "background_glosses": []
+          },
+          "19f791873fe52a8b9cb87affc8d16cb53c0494e9e5aa713e8cffaff791107e48": {
             "background_glosses": []
           }
         },

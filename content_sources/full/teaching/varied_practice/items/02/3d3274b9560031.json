@@ -248,6 +248,93 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "でる",
+              "task": "「でる」在本课中的意思是？",
+              "answer": "离开；出去",
+              "choices": [
+                "离开；出去",
+                "进入",
+                "拿出",
+                "放入"
+              ],
+              "option_notes": {
+                "离开；出去": "正确：「でる」（出る）在本课中的意思是“离开；出去”。",
+                "进入": "“进入”是「入る（はいる）」。",
+                "拿出": "他动词“拿出”是「出す（だす）」。",
+                "放入": "他动词“放入”是「入れる（いれる）」。"
+              },
+              "feedback": "でる＝出る（离开；出去）\n例：朝、家を出ます。（早上离开家（出门）。）\n一段自动词，ます形「出ます（でます）」；离开某处时起点用助词「を」（家を出る）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:b1e04c466e5f3a8896e76308d94a9fc4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "でる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "八時に家をでます。",
+              "task": "句中「でます」在本课中的意思是？",
+              "answer": "离开；出去",
+              "choices": [
+                "离开；出去",
+                "进入",
+                "拿出",
+                "放入"
+              ],
+              "option_notes": {
+                "离开；出去": "正确：「でる」（出る）在本课中的意思是“离开；出去”。",
+                "进入": "“进入”是「入る（はいる）」。",
+                "拿出": "他动词“拿出”是「出す（だす）」。",
+                "放入": "他动词“放入”是「入れる（いれる）」。"
+              },
+              "feedback": "八時に家をでます。\n八点出门。\n「でる」（写作「出る」）在本课中表示“离开；出去”。一段自动词，ます形「出ます（でます）」；离开某处时起点用助词「を」（家を出る）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:3db33339254b95aabddf24f69813f25f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "でます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1583090:はち:jmdict:1583090:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -2789,6 +2876,96 @@
                 "reviewed": true,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "私は七時に家をでます。",
+              "task": "选出标记词的写法。",
+              "answer": "出ます",
+              "choices": [
+                "出ます",
+                "見ます",
+                "寝ます",
+                "来ます"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "出ます": "「出ます」：句中「でます」的写法：「出る」（离开；出去）的ます形。",
+                "見ます": "「見ます」读作みます，是「見る」（看；观看）的ます形，与句中的「でます」读音不同。",
+                "寝ます": "「寝ます」读作ねます，是「寝る」（睡觉）的ます形，与句中的「でます」读音不同。",
+                "来ます": "「来ます」读作きます，是「来る」（来）的ます形，与句中的「でます」读音不同。"
+              },
+              "feedback": "私は七時に家を出ます。\n我七点出门。\nでます写作「出ます」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:a3c02a4ca85e83a5191f013b5b4b1484",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "でます"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "電車は九時に駅をでます。",
+              "task": "选出标记词的写法。",
+              "answer": "出ます",
+              "choices": [
+                "寝ます",
+                "見ます",
+                "出ます"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "寝ます": "「寝ます」读作ねます，是「寝る」（睡觉）的ます形，与句中的「でます」读音不同。",
+                "見ます": "「見ます」读作みます，是「見る」（看；观看）的ます形，与句中的「でます」读音不同。",
+                "出ます": "「出ます」：句中「でます」的写法：「出る」（离开；出去）的ます形。"
+              },
+              "feedback": "電車は九時に駅を出ます。\n电车九点从车站开出。\nでます写作「出ます」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:01a5fcf4578b9cded3500503babcdffd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "でます"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
             }
           ],
           "vocab_recall": [
@@ -2956,6 +3133,36 @@
                 ],
                 "background_ids": [
                   "word:jmdict:1465590:はいる:jmdict:1465590:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "出る",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "でる",
+              "accepted_answers": [
+                "でる"
+              ],
+              "strict": true,
+              "feedback": "「出る」意思是“离开；出去”，本课目标读音为「でる」。\n共 2 拍（で・る）：下一段自动词，「出（で）」＋「る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:1b3ba305f7d9eb7a77afde1a50eed119",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "出る"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1"
                 ],
                 "reviewed": true
               }
@@ -3188,6 +3395,21 @@
             "background_glosses": []
           },
           "1bcb7dd7c70ed642358f807ae840b832fd656526b1577e944f7dfb5ce3a990f0": {
+            "background_glosses": []
+          },
+          "4e15bd65d8e0f7ad492cd10616ff8b6a59317b5c4f88c91eeaa330fb76e45845": {
+            "background_glosses": []
+          },
+          "54af4557b0d28fc1e15c8a7bbce13b64ef82ffa239c40f3fc3ce0c59cbc715d0": {
+            "background_glosses": []
+          },
+          "4e92f375c48c29b4ec9b81d83370bded013f68717ac14bbaa37fb1651e78fff4": {
+            "background_glosses": []
+          },
+          "553041ed5fdc6a353a32ca8ab05558b51a39b5487d87c9793cc726c84681602a": {
+            "background_glosses": []
+          },
+          "10443dfcd4ed9e76187f6ecc46c7f8ee20c9da809b4e0a11c1df81af5d292f46": {
             "background_glosses": []
           }
         },

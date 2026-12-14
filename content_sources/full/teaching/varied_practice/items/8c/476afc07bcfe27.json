@@ -817,6 +817,41 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "clinic_hospital"
               }
+            },
+            {
+              "prompt": "部屋の電気が消えています。誰もいないようです。",
+              "choices": [
+                "根据房间关着灯这一眼前迹象推测里面没人",
+                "转述别人电话里告知的确定消息",
+                "要求对方立刻把房间的灯关掉",
+                "表示自己打算一个人留在房间里"
+              ],
+              "answer": "根据房间关着灯这一眼前迹象推测里面没人",
+              "feedback": "部屋の電気が消えています。誰もいないようです。\n房间的灯关着，看来里面没有人。\n「ようです」表示说话人根据眼前观察到的迹象做出推断。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:4353337166c7ace6effc9831fe5ac6fd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 22,
+                    "quote": "ようです"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1350040:きえる:jmdict:1350040:sense:2",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:you"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1836,6 +1871,43 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "home_rent_move"
               }
+            },
+            {
+              "prompt": "外は道がぬれています。夜のうちに雨が降った（　）。",
+              "choices": [
+                "ようです",
+                "つもりです",
+                "ところです",
+                "ままです"
+              ],
+              "answer": "ようです",
+              "feedback": "外は道がぬれています。夜のうちに雨が降ったようです。\n外面的路是湿的，看来夜里下过雨。\n从“路湿了”这一现场观察推断“夜里下了雨”，用「た形＋ようです」。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:cf7c5afb99d69147d51da2861f69933b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:you"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2510,6 +2582,109 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "お腹が痛いのようです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "お腹が痛いようです",
+              "accepted_answers": [
+                "お腹が痛いようです",
+                "おなかがいたいようです",
+                "お腹がいたいようです",
+                "おなかが痛いようです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "お腹が痛いのようです。"
+              ],
+              "feedback": "お腹が痛いようです。\n好像肚子疼。\nい形容词直接接ようです：「痛いようです」，不加「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e6f52593d5b5e6a44a4fccee40721777",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 10,
+                    "quote": "痛いのようです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1002610:おなか:jmdict:1002610:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:you"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "clinic_hospital"
+              }
+            },
+            {
+              "prompt": "この駅は便利のようです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この駅は便利なようです",
+              "accepted_answers": [
+                "この駅は便利なようです",
+                "このえきはべんりなようです",
+                "この駅はべんりなようです",
+                "このえきは便利なようです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この駅は便利のようです。"
+              ],
+              "feedback": "この駅は便利なようです。\n这个车站好像很方便。\nな形容词接ようです要用「な」：「便利なようです」，不用「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:49849357c1049b05d9d95fec9e98df88",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "quote": "便利のようです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:evidence:you"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "train_station"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2771,6 +2946,18 @@
             "background_glosses": []
           },
           "77d9ac200c1866cc3ffa85cf3b0d0b2877750c05b72e7f9783b9551dd9f71ac6": {
+            "background_glosses": []
+          },
+          "3ca1befb169261a630ceadc9fc4abfeed1cc97c0a1a0a1704268ff10b2010fbf": {
+            "background_glosses": []
+          },
+          "d101a7da544bd1104b6a2b16dba93689a4cf0d7a53bdd823eb2dcb0e06e86e71": {
+            "background_glosses": []
+          },
+          "e2e36ada6f740e54dce10425c01f5dffb9a98c4f382285c428888328b60e7c5e": {
+            "background_glosses": []
+          },
+          "b34a990c63d8fc04f842ba2fb7e2e17b9e5cf6be7f671d0ac8becdb1cb6f15da": {
             "background_glosses": []
           }
         }

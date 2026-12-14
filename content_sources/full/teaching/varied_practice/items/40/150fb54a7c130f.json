@@ -2109,6 +2109,49 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "魚は好きですが、野菜（　）あまり食べません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "は",
+              "choices": [
+                "は",
+                "を",
+                "が",
+                "に"
+              ],
+              "feedback": "把两个同类项目（鱼 vs 蔬菜）摆在一起作对比时，原本标宾语的位置改用对比助词「は」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:86af45e496f2ca8289a4a96b8182a35c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:contrast_wa"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3088,6 +3131,246 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "映画は好きですが、音楽をは好きではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "映画は好きですが、音楽は好きではありません",
+              "accepted_answers": [
+                "映画は好きですが、音楽は好きではありません",
+                "えいがはすきですが、おんがくはすきではありません",
+                "映画は好きですが音楽はすきではありません",
+                "映画は好きですがおんがくは好きではありません",
+                "映画は好きですがおんがくはすきではありません",
+                "映画はすきですが音楽は好きではありません",
+                "映画はすきですが音楽はすきではありません",
+                "映画はすきですがおんがくは好きではありません",
+                "映画はすきですがおんがくはすきではありません",
+                "えいがは好きですが音楽は好きではありません",
+                "えいがは好きですが音楽はすきではありません",
+                "えいがは好きですがおんがくは好きではありません",
+                "えいがは好きですがおんがくはすきではありません",
+                "えいがはすきですが音楽は好きではありません",
+                "えいがはすきですが音楽はすきではありません",
+                "えいがはすきですがおんがくは好きではありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "映画は好きですが、音楽をは好きではありません。"
+              ],
+              "feedback": "映画は好きですが、音楽は好きではありません。\n电影我喜欢，音乐却不喜欢。\nは代替が和を，不能叠在一起：「音楽をは」要改成「音楽は」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c9eaeab47ede94f3f151db91c6116aba",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "quote": "音楽をは"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:adjective:na_negative_past",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:contrast_wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "hobby_sports"
+              }
+            },
+            {
+              "prompt": "弟がは犬が好きですが、妹は好きではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "弟は犬が好きですが、妹は好きではありません",
+              "accepted_answers": [
+                "弟は犬が好きですが、妹は好きではありません",
+                "おとうとはいぬがすきですが、いもうとはすきではありません",
+                "弟は犬が好きですが妹はすきではありません",
+                "弟は犬が好きですがいもうとは好きではありません",
+                "弟は犬が好きですがいもうとはすきではありません",
+                "弟は犬がすきですが妹は好きではありません",
+                "弟は犬がすきですが妹はすきではありません",
+                "弟は犬がすきですがいもうとは好きではありません",
+                "弟は犬がすきですがいもうとはすきではありません",
+                "弟はいぬが好きですが妹は好きではありません",
+                "弟はいぬが好きですが妹はすきではありません",
+                "弟はいぬが好きですがいもうとは好きではありません",
+                "弟はいぬが好きですがいもうとはすきではありません",
+                "弟はいぬがすきですが妹は好きではありません",
+                "弟はいぬがすきですが妹はすきではありません",
+                "弟はいぬがすきですがいもうとは好きではありません",
+                "弟はいぬがすきですがいもうとはすきではありません",
+                "おとうとは犬が好きですが妹は好きではありません",
+                "おとうとは犬が好きですが妹はすきではありません",
+                "おとうとは犬が好きですがいもうとは好きではありません",
+                "おとうとは犬が好きですがいもうとはすきではありません",
+                "おとうとは犬がすきですが妹は好きではありません",
+                "おとうとは犬がすきですが妹はすきではありません",
+                "おとうとは犬がすきですがいもうとは好きではありません",
+                "おとうとは犬がすきですがいもうとはすきではありません",
+                "おとうとはいぬが好きですが妹は好きではありません",
+                "おとうとはいぬが好きですが妹はすきではありません",
+                "おとうとはいぬが好きですがいもうとは好きではありません",
+                "おとうとはいぬが好きですがいもうとはすきではありません",
+                "おとうとはいぬがすきですが妹は好きではありません",
+                "おとうとはいぬがすきですが妹はすきではありません",
+                "おとうとはいぬがすきですがいもうとは好きではありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "弟がは犬が好きですが、妹は好きではありません。"
+              ],
+              "feedback": "弟は犬が好きですが、妹は好きではありません。\n弟弟喜欢狗，妹妹却不喜欢。\nは代替が，两个助词不能叠用：「弟がは」改成「弟は」，和「妹は」对比。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e742dd372a7f7afc62cc691fda874af7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "弟がは"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:adjective:na_negative_past",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:contrast_wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "兄は泳ぐのが上手ですが、私が上手ではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "兄は泳ぐのが上手ですが、私は上手ではありません",
+              "accepted_answers": [
+                "兄は泳ぐのが上手ですが、私は上手ではありません",
+                "あにはおよぐのがじょうずですが、わたしはじょうずではありません",
+                "兄は泳ぐのが上手ですが私はじょうずではありません",
+                "兄は泳ぐのが上手ですがわたしは上手ではありません",
+                "兄は泳ぐのが上手ですがわたしはじょうずではありません",
+                "兄は泳ぐのがじょうずですが私は上手ではありません",
+                "兄は泳ぐのがじょうずですが私はじょうずではありません",
+                "兄は泳ぐのがじょうずですがわたしは上手ではありません",
+                "兄は泳ぐのがじょうずですがわたしはじょうずではありません",
+                "兄はおよぐのが上手ですが私は上手ではありません",
+                "兄はおよぐのが上手ですが私はじょうずではありません",
+                "兄はおよぐのが上手ですがわたしは上手ではありません",
+                "兄はおよぐのが上手ですがわたしはじょうずではありません",
+                "兄はおよぐのがじょうずですが私は上手ではありません",
+                "兄はおよぐのがじょうずですが私はじょうずではありません",
+                "兄はおよぐのがじょうずですがわたしは上手ではありません",
+                "兄はおよぐのがじょうずですがわたしはじょうずではありません",
+                "あには泳ぐのが上手ですが私は上手ではありません",
+                "あには泳ぐのが上手ですが私はじょうずではありません",
+                "あには泳ぐのが上手ですがわたしは上手ではありません",
+                "あには泳ぐのが上手ですがわたしはじょうずではありません",
+                "あには泳ぐのがじょうずですが私は上手ではありません",
+                "あには泳ぐのがじょうずですが私はじょうずではありません",
+                "あには泳ぐのがじょうずですがわたしは上手ではありません",
+                "あには泳ぐのがじょうずですがわたしはじょうずではありません",
+                "あにはおよぐのが上手ですが私は上手ではありません",
+                "あにはおよぐのが上手ですが私はじょうずではありません",
+                "あにはおよぐのが上手ですがわたしは上手ではありません",
+                "あにはおよぐのが上手ですがわたしはじょうずではありません",
+                "あにはおよぐのがじょうずですが私は上手ではありません",
+                "あにはおよぐのがじょうずですが私はじょうずではありません",
+                "あにはおよぐのがじょうずですがわたしは上手ではありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "兄は泳ぐのが上手ですが、私が上手ではありません。"
+              ],
+              "feedback": "兄は泳ぐのが上手ですが、私は上手ではありません。\n哥哥游泳很好，我却不行。\n前后两句把哥哥和我对比，后一句的“我”也用は：「私は」；「私が上手ではありません」像在回答“谁游得不好？”，和前半句接不上。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:65c2ceb82a9b5473927b457ac6b41f7c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 14,
+                    "quote": "私が"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:adjective:na_negative_past",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:nominalization:koto_no",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1174340:およぐ:jmdict:1174340:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1353320:じょうず:jmdict:1353320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:contrast_wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "hobby_sports"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3546,6 +3829,18 @@
             "background_glosses": []
           },
           "ead37cb2374e1237b826b5d341a151c2aa6f46be711e5ff139c21431191ae642": {
+            "background_glosses": []
+          },
+          "dbca00f6947802a600b86a9a13149166fe1528924a22679f4f5dec7ff935e201": {
+            "background_glosses": []
+          },
+          "24a355ca92f04d82c46adc285fd91b962f8a585972dc73b4b793f7178cc15562": {
+            "background_glosses": []
+          },
+          "e78ac49846e873f84c5c5d49a4b9e5465c9ec9ed3aed45c9ec8985853313e288": {
+            "background_glosses": []
+          },
+          "4ac4d9bd71ea3aeaa0cad08baab1cece39486c1f4e913ab690eec093d0b008d1": {
             "background_glosses": []
           }
         }

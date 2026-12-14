@@ -1995,6 +1995,52 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "体にいいですから、毎日野菜を（　）ようにしています。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "食べる",
+              "choices": [
+                "食べる",
+                "食べた",
+                "食べて",
+                "食べます"
+              ],
+              "feedback": "「动词词典形／ない形＋ようにしている」表示平时有意识地坚持某种习惯（“平时尽量每天吃蔬菜”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:f0f14895a329dba52c293d428a6fad87",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1409140:からだ:jmdict:1409140:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:habit:you_ni_suru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2881,6 +2927,120 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "health_pharmacy"
               }
+            },
+            {
+              "prompt": "毎朝早く起きたようにしています。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "毎朝早く起きるようにしています",
+              "accepted_answers": [
+                "毎朝早く起きるようにしています",
+                "まいあさはやくおきるようにしています",
+                "毎朝早くおきるようにしています",
+                "毎朝はやく起きるようにしています",
+                "毎朝はやくおきるようにしています",
+                "まいあさ早く起きるようにしています",
+                "まいあさ早くおきるようにしています",
+                "まいあさはやく起きるようにしています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "毎朝早く起きたようにしています。"
+              ],
+              "feedback": "毎朝早く起きるようにしています。\n我注意每天早上早起。\nようにする前要用辞书形或ない形，不能用た形：起きた→起きる。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:7579bc99ef1497f84478fe1766761937",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "quote": "起きたように"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:habit:you_ni_suru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "疲れた時は、走らなくようにしています。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "疲れた時は、走らないようにしています",
+              "accepted_answers": [
+                "疲れた時は、走らないようにしています",
+                "つかれたときは、はしらないようにしています",
+                "疲れた時ははしらないようにしています",
+                "疲れたときは走らないようにしています",
+                "疲れたときははしらないようにしています",
+                "つかれた時は走らないようにしています",
+                "つかれた時ははしらないようにしています",
+                "つかれたときは走らないようにしています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "疲れた時は、走らなくようにしています。"
+              ],
+              "feedback": "疲れた時は、走らないようにしています。\n累的时候，我注意不跑步。\n否定要用ない形「走らない」再接ように；「走らなく」后面不能直接接ように。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:6e962cfa58f8e352a8ef3661591c00d4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 13,
+                    "quote": "走らなくように"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:ta",
+                  "word:jmdict:1402540:はしる:jmdict:1402540:sense:1",
+                  "word:jmdict:1483740:つかれる:jmdict:1483740:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:habit:you_ni_suru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "health_pharmacy"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3424,6 +3584,15 @@
             "background_glosses": []
           },
           "6902ba3b687d4d08d2d2259d642967d250fc97dcf857c27e7d32a522643bc2de": {
+            "background_glosses": []
+          },
+          "fb8a15466d08a8a046f3af04f05d5a109d2f7df38753b1309b50f238e4054884": {
+            "background_glosses": []
+          },
+          "30e853e6da2c93eb64b27d97315d1c80bcf3e56cc2c628259bb0811ed6d7f253": {
+            "background_glosses": []
+          },
+          "e08b6bc058c8b55765f8f212c98558d3846eac57224f87aed73e3c0d23cd3fa8": {
             "background_glosses": []
           }
         }

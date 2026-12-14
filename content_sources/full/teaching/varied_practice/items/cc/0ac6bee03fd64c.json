@@ -411,6 +411,91 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "かう",
+              "task": "「かう」在本课中的意思是？",
+              "answer": "买；购买",
+              "choices": [
+                "买；购买",
+                "读；阅读",
+                "写",
+                "听"
+              ],
+              "option_notes": {
+                "买；购买": "正确：「かう」（買う）在本课中的意思是“买；购买”。",
+                "读；阅读": "“读”是「読む（よむ）」。",
+                "写": "“写”是「書く（かく）」。",
+                "听": "“听”是「聞く（きく）」。"
+              },
+              "feedback": "かう＝買う（买；购买）\n例：店でパンを買います。（在店里买面包。）\n五段他动词，读「かう」（礼貌形「買います」，て形促音便「買って」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:1cd064eca04d9f424c5d6cf79c1bce80",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "かう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "駅で切符をかう。",
+              "task": "句中「かう」在本课中的意思是？",
+              "answer": "买；购买",
+              "choices": [
+                "买；购买",
+                "读；阅读",
+                "写",
+                "听"
+              ],
+              "option_notes": {
+                "买；购买": "正确：「かう」（買う）在本课中的意思是“买；购买”。",
+                "读；阅读": "“读”是「読む（よむ）」。",
+                "写": "“写”是「書く（かく）」。",
+                "听": "“听”是「聞く（きく）」。"
+              },
+              "feedback": "駅で切符をかう。\n在车站买票。\n「かう」（写作「買う」）在本课中表示“买；购买”。五段他动词，读「かう」（礼貌形「買います」，て形促音便「買って」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:c1e4816bf20a632bc4201c2e4b9ef61d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "かう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:kippu:ticket"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -3017,6 +3102,56 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "先生は（　）か。",
+              "task": "问：老师要买吗？用本课表示“买”的单词的礼貌形补全（可用汉字或平假名作答）。",
+              "answer": "買います",
+              "accepted_answers": [
+                "買います",
+                "かいます",
+                "買いました",
+                "かいました",
+                "買っています",
+                "かっています",
+                "買ってます",
+                "かってます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生は買いますか。\n老师要买吗？\n「買う」（买）的礼貌形是「買います」；问已经买了吗用「買いましたか。」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:ad2c47c5785a0e241454a006769834e3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
             }
           ],
           "vocab_orthography": [
@@ -3622,6 +3757,46 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "店でパンをかいます。",
+              "task": "选出句中「かいます」对应的正确汉字写法。",
+              "answer": "買います",
+              "choices": [
+                "買います",
+                "書きます",
+                "言います",
+                "会います"
+              ],
+              "feedback": "店でパンを買います。\n在店里买面包。\n「買う（かう）」变礼貌形「買います（かいます）」；「書きます」是写（かきます），「言います」是说（いいます），「会います」是见面（あいます）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "orthography_choice",
+                "context_id": "context:d492e03da5766d7ea86a0b2b90203dd8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "かいます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -3787,6 +3962,193 @@
                 ],
                 "background_ids": [
                   "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "買う",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "かう",
+              "accepted_answers": [
+                "かう"
+              ],
+              "strict": true,
+              "feedback": "「買う」意思是“买；购买”，本课目标读音为「かう」。\n共 2 拍（か・う）：「買（か）」＋词尾「う」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:2ea6a8ae897775d1b6e3baae4d5db306",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "買う"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "listening_comprehension": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "听句子回答：朋友在车站的店里买了什么？",
+              "audio_text": "友達は駅の店でパンと水を買いました。",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "面包和水",
+              "choices": [
+                "面包和水",
+                "书和报纸",
+                "只买了水，没买面包",
+                "什么也没买"
+              ],
+              "feedback": "友達は駅の店でパンと水を買いました。\n朋友在车站的店里买了面包和水。\n助词「で」标出购买地点「駅の店」，「パンと水」是并列宾语，句尾「買いました」表已购买。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "unseen_short_sentence_listening",
+                "context_id": "context:b8fb8131aff0fba2bc4e059bd2130c30",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:listing:to_ya",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "听未练过的新短句回答：说话人今天买书了吗？",
+              "audio_text": "今日は本を読みましたが、買いませんでした。",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "读了书，但没有买",
+              "choices": [
+                "读了书，但没有买",
+                "既读了书也买了书",
+                "买了书但还没读",
+                "既没读也没买"
+              ],
+              "feedback": "今日は本を読みましたが、買いませんでした。\n今天读了书，但没有买。\n前半句「読みましたが」肯定“读了”，转折后句尾「買いませんでした」否定“没买”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "unseen_short_sentence_listening",
+                "context_id": "context:d0348c43f239c1293ee5c69a4d7ba8e3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 3
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "听句子回答：母亲在那家店买了什么？",
+              "audio_text": "母はあの店で野菜とお茶を買いました。",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "蔬菜和茶",
+              "choices": [
+                "蔬菜和茶",
+                "面包和水",
+                "只买了蔬菜，没买茶",
+                "什么也没买"
+              ],
+              "feedback": "母はあの店で野菜とお茶を買いました。\n母亲在那家店买了蔬菜和茶。\n话题「母は」、场所「あの店で」、并列宾语「野菜とお茶を」配肯定过去「買いました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "unseen_short_sentence_listening",
+                "context_id": "context:337956db2ea6d1079e76620a3f6a7863",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
                 ],
                 "reviewed": true
               }
@@ -4002,7 +4364,13 @@
             "background_glosses": []
           },
           "62565cb28319cd0340330d698570da887ca55831462e0262c6bf06c7fac4cdbf": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "買う": "正确：句中「かう」写作「買う」（买；购买）。",
+              "思う": "「思う」读作「おもう」（想；认为；觉得），不是「かう」的写法。",
+              "言う": "「言う」读作「いう」（说），不是「かう」的写法。",
+              "使う": "「使う」读作「つかう」（使用），不是「かう」的写法。"
+            }
           },
           "2348674f4d093b757ad67ce5298fad20a8b4641a45452a05981d65dc4ba00b90": {
             "background_glosses": []
@@ -4057,6 +4425,45 @@
           },
           "1d592fa3fd21efc838eda297f4052b5d3d7bf72f7b35861fb09dd9b463508ed1": {
             "background_glosses": []
+          },
+          "998b9cd85306fa88263f5a0f7e9521357fa4fc42b3899c8d4453e65b070157fe": {
+            "background_glosses": []
+          },
+          "3496c05090490bc27f3142ecfbb707be05259d5c16e42499e62d134e35f67d33": {
+            "background_glosses": []
+          },
+          "1abc0cfb034ba596c27f3861ed45317e30dcb01932c1dc68b790992a2306c4a7": {
+            "background_glosses": []
+          },
+          "30e4fe4509025415c9df1f8550a5ec0eec72697aa7ed93484ffddc6cd9bf302f": {
+            "background_glosses": []
+          },
+          "fbf50d437dc4dbc164ba20c1a7fc7b49423a55569799e555f6a9576da879693c": {
+            "background_glosses": [],
+            "option_notes": {
+              "蔬菜和茶": "音频「野菜（やさい）とお茶（おちゃ）を買いました」明确说出买了蔬菜和茶两样。",
+              "面包和水": "音频说的是「野菜とお茶」，不是「パンと水」。",
+              "只买了蔬菜，没买茶": "助词「と」并列连接了「野菜」和「お茶」，两样都买了。",
+              "什么也没买": "句尾是肯定过去「買いました」（买了），不是否定「買いませんでした」。"
+            }
+          },
+          "1730a504f4ec204451fa3648dd2174440ee7c9509907a53779f311d15319b9c8": {
+            "background_glosses": []
+          },
+          "f8c00b4eea28c3dd452ac374f29eaaba7e64049761dc8ecf277b094d0a3faa75": {
+            "background_glosses": []
+          },
+          "6c447997a92ea6612abf4e92f16f9f02bf8f930579123cdea9ce183a5c12c594": {
+            "background_glosses": []
+          },
+          "e79a95fe5971187d9ddc3da351ea1b6d25bfbc578415f0f689dde4bf0589db95": {
+            "background_glosses": [],
+            "option_notes": {
+              "思う": "「思う」读作「おもう」（想；认为；觉得），不是「かう」的写法。",
+              "買う": "正确：句中「かう」写作「買う」（买；购买）。",
+              "言う": "「言う」读作「いう」（说），不是「かう」的写法。",
+              "使う": "「使う」读作「つかう」（使用），不是「かう」的写法。"
+            }
           }
         },
         "history": {

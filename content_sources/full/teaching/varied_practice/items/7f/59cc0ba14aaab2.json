@@ -2249,6 +2249,47 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "図書館の本ですから、名前を（　）ください。",
+              "task": "穴埋め · 请求不要做（这是图书馆的书，请不要写名字。）",
+              "answer": "書かないで",
+              "choices": [
+                "書かないで",
+                "書かなくて",
+                "書きないで",
+                "書ないで"
+              ],
+              "feedback": "図書館の本ですから、名前を書かないでください。\n这是图书馆的书，请不要在上面写名字。\n请求对方不要做某事用「ない形＋でください」；五段动词「書く」的ない形是「書かない」→「書かないでください」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:458008eece6400bc5d181822da8861a1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:request:te_kudasai",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:request:naide"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -4056,6 +4097,128 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "clinic_hospital"
               }
+            },
+            {
+              "prompt": "私の料理に肉を入れなくてください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私の料理に肉を入れないでください",
+              "accepted_answers": [
+                "私の料理に肉を入れないでください",
+                "わたしのりょうりににくをいれないでください",
+                "私の料理に肉をいれないでください",
+                "私の料理ににくを入れないでください",
+                "私の料理ににくをいれないでください",
+                "私のりょうりに肉を入れないでください",
+                "私のりょうりに肉をいれないでください",
+                "私のりょうりににくを入れないでください",
+                "私のりょうりににくをいれないでください",
+                "わたしの料理に肉を入れないでください",
+                "わたしの料理に肉をいれないでください",
+                "わたしの料理ににくを入れないでください",
+                "わたしの料理ににくをいれないでください",
+                "わたしのりょうりに肉を入れないでください",
+                "わたしのりょうりに肉をいれないでください",
+                "わたしのりょうりににくを入れないでください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私の料理に肉を入れなくてください。"
+              ],
+              "feedback": "私の料理に肉を入れないでください。\n请不要在我的菜里放肉。\n请对方不要做是「ない形＋でください」，不是「なくて＋ください」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c2a9872ed7f8e78fa1e3abdf866457f5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 16,
+                    "quote": "なくてください"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:request:naide"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "この薬は夜飲まないください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この薬は夜飲まないでください",
+              "accepted_answers": [
+                "この薬は夜飲まないでください",
+                "このくすりはよるのまないでください",
+                "この薬はよるのまないでください",
+                "このくすりは夜飲まないでください",
+                "この薬は夜のまないでください",
+                "この薬はよる飲まないでください",
+                "このくすりは夜のまないでください",
+                "このくすりはよる飲まないでください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "この薬は夜飲まないください。"
+              ],
+              "feedback": "この薬は夜飲まないでください。\n这种药晚上请不要吃。\nない形后面要加「で」再接ください：飲まない＋でください。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b2cd080ba9faa19e1559a42f5d94b7f7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "ないください"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:request:naide"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "clinic_hospital"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4855,6 +5018,15 @@
             "background_glosses": []
           },
           "e02d880575ed2a5aa9b983a698f939f5d67c185f5a65ae3281a1bdb1e4360578": {
+            "background_glosses": []
+          },
+          "fc215457f019363dbdaf78f465c9a914b5de28705373822d3b42f0874dc31f32": {
+            "background_glosses": []
+          },
+          "be9f5fe47c6de699ee863e192db505674db5fa1dfa8edcd6ba02c544a31612ae": {
+            "background_glosses": []
+          },
+          "0b18d60d4f3e6b9d3ebf58413c691df9a4420161e23879b7a2072f8d477d327b": {
             "background_glosses": []
           }
         },

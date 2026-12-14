@@ -818,6 +818,110 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "今日は元気なので、朝ご飯がたくさん食べられます。",
+              "task": "句中「食べられます」属于哪种用法？",
+              "answer": "可能（吃得下很多早饭）",
+              "choices": [
+                "可能（吃得下很多早饭）",
+                "受身（早饭被别人吃掉了）",
+                "尊敬（长辈享用早饭）",
+                "使役（让别人吃早饭）"
+              ],
+              "feedback": "主语是说话人自己，搭配「今日は元気なので、たくさん～」，这里的「食べられる」表示能力/状况可能（“吃得下”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:77e0e699326bbbd8c9eeb0b28cabac48",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 23,
+                    "quote": "食べられます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:na",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:node",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:rareru_potential"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "私は卵アレルギーなので、卵は食べられません。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "因为过敏，我没法吃鸡蛋",
+              "choices": [
+                "因为过敏，我没法吃鸡蛋",
+                "鸡蛋被别人吃掉了",
+                "对吃鸡蛋的人表示尊敬",
+                "吃鸡蛋的心情自然涌现"
+              ],
+              "feedback": "本句中：因为过敏，我没法吃鸡蛋。\n一段动词和来る的可能形与受身形相同。先看谁实施动作、是否说明能力或条件，不仅看られる三个字。\n我对鸡蛋过敏，所以不能吃鸡蛋。\n私は魚が食べられる通常说能吃；魚が猫に食べられた说鱼被猫吃。主语或助词省略时可能有歧义，需要上下文，而非看到が就自动判可能。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6903f6adbaebb41104cbb446f13174e8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 21,
+                    "quote": "食べられません"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "私は一人では朝早く起きられません。目覚ましが必要です。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "我自己没有清早醒来的能力，需要闹钟",
+              "choices": [
+                "我自己没有清早醒来的能力，需要闹钟",
+                "我每天都被家人按时叫醒，不需要闹钟",
+                "对每天早起的人表示尊敬",
+                "清早醒来的感觉自然而然地产生"
+              ],
+              "feedback": "本句中：我自己没有清早醒来的能力，需要闹钟。\n一段动词和来る的可能形与受身形相同。先看谁实施动作、是否说明能力或条件，不仅看られる三个字。\n我自己没法清早醒来，需要闹钟。\n私は魚が食べられる通常说能吃；魚が猫に食べられた说鱼被猫吃。主语或助词省略时可能有歧义，需要上下文，而非看到が就自动判可能。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:34c5f40b3a9790cd594464db9c442c57",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 16,
+                    "quote": "起きられません"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2184,6 +2288,63 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "この本は一日で読められます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この本は一日で読めます",
+              "accepted_answers": [
+                "この本は一日で読めます",
+                "このほんはいちにちでよめます",
+                "この本は一日でよめます",
+                "この本はいちにちで読めます",
+                "この本はいちにちでよめます",
+                "このほんは一日で読めます",
+                "このほんは一日でよめます",
+                "このほんはいちにちで読めます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この本は一日で読められます。"
+              ],
+              "feedback": "この本は一日で読めます。\n这本书一天就能读完。\n「られる」作可能只用于一段动词和来る；五段动词読む的可能形是「読める」，没有「読められる」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:ceb704d8523811c960e6bf3e6509620a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "読められます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:rareru_potential"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2587,6 +2748,18 @@
             "background_glosses": []
           },
           "2a126f379d69e55e64b610eb2e5bea9ccd2eb1f46aea1d6b6c4ef8bb121625a8": {
+            "background_glosses": []
+          },
+          "bf28781584a3ec44c685b4e30d0ca14dfbde8b959169c5af846107f0fcddc22a": {
+            "background_glosses": []
+          },
+          "429c9c93c396ffc075ad3e4e3a6c85c4fe8d839a03173a94ebc244a8feb12d41": {
+            "background_glosses": []
+          },
+          "c380421af85439ae03e21f8669cebf33c9686a44f6d90a2a2290bdc88c19c13a": {
+            "background_glosses": []
+          },
+          "8714e2eb4a04016fabef8fb0e7d3359bc017025f53fa74444c940c658363a79b": {
             "background_glosses": []
           }
         }

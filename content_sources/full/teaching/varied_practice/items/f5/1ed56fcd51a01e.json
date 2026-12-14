@@ -3275,6 +3275,81 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "clinic_hospital"
               }
+            },
+            {
+              "prompt": "私は医者がお腹を診てもらいました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は医者にお腹を診てもらいました",
+              "accepted_answers": [
+                "私は医者にお腹を診てもらいました",
+                "わたしはいしゃにおなかをみてもらいました",
+                "私は医者にお腹をみてもらいました",
+                "私は医者におなかを診てもらいました",
+                "私は医者におなかをみてもらいました",
+                "私はいしゃにお腹を診てもらいました",
+                "私はいしゃにお腹をみてもらいました",
+                "私はいしゃにおなかを診てもらいました",
+                "私はいしゃにおなかをみてもらいました",
+                "わたしは医者にお腹を診てもらいました",
+                "わたしは医者にお腹をみてもらいました",
+                "わたしは医者におなかを診てもらいました",
+                "わたしは医者におなかをみてもらいました",
+                "わたしはいしゃにお腹を診てもらいました",
+                "わたしはいしゃにお腹をみてもらいました",
+                "わたしはいしゃにおなかを診てもらいました",
+                "私は医者にお腹を見てもらいました",
+                "私は医者におなかを見てもらいました",
+                "私はいしゃにお腹を見てもらいました",
+                "私はいしゃにおなかを見てもらいました",
+                "わたしは医者にお腹を見てもらいました",
+                "わたしは医者におなかを見てもらいました",
+                "わたしはいしゃにお腹を見てもらいました",
+                "わたしはいしゃにおなかを見てもらいました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "私は医者がお腹を診てもらいました。"
+              ],
+              "feedback": "私は医者にお腹を診てもらいました。\n我请医生看了肚子。\nてもらう句中做事者用「に」标出，不用「が」；主语「私は」是受益者。写成「見てもらいました」也可以。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b8c855eda15ab54903f8b93d845aa344",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "医者が"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1002610:おなか:jmdict:1002610:sense:1",
+                  "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:benefactive:te_morau"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "clinic_hospital"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3775,6 +3850,9 @@
                 "meaning": "田中（姓）"
               }
             ]
+          },
+          "e141e6863e547e4b971fe738aa32a59acf4760a725bcb69d45ee548ad8a62f99": {
+            "background_glosses": []
           }
         },
         "history": {

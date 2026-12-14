@@ -395,6 +395,117 @@
                 "reviewed": true,
                 "scenario_id": "home_rent_move"
               }
+            },
+            {
+              "prompt": "らいげつ、友達が家に来ます。",
+              "task": "选出标记词的写法。",
+              "answer": "来月",
+              "choices": [
+                "来月",
+                "今週",
+                "毎日",
+                "昨日"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "来月、友達が家に来ます。\n下个月朋友要来我家。\nらいげつ写作「来月」；今週＝こんしゅう，毎日＝まいにち，昨日＝きのう。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:e07bde957adcf8168a9b17b77b9d89a0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "らいげつ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1289220:こんしゅう:jmdict:1289220:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1547900:らいげつ:jmdict:1547900:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "invitation_plans"
+              },
+              "option_notes": {
+                "来月": "句中「らいげつ」（下个月）写作「来月」。",
+                "今週": "「今週」读作「こんしゅう」，意为“本周、这星期”，与句中的「らいげつ」不同。",
+                "毎日": "「毎日」读作「まいにち」，意为“每天”，读音和词义都不对应「らいげつ」。",
+                "昨日": "「昨日」读作「きのう」，意为“昨天”，与表示将来的「らいげつ」不符。"
+              }
+            },
+            {
+              "prompt": "らいげつの予定を確認しました。",
+              "task": "选出标记词的写法。",
+              "answer": "来月",
+              "choices": [
+                "来月",
+                "午後",
+                "今夜",
+                "毎日"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "来月の予定を確認しました。\n确认了下个月的安排。\nらいげつ写作「来月」；午後＝ごご，今夜＝こんや，毎日＝まいにち。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:a3150d3e3f3fb999781a0c0329bebfa9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "らいげつ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1205900:かくにん:jmdict:1205900:sense:1",
+                  "word:jmdict:1268990:ごご:jmdict:1268990:sense:1",
+                  "word:jmdict:1289520:こんや:jmdict:1289520:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1543240:よてい:jmdict:1543240:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1547900:らいげつ:jmdict:1547900:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "invitation_plans"
+              },
+              "option_notes": {
+                "来月": "句中「らいげつ」（下个月）写作「来月」。",
+                "午後": "「午後」读作「ごご」，意为“下午”，与句中的「らいげつ」读音词义都不同。",
+                "今夜": "「今夜」读作「こんや」，意为“今晚”，与「らいげつ」读音和意思都不符。",
+                "毎日": "「毎日」读作「まいにち」，意为“每天”，不能对应句中的「らいげつ」。"
+              }
             }
           ],
           "vocab_usage": [
@@ -726,6 +837,38 @@
                 "scenario_id": "office_work"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "来月",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "らいげつ",
+              "accepted_answers": [
+                "らいげつ"
+              ],
+              "strict": true,
+              "feedback": "「来月」意思是“下个月”，日语读音为「らいげつ」。\n共 4 拍（ら・い・げ・つ）：与「今月・先月」相同，「月」读汉音「げつ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:d14ddc80fb083cbd09577bba5931e3e6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "来月"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1547900:らいげつ:jmdict:1547900:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -790,6 +933,15 @@
             "background_glosses": []
           },
           "4972eacca42f4663715c56bb19b8a3652fa1511ea835e761178bf24f4fbfe5a2": {
+            "background_glosses": []
+          },
+          "0ac22aacf7c7cd4f57028d3c09fdc5e4e23a46a1e591b03172e0bc1b0d0f5469": {
+            "background_glosses": []
+          },
+          "86dc8c4919fa0ab2700b867082a4803f12408b143764e33e9b5bdb48c2cfb507": {
+            "background_glosses": []
+          },
+          "3e278873009958dfb23d37dcf37e127d0468adac8557527bddd56fad0592f3aa": {
             "background_glosses": []
           }
         }

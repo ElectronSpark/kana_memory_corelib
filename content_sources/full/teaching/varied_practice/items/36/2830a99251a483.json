@@ -938,6 +938,96 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "meeting_work"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "家族と長く話し合った末に、来週この町へ引っ越すことに決めました。",
+              "task": "句中「長く話し合った末に」与负面句型「あげく」有什么关键区别？",
+              "answer": "「末に」表示经过一番周折思考后最终得出结果（可用于积极或重大的正面决定！）",
+              "choices": [
+                "「末に」表示经过一番周折思考后最终得出结果（可用于积极或重大的正面决定！）",
+                "「末に」只能用于彻底失败的坏结果",
+                "「末に」表示还没开始商量就已经搬完家了",
+                "「末に」表示在商量的正当中突然改变了话题"
+              ],
+              "feedback": "家族と長く話し合った末に、来週この町へ引っ越すことに決めました。\n和家人长时间商量之后，最终决定下周搬到这座城镇来。\n「Vた／Nの＋末に」表历经长久思考或努力后终于做出决定/达成结果（好坏结果皆可；而「あげく」专用于折腾后的坏结果）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:0dc87cc12ab0e09194384b89395f8093",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 12,
+                    "quote": "話し合った末に"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1169340:ひっこす:jmdict:1169340:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1284430:あう:jmdict:1284430:sense:2",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "家族と何度も相談した末に、日本で働くことにしました。",
+              "task": "句中「相談した末に」说明这个决定是怎么作出的？",
+              "answer": "经过和家人反复多次商量之后最终才决定",
+              "choices": [
+                "经过和家人反复多次商量之后最终才决定",
+                "没跟家人商量就一时冲动作出了决定",
+                "刚决定去日本工作才开始跟家人商量",
+                "虽然反复商量了但最后还是没有结果"
+              ],
+              "feedback": "「动词た形／名词＋の＋末（に）」表示经历漫长、周折的思考或过程后，最终得出某个结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:5b4d4b577b502f7780fba7188fcdd0d9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 12,
+                    "quote": "相談した末に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:decision:koto_ni_suru",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1189170:なんど:jmdict:1189170:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1914,6 +2004,258 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "stories_media"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "いろいろな店を見て考えた（　）、いちばんいい鞄を選びました。",
+              "task": "表达“逛了多家店反复权衡之后，最终选了最好的包（正面决定）”，应填哪项？",
+              "answer": "末に",
+              "choices": [
+                "末に",
+                "ばかりに",
+                "最中に",
+                "おそれで"
+              ],
+              "feedback": "いろいろな店を見て考えた末に、いちばんいい鞄を選びました。\n看了好几家店深思熟虑之后，最终挑选了最好的那只包。\n正面慎重决定用「考えた末に」，不用专表恶果的「ばかりに」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:340cea16fb1ea8b016da469d1ca53089",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1587850:いろいろ:jmdict:1587850:sense:1",
+                  "word:jmdict:1588730:えらぶ:jmdict:1588730:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "三時間の話し合いの（　）、ようやく新しい計画が決まりました。",
+              "task": "名词「話し合い」后接「末に」表“历经三小时商讨之后终于敲定计划”，应填哪项？",
+              "answer": "末に",
+              "choices": [
+                "末に",
+                "最中に",
+                "に先立って",
+                "にかかわらず"
+              ],
+              "feedback": "三時間の話し合いの末に、ようやく新しい計画が決まりました。\n经过三个小时的商讨，终于敲定了新计划。\n动作性名词接「の＋末に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:6f9c1e511e9fa08ea924cf8281167878",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1284430:あう:jmdict:1284430:sense:2",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1579350:さん:jmdict:1579350:sense:1",
+                  "word:jmdict:1591420:きまる:jmdict:1591420:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "長く（　）末に、日本の大学へ行くことを決めた。",
+              "task": "「末に」前面接动词时，括号中必须使用哪种词形？",
+              "answer": "考えた",
+              "choices": [
+                "考えた",
+                "考える",
+                "考えている",
+                "考えよう"
+              ],
+              "feedback": "長く考えた末に、日本の大学へ行くことを決めた。\n经过长久思考之后，最终决定去日本的大学。\n动词接「末に」必须用过去た形「Vた＋末に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:39f980f7dd485464d2092199dc137177",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "友達と長い時間話した（　）、一緒に行くことにしました。",
+              "choices": [
+                "末に",
+                "最中に",
+                "とたんに",
+                "かぎりに"
+              ],
+              "answer": "末に",
+              "feedback": "友達と長い時間話した末に、一緒に行くことにしました。\n和朋友聊了很长时间之后，最终决定一起去。\n「た形＋末に」表示经过一番长时间的思考、讨论或周折之后，最终得出某结果。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:46d3ddb8a2fb1c24d23782c0413c1da5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "三時間も道を探した（　）、やっとその小さい店を見つけました。",
+              "choices": [
+                "末に",
+                "どころか",
+                "あまりに",
+                "ついでに"
+              ],
+              "answer": "末に",
+              "feedback": "三時間も道を探した末に、やっとその小さい店を見つけました。\n找了足足三个小时的路之后，好不容易才找到那家小店。\n经历漫长费力的过程（三時間も探した）才达到最终结果，用「た形＋末に」。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:b72b5b17abc0bd3a08a15a1c4b52dc51",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1012800:やっと:jmdict:1012800:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1579350:さん:jmdict:1579350:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1593670:さがす:jmdict:1593670:sense:1",
+                  "word:jmdict:1604570:みつける:jmdict:1604570:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "三時間の話し合いの（　）、ようやく新しい計画が決まりました。",
+              "task": "选出填入（　）最符合“历经长时间过程后终于敲定结果”语境的一项。",
+              "answer": "末に",
+              "choices": [
+                "末に",
+                "最中に",
+                "に先立って",
+                "にかかわらず"
+              ],
+              "feedback": "三時間の話し合いの末に、ようやく新しい計画が決まりました。\n经过三个小时的商讨，终于敲定了新计划。\n动作性名词接「の＋末に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:e94561d70fdac49a8195d464e5966b29",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1284430:あう:jmdict:1284430:sense:2",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1579350:さん:jmdict:1579350:sense:1",
+                  "word:jmdict:1591420:きまる:jmdict:1591420:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "末に": "正确：动作性名词「話し合い」接「の＋末に」，表示经过漫长过程之后终于得出某结果（ようやく…決まりました）。",
+                "最中に": "「最中に」表示“正在……进行到一半时”，与后项“终于定下新计划（ようやく決まりました）”语意矛盾。",
+                "に先立って": "「に先立って」接在名词后（不加「の」）表示“在……开始之前先行……”，接续与句意均不符。",
+                "にかかわらず": "「にかかわらず」表示“无论……如何都……”，不接在「名词＋の」后，句意亦不通。"
+              }
             }
           ],
           "grammar_reorder": [
@@ -2635,6 +2977,244 @@
             {
               "prompt": "何度も話し合うの末に、新しい方法に決まりました。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "何度も話し合った末に、新しい方法に決まりました",
+              "accepted_answers": [
+                "何度も話し合った末に、新しい方法に決まりました",
+                "なんどもはなしあったすえに、あたらしいほうほうにきまりました",
+                "何度も話し合った末に新しい方法にきまりました",
+                "何度も話し合った末に新しいほうほうに決まりました",
+                "何度も話し合った末に新しいほうほうにきまりました",
+                "何度も話し合った末にあたらしい方法に決まりました",
+                "何度も話し合った末にあたらしい方法にきまりました",
+                "何度も話し合った末にあたらしいほうほうに決まりました",
+                "何度も話し合った末にあたらしいほうほうにきまりました",
+                "何度も話し合ったすえに新しい方法に決まりました",
+                "何度も話し合ったすえに新しい方法にきまりました",
+                "何度も話し合ったすえに新しいほうほうに決まりました",
+                "何度も話し合ったすえに新しいほうほうにきまりました",
+                "何度も話し合ったすえにあたらしい方法に決まりました",
+                "何度も話し合ったすえにあたらしい方法にきまりました",
+                "何度も話し合ったすえにあたらしいほうほうに決まりました",
+                "何度も話し合ったすえにあたらしいほうほうにきまりました",
+                "何度もはなしあった末に新しい方法に決まりました",
+                "何度もはなしあった末に新しい方法にきまりました",
+                "何度もはなしあった末に新しいほうほうに決まりました",
+                "何度もはなしあった末に新しいほうほうにきまりました",
+                "何度もはなしあった末にあたらしい方法に決まりました",
+                "何度もはなしあった末にあたらしい方法にきまりました",
+                "何度もはなしあった末にあたらしいほうほうに決まりました",
+                "何度もはなしあった末にあたらしいほうほうにきまりました",
+                "何度もはなしあったすえに新しい方法に決まりました",
+                "何度もはなしあったすえに新しい方法にきまりました",
+                "何度もはなしあったすえに新しいほうほうに決まりました",
+                "何度もはなしあったすえに新しいほうほうにきまりました",
+                "何度もはなしあったすえにあたらしい方法に決まりました",
+                "何度もはなしあったすえにあたらしい方法にきまりました",
+                "何度もはなしあったすえにあたらしいほうほうに決まりました",
+                "何度もはなしあったすえにあたらしいほうほうにきまりました",
+                "なんども話し合った末に新しい方法に決まりました",
+                "なんども話し合った末に新しい方法にきまりました",
+                "なんども話し合った末に新しいほうほうに決まりました",
+                "なんども話し合った末に新しいほうほうにきまりました",
+                "なんども話し合った末にあたらしい方法に決まりました",
+                "なんども話し合った末にあたらしい方法にきまりました",
+                "なんども話し合った末にあたらしいほうほうに決まりました",
+                "なんども話し合った末にあたらしいほうほうにきまりました",
+                "なんども話し合ったすえに新しい方法に決まりました",
+                "なんども話し合ったすえに新しい方法にきまりました",
+                "なんども話し合ったすえに新しいほうほうに決まりました",
+                "なんども話し合ったすえに新しいほうほうにきまりました",
+                "なんども話し合ったすえにあたらしい方法に決まりました",
+                "なんども話し合ったすえにあたらしい方法にきまりました",
+                "なんども話し合ったすえにあたらしいほうほうに決まりました",
+                "なんども話し合ったすえにあたらしいほうほうにきまりました",
+                "なんどもはなしあった末に新しい方法に決まりました",
+                "なんどもはなしあった末に新しい方法にきまりました",
+                "なんどもはなしあった末に新しいほうほうに決まりました",
+                "なんどもはなしあった末に新しいほうほうにきまりました",
+                "なんどもはなしあった末にあたらしい方法に決まりました",
+                "なんどもはなしあった末にあたらしい方法にきまりました",
+                "なんどもはなしあった末にあたらしいほうほうに決まりました",
+                "なんどもはなしあった末にあたらしいほうほうにきまりました",
+                "なんどもはなしあったすえに新しい方法に決まりました",
+                "なんどもはなしあったすえに新しい方法にきまりました",
+                "なんどもはなしあったすえに新しいほうほうに決まりました",
+                "なんどもはなしあったすえに新しいほうほうにきまりました",
+                "なんどもはなしあったすえにあたらしい方法に決まりました",
+                "なんどもはなしあったすえにあたらしい方法にきまりました",
+                "なんどもはなしあったすえにあたらしいほうほうに決まりました",
+                "なんどもはなし合ったすえにあたらしいほうほうにきまりました",
+                "なんどもはなし合ったすえにあたらしいほうほうに決まりました",
+                "なんどもはなし合ったすえにあたらしい方法にきまりました",
+                "なんどもはなし合ったすえにあたらしい方法に決まりました",
+                "なんどもはなし合ったすえに新しいほうほうにきまりました",
+                "なんどもはなし合ったすえに新しいほうほうに決まりました",
+                "なんどもはなし合ったすえに新しい方法にきまりました",
+                "なんどもはなし合ったすえに新しい方法に決まりました",
+                "なんどもはなし合った末にあたらしいほうほうにきまりました",
+                "なんどもはなし合った末にあたらしいほうほうに決まりました",
+                "なんどもはなし合った末にあたらしい方法にきまりました",
+                "なんどもはなし合った末にあたらしい方法に決まりました",
+                "なんどもはなし合った末に新しいほうほうにきまりました",
+                "なんどもはなし合った末に新しいほうほうに決まりました",
+                "なんどもはなし合った末に新しい方法にきまりました",
+                "なんどもはなし合った末に新しい方法に決まりました",
+                "なんども話しあったすえにあたらしいほうほうにきまりました",
+                "なんども話しあったすえにあたらしいほうほうに決まりました",
+                "なんども話しあったすえにあたらしい方法にきまりました",
+                "なんども話しあったすえにあたらしい方法に決まりました",
+                "なんども話しあったすえに新しいほうほうにきまりました",
+                "なんども話しあったすえに新しいほうほうに決まりました",
+                "なんども話しあったすえに新しい方法にきまりました",
+                "なんども話しあったすえに新しい方法に決まりました",
+                "なんども話しあった末にあたらしいほうほうにきまりました",
+                "なんども話しあった末にあたらしいほうほうに決まりました",
+                "なんども話しあった末にあたらしい方法にきまりました",
+                "なんども話しあった末にあたらしい方法に決まりました",
+                "なんども話しあった末に新しいほうほうにきまりました",
+                "なんども話しあった末に新しいほうほうに決まりました",
+                "なんども話しあった末に新しい方法にきまりました",
+                "なんども話しあった末に新しい方法に決まりました",
+                "何度もはなし合ったすえにあたらしいほうほうにきまりました",
+                "何度もはなし合ったすえにあたらしいほうほうに決まりました",
+                "何度もはなし合ったすえにあたらしい方法にきまりました",
+                "何度もはなし合ったすえにあたらしい方法に決まりました",
+                "何度もはなし合ったすえに新しいほうほうにきまりました",
+                "何度もはなし合ったすえに新しいほうほうに決まりました",
+                "何度もはなし合ったすえに新しい方法にきまりました",
+                "何度もはなし合ったすえに新しい方法に決まりました",
+                "何度もはなし合った末にあたらしいほうほうにきまりました",
+                "何度もはなし合った末にあたらしいほうほうに決まりました",
+                "何度もはなし合った末にあたらしい方法にきまりました",
+                "何度もはなし合った末にあたらしい方法に決まりました",
+                "何度もはなし合った末に新しいほうほうにきまりました",
+                "何度もはなし合った末に新しいほうほうに決まりました",
+                "何度もはなし合った末に新しい方法にきまりました",
+                "何度もはなし合った末に新しい方法に決まりました",
+                "何度も話しあったすえにあたらしいほうほうにきまりました",
+                "何度も話しあったすえにあたらしいほうほうに決まりました",
+                "何度も話しあったすえにあたらしい方法にきまりました",
+                "何度も話しあったすえにあたらしい方法に決まりました",
+                "何度も話しあったすえに新しいほうほうにきまりました",
+                "何度も話しあったすえに新しいほうほうに決まりました",
+                "何度も話しあったすえに新しい方法にきまりました",
+                "何度も話しあったすえに新しい方法に決まりました",
+                "何度も話しあった末にあたらしいほうほうにきまりました",
+                "何度も話しあった末にあたらしいほうほうに決まりました",
+                "何度も話しあった末にあたらしい方法にきまりました",
+                "何度も話しあった末にあたらしい方法に決まりました",
+                "何度も話しあった末に新しいほうほうにきまりました",
+                "何度も話しあった末に新しいほうほうに決まりました",
+                "何度も話しあった末に新しい方法にきまりました",
+                "何度も話しあった末に新しい方法に決まりました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "何度も話し合うの末に、新しい方法に決まりました。"
+              ],
+              "feedback": "何度も話し合った末に、新しい方法に決まりました。\n反复商量之后，最终定下了新办法。\n动词接「末に」要用た形，且不加「の」：話し合う→「話し合った末に」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:5d0166aac64bddce6e6f571a8433b4b8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 10,
+                    "quote": "話し合うの末に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1189170:なんど:jmdict:1189170:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1517090:ほうほう:jmdict:1517090:sense:1",
+                  "word:jmdict:1562310:はなしあう:jmdict:1562310:sense:1",
+                  "word:jmdict:1591420:きまる:jmdict:1591420:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "meeting_work"
+              }
+            },
+            {
+              "prompt": "よく考えたの末に、働くことにしました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "よく考えた末に、働くことにしました",
+              "accepted_answers": [
+                "よく考えた末に、働くことにしました",
+                "よくかんがえたすえに、はたらくことにしました",
+                "よく考えた末にはたらくことにしました",
+                "よく考えたすえに働くことにしました",
+                "よく考えたすえにはたらくことにしました",
+                "よくかんがえた末に働くことにしました",
+                "よくかんがえた末にはたらくことにしました",
+                "よくかんがえたすえに働くことにしました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "よく考えたの末に、働くことにしました。"
+              ],
+              "feedback": "よく考えた末に、働くことにしました。\n仔细考虑之后，决定去工作。\n动词た形直接接「末に」，中间不加「の」；「の末に」只用在名词后面。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:894696895bb00ac7fa825a8048f9985d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "quote": "考えたの末に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:decision:koto_ni_suru",
+                  "grammar:nominalization:koto_no",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:sue_ni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "future_dreams"
+              }
+            },
+            {
+              "prompt": "何度も話し合うの末に、新しい方法に決まりました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "何度も話し合った末に、新しい方法に決まりました",
               "accepted_answers": [
                 "何度も話し合った末に、新しい方法に決まりました",
@@ -3634,6 +4214,36 @@
             "background_glosses": []
           },
           "e5694ebdc6a5a763ed1881ac87be182bc2c7c30bba772096f1552750e6164276": {
+            "background_glosses": []
+          },
+          "127c72d266d65e9b3079b2deb427947c8a82f6b81d23e78631b1a24e03b3f648": {
+            "background_glosses": []
+          },
+          "3e3e589d5bf0b36d08156e19eec3783d518dd1028355f51a0cf213cc242ca393": {
+            "background_glosses": []
+          },
+          "1d67cf8766ca5fff4fbc6ecc3eb91b691b34bc862cd32104a8ed57c2e364e515": {
+            "background_glosses": []
+          },
+          "cebe0804a9cdda3a5c737cd5032e0da83f66aeffe539ccaa3c809a8c66a1905b": {
+            "background_glosses": []
+          },
+          "d5d5d3bca77144221e7a32c1a44a922a66135ba0d98a888558afa84dcdfa2e5d": {
+            "background_glosses": []
+          },
+          "99c4b860ca1d2bfef95feaa2faf510b68ed75d329decdefe95778daacad0179a": {
+            "background_glosses": []
+          },
+          "44627a3b215b0f66b2cdd6fb531c7368e3024c1f98219c86d81e64a9905bca44": {
+            "background_glosses": []
+          },
+          "cabc0244122be51175b093e91fa34b994e1e7d49e0aa54b784db0a9651c62ff0": {
+            "background_glosses": []
+          },
+          "239415e512ada9908b0c074e297b098cc4db264bb7250f406b8b85dade213192": {
+            "background_glosses": []
+          },
+          "51704fb7b7dbb88f29c1d6b66135259c293ff95ad51cc4c5b00bcb2ba34747bc": {
             "background_glosses": []
           }
         }

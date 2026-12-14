@@ -349,6 +349,76 @@
                 "reviewed": true,
                 "scenario_id": "judge_ng_thanks"
               }
+            },
+            {
+              "prompt": "友達がまだ新しいノートを捨てたとき、私は「もったいないよ。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "得体，看到还能用的新笔记本被扔掉，正好这样惋惜",
+              "choices": [
+                "得体，看到还能用的新笔记本被扔掉，正好这样惋惜",
+                "不妥，「もったいない」只能用来形容剩饭剩菜",
+                "不妥，因为「もったいない」在现代日语中只能对老师使用"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "得体，看到还能用的新笔记本被扔掉，正好这样惋惜": "文具还能用却被丢弃，这样惋惜很自然。",
+                "不妥，「もったいない」只能用来形容剩饭剩菜": "物品、时间、天气或好机会浪费都能用。",
+                "不妥，因为「もったいない」在现代日语中只能对老师使用": "这是日常高频词，对家人朋友也能使用。"
+              },
+              "feedback": "友達がまだ新しいノートを捨てたとき、私は「もったいないよ。」と言った。\n朋友把还很新的笔记本扔掉时，我说道“太浪费啦”。\n看到完好的物品被丢弃时，用「もったいないよ」非常贴切。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:82a7ad17b6b091fdbd2a2e3f42dec76a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 29,
+                    "quote": "もったいないよ。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_ok_notebook"
+              }
+            },
+            {
+              "prompt": "友達が本を貸してくれたとき、私はうれしくて「もったいない。」と言った。",
+              "task": "这个场景下这样表达恰当吗？",
+              "answer": "不妥，向朋友道谢应说「ありがとう」，不能用表示浪费的「もったいない」",
+              "choices": [
+                "不妥，向朋友道谢应说「ありがとう」，不能用表示浪费的「もったいない」",
+                "得体，可以自然表达对朋友的热情感谢",
+                "不妥，向朋友借到书应该严肃地表示“不用了，够了”"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不妥，向朋友道谢应说「ありがとう」，不能用表示浪费的「もったいない」": "现代日常表“可惜浪费”，不用来谢人。",
+                "得体，可以自然表达对朋友的热情感谢": "单说这句会被误解为“太浪费”，非道谢。",
+                "不妥，向朋友借到书应该严肃地表示“不用了，够了”": "向朋友借书时应真诚回答「ありがとう」。"
+              },
+              "feedback": "友達が本を貸してくれたときは、うれしく「ありがとう！」と言います。\n朋友借给你书时，要开心地说“谢谢！”。\n日常对别人表示感谢不用「もったいない」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:e5d84589af63b34551790195e4963d90",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 29,
+                    "quote": "もったいない。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "judge_ng_thanks"
+              }
             }
           ],
           "grammar_cloze": [
@@ -629,6 +699,12 @@
             "background_glosses": []
           },
           "1ecb280f9c466ca97ae3dbed3f398fdef1668d8499567d11998e9c4f1173e872": {
+            "background_glosses": []
+          },
+          "6ece35baeceeb54044089e25199d35034e9e57b9629740dd66ab43cc7ecd179d": {
+            "background_glosses": []
+          },
+          "8ce6784a011c82ab3a7a8965291b799a92420eb772783951c5170e2724183376": {
             "background_glosses": []
           }
         },

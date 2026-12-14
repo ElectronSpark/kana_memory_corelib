@@ -156,6 +156,76 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "工作中发错资料给客户，马上致歉说「申し訳ございません」。对不对？",
+              "task": "这种说法对不对？",
+              "answer": "对，商务失误应郑重致歉",
+              "choices": [
+                "对，商务失误应郑重致歉",
+                "不对，对客户应说口语道歉",
+                "不对，这句只用于表达感谢"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，商务失误应郑重致歉": "给客户造成工作失误，必须用正式敬语郑重道歉。",
+                "不对，对客户应说口语道歉": "对客户说「ごめんなさい」会显得极不专业。",
+                "不对，这句只用于表达感谢": "本句是郑重道歉，并不是表达感谢的用语。"
+              },
+              "feedback": "資料を間違えてしまい、申し訳ございません。\n发错了资料，实在非常抱歉。\n商务场景出现失误时，用「申し訳ございません」向客户郑重致歉。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:5de1853db72f8d49310e897b4cc0475b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 26,
+                    "quote": "申し訳ございません"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "meeting_work"
+              }
+            },
+            {
+              "prompt": "在家不小心吃了妹妹一块蛋糕，严肃说「申し訳ございません」。对不对？",
+              "task": "这种说法对不对？",
+              "answer": "不对，对家人太生分见外",
+              "choices": [
+                "对，任何时候越敬语越好",
+                "不对，对家人太生分见外",
+                "对，吃别人东西必须这样说"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，对家人太生分见外": "这是商务最高敬语，对妹妹说「ごめんね」才自然亲切。",
+                "对，任何时候越敬语越好": "对亲近家人用最高商业敬语，反而显得僵硬甚至像开玩笑。",
+                "对，吃别人东西必须这样说": "家庭小事用口语道歉即可，无需动用商务正式致歉。"
+              },
+              "feedback": "ケーキを食べちゃった、ごめんね。\n不小心把蛋糕吃了，对不起呀。\n「申し訳ございません」用于职场和正式场合，家人间小错用口语道歉。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:c087a599512342579e8883f7ad09ee82",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 27,
+                    "quote": "申し訳ございません"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "grammar_cloze": [
@@ -299,6 +369,12 @@
           "8d0baf82fff6c72f688aec77936e99a1f07329dc29eb7ac4d5c1c18421ff5259": {
             "background_glosses": [],
             "answer_display": "申し訳ございません"
+          },
+          "d13b8ca4fcb3a8f7427378aeeed50f8617cb8b0e2e75baa4be3a3102be8a6a84": {
+            "background_glosses": []
+          },
+          "24e0791400c0ba444f349d31fbfc6e075ea74849d3048b327403af2dbddcb1a9": {
+            "background_glosses": []
           }
         },
         "history": {

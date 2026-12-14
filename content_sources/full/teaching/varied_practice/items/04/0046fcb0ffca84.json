@@ -3777,6 +3777,142 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "雨が降ったと、この道は歩きにくいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "雨が降ると、この道は歩きにくいです",
+              "accepted_answers": [
+                "雨が降ると、この道は歩きにくいです",
+                "あめがふると、このみちはあるきにくいです",
+                "雨が降るとこの道はあるきにくいです",
+                "雨が降るとこのみちは歩きにくいです",
+                "雨が降るとこのみちはあるきにくいです",
+                "雨がふるとこの道は歩きにくいです",
+                "雨がふるとこの道はあるきにくいです",
+                "雨がふるとこのみちは歩きにくいです",
+                "雨がふるとこのみちはあるきにくいです",
+                "あめが降るとこの道は歩きにくいです",
+                "あめが降るとこの道はあるきにくいです",
+                "あめが降るとこのみちは歩きにくいです",
+                "あめが降るとこのみちはあるきにくいです",
+                "あめがふるとこの道は歩きにくいです",
+                "あめがふるとこの道はあるきにくいです",
+                "あめがふるとこのみちは歩きにくいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "雨が降ったと、この道は歩きにくいです。"
+              ],
+              "feedback": "雨が降ると、この道は歩きにくいです。\n一下雨，这条路就不好走。\n表示规律的と前面用非过去形：「降った」要改成「降る」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:5b6cf0d3ac9fb45ca0eca70515726299",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "ったと"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_to:companionship",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conditional:to"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "prompt": "雨と、いつも電車で学校に行きます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "雨だと、いつも電車で学校に行きます",
+              "accepted_answers": [
+                "雨だと、いつも電車で学校に行きます",
+                "あめだと、いつもでんしゃでがっこうにいきます",
+                "雨だといつも電車で学校にいきます",
+                "雨だといつも電車でがっこうに行きます",
+                "雨だといつも電車でがっこうにいきます",
+                "雨だといつもでんしゃで学校に行きます",
+                "雨だといつもでんしゃで学校にいきます",
+                "雨だといつもでんしゃでがっこうに行きます",
+                "雨だといつもでんしゃでがっこうにいきます",
+                "あめだといつも電車で学校に行きます",
+                "あめだといつも電車で学校にいきます",
+                "あめだといつも電車でがっこうに行きます",
+                "あめだといつも電車でがっこうにいきます",
+                "あめだといつもでんしゃで学校に行きます",
+                "あめだといつもでんしゃで学校にいきます",
+                "あめだといつもでんしゃでがっこうに行きます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "雨と、いつも電車で学校に行きます。"
+              ],
+              "feedback": "雨だと、いつも電車で学校に行きます。\n一下雨，我总是坐电车去学校。\n名词接条件と时要保留だ：「雨だと」；只写「雨と」会被理解成“雨和……”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3e006d54f2e1139429343fe22b41abcf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 2,
+                    "quote": "と"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_to:companionship",
+                  "grammar:plain:copula",
+                  "grammar:verb:masu",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conditional:to"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "weather_seasons"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4461,6 +4597,12 @@
             "background_glosses": []
           },
           "394eecd727cc5ff275365df04e3c38ba3d0a6c0826116bb96698d3b3b399176a": {
+            "background_glosses": []
+          },
+          "8203b1c75e1834a255fe5209436bc32f0c384482d92721f5e68602bf62c122fc": {
+            "background_glosses": []
+          },
+          "1326ff0f9e6a50027da1727acf034a46fd6aff77bb44e81eb670fce8a8272054": {
             "background_glosses": []
           }
         },

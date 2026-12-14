@@ -345,6 +345,92 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "びょういん",
+              "task": "「びょういん」在本课中的意思是？",
+              "answer": "医院",
+              "choices": [
+                "医院",
+                "银行",
+                "学校",
+                "图书馆"
+              ],
+              "option_notes": {
+                "医院": "正确：「びょういん」（病院）在本课中的意思是“医院”。",
+                "银行": "“银行”是「銀行（ぎんこう）」。",
+                "学校": "“学校”是「学校（がっこう）」。",
+                "图书馆": "“图书馆”是「図書館（としょかん）」。"
+              },
+              "feedback": "びょういん＝病院（医院）\n例：母と病院へ行きます。（和妈妈去医院。）\n读音读「びょういん」（注意有长音「う」；短音「びょういん」vs“美容院”「びよういん」切勿混淆！）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:60ab5dc9702a7df920e28d4aab9079cf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "びょういん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "母とびょういんへ行きます。",
+              "task": "句中「びょういん」在本课中的意思是？",
+              "answer": "医院",
+              "choices": [
+                "医院",
+                "银行",
+                "学校",
+                "图书馆"
+              ],
+              "option_notes": {
+                "医院": "正确：「びょういん」（病院）在本课中的意思是“医院”。",
+                "银行": "“银行”是「銀行（ぎんこう）」。",
+                "学校": "“学校”是「学校（がっこう）」。",
+                "图书馆": "“图书馆”是「図書館（としょかん）」。"
+              },
+              "feedback": "母とびょういんへ行きます。\n和妈妈去医院。\n「びょういん」（写作「病院」）在本课中表示“医院”。读音读「びょういん」（注意有长音「う」；短音「びょういん」vs“美容院”「びよういん」切勿混淆！）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:fd098d4a0669ef24b523f0d0d3ff2e47",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "quote": "びょういん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:masu",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -2259,6 +2345,189 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "明日、（　）へ行きます。",
+              "task": "用本课表示“医院”的单词补全（可用汉字或平假名作答）。",
+              "answer": "病院",
+              "accepted_answers": [
+                "病院",
+                "びょういん"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "明日、病院へ行きます。\n明天去医院。\n「病院」＝医院。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:e0e31ad7de221e415bd4a0e6050dd72e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clinic_hospital"
+              }
+            },
+            {
+              "prompt": "祖父は（　）にいます。",
+              "task": "用本课表示“医院”的单词补全（可用汉字或平假名作答）。",
+              "answer": "病院",
+              "accepted_answers": [
+                "病院",
+                "びょういん"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "祖父は病院にいます。\n祖父在医院。\n「病院」＝医院。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:18aebfc86c876510b782f54d3df57f96",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:topic:wa",
+                  "word:jmdict:1396840:そふ:jmdict:1396840:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "visiting_sick"
+              }
+            },
+            {
+              "prompt": "（　）の受付で名前を書きます。",
+              "task": "用本课表示“医院”的单词补全（可用汉字或平假名作答）。",
+              "answer": "病院",
+              "accepted_answers": [
+                "病院",
+                "びょういん"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "病院の受付で名前を書きます。\n在医院的接待处写名字。\n「病院」＝医院。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:aea8fd60585b1e601ca7577190cbec4b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1588060:うけつけ:jmdict:1588060:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clinic_hospital"
+              }
+            },
+            {
+              "prompt": "（　）は駅の近くにあります。",
+              "task": "用本课表示“医院”的单词补全（可用汉字或平假名作答）。",
+              "answer": "病院",
+              "accepted_answers": [
+                "病院",
+                "びょういん"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "病院は駅の近くにあります。\n医院在车站附近。\n「病院」＝医院。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f6f67caaab6e9c39ac2d5b1450ca6d4b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:location:relative",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clinic_hospital"
+              }
             }
           ],
           "vocab_orthography": [
@@ -2856,6 +3125,36 @@
                 "reviewed": true,
                 "scenario_id": "visiting_sick"
               }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "病院",
+              "task": "写出对应的日语假名读音。",
+              "answer": "びょういん",
+              "accepted_answers": [
+                "びょういん"
+              ],
+              "strict": true,
+              "feedback": "「病院」的日语假名读音为「びょういん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:8039772d97b69556587f2e9e743609e8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "病院"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -3044,7 +3343,13 @@
             "background_glosses": []
           },
           "77b335baa130706721253220d0e44497df0db07ebe11b614d2dde5e66bccd5d5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "病院": "正确：句中「びょういん」写作「病院」（医院）。",
+              "銀行": "「銀行」读作「ぎんこう」（银行），不是「びょういん」的写法。",
+              "教室": "「教室」读作「きょうしつ」（教室），不是「びょういん」的写法。",
+              "公園": "「公園」读作「こうえん」（公园），不是「びょういん」的写法。"
+            }
           },
           "b6a23bf73c04bb852fb50a6e98202a84094b6a6f7a0eb57b2313191c14b65a47": {
             "background_glosses": [],
@@ -3068,16 +3373,40 @@
             "background_glosses": []
           },
           "5508c7e9e69070d616af04ee9d5a91a04f8fe9a779e8d9d11a93ed08d966a5b1": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "病院": "正确：句中「びょういん」写作「病院」（医院）。",
+              "音楽": "「音楽」读作「おんがく」（音乐），不是「びょういん」的写法。",
+              "値段": "「値段」读作「ねだん」（价格；价钱），不是「びょういん」的写法。",
+              "鉛筆": "「鉛筆」读作「えんぴつ」（铅笔），不是「びょういん」的写法。"
+            }
           },
           "2b8771518dc44d7595f631989faabcd27122be5428efdd9c945f8de4b5349707": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "病院": "正确：句中「びょういん」写作「病院」（医院）。",
+              "音楽": "「音楽」读作「おんがく」（音乐），不是「びょういん」的写法。",
+              "学校": "「学校」读作「がっこう」（学校），不是「びょういん」的写法。",
+              "受付": "「受付」读作「うけつけ」（前台；接待处），不是「びょういん」的写法。"
+            }
           },
           "0f21e0bc122c0318b00754d8903331b20e6d099ff7ea6636a3f7e9a6693cdb39": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "病院": "正确：句中「びょういん」写作「病院」（医院）。",
+              "音楽": "「音楽」读作「おんがく」（音乐），不是「びょういん」的写法。",
+              "財布": "「財布」读作「さいふ」（钱包），不是「びょういん」的写法。",
+              "電話": "「電話」读作「でんわ」（电话联系；通话），不是「びょういん」的写法。"
+            }
           },
           "67907cf75309a6c07962eaa8156b96208ddc68adc2b6f4c90c5c4f8f09fede18": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "病院": "正确：句中「びょういん」写作「病院」（医院）。",
+              "音楽": "「音楽」读作「おんがく」（音乐），不是「びょういん」的写法。",
+              "有名": "「有名」读作「ゆうめい」（有名；著名），不是「びょういん」的写法。",
+              "先生": "「先生」读作「せんせい」（老师），不是「びょういん」的写法。"
+            }
           },
           "aa88d2fbaf8eec4ba18d91a18cbd513fa146def64b1028acc86b2a299c31bc1e": {
             "background_glosses": []
@@ -3089,6 +3418,27 @@
             "background_glosses": []
           },
           "87a36c3d7f493440f407aee58ddbb21e43e92025c027b2b94a8418dab78d5cd7": {
+            "background_glosses": []
+          },
+          "9f514221ecc8d0be29631033e97558663c5bac5afb1b8fad8868d89439c56cf3": {
+            "background_glosses": []
+          },
+          "9c9f0c8a6f372d4c271988822320356783be752b90cb634087a9ece20118c745": {
+            "background_glosses": []
+          },
+          "2e6d3ee07b003f78511ed75be51cb0a43c61a57bb7164c2f8053bf540bdc7443": {
+            "background_glosses": []
+          },
+          "7d60e4b70f875ba33d41c100f6facc0a2bfe4753f41f31afeee74121e02dbcb9": {
+            "background_glosses": []
+          },
+          "9f36a5fbc34b5af081f1f74b0863d3f17dae5209631926db3186c6e35fc13ec2": {
+            "background_glosses": []
+          },
+          "9b155c523c40362123557677e68abfe99414f898b1b5a7585ac8288812c3b89d": {
+            "background_glosses": []
+          },
+          "624715c78c3c47b4436ac559aa18b998c0d13c3bd426799a395e325581896f3e": {
             "background_glosses": []
           }
         },

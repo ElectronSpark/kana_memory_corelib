@@ -3228,6 +3228,90 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "雨が降らないと、公園で会いましょう。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "雨が降らなければ、公園で会いましょう",
+              "accepted_answers": [
+                "雨が降らなければ、公園で会いましょう",
+                "あめがふらなければ、こうえんであいましょう",
+                "雨が降らなかったら、公園で会いましょう",
+                "あめがふらなかったら、こうえんであいましょう",
+                "雨が降らなければ公園であいましょう",
+                "雨が降らなければこうえんで会いましょう",
+                "雨が降らなければこうえんであいましょう",
+                "雨がふらなければ公園で会いましょう",
+                "雨がふらなければ公園であいましょう",
+                "雨がふらなければこうえんで会いましょう",
+                "雨がふらなければこうえんであいましょう",
+                "あめが降らなければ公園で会いましょう",
+                "あめが降らなければ公園であいましょう",
+                "あめが降らなければこうえんで会いましょう",
+                "あめが降らなければこうえんであいましょう",
+                "あめがふらなければ公園で会いましょう",
+                "あめがふらなければ公園であいましょう",
+                "あめがふらなければこうえんで会いましょう",
+                "雨が降らなかったら公園であいましょう",
+                "雨が降らなかったらこうえんで会いましょう",
+                "雨が降らなかったらこうえんであいましょう",
+                "雨がふらなかったら公園で会いましょう",
+                "雨がふらなかったら公園であいましょう",
+                "雨がふらなかったらこうえんで会いましょう",
+                "雨がふらなかったらこうえんであいましょう",
+                "あめが降らなかったら公園で会いましょう",
+                "あめが降らなかったら公園であいましょう",
+                "あめが降らなかったらこうえんで会いましょう",
+                "あめが降らなかったらこうえんであいましょう",
+                "あめがふらなかったら公園で会いましょう",
+                "あめがふらなかったら公園であいましょう",
+                "あめがふらなかったらこうえんで会いましょう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "雨が降らないと、公園で会いましょう。"
+              ],
+              "feedback": "雨が降らなければ、公園で会いましょう。\n如果不下雨，就在公园见面吧。\n「と」条件后面不能接「ましょう」这样的意志表达；否定的状态条件用「降らなければ」（或「降らなかったら」），后项就可以提议。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:98bd27ba8cdef90952b5c088d96f6bc4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "quote": "降らないと"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conditional:ba",
+                  "grammar:conditional:to",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:conditional_volition"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "weather_seasons"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3943,6 +4027,9 @@
             "background_glosses": []
           },
           "168278b1f4461b32f5ee209b66394a433a09a7ef0051daef4189e07c220b18ea": {
+            "background_glosses": []
+          },
+          "4ca3825c16931b0dbf1eb65126501140c1710d9639f332d224e99e5b08b7b3c9": {
             "background_glosses": []
           }
         }

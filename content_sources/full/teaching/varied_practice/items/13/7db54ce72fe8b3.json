@@ -4996,6 +4996,179 @@
                 "reviewed": true,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "好き先生は誰ですか。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "好きな先生は誰ですか",
+              "accepted_answers": [
+                "好きな先生は誰ですか",
+                "好きな先生はだれですか",
+                "好きなせんせいは誰ですか",
+                "好きなせんせいはだれですか",
+                "すきな先生は誰ですか",
+                "すきな先生はだれですか",
+                "すきなせんせいは誰ですか",
+                "すきなせんせいはだれですか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "好き先生は誰ですか。"
+              ],
+              "feedback": "好きな先生は誰ですか。\n你喜欢的老师是谁？\n「好き」修饰名词时不能直接相连，要加な。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:68652928944dc6d6da2c4c06a81adb7a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "好き"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:na"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "駅の近くに有名の店があります。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "駅の近くに有名な店があります",
+              "accepted_answers": [
+                "駅の近くに有名な店があります",
+                "えきのちかくにゆうめいなみせがあります",
+                "駅の近くに有名なみせがあります",
+                "駅の近くにゆうめいな店があります",
+                "駅の近くにゆうめいなみせがあります",
+                "駅のちかくに有名な店があります",
+                "駅のちかくに有名なみせがあります",
+                "駅のちかくにゆうめいな店があります",
+                "駅のちかくにゆうめいなみせがあります",
+                "えきの近くに有名な店があります",
+                "えきの近くに有名なみせがあります",
+                "えきの近くにゆうめいな店があります",
+                "えきの近くにゆうめいなみせがあります",
+                "えきのちかくに有名な店があります",
+                "えきのちかくに有名なみせがあります",
+                "えきのちかくにゆうめいな店があります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "駅の近くに有名の店があります。"
+              ],
+              "feedback": "駅の近くに有名な店があります。\n车站附近有一家有名的店。\n中文说“有名的店”，日语「有名」是な形容词，修饰名词要用「な」：「有名な店」，不用「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e2d444e8fca4a81c8f515182f7ee9aa0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 8,
+                    "quote": "の"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:location:relative",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1541620:ゆうめい:jmdict:1541620:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:na"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "あの人は有名の先生です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "あの人は有名な先生です",
+              "accepted_answers": [
+                "あの人は有名な先生です",
+                "あのひとはゆうめいなせんせいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "あの人は有名の先生です。"
+              ],
+              "feedback": "あの人は有名な先生です。\n那个人是一位有名的老师。\nな形容词修饰名词时用な，不用の：「有名な先生」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:7c7e942050b799c508cdb15c117ebbf1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 7,
+                    "quote": "の"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1541620:ゆうめい:jmdict:1541620:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:na"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5842,6 +6015,15 @@
             "background_glosses": []
           },
           "05dd51bafebafe1a133f5cd7026d5002dd20fa5af85f5385a7ebcc411f696a6f": {
+            "background_glosses": []
+          },
+          "ce4fca653070067e6cb6cc32ebb44385bbd15d62005e841412fb50026b7e1e6b": {
+            "background_glosses": []
+          },
+          "7ac618b0596bc720e9a825b107e03c6024bdcf335d3201b88d02c58cb5991fea": {
+            "background_glosses": []
+          },
+          "e57f940c38092d1ef24ff5a854a8b5c346f538df58cedf6cb9e20ab53eb833a3": {
             "background_glosses": []
           }
         },

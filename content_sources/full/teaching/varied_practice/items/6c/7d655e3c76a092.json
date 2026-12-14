@@ -987,6 +987,52 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "この公園は時間を問わず、いつでも入ることができます。",
+              "task": "句中「時間を問わず」说明这个公园有什么特点？",
+              "answer": "不分时段，什么时候都可以进入",
+              "choices": [
+                "不分时段，什么时候都可以进入",
+                "只有在规定时间才能进入",
+                "必须先询问时间才能进入",
+                "晚上禁止任何人进入"
+              ],
+              "feedback": "「名词＋を問わず」表示不把该条件作为限制或区分标准（“不分时间、无论何时”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:a5bd7a53d4b390c138f9caf320949e2a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "時間を問わず"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:demonstrative:determiners",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "grammar:usage:interrogative_any",
+                  "grammar:verb:masu",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_towazu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2198,6 +2244,57 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "この仕事は経験（　）、やる気がある人を広く集めています。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "を問わず",
+              "choices": [
+                "を問わず",
+                "に限り",
+                "につれて",
+                "のおかげで"
+              ],
+              "feedback": "招募告示常用「経験を問わず」（不问经验、无论有无经验均可）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:074f58dae2da6fe14d234f378ccf7db8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012980:やる:jmdict:1012980:sense:1",
+                  "word:jmdict:1221520:き:jmdict:1221520:sense:1",
+                  "word:jmdict:1251270:けいけん:jmdict:1251270:sense:1",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1333560:あつめる:jmdict:1333560:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_towazu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2666,6 +2763,53 @@
               },
               "hint": "跑步是一项不论在什么地方、一个人也能做的运动。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "prompt": "この音楽は ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "この音楽は国を問わず、世界のたくさんの人に聞かれています。",
+              "choices": [
+                "この音楽は",
+                "国を問わず、",
+                "世界のたくさんの人に",
+                "聞かれています。"
+              ],
+              "strict": true,
+              "feedback": "「国を問わず、世界のたくさんの人に聞かれています」：不分国界，受世界许多人聆听。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_sentence_reorder",
+                "context_id": "context:32264506160d88b6f651dc1bde95b920",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "この音楽は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:passive:form",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1373860:せかい:jmdict:1373860:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2",
+                  "word:jmdict:1592250:くに:jmdict:1592250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_towazu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -2881,6 +3025,178 @@
             {
               "prompt": "この店は、経験によって、誰でも働けます。",
               "task": "只修正标出部分（用本课形式），写完整句子。",
+              "answer": "この店は、経験を問わず、誰でも働けます",
+              "accepted_answers": [
+                "この店は、経験を問わず、誰でも働けます",
+                "このみせは、けいけんをとわず、だれでもはたらけます",
+                "この店は経験を問わず誰でもはたらけます",
+                "この店は経験を問わずだれでも働けます",
+                "この店は経験を問わずだれでもはたらけます",
+                "この店は経験をとわず誰でも働けます",
+                "この店は経験をとわず誰でもはたらけます",
+                "この店は経験をとわずだれでも働けます",
+                "この店は経験をとわずだれでもはたらけます",
+                "この店はけいけんを問わず誰でも働けます",
+                "この店はけいけんを問わず誰でもはたらけます",
+                "この店はけいけんを問わずだれでも働けます",
+                "この店はけいけんを問わずだれでもはたらけます",
+                "この店はけいけんをとわず誰でも働けます",
+                "この店はけいけんをとわず誰でもはたらけます",
+                "この店はけいけんをとわずだれでも働けます",
+                "この店はけいけんをとわずだれでもはたらけます",
+                "このみせは経験を問わず誰でも働けます",
+                "このみせは経験を問わず誰でもはたらけます",
+                "このみせは経験を問わずだれでも働けます",
+                "このみせは経験を問わずだれでもはたらけます",
+                "このみせは経験をとわず誰でも働けます",
+                "このみせは経験をとわず誰でもはたらけます",
+                "このみせは経験をとわずだれでも働けます",
+                "このみせは経験をとわずだれでもはたらけます",
+                "このみせはけいけんを問わず誰でも働けます",
+                "このみせはけいけんを問わず誰でもはたらけます",
+                "このみせはけいけんを問わずだれでも働けます",
+                "このみせはけいけんを問わずだれでもはたらけます",
+                "このみせはけいけんをとわず誰でも働けます",
+                "このみせはけいけんをとわず誰でもはたらけます",
+                "このみせはけいけんをとわずだれでも働けます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この店は、経験によって、誰でも働けます。"
+              ],
+              "feedback": "この店は、経験を問わず、誰でも働けます。\n这家店不论有无经验，谁都可以工作。\n「によって」表示“随……而不同”，和「誰でも」矛盾；有无经验都不作区别要用「経験を問わず」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:883070578ebee8bd9630c0edb4b4c585",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "経験によって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:cause:ni_yotte",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1251270:けいけん:jmdict:1251270:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_towazu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "job_hunting"
+              }
+            },
+            {
+              "prompt": "このパーティーは、男か女かにとって、誰でも参加できます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "このパーティーは、男か女かを問わず、誰でも参加できます",
+              "accepted_answers": [
+                "このパーティーは、男か女かを問わず、誰でも参加できます",
+                "このパーティーは、おとこかおんなかをとわず、だれでもさんかできます",
+                "このパーティーは男か女かを問わず誰でもさんかできます",
+                "このパーティーは男か女かを問わずだれでも参加できます",
+                "このパーティーは男か女かを問わずだれでもさんかできます",
+                "このパーティーは男か女かをとわず誰でも参加できます",
+                "このパーティーは男か女かをとわず誰でもさんかできます",
+                "このパーティーは男か女かをとわずだれでも参加できます",
+                "このパーティーは男か女かをとわずだれでもさんかできます",
+                "このパーティーは男かおんなかを問わず誰でも参加できます",
+                "このパーティーは男かおんなかを問わず誰でもさんかできます",
+                "このパーティーは男かおんなかを問わずだれでも参加できます",
+                "このパーティーは男かおんなかを問わずだれでもさんかできます",
+                "このパーティーは男かおんなかをとわず誰でも参加できます",
+                "このパーティーは男かおんなかをとわず誰でもさんかできます",
+                "このパーティーは男かおんなかをとわずだれでも参加できます",
+                "このパーティーは男かおんなかをとわずだれでもさんかできます",
+                "このパーティーはおとこか女かを問わず誰でも参加できます",
+                "このパーティーはおとこか女かを問わず誰でもさんかできます",
+                "このパーティーはおとこか女かを問わずだれでも参加できます",
+                "このパーティーはおとこか女かを問わずだれでもさんかできます",
+                "このパーティーはおとこか女かをとわず誰でも参加できます",
+                "このパーティーはおとこか女かをとわず誰でもさんかできます",
+                "このパーティーはおとこか女かをとわずだれでも参加できます",
+                "このパーティーはおとこか女かをとわずだれでもさんかできます",
+                "このパーティーはおとこかおんなかを問わず誰でも参加できます",
+                "このパーティーはおとこかおんなかを問わず誰でもさんかできます",
+                "このパーティーはおとこかおんなかを問わずだれでも参加できます",
+                "このパーティーはおとこかおんなかを問わずだれでもさんかできます",
+                "このパーティーはおとこかおんなかをとわず誰でも参加できます",
+                "このパーティーはおとこかおんなかをとわず誰でもさんかできます",
+                "このパーティーはおとこかおんなかをとわずだれでも参加できます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "このパーティーは、男か女かにとって、誰でも参加できます。"
+              ],
+              "feedback": "このパーティーは、男か女かを問わず、誰でも参加できます。\n这个聚会不论男女，谁都可以参加。\n「にとって」表示“对……来说”，不合句意；表示性别不作区别要用「男か女かを問わず」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3a8fbe8ec23c0e59885445927b3caf88",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 17,
+                    "quote": "男か女かにとって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:demonstrative:determiners",
+                  "grammar:embedded_question:ka",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:viewpoint:ni_totte",
+                  "word:jmdict:1100760:パーティー:jmdict:1100760:sense:1",
+                  "word:jmdict:1302090:さんか:jmdict:1302090:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1344930:おんな:jmdict:1344930:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1419990:おとこ:jmdict:1419990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:wo_towazu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "community_events"
+              }
+            },
+            {
+              "prompt": "この店は、経験によって、誰でも働けます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "この店は、経験を問わず、誰でも働けます",
               "accepted_answers": [
                 "この店は、経験を問わず、誰でも働けます",
@@ -3631,6 +3947,21 @@
                 "meaning": "国籍身份"
               }
             ]
+          },
+          "2e09df41f378ac83a2bcfadf264c382a4d42d00e709001a91facb59471a67f54": {
+            "background_glosses": []
+          },
+          "871b4ab0719501fc8edd5e0c62088fab63f0c4e399bd265d6f6c7c4e8ad8cb80": {
+            "background_glosses": []
+          },
+          "b13e407822b257c433a9a396d5ed783b07e187477cb05e9f0c58bb16194f76ac": {
+            "background_glosses": []
+          },
+          "6182efd9540a4e31ad6c7bba3a132bf3291d40b4b1c42b9226c4c9d1029a582b": {
+            "background_glosses": []
+          },
+          "a41363e64e8e5ba10a703b166b3d2fa1c9ac1972da6f689481cccfbcaf461140": {
+            "background_glosses": []
           }
         }
       }

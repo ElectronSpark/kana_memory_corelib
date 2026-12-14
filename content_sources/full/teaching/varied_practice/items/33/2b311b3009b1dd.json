@@ -4186,6 +4186,146 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "部屋には誰がいません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "部屋には誰もいません",
+              "accepted_answers": [
+                "部屋には誰もいません",
+                "部屋にはだれもいません",
+                "へやには誰もいません",
+                "へやにはだれもいません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "部屋には誰がいません。"
+              ],
+              "feedback": "部屋には誰もいません。\n房间里一个人也没有。\n“一个人也没有”要用「誰も＋否定」，不用「誰が」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:620407f2b4a6c6f7b70fc7ae7a148c0c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "が"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:interrogative_negative"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "私は昨日、誰も会いませんでした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は昨日、誰にも会いませんでした",
+              "accepted_answers": [
+                "私は昨日、誰にも会いませんでした",
+                "私は昨日誰にも会いませんでした",
+                "わたしはきのう、だれにもあいませんでした",
+                "わたしはきのうだれにもあいませんでした",
+                "私は昨日、誰とも会いませんでした",
+                "私は昨日誰とも会いませんでした",
+                "わたしはきのう、だれともあいませんでした",
+                "わたしはきのうだれともあいませんでした",
+                "私は昨日誰にもあいませんでした",
+                "私はきのうだれにも会いませんでした",
+                "私はきのうだれにもあいませんでした",
+                "わたしは昨日誰にも会いませんでした",
+                "わたしは昨日誰にもあいませんでした",
+                "わたしはきのうだれにも会いませんでした",
+                "私は昨日誰ともあいませんでした",
+                "私はきのうだれとも会いませんでした",
+                "私はきのうだれともあいませんでした",
+                "わたしは昨日誰とも会いませんでした",
+                "わたしは昨日誰ともあいませんでした",
+                "わたしはきのうだれとも会いませんでした",
+                "私は昨日だれにも会いませんでした",
+                "私は昨日だれにもあいませんでした",
+                "私はきのう誰にも会いませんでした",
+                "私はきのう誰にもあいませんでした",
+                "わたしは昨日だれにも会いませんでした",
+                "わたしは昨日だれにもあいませんでした",
+                "わたしはきのう誰にも会いませんでした",
+                "わたしはきのう誰にもあいませんでした",
+                "私は昨日だれとも会いませんでした",
+                "私は昨日だれともあいませんでした",
+                "私はきのう誰とも会いませんでした",
+                "私はきのう誰ともあいませんでした",
+                "わたしは昨日だれとも会いませんでした",
+                "わたしは昨日だれともあいませんでした",
+                "わたしはきのう誰とも会いませんでした",
+                "わたしはきのう誰ともあいませんでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は昨日、誰も会いませんでした。"
+              ],
+              "feedback": "私は昨日、誰にも会いませんでした。\n我昨天谁也没见。\n「会う」的对象用「に」（也可用「と」），所以是「誰にも（誰とも）＋否定」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:de975f2aa53d6d6072724f699ba835a4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 7,
+                    "quote": "も"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:recipient",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:interrogative_negative"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4770,6 +4910,12 @@
             "background_glosses": []
           },
           "b3688788e4c6c90261f4507a9f759082b2124fc032e194a41a0546390c2cad96": {
+            "background_glosses": []
+          },
+          "22d6ab58c06bccd9ea5644085d8169123941edf6ea591420bd56889cc82a78c9": {
+            "background_glosses": []
+          },
+          "140b66d67466027fa3362967001794a197198a1d5129f94089ebbf0143a6e84e": {
             "background_glosses": []
           }
         },

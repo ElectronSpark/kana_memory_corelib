@@ -758,6 +758,66 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "trouble_apology"
               }
+            },
+            {
+              "prompt": "駅まで送ってくれたのは、兄です。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "先提出“送我到车站”这件事，再点明人是哥哥",
+              "choices": [
+                "先提出“送我到车站”这件事，再点明人是哥哥",
+                "在发问：开车把我送到车站的究竟是哪一位",
+                "用前面的从句来修饰名词“哥哥”",
+                "为哥哥送我去车站这件事补充背景解释"
+              ],
+              "feedback": "本句中：先提出“送我到车站”这件事，再点明人是哥哥。\n把已知事件用普通形＋のは提出来，再在句末说明人、物、时间等焦点：来たのは友人だ。名词、な形容词现在肯定用なのは。\n送我到车站的是哥哥。\nの把前面的事件背景化；不是把人或物直接换成こと。它可用于更正或识别，不能把任何带のは的句子都判断为排除其他人。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:0918f59d58d0de4c524d711f29e16be8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "駅まで送ってくれたのは"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "私がこの町に来たのは、三年前です。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "先提出“来到此镇”这件事，再点明时间是三年前",
+              "choices": [
+                "先提出“来到此镇”这件事，再点明时间是三年前",
+                "在询问我是什么时候来这个镇的",
+                "用前面的从句来修饰“三年前”这个词",
+                "为说话人来到这个镇补充背景解释"
+              ],
+              "feedback": "本句中：先提出“来到此镇”这件事，再点明时间是三年前。\n把已知事件用普通形＋のは提出来，再在句末说明人、物、时间等焦点：来たのは友人だ。名词、な形容词现在肯定用なのは。\n我来到这个城镇是在三年前。\nの把前面的事件背景化；不是把人或物直接换成こと。它可用于更正或识别，不能把任何带のは的句子都判断为排除其他人。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:8c3a0019cda819e3ff8d813817e95017",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "私がこの町に来たのは"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2154,6 +2214,76 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "memories_past"
               }
+            },
+            {
+              "prompt": "祖母がよく作ってくれたことは、魚の料理です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "祖母がよく作ってくれたのは魚の料理です",
+              "accepted_answers": [
+                "祖母がよく作ってくれたのは魚の料理です",
+                "そぼがよくつくってくれたのはさかなのりょうりです",
+                "祖母がよく作ってくれたのは魚のりょうりです",
+                "祖母がよく作ってくれたのはさかなの料理です",
+                "祖母がよく作ってくれたのはさかなのりょうりです",
+                "祖母がよくつくってくれたのは魚の料理です",
+                "祖母がよくつくってくれたのは魚のりょうりです",
+                "祖母がよくつくってくれたのはさかなの料理です",
+                "祖母がよくつくってくれたのはさかなのりょうりです",
+                "そぼがよく作ってくれたのは魚の料理です",
+                "そぼがよく作ってくれたのは魚のりょうりです",
+                "そぼがよく作ってくれたのはさかなの料理です",
+                "そぼがよく作ってくれたのはさかなのりょうりです",
+                "そぼがよくつくってくれたのは魚の料理です",
+                "そぼがよくつくってくれたのは魚のりょうりです",
+                "そぼがよくつくってくれたのはさかなの料理です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "祖母がよく作ってくれたことは、魚の料理です。"
+              ],
+              "feedback": "祖母がよく作ってくれたのは、魚の料理です。\n祖母常给我做的是鱼做的菜。\n句末点明的是“东西”（鱼菜），前面要用「のは」；「ことは」指事情本身，不能和「魚の料理です」对应。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:79f01cde55d5c54c6d29902ed6bda5bb",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "ことは"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_kureru",
+                  "grammar:copula:polite",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1396860:そぼ:jmdict:1396860:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:focus_no_wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "memories_past"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2449,6 +2579,15 @@
             "background_glosses": []
           },
           "31b787df18f4775d0a4b8f1a42485436c4222fe34bea9613057ae2cae37d3953": {
+            "background_glosses": []
+          },
+          "94f7483640d1f9a0a606545ca77690a156bd727ec9c92cd2653ca2711a37b526": {
+            "background_glosses": []
+          },
+          "593636b6a18fb5531a4a141f936020bc259c6b6bf67eb3bb3d8805fe42543964": {
+            "background_glosses": []
+          },
+          "2316c27924e194e1a75e2f15824b36b80857b01a449672c551d298186960df8c": {
             "background_glosses": []
           }
         }

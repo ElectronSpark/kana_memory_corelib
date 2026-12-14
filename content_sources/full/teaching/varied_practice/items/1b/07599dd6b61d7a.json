@@ -1797,6 +1797,52 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "memories_past"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "昔より、この町にも新しい店が（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "増えてきました",
+              "choices": [
+                "増えてきました",
+                "増えていきました",
+                "増え切りました",
+                "増えておきました"
+              ],
+              "feedback": "从过去持续发展到现在的变化（“和以前相比，这个镇上新店也渐渐多起来了”）用「てくる」（増えてきました）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:c178126ffca570e1ccef5b9440dc79bb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:comparison:yori",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:existence",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1382370:むかし:jmdict:1382370:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1602440:ふえる:jmdict:1602440:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:aspect:te_kuru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2457,6 +2503,125 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "job_hunting"
               }
+            },
+            {
+              "prompt": "最近、どんどん暑くなっていきました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "最近どんどん暑くなってきました",
+              "accepted_answers": [
+                "最近どんどん暑くなってきました",
+                "さいきんどんどんあつくなってきました",
+                "最近どんどんあつくなってきました",
+                "さいきんどんどん暑くなってきました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "最近、どんどん暑くなっていきました。"
+              ],
+              "feedback": "最近、どんどん暑くなってきました。\n最近越来越热了。\n「最近」说的是变化发展到现在，要用「なってきました」；「ていく」看向今后或离去。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:6836f54aca001e72f494c3d8c82ccf5e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 17,
+                    "quote": "なっていきました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1009320:どんどん:jmdict:1009320:sense:2",
+                  "word:jmdict:1293780:さいきん:jmdict:1293780:sense:1",
+                  "word:jmdict:1343460:あつい:jmdict:1343460:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:aspect:te_kuru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "prompt": "最近、店の仕事がだいぶ分かっていきました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "最近店の仕事がだいぶ分かってきました",
+              "accepted_answers": [
+                "最近店の仕事がだいぶ分かってきました",
+                "さいきんみせのしごとがだいぶわかってきました",
+                "最近店の仕事がだいぶわかってきました",
+                "最近店のしごとがだいぶ分かってきました",
+                "最近店のしごとがだいぶわかってきました",
+                "最近みせの仕事がだいぶ分かってきました",
+                "最近みせの仕事がだいぶわかってきました",
+                "最近みせのしごとがだいぶ分かってきました",
+                "最近みせのしごとがだいぶわかってきました",
+                "さいきん店の仕事がだいぶ分かってきました",
+                "さいきん店の仕事がだいぶわかってきました",
+                "さいきん店のしごとがだいぶ分かってきました",
+                "さいきん店のしごとがだいぶわかってきました",
+                "さいきんみせの仕事がだいぶ分かってきました",
+                "さいきんみせの仕事がだいぶわかってきました",
+                "さいきんみせのしごとがだいぶ分かってきました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "最近、店の仕事がだいぶ分かっていきました。"
+              ],
+              "feedback": "最近、店の仕事がだいぶ分かってきました。\n最近店里的工作已经弄懂不少了。\n「最近」表示变化发展到现在，要用「分かってきました」；「ていく」看向今后。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:52c45f3aee571a91e0f1d10b29e0bc6c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 20,
+                    "quote": "分かっていきました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1293780:さいきん:jmdict:1293780:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1414920:だいぶ:jmdict:1414920:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:aspect:te_kuru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "job_hunting"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2734,6 +2899,15 @@
             "background_glosses": []
           },
           "69261de2475c0f5e260391c4666125134787de409e7d2c44a334d97ce2ca49e1": {
+            "background_glosses": []
+          },
+          "ea0a512fc4aba134d038b7a58daafd0ef17b3c497ea9f3382fd3f2bda8a62cf6": {
+            "background_glosses": []
+          },
+          "fe37943dc72ba6d02a2dd9ebd6e052cb5620d8066e186e3f79b0fdd214025286": {
+            "background_glosses": []
+          },
+          "0092999e9e567345a985f795da25715bcfb62d1d289c58fa170b8a6407f67102": {
             "background_glosses": []
           }
         }

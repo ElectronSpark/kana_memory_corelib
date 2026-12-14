@@ -705,6 +705,122 @@
                 "説明": "读作「せつめい」，意为说明解释，与「あんない」读音不同。",
                 "相談": "读作「そうだん」，意为商量咨询，读音和句意均不符。"
               }
+            },
+            {
+              "prompt": "駅の人が、出口まであんないしてくれました。",
+              "task": "选出标记词的写法。",
+              "answer": "案内",
+              "choices": [
+                "案内",
+                "安全",
+                "簡単",
+                "予定"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "駅の人が、出口まで案内してくれました。\n车站的人把我带到了出口。\nあんない写作「案内」；安全＝あんぜん，簡単＝かんたん，予定＝よてい。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:70f07480d4d8b25f503e2ea9398e5c0b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "quote": "あんない"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_kureru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1153930:あんぜん:jmdict:1153930:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1",
+                  "word:jmdict:1543240:よてい:jmdict:1543240:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1154860:あんない:jmdict:1154860:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              },
+              "option_notes": {
+                "案内": "句中「あんない」（带路；陪同参观）写作「案内」。",
+                "安全": "读作「あんぜん」，意为安全，读音和意义均与「あんない」不符。",
+                "簡単": "「簡単」读作「かんたん」，意为简单，与「あんない」无关。",
+                "予定": "「予定」读作「よてい」，意为预定安排，并非带路的意思。"
+              }
+            },
+            {
+              "prompt": "先生が、大学の図書館をあんないしてくれました。",
+              "task": "选出标记词的写法。",
+              "answer": "案内",
+              "choices": [
+                "案内",
+                "安全",
+                "説明",
+                "相談"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生が、大学の図書館を案内してくれました。\n老师带我参观了大学的图书馆。\n「案内」表示“带路、陪同参观”，对应句中的「あんない」。「安全」是“安全”，「説明」是“说明、解释”，「相談」是“商量、咨询”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:6b654f7b19ebe3880b615f4e1a903b9b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "quote": "あんない"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_kureru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1153930:あんぜん:jmdict:1153930:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1154860:あんない:jmdict:1154860:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "sightseeing"
+              },
+              "option_notes": {
+                "案内": "句中「あんない」（带路；陪同参观）写作「案内」。",
+                "安全": "读作「あんぜん」，意为安全，不能搭配参观图书馆。",
+                "説明": "「説明」读作「せつめい」，意为说明解释，与「あんない」读音不同。",
+                "相談": "「相談」读作「そうだん」，意为商量咨询，读音和句意均不符。"
+              }
             }
           ],
           "vocab_usage": [
@@ -1348,6 +1464,38 @@
                 "scenario_id": "train_station"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "案内",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "あんない",
+              "accepted_answers": [
+                "あんない"
+              ],
+              "strict": true,
+              "feedback": "「案内」意思是“带路；陪同参观”，本课目标读音为「あんない」。\n共 4 拍（あ・ん・な・い）：「案（あん）」的拨音「ん」与「内（ない）」的那行音相连。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:0e55f806865483e62113598d584101dc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "案内"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1154860:あんない:jmdict:1154860:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -1490,6 +1638,15 @@
             "background_glosses": []
           },
           "ad748d0f4c3e9d9d14ea520e798a5cb2f634676336d97d8eb5d2a831aa14a2cd": {
+            "background_glosses": []
+          },
+          "a0ee3b9f95110662d30f3a29a8c6fb354d68738edee32ecb60f8d0894cf26e2a": {
+            "background_glosses": []
+          },
+          "3569a3624fcbfa9022bb898c7006e4f4a899f4917c4ed06cc75033958181f60c": {
+            "background_glosses": []
+          },
+          "84aecb7bf08f2e4e97d3a36e6fc457a347893df7649639403a7dc305916d2885": {
             "background_glosses": []
           }
         },

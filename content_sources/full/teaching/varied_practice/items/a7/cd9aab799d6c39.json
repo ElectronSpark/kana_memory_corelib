@@ -801,6 +801,53 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "discussion_opinion"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "値段が安いからといって、たくさん買いすぎるのはよくありません。",
+              "task": "这句话劝告我们什么？",
+              "answer": "不能仅仅因为便宜就买得太多",
+              "choices": [
+                "不能仅仅因为便宜就买得太多",
+                "既然价格便宜就应该尽量多买",
+                "凡是便宜的东西质量一定不好",
+                "贵的东西买得再多也没有关系"
+              ],
+              "feedback": "「普通形＋からといって…ない／とは限らない」表示“不能仅仅因为那一点理由，就草率作出后项行为或推断”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:f9a491c6e8f6f9a2f4650fa160c12b2c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "安いからといって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:degree:sugiru",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1195970:すぎる:jmdict:1195970:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:kara_toitte"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2404,6 +2451,71 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "discussion_opinion"
               }
+            },
+            {
+              "prompt": "新しい方法からといって、良いとは限りません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "新しい方法だからといって、良いとは限りません",
+              "accepted_answers": [
+                "新しい方法だからといって、良いとは限りません",
+                "あたらしいほうほうだからといって、よいとはかぎりません",
+                "あたらしいほうほうだからといって、いいとはかぎりません",
+                "新しい方法だからといって良いとはかぎりません",
+                "新しい方法だからといってよいとは限りません",
+                "新しい方法だからといってよいとはかぎりません",
+                "新しいほうほうだからといって良いとは限りません",
+                "新しいほうほうだからといって良いとはかぎりません",
+                "新しいほうほうだからといってよいとは限りません",
+                "新しいほうほうだからといってよいとはかぎりません",
+                "あたらしい方法だからといって良いとは限りません",
+                "あたらしい方法だからといって良いとはかぎりません",
+                "あたらしい方法だからといってよいとは限りません",
+                "あたらしい方法だからといってよいとはかぎりません",
+                "あたらしいほうほうだからといって良いとは限りません",
+                "あたらしいほうほうだからといって良いとはかぎりません",
+                "あたらしいほうほうだからといってよいとは限りません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "新しい方法からといって、良いとは限りません。"
+              ],
+              "feedback": "新しい方法だからといって、良いとは限りません。\n是新方法，也不一定就好。\n名词后面接「からといって」要先加「だ」：「方法だからといって」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:175318180074cb509d305f0e2d6cd361",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "新しい方法からといって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:plain:copula",
+                  "grammar:verb:masen",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1517090:ほうほう:jmdict:1517090:sense:1",
+                  "word:jmdict:1605820:よい:jmdict:1605820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:kara_toitte"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "discussion_opinion"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2655,6 +2767,12 @@
             "background_glosses": []
           },
           "90a973e4c152094916b9b9af468f8976a589678f110c8af39f6e2cc124446e32": {
+            "background_glosses": []
+          },
+          "f03ca0ab4a8ee70a4dd28b2b3ba3e20a286813ea4d32af8a3fbabe80e063fcce": {
+            "background_glosses": []
+          },
+          "33d047b7ec9a5a80345c79b7b798a93592c7aa5b5825e96d69ac7b5fbcf407f3": {
             "background_glosses": []
           }
         }

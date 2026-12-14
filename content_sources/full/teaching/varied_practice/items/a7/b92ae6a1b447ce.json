@@ -341,6 +341,52 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "どようびに、鞄を買いました。",
+              "task": "选出标记词的写法。",
+              "answer": "土曜日",
+              "choices": [
+                "土曜日",
+                "金曜日",
+                "木曜日",
+                "月曜日"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "土曜日": "どようび 写作「土曜日」。",
+                "金曜日": "「金曜日」：读 きんようび，是星期五。",
+                "木曜日": "「木曜日」：读 もくようび，是星期四。",
+                "月曜日": "「月曜日」：读 げつようび，是星期一。"
+              },
+              "feedback": "土曜日に、鞄を買いました。\n星期六买了包。\nどようび 写作「土曜日」；「土」在这里读 ど。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:5a3d2a061d6739c3d0c90d43edb8bccf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "どようび"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1445590:どようび:jmdict:1445590:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
             }
           ],
           "vocab_usage": [
@@ -628,6 +674,38 @@
                 "scenario_id": "family_home"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "土曜日",
+              "task": "写出对应的日语假名读音。",
+              "answer": "どようび",
+              "accepted_answers": [
+                "どようび"
+              ],
+              "strict": true,
+              "feedback": "「土曜日」的日语假名读音为「どようび」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:08bd8e66cb37c7f2564e7a1ed9768373",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "土曜日"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1445590:どようび:jmdict:1445590:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -641,10 +719,22 @@
             "background_glosses": []
           },
           "e3db310e4e4096b0f2fa548418557f8395d6f0c89c812e3097dbb74eea6ab31d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "土曜日": "正确：句中「どようび」写作「土曜日」（星期六）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「どようび」的写法。",
+              "金曜": "「金曜」读作「きんよう」（星期五；周五），不是「どようび」的写法。",
+              "平日": "「平日」读作「へいじつ」（平日；工作日），不是「どようび」的写法。"
+            }
           },
           "d7110239ee589c43930850c81dac0339e25ad651dda6dbf15a6fd61a823581c3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "土曜日": "正确：句中「どようび」写作「土曜日」（星期六）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「どようび」的写法。",
+              "水曜": "「水曜」读作「すいよう」（星期三；周三），不是「どようび」的写法。",
+              "祝日": "「祝日」读作「しゅくじつ」（法定节假日），不是「どようび」的写法。"
+            }
           },
           "b16f4df143539a9bc93ef42e25273ae804621199d6983f3ef0d6361220ff87c1": {
             "background_glosses": []
@@ -671,6 +761,12 @@
             "background_glosses": []
           },
           "234545d05e28aaa42d1ca18f76d1fb3b6383ab66ee2b8926fa3b3165f070c7b2": {
+            "background_glosses": []
+          },
+          "9a938ed2857ee1957f21f411274106b6c6c0ec605b820eafaa7216e49b6c3640": {
+            "background_glosses": []
+          },
+          "777065056ef236e3ee07de03f168714d7f8299ff3d80695ea43990fc692b140d": {
             "background_glosses": []
           }
         },

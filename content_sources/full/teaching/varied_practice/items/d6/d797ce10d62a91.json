@@ -2894,6 +2894,149 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "この部屋は静かのに、安いです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この部屋は静かなのに、安いです",
+              "accepted_answers": [
+                "この部屋は静かなのに、安いです",
+                "このへやはしずかなのに、やすいです",
+                "この部屋は静かなのにやすいです",
+                "この部屋はしずかなのに安いです",
+                "この部屋はしずかなのにやすいです",
+                "このへやは静かなのに安いです",
+                "このへやは静かなのにやすいです",
+                "このへやはしずかなのに安いです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この部屋は静かのに、安いです。"
+              ],
+              "feedback": "この部屋は静かなのに、安いです。\n这个房间明明很安静，却很便宜。\nな形容词接のに要加な：静かなのに。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:21be47e07a4b57634302d779a5df4b0e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "静かのに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "今日は雨のに、公園に人が多いです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今日は雨なのに、公園に人が多いです",
+              "accepted_answers": [
+                "今日は雨なのに、公園に人が多いです",
+                "きょうはあめなのに、こうえんにひとがおおいです",
+                "今日は雨なのに公園に人がおおいです",
+                "今日は雨なのに公園にひとが多いです",
+                "今日は雨なのに公園にひとがおおいです",
+                "今日は雨なのにこうえんに人が多いです",
+                "今日は雨なのにこうえんに人がおおいです",
+                "今日は雨なのにこうえんにひとが多いです",
+                "今日は雨なのにこうえんにひとがおおいです",
+                "今日はあめなのに公園に人が多いです",
+                "今日はあめなのに公園に人がおおいです",
+                "今日はあめなのに公園にひとが多いです",
+                "今日はあめなのに公園にひとがおおいです",
+                "今日はあめなのにこうえんに人が多いです",
+                "今日はあめなのにこうえんに人がおおいです",
+                "今日はあめなのにこうえんにひとが多いです",
+                "今日はあめなのにこうえんにひとがおおいです",
+                "きょうは雨なのに公園に人が多いです",
+                "きょうは雨なのに公園に人がおおいです",
+                "きょうは雨なのに公園にひとが多いです",
+                "きょうは雨なのに公園にひとがおおいです",
+                "きょうは雨なのにこうえんに人が多いです",
+                "きょうは雨なのにこうえんに人がおおいです",
+                "きょうは雨なのにこうえんにひとが多いです",
+                "きょうは雨なのにこうえんにひとがおおいです",
+                "きょうはあめなのに公園に人が多いです",
+                "きょうはあめなのに公園に人がおおいです",
+                "きょうはあめなのに公園にひとが多いです",
+                "きょうはあめなのに公園にひとがおおいです",
+                "きょうはあめなのにこうえんに人が多いです",
+                "きょうはあめなのにこうえんに人がおおいです",
+                "きょうはあめなのにこうえんにひとが多いです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "今日は雨のに、公園に人が多いです。"
+              ],
+              "feedback": "今日は雨なのに、公園に人が多いです。\n今天明明下雨，公园里却人很多。\n名词接のに要用「なのに」：雨なのに。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e317f878c156a47cfdf15196904078c7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "雨のに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "weather_seasons"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3336,6 +3479,12 @@
             "background_glosses": []
           },
           "483622407f014b9a3c9b82f3326ac8e88fb8438782a99b31813196a5f14cc6a6": {
+            "background_glosses": []
+          },
+          "058fbdfbd507873dc0cbdbc0ae7add946f04256687ab8fbb97e9298697b802ca": {
+            "background_glosses": []
+          },
+          "2f00d1d38097893a3a4c2afec43bfc1dfc05a943cbd963f528d1e663cbcb6d68": {
             "background_glosses": []
           }
         }

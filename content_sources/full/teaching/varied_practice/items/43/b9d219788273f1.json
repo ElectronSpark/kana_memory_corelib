@@ -213,15 +213,145 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "つとめる",
+              "task": "「つとめる」在本课中的意思是？",
+              "answer": "担任",
+              "choices": [
+                "担任",
+                "辞职；停止",
+                "休息；请假",
+                "怀疑；不相信"
+              ],
+              "option_notes": {
+                "担任": "正确：「つとめる」（務める）在本课中的意思是“担任”。",
+                "辞职；停止": "“辞去、停止”是「辞める（やめる）」。",
+                "休息；请假": "“请假”是「休む（やすむ）」。",
+                "怀疑；不相信": "“怀疑”是「疑う（うたがう）」。"
+              },
+              "feedback": "「つとめる」写作「務める」，意思是“担任”。\n例：会議の司会を務めます。（担任会议的主持人。）\n一段他动词，读训读「つとめる」（写「務める」专指担任某职务/角色：`～を務める`；“在公司上班”写「勤める」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:bb8a10a1298b303a9c80ada3a2334c73",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "つとめる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2872052:つとめる:jmdict:2872052:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "彼がチームの代表をつとめます。",
+              "task": "句中「つとめます」在本课中的意思是？",
+              "answer": "担任",
+              "choices": [
+                "担任",
+                "辞职；停止",
+                "休息；请假",
+                "怀疑；不相信"
+              ],
+              "option_notes": {
+                "担任": "正确：「つとめる」（務める）在本课中的意思是“担任”。",
+                "辞职；停止": "“辞去、停止”是「辞める（やめる）」。",
+                "休息；请假": "“请假”是「休む（やすむ）」。",
+                "怀疑；不相信": "“怀疑”是「疑う（うたがう）」。"
+              },
+              "feedback": "彼がチームの代表をつとめます。\n由他担任团队代表。\n「つとめる」（写作「務める」）在本课中表示“担任”。一段他动词，读训读「つとめる」（写「務める」专指担任某职务/角色：`～を務める`；“在公司上班”写「勤める」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:5189f6b010533e851713377140b95977",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "quote": "つとめます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2872052:つとめる:jmdict:2872052:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "務める",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "つとめる",
+              "accepted_answers": [
+                "つとめる"
+              ],
+              "strict": true,
+              "feedback": "「務める」意思是“担任”，本课目标读音为「つとめる」。\n共 4 拍（つ・と・め・る）：汉字「務」训读为两拍「つと」，接下一段送假名「める」读「つとめる」（担任职务/角色）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "ctx_09cd3e16317894c0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "務める"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2872052:つとめる:jmdict:2872052:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
         "contexts": {
           "f89361484553617b4078655b0d74736e7f1f643e5ed013254fe0d4d9d67635d2": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "決めました": "「決めました」读作「きめました」（决定），不是「つとめました」的写法。",
+              "務めました": "正确：句中「つとめました」写作「務めました」（担任）。",
+              "閉めました": "「閉めました」读作「しめました」（关上），不是「つとめました」的写法。",
+              "始めました": "「始めました」读作「はじめました」（开始做），不是「つとめました」的写法。"
+            }
           },
           "c62135b333dca91df46c65c86254729fe3fa705913852cf962650136c5ed0577": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "決めて": "「決めて」读作「きめて」（决定），不是「つとめて」的写法。",
+              "閉めて": "「閉めて」读作「しめて」（关上），不是「つとめて」的写法。",
+              "始めて": "「始めて」读作「はじめて」（开始做），不是「つとめて」的写法。",
+              "務めて": "正确：句中「つとめて」写作「務めて」（担任）。"
+            }
           },
           "3a2b1e65b30f664b103fdd70519722faafcbc37529ac67179034837ac200879b": {
             "background_glosses": []
@@ -230,6 +360,15 @@
             "background_glosses": []
           },
           "308687a55bc3eee75a94fe9563929751459ec12c0d548757733007ff294ab6eb": {
+            "background_glosses": []
+          },
+          "f3a2fca311f56945a84c063f6a3522aa7a769b2f6eeaf367ccf6d80347f8642f": {
+            "background_glosses": []
+          },
+          "98469104204488297b961cde2cb21c8665daace10bf55da5b84075fbb0a550ff": {
+            "background_glosses": []
+          },
+          "aeca54338e24e84363243cff3c051096efccf3966252e24bab44406d3e42dcaf": {
             "background_glosses": []
           }
         }

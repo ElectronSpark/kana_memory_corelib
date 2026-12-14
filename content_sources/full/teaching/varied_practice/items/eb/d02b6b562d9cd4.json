@@ -520,6 +520,112 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：ありがとうございます。\nB：どう（　）まして。",
+              "task": "按「どう｜いたし｜まして」三段结构，只填入中间缺失的 3 个平假名（前后已给出，勿重复输入）。",
+              "answer": "いたし",
+              "accepted_answers": [
+                "いたし"
+              ],
+              "choices": [],
+              "feedback": "A：ありがとうございます。\nB：どういたしまして。\n三段切分为「どう（如何）＋いたし（做·谦让）＋まして」，中间填「いたし」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "partial_segment_completion",
+                "context_id": "context:9004d2ee45d8bb308673bc4627bacac8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：ありがとうございます。\nB：（　）いたしまして。",
+              "task": "按「どう｜いたし｜まして」三段结构，只填入开头缺失的 2 个平假名（注意长音）。",
+              "answer": "どう",
+              "accepted_answers": [
+                "どう"
+              ],
+              "choices": [],
+              "feedback": "A：ありがとうございます。\nB：どういたしまして。\n开头是带长音「う」的 2 拍「どう」（どう・いたし・まして）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "partial_segment_completion",
+                "context_id": "context:9004d2ee45d8bb308673bc4627bacac8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 1
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：傘、ありがとうございます。\nB：いいえ、どういたし（　）。",
+              "task": "按「どう｜いたし｜まして」三段结构，只填入末尾缺失的 3 个平假名。",
+              "answer": "まして",
+              "accepted_answers": [
+                "まして"
+              ],
+              "choices": [],
+              "feedback": "A：傘、ありがとうございます。\nB：いいえ、どういたしまして。\n末尾一段是礼貌接续「まして」（どう・いたし・まして）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "partial_segment_completion",
+                "context_id": "context:42beadcc08c08ce7a20b5bd70660623a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 1
+              }
             }
           ],
           "vocab_meaning": [
@@ -889,6 +995,42 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "别人不小心踩了你的脚，向你道歉说「すみません」，你能回答「どういたしまして」吗？",
+              "task": "判断使用场合是否恰当。",
+              "answer": "不能，它只回应道谢；回应道歉应说「大丈夫です」",
+              "choices": [
+                "不能，它只回应道谢；回应道歉应说「大丈夫です」",
+                "能，道谢和道歉都可以用它回答",
+                "不能，这句话只能对家里人说",
+                "能，只要在前面加上「はい」就可以"
+              ],
+              "feedback": "いいえ、大丈夫です。\n不，没关系。\n「どういたしまして」专门回应感谢（ありがとう／ありがとうございます）；对方道歉说「すみません」时，应回「大丈夫です」（没关系）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_boundary",
+                "context_id": "context:e3df226601c2b74bad0954a4cb7b373d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 37,
+                    "quote": "どういたしまして"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -931,6 +1073,49 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "library_reading"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "听到的寒暄语是什么意思？",
+              "audio_text": "どういたしまして。",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "不客气（回应感谢）",
+              "choices": [
+                "不客气（回应感谢）",
+                "初次见面（自我介绍）",
+                "对不起（表达歉意）",
+                "我开动了（用餐前）"
+              ],
+              "feedback": "どういたしまして（どう｜いたし｜まして）：不客气，用于礼貌回应他人的道谢。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:85696716956e1423d52adcc1174bf176",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ]
@@ -1033,6 +1218,21 @@
             "background_glosses": []
           },
           "99ebd3dc2eda4b7e04b22e04bca939519b862b8c992961a9ff4f3c132c68b8aa": {
+            "background_glosses": []
+          },
+          "9774cba2b0cf51aa86d592d27212ba597e159cbc64e29d429d611e0434c54128": {
+            "background_glosses": []
+          },
+          "05d4e4bd7472e253f0330e58e01c2edee2da385a84bee033a1e11788c0b9ed74": {
+            "background_glosses": []
+          },
+          "5bcf4e3d14bc2bdc5ee6c71ff68cc9eb0eb4be5883729bdbeb233794c4fed4e0": {
+            "background_glosses": []
+          },
+          "a21c642fb54ff4e2d7a4d02412bc3e9b50c5d2ee3888bf2d1512362e8e89be86": {
+            "background_glosses": []
+          },
+          "465b18becc5abae8fbc6c310a26f417b2d5306827678674138b543dcb37543c4": {
             "background_glosses": []
           }
         },

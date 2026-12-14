@@ -99,6 +99,103 @@
                 "乗って": "这是「のって」，意为乘坐。",
                 "戻って": "这是「もどって」，意为返回。"
               }
+            },
+            {
+              "prompt": "毎朝、この店の前をとおります。",
+              "task": "选出标记词的写法。",
+              "answer": "通ります",
+              "choices": [
+                "通ります",
+                "戻ります",
+                "取ります",
+                "乗ります"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "毎朝、この店の前を通ります。\n每天早上经过这家店门前。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:2c5e5970c0fc60586c0ee42f0a3a1d82",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "quote": "とおります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:location:relative",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1326980:とる:jmdict:1326980:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1",
+                  "word:jmdict:1535880:もどる:jmdict:1535880:sense:2",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "通ります": "「通ります」读作「とおります」，是动词「通る」的礼貌体，表经过某店门口。",
+                "戻ります": "「戻ります」读「もどります」，意思是返回、回去，不是「とおります」。",
+                "取ります": "「取ります」读「とります」，意思是拿取，少了一拍长音「お」。",
+                "乗ります": "「乗ります」读「のります」，意思是乘坐交通工具，不读「とおります」。"
+              }
+            },
+            {
+              "prompt": "友達の家の前をとおって、学校に行きます。",
+              "task": "选出标记词的写法。",
+              "answer": "通って",
+              "choices": [
+                "通って",
+                "取って",
+                "乗って",
+                "戻って"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "友達の家の前を通って、学校に行きます。\n经过朋友家门前去学校。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:a2c0aef1ce1abd754a8e396b2557cb7d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "とおって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:location:relative",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1326980:とる:jmdict:1326980:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1535880:もどる:jmdict:1535880:sense:2",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "通って": "「通って」读作とおって，表示经过某处。",
+                "取って": "「取って」「とって」，意为拿取。",
+                "乗って": "「乗って」「のって」，意为乘坐。",
+                "戻って": "「戻って」「もどって」，意为返回。"
+              }
             }
           ],
           "vocab_usage": [
@@ -396,6 +493,94 @@
                 "reviewed": true,
                 "scenario_id": "school_route"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "とおる",
+              "task": "「とおる」在本课中的意思是？",
+              "answer": "经过；通过（某处）",
+              "choices": [
+                "经过；通过（某处）",
+                "停下；止步",
+                "围绕；围住",
+                "捆绑；拴"
+              ],
+              "option_notes": {
+                "经过；通过（某处）": "正确：「とおる」（通る）在本课中的意思是“经过；通过（某处）”。",
+                "停下；止步": "“停下”是「止まる（とまる）」。",
+                "围绕；围住": "“围住”是「囲む（かこむ）」。",
+                "捆绑；拴": "“捆绑”是「縛る（しばる）」。"
+              },
+              "feedback": "「とおる」写作「通る」，意思是“经过；通过（某处）”。\n例：このバスは駅の前を通ります。（这趟公交车经过车站前面。）\n五段自动词，读长音训读「とおる」（3 拍：と・お・る，经过某路径用移动助词「を」：「道を通る」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:177df5314ca67a8fe2576a4a5b63d4c9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "とおる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1433030:とおる:jmdict:1433030:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "毎日この公園の前をとおります。",
+              "task": "句中「とおります」在本课中的意思是？",
+              "answer": "经过；通过（某处）",
+              "choices": [
+                "经过；通过（某处）",
+                "停下；止步",
+                "围绕；围住",
+                "捆绑；拴"
+              ],
+              "option_notes": {
+                "经过；通过（某处）": "正确：「とおる」（通る）在本课中的意思是“经过；通过（某处）”。",
+                "停下；止步": "“停下”是「止まる（とまる）」。",
+                "围绕；围住": "“围住”是「囲む（かこむ）」。",
+                "捆绑；拴": "“捆绑”是「縛る（しばる）」。"
+              },
+              "feedback": "毎日この公園の前をとおります。\n每天都从这座公园前面经过。\n「とおる」（写作「通る」）在本课中表示“经过；通过（某处）”。五段自动词，读长音训读「とおる」（3 拍：と・お・る，经过某路径用移动助词「を」：「道を通る」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:1ce3d1e066055157ee9e16e038a26afa",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "quote": "とおります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1433030:とおる:jmdict:1433030:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -475,6 +660,38 @@
                 "scenario_id": "commute"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "通る",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "とおる",
+              "accepted_answers": [
+                "とおる"
+              ],
+              "strict": true,
+              "feedback": "「通る」意思是“经过；通过”，本课目标读音为「とおる」。\n共 3 拍（と・お・る）：注意固有和语动词「通る」的长音固定用「お」表记，写作「とおる」（不是「とうる」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "ctx_a3214aa0b741a1cd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "通る"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1433030:とおる:jmdict:1433030:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -509,6 +726,21 @@
             "background_glosses": []
           },
           "85f5f722a030b0357526b0087d2f28120d511c66c7db70a961ca7fac5c9cfbfe": {
+            "background_glosses": []
+          },
+          "c2b20389fd4da35e65ae8f845047d5eb2e6160b7ca0cff48566365ee6f3856de": {
+            "background_glosses": []
+          },
+          "3348ef859723334f3fe5fd4565c1555d6172d27c0f664fcb60f4777a68a16724": {
+            "background_glosses": []
+          },
+          "45f0ac0d022f8ccaf70c3d534f0067b55cb42a01a38b71bff9f38a1fa0b48d98": {
+            "background_glosses": []
+          },
+          "c0496f116c7c1bc15499c065d6a789c025592b52d28b1a3f613a23de7e7e6b54": {
+            "background_glosses": []
+          },
+          "755602acfd41cd3746f9fa66437d03039dd2a7be7d5a6a8530270409054a8bd6": {
             "background_glosses": []
           }
         }

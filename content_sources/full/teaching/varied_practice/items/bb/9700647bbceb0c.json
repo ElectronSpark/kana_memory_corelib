@@ -2665,6 +2665,89 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：これは何ですか。\nB：（　）本は先生のですか。……はい、そうです。",
+              "task": "穴埋め · 修饰名词「本」（指代对方刚提到的“这本书”）",
+              "answer": "その",
+              "choices": [
+                "その",
+                "それ",
+                "これ",
+                "あれ"
+              ],
+              "feedback": "その本は先生のですか。\n那本书是老师的吗？\n后面紧接名词「本」时，必须用连体词「その」（不能直接用代词「それ／これ／あれ」接名词）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:0d9c0fe9b2829522cae334c3f85766f1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:determiners"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "（　）鍵ですか。",
+              "task": "穴埋め · 手边紧接名词「鍵」（是这把钥匙吗？）",
+              "answer": "この",
+              "choices": [
+                "この",
+                "これ",
+                "それ",
+                "あれ"
+              ],
+              "feedback": "この鍵ですか。\n是这把钥匙吗？\n直接修饰名词「鍵」且指说话人手边的物品，用「この」；「これ／それ／あれ」不能直接接名词。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:24356dda3337bdbfa085cd89b097c139",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:determiners"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -4071,6 +4154,109 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "sightseeing"
               }
+            },
+            {
+              "prompt": "これ服は小さいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この服は小さいです",
+              "accepted_answers": [
+                "この服は小さいです",
+                "このふくはちいさいです",
+                "この服はちいさいです",
+                "このふくは小さいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "これ服は小さいです。"
+              ],
+              "feedback": "この服は小さいです。\n这件衣服小。\n后面接名词「服」时要用「この」，「これ」不能直接修饰名词。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b5804ed58084716a73663a1cb87c68df",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "これ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:determiners"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "あれの店は有名です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "あの店は有名です",
+              "accepted_answers": [
+                "あの店は有名です",
+                "あのみせはゆうめいです",
+                "あの店はゆうめいです",
+                "あのみせは有名です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "あれの店は有名です。"
+              ],
+              "feedback": "あの店は有名です。\n那家店很有名。\n修饰名词「店」要用「あの」，不能说「あれの店」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:17a754e6a80736fa8b28e92dcc1e1a90",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "あれの"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1541620:ゆうめい:jmdict:1541620:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:determiners"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "sightseeing"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4958,6 +5144,18 @@
             "background_glosses": []
           },
           "d567525b32edb66d5afdb55e2253a389be204de4e428a3c0b5a899aec3ffa942": {
+            "background_glosses": []
+          },
+          "e2475a9cb510880784661fa89acbe807efe421a88653773bc4d643e99cb50e3b": {
+            "background_glosses": []
+          },
+          "481fce98728397f313004d002982e9bfe666148235730578ac9497d1c098a18a": {
+            "background_glosses": []
+          },
+          "9855ea801e10bc63bcde5e1c3fbe04e2268e917a233812480b15fe3155c331e4": {
+            "background_glosses": []
+          },
+          "fd540ae4e81693040b4957b2be02cf74d75407b0b9b7d9b704b9efcdda4a6d8e": {
             "background_glosses": []
           }
         },

@@ -4045,6 +4045,91 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "correction_cold_park"
               }
+            },
+            {
+              "prompt": "昨日は雨が降った、出かけられませんでした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "きのうはあめがふって、でかけられませんでした",
+              "accepted_answers": [
+                "きのうはあめがふって、でかけられませんでした",
+                "昨日は雨が降って、出かけられませんでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "昨日は雨が降った、出かけられませんでした。"
+              ],
+              "feedback": "昨日は雨が降って、出かけられませんでした。\n昨天下雨了，没能出门。\n连接自然原因须用て形「降って」，后项用非意志可能否定「出かけられませんでした」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:ef04dba3db6431f7662ccabd3df4d250",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "降った"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:te"
+                ],
+                "reviewed": true,
+                "scenario_id": "correction_rain_goout"
+              }
+            },
+            {
+              "prompt": "昨日は寒かった、公園へ行けませんでした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "きのうはさむくて、こうえんへいけませんでした",
+              "accepted_answers": [
+                "きのうはさむくて、こうえんへいけませんでした",
+                "昨日は寒くて、公園へ行けませんでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "昨日は寒かった、公園へ行けませんでした。"
+              ],
+              "feedback": "昨日は寒くて、公園へ行けませんでした。\n昨天很冷，没能去公园。\nい形容词连接原因须用「寒くて」，后项用非意志可能否定「行けませんでした」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:4587ab3c396f45a8b53096b695ca3f2f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "寒かった"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:te"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "correction_cold_park"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4622,6 +4707,12 @@
             "background_glosses": []
           },
           "54aba9d578e9a2189ab28b4ca39314bf5635532c7f969a2c671898f879865c8a": {
+            "background_glosses": []
+          },
+          "63543892892d695468bcdd04b16a5297f4881805676cb81367cfc1d6ce4bb430": {
+            "background_glosses": []
+          },
+          "8f8a33790e5a3ddf26d01d12555a693665047d1de0f72298143fcbc26ebd406d": {
             "background_glosses": []
           }
         },

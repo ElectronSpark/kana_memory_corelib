@@ -849,6 +849,49 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "advice_worries"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "料理が冷たくならないうちに、どうぞ食べてください。",
+              "task": "说话人为什么要对方趁现在吃？",
+              "answer": "趁饭菜还没变凉的时候吃",
+              "choices": [
+                "趁饭菜还没变凉的时候吃",
+                "等饭菜彻底凉了以后再吃",
+                "因为饭菜本来就是冰凉的",
+                "请对方不要吃这道菜"
+              ],
+              "feedback": "「ない形＋うちに」表示“趁着尚未变成某种不希望的状态之前（趁菜还没凉）先行动”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:8161b0c046e530f0ddd1a9f780a19705",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 13,
+                    "quote": "冷たくならないうちに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:change:naru",
+                  "grammar:particle_ga:subject",
+                  "grammar:request:te_kudasai",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1556730:つめたい:jmdict:1556730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uchi_ni"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1810,6 +1853,49 @@
                 "reviewed": true,
                 "scenario_id": "cooking_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "雨が（　）うちに、早く家へ帰りましょう。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "降らない",
+              "choices": [
+                "降らない",
+                "降った",
+                "降ろう",
+                "降り"
+              ],
+              "feedback": "“趁还没下雨快回家吧”用**动词ない形＋うちに**（「雨が降らないうちに」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:e0e1a8a3bc6dcf4efddc48bd69b78d93",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uchi_ni"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2539,6 +2625,132 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "advice_worries"
               }
+            },
+            {
+              "prompt": "元気のうちに、もう一度旅行したいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "元気なうちに、もう一度旅行したいです",
+              "accepted_answers": [
+                "元気なうちに、もう一度旅行したいです",
+                "げんきなうちに、もういちどりょこうしたいです",
+                "元気なうちにもう一度りょこうしたいです",
+                "元気なうちにもういちど旅行したいです",
+                "元気なうちにもういちどりょこうしたいです",
+                "げんきなうちにもう一度旅行したいです",
+                "げんきなうちにもう一度りょこうしたいです",
+                "げんきなうちにもういちど旅行したいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "元気のうちに、もう一度旅行したいです。"
+              ],
+              "feedback": "元気なうちに、もう一度旅行したいです。\n想趁身体还好，再去旅行一次。\n「元気」是な形容词，接「うちに」时用「な」：「元気なうちに」；「の」用于名词。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:bea2e0dc85aa09a6a909d19eb09819b4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "元気のうちに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:desire:tai",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:2005860:もういちど:jmdict:2005860:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uchi_ni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "future_dreams"
+              }
+            },
+            {
+              "prompt": "友達と話していたうちに、気持ちが楽になった。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "友達と話しているうちに、気持ちが楽になった",
+              "accepted_answers": [
+                "友達と話しているうちに、気持ちが楽になった",
+                "ともだちとはなしているうちに、きもちがらくになった",
+                "友達と話しているうちに気持ちがらくになった",
+                "友達と話しているうちにきもちが楽になった",
+                "友達と話しているうちにきもちがらくになった",
+                "友達とはなしているうちに気持ちが楽になった",
+                "友達とはなしているうちに気持ちがらくになった",
+                "友達とはなしているうちにきもちが楽になった",
+                "友達とはなしているうちにきもちがらくになった",
+                "ともだちと話しているうちに気持ちが楽になった",
+                "ともだちと話しているうちに気持ちがらくになった",
+                "ともだちと話しているうちにきもちが楽になった",
+                "ともだちと話しているうちにきもちがらくになった",
+                "ともだちとはなしているうちに気持ちが楽になった",
+                "ともだちとはなしているうちに気持ちがらくになった",
+                "ともだちとはなしているうちにきもちが楽になった"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "友達と話していたうちに、気持ちが楽になった。"
+              ],
+              "feedback": "友達と話しているうちに、気持ちが楽になった。\n和朋友聊着聊着，心情就轻松了。\n「うちに」前用「ている」：「話しているうちに」；即使是过去的事，过去时也放在句尾「なった」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3826ad35c7b9897597ff79f47cdaa34e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "話していたうちに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:change:naru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_to:companionship",
+                  "grammar:plain:copula",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:ta",
+                  "word:jmdict:1207230:らく:jmdict:1207230:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1591430:きもち:jmdict:1591430:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:time:uchi_ni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "advice_worries"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2799,6 +3011,18 @@
             "background_glosses": []
           },
           "1e4c5c32f6214348f7b3cb8c54171790e4d3de7d1f6e99fd3c3383957828729c": {
+            "background_glosses": []
+          },
+          "a445b2b04da517192d01f94256cf0fb523d2befd837e752730be20566fa85253": {
+            "background_glosses": []
+          },
+          "9b564df71b6b40b6df00b80fd60e0209a6bf5263481bc8c46ad46d993016de87": {
+            "background_glosses": []
+          },
+          "4c7160ba1e587b2f4944641b43491173f975d31aa4d5c31d0abcd2f74042dabd": {
+            "background_glosses": []
+          },
+          "3fd67844a6097eac7d0bece755b68e21d346c0617634cdb73f4dd8f95a0d276e": {
             "background_glosses": []
           }
         },

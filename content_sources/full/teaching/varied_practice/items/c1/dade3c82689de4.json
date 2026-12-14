@@ -385,6 +385,52 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "きんようびの夜は、何を見ますか。",
+              "task": "选出标记词的写法。",
+              "answer": "金曜日",
+              "choices": [
+                "金曜日",
+                "木曜日",
+                "水曜日",
+                "火曜日"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "金曜日": "きんようび 写作「金曜日」。",
+                "木曜日": "「木曜日」：读 もくようび，是星期四。",
+                "水曜日": "「水曜日」：读 すいようび，是星期三。",
+                "火曜日": "「火曜日」：读 かようび，是星期二。"
+              },
+              "feedback": "金曜日の夜は、何を見ますか。\n星期五晚上看什么？\nきんようび 写作「金曜日」；「金」在这里读 きん。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:e94c61775900112522dc3f2ae11c81f0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "きんようび"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1243320:きんようび:jmdict:1243320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "vocab_usage": [
@@ -628,6 +674,38 @@
                 "scenario_id": "daily_routine"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "金曜日",
+              "task": "写出对应的日语假名读音。",
+              "answer": "きんようび",
+              "accepted_answers": [
+                "きんようび"
+              ],
+              "strict": true,
+              "feedback": "「金曜日」的日语假名读音为「きんようび」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:1da6fc3621de599e48bb286dfd4cbd1d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "金曜日"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1243320:きんようび:jmdict:1243320:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -641,10 +719,22 @@
             "background_glosses": []
           },
           "60bb68548915c601ace79215d02ab66e5845245c76bcffd02e11cd092f4b00ba": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "金曜日": "正确：句中「きんようび」写作「金曜日」（星期五）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「きんようび」的写法。",
+              "木曜": "「木曜」读作「もくよう」（星期四；周四），不是「きんようび」的写法。",
+              "祝日": "「祝日」读作「しゅくじつ」（法定节假日），不是「きんようび」的写法。"
+            }
           },
           "8e028fd180af3281220af7a1ad5fffcbb5bdd774be5632a82465af46637c5132": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "金曜日": "正确：句中「きんようび」写作「金曜日」（星期五）。",
+              "火曜日": "「火曜日」读作「かようび」（星期二），不是「きんようび」的写法。",
+              "水曜": "「水曜」读作「すいよう」（星期三；周三），不是「きんようび」的写法。",
+              "平日": "「平日」读作「へいじつ」（平日；工作日），不是「きんようび」的写法。"
+            }
           },
           "32cabf7f0d13bd6aafb579a79d934597c382d8a9698440e4acc3fabfb993c0bb": {
             "background_glosses": []
@@ -671,6 +761,12 @@
             "background_glosses": []
           },
           "5985a2679117a89fcae19c8722e76d047764e8b23346caf40eeba54b10d2f6a4": {
+            "background_glosses": []
+          },
+          "7818a6a8a15bf684198ee07513a0f247bb60245724cc313a156b848faf424125": {
+            "background_glosses": []
+          },
+          "73137ee30682b4b981293dc31432d758367488a2a33f2604d28b02ea2c9bf062": {
             "background_glosses": []
           }
         },

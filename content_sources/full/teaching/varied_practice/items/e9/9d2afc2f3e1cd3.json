@@ -296,6 +296,76 @@
                 "reviewed": true,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "雨が降っているとき、友達に傘を借りて、「ありがとう、助かったよ。」と言った。",
+              "task": "这种说法对不对？",
+              "answer": "对，朋友解急可这样说",
+              "choices": [
+                "对，朋友解急可这样说",
+                "不对，朋友须用礼貌形",
+                "不对，句意在抱怨下雨"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "对，朋友解急可这样说": "借到朋友伞解急说助かったよ很自然。",
+                "不对，朋友须用礼貌形": "助かった正是熟人间的随意口语说法。",
+                "不对，句意在抱怨下雨": "句子在感谢朋友帮忙，并无抱怨之意。"
+              },
+              "feedback": "雨が降っているとき、友達に傘を借りて、「ありがとう、助かったよ。」と言った。\n借伞解围时对朋友说「助かったよ」最地道。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:1c5037f0f9aca3b7e6e8a445437f2eab",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 32,
+                    "quote": "ありがとう、助かったよ。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "weather_daily"
+              }
+            },
+            {
+              "prompt": "友達が「コーヒーは飲みますか。」と聞いたとき、飲みたくないので「助かった。」と言った。",
+              "task": "这种说法对不对？",
+              "answer": "不对，不能用来婉拒",
+              "choices": [
+                "不对，不能用来婉拒",
+                "对，能这样婉拒咖啡",
+                "不对，拒绝说助かります"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不能用来婉拒": "助かった只表感谢解围，拒用大丈夫。",
+                "对，能这样婉拒咖啡": "助かった没有婉拒义，会引起误会。",
+                "不对，拒绝说助かります": "助かります同样表致谢，不能用来婉拒。"
+              },
+              "feedback": "友達が「コーヒーは飲みますか。」と聞いたとき、飲みたくないので「助かった。」と言った。\n拒绝饮料应说「大丈夫です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "usage_judgment",
+                "context_id": "context:032072e0f17af8a186cd94636e6c03f6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 32,
+                    "end": 37,
+                    "quote": "助かった。"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "grammar_cloze": [
@@ -602,6 +672,12 @@
             "background_glosses": []
           },
           "98044a35fbd8555b4d436144068c48307655e07735836bf5f63e8171aab4d315": {
+            "background_glosses": []
+          },
+          "fe4965f7e8d0fd4c21f6960c86413c190c5ceda26bfebb217bbaee4d582f1567": {
+            "background_glosses": []
+          },
+          "ec4ce7bc86ffc13dd8f30689ed4b0b414cb6e155938f397e96025990a5294ea1": {
             "background_glosses": []
           }
         },

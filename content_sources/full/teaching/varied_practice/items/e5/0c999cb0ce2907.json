@@ -992,6 +992,66 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "読みかけの雑誌を机に置きました。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "杂志读到一半尚未读完",
+              "choices": [
+                "杂志读到一半尚未读完",
+                "杂志已经全部读完",
+                "很想读那本杂志，但一页还没翻",
+                "明令禁止阅读这本杂志"
+              ],
+              "feedback": "本句中：杂志读到一半尚未读完。\nます形去ます＋かける，可表示刚开始或进行到半途；～かけの＋名词指尚未完成的东西。\n把还没读完的杂志放到了桌上。\n由上下文判断是将要开始还是已经做了一部分；話しかける的“向人搭话”是另一词义。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f604326a1cbabb20b003a3e0f3bed832",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "読みかけ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "メールを書きかけたところで、電話が鳴りました。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "邮件写到一半，尚未写完时电话响了",
+              "choices": [
+                "邮件写到一半，尚未写完时电话响了",
+                "那封邮件已经全部写完了",
+                "说话人很想写邮件，但电话响时一个字还没写",
+                "明令禁止说话人发送邮件"
+              ],
+              "feedback": "本句中：邮件写到一半，尚未写完时电话响了。\nます形去ます＋かける，可表示刚开始或进行到半途；～かけの＋名词指尚未完成的东西。\n邮件刚写到一半，电话响了。\n由上下文判断是将要开始还是已经做了一部分；話しかける的“向人搭话”是另一词义。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:71fbc95c5f3c87e37ca5838d8ea4c171",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "書きかけた"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1786,6 +1846,50 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "cooking_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "机の上に、（　）の本が置いてあります。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "読みかけ",
+              "choices": [
+                "読みかけ",
+                "読み切り",
+                "読み抜き",
+                "読むかけ"
+              ],
+              "feedback": "「动词ます形词干＋かけ＋の＋名词」（読みかけの本）表示“读了一半还没读完的书”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:7f900f1553cd93edaceda730b2c77909",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:location:relative",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:te_iru:result",
+                  "grammar:verb:masu",
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1421850:おく:jmdict:1421850:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:compound_kakeru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2532,6 +2636,135 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "ノートに名前を書くかけたとき、先生が来ました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "ノートに名前を書きかけたとき、先生が来ました",
+              "accepted_answers": [
+                "ノートに名前を書きかけたとき、先生が来ました",
+                "ノートになまえをかきかけたとき、せんせいがきました",
+                "ノートに名前を書きかけたとき先生がきました",
+                "ノートに名前を書きかけたときせんせいが来ました",
+                "ノートに名前を書きかけたときせんせいがきました",
+                "ノートに名前をかきかけたとき先生が来ました",
+                "ノートに名前をかきかけたとき先生がきました",
+                "ノートに名前をかきかけたときせんせいが来ました",
+                "ノートに名前をかきかけたときせんせいがきました",
+                "ノートになまえを書きかけたとき先生が来ました",
+                "ノートになまえを書きかけたとき先生がきました",
+                "ノートになまえを書きかけたときせんせいが来ました",
+                "ノートになまえを書きかけたときせんせいがきました",
+                "ノートになまえをかきかけたとき先生が来ました",
+                "ノートになまえをかきかけたとき先生がきました",
+                "ノートになまえをかきかけたときせんせいが来ました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "ノートに名前を書くかけたとき、先生が来ました。"
+              ],
+              "feedback": "ノートに名前を書きかけたとき、先生が来ました。\n我刚开始往本子上写名字，老师就来了。\nかける要接在ます形去ます后面：書きます→書き→書きかけた，不能接词典形「書く」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e769903ba00f372bde69bb0d1bcf8a28",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 12,
+                    "quote": "書くかけた"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:time:toki",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1093450:ノート:jmdict:1093450:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:compound_kakeru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "library_reading"
+              }
+            },
+            {
+              "prompt": "本を返すかけましたが、まだ読みたくて、やめました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "本を返しかけましたが、まだ読みたくて、やめました",
+              "accepted_answers": [
+                "本を返しかけましたが、まだ読みたくて、やめました",
+                "ほんをかえしかけましたが、まだよみたくて、やめました",
+                "本を返しかけましたがまだよみたくてやめました",
+                "本をかえしかけましたがまだ読みたくてやめました",
+                "本をかえしかけましたがまだよみたくてやめました",
+                "ほんを返しかけましたがまだ読みたくてやめました",
+                "ほんを返しかけましたがまだよみたくてやめました",
+                "ほんをかえしかけましたがまだ読みたくてやめました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "本を返すかけましたが、まだ読みたくて、やめました。"
+              ],
+              "feedback": "本を返しかけましたが、まだ読みたくて、やめました。\n正要还书，可还想再看，就没还。\nかける接ます形去ます：返します→返し→返しかけました；词典形「返す」不能直接接かける。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:424b8d33e43fda8972ab538e74a1d72b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 9,
+                    "quote": "返すかけました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:desire:tai",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1310680:やめる:jmdict:1310680:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:compound_kakeru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "library_reading"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2822,6 +3055,21 @@
             "background_glosses": []
           },
           "5bec88d986d0265fdaed6cd624e6217ced13191a019dc43d7229e912cfb6ad40": {
+            "background_glosses": []
+          },
+          "5b6363d4f936b5bbaa764301dac422b46e430105ea428432e59820c784594045": {
+            "background_glosses": []
+          },
+          "613b95b5fc650974b710af5f595253f53e33820811665fe8a7c1e17efbea88c5": {
+            "background_glosses": []
+          },
+          "456b3027558b9bc51ec5c0f5a521504b389d05d638feaff0f343401b6b11643b": {
+            "background_glosses": []
+          },
+          "b1230bc54ea36ef153c73bdff8523f4de69752840c520e499394d8c0fa3496f0": {
+            "background_glosses": []
+          },
+          "96dbd74486ed356d9968fbd57d27b033a3d18029fbebcf5c5407f595346959af": {
             "background_glosses": []
           }
         }

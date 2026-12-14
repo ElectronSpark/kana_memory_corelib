@@ -992,6 +992,114 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "休みの日は、家で映画を見ることがあります。",
+              "choices": [
+                "表示休息日有时会在家看电影",
+                "表示以前曾经看过一次那部电影",
+                "表示已经决定每个休息日都看电影",
+                "表示正在向朋友打听电影的内容"
+              ],
+              "answer": "表示休息日有时会在家看电影",
+              "feedback": "休みの日は、家で映画を見ることがあります。\n休息日有时会在家看电影。\n动词基本形「見る」接「ことがあります」，表示偶尔会发生这种情况。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:9b818245cfca495e9f83aa344f53d39b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 20,
+                    "quote": "ことがあります"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:occasional_koto"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "忙しい日は、昼休みを取れないことがあります。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "忙的日子有时没法午休，并非每次",
+              "choices": [
+                "忙的日子有时没法午休，并非每次",
+                "只在过去缺过一回午休，现在不会再缺",
+                "每逢繁忙，必然缺午休",
+                "繁忙时必须放弃午休"
+              ],
+              "feedback": "本句中：忙的日子有时没法午休，并非每次。\n辞书形／ない形＋ことがある表示有时发生这种情况；こともある可把它作为另一种可能情况补充。\n忙的时候，有时没法午休。\n与たことがある的“曾经有过经历”分开：休むことがある说偶尔缺席，休んだことがある说有缺席经历。",
+              "safe": true,
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:9cfefbd715514983c28a2273c69b8bb5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 21,
+                    "quote": "取れないことがあります"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "毎朝走ることにしていますが、雨の日は走らないこともあります。",
+              "task": "句中「走らないこともあります」在这句话里表达什么？",
+              "answer": "补充说下雨天偶尔也会不跑",
+              "choices": [
+                "补充说下雨天偶尔也会不跑",
+                "说明自己从来不在雨天跑步",
+                "说明自己决定以后不跑步了",
+                "说明下雨天一定会去跑步"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "毎朝走ることにしていますが、雨の日は走らないこともあります。\n我坚持每天早上跑步，不过下雨天有时也不跑。\n「走ることにしている」是自己的规矩；「走らないこともある」补充偶尔的例外。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e39c12c83709cef072ea96fa8175c125",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 29,
+                    "quote": "走らないこともあります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1402540:はしる:jmdict:1402540:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2836,6 +2944,176 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "疲れた日は、早く寝ますことがあります。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "疲れた日は、早く寝ることがあります",
+              "accepted_answers": [
+                "疲れた日は、早く寝ることがあります",
+                "疲れた日は、早く寝ることもあります",
+                "つかれたひは、はやくねることがあります",
+                "つかれたひは、はやくねることもあります",
+                "疲れた日は早くねることがあります",
+                "疲れた日ははやく寝ることがあります",
+                "疲れた日ははやくねることがあります",
+                "疲れたひは早く寝ることがあります",
+                "疲れたひは早くねることがあります",
+                "疲れたひははやく寝ることがあります",
+                "疲れたひははやくねることがあります",
+                "つかれた日は早く寝ることがあります",
+                "つかれた日は早くねることがあります",
+                "つかれた日ははやく寝ることがあります",
+                "つかれた日ははやくねることがあります",
+                "つかれたひは早く寝ることがあります",
+                "つかれたひは早くねることがあります",
+                "つかれたひははやく寝ることがあります",
+                "疲れた日は早くねることもあります",
+                "疲れた日ははやく寝ることもあります",
+                "疲れた日ははやくねることもあります",
+                "疲れたひは早く寝ることもあります",
+                "疲れたひは早くねることもあります",
+                "疲れたひははやく寝ることもあります",
+                "疲れたひははやくねることもあります",
+                "つかれた日は早く寝ることもあります",
+                "つかれた日は早くねることもあります",
+                "つかれた日ははやく寝ることもあります",
+                "つかれた日ははやくねることもあります",
+                "つかれたひは早く寝ることもあります",
+                "つかれたひは早くねることもあります",
+                "つかれたひははやく寝ることもあります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "疲れた日は、早く寝ますことがあります。"
+              ],
+              "feedback": "疲れた日は、早く寝ることがあります。\n累了的日子有时会早睡。\nこと前面不能用ます形，要用辞书形「寝る」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:f206e5d8ee51b56521350451022c76a7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 18,
+                    "quote": "寝ますことがあります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1483740:つかれる:jmdict:1483740:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:occasional_koto"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "この電車は、雪の日に止まるのことがあります。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この電車は、雪の日に止まることがあります",
+              "accepted_answers": [
+                "この電車は、雪の日に止まることがあります",
+                "この電車は、雪の日に止まることもあります",
+                "このでんしゃは、ゆきのひにとまることがあります",
+                "このでんしゃは、ゆきのひにとまることもあります",
+                "この電車は雪の日にとまることがあります",
+                "この電車は雪のひに止まることがあります",
+                "この電車は雪のひにとまることがあります",
+                "この電車はゆきの日に止まることがあります",
+                "この電車はゆきの日にとまることがあります",
+                "この電車はゆきのひに止まることがあります",
+                "この電車はゆきのひにとまることがあります",
+                "このでんしゃは雪の日に止まることがあります",
+                "このでんしゃは雪の日にとまることがあります",
+                "このでんしゃは雪のひに止まることがあります",
+                "このでんしゃは雪のひにとまることがあります",
+                "このでんしゃはゆきの日に止まることがあります",
+                "このでんしゃはゆきの日にとまることがあります",
+                "このでんしゃはゆきのひに止まることがあります",
+                "この電車は雪の日にとまることもあります",
+                "この電車は雪のひに止まることもあります",
+                "この電車は雪のひにとまることもあります",
+                "この電車はゆきの日に止まることもあります",
+                "この電車はゆきの日にとまることもあります",
+                "この電車はゆきのひに止まることもあります",
+                "この電車はゆきのひにとまることもあります",
+                "このでんしゃは雪の日に止まることもあります",
+                "このでんしゃは雪の日にとまることもあります",
+                "このでんしゃは雪のひに止まることもあります",
+                "このでんしゃは雪のひにとまることもあります",
+                "このでんしゃはゆきの日に止まることもあります",
+                "このでんしゃはゆきの日にとまることもあります",
+                "このでんしゃはゆきのひに止まることもあります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この電車は、雪の日に止まるのことがあります。"
+              ],
+              "feedback": "この電車は、雪の日に止まることがあります。\n这班电车下雪天有时会停。\n动词辞书形直接接こと，中间不加「の」：止まることがある。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:a530191cb8836bcc5acf4b42077ab647",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 21,
+                    "quote": "止まるのことがあります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1310620:とまる:jmdict:1310620:sense:1",
+                  "word:jmdict:1386500:ゆき:jmdict:1386500:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:occasional_koto"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "train_station"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3281,6 +3559,21 @@
             "background_glosses": []
           },
           "b03c164f1c428be068a3f512ab358f738d89825b6d56fe0f37133c90607033d4": {
+            "background_glosses": []
+          },
+          "9332bf06f311b54adb26130fd1b59c447e20d0879fb4929def8213e349049766": {
+            "background_glosses": []
+          },
+          "8b4edeba1ec472fbcf77874574d89884d8843664598eb505fd680702d7770d52": {
+            "background_glosses": []
+          },
+          "51ff69f040f301882485d848cc4e8912fab6e25e9a0ee7f2d71b448ad2b6e070": {
+            "background_glosses": []
+          },
+          "628d0fc8de2160e6032874a895037c2c9f64d42417090e3f1f3d42d1d8173083": {
+            "background_glosses": []
+          },
+          "8611eeaac2b111c8cd22164b9786e4742ba995e080f9597dd7be3f3207e01ee8": {
             "background_glosses": []
           }
         }

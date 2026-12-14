@@ -100,6 +100,106 @@
                 "昼": "这个字读作「ひる」，意思是“中午”，与「よなか」时段和读音都不同。",
                 "夜": "这个字读作「よる」，意思是“夜晚”，读音和写法的「よなか（夜中）」不同。"
               }
+            },
+            {
+              "prompt": "よなかに料理を作りました。",
+              "task": "选出标记词的写法。",
+              "answer": "夜中",
+              "choices": [
+                "昼",
+                "夜",
+                "夜中",
+                "今夜"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "夜中に料理を作りました。\n半夜做了饭。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:b3e753df2b2febd04affdbf569ef791d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "よなか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1289520:こんや:jmdict:1289520:sense:1",
+                  "word:jmdict:1426250:ひる:jmdict:1426250:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "reviewed": true,
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1536930:よなか:jmdict:1536930:sense:1"
+                ]
+              },
+              "option_notes": {
+                "昼": "「昼」读作「ひる」，意思是“中午”，不读「よなか」。",
+                "夜": "这个字读作「よる」，意思是“夜晚”，读音不是「よなか」。",
+                "夜中": "句中「よなか」（半夜；深夜）写作「夜中」。",
+                "今夜": "这个词读作「こんや」，意思是“今晚；今夜”，不是「よなか」。"
+              }
+            },
+            {
+              "prompt": "弟はよなかに水を飲みます。",
+              "task": "选出标记词的写法。",
+              "answer": "夜中",
+              "choices": [
+                "夜中",
+                "今夜",
+                "昼",
+                "夜"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "弟は夜中に水を飲みます。\n弟弟半夜喝水。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:b6d9ea29b6ab553f5aab57690475c2c3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "よなか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1289520:こんや:jmdict:1289520:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1426250:ひる:jmdict:1426250:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1"
+                ],
+                "reviewed": true,
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1536930:よなか:jmdict:1536930:sense:1"
+                ]
+              },
+              "option_notes": {
+                "夜中": "句中「よなか」（半夜；深夜）写作「夜中」。",
+                "今夜": "这个词读作「こんや」，意思是“今晚；今夜”，不读「よなか」。",
+                "昼": "「昼」读作「ひる」，意思是“中午”，与「よなか」时段和读音都不同。",
+                "夜": "这个字读作「よる」，意思是“夜晚”，读音和写法的「よなか（夜中）」不同。"
+              }
             }
           ],
           "vocab_usage": [
@@ -558,6 +658,38 @@
                 "scenario_id": "daily_life"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "夜中",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "よなか",
+              "accepted_answers": [
+                "よなか"
+              ],
+              "strict": true,
+              "feedback": "「夜中」意思是“半夜；深夜”，日语读音为「よなか」。\n共 3 拍（よ・な・か）：表示“半夜、深夜”时读训读「よなか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:65f14d362824e87f1a1cc29383a3d871",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "夜中"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1536930:よなか:jmdict:1536930:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -598,6 +730,15 @@
             "background_glosses": []
           },
           "58c0f932f204f12bd6895cb6db21fcb74b60ba33d772b2ddc3648cbd56a49954": {
+            "background_glosses": []
+          },
+          "a0690c4e33268db82f7b455be3e81e0d31185f8782c6d7de8df1eae5a3585b49": {
+            "background_glosses": []
+          },
+          "98b102aa549723c3b9adc0f6803e9b778622e8c1cc83c4b2283157a194fcabe3": {
+            "background_glosses": []
+          },
+          "1930f4e2f428a994e037867455c03673f9217d212cae9528707f39446b7c8a3b": {
             "background_glosses": []
           }
         }

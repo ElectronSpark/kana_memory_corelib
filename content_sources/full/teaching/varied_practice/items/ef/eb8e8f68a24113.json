@@ -1888,6 +1888,53 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "勉強するから、テレビを（　）ください。",
+              "task": "补全句子：我要学习了，请把电视关掉。（用て形）（不用「切って」）（可以可用汉字或平假名作答）",
+              "answer": "消して",
+              "accepted_answers": [
+                "消して",
+                "けして"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "勉強するから、テレビを消してください。\n我要学习了，请把电视关掉。\n关掉电视、电灯用他动词「消す」，接「ください」用て形「消して」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:f0b7c1f3993101bbc091eda0eb4bf2c7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:godan_uru_tsu",
+                  "word:jmdict:1080510:テレビ:jmdict:1080510:sense:1",
+                  "word:jmdict:1384830:きる:jmdict:1384830:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1350110:けす:jmdict:1350110:sense:2"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "vocab_orthography": [
@@ -2338,6 +2385,94 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "夜は部屋の電気をけします。",
+              "task": "选出标记词的写法。",
+              "answer": "消します",
+              "choices": [
+                "消します",
+                "話します",
+                "出します"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "消します": "「消します」：句中「けします」的写法：「消す」（关掉（电灯等））的ます形。",
+                "話します": "「話します」读作はなします，是「話す」（交谈；说话）的ます形，与句中的「けします」读音不同。",
+                "出します": "「出します」读作だします，是「出す」（拿出）的ます形，与句中的「けします」读音不同。"
+              },
+              "feedback": "夜は部屋の電気を消します。\n晚上关掉房间的灯。\nけします写作「消します」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:43ef5c84e0ca1ad58b97de65ed5ebf4b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "quote": "けします"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1350110:けす:jmdict:1350110:sense:2"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "九時に電気をけしました。",
+              "task": "选出标记词的写法。",
+              "answer": "消しました",
+              "choices": [
+                "出しました",
+                "消しました",
+                "話しました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "出しました": "「出しました」读作だしました，是「出す」（拿出）的过去形（ました），与句中的「けしました」读音不同。",
+                "消しました": "「消しました」：句中「けしました」的写法：「消す」（关掉（电灯等））的过去形（ました）。",
+                "話しました": "「話しました」读作はなしました，是「話す」（交谈；说话）的过去形（ました），与句中的「けしました」读音不同。"
+              },
+              "feedback": "九時に電気を消しました。\n九点关了灯。\nけしました写作「消しました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:fdfec41a2b6be3c24d0c137115c9438b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "quote": "けしました"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1350110:けす:jmdict:1350110:sense:2"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "vocab_recall": [
@@ -2438,6 +2573,36 @@
                 "background_ids": [
                   "grammar:sequence:mae"
                 ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1350110:けす:jmdict:1350110:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "text",
+              "prompt": "消す",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "けす",
+              "accepted_answers": [
+                "けす"
+              ],
+              "strict": true,
+              "feedback": "「消す」意思是“关掉”，本课目标读音为「けす」。\n共 2 拍（け・す）：五段他动词，「消（け）」＋「す」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "context:3d179942713f371008e1c48ea65e3b68",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "消す"
+                  }
+                ],
+                "background_ids": [],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1350110:けす:jmdict:1350110:sense:2"
@@ -2605,6 +2770,18 @@
             "background_glosses": []
           },
           "ffbf79c1d8d056ff9ce57abeba50849076f4927f7347c5cb1982a7561e142c5b": {
+            "background_glosses": []
+          },
+          "788faa5d5d98e9d706a638e4f2858224860db88c202cca3d14dba7021688dce4": {
+            "background_glosses": []
+          },
+          "c5d58091d46e9ed68898e699309fcc74d36d81cfc3448c92c0183b9db242766e": {
+            "background_glosses": []
+          },
+          "8b79effe3f1a384f811bfd35dcb32d13ded36ea4ac13b526d1b39aff570bfa22": {
+            "background_glosses": []
+          },
+          "5d046bd75f447a132216f357a717dd6858e8060e458a1b34da456047387befe9": {
             "background_glosses": []
           }
         },

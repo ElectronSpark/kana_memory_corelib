@@ -127,6 +127,52 @@
                 "reviewed": true,
                 "scenario_id": "health"
               }
+            },
+            {
+              "prompt": "弟は体がよわいです。",
+              "task": "选出标记词的写法。",
+              "answer": "弱い",
+              "choices": [
+                "弱い",
+                "強い",
+                "高い",
+                "安い"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "弱い": "「弱い」读作「よわい」，意思是“弱；虚弱”，与句中的「体が」搭配。",
+                "強い": "「強い」读作「つよい」，意思是“强”，是「弱い」的反义词。",
+                "高い": "「高い」读作「たかい」，意思是“高；贵”，不读「よわい」。",
+                "安い": "「安い」读作「やすい」，意思是“便宜”，与身体虚弱无关。"
+              },
+              "feedback": "弟は体が弱いです。\n弟弟身体弱。\n「よわい」写作「弱い」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:eacdc792e33d34a86540a8d5e39f84e2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "よわい"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1324520:よわい:jmdict:1324520:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "health"
+              }
             }
           ],
           "vocab_usage": [
@@ -469,6 +515,53 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "daily_life"
+              }
+            },
+            {
+              "prompt": "夜になって、風が（　）なりました。",
+              "task": "补全句子：到了晚上，风变弱了。（可以可用汉字或平假名作答）",
+              "answer": "弱く",
+              "accepted_answers": [
+                "弱く",
+                "よわく"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "夜になって、風が弱くなりました。\n到了晚上，风变弱了。\n“变弱”是「弱くなる」：い形容词「弱い」变成「弱く」再接「なる」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:86f93dc012fc85543d0b2f55df58c550",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:change:naru",
+                  "grammar:particle_ga:subject",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1499720:かぜ:jmdict:1499720:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1324520:よわい:jmdict:1324520:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "weather_seasons"
               }
             }
           ],
@@ -838,6 +931,38 @@
                 "scenario_id": "daily_life"
               }
             }
+          ],
+          "vocab_recall": [
+            {
+              "input_mode": "text",
+              "prompt": "弱い",
+              "task": "写出该词的平假名读音（只写平假名）。",
+              "answer": "よわい",
+              "accepted_answers": [
+                "よわい"
+              ],
+              "strict": true,
+              "feedback": "「弱い」意思是“弱；虚弱；不擅长”，本课目标读音为「よわい」。\n共 3 拍（よ・わ・い）：汉字「弱」训读为两拍「よわ」，接词尾「い」读「よわい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_reading_recall",
+                "context_id": "ctx_de6149e2fb9644a2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "弱い"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1324520:よわい:jmdict:1324520:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -899,6 +1024,15 @@
             "background_glosses": []
           },
           "efb368b1fa8bdd0c97d0d7cc0ac7b8ad7c1992a4f2f5328da1d5ddafb93bc652": {
+            "background_glosses": []
+          },
+          "efe70dff5ae840045602051e133c96e5826a126e8f724fadf1a745d9ecb2bc31": {
+            "background_glosses": []
+          },
+          "4a1f64c9aadd2b0a4b1959306e485ce6f80a6522fb805eb8516e06e2f37dfdb0": {
+            "background_glosses": []
+          },
+          "099d30811e1620c0d186201c0c7ce7d0e80416ff771f4ac903baedd18c02209b": {
             "background_glosses": []
           }
         },

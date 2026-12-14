@@ -1824,6 +1824,88 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "大切な約束がありますから、今日休む（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "わけにはいきません",
+              "choices": [
+                "わけにはいきません",
+                "わけがありません",
+                "ことはありません",
+                "とは限りません"
+              ],
+              "feedback": "因责任、情理或约定在身而“不能休息”，用「动词词典形＋わけにはいかない／いきません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:483aa5a399fecf15755a7040991bd94d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:kara",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:constraint:wakeniwa"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "明日は大事なテストがあるので、今日は早く寝ない（　）。",
+              "choices": [
+                "わけにはいきません",
+                "ことがあります",
+                "ようになりました",
+                "ところでした"
+              ],
+              "answer": "わけにはいきません",
+              "feedback": "明日は大事なテストがあるので、今日は早く寝ないわけにはいきません。\n明天有重要的考试，今天不能不早点睡。\n「ない形＋わけにはいかない（いきません）」表示碍于客观理由“不能不……”。",
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_cloze",
+                "context_id": "context:b2f4d5a8ca7647b79becf16c1b3dac65",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1079760:テスト:jmdict:1079760:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1413940:だいじ:jmdict:1413940:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:constraint:wakeniwa"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2449,6 +2531,65 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "今日は会議があるので、休むわけにはいけません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今日は会議があるので、休むわけにはいきません",
+              "accepted_answers": [
+                "今日は会議があるので、休むわけにはいきません",
+                "きょうはかいぎがあるので、やすむわけにはいきません",
+                "今日は会議があるのでやすむわけにはいきません",
+                "今日はかいぎがあるので休むわけにはいきません",
+                "今日はかいぎがあるのでやすむわけにはいきません",
+                "きょうは会議があるので休むわけにはいきません",
+                "きょうは会議があるのでやすむわけにはいきません",
+                "きょうはかいぎがあるので休むわけにはいきません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "今日は会議があるので、休むわけにはいけません。"
+              ],
+              "feedback": "今日は会議があるので、休むわけにはいきません。\n今天有会议，不能休息。\n固定说法是「わけにはいかない／いきません」，不能说成「いけません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:160cfef59c2cf2d1ca2fba4897b09ffa",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 22,
+                    "quote": "休むわけにはいけません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:node",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:constraint:wakeniwa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "office_daily"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2753,6 +2894,15 @@
                 "meaning": "缺席"
               }
             ]
+          },
+          "69a0ad0b575354152e5a62a6093a723bb494ffb660a256074d56dd4391c2f20c": {
+            "background_glosses": []
+          },
+          "4ee41ec90865acd3e177822a31c5ad96a04523850ec43ea0c54eb42c7f05618c": {
+            "background_glosses": []
+          },
+          "b36a2e7ba12954f579455cb62e564dfcd7b65fdb6f663b2db793a5a339c38cb4": {
+            "background_glosses": []
           }
         }
       }

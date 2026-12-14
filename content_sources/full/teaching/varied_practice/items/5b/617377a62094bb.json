@@ -1849,6 +1849,51 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "分からない問題を、先生が優しく教えて（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "くださいました",
+              "choices": [
+                "くださいました",
+                "あげました",
+                "もらいました",
+                "いたました"
+              ],
+              "feedback": "尊长（老师）为“我”做某事时，用「てくれる」的尊敬形式「てくださる」（教えてくださいました）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:42d3805e540f1e40e0bb1a300e49081a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:giving:kureru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1236900:おしえる:jmdict:1236900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1",
+                  "word:jmdict:1539040:やさしい:jmdict:1539040:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:respect:te_kudasaru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2598,6 +2643,156 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "先生が明日、病院に会いに来てくださります。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "先生が明日、病院に会いに来てくださいます",
+              "accepted_answers": [
+                "先生が明日、病院に会いに来てくださいます",
+                "せんせいがあした、びょういんにあいにきてくださいます",
+                "せんせいがあしたびょういんにあいに来てくださいます",
+                "せんせいがあしたびょういんに会いにきてくださいます",
+                "せんせいがあしたびょういんに会いに来てくださいます",
+                "せんせいがあした病院にあいにきてくださいます",
+                "せんせいがあした病院にあいに来てくださいます",
+                "せんせいがあした病院に会いにきてくださいます",
+                "せんせいがあした病院に会いに来てくださいます",
+                "せんせいが明日びょういんにあいにきてくださいます",
+                "せんせいが明日びょういんにあいに来てくださいます",
+                "せんせいが明日びょういんに会いにきてくださいます",
+                "せんせいが明日びょういんに会いに来てくださいます",
+                "せんせいが明日病院にあいにきてくださいます",
+                "せんせいが明日病院にあいに来てくださいます",
+                "せんせいが明日病院に会いにきてくださいます",
+                "せんせいが明日病院に会いに来てくださいます",
+                "先生があしたびょういんにあいにきてくださいます",
+                "先生があしたびょういんにあいに来てくださいます",
+                "先生があしたびょういんに会いにきてくださいます",
+                "先生があしたびょういんに会いに来てくださいます",
+                "先生があした病院にあいにきてくださいます",
+                "先生があした病院にあいに来てくださいます",
+                "先生があした病院に会いにきてくださいます",
+                "先生があした病院に会いに来てくださいます",
+                "先生が明日びょういんにあいにきてくださいます",
+                "先生が明日びょういんにあいに来てくださいます",
+                "先生が明日びょういんに会いにきてくださいます",
+                "先生が明日びょういんに会いに来てくださいます",
+                "先生が明日病院にあいにきてくださいます",
+                "先生が明日病院にあいに来てくださいます",
+                "先生が明日病院に会いにきてくださいます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "先生が明日、病院に会いに来てくださります。"
+              ],
+              "feedback": "先生が明日、病院に会いに来てくださいます。\n老师明天要来医院看我。\n「くださる」的ます形是特殊的「くださいます」，不是「くださります」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:f96fda7ba0f4823ca7da5ca5ae23488b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 20,
+                    "quote": "くださります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:purpose:ni_iku",
+                  "grammar:verb:masu",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:respect:te_kudasaru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "visiting_sick"
+              }
+            },
+            {
+              "prompt": "先生が私に本を貸してもらいました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "先生が私に本を貸してくださいました",
+              "accepted_answers": [
+                "先生が私に本を貸してくださいました",
+                "せんせいがわたしにほんをかしてくださいました",
+                "せんせいがわたしにほんを貸してくださいました",
+                "せんせいがわたしに本をかしてくださいました",
+                "せんせいがわたしに本を貸してくださいました",
+                "せんせいが私にほんをかしてくださいました",
+                "せんせいが私にほんを貸してくださいました",
+                "せんせいが私に本をかしてくださいました",
+                "せんせいが私に本を貸してくださいました",
+                "先生がわたしにほんをかしてくださいました",
+                "先生がわたしにほんを貸してくださいました",
+                "先生がわたしに本をかしてくださいました",
+                "先生がわたしに本を貸してくださいました",
+                "先生が私にほんをかしてくださいました",
+                "先生が私にほんを貸してくださいました",
+                "先生が私に本をかしてくださいました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "先生が私に本を貸してもらいました。"
+              ],
+              "feedback": "先生が私に本を貸してくださいました。\n老师借给了我一本书。\n主语「先生が」是帮助者，要用「てくださる」；「てもらう」的主语应是接受帮助的我。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:abd16d558cffec971b7bd56fb093dd3c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 16,
+                    "quote": "貸してもらいました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_morau",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1411160:かす:jmdict:1411160:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:respect:te_kudasaru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "office_daily"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2941,6 +3136,15 @@
             "background_glosses": []
           },
           "5578a1b855fe15e9d60c87d555fc38e9647cfe7f82c73ae41f23e023103da085": {
+            "background_glosses": []
+          },
+          "bffc49a5d5467ca8d8f02d22f1b5a23b7eb523c5ec723558d3eaaf3a5ee1fe8c": {
+            "background_glosses": []
+          },
+          "d2190be5956a06a7fe89985efa97b14df83d7ca36475e8a6291d55074d89ef35": {
+            "background_glosses": []
+          },
+          "dbb2c5bea7dc94c000d87a78a67b29e088eaf2a8bf5d0fe2cff09e8fce184589": {
             "background_glosses": []
           }
         }

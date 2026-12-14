@@ -952,6 +952,185 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "airport_flight"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "病院では、医者の説明に従って薬を飲んでください。",
+              "task": "句中「医者の説明に従って」要求患者怎么做？",
+              "answer": "遵照医生的说明按要求服药",
+              "choices": [
+                "遵照医生的说明按要求服药",
+                "不用听医生说明自己随便吃药",
+                "一边给医生做说明一边吃药",
+                "随着医生人数增加多吃点药"
+              ],
+              "feedback": "「名词＋に従って」接指示、说明或规则名词时，表示“遵照、服从……行事”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:dff14b4e09078f6fe1c7c0cfb06bc1f7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 14,
+                    "quote": "医者の説明に従って"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "grammar:topic:wa",
+                  "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:shitagatte_rules"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "入口に書いてある方法に従って、名前を書いてください。",
+              "task": "句中「方法に従って」是什么意思？",
+              "answer": "按照入口处写明的方法操作",
+              "choices": [
+                "按照入口处写明的方法操作",
+                "把入口处写的方法擦掉重写",
+                "不管入口处写的方法直接进去",
+                "随着方法改变不写名字了"
+              ],
+              "feedback": "「書いてある方法に従って」表示严格按照既有操作说明或流程执行。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:27779486c843b18bf75d95f722ddaffd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "quote": "方法に従って"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_iru:result",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1517090:ほうほう:jmdict:1517090:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1582820:いりぐち:jmdict:1582820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:shitagatte_rules"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：この荷物、飛行機に持ち込めますか。\nB：空港の説明に従って、重い荷物は預けてください。",
+              "task": "句中「説明に従って」在这句话里表达什么？",
+              "answer": "B让A照机场的规定把重行李托运",
+              "choices": [
+                "B让A照机场的规定把重行李托运",
+                "B说重的行李也可以直接带上飞机去",
+                "B要A把行李里的东西拿出来看",
+                "B说机场今天不接受托运的行李"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この荷物、飛行機に持ち込めますか。\nB：空港の説明に従って、重い荷物は預けてください。\nA：这件行李能带上飞机吗？B：请按照机场的说明，把重的行李托运。\n「空港の説明＋に従って」：照机场的规定办，重行李不能带上飞机。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:42fc88cacf680bf6b4890d262d651d1d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 31,
+                    "quote": "説明に従って"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:request:te_kudasai",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1195430:にもつ:jmdict:1195430:sense:1",
+                  "word:jmdict:1245570:くうこう:jmdict:1245570:sense:1",
+                  "word:jmdict:1315590:もちこむ:jmdict:1315590:sense:1",
+                  "word:jmdict:1335750:おもい:jmdict:1335750:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1485470:ひこうき:jmdict:1485470:sense:1",
+                  "word:jmdict:1544990:あずける:jmdict:1544990:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "airport_flight"
+              }
+            },
+            {
+              "prompt": "A：エレベーターを使ってもいいですか。\nB：いいえ。決められたことに従って、エレベーターは使わないでください。",
+              "task": "句中「決められたことに従って」在这句话里表达什么？",
+              "answer": "B让A遵照规定不要用电梯",
+              "choices": [
+                "B让A遵照规定不要用电梯",
+                "B说电梯现在可以随便用",
+                "B要A去帮忙修理电梯",
+                "B说规定还没有定下来"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：エレベーターを使ってもいいですか。\nB：いいえ。決められたことに従って、エレベーターは使わないでください。\nA：可以用电梯吗？B：不行。请遵照规定，不要使用电梯。\n「決められたこと＋に従って」：遵照已定的规定，后项是请求「使わないでください」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ef6701ef823e8940e9acb0aa1a5a64dd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 37,
+                    "quote": "決められたことに従って"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:copula:polite",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_o:object",
+                  "grammar:passive:form",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:question:ka",
+                  "grammar:request:naide",
+                  "grammar:topic:wa",
+                  "word:jmdict:1030630:エレベーター:jmdict:1030630:sense:1",
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "emergency"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2228,6 +2407,50 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "airport_flight"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "テストを始める前に、先生の話（　）準備をしてください。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "に従って",
+              "choices": [
+                "に従って",
+                "に反して",
+                "にかかわらず",
+                "とは限らず"
+              ],
+              "feedback": "考前按照老师的指示做好准备，用「名词＋に従って」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:cbf6c7c5ecdea9b27d882b7b9538faac",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "grammar:sequence:mae",
+                  "word:jmdict:1079760:テスト:jmdict:1079760:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1307550:はじめる:jmdict:1307550:sense:1",
+                  "word:jmdict:1341670:じゅんび:jmdict:1341670:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:shitagatte_rules"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2887,6 +3110,205 @@
             {
               "prompt": "空港の人の説明について荷物を預けました。",
               "task": "只修正标出部分，写完整句子。",
+              "answer": "空港の人の説明に従って荷物を預けました",
+              "accepted_answers": [
+                "空港の人の説明に従って荷物を預けました",
+                "くうこうのひとのせつめいにしたがってにもつをあずけました",
+                "空港の人の説明に従って荷物をあずけました",
+                "空港の人の説明に従ってにもつを預けました",
+                "空港の人の説明に従ってにもつをあずけました",
+                "空港の人の説明にしたがって荷物を預けました",
+                "空港の人の説明にしたがって荷物をあずけました",
+                "空港の人の説明にしたがってにもつを預けました",
+                "空港の人の説明にしたがってにもつをあずけました",
+                "空港の人のせつめいに従って荷物を預けました",
+                "空港の人のせつめいに従って荷物をあずけました",
+                "空港の人のせつめいに従ってにもつを預けました",
+                "空港の人のせつめいに従ってにもつをあずけました",
+                "空港の人のせつめいにしたがって荷物を預けました",
+                "空港の人のせつめいにしたがって荷物をあずけました",
+                "空港の人のせつめいにしたがってにもつを預けました",
+                "空港の人のせつめいにしたがってにもつをあずけました",
+                "空港のひとの説明に従って荷物を預けました",
+                "空港のひとの説明に従って荷物をあずけました",
+                "空港のひとの説明に従ってにもつを預けました",
+                "空港のひとの説明に従ってにもつをあずけました",
+                "空港のひとの説明にしたがって荷物を預けました",
+                "空港のひとの説明にしたがって荷物をあずけました",
+                "空港のひとの説明にしたがってにもつを預けました",
+                "空港のひとの説明にしたがってにもつをあずけました",
+                "空港のひとのせつめいに従って荷物を預けました",
+                "空港のひとのせつめいに従って荷物をあずけました",
+                "空港のひとのせつめいに従ってにもつを預けました",
+                "空港のひとのせつめいに従ってにもつをあずけました",
+                "空港のひとのせつめいにしたがって荷物を預けました",
+                "空港のひとのせつめいにしたがって荷物をあずけました",
+                "空港のひとのせつめいにしたがってにもつを預けました",
+                "空港のひとのせつめいにしたがってにもつをあずけました",
+                "くうこうの人の説明に従って荷物を預けました",
+                "くうこうの人の説明に従って荷物をあずけました",
+                "くうこうの人の説明に従ってにもつを預けました",
+                "くうこうの人の説明に従ってにもつをあずけました",
+                "くうこうの人の説明にしたがって荷物を預けました",
+                "くうこうの人の説明にしたがって荷物をあずけました",
+                "くうこうの人の説明にしたがってにもつを預けました",
+                "くうこうの人の説明にしたがってにもつをあずけました",
+                "くうこうの人のせつめいに従って荷物を預けました",
+                "くうこうの人のせつめいに従って荷物をあずけました",
+                "くうこうの人のせつめいに従ってにもつを預けました",
+                "くうこうの人のせつめいに従ってにもつをあずけました",
+                "くうこうの人のせつめいにしたがって荷物を預けました",
+                "くうこうの人のせつめいにしたがって荷物をあずけました",
+                "くうこうの人のせつめいにしたがってにもつを預けました",
+                "くうこうの人のせつめいにしたがってにもつをあずけました",
+                "くうこうのひとの説明に従って荷物を預けました",
+                "くうこうのひとの説明に従って荷物をあずけました",
+                "くうこうのひとの説明に従ってにもつを預けました",
+                "くうこうのひとの説明に従ってにもつをあずけました",
+                "くうこうのひとの説明にしたがって荷物を預けました",
+                "くうこうのひとの説明にしたがって荷物をあずけました",
+                "くうこうのひとの説明にしたがってにもつを預けました",
+                "くうこうのひとの説明にしたがってにもつをあずけました",
+                "くうこうのひとのせつめいに従って荷物を預けました",
+                "くうこうのひとのせつめいに従って荷物をあずけました",
+                "くうこうのひとのせつめいに従ってにもつを預けました",
+                "くうこうのひとのせつめいに従ってにもつをあずけました",
+                "くうこうのひとのせつめいにしたがって荷物を預けました",
+                "くうこうのひとのせつめいにしたがって荷物をあずけました",
+                "くうこうのひとのせつめいにしたがってにもつを預けました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "空港の人の説明について荷物を預けました。"
+              ],
+              "feedback": "空港の人の説明に従って荷物を預けました。\n按照机场工作人员的说明托运了行李。\n照着说明去做，要用「に従って」；「について」表示谈论的话题（关于……），不表示遵照。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:91364cd03552be96689c8142783827b6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 11,
+                    "quote": "説明について"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:ni_tsuite",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1195430:にもつ:jmdict:1195430:sense:1",
+                  "word:jmdict:1245570:くうこう:jmdict:1245570:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1544990:あずける:jmdict:1544990:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:shitagatte_rules"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "airport_flight"
+              }
+            },
+            {
+              "prompt": "紙に書いてあることにとって電気を消してください。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "紙に書いてあることに従って電気を消してください",
+              "accepted_answers": [
+                "紙に書いてあることに従って電気を消してください",
+                "かみにかいてあることにしたがってでんきをけしてください",
+                "紙に書いてあることに従って電気をけしてください",
+                "紙に書いてあることに従ってでんきを消してください",
+                "紙に書いてあることに従ってでんきをけしてください",
+                "紙に書いてあることにしたがって電気を消してください",
+                "紙に書いてあることにしたがって電気をけしてください",
+                "紙に書いてあることにしたがってでんきを消してください",
+                "紙に書いてあることにしたがってでんきをけしてください",
+                "紙にかいてあることに従って電気を消してください",
+                "紙にかいてあることに従って電気をけしてください",
+                "紙にかいてあることに従ってでんきを消してください",
+                "紙にかいてあることに従ってでんきをけしてください",
+                "紙にかいてあることにしたがって電気を消してください",
+                "紙にかいてあることにしたがって電気をけしてください",
+                "紙にかいてあることにしたがってでんきを消してください",
+                "紙にかいてあることにしたがってでんきをけしてください",
+                "かみに書いてあることに従って電気を消してください",
+                "かみに書いてあることに従って電気をけしてください",
+                "かみに書いてあることに従ってでんきを消してください",
+                "かみに書いてあることに従ってでんきをけしてください",
+                "かみに書いてあることにしたがって電気を消してください",
+                "かみに書いてあることにしたがって電気をけしてください",
+                "かみに書いてあることにしたがってでんきを消してください",
+                "かみに書いてあることにしたがってでんきをけしてください",
+                "かみにかいてあることに従って電気を消してください",
+                "かみにかいてあることに従って電気をけしてください",
+                "かみにかいてあることに従ってでんきを消してください",
+                "かみにかいてあることに従ってでんきをけしてください",
+                "かみにかいてあることにしたがって電気を消してください",
+                "かみにかいてあることにしたがって電気をけしてください",
+                "かみにかいてあることにしたがってでんきを消してください"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "紙に書いてあることにとって電気を消してください。"
+              ],
+              "feedback": "紙に書いてあることに従って電気を消してください。\n请按照纸上写的内容关灯。\n遵照纸上写的去做，要用「に従って」；「にとって」表示评价立场（对……来说），这里意思不通。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:4f7bd44d95769434b846bdd53a0f720f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "ことにとって"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_aru",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "grammar:viewpoint:ni_totte",
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1350110:けす:jmdict:1350110:sense:2",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:shitagatte_rules"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "rules_notices"
+              }
+            },
+            {
+              "prompt": "空港の人の説明について荷物を預けました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
               "answer": "空港の人の説明に従って荷物を預けました",
               "accepted_answers": [
                 "空港の人の説明に従って荷物を預けました",
@@ -3728,6 +4150,27 @@
             "background_glosses": []
           },
           "2af3e7a64fff0d5af94a096303a31cc55b3b94e36ae0e2021e453233fab55587": {
+            "background_glosses": []
+          },
+          "1e0bfd59e7b144f4fcdbff37cdbefa9ef0fea51463748e34460a7041b507213c": {
+            "background_glosses": []
+          },
+          "efbcab2c5d88cc9a227ec0598a44a4beebbf1324241e94ccee9c3eff867f27a1": {
+            "background_glosses": []
+          },
+          "5f954ef7d572c6ea7c426dca61c5482daf7da3eb5ef6f76edc4d669e6321cb20": {
+            "background_glosses": []
+          },
+          "4be6d0bd63598ef0718f922e2b9cd3ad6be9d8b3f15f6c81aab95d55f78a3b29": {
+            "background_glosses": []
+          },
+          "595f28fdd19a891e4f411185bbb5a4bc9c8bc7eec3f9d23db0b1af0f3aa1d02b": {
+            "background_glosses": []
+          },
+          "ed5e03355290ac105929180194d4a34892017de55d612c716cda3f1c19b6cd76": {
+            "background_glosses": []
+          },
+          "4624d81676141dff90a3728c5ce6604c434212d2d8ea9c08371d5c0516978441": {
             "background_glosses": []
           }
         }

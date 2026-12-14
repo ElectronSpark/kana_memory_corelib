@@ -757,6 +757,40 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "日本の料理で、この魚がいちばんおいしいです。",
+              "choices": [
+                "表示在日本料理这一范围内，这道鱼是最好吃的",
+                "表示所有的日本鱼料理味道都一样",
+                "表示这道鱼比以前稍微好吃一点",
+                "表示除了这道鱼以外什么都不吃"
+              ],
+              "answer": "表示在日本料理这一范围内，这道鱼是最好吃的",
+              "feedback": "日本の料理で、この魚がいちばんおいしいです。\n在日本料理里，这道鱼最好吃。\n「范围＋で、〜がいちばん…」标出给定范围内程度最高的一项。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:a9c89c04329b34c2bfc6b69aa820d79b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 15,
+                    "quote": "いちばん"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:comparison:ichiban"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -2533,6 +2567,91 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "prompt": "この三つの中で、白いセーターがいちばんの安いです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この三つの中で、白いセーターがいちばん安いです",
+              "accepted_answers": [
+                "この三つの中で、白いセーターがいちばん安いです",
+                "この三つの中で、白いセーターが一番安いです",
+                "このみっつのなかで、しろいセーターがいちばんやすいです",
+                "この三つの中で白いセーターがいちばんやすいです",
+                "この三つの中でしろいセーターがいちばん安いです",
+                "この三つの中でしろいセーターがいちばんやすいです",
+                "この三つのなかで白いセーターがいちばん安いです",
+                "この三つのなかで白いセーターがいちばんやすいです",
+                "この三つのなかでしろいセーターがいちばん安いです",
+                "この三つのなかでしろいセーターがいちばんやすいです",
+                "このみっつの中で白いセーターがいちばん安いです",
+                "このみっつの中で白いセーターがいちばんやすいです",
+                "このみっつの中でしろいセーターがいちばん安いです",
+                "このみっつの中でしろいセーターがいちばんやすいです",
+                "このみっつのなかで白いセーターがいちばん安いです",
+                "このみっつのなかで白いセーターがいちばんやすいです",
+                "このみっつのなかでしろいセーターがいちばん安いです",
+                "この三つの中で白いセーターが一番やすいです",
+                "この三つの中でしろいセーターが一番安いです",
+                "この三つの中でしろいセーターが一番やすいです",
+                "この三つのなかで白いセーターが一番安いです",
+                "この三つのなかで白いセーターが一番やすいです",
+                "この三つのなかでしろいセーターが一番安いです",
+                "この三つのなかでしろいセーターが一番やすいです",
+                "このみっつの中で白いセーターが一番安いです",
+                "このみっつの中で白いセーターが一番やすいです",
+                "このみっつの中でしろいセーターが一番安いです",
+                "このみっつの中でしろいセーターが一番やすいです",
+                "このみっつのなかで白いセーターが一番安いです",
+                "このみっつのなかで白いセーターが一番やすいです",
+                "このみっつのなかでしろいセーターが一番安いです",
+                "このみっつのなかでしろいセーターが一番やすいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "この三つの中で、白いセーターがいちばんの安いです。"
+              ],
+              "feedback": "この三つの中で、白いセーターがいちばん安いです。\n这三件里白毛衣最便宜。\n「いちばん」直接放在形容词前，中间不加「の」：いちばん安い。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:5bfe5db002f992025514c840303da9b4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 24,
+                    "quote": "いちばんの安いです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1074270:セーター:jmdict:1074270:sense:1",
+                  "word:jmdict:1299740:みっつ:jmdict:1299740:sense:1",
+                  "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:comparison:ichiban"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "clothes_shopping"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3235,6 +3354,12 @@
             "background_glosses": []
           },
           "e18e056e49d1c67e0ae844195dfbab92a85cdb2fbf7b4adafcbf0f3c1e8ad8a9": {
+            "background_glosses": []
+          },
+          "f2aed7a583d5919da23e899a4749c41780c59d5d11f77c9defa47c0e9f373612": {
+            "background_glosses": []
+          },
+          "a62204cb4e3ec6eadadf61522f9d9ef8d1c0e665173be4c64c8a2473652d72f2": {
             "background_glosses": []
           }
         },

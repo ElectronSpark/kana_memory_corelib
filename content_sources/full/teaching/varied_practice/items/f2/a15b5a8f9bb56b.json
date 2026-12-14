@@ -921,6 +921,44 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "emergency"
               }
+            },
+            {
+              "prompt": "強い雨の日に電車が止まることは、十分にあり得ます。",
+              "choices": [
+                "表示大雨天电车停运在客观上完全有可能发生",
+                "表示大雨天电车绝对不会停运",
+                "表示因为电车停运而决定步行回家",
+                "表示希望大雨天电车能够准时发车"
+              ],
+              "answer": "表示大雨天电车停运在客观上完全有可能发生",
+              "feedback": "強い雨の日に電車が止まることは、十分にあり得ます。\n大雨天电车停运这种事，完全有可能发生。\n「あり得る／あり得ます」表示事态在客观条件下存在发生的可能性。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_meaning",
+                "context_id": "context:fd9773716cdbbab6709d3311a001ebe3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 24,
+                    "quote": "あり得ます"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1310620:とまる:jmdict:1310620:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1335080:じゅうぶん:jmdict:1335080:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:possibility:eru_enai"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -1808,6 +1846,100 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "discussion_opinion"
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "よく確認しても、人がすることですから、失敗は（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "あり得ます",
+              "choices": [
+                "あり得ます",
+                "ある得ます",
+                "あって得ます",
+                "ない得ます"
+              ],
+              "feedback": "「得る（える／うる）」接在**动词ます形词干**后（「あり＋得ます」），表示客观事态上“有可能发生”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:d2d2b7c83d107f8f3775c416b970a392",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:reason:kara",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1205900:かくにん:jmdict:1205900:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1320140:しっぱい:jmdict:1320140:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:possibility:eru_enai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "いつも時間を大切にする彼が、約束を忘れるなんて（　）ことです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "あり得ない",
+              "choices": [
+                "あり得ない",
+                "ある得ない",
+                "ない得る",
+                "あった得ない"
+              ],
+              "feedback": "「あり得ない」（「ある」的ます形词干「あり」＋「得ない」）表示客观情理上“绝不可能有这种事”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:1977697caa24c838d46c54fd050e2733",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:nante_nanka",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1519210:わすれる:jmdict:1519210:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:possibility:eru_enai"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2444,6 +2576,90 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "emergency"
               }
+            },
+            {
+              "prompt": "小さい火でも、大きい危険になる得ます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "小さい火でも、大きい危険になり得ます",
+              "accepted_answers": [
+                "小さい火でも、大きい危険になり得ます",
+                "ちいさいひでも、おおきいきけんになりえます",
+                "小さい火でも大きい危険になりえます",
+                "小さい火でも大きいきけんになり得ます",
+                "小さい火でも大きいきけんになりえます",
+                "小さい火でもおおきい危険になり得ます",
+                "小さい火でもおおきい危険になりえます",
+                "小さい火でもおおきいきけんになり得ます",
+                "小さい火でもおおきいきけんになりえます",
+                "小さいひでも大きい危険になり得ます",
+                "小さいひでも大きい危険になりえます",
+                "小さいひでも大きいきけんになり得ます",
+                "小さいひでも大きいきけんになりえます",
+                "小さいひでもおおきい危険になり得ます",
+                "小さいひでもおおきい危険になりえます",
+                "小さいひでもおおきいきけんになり得ます",
+                "小さいひでもおおきいきけんになりえます",
+                "ちいさい火でも大きい危険になり得ます",
+                "ちいさい火でも大きい危険になりえます",
+                "ちいさい火でも大きいきけんになり得ます",
+                "ちいさい火でも大きいきけんになりえます",
+                "ちいさい火でもおおきい危険になり得ます",
+                "ちいさい火でもおおきい危険になりえます",
+                "ちいさい火でもおおきいきけんになり得ます",
+                "ちいさい火でもおおきいきけんになりえます",
+                "ちいさいひでも大きい危険になり得ます",
+                "ちいさいひでも大きい危険になりえます",
+                "ちいさいひでも大きいきけんになり得ます",
+                "ちいさいひでも大きいきけんになりえます",
+                "ちいさいひでもおおきい危険になり得ます",
+                "ちいさいひでもおおきい危険になりえます",
+                "ちいさいひでもおおきいきけんになり得ます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "小さい火でも、大きい危険になる得ます。"
+              ],
+              "feedback": "小さい火でも、大きい危険になり得ます。\n即使是小火，也有可能变成大危险。\n得る接在ます形词干后面：なります→なり→なり得ます，不能接词典形「なる」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:5fd85f1f7a0bea918b09c40b16c87dd4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "quote": "なる得ます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:plain:copula",
+                  "grammar:verb:masu",
+                  "word:jmdict:1193610:ひ:jmdict:1193610:sense:1",
+                  "word:jmdict:1218560:きけん:jmdict:1218560:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:possibility:eru_enai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "emergency"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -2798,6 +3014,18 @@
             "background_glosses": []
           },
           "9140a1dc1bb24b0414e1674886c2d1d625ca598a1a147490a42ba038ff155159": {
+            "background_glosses": []
+          },
+          "d2d6690ae72364c45602e6a828314fd83c29bfe98c0cfa0e912cf48422c488b6": {
+            "background_glosses": []
+          },
+          "30fc459adb325c95414772ef514aff330354bfdeb8e27100273775152a8d8825": {
+            "background_glosses": []
+          },
+          "b1cabca666bf26906870e7b5651733b830c0fe61c495276763580b866ee2dc8f": {
+            "background_glosses": []
+          },
+          "2752f33c244f143462c46f2778b0110f59844aa203c220d42178f613a945d8aa": {
             "background_glosses": []
           }
         }
