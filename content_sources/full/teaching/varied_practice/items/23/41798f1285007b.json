@@ -1865,6 +1865,56 @@
                 "reviewed": true,
                 "scenario_id": "party_gifts"
               }
+            },
+            {
+              "prompt": "学生：質問してもいいですか。\n先生：はい。でも、時間がありませんから、一人（　）質問してください。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "一つずつ",
+              "choices": [
+                "一つずつ",
+                "一つしか",
+                "一つも"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "学生：質問してもいいですか。\n先生：はい。でも、時間がありませんから、一人一つずつ質問してください。\n学生：可以提问吗？老师：可以。不过没时间了，请每人问一个问题。\n每人同样一个：「一つずつ」。「一つしか」「一つも」后面都要接否定，不能接请求。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:26c95d03c2e9019dc4d00056e8b39420",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 37,
+                    "end": 40,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:request:te_kudasai",
+                  "grammar:verb:masen",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1160820:ひとつ:jmdict:1160820:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1320760:しつもん:jmdict:1320760:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "grammar_reorder": [
@@ -2450,6 +2500,45 @@
                 "scenario_id": "cooking_home"
               },
               "hint": "请把鸡蛋一个一个地放进去。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "毎日 ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "毎日少しずつ読みます。",
+              "accepted_answers": [
+                "毎日少しずつ読みます。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "毎日",
+                "少しずつ",
+                "読み",
+                "ます。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "毎日少しずつ読みます。\n每天读一点。\n按相同数量分配或逐次进行",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:9fe87cbd2f467b2306f77b3b461fefd5",
+                "example_id": "example:c7f1df4479177dbf79e45b031ab4b4a4",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "毎日 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:quantity:duration_frequency",
+                  "grammar:verb:masu"
+                ],
+                "reviewed": true
+              },
+              "hint": "每天读一点。",
               "hint_policy": "fold_always"
             }
           ],
@@ -3040,7 +3129,12 @@
             "background_glosses": []
           },
           "1a0312bf0a07d6ef90de8aa66c4eabf17e0ef21c174c190f2d4864c354d46c36": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ずつ": "每人同样的数量用「ずつ」（句意：老师：每人发一本笔记本。）。",
+              "しか": "后面要接否定，「が」不能接在这里的数量后面。",
+              "が": "「しか」后面要接否定，「が」不能接在这里的数量后面。"
+            }
           },
           "0de523c2f29e4dab035a6861927332b2e010524ec73fb806d1855466493455df": {
             "background_glosses": []
@@ -3052,7 +3146,12 @@
             "background_glosses": []
           },
           "a8e3887fb4c01a81e7d494a3e368428eb4be0b4f91862c6f85c98a6899002f7f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "一つずつ": "学生：可以提问吗？老师：可以（句意：先生：はい。でも、時間がありませんから、一人一つずつ質問してください。）。",
+              "一つしか": "与「一つも」后面都要接否定，不能接请求。",
+              "一つも": "「一つしか」「一つも」后面都要接否定，不能接请求。"
+            }
           },
           "e7acfff86cbb6918fb2c6e348da7598652fd397ce8ba77befb6c781dd9d17876": {
             "background_glosses": []
@@ -3070,7 +3169,12 @@
             "background_glosses": []
           },
           "3f2b3f6e4acf9edd3e7d242f35c23cbf7e5e877d3a6b7e29aa3cda182022ac97": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "少しずつ": "老师说了不要一次放，所以是「少しずつ」（句意：（在料理教室）老师：蔬菜不要一次放进去。请一点一点地放进去煮。）。",
+              "一度に": "与前句矛盾。",
+              "少ししか": "后面要接否定。"
+            }
           },
           "b42a3f0ae29cb5885001a773f68156b9fbcbd23f16f33971c7aa99ac4838a788": {
             "background_glosses": []
@@ -3131,7 +3235,12 @@
             ]
           },
           "4119c2bdc13d6ef0aefe7e064c209f449683926bc4558d5be59911bfa4b19fbf": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "二個ずつ": "「ずつ」接在每份均分的数量后，十块蛋糕分给五个人是每人两块，因此填「二個ずつ」（句意：有十块蛋糕。因为有五个人，所以每人给两块。）。",
+              "五個ずつ": "意为“每人五块”（误用了人数），「十個ずつ」意为“每人十块”（误用了总数），十块蛋糕都不够分。",
+              "十個ずつ": "「五個ずつ」意为“每人五块”（误用了人数），「十個ずつ」意为“每人十块”（误用了总数），十块蛋糕都不够分。"
+            }
           },
           "52f0f4ce1aad8d39f03e7d7518da6b7163c40e48d1187015968013b0e2a8bf8a": {
             "background_glosses": []
@@ -3144,6 +3253,17 @@
           },
           "cf4b62cc51c4a03e6b8ef50aea8ebb3a790d84c933c06e7c9a05e8019e996b7c": {
             "background_glosses": []
+          },
+          "1e1b57f7d6a0289abbc316784ef9ca0544c0a9a00d28eece0d9f5e788882287a": {
+            "background_glosses": []
+          },
+          "2df1fe2ba6cf75ea7b4e7a2d11a011efb5ba39140f5d709e63b9070e031b1f89": {
+            "background_glosses": [],
+            "option_notes": {
+              "一つずつ": "学生：可以提问吗？老师：可以（句意：先生：はい。でも、時間がありませんから、一人一つずつ質問してください。）。",
+              "一つしか": "与「一つも」后面都要接否定，不能接请求。",
+              "一つも": "「一つしか」「一つも」后面都要接否定，不能接请求。"
+            }
           }
         }
       }

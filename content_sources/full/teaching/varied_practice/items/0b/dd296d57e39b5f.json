@@ -899,6 +899,94 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "昨日、娘に新しい靴を買いました。",
+              "task": "选出整句的意思。",
+              "answer": "昨天给女儿买了新鞋。",
+              "choices": [
+                "昨天给女儿买了新鞋。",
+                "昨天给母亲买了新鞋。",
+                "昨天给妹妹买了新鞋。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "昨天给母亲买了新鞋。": "中文“娘”字面直译陷阱；日语「娘（むすめ）」专指“女儿”，母亲应说「母／お母さん」。",
+                "昨天给妹妹买了新鞋。": "语境邻近干扰项；句中的亲属词是「娘」（女儿），妹妹在日语中写作「妹」。",
+                "昨天给女儿买了新鞋。": "日语「娘（むすめ）」指“女儿”，不表示中文的“母亲、娘亲”。"
+              },
+              "feedback": "昨日、娘に新しい靴を買いました。\n昨天给女儿买了新鞋。\n日语「娘（むすめ）」指“女儿”，不表示中文的“母亲、娘亲”。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:deda6dc3d63bdff8ddf941c44a1cfce6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "娘"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1531190:むすめ:jmdict:1531190:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "明日、娘と映画を見に行きます。",
+              "task": "选出整句的意思。",
+              "answer": "明天和女儿去看电影。",
+              "choices": [
+                "明天和女儿去看电影。",
+                "明天和妈妈去看电影。",
+                "明天和姐姐去看电影。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "明天和妈妈去看电影。": "中文“娘”字面直译陷阱；日语「娘」表示“女儿”，绝不表示“妈妈、娘亲”。",
+                "明天和姐姐去看电影。": "语境邻近干扰项；姐姐在日语中是「姉」，本句的「娘（むすめ）」指女儿。",
+                "明天和女儿去看电影。": "「娘」指女儿；和妈妈一起应说「母」或「お母さん」。"
+              },
+              "feedback": "明日、娘と映画を見に行きます。\n明天和女儿去看电影。\n「娘」指女儿；和妈妈一起应说「母」或「お母さん」。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:6bbef92e608a7ea3d5683ec9bf2cf788",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "娘"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1531190:むすめ:jmdict:1531190:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "vocab_recall": [
@@ -925,6 +1013,192 @@
                   }
                 ],
                 "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1531190:むすめ:jmdict:1531190:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "女儿",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "娘",
+              "accepted_answers": [
+                "娘",
+                "むすめ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "娘（むすめ）\n名词。「娘」＝女儿，说自己的女儿；说别人的女儿用「娘さん」。中文的“娘”是母亲，意思完全不同，是假朋友。儿子是「息子」（むすこ）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:cc908218e2e4af1ca450f4a04864fa1d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "女儿"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1531190:むすめ:jmdict:1531190:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "女儿",
+              "choices": [
+                "女儿",
+                "日记",
+                "数字",
+                "错误；差错"
+              ],
+              "feedback": "女儿是大学生。\n名词。「娘」＝女儿，说自己的女儿；说别人的女儿用「娘さん」。中文的“娘”是母亲，意思完全不同，是假朋友。儿子是「息子」（むすこ）。",
+              "audio_text": "むすめ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "女儿": "录音播放的是「娘（むすめ）」，在本课中意为「女儿」。",
+                "日记": "「日记」在日语里读作「日記（にっき）」，不是录音播放的「むすめ」。",
+                "数字": "「数字」在日语里读作「数字（すうじ）」，不是录音播放的「むすめ」。",
+                "错误；差错": "「错误；差错」在日语里读作「間違い（まちがい）」，不是录音播放的「むすめ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:5a2f7efeac32d127c9e942cd7b0eb2be",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1531190:むすめ:jmdict:1531190:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "女儿",
+              "choices": [
+                "女儿",
+                "日记",
+                "数字",
+                "错误；差错"
+              ],
+              "feedback": "女儿是大学生。\n名词。「娘」＝女儿，说自己的女儿；说别人的女儿用「娘さん」。中文的“娘”是母亲，意思完全不同，是假朋友。儿子是「息子」（むすこ）。",
+              "audio_text": "むすめ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:5a2f7efeac32d127c9e942cd7b0eb2be",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1531190:むすめ:jmdict:1531190:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "娘",
+              "task": "本课义项：女儿。写出本课所学的假名读法。",
+              "answer": "むすめ",
+              "accepted_answers": [
+                "むすめ"
+              ],
+              "alternative_answers": [
+                "こ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "娘：むすめ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:bfc5c51bd47ffdaee12e06bcbd09889f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "娘"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1531190:むすめ:jmdict:1531190:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "娘さんは、お元気ですか。",
+              "task": "只写句中「娘」在本课中的假名读法，不必写整句。",
+              "answer": "むすめ",
+              "accepted_answers": [
+                "むすめ"
+              ],
+              "alternative_answers": [
+                "こ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "娘：むすめ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:4200877c2b8c633525859e63e015685d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "娘"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1"
+                ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1531190:むすめ:jmdict:1531190:sense:1"
@@ -1048,6 +1322,33 @@
           },
           "01536e4cb6ad957ef34160ac545581b4e12c3ada23923a0908ca2a3570b52df4": {
             "background_glosses": []
+          },
+          "544c29271b4f0229db57d0ed76a2bf6d99870ed73b9faa6009c1177197456bf0": {
+            "background_glosses": []
+          },
+          "f3774626cc7a7bb355eb1e87356467ac7cda1607d2519f2d003fc62283bcfe62": {
+            "background_glosses": []
+          },
+          "828defac0a6f086b0c8e013c11ebb090ecf479bb2de4a6c663cdefb4eaa9f138": {
+            "background_glosses": []
+          },
+          "0889d3d3a746094b38f197768dc6334c9cc3134bd0a175a84084713a22a78fe7": {
+            "background_glosses": []
+          },
+          "106f16095786d9c149bf6e58303e8014446c8707681befe16cb502ba624df6b8": {
+            "background_glosses": []
+          },
+          "c9d4bc1eaddacfc79db018e853358657ee0cf807375925bfcdb8ef72d055e622": {
+            "background_glosses": []
+          },
+          "90121862cc5a349f1cf1230819a86188c9c24421964f13682b768deea6ff532b": {
+            "background_glosses": [],
+            "option_notes": {
+              "女儿": "录音播放的是「娘（むすめ）」，在本课中意为「女儿」。",
+              "日记": "在日语里读作「日記（にっき）」，不是录音播放的「むすめ」。",
+              "数字": "在日语里读作「数字（すうじ）」，不是录音播放的「むすめ」。",
+              "错误；差错": "在日语里读作「間違い（まちがい）」，不是录音播放的「むすめ」。"
+            }
           }
         },
         "history": {

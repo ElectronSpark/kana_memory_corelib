@@ -286,6 +286,107 @@
                 "reviewed": true,
                 "scenario_id": "health_pharmacy"
               }
+            },
+            {
+              "prompt": "（　）が悪いと、体が疲れます。",
+              "task": "填入表示“姿势；姿态”的本课单词。",
+              "answer": "姿勢",
+              "choices": [
+                "姿勢",
+                "音",
+                "病気",
+                "安全"
+              ],
+              "feedback": "姿勢が悪いと、体が疲れます。\n姿势不好，身体就会累。",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "姿勢": "此处应填入「姿勢（しせい）」（姿势；姿态）：姿势不好，身体就会累。",
+                "音": "「音（おと）」意为「声音；声响」，填入此处不符合句意。",
+                "病気": "「病気（びょうき）」意为「疾病；生病」，填入此处不符合句意。",
+                "安全": "「安全（あんぜん）」意为「安全」，填入此处不符合句意。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:10f3412439edb637f0d8c8a17d659127",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conditional:to",
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1151260:わるい:jmdict:1151260:sense:1",
+                  "word:jmdict:1153930:あんぜん:jmdict:1153930:sense:1",
+                  "word:jmdict:1409140:からだ:jmdict:1409140:sense:1",
+                  "word:jmdict:1483740:つかれる:jmdict:1483740:sense:1",
+                  "word:jmdict:1490230:びょうき:jmdict:1490230:sense:1",
+                  "word:jmdict:1576900:おと:jmdict:1576900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1307740:しせい:jmdict:1307740:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "本を読むときは、いい（　）で読みましょう。",
+              "task": "填入表示“姿势；姿态”的本课单词。",
+              "answer": "姿勢",
+              "choices": [
+                "姿勢",
+                "静か",
+                "見る",
+                "勉強"
+              ],
+              "feedback": "本を読むときは、いい姿勢で読みましょう。\n看书时要保持好的姿势。",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "姿勢": "此处应填入「姿勢（しせい）」（姿势；姿态）：看书时要保持好的姿势。",
+                "静か": "「静か（しずか）」意为「安静」，填入此处不符合句意。",
+                "見る": "「見る（みる）」意为「看；观看」，填入此处不符合句意。",
+                "勉強": "「勉強（べんきょう）」意为「学习」，填入此处不符合句意。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8271a555ccae6f1b7bffba2f35fb7d28",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1307740:しせい:jmdict:1307740:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -319,11 +420,170 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "姿势；姿态",
+              "choices": [
+                "姿势；姿态",
+                "声音；声响",
+                "疾病；生病",
+                "安全"
+              ],
+              "feedback": "姿势不好，身体就会累。\n名词。第一个意思是身体的姿势：「姿勢がいい／悪い」「姿勢を正しくする」；也引申为对事情的态度：「仕事に対する姿勢」。文章、评论里常见引申义。",
+              "audio_text": "しせい",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "姿势；姿态": "录音播放的是「姿勢（しせい）」，在本课中意为「姿势；姿态」。",
+                "声音；声响": "「声音；声响」在日语里读作「音（おと）」，不是录音播放的「しせい」。",
+                "疾病；生病": "「疾病；生病」在日语里读作「病気（びょうき）」，不是录音播放的「しせい」。",
+                "安全": "「安全」在日语里读作「安全（あんぜん）」，不是录音播放的「しせい」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:95363d2e95a66721cfd35e673b0f2648",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1307740:しせい:jmdict:1307740:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "姿势；姿态",
+              "choices": [
+                "姿势；姿态",
+                "声音；声响",
+                "疾病；生病",
+                "安全"
+              ],
+              "feedback": "姿势不好，身体就会累。\n名词。第一个意思是身体的姿势：「姿勢がいい／悪い」「姿勢を正しくする」；也引申为对事情的态度：「仕事に対する姿勢」。文章、评论里常见引申义。",
+              "audio_text": "しせい",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:95363d2e95a66721cfd35e673b0f2648",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1307740:しせい:jmdict:1307740:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "姿勢",
+              "task": "本课义项：姿势；姿态。写出本课所学的假名读法。",
+              "answer": "しせい",
+              "accepted_answers": [
+                "しせい"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "姿勢：しせい。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:403dd6118bb7e41e1b3e4df0a632e7ee",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "姿勢"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1307740:しせい:jmdict:1307740:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "本を読むときは、いい姿勢で読みましょう。",
+              "task": "只写句中「姿勢」在本课中的假名读法，不必写整句。",
+              "answer": "しせい",
+              "accepted_answers": [
+                "しせい"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "姿勢：しせい。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:e089393223e037f636a2051db4cc48e0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 12,
+                    "quote": "姿勢"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1307740:しせい:jmdict:1307740:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
           "80049bff1c39d8885b55dd2df8502478ab777a6768fa5ae6fe9eb2a7bd9a6054": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "姿势；姿态": "しせい＝姿勢 名词：姿势；姿态。",
+              "性格": "日语说「性格（せいかく）」，与个人偏好的口味「好み」或身体「姿勢」不同。",
+              "习惯": "在日语里通常说「慣れる（なれる）」，不是本题中的「姿勢（しせい）」。",
+              "表情": "脸部「表情」日语是「表情（ひょうじょう）」，「姿勢（しせい）」指身体站坐的姿势、姿态。"
+            }
           },
           "658bf00e2f7bbfa964568a7461d665f54afd8e8e2c14e5dae718b066b7afa5a1": {
             "background_glosses": [],
@@ -360,6 +620,30 @@
           },
           "5eaac4b6ad5a3b5be237b4c4ceb4dd3deaffd847deb2654a0b258e5eb093939b": {
             "background_glosses": []
+          },
+          "d565fd4a376f6f3823d5bf9c3ba25db23617344727bdf6fb89ddee4cb7643160": {
+            "background_glosses": []
+          },
+          "0586e7aa753b63e9996165e6e609a780ea4ab1d614e238d7c85746a52d123fbb": {
+            "background_glosses": []
+          },
+          "9a19f23966e6adbe510cb9f18177559722a75f85fab546da14f0b7bc8cfb0f24": {
+            "background_glosses": []
+          },
+          "f14227c24cebd370c055cafbba5e54e015ffedb4e2446ed085d42e26340f8ace": {
+            "background_glosses": []
+          },
+          "82b9c926aa70c8883ad9be86ae9d3823063c06a2b8de9464305bcbaf99dddf8a": {
+            "background_glosses": []
+          },
+          "afa47e74d4f39f13af481694a7cb3f0d2fdd2d0a0f576e6d933c4a8e2c825f60": {
+            "background_glosses": [],
+            "option_notes": {
+              "姿势；姿态": "录音播放的是「姿勢（しせい）」，在本课中意为「姿势；姿态」。",
+              "声音；声响": "在日语里读作「音（おと）」，不是录音播放的「しせい」。",
+              "疾病；生病": "在日语里读作「病気（びょうき）」，不是录音播放的「しせい」。",
+              "安全": "在日语里读作「安全（あんぜん）」，不是录音播放的「しせい」。"
+            }
           }
         }
       }

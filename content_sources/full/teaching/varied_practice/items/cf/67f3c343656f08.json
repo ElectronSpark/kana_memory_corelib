@@ -402,6 +402,76 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：友達は今日来ますよ。\nB：本当ですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "真的吗？（惊讶）",
+              "choices": [
+                "真的吗？（惊讶）",
+                "晚安（家人、朋友之间的随意说法）",
+                "好啊；不错呢（赞同提议、称赞）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "晚安（家人、朋友之间的随意说法）": "“晚安”应说「おやすみ」，而 B 听说朋友今天要来，惊讶地用「本当ですか」确认。",
+                "好啊；不错呢（赞同提议、称赞）": "赞同提议应说「いいですね」，「本当ですか」是听到意外消息时表示惊讶。",
+                "真的吗？（惊讶）": "听到出乎意料的消息时说「本当ですか」，表达惊讶或确认，并非怀疑对方撒谎。"
+              },
+              "feedback": "A：友達は今日来ますよ。\nB：本当ですか。\nA：朋友今天要来哦。B：真的吗？\n听到出乎意料的消息时说「本当ですか」，表达惊讶或确认，并非怀疑对方撒谎。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:09200a0e08b843a49e21695ece732a74",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 20,
+                    "quote": "本当ですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：田中さんは日本に行きます。\nB：本当ですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "真的吗？（惊讶）",
+              "choices": [
+                "真的吗？（惊讶）",
+                "不对，不是（礼貌地否定）",
+                "请再说一遍（没听清时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定）": "礼貌否定别人的话要说「違います」，而这句是在听说田中要去日本时表示惊讶。",
+                "请再说一遍（没听清时）": "没听清请求重复并不是这句，「本当ですか」表示听到意外好消息或新消息时的惊讶。",
+                "真的吗？（惊讶）": "无论听到好消息还是坏消息，感到意外时都可以礼貌地问「本当ですか」。"
+              },
+              "feedback": "A：田中さんは日本に行きます。\nB：本当ですか。\nA：田中要去日本。B：真的吗？\n无论听到好消息还是坏消息，感到意外时都可以礼貌地问「本当ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:05d59778fdabd59915b250b78f2548b2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 23,
+                    "quote": "本当ですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -974,6 +1044,45 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：明日は休みですよ。\nB：（　）？",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "本当ですか",
+              "choices": [
+                "本当ですか",
+                "大丈夫です",
+                "こちらこそ",
+                "気をつけて"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：明日は休みですよ。\nB：本当ですか？\n听到出乎意料的消息（明天放假）时，用「本当ですか？」表达惊讶并向对方确认“真的吗？”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:5f09b9afbe2e1be5d36e37e01fecfceb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:expression:daijoubu_desu",
+                  "grammar:expression:ki_wo_tsukete",
+                  "grammar:expression:kochira_koso",
+                  "grammar:topic:wa",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1003,7 +1112,13 @@
             "background_glosses": []
           },
           "d4fc5414a54347148a72678f849b64013f7fbe687afaf50bafa2d08bd73fb6c4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "本当ですか": "A：小林，你考试得了一百分哦（句意：B：えっ、本当ですか？）。",
+              "そうですね": "来自「そうですね」（意为「是啊；让我想想」），不符合此处句意与语法要求。",
+              "違います": "对应「違います」（不对，不是（礼貌地否定）），与本句语法或语境不符。",
+              "いいですね": "对应「いいですね」（好啊；不错呢（赞同提议、称赞）），与本句语法或语境不符。"
+            }
           },
           "000c520acbadf16e99a839cb386f3e69914875885d70315c2a8b8c8cc118b0b2": {
             "background_glosses": [],
@@ -1027,7 +1142,13 @@
             "background_glosses": []
           },
           "0b67e5785007a28c63dbfd1ec1fdc4c1ba5799705f206d943e49d35806f0dc55": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "本当ですか": "A：我父亲以前是车站店里的店员（句意：B：本当ですか？）。",
+              "おかえり": "意为“你回来啦”，「頑張って」意为“加油”，「お願いします」意为“拜托了”，三者都不是疑问表达，也接不上对方讲述过去经历的话。",
+              "頑張って": "「おかえり」意为“你回来啦”，「頑張って」意为“加油”，「お願いします」意为“拜托了”，三者都不是疑问表达，也接不上对方讲述过去经历的话。",
+              "お願いします": "「おかえり」意为“你回来啦”，「頑張って」意为“加油”，「お願いします」意为“拜托了”，三者都不是疑问表达，也接不上对方讲述过去经历的话。"
+            }
           },
           "d017c6d9e064c987f6b25066272e381aec13cbd0830ccfb179c63b3433d44914": {
             "background_glosses": [],
@@ -1080,6 +1201,21 @@
           },
           "eb234a487c2cbaa76b19f00956b6870e4a836663353c4a0810baf6751b953742": {
             "background_glosses": []
+          },
+          "3f3a9ed57fdb0b5947297880b32b65c4a36b4ced65ae0e3cc6e04f3e09d8d33b": {
+            "background_glosses": []
+          },
+          "102dcd3c3adc7a3658d062a1de75db727f7b0b24adb98af30ed4bc00c53058ae": {
+            "background_glosses": []
+          },
+          "583f409af7db1bfd52b2439dce643c58be807f7dacd02fe84aba689e7d8974b1": {
+            "background_glosses": [],
+            "option_notes": {
+              "本当ですか": "听到意外好消息“明天放假哦”时，自然反问确认“真的吗？”。",
+              "大丈夫です": "陈述句“没关系／不用了”，不带反问确认语气。",
+              "こちらこそ": "回应感谢或关照的“我才是”，语境不合。",
+              "気をつけて": "送人出门时的“路上小心”，与听说放假无关。"
+            }
           }
         },
         "history": {

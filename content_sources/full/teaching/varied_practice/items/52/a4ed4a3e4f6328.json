@@ -3152,6 +3152,49 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "去年から、毎朝走ることにしました。",
+              "task": "把「走ることにしました」改为“养成了跑步习惯”的说法，只写改后的部分。",
+              "answer": "走るようになりました",
+              "accepted_answers": [
+                "走るようになりました",
+                "はしるようになりました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "去年から、毎朝走るようになりました。\n从去年开始，每天早上跑步了（养成了习惯）。\n「ことにしました」是自己做的决定；「ようになりました」说明习惯发生了变化。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:755e82fdd97882d38361dca2a10c48d9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "去年から、毎朝走ることにしました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:decision:koto_ni_suru",
+                  "grammar:particle_kara_made:range",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1231690:きょねん:jmdict:1231690:sense:1",
+                  "word:jmdict:1402540:はしる:jmdict:1402540:sense:1",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "hobby_sports"
+              }
             }
           ],
           "targeted_correction": [
@@ -4184,16 +4227,38 @@
             "background_glosses": []
           },
           "e6ce04ab5c9772a8a578b0f35596d94b00760bba96d97428ff1a1a8a2a541a92": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "読めるようになりました": "「新聞が」搭配可能形「読める」，再加「ようになりました」说明能力变化，填「読めるようになりました」（句意：以前要用词典，现在不用词典也能读报纸了。）。",
+              "読むことにしました": "表主观决定，且「読む」的宾语要用「を」不能接「新聞が」。",
+              "読んでしまいました": "表某次把报纸读完，不表能力变化且同样不能接「新聞が」。"
+            }
           },
           "341e310d19ef423f9ccb38bc7645b3141a1505a34e418d2edb5360ca03a6c760": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "できるようになりました": "A：新工作已经习惯了吗？B：习惯了，店里的工作现在一个人也能做了（句意：B：はい、店の仕事が一人でできるようになりました。）。",
+              "することにしました": "（决定做）和「していました」（过去一直在做）中的「する」都要接「仕事を」，不能接「仕事が」，也体现不出学会独立工作的变化。",
+              "していました": "「することにしました」（决定做）和「していました」（过去一直在做）中的「する」都要接「仕事を」，不能接「仕事が」，也体现不出学会独立工作的变化。"
+            }
           },
           "b10b9cb64d161919ebb1873332dc91a18488dce7c5be2dabe9cefd9e1a77e847": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "分かるようになりました": "从完全不懂到大致能懂是理解能力的变化，用「分かるようになりました」（句意：以前完全听不懂，现在老师讲的话大致能听懂了。）。",
+              "分かることにしました": "「分かる」不是靠主观决定就能做到的动作，不能说「分かることにしました」。",
+              "分かりたいです": "状态动词一般不说「分かりたいです」，且此句说的是已能听懂而非愿望。",
+              "分かってしまいます": "常带不由自主或遗憾语气，不表能力进步。"
+            }
           },
           "5a88be82a102040315340034cd257e204cd27a2112b59f4e28d15dfef1f0df4d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "見る": "A：你喜欢电影吗？B：嗯，上大学以后就常看了（句意：B：ええ、大学に入ってから、よく見るようになりました。）。",
+              "見て": "て形「見て」、过去形「見た」和礼貌形「見ます」都不能接在表习惯变化的「ようになりました」前面。",
+              "見た": "て形「見て」、过去形「見た」和礼貌形「見ます」都不能接在表习惯变化的「ようになりました」前面。",
+              "見ます": "て形「見て」、过去形「見た」和礼貌形「見ます」都不能接在表习惯变化的「ようになりました」前面。"
+            }
           },
           "0380cddd0253273786d06e30575f0063f3896cf4e318ed7c970c054c8b2dc838": {
             "background_glosses": []
@@ -4217,6 +4282,9 @@
             "background_glosses": []
           },
           "00706828b02e77d08d400dcb54dd144d00f638f64d46d6800e8375acadc3f060": {
+            "background_glosses": []
+          },
+          "29fdf6cef1022a266244e99beb9324dafbddf763bf599c4306ea4f6db07e0fab": {
             "background_glosses": []
           }
         }

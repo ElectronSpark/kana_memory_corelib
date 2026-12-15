@@ -3863,6 +3863,122 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "この計画は大切です。",
+              "task": "用「と思います」改为“我认为这个计划很重要”，写出改后的整句。",
+              "answer": "この計画は大切だと思います",
+              "accepted_answers": [
+                "この計画は大切だと思います",
+                "このけいかくはたいせつだとおもいます",
+                "この計画は大切だとおもいます",
+                "この計画はたいせつだと思います",
+                "この計画はたいせつだとおもいます",
+                "このけいかくは大切だと思います",
+                "このけいかくは大切だとおもいます",
+                "このけいかくはたいせつだと思います"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "この計画は大切だと思います。\n我认为这个计划很重要。\n「と思います」前用普通形：「大切です」→「大切だ」，所以是「大切だと思います」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:76bc3e674da8a67ab01e208583777e61",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "この計画は大切です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1589350:おもう:jmdict:1589350:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "discussion_opinion"
+              }
+            },
+            {
+              "prompt": "妹：明日は行かない。",
+              "task": "以「妹は」开头并用「と言いました」转述，写出改后的整句。",
+              "answer": "妹は明日は行かないと言いました",
+              "accepted_answers": [
+                "妹は明日は行かないと言いました",
+                "いもうとはあしたはいかないといいました",
+                "妹は明日は行かないといいました",
+                "妹は明日はいかないと言いました",
+                "妹は明日はいかないといいました",
+                "妹はあしたは行かないと言いました",
+                "妹はあしたは行かないといいました",
+                "妹はあしたはいかないと言いました",
+                "妹はあしたはいかないといいました",
+                "いもうとは明日は行かないと言いました",
+                "いもうとは明日は行かないといいました",
+                "いもうとは明日はいかないと言いました",
+                "いもうとは明日はいかないといいました",
+                "いもうとはあしたは行かないと言いました",
+                "いもうとはあしたは行かないといいました",
+                "いもうとはあしたはいかないと言いました",
+                "いもうとはあすはいかないといいました",
+                "妹はあすは行かないと言いました",
+                "妹はあすは行かないといいました",
+                "妹はあすはいかないと言いました",
+                "妹はあすはいかないといいました",
+                "いもうとはあすは行かないと言いました",
+                "いもうとはあすは行かないといいました",
+                "いもうとはあすはいかないと言いました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "妹は明日は行かないと言いました。\n妹妹说她明天不去。\n把妹妹的话放在「と」前面，后接「言いました」，前面加说话人「妹は」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:4391bb9efa30b2e26f413818d457e7f1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "妹：明日は行かない。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "targeted_correction": [
@@ -4781,7 +4897,12 @@
             "background_glosses": []
           },
           "a798330812f9903d337f6528ee15bb8e416d6e0d0f1d8022859437350b696b1d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "来ない": "A：田中明天来吗？B：不，他说明天不来（句意：B：いいえ、明日は来ないと言いました。）。",
+              "来なくて": "是连接形，「来なかった」是过去形，和「明日」不合。",
+              "来なかった": "「来なくて」是连接形，「来なかった」是过去形，和「明日」不合。"
+            }
           },
           "fdde91e7ef223a5496089c47a9291b41e27449990bff6c66543cbe6c03db60c9": {
             "background_glosses": []
@@ -4796,7 +4917,12 @@
             "background_glosses": []
           },
           "bb278875dcdcc07718ff632a5c172d90bb1adb6ef62c3b2ec0b430431b1336cd": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "判断的内容「田中さんの意見はいい」后面用「と」接「思います」（句意：我觉得田中的意见很好。）。",
+              "を": "与「に」不能引出想法的内容。",
+              "に": "「を」「に」不能引出想法的内容。"
+            }
           },
           "505eb412672575eb4fefaaff472a7236a9efedfe2bd74854d2d49b2367c5bd32": {
             "background_glosses": []
@@ -4873,7 +4999,12 @@
             }
           },
           "fcfe07fc7ee87e8e9f168e0678e2bd008d892dbafbb2e587d918171e064f86a2": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と言っていました": "老师：你妹妹明天来吗？我：不，她说不来（句意：私：いいえ、来ないと言っていました。）。",
+              "って言ってた": "与「って言ってる」是朋友之间的说法。",
+              "って言ってる": "「って言ってた」「って言ってる」是朋友之间的说法。"
+            }
           },
           "7af9f651b6fb78b0ac940e7dd4413d9d51b1e65a17c5f107aef6968a64dec039": {
             "background_glosses": []
@@ -4904,19 +5035,44 @@
             ]
           },
           "afdafcedfcbb1759e899a5c62b029c2990c553dfc44b47833ecea4a0dc194fd2": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "把「明日テストがある」作为老师说的话引用出来并接「言いました」，要用引用助词「と」（句意：老师说明天有测验。）。",
+              "を": "格助词「を」和「に」都不能直接接在动词普通形「ある」后面（「に」搭配「言う」时只标示听话对象，不标示说话内容）。",
+              "に": "格助词「を」和「に」都不能直接接在动词普通形「ある」后面（「に」搭配「言う」时只标示听话对象，不标示说话内容）。"
+            }
           },
           "312214ef7974c35c4a0db203b3674bb4b89473d69fec6709f899445a5b1e18fe": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "把小句「この映画が面白い」作为说话内容引用出来接「言いました」，要用引用助词「と」（句意：朋友说这部电影有意思。）。",
+              "を": "格助词「を」和「に」只能接在名词性成分后面，不能直接接在い形容词「面白い」后引出话语。",
+              "に": "格助词「を」和「に」只能接在名词性成分后面，不能直接接在い形容词「面白い」后引出话语。"
+            }
           },
           "0a67ea883ed32c24eb8bd2050584a7f8d278f6e2d7a783c73c8f739c9bd14536": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だと": "表达推测或看法的「と思います」前面用普通形，名词「休み」要加「だ」再接「と」，所以填「だと」（句意：（在电话里）我想明天学校放假。）。",
+              "と": "表达推测或看法的「と思います」前面用普通形，名词「休み」要加「だ」再接「と」，所以填「だと」。",
+              "ですと": "「と思います」引出内心判断时前面不用礼貌体，所以不用「ですと」。"
+            }
           },
           "913dec0bb58cf01bb438f0fc004cd4ead06893d4592ec9e1b1533d9f7f76419c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "い形容词「おいしい」本身就是普通形，直接加引用助词「と」接「思います」即可（句意：我觉得这个蛋糕很好吃。）。",
+              "だと": "い形容词后面不能加「だ」，因此「だと」接续错误。",
+              "ですと": "「と思います」前不用礼貌体，所以也不用「ですと」。"
+            }
           },
           "5774be15c73081470b565e10ac43f177631203e5a9cbcf77326035dc9d9e8fa5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "A：田中会来吗？B：刚才他在电话里说已经到车站了，马上就来（句意：B：さっき電話で、もう駅に着いたと言いましたから、すぐ来ます。）。",
+              "を": "格助词「を」不能直接接在动词た形「着いた」后面。",
+              "が": "接在小句后表铺垫或转折，不能标示「言いました」的引用内容。"
+            }
           },
           "df0fdfe933ad60e57752356a96c037f1cf94589d52806fe462d3177c1c8d2af7": {
             "background_glosses": []
@@ -4943,6 +5099,12 @@
             "background_glosses": []
           },
           "e8543b0f3cc2c855cb49d9a69c1230c5eb4057ffa3a8a0621abfb5e784142159": {
+            "background_glosses": []
+          },
+          "4ebe1536223988d61d8b0f55920132ece014edcd4a8585b510c77a341f835809": {
+            "background_glosses": []
+          },
+          "72226888cbdbd6c320ac5a4093527bb9e7a2e5ebe682d8d90c5f72f61c92ddcf": {
             "background_glosses": []
           }
         }

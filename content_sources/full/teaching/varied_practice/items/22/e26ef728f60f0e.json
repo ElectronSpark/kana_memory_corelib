@@ -2599,6 +2599,143 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "（山の上で）A：ここから海が（　）ね。\nB：ええ、きれいですね。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "見えます",
+              "choices": [
+                "見えます",
+                "見ます",
+                "見えません",
+                "見ました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "（山の上で）A：ここから海が見えますね。\nB：ええ、きれいですね。\n（在山顶上）A：从这里看得见海呢。B：是啊，真美。\n「海が」后面要用「見えます」（看得见）；「見ます」「見ました」前面要用を；「見えません」和B说的“真美”矛盾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:becadef33551b0ad027d5b8de1643bde",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1201190:うみ:jmdict:1201190:sense:1",
+                  "word:jmdict:1302680:やま:jmdict:1302680:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "sightseeing"
+              }
+            },
+            {
+              "prompt": "（窓の外を見て）A：わあ、雪ですね。\nB：ええ、今日は（　）ね。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "寒いです",
+              "choices": [
+                "寒いです",
+                "暑いです",
+                "寒いでした",
+                "寒くて"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "（窓の外を見て）A：わあ、雪ですね。\nB：ええ、今日は寒いですね。\n（看着窗外）A：哇，下雪了呢。B：是啊，今天真冷啊。\n外面正在下雪，B用礼貌体非过去形「寒いです」加「ね」与A分享眼下寒冷的感受。\n「暑いです」意为“很热”，与下雪天相反；「寒いでした」是错误变形（い形容词过去式应为「寒かったです」，且此处说眼下感受用非过去形）；「寒くて」是连接后句的中顿形，不能直接加「ね」结句。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:340fd572acd18aff8e06941aed83e2ad",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:location:relative",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1343460:あつい:jmdict:1343460:sense:1",
+                  "word:jmdict:1386500:ゆき:jmdict:1386500:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:2087950:わあ:jmdict:2087950:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "prompt": "（写真を見せて）A：これ、昨日行った山です。\nB：わあ、きれいな山（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ですね",
+              "choices": [
+                "ですね",
+                "ますね",
+                "なね"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "（写真を見せて）A：これ、昨日行った山です。\nB：わあ、きれいな山ですね。\n（给对方看照片）A：这是我昨天去的山。B：哇，真漂亮的山啊。\n「山」是名词，礼貌体结句用「です」，再加感叹共鸣的「ね」，即「ですね」。\n「ますね」中的「ます」只能接在动词连用形后，不能接在名词「山」后；「なね」是错误接法，名词后面不能接「な」结句。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b487a3e3c2b89e9e6944b89f1a4742c6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 33,
+                    "end": 36,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:ta",
+                  "word:jmdict:1259210:みせる:jmdict:1259210:sense:1",
+                  "word:jmdict:1302680:やま:jmdict:1302680:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
+                  "word:jmdict:2087950:わあ:jmdict:2087950:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "sightseeing"
+              }
             }
           ],
           "grammar_reorder": [
@@ -4334,7 +4471,13 @@
             "background_glosses": []
           },
           "ab5c70561efdd7f9b0968986a85e519d4853319a9c94e4efcabd2621305217cc": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "見えます": "（在山顶上）A：从这里看得见海呢（句意：B：ええ、きれいですね。）。",
+              "見ます": "与「見ました」前面要用を。",
+              "見えません": "与B说的“真美”矛盾。",
+              "見ました": "「見ます」「見ました」前面要用を。"
+            }
           },
           "ebb582fa61dff0ec80ed51ae0d62a21beef3a866a896b60d70ab6f4891691e1e": {
             "background_glosses": []
@@ -4480,19 +4623,46 @@
             ]
           },
           "18c3c0e2ab21551de088252e05c434ace5aeee6eb37911f45a10255711e8247d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "寒いです": "（看着窗外）A：哇，下雪了呢（句意：B：ええ、今日は寒いですね。）。",
+              "暑いです": "意为“很热”，与下雪天相反。",
+              "寒いでした": "是错误变形（い形容词过去式应为「寒かったです」，且此处说眼下感受用非过去形）。",
+              "寒くて": "是连接后句的中顿形，不能直接加「ね」结句。"
+            }
           },
           "e7bc94173b92251b8c7897261236afd2a8cc832b1a8d4f64de34ff40b2c13e3e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だね": "A：这家店真安静啊（句意：B：うん、話しやすいね。）。",
+              "なね": "是错误接法（「な」只在修饰名词如「静かな店」时使用，不能接句末的「ね」）。",
+              "だか": "句末疑问不能说「だか」（普通体句末提问不保留「だ」，且此处是分享感受而非提问）。"
+            }
           },
           "10a95962d07c5f0fbb8b6077702ad815df23d31e100db10dde1aae61456490b3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "必要です": "A：因为明天下雪，需要带伞呢（句意：B：ええ、持って出かけましょう。）。",
+              "必要ではありません": "意为“不需要”，与下雪及带伞出门矛盾。",
+              "必要でした": "是过去式，不能用于谈论「明日」（明天）的事。"
+            }
           },
           "e725bad2c36fa4db632c0b5feaf6f6ea6edda6012f3c30e2076ce5ee20b10818": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ですね": "（给对方看照片）A：这是我昨天去的山（句意：B：わあ、きれいな山ですね。）。",
+              "ますね": "中的「ます」只能接在动词连用形后，不能接在名词「山」后。",
+              "なね": "是错误接法，名词后面不能接「な」结句。"
+            }
           },
           "038d8267737a570c8d14b2ed52bcac5ab168e5d8b2725876df6f5fe42477bd92": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "暖かかったです": "A：今天早上真冷啊（句意：B：ええ。でも、昼は暖かかったですね。）。",
+              "暖かいでした": "与「暖かくでした」都是错误变形（い形容词过去式要把词尾「い」变为「かった」再加「です」，不能直接加「でした」）。",
+              "寒かったです": "意为“很冷”，与转折词「でも」矛盾。",
+              "暖かくでした": "「暖かいでした」和「暖かくでした」都是错误变形（い形容词过去式要把词尾「い」变为「かった」再加「です」，不能直接加「でした」）。"
+            }
           },
           "83d4e0f868ec3efcd2ae1297ffe888640687fd59c7d52e91dc6192247e1dc016": {
             "background_glosses": [
@@ -4512,10 +4682,20 @@
                 "meaning": "天气",
                 "target_id": "word:jmdict:1438690:てんき:jmdict:1438690:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "ね": "句末接终助词「ね」，用来与对方分享“今天天气真好”的感受并寻求认同（句意：今天天气真好啊。）。",
+              "を": "（提示宾语）和「に」（提示时间、目的地或对象）都是接在名词后的格助词，不能接在句末「です」后面。",
+              "に": "「を」（提示宾语）和「に」（提示时间、目的地或对象）都是接在名词后的格助词，不能接在句末「です」后面。"
+            }
           },
           "bdf0deb49d0cbd8f6f71ab297b2d865b49f178a8e05527f9031a09b86fa333e8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ね": "句末接终助词「ね」，表示与听者共有眼前的感受、邀请对方认同（句意：这条路真安静呢。）。",
+              "を": "（宾语助词）和「に」（方向、时间或存在场所助词）只能接在名词等体言后，不能放在「静かです」句末。",
+              "に": "「を」（宾语助词）和「に」（方向、时间或存在场所助词）只能接在名词等体言后，不能放在「静かです」句末。"
+            }
           },
           "8e814699127d34c950aa14f93bfe944376c1a1ce6a5ea14b64dedfc9b2df5177": {
             "background_glosses": []
@@ -4564,7 +4744,39 @@
             "background_glosses": []
           },
           "feb80bd5dd3ef91107e57cd9310756bec505be894925812c00647ecbd4eceb6f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ね": "向对方确认共同知晓的事实、征求共鸣时，句末加终助词「ね」（句意：B：はい、そうです。）。",
+              "を": "格助词「を」用于标示他动词的直接宾语或移动经过的场所，与此处句法结构不符。",
+              "に": "格助词「に」主要标示具体时间点、存在位置、目的地或动作对象，不符合此处用法。",
+              "へ": "助词「へ」主要标示移动动作朝向的方向或目的地，不符合此处语法功能。"
+            }
+          },
+          "6f76a12f25ec7f7e1bcada2e4b5a1a76eedb40be538819a8fac7a056191c6468": {
+            "background_glosses": [],
+            "option_notes": {
+              "見えます": "（在山顶上）A：从这里看得见海呢（句意：B：ええ、きれいですね。）。",
+              "見ます": "与「見ました」前面要用を。",
+              "見えません": "与B说的“真美”矛盾。",
+              "見ました": "「見ます」「見ました」前面要用を。"
+            }
+          },
+          "8f6367e0a5be74c967745456cf8da3154ed4fdbe35f11267d3cc39696aa47302": {
+            "background_glosses": [],
+            "option_notes": {
+              "寒いです": "（看着窗外）A：哇，下雪了呢（句意：B：ええ、今日は寒いですね。）。",
+              "暑いです": "意为“很热”，与下雪天相反。",
+              "寒いでした": "是错误变形（い形容词过去式应为「寒かったです」，且此处说眼下感受用非过去形）。",
+              "寒くて": "是连接后句的中顿形，不能直接加「ね」结句。"
+            }
+          },
+          "959abbf419a909fb3601d047d260dcf6ef3b4b9a125592c20e14f56d2bd7915c": {
+            "background_glosses": [],
+            "option_notes": {
+              "ですね": "（给对方看照片）A：这是我昨天去的山（句意：B：わあ、きれいな山ですね。）。",
+              "ますね": "中的「ます」只能接在动词连用形后，不能接在名词「山」后。",
+              "なね": "是错误接法，名词后面不能接「な」结句。"
+            }
           }
         },
         "history": {

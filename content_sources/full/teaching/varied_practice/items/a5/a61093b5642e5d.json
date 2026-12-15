@@ -734,6 +734,39 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "喂（打电话）",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "もしもし",
+              "accepted_answers": [
+                "もしもし",
+                "もしもし"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "もしもし（もしもし）\n寒暄语。「もしもし」表示“喂”，接听或拨打电话时说，接着报自己的名字；当面叫住陌生人时也可以用，但较少。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:c20891e71389857480d921c76452d7e4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "喂（打电话）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_meaning": [
@@ -1008,6 +1041,171 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "A：もしもし、駅の受付ですか。\nB：はい、そうです。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "喂（打电话时）",
+              "choices": [
+                "喂（打电话时）",
+                "打扰了",
+                "请稍等",
+                "劳驾"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：もしもし、駅の受付ですか。\nB：はい、そうです。\nA：喂，是车站服务台吗？B：是的。\nもしもし 是电话里的“喂”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:dc3f36125447751b8cfa38d47f14126c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "もしもし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1588060:うけつけ:jmdict:1588060:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "もしもし？もしもし？",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "对方听不到你的声音",
+              "choices": [
+                "对方听不到你的声音",
+                "对方要挂电话了",
+                "对方在叫服务员",
+                "对方在道歉"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "もしもし？もしもし？\n喂？喂？\nもしもし 上扬着重复，是在确认对方还在不在、听不听得到。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:9433c9a3d7758bf2888f46a014b8121a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "もしもし"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "phone_call"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "喂（打电话）",
+              "choices": [
+                "喂（打电话）",
+                "匆忙；临时",
+                "减少",
+                "注意到；察觉"
+              ],
+              "feedback": "喂，你现在有时间吗？\n寒暄语。「もしもし」表示“喂”，接听或拨打电话时说，接着报自己的名字；当面叫住陌生人时也可以用，但较少。",
+              "audio_text": "もしもし",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "喂（打电话）": "录音播放的是「もしもし」，在本课中意为「喂（打电话）」。",
+                "匆忙；临时": "「匆忙；临时」在日语里读作「急遽（きゅうきょ）」，不是录音播放的「もしもし」。",
+                "减少": "「减少」在日语里读作「減る（へる）」，不是录音播放的「もしもし」。",
+                "注意到；察觉": "「注意到；察觉」在日语里读作「気づく（きづく）」，不是录音播放的「もしもし」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:e01f477746813f58feb3db5d67df6373",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "喂（打电话）",
+              "choices": [
+                "喂（打电话）",
+                "匆忙；临时",
+                "减少",
+                "注意到；察觉"
+              ],
+              "feedback": "喂，你现在有时间吗？\n寒暄语。「もしもし」表示“喂”，接听或拨打电话时说，接着报自己的名字；当面叫住陌生人时也可以用，但较少。",
+              "audio_text": "もしもし",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:e01f477746813f58feb3db5d67df6373",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1113,6 +1311,39 @@
           },
           "6ea640773cda1d7ebfd30b843b6e6aa7af9a73bcf14716dfba6cb874d087c724": {
             "background_glosses": []
+          },
+          "5a909d27ee4cc5259863cefa337bdf924e234bf5b7d038f87ba39e0166e4cdae": {
+            "background_glosses": []
+          },
+          "9d36260421334d2ed2b0eda0bf7cfd4b2014a5fc1b24d3cb02e4bd26e4cf0df7": {
+            "background_glosses": []
+          },
+          "81df1d65355875c62eed86a6a4168327cb7c7ff46f2c73e4ca15fa0cc7fa1d4e": {
+            "background_glosses": [],
+            "option_notes": {
+              "喂（打电话）": "录音播放的是「もしもし」，在本课中意为「喂（打电话）」。",
+              "匆忙；临时": "在日语里读作「急遽（きゅうきょ）」，不是录音播放的「もしもし」。",
+              "减少": "在日语里读作「減る（へる）」，不是录音播放的「もしもし」。",
+              "注意到；察觉": "在日语里读作「気づく（きづく）」，不是录音播放的「もしもし」。"
+            }
+          },
+          "2c9da1f70d663a85efd6f2fd21708f62b48e8149189b79a7783f113982838e1a": {
+            "background_glosses": [],
+            "option_notes": {
+              "喂（打电话时）": "句中 A 给车站服务台打电话开口说「もしもし」，这是日语电话里专用的“喂”。",
+              "打扰了": "进门或打扰别人常说「お邪魔します」或「失礼します」，并非电话开场词「もしもし」。",
+              "请稍等": "请对方稍等应说「ちょっと待ってください」，与接通电话说的「もしもし」不同。",
+              "劳驾": "搭话或劳驾别人常说「すみません」，而「もしもし」仅用于打电话场合。"
+            }
+          },
+          "226bcb53a167a57535ce40681dca2518f30580c5f02b0ef063cbddcd7596ed1c": {
+            "background_glosses": [],
+            "option_notes": {
+              "对方听不到你的声音": "电话里升调连问两声「もしもし？」，是在确认线路是否畅通、对方能否听到声音。",
+              "对方要挂电话了": "准备挂电话通常会说「失礼します」或「じゃあね」，不会用升调反复叫「もしもし？」。",
+              "对方在叫服务员": "在店里呼叫服务员一般说「すみません」，「もしもし」只用在打电话时。",
+              "对方在道歉": "表达道歉应说「すみません」或「ごめんなさい」，「もしもし」没有致歉之意。"
+            }
           }
         }
       }

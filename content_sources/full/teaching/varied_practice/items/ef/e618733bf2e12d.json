@@ -709,6 +709,41 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：先生は大学にいます。\nB：はい、わかりました。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "明白了；好的（接受指示）",
+              "choices": [
+                "明白了；好的（接受指示）",
+                "晚安（家人、朋友之间的随意说法）",
+                "加油！（鼓励对方）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "晚安（家人、朋友之间的随意说法）": "“晚安”要说「おやすみ」，而 B 听完老师的位置说明后回「わかりました」表示“明白了”。",
+                "加油！（鼓励对方）": "鼓励别人说「頑張ってください」，此句是在听取对方说明或指示后回应“好的，知道了”。",
+                "明白了；好的（接受指示）": "听完对方的说明或请求并理解接受时，用「はい、わかりました」。"
+              },
+              "feedback": "A：先生は大学にいます。\nB：はい、わかりました。\nA：老师在大学里。B：好的，明白了。\n听完对方的说明或请求并理解接受时，用「はい、わかりました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:702d6d19f1170555fd552bf62b52742e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 24,
+                    "quote": "わかりました"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1053,7 +1088,13 @@
             "background_glosses": []
           },
           "df0e1abc120937dbcadf6b10b73ad90881d408ebc971dcfdce0ee9714c04c72f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "わかりました": "A：名字写在这里（句意：B：わかりました。）。",
+              "大丈夫ですか": "是关心别人“没事吧？”的问句。",
+              "やった": "是欢呼“太棒了！”，「おかえり」是迎接回家的人“你回来啦”，都不能用来答应说明。",
+              "おかえり": "「やった」是欢呼“太棒了！”，「おかえり」是迎接回家的人“你回来啦”，都不能用来答应说明。"
+            }
           },
           "39b61c26ef9641fef3c988133ea00dad1e2e52c248f4b7c9942a451391b62cc1": {
             "background_glosses": [],
@@ -1070,7 +1111,13 @@
             "background_glosses": []
           },
           "fe6e540700bb0dc80b27c29243a1f72543e911547d9e523a14b97fad4e14fbe6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "はい、わかりました。": "A：明天的考试请用铅笔写（句意：B：はい、わかりました。）。",
+              "はい、どうぞ。": "接续或词形不符合「わかりました」（明白了；好的（接受指示）），此处正确形式为「はい、わかりました。」。",
+              "はい、そうですか。": "对应「そうですか」（是吗；这样啊（听到新消息时）），与本句语法或语境不符。",
+              "はい、わかります。": "接续或词形不符合「わかりました」（明白了；好的（接受指示）），此处正确形式为「はい、わかりました。」。"
+            }
           },
           "b0be9917ead162a48aab1ed015c143a142e6828bc9ae99a9e5745d7d3608c08c": {
             "background_glosses": [],
@@ -1091,6 +1138,9 @@
             "background_glosses": []
           },
           "9d96b87a6d15c5f952d10ea6637b1520a9a2da3084d8a6c0bb38cc81446f6b17": {
+            "background_glosses": []
+          },
+          "ee6b192bb506c70594114afbc17927eba046d1c6aec3d5a86cfef18a2a5a0509": {
             "background_glosses": []
           }
         },

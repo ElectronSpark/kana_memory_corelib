@@ -3898,6 +3898,74 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "水（　）飲みます。",
+              "task": "补全句子：喝水。",
+              "answer": "を",
+              "choices": [
+                "を",
+                "へ",
+                "から"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "水を飲みます。\n喝水。\n「水」是动作「飲みます」直接饮用的对象，用「を」标明。\n「へ」标移动方向，不能接在饮品后；「から」表起点或来源（如“从瓶子里”），不能直接标喝进去的液体本身。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:28223589e309a7c73e4a88f29c172e77",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 4,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "窓（　）閉めます。",
+              "task": "补全句子：关窗户。",
+              "answer": "を",
+              "choices": [
+                "を",
+                "で",
+                "に"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "窓を閉めます。\n关窗户。\n「窓」是他动词「閉めます」直接作用的对象，用「を」标明。\n「で」表动作发生的场所或使用的工具，不标被关上的窗户；「に」标时间点或目的地，不能标「閉めます」的直接宾语。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9bab0a1eb15ca7d01be4ab02ebd3ff3d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 4,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1508590:しめる:jmdict:1508590:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_reorder": [
@@ -6158,6 +6226,67 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "私は新しい自転車がほしいです。",
+              "task": "把「ほしいです」换成「買いました」（注意调整助词），写出改后的整句。",
+              "answer": "私は新しい自転車を買いました",
+              "accepted_answers": [
+                "私は新しい自転車を買いました",
+                "わたしはあたらしいじてんしゃをかいました",
+                "私は新しい自転車をかいました",
+                "私は新しいじてんしゃを買いました",
+                "私は新しいじてんしゃをかいました",
+                "私はあたらしい自転車を買いました",
+                "私はあたらしい自転車をかいました",
+                "私はあたらしいじてんしゃを買いました",
+                "私はあたらしいじてんしゃをかいました",
+                "わたしは新しい自転車を買いました",
+                "わたしは新しい自転車をかいました",
+                "わたしは新しいじてんしゃを買いました",
+                "わたしは新しいじてんしゃをかいました",
+                "わたしはあたらしい自転車を買いました",
+                "わたしはあたらしい自転車をかいました",
+                "わたしはあたらしいじてんしゃを買いました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "私は新しい自転車を買いました。\n我买了一辆新自行车。\n「ほしい」的对象用が；换成动作动词「買う」以后，买的东西要改用を：「自転車を買いました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:ec65011bf8ee19f1179f50089c6beb80",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "私は新しい自転車がほしいです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:desire:hoshii",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1318290:じてんしゃ:jmdict:1318290:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "store_shopping"
+              }
             }
           ]
         },
@@ -6710,7 +6839,12 @@
                 "meaning": "书",
                 "target_id": "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "を": "A：今天买什么？B：买书（句意：B：本を買います。）。",
+              "へ": "标移动的方向（去某地），不能标买的物品。",
+              "から": "表起点、来源或先后顺序（“从……”），不能用来单纯标明所买的物品本身以回答「何を買いますか」。"
+            }
           },
           "83f642614c360c8213934fdeea8b2de9378fa312e45ac4affa464a6b52d5e598": {
             "background_glosses": [
@@ -6722,31 +6856,69 @@
                 "meaning": "窗户",
                 "target_id": "word:jmdict:1401400:まど:jmdict:1401400:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "を": "他动词「開けて」表示打开，「窓」是直接被打开的对象，用「を」标明（句意：请把窗户打开。）。",
+              "へ": "标移动前往的方向，不能标被打开的物品。",
+              "から": "表起点或顺序（“从……”），不标打开的直接宾语。"
+            }
           },
           "a3653f3ecadcc8bf46452bcb4d70238953fc893188a965ddc6fac7c1b772e079": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "を": "「日本語」是动作「読みます」直接阅读的内容对象，用「を」标明（句意：我读一点日语。）。",
+              "が": "标主语，在本句陈述动作时会误把“日语”当成阅读者。",
+              "に": "标时间、目的地或接收者。",
+              "と": "表同伴或引用，都不能标读的语言内容。"
+            }
           },
           "d85d14f42ff9a6c6ca486697020227f6f4300a1fb846eb83f4782e303483a7c2": {
             "background_glosses": []
           },
           "a7f1dffde8b0f6227dd336352c026180adab3dd0cca7160e075ac752561fda53": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "を": "点单或索要物品时，用「名詞＋を＋ください」标明想要对方给的东西，这里填「を」（句意：不好意思，请给我两杯茶。）。",
+              "が": "用于「お茶がほしいです」，「ください」前必须用「を」不用「が」。",
+              "で": "表场所或手段。",
+              "に": "标时间或目的地，都不能标点单的物品。"
+            }
           },
           "e529b6b90e1d1f25aa23fbaf8c2e02b3db74c352e1065606648b69e729f962a0": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "を": "「顔」是动作「洗います」直接清洗的对象，用「を」标明（句意：每天早上洗脸。）。",
+              "が": "标主语，填进去会变成“脸自己在洗（别的东西）”。",
+              "に": "标时间点或到达处，不能标清洗的部位。"
+            }
           },
           "b2f34ac172ab42b28df34a2a9b09796112adec22b57db4d3e4e833237048f1ce": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "を": "句中「先生は」是看的人，「名前」是「見ました」观看的对象，用「を」标明（句意：老师看了名字。）。",
+              "が": "标主语，与「見ました」搭配不标观看的宾语。",
+              "で": "表观看的场所或工具手段，不能标被看的东西。"
+            }
           },
           "c53444675e86b104df7b7f2a4d42f461ae1711ad568e30ccd1ab504dc5724bdd": {
             "background_glosses": []
           },
           "8b90abfa1d1ac391140529fc94495feda74ac9ddb10950deb1ae384e174e62a9": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "を": "前一句陈述“写名字”，「名前」是「書きます」直接书写的内容，用「を」标明（后一句改用「は」表对比）（句意：我写名字，不写日语。）。",
+              "が": "标主语，不能标「書きます」书写的内容。",
+              "に": "接「書く」表写字落笔的位置（如写在纸上），不标写的文字内容。"
+            }
           },
           "c31495b46a8129a27264ba20faf79f25bc9f1503042f75145ea5ad6fc0c2540f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "を": "A：谁来写？B：店员写名字（句意：B：店員が名前を書きます。）。",
+              "が": "已用于标主语「店員」，不能再标宾语。",
+              "に": "标写上去的地方（如本子上）而非写的内容。",
+              "で": "表场所或用什么笔写，不标名字。"
+            }
           },
           "c1127bb4333da0cd42a9997f31a6e5b3570daadecb9713aa5239f927083ca614": {
             "background_glosses": [
@@ -6877,6 +7049,59 @@
           },
           "af882cf390091f264a6539d493e4fdeac1fac747b4ddfd6e611a7e7e1fdc642d": {
             "background_glosses": []
+          },
+          "5e89cf73d2c99763a769ac607f4d5efc655fef428c52892b7e84d365cc69c8c6": {
+            "background_glosses": []
+          },
+          "2f3da3122ef0342af24b27684f1bb48d10b1b87246375050d54700279456a877": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 1,
+                "surface": "水",
+                "reading": "みず",
+                "meaning": "水（尤指凉水）",
+                "target_id": "word:jmdict:1371260:みず:jmdict:1371260:sense:1"
+              },
+              {
+                "start": 4,
+                "end": 8,
+                "surface": "飲みます",
+                "reading": "のみます",
+                "meaning": "喝",
+                "target_id": "word:jmdict:1169870:のむ:jmdict:1169870:sense:1"
+              }
+            ],
+            "option_notes": {
+              "を": "「水」是动作「飲みます」直接饮用的对象，用「を」标明（句意：喝水。）。",
+              "へ": "标移动方向，不能接在饮品后。",
+              "から": "表起点或来源（如“从瓶子里”），不能直接标喝进去的液体本身。"
+            }
+          },
+          "86886497a883622692edfe7883acf8879bb9cfa3c4c8b065bfe3f88977b822fa": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 1,
+                "surface": "窓",
+                "reading": "まど",
+                "meaning": "窗户",
+                "target_id": "word:jmdict:1401400:まど:jmdict:1401400:sense:1"
+              },
+              {
+                "start": 4,
+                "end": 8,
+                "surface": "閉めます",
+                "reading": "しめます",
+                "meaning": "关上（门窗等）",
+                "target_id": "word:jmdict:1508590:しめる:jmdict:1508590:sense:1"
+              }
+            ],
+            "option_notes": {
+              "を": "「窓」是他动词「閉めます」直接作用的对象，用「を」标明（句意：关窗户。）。",
+              "で": "表动作发生的场所或使用的工具，不标被关上的窗户。",
+              "に": "标时间点或目的地，不能标「閉めます」的直接宾语。"
+            }
           }
         },
         "history": {

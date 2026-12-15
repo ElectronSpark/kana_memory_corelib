@@ -874,6 +874,48 @@
                 "reviewed": true,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "A：学生ですか。\nB：はい、（　）。",
+              "task": "文脈で選ぶ",
+              "answer": "そうです",
+              "choices": [
+                "そうです",
+                "いいえ",
+                "はい",
+                "私"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：学生ですか。\nB：はい、そうです。\n在「はい」之后用「そうです」（是那样／是的）简洁确认名词疑问句，不必重复名词。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:2b169d95679c692b3421b1f8f9aaf982",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -1067,6 +1109,44 @@
                     "start": 0,
                     "end": 14,
                     "quote": "是的；是那样\n对，是我的书。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "是的；是那样（四个假名）",
+              "task": "写出本课单词，用假名作答。",
+              "answer": "そうです",
+              "accepted_answers": [
+                "そうです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "そうです（そうです）\n固定表达。「そうです」表示“是的、是那样”，用于肯定对方的判断，常接在「はい」之后；疑问「そうですか」表示“是吗”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:66b560ab47d62a32d9f46e1ce7468a95",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "是的；是那样（四个假名）"
                   }
                 ],
                 "background_ids": [],
@@ -1304,6 +1384,130 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "A：すみません、ここは出口ですか。\nB：はい、そうです。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "是的，就是这里",
+              "choices": [
+                "是的，就是这里",
+                "这样啊",
+                "不对",
+                "请稍等"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：すみません、ここは出口ですか。\nB：はい、そうです。\nA：请问，这里是出口吗？B：是的，没错。\nそうです 是确认“是的”。“这样啊”是そうですか。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:52ea5199820d951431ec10b3f79cf7bf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 27,
+                    "quote": "そうです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "是的；是那样",
+              "choices": [
+                "是的；是那样",
+                "恭喜（随便）",
+                "平等",
+                "坏；不好"
+              ],
+              "feedback": "是的，没错。\n固定表达。「そうです」表示“是的、是那样”，用于肯定对方的判断，常接在「はい」之后；疑问「そうですか」表示“是吗”。",
+              "audio_text": "そうです",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "是的；是那样": "录音播放的是「そうです」，在本课中意为「是的；是那样」。",
+                "恭喜（随便）": "「恭喜（随便）」在日语里读作「おめでとう」，不是录音播放的「そうです」。",
+                "平等": "「平等」在日语里读作「平等（びょうどう）」，不是录音播放的「そうです」。",
+                "坏；不好": "「坏；不好」在日语里读作「悪い（わるい）」，不是录音播放的「そうです」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:87c5d3eec5ebb4d62528859ccc71b644",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "是的；是那样",
+              "choices": [
+                "是的；是那样",
+                "恭喜（随便）",
+                "平等",
+                "坏；不好"
+              ],
+              "feedback": "是的，没错。\n固定表达。「そうです」表示“是的、是那样”，用于肯定对方的判断，常接在「はい」之后；疑问「そうですか」表示“是吗”。",
+              "audio_text": "そうです",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:87c5d3eec5ebb4d62528859ccc71b644",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1427,6 +1631,39 @@
           },
           "4ac40993b8b57d20d45a0c4b06beaa7631dc52e370af28781e1052230cc6c059": {
             "background_glosses": []
+          },
+          "34f92a1d5f4c5bcdbe260d7a9fc90c1d7e4fcd5875360270d39d48c8de783215": {
+            "background_glosses": []
+          },
+          "1a1fd25d1943a3e17e9569994a657dd904e100c5cbabb8eb40d535ad5e81fb26": {
+            "background_glosses": []
+          },
+          "95556049c7f0a0b0f607d09467e33efae700cd009051825dcc610d6aa114e1e0": {
+            "background_glosses": [],
+            "option_notes": {
+              "是的；是那样": "录音播放的是「そうです」，在本课中意为「是的；是那样」。",
+              "恭喜（随便）": "在日语里读作「おめでとう」，不是录音播放的「そうです」。",
+              "平等": "在日语里读作「平等（びょうどう）」，不是录音播放的「そうです」。",
+              "坏；不好": "在日语里读作「悪い（わるい）」，不是录音播放的「そうです」。"
+            }
+          },
+          "248f13f3aec8e6b9d14190e2e7019831011da83de3fdd5cefb058aac869e6db0": {
+            "background_glosses": [],
+            "option_notes": {
+              "是的，就是这里": "「そうです」用来肯定对方的判断，句中站务员配合「はい」回答对方的询问，意为“是的，就是这里”。",
+              "这样啊": "听到新信息时感叹“这样啊”要加疑问助词说「そうですか」，而句中是肯定句「そうです」。",
+              "不对": "否定对方说法应说「いいえ、ちがいます」，与肯定回答「はい、そうです」相反。",
+              "请稍等": "请对方等待应说「ちょっと待ってください」，并非肯定确认用的「そうです」。"
+            }
+          },
+          "bebc57bab59382ecac0e34ff50dcb3af5c54b75e9cd44bf30f07f839a7c548e9": {
+            "background_glosses": [],
+            "option_notes": {
+              "そうです": "与「はい」搭配构成「はい、そうです」，礼貌确认对方所问属实。",
+              "いいえ": "否定应答词“不”，与前面的「はい」直接冲突。",
+              "はい": "句首已说过「はい」，句尾谓语位要用「そうです」。",
+              "私": "单放代词「私」缺少「です」且语义不是“是的”。"
+            }
           }
         }
       }

@@ -822,6 +822,78 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "本",
+              "task": "本课义项：书；书籍。写出本课所学的假名读法。",
+              "answer": "ほん",
+              "accepted_answers": [
+                "ほん"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "本：ほん。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:376839bd1291435510a7e3db681526d8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "本"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "私の本はここです。",
+              "task": "只写句中「本」在本课中的假名读法，不必写整句。",
+              "answer": "ほん",
+              "accepted_answers": [
+                "ほん"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "本：ほん。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:7b01061ab5afeafe727e3fa8d8523ce5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 3,
+                    "quote": "本"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -3296,6 +3368,91 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "これはほんです。",
+              "task": "选出标记词的写法。",
+              "answer": "本",
+              "choices": [
+                "本",
+                "何",
+                "私",
+                "先生"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "これは本です。\n这是书。\n日语表示“书、书籍”读作「ほん」，汉字写作「本」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:744dbe822787317c850fe9f7bceb68fa",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 5,
+                    "quote": "ほん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "prompt": "それはほんですか。",
+              "task": "选出标记词的写法。",
+              "answer": "本",
+              "choices": [
+                "本",
+                "何",
+                "私",
+                "学生"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "それは本ですか。\n那是书吗？\n句中表示“书”的「ほん」写作「本」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:6b26076f25554ec4b0c8547f8d41afac",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 5,
+                    "quote": "ほん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -3632,6 +3789,82 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "书；书籍",
+              "choices": [
+                "书；书籍",
+                "周；星期这一时间单位",
+                "雨",
+                "公园"
+              ],
+              "feedback": "这是书。\n本课指书籍，不是细长物数量后缀「〜本」。",
+              "audio_text": "ほん",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "书；书籍": "录音播放的是「本（ほん）」，在本课中意为「书；书籍」。",
+                "周；星期这一时间单位": "「周；星期这一时间单位」在日语里读作「週（しゅう）」，不是录音播放的「ほん」。",
+                "雨": "「雨」在日语里读作「雨（あめ）」，不是录音播放的「ほん」。",
+                "公园": "「公园」在日语里读作「公園（こうえん）」，不是录音播放的「ほん」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:db7de570e7e3f135faf18d446fea172d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "书；书籍",
+              "choices": [
+                "书；书籍",
+                "周；星期这一时间单位",
+                "雨",
+                "公园"
+              ],
+              "feedback": "这是书。\n本课指书籍，不是细长物数量后缀「〜本」。",
+              "audio_text": "ほん",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:db7de570e7e3f135faf18d446fea172d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -3807,10 +4040,22 @@
             "background_glosses": []
           },
           "67cda5bc7843f69570bb20f76656c7b7dc8ae514b5f2d2855d186513cd762e35": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "书；书籍": "昨日、本を読みました。 昨天读了书。 「本」＝书；面包是「パン」，钱包是「財布」，学校是「学校」。",
+              "面包": "在日语里通常说「パン」，不是本句中的「本（ほん）」。",
+              "钱包": "在日语里通常说「財布（さいふ）」，不是本句中的「本（ほん）」。",
+              "学校": "在日语里通常说「学校（がっこう）」，不是本句中的「本（ほん）」。"
+            }
           },
           "a70f0bb3f30ff569e90278d57ea6aeaf22c21af495eccde2b2266a1e4d4fc40d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "书；书籍": "田中さんは、本を書きます。 田中写书。 「本」＝书；日语是「日本語」，朋友是「友達」，早上是「朝」。",
+              "日语": "在日语里通常说「日本語（にほんご）」，不是本句中的「本（ほん）」。",
+              "朋友": "在日语里通常说「友達（ともだち）」，不是本句中的「本（ほん）」。",
+              "早上": "在日语里通常说「朝（あさ）」，不是本句中的「本（ほん）」。"
+            }
           },
           "9e88941bc5b8d5620747886c7931ac83401225640fa5fb8d22b8344c87c7a9a4": {
             "background_glosses": []
@@ -3988,6 +4233,42 @@
           },
           "f94aab4621467df5588235564abf6de6853728708e999252b4c4c9d23ce34ce2": {
             "background_glosses": []
+          },
+          "6cc1cb8455fcb878576593b67455ef18ea8f7fbde996e54bde0ea5583d2333ed": {
+            "background_glosses": []
+          },
+          "130814ff318f6ceaa69ce7e845102925630ad90fc40838430d6719ee623e2a52": {
+            "background_glosses": []
+          },
+          "3b40ff035d1da871737d993a1ed6c6a4b9cc4ee42fc6c9371c82b782d0511c53": {
+            "background_glosses": []
+          },
+          "ac2e23b825ba0cc6f34c4257f90b03d65dd923fc74d5cd5dd1f17822e902c9d5": {
+            "background_glosses": [],
+            "option_notes": {
+              "书；书籍": "录音播放的是「本（ほん）」，在本课中意为「书；书籍」。",
+              "周；星期这一时间单位": "在日语里读作「週（しゅう）」，不是录音播放的「ほん」。",
+              "雨": "在日语里读作「雨（あめ）」，不是录音播放的「ほん」。",
+              "公园": "在日语里读作「公園（こうえん）」，不是录音播放的「ほん」。"
+            }
+          },
+          "1e6046c29960176dc96ba0b1cf2326343be003171898b1d07b0063cd34bdf6fe": {
+            "background_glosses": [],
+            "option_notes": {
+              "本": "正确：表示“书”的「ほん」汉字写作「本」。",
+              "何": "读作「なん」（什么），不是「ほん」。",
+              "私": "读作「わたし」（我），不是「ほん」。",
+              "先生": "读作「せんせい」（老师），不是「ほん」。"
+            }
+          },
+          "8f9ab63d5cea6879afe7b4f9e912ca4b2275005a7e2e1b281c5897eae752e5d1": {
+            "background_glosses": [],
+            "option_notes": {
+              "本": "正确：表示“书”的「ほん」写作「本」。",
+              "何": "读作「なん」（什么），不是「ほん」。",
+              "私": "读作「わたし」（我），不是「ほん」。",
+              "学生": "读作「がくせい」（学生），不是「ほん」。"
+            }
           }
         }
       }

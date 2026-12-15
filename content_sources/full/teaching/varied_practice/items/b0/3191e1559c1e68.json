@@ -852,6 +852,77 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "勉強",
+              "task": "本课义项：学习。写出本课所学的假名读法。",
+              "answer": "べんきょう",
+              "accepted_answers": [
+                "べんきょう"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "勉強：べんきょう。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:ad6bb51e2a135a96984ad58133e0f060",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "勉強"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "夜、家で勉強します。",
+              "task": "只写句中「勉強」在本课中的假名读法，不必写整句。",
+              "answer": "べんきょう",
+              "accepted_answers": [
+                "べんきょう"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "勉強：べんきょう。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:5b1f0bc412c969ae76e8bd27eae797dd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "勉強"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -3238,6 +3309,39 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "学习",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "勉強",
+              "accepted_answers": [
+                "勉強",
+                "べんきょう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "勉強（べんきょう）\n名词，可接する。「日本語を勉強する」表示“学习日语”；不是中文“勉强”的通常含义。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:ef5560a4e099dc31212f513d8adfa28a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "学习"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_zh_ja_contrast": [
@@ -3325,6 +3429,170 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "毎日、図書館で日本語を勉強します。",
+              "task": "选出整句的意思。",
+              "answer": "每天在图书馆学习日语。",
+              "choices": [
+                "每天在图书馆学习日语。",
+                "每天在图书馆勉强应付日语。",
+                "每天在图书馆借日语书。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "每天在图书馆勉强应付日语。": "误把「勉強」按中文字面直译为“勉强、凑合”，在日语里「勉強する」专指认真学习。",
+                "每天在图书馆借日语书。": "句中动词是「勉強します」（学习），并非“借书”，注意不要仅凭“图书馆”猜测句意。",
+                "每天在图书馆学习日语。": "日语「勉強」专指“学习”，不表示中文“勉强、凑合”。"
+              },
+              "feedback": "毎日、図書館で日本語を勉強します。\n每天在图书馆学习日语。\n日语「勉強」专指“学习”，不表示中文“勉强、凑合”。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:41f218fe7d36c1e6a6952a5657cb5b61",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 13,
+                    "quote": "勉強"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "昨日、家で少し日本語を勉強しました。",
+              "task": "选出整句的意思。",
+              "answer": "昨天在家稍微学习了一会儿日语。",
+              "choices": [
+                "昨天在家稍微学习了一会儿日语。",
+                "昨天在家有点勉强地说了日语。",
+                "昨天在家稍微看了一点日语书。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "昨天在家有点勉强地说了日语。": "中文“勉强”字面直译陷阱；日语「勉強しました」表示“学习了”，不是不情愿或勉强。",
+                "昨天在家稍微看了一点日语书。": "语境邻近干扰项；句中没有提到“看书”，「勉強しました」明确表达“学习”这一动作。",
+                "昨天在家稍微学习了一会儿日语。": "日语「勉強しました」表示“学习了”，不是“勉强”。"
+              },
+              "feedback": "昨日、家で少し日本語を勉強しました。\n昨天在家稍微学习了一会儿日语。\n日语「勉強しました」表示“学习了”，不是“勉强”。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:8b1cc5a991636f8e15dd273b3f186cbe",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 13,
+                    "quote": "勉強"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "学习",
+              "choices": [
+                "学习",
+                "大学",
+                "学生",
+                "名字；姓名"
+              ],
+              "feedback": "每晚学习日语。\n名词，可接する。「日本語を勉強する」表示“学习日语”；不是中文“勉强”的通常含义。",
+              "audio_text": "べんきょう",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "学习": "录音播放的是「勉強（べんきょう）」，在本课中意为「学习」。",
+                "大学": "「大学」在日语里读作「大学（だいがく）」，不是录音播放的「べんきょう」。",
+                "学生": "「学生」在日语里读作「学生（がくせい）」，不是录音播放的「べんきょう」。",
+                "名字；姓名": "「名字；姓名」在日语里读作「名前（なまえ）」，不是录音播放的「べんきょう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:6b45330b5f404a323c373d0781b4a2c8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "学习",
+              "choices": [
+                "学习",
+                "大学",
+                "学生",
+                "名字；姓名"
+              ],
+              "feedback": "每晚学习日语。\n名词，可接する。「日本語を勉強する」表示“学习日语”；不是中文“勉强”的通常含义。",
+              "audio_text": "べんきょう",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:6b45330b5f404a323c373d0781b4a2c8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ]
@@ -3704,6 +3972,33 @@
           },
           "40c5106d73e47a3f024ecfc7399f268c7bc377b06ff1e4d3e7c40c3a19cd0ba5": {
             "background_glosses": []
+          },
+          "3fdf1ac077fa250f4e86bd649a63071df250d5153e3d829a9a0532e7d7a92e0a": {
+            "background_glosses": []
+          },
+          "6ea49ce0e149839c9d750da0fc2e1200a149cf8be36679c8c71e93fe325920e1": {
+            "background_glosses": []
+          },
+          "d4997c81bbc1881c8de62cdef77c80fcf7955ec22c1667288e2460baeb0a4945": {
+            "background_glosses": []
+          },
+          "effd846383a124f7b069ad52073c26acc5866e6832e78b047fab91368e3b54f1": {
+            "background_glosses": []
+          },
+          "66adf1001985a825f31b1eac53827fef62b14ba342b2c02a2d941b7f80a9da52": {
+            "background_glosses": []
+          },
+          "dc7f364aab5b2ac339f180d9a2c3440b1ff2b456dcc4c2963c534235b6cf605e": {
+            "background_glosses": []
+          },
+          "4920fff34277d2ba396692f244b8c01de4499d450e9c6abcb1b74283f850d222": {
+            "background_glosses": [],
+            "option_notes": {
+              "学习": "录音播放的是「勉強（べんきょう）」，在本课中意为「学习」。",
+              "大学": "在日语里读作「大学（だいがく）」，不是录音播放的「べんきょう」。",
+              "学生": "在日语里读作「学生（がくせい）」，不是录音播放的「べんきょう」。",
+              "名字；姓名": "在日语里读作「名前（なまえ）」，不是录音播放的「べんきょう」。"
+            }
           }
         },
         "history": {

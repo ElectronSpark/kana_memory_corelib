@@ -214,6 +214,107 @@
                 "reviewed": true,
                 "scenario_id": "judge_boss_inappropriate"
               }
+            },
+            {
+              "prompt": "今は誰とも話したくないんだ。ほっといて！",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "情绪低落不想被打扰，说“别管我、让我静静”",
+              "choices": [
+                "情绪低落不想被打扰，说“别管我、让我静静”",
+                "热情地邀请大家现在立刻来陪自己聊天",
+                "礼貌地请老师过来帮忙解答问题"
+              ],
+              "feedback": "今は誰とも話したくないんだ。ほっといて！\n我现在谁也不想聊。别管我！\n「ほっといて！」由「放っておいて」缩约而来，意为“别管我、让我静静”。",
+              "safe": true,
+              "option_notes": {
+                "情绪低落不想被打扰，说“别管我、让我静静”": "前句说「誰とも話したくないんだ」（现在谁也不想聊），紧接「ほっといて！」表示“别管我！”。",
+                "热情地邀请大家现在立刻来陪自己聊天": "前句明明写着「話したくない」（不想说话），是推开别人而非邀人聊天。",
+                "礼貌地请老师过来帮忙解答问题": "「ほっといて」既不是请人帮忙，也不能用在面对老师的礼貌场合。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:w62:ece132c879a57bb4b69bcc09",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 19,
+                    "quote": "ほっといて"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:toku",
+                  "grammar:desire:tai",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_to:companionship",
+                  "grammar:plain:copula",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:hottoite"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "試験に失敗したから、一人でいたいんだ。ほっといて！",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "考砸难受想独处时喊出“别管我！”",
+              "choices": [
+                "考砸难受想独处时喊出“别管我！”",
+                "高兴地告诉同伴自己考试拿了第一名",
+                "提醒朋友赶紧去把教室门锁好"
+              ],
+              "feedback": "試験に失敗したから、一人でいたいんだ。ほっといて！\n因为考试考砸了，我想一个人待着。别管我！\n考试失败或受挫想静一静时，对亲近人常说「ほっといて！」。",
+              "safe": true,
+              "option_notes": {
+                "考砸难受想独处时喊出“别管我！”": "「試験に失敗した」（考试考砸了）加上「一人でいたい」（想一个人待着），正是「ほっといて！」的经典场景。",
+                "高兴地告诉同伴自己考试拿了第一名": "「失敗した」明确是考试失利，语气难过抗拒而非高兴炫耀。",
+                "提醒朋友赶紧去把教室门锁好": "这里不是嘱咐对方锁门，“别管我”是让对方别来打扰自己。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:w62:c8fb0b31281af7571edfd995",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 24,
+                    "quote": "ほっといて"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:toku",
+                  "grammar:desire:tai",
+                  "grammar:existence:aru_iru",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_ni:existence",
+                  "grammar:plain:copula",
+                  "grammar:reason:kara",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:ta",
+                  "word:jmdict:1312350:しけん:jmdict:1312350:sense:1",
+                  "word:jmdict:1320140:しっぱい:jmdict:1320140:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:hottoite"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_cloze": [
@@ -541,6 +642,12 @@
             "background_glosses": []
           },
           "576488adc99bb0708aae6983bdb4f621212146b993dfe8a1d906a3397b04912e": {
+            "background_glosses": []
+          },
+          "7bbbe6e7dbe71e153d23e5c1145e78bd601630802d9d7ab3be6dfce10570e59e": {
+            "background_glosses": []
+          },
+          "a668b0490e4524a56774ca8370e8eb5c7db01c04023cbd866e9ec989f5183742": {
             "background_glosses": []
           }
         }

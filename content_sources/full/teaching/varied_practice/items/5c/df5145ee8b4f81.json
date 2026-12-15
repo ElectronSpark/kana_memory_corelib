@@ -1765,6 +1765,51 @@
                 "reviewed": true,
                 "opens_after_reviews": 2
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "今朝、妹はパンを食べましたが、水は飲みませんでした。",
+              "task": "妹妹今天早上的饮食情况是怎样的？",
+              "answer": "吃了面包，但没喝水",
+              "choices": [
+                "吃了面包，但没喝水",
+                "喝了水，但没吃面包",
+                "面包和水都吃喝了",
+                "明天早上打算吃面包喝水"
+              ],
+              "feedback": "今朝、妹はパンを食べましたが、水は飲みませんでした。\n今天早上妹妹吃了面包，但没喝水。\n「食べました」（过去肯定）与「飲みませんでした」（过去否定）在同一句中对比。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:e049c02fea0f8448beb38101b755b42e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 25,
+                    "quote": "飲みませんでした"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1",
+                  "word:jmdict:1579100:けさ:jmdict:1579100:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2
+              }
             }
           ],
           "grammar_transform": [
@@ -2723,6 +2768,134 @@
                   "grammar:particle_to:companionship",
                   "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
                   "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "今日、本を読みます。",
+              "task": "改为昨天已经读过，把「読みます」改为礼貌过去式，只写出改后的动词。",
+              "answer": "読みました",
+              "accepted_answers": [
+                "読みました",
+                "よみました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨天已发生的读书动作用読みました。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:608629c6b525593069ce25c52668e54c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "読みます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "昨日は運動しません。",
+              "task": "把「しません」改为礼貌过去否定；只写改后的部分。",
+              "answer": "しませんでした",
+              "accepted_answers": [
+                "しませんでした",
+                "しなかったです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日は運動しませんでした。\n昨天没有运动。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_transform",
+                "context_id": "context:8008f90cf1c76195bb8d63c738668f24",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "しません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1172910:うんどう:jmdict:1172910:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "毎日、本を読みます。",
+              "task": "把时间「毎日」换成「昨日」并改为礼貌过去肯定句，写出改后的整句。",
+              "answer": "昨日、本を読みました。",
+              "accepted_answers": [
+                "昨日、本を読みました。",
+                "昨日、本を読みました",
+                "昨日本を読みました。",
+                "昨日本を読みました",
+                "きのう、ほんをよみました。",
+                "きのう、ほんをよみました",
+                "きのうほんをよみました",
+                "昨日、ほんを読みました",
+                "昨日、本をよみました",
+                "きのう、本を読みました",
+                "きのう、本をよみました"
+              ],
+              "choices": [],
+              "feedback": "昨日、本を読みました。\n昨天读了书。\n中文只把“每天”换成“昨天”字面上就能懂，但日语必须同步把句尾「読みます」改成过去形「読みました」，且「昨日」后不加「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "time_and_tense_coordination",
+                "context_id": "context:f2ad360b28c092f6e483b35de39ffe4d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "読みます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
                   "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
                 ],
                 "coverage_scope": "focused",
@@ -7932,19 +8105,44 @@
                 "meaning": "电影",
                 "target_id": "word:jmdict:1173720:えいが:jmdict:1173720:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "見ました": "A：昨天看电影了吗？B：是的，看了（句意：B：はい、見ました。）。",
+              "見ません": "是非过去否定“不看”，时态与「昨日」不符，否定含义也与「はい」冲突。",
+              "見てください": "是请求对方“请看”，不能用来回答自己昨天看没看。"
+            }
           },
           "c28d83601a79204cfcd9b1c176cbb2f281d974ef97ad64fa2507ff66759c845b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "行きませんでした": "A：昨天去学校了吗？B：没有，没去（句意：B：いいえ、行きませんでした。）。",
+              "行きません": "只是非过去否定，缺少过去时态。",
+              "行きました": "是过去肯定“去了”，与「いいえ」矛盾。"
+            }
           },
           "d2d404f190a2b992219cc7277d9f154d38baadb83d4c0f339ab7aadb7804d09f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "買いませんでした": "A：前几天在京都买了什么？B：什么也没买（句意：B：何も買いませんでした。）。",
+              "買いません": "是非过去否定，不能说明过去那次没买。",
+              "買いました": "是过去肯定，不能与必须接否定的「何も」搭配。"
+            }
           },
           "68a2ffcb570e350d7d0b9328616704a425b1b008a2518648eadd1462729958b6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "しませんでした": "A：昨天做作业了吗？B：对不起，没做（句意：B：すみません、しませんでした。）。",
+              "しません": "是非过去否定，不符合交代昨天没做的过去时态。",
+              "しました": "是过去肯定“做了”，与前面道歉说没做的语境矛盾。"
+            }
           },
           "499d98c40165d2aa22f366bba06fbf93631957fc1d6c90d50447a25167be6314": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "食べませんでした": "「昨日の夜」是过去时间，且「何も」要求后接否定，因此用礼貌过去否定「食べませんでした」（句意：昨天晚上什么也没吃。）。",
+              "食べません": "是非过去否定，没有体现昨天晚上的过去时态。",
+              "食べました": "是过去肯定，不能与必须接否定的「何も」搭配。"
+            }
           },
           "00b9e0732abb3945cb0a36c4a1769621c4f7db0ee42b7f0ec02bc4dfcf1772a2": {
             "background_glosses": []
@@ -7967,7 +8165,12 @@
                 "meaning": "电影",
                 "target_id": "word:jmdict:1173720:えいが:jmdict:1173720:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "見ました": "「昨日」是过去时间，表达礼貌体的肯定“看了”需用过去形「見ました」（句意：昨天看了电影。）。",
+              "見ます": "是非过去形，不能叙述昨天已发生的事。",
+              "見ませんでした": "是过去否定“昨天没看”，与题意相反。"
+            }
           },
           "ee285b89e6078e7a1c9887fb68aacd96e871be40f59a4711e49dffccb6952fff": {
             "background_glosses": [
@@ -7987,7 +8190,12 @@
                 "meaning": "运动",
                 "target_id": "word:jmdict:1172910:うんどう:jmdict:1172910:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "しませんでした": "「昨日」是过去时间，表达礼貌体的否定“没运动”需用过去否定「しませんでした」（句意：昨天没有运动。）。",
+              "しました": "是过去肯定“运动了”，与题意相反。",
+              "しません": "只是非过去否定，不能体现昨天的过去时态。"
+            }
           },
           "115f5010dff3c842b489c4f4740ff385a070396da24c199d0670f31750a66ebc": {
             "background_glosses": []
@@ -8032,13 +8240,25 @@
             "background_glosses": []
           },
           "4353877a9d670874fc5bf70fa8a6cf8faa1f6ec82950aa364a7824754c5ce432": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "礼貌地叙述昨天“没有读”（过去・否定）": "注意中文母语易错点：单用「ません」只表示现在或将来不做，不能表示过去；说“昨天没做”必须在「ません」后加上「でした」构成「ませんでした」。（句意：昨天没有读书）。",
+              "表示今后习惯上“不读”（非过去・否定）": "偏离了句中「読みませんでした」在本句中的含义（ました／ませんでした：礼貌过去：礼貌地叙述过去动作的发生或未发生）；原句意为「昨天没有读书」。",
+              "礼貌地叙述昨天“读过了”（过去・肯定）": "偏离了句中「読みませんでした」在本句中的含义（ました／ませんでした：礼貌过去：礼貌地叙述过去动作的发生或未发生）；原句意为「昨天没有读书」。",
+              "邀请对方明天一起读书": "礼貌邀请对方通常用「〜ませんか／〜ましょう」，原句句中「読みませんでした」并非发出邀请（句意：昨天没有读书）。"
+            }
           },
           "56103e22f296f84c9e072abc7ad1631e9ce06a3da1b6ff8c66d4dcd7f959a4f7": {
             "background_glosses": []
           },
           "5dd7d4de94f44812fe265b9d40840be87d78451dcf3af8f99a4a6dd6abc7ab91": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "吃了面包，但没喝水": "「食べました」（过去肯定）与「飲みませんでした」（过去否定）在同一句中对比。（句意：今天早上妹妹吃了面包，但没喝水）。",
+              "喝了水，但没吃面包": "与原文信息不符：原句意为「今天早上妹妹吃了面包，但没喝水」，由句中「飲みませんでした」可知正确内容应为「吃了面包，但没喝水」。",
+              "面包和水都吃喝了": "与原文信息不符：原句意为「今天早上妹妹吃了面包，但没喝水」，由句中「飲みませんでした」可知正确内容应为「吃了面包，但没喝水」。",
+              "明天早上打算吃面包喝水": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「飲みませんでした」的含义不符（句意：今天早上妹妹吃了面包，但没喝水）。"
+            }
           },
           "503ea92cbe21358748fd85fb9b222d59f74ab63232733ddfc7613e2dbefce186": {
             "background_glosses": []
@@ -8047,16 +8267,80 @@
             "background_glosses": []
           },
           "509860d725fafdba794711156e9ef6ea8f6bd66b4f0f1f97cbb5b08a7b86fc59": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "来ました": "询问已经发生的事并用「はい」肯定回答时，用礼貌过去肯定「来ました」（句意：B：はい、来ました。）。",
+              "来ます": "在活用词形、时态或肯否上与本句要求不符；按「ました／ませんでした：礼貌过去」此处应填「来ました」。",
+              "来ません": "对应「ません：礼貌否定」（礼貌地否定动作），与本句语法或语境不符。",
+              "来る": "在活用词形、时态或肯否上与本句要求不符；按「ました／ませんでした：礼貌过去」此处应填「来ました」。"
+            }
           },
           "276531f7a28472a869c2e8c38692a0c99d2acf8f2dd28c15af2610c9495472ef": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "見ませんでした": "否定过去动作“没看”，用「ません＋でした」→「見ませんでした」（「見ません」只是否定现在或将来）（句意：B：いいえ、見ませんでした。）。",
+              "見ません": "否定过去动作“没看”，用「ません＋でした」→「見ませんでした」（「見ません」只是否定现在或将来）。",
+              "見ました": "对应「る／ないことがある：偶尔发生」（某种情况偶尔会出现），与本句语法或语境不符。",
+              "見ます": "在活用词形、时态或肯否上与本句要求不符；按「ました／ませんでした：礼貌过去」此处应填「見ませんでした」。"
+            }
           },
           "ff97b28384cad2ef275817ed7ba519a8afcb7ee35ec8500ba8c942946eeef15f": {
             "background_glosses": []
           },
           "f64c65188ce505c01a8dae8d06e83a2da1f97f48acf845e716ea8a40b985236a": {
             "background_glosses": []
+          },
+          "80810efc3d0efc970b5d0db571f5567cfd7cbaa4f5881f6b720145c958c6fbb5": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "今日",
+                "reading": "きょう",
+                "meaning": "今天",
+                "target_id": "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+              },
+              {
+                "start": 3,
+                "end": 4,
+                "surface": "本",
+                "reading": "ほん",
+                "meaning": "书",
+                "target_id": "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+              }
+            ]
+          },
+          "d5e9090975da0b2104f2c083e9a70a2560f2ce9a0e196891d90a8ba390d0c60e": {
+            "background_glosses": []
+          },
+          "1aa2d26c885cafd77db491f5cc75784f1a1aa152e2337d819cb1f989ccf59124": {
+            "background_glosses": []
+          },
+          "b34104a6a9af8db40d1a54c81e8eb3349a1b2751531649db5015d3a796ac538f": {
+            "background_glosses": [],
+            "option_notes": {
+              "着きました": "是礼貌体过去肯定，说已经发生的事“到了”（句意：朋友到了。）。",
+              "着きます": "是非过去，意思是“会到、要到”，还没到。",
+              "着きません": "是非过去否定，意思是“不会到”。"
+            }
+          },
+          "b0f43a93d0e0b0b9de3622d9f61eceb0b1223a4e6833b4382dd0e20b5b6a4d14": {
+            "background_glosses": [],
+            "option_notes": {
+              "老师已经到了": "「着きました」是礼貌体过去形，表示到达这件事已经发生，不是还在路上、稍后抵达或催促。（句意：老师已经到了）。",
+              "老师还在路上": "句中「着きました」表示「老师已经到了」（句意：老师已经到了），并非还在路上、稍后抵达或催促。",
+              "老师稍后抵达": "句中「着きました」表示「老师已经到了」（句意：老师已经到了），并非还在路上、稍后抵达或催促。",
+              "催促老师快点来": "原句并非向他人发出请求、命令或催促（句意：老师已经到了），与句中「着きました」的本课用法不符。"
+            }
+          },
+          "5980709160e7e43a7bbd15878fabfa8598ab9c28f7a4d62344eb2309f72b8785": {
+            "background_glosses": [],
+            "option_notes": {
+              "吃了面包，但没喝水": "「食べました」（过去肯定）与「飲みませんでした」（过去否定）在同一句中对比。（句意：今天早上妹妹吃了面包，但没喝水）。",
+              "喝了水，但没吃面包": "与原文信息不符：原句意为「今天早上妹妹吃了面包，但没喝水」，由句中「飲みませんでした」可知正确内容应为「吃了面包，但没喝水」。",
+              "面包和水都吃喝了": "与原文信息不符：原句意为「今天早上妹妹吃了面包，但没喝水」，由句中「飲みませんでした」可知正确内容应为「吃了面包，但没喝水」。",
+              "明天早上打算吃面包喝水": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「飲みませんでした」的含义不符（句意：今天早上妹妹吃了面包，但没喝水）。"
+            }
           }
         },
         "history": {

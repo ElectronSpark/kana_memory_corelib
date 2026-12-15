@@ -1137,6 +1137,105 @@
                 "reviewed": true,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "計画（　）に、仕事が終わりました。",
+              "task": "补全句子：工作按计划完成了。",
+              "answer": "どおり",
+              "accepted_answers": [
+                "どおり",
+                "のとおり",
+                "通り",
+                "の通り"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "計画どおりに、仕事が終わりました。\n工作按计划完成了。\n名词直接接「どおり」，也可以说「計画のとおりに」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:95d73af5f416672bf8d3f0a2709dbee1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "meeting_work"
+              }
+            },
+            {
+              "prompt": "先生が話した（　）に書きました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "とおり",
+              "choices": [
+                "とおり",
+                "どおり",
+                "まで"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生が話したとおりに書きました。\n照着老师说的写了。\n动词后接清音「とおり」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2fa75f9e57d6804143f5476086413d1e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "電車は予定（　）に着きました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "どおり",
+              "choices": [
+                "どおり",
+                "とおり",
+                "から"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "電車は予定どおりに着きました。\n电车按预定到了。\n名词直接接连浊成「どおり」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:dd6b8b4c04c49f8a656453de6ea9981c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
             }
           ],
           "grammar_transform": [
@@ -1766,6 +1865,97 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "約束のどおりに、駅で待ちました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "約束どおりに、駅で待ちました",
+              "accepted_answers": [
+                "約束どおりに、駅で待ちました",
+                "やくそくどおりに、えきでまちました",
+                "やくそくどおりにえきでまちました",
+                "約束どおりに駅で待ちました",
+                "やくそくのとおりに、えきでまちました",
+                "やくそくのとおりにえきでまちました",
+                "約束のとおりに、駅で待ちました",
+                "約束のとおりに駅で待ちました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "約束のどおりに、駅で待ちました。"
+              ],
+              "feedback": "約束どおりに、駅で待ちました。\n按约定在车站等了。\n没有「ののどおり」的说法：名词直接接读「約束どおりに」，加「の」则用清音「約束のとおりに」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:45ceddd3200c8f241792e32d0a64c07f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "のどおり"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:basis:toori"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
+            },
+            {
+              "prompt": "先生が言うたどおりに書きました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "先生が言ったとおりに書きました",
+              "accepted_answers": [
+                "先生が言ったとおりに書きました",
+                "せんせいがいったとおりにかきました",
+                "先生がいったとおりに書きました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "先生が言うたどおりに書きました。"
+              ],
+              "feedback": "先生が言ったとおりに書きました。\n照着老师说的写了。\n「言う」的た形是「言った」，动词后接清音「とおり」，不读「どおり」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:d0f9536e311a9c655f0d030c8ad473c9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "quote": "言うたどおり"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:basis:toori"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -1946,6 +2136,31 @@
             "background_glosses": []
           },
           "0408723b05a4bd88ce8064d58f6abe5f328f1e3f95e2c3b825988c4e853f8a82": {
+            "background_glosses": []
+          },
+          "04e8b545f20ec323dabc9e6dd1b179b8ac723195d578e76273b735358a47e855": {
+            "background_glosses": []
+          },
+          "51ce5d20784d11d6b2995efc02ad5995e82d594a7b2e6678e0595fcc49bf28ea": {
+            "background_glosses": [],
+            "option_notes": {
+              "とおり": "动词た形「話した」后面接清音とおり。",
+              "どおり": "只有直接接名词才连浊，动词后用清音。",
+              "まで": "表示到……为止，不接在に書きました前。"
+            }
+          },
+          "a88b267eea0b8e32dc3a2976761d8bc6f2f1829935cccb44b42c2b6c4241463d": {
+            "background_glosses": [],
+            "option_notes": {
+              "どおり": "名词「予定」直接接时连浊读どおり。",
+              "とおり": "「予定」直接接须连浊，清音不直接接。",
+              "から": "表起点原因，不能与に连成予定からに。"
+            }
+          },
+          "41d6eeb9e033920769d320491fa8c82411adf50b8f8cddf34191296acb2e0aa1": {
+            "background_glosses": []
+          },
+          "409d45a8fa6b98ab21777394acb2526f4019ce54aa70d6347bd902100a3e72f0": {
             "background_glosses": []
           }
         }

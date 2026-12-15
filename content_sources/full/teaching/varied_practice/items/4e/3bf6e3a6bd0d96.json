@@ -3544,6 +3544,75 @@
               },
               "hint": "哥哥两点去朋友家。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "七時（　）起きます。",
+              "task": "补全句子：七点起床。",
+              "answer": "に",
+              "choices": [
+                "に",
+                "を",
+                "と"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "七時に起きます。\n七点起床。\n「七時」是具体钟点时刻，后面接「に」标明起床的时间点。\n「を」标他动词的动作对象，不能标起床时刻；「と」表共同行动的同伴或并列，不能接在钟点后表在几点起床。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:fcdfe244698c30145feca5649713aeae",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "月曜日（　）会議があります。",
+              "task": "补全句子：星期一有会议。",
+              "answer": "に",
+              "choices": [
+                "に",
+                "を",
+                "へ"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "月曜日に会議があります。\n星期一有会议。\n具体的星期「月曜日」后面接「に」，标明举行会议的日子。\n「を」标动作直接作用的对象，「あります」不接「を」且日期不是动作宾语；「へ」标移动方向，不能标时间。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b91c645f26b6e9f737cc3cfe267b8cf4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1255890:げつようび:jmdict:1255890:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_reorder": [
@@ -5905,7 +5974,12 @@
             }
           },
           "33d2dfe5b0b281bd0e0a60d1a297558569341c9634bc49fcd6711ad067c0ceec": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "金曜に": "星期几这类具体的日子后面加に：「金曜に」（句意：周五一起看电影好吗？）。",
+              "明日に": "「明日」「今日」这类以说话的这天为准的时间词后面不加に，「明日に」「今日に」不自然。",
+              "今日に": "「明日」「今日」这类以说话的这天为准的时间词后面不加に，「明日に」「今日に」不自然。"
+            }
           },
           "50669f7272c025965dcc4e692d84b6e8a11b709b43ee6c767b5ef82add6b855e": {
             "background_glosses": []
@@ -6188,22 +6262,50 @@
                 "meaning": "朋友",
                 "target_id": "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "に": "「日曜日」是具体的星期日期，后面可用「に」标明见面的那一天（句意：星期天和朋友见面。）。",
+              "を": "标动作直接作用的对象，不能标见面发生的日子。",
+              "へ": "标空间移动的方向，不能接在时间词后表在哪一天。"
+            }
           },
           "23184f7a1667ef13889e595a18dd54884592b0db53ecf6cc9dbd77d8abce274e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "时间词「朝」后可加「に」来明确动作发生的时段（口语中也常不加助词，但选项中只有「に」合法）（句意：田中早上吃一点儿。）。",
+              "を": "标吃的食物对象，不能标进食的时间。",
+              "が": "标主语，填进去会把“早上”当成吃东西的主体，语义不通。"
+            }
           },
           "4232313dc399968ea3b7c89feee0bb9d5bcc6703b7b5e09e736981941b8451eb": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "「七時半」是具体钟点时刻，后面必须接「に」标明到达的时间点（句意：朋友七点半到了。）。",
+              "を": "标动作对象，不能标具体时刻。",
+              "が": "标主语，而本句主语已是「友達」。",
+              "で": "表场所或交通工具，不能标几点钟到达。"
+            }
           },
           "bf2bcce59c2976fe94c458c52370d4a9534aa59108fda14253ab1fa799a9d421": {
             "background_glosses": []
           },
           "2dd7507e8bc26c74293ade38f35f64373b9f6c9babcb7e27dcf9b723f20c1d60": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "时段词「朝」后可加「に」标明出发的时间（后句「昨日」这类相对时间词则不加「に」）（句意：朋友早上去，我昨天去过了。）。",
+              "を": "不标动作发生的时间。",
+              "が": "标主语，而本句主语已是「友達」。",
+              "で": "表场所或交通手段，不能标在早上出发。"
+            }
           },
           "cb67a96e4f9d8dde94f2ff0cb96c76f2e9425ae96cbdf5e6bf98c53f7d44caac": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "星期词「金曜」属于具体日子，后面接「に」指定交作业的那一天（句意：作业星期五交。）。",
+              "で": "表场所或手段，不标在哪一天交作业。",
+              "を": "标交出的物品（作业已用「は」提作话题），不标星期几。",
+              "が": "标主语，不标时间。"
+            }
           },
           "1a7c01c3390ffe050b7d638b4380dedf21d397ac6801ec7cef0e085571c421fa": {
             "background_glosses": [
@@ -6215,7 +6317,12 @@
                 "meaning": "星期四",
                 "target_id": "word:jmdict:1534890:もくようび:jmdict:1534890:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "に": "具体的星期「木曜日」后面接「に」，标明店员前来的日子（句意：店员星期四来。）。",
+              "を": "标动作对象，不能标来的日期。",
+              "が": "标主语，本句主语已是「店員」，不能把星期四标成来的人。"
+            }
           },
           "5336212783f8793d86db4fb38493f01801fecea533cb70731e2a834d6b0f4744": {
             "background_glosses": []
@@ -6278,7 +6385,13 @@
             ]
           },
           "1ec783692ac96a05c4ba1018065ac166365a04bc3fe511963210f852067d23e3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "「毎晩」不加助词，但具体钟点「十時」后面必须加「に」标明入睡时刻（句意：每天晚上十点睡觉。）。",
+              "で": "表睡觉的场所（如在房间睡），不能标钟点时刻。",
+              "を": "标他动词宾语，「寝ます」不接「十時を」。",
+              "が": "标主语，不能标时间点。"
+            }
           },
           "6c36152d8cf018b16ee378f4cb02a50b58110eec6319bd7dca15328bcf2a74bb": {
             "background_glosses": []
@@ -6299,7 +6412,12 @@
                 "reading": "ろくじ",
                 "meaning": "六点"
               }
-            ]
+            ],
+            "option_notes": {
+              "に": "A：几点起床？B：六点起床（句意：B：六時に起きます。）。",
+              "を": "标动作对象，「起きます」是自动词且钟点不接「を」。",
+              "で": "表场所、手段或期限范围，不能标起床的具体时刻。"
+            }
           },
           "d5174f7eb8d35096fef54775190f6cc19dc0a9e5a7fcdf7cf99d28af85296f00": {
             "background_glosses": [],
@@ -6375,6 +6493,39 @@
           },
           "6dbd232b4749adc65f36b6ce4c5280843c7091cffacec10c59489d075a3ef0f0": {
             "background_glosses": []
+          },
+          "5dcc93ad1abd8d67a8f16705b9ae0a1b207060b9f77095e6950573acd729900e": {
+            "background_glosses": [
+              {
+                "start": 5,
+                "end": 9,
+                "surface": "起きます",
+                "reading": "おきます",
+                "meaning": "起床",
+                "target_id": "word:jmdict:1223640:おきる:jmdict:1223640:sense:1"
+              }
+            ],
+            "option_notes": {
+              "に": "「七時」是具体钟点时刻，后面接「に」标明起床的时间点（句意：七点起床。）。",
+              "を": "标他动词的动作对象，不能标起床时刻。",
+              "と": "表共同行动的同伴或并列，不能接在钟点后表在几点起床。"
+            }
+          },
+          "a96061894351caf7f35f7e2d71306c13f0d0fffd1af984d41dff5ab4a8f153d2": {
+            "background_glosses": [],
+            "option_notes": {
+              "に": "具体的星期「月曜日」后面接「に」，标明举行会议的日子（句意：星期一有会议。）。",
+              "を": "标动作直接作用的对象，「あります」不接「を」且日期不是动作宾语。",
+              "へ": "标移动方向，不能标时间。"
+            }
+          },
+          "f9a1f56c777a3e0e7947ee4b23d5cb7fd2407473905292a97bed8f0fbaf8883e": {
+            "background_glosses": [],
+            "option_notes": {
+              "会议开始的具体时刻": "会议九点开始。",
+              "会议的持续时长": "与原文信息不符：原句意为「会议九点开始」，由句中「九時に」可知正确内容应为「会议开始的具体时刻」。",
+              "会议结束的地方": "与原文信息不符：原句意为「会议九点开始」，由句中「九時に」可知正确内容应为「会议开始的具体时刻」。"
+            }
           }
         },
         "history": {

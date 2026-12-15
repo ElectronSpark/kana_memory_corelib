@@ -944,6 +944,278 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "prompt": "A：このスカート、少し長いです。\nB：では、短くしましょうか。",
+              "task": "B提出要做什么？",
+              "answer": "把裙子改短一些",
+              "choices": [
+                "把裙子改短一些",
+                "换一条更长的裙子",
+                "说裙子穿久了会变短",
+                "劝A别买这条裙子"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：このスカート、少し長いです。\nB：では、短くしましょうか。\nA：这条裙子有点长啊。B：那我帮您改短一点吧？\n「短く＋しましょうか」：短い→短く，加する表示主动改变裙子的长度；「ましょうか」是主动提出为对方做。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_comprehension",
+                "context_id": "context:510828aa83d879e978ae74ebed70eab1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 31,
+                    "quote": "A：このスカート、少し長いです。\nB：では、短くしましょうか。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:location",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1067470:スカート:jmdict:1067470:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1418620:みじかい:jmdict:1418620:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "A：この料理、ちょっと辛いです。\nB：分かりました。次は辛くしません。",
+              "task": "B说下次会怎么做？",
+              "answer": "做菜时不把菜做辣",
+              "choices": [
+                "做菜时不把菜做辣",
+                "下次不再给A做菜了",
+                "下次换一道辣的菜",
+                "说菜放凉了就不辣了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この料理、ちょっと辛いです。\nB：分かりました。次は辛くしません。\nA：这道菜有点辣。B：知道了，下次我不做得这么辣了。\n「辛くしません」是「辛くします」的否定：B说下次做菜时不主动把菜做辣。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_comprehension",
+                "context_id": "context:862c41d78a4e7f30407874cc01eae22c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 35,
+                    "quote": "A：この料理、ちょっと辛いです。\nB：分かりました。次は辛くしません。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1316380:つぎ:jmdict:1316380:sense:1",
+                  "word:jmdict:1365850:からい:jmdict:1365850:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "cooking_home"
+              }
+            },
+            {
+              "prompt": "A：この卵の料理、甘いです。\nB：ええ、子供が食べますから、甘くしました。",
+              "task": "B的回答说明了什么？",
+              "answer": "甜味是B特意做出来的",
+              "choices": [
+                "甜味是B特意做出来的",
+                "鸡蛋放久了自己变甜了",
+                "B也觉得这道菜太甜了",
+                "孩子往菜里加了甜的东西"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この卵の料理、甘いです。\nB：ええ、子供が食べますから、甘くしました。\nA：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些。\n「甘くしました」用する，表示B主动把菜做甜；自然变甜才用「甘くなりました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_comprehension",
+                "context_id": "context:cfe640aa0efbe1a7f09a8a0af35fe4c1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 37,
+                    "quote": "A：この卵の料理、甘いです。\nB：ええ、子供が食べますから、甘くしました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:kara",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1549140:たまご:jmdict:1549140:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "cooking_home"
+              }
+            },
+            {
+              "prompt": "A：このスカート、少し長いです。\nB：では、短くしましょうか。",
+              "task": "B提出要做什么？",
+              "answer": "把裙子改短一些",
+              "choices": [
+                "把裙子改短一些",
+                "换一条更长的裙子",
+                "说裙子穿久了会变短",
+                "劝A别买这条裙子"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：このスカート、少し長いです。\nB：では、短くしましょうか。\nA：这条裙子有点长啊。B：那我帮您改短一点吧？\n「短く＋しましょうか」：短い→短く，加する表示主动改变裙子的长度；「ましょうか」是主动提出为对方做。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:57c510f3146b826954f1fd753ae65292",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 31,
+                    "quote": "A：このスカート、少し長いです。\nB：では、短くしましょうか。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:location",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1067470:スカート:jmdict:1067470:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1418620:みじかい:jmdict:1418620:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "A：この料理、ちょっと辛いです。\nB：分かりました。次は辛くしません。",
+              "task": "B说下次会怎么做？",
+              "answer": "做菜时不把菜做辣",
+              "choices": [
+                "做菜时不把菜做辣",
+                "下次不再给A做菜了",
+                "下次换一道辣的菜",
+                "说菜放凉了就不辣了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この料理、ちょっと辛いです。\nB：分かりました。次は辛くしません。\nA：这道菜有点辣。B：知道了，下次我不做得这么辣了。\n「辛くしません」是「辛くします」的否定：B说下次做菜时不主动把菜做辣。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:9811fbf8f680faea1097eed45ec680a5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 35,
+                    "quote": "A：この料理、ちょっと辛いです。\nB：分かりました。次は辛くしません。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1316380:つぎ:jmdict:1316380:sense:1",
+                  "word:jmdict:1365850:からい:jmdict:1365850:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "cooking_home"
+              }
+            },
+            {
+              "prompt": "A：この卵の料理、甘いです。\nB：ええ、子供が食べますから、甘くしました。",
+              "task": "B的回答说明了什么？",
+              "answer": "甜味是B特意做出来的",
+              "choices": [
+                "甜味是B特意做出来的",
+                "鸡蛋放久了自己变甜了",
+                "B也觉得这道菜太甜了",
+                "孩子往菜里加了甜的东西"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この卵の料理、甘いです。\nB：ええ、子供が食べますから、甘くしました。\nA：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些。\n「甘くしました」用する，表示B主动把菜做甜；自然变甜才用「甘くなりました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:2b990840fbb70291c928c076021e77cb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 37,
+                    "quote": "A：この卵の料理、甘いです。\nB：ええ、子供が食べますから、甘くしました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:kara",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1549140:たまご:jmdict:1549140:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "cooking_home"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1714,6 +1986,81 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "housework"
               }
+            },
+            {
+              "prompt": "文字を（　）します。",
+              "task": "按给定意思补全句子：把文字调大。",
+              "answer": "大きく",
+              "choices": [
+                "大きく",
+                "大きいに",
+                "大きなで"
+              ],
+              "feedback": "对象を＋い形容词くする／な形容词にする，表示主动使对象成为某状态。\n把文字调大。\n决定选择某物的Nにする虽有关联，但本课主要学改变性质。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:47c8b79ac3440f3bd215c1489ca38cf1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1412890:おおきな:jmdict:1412890:sense:1",
+                  "word:jmdict:1505390:もじ:jmdict:1505390:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:suru"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "部屋をきれい（　）します。",
+              "task": "按给定意思补全句子：把房间弄干净。",
+              "answer": "に",
+              "choices": [
+                "に",
+                "を",
+                "が"
+              ],
+              "feedback": "对象を＋い形容词くする／な形容词にする，表示主动使对象成为某状态。\n把房间弄干净。\n决定选择某物的Nにする虽有关联，但本课主要学改变性质。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c46562bd4628f6b605af9e58bde51a6b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:change:suru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2124,6 +2471,133 @@
                 "scenario_id": "clothes_shopping"
               },
               "hint": "请把这条裙子改短一点。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "例：文字を大きくします。",
+              "task": "排成一句话。",
+              "answer": "部屋をきれいにします。",
+              "accepted_answers": [
+                "部屋をきれいにします。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "部屋",
+                "を",
+                "きれい",
+                "にし",
+                "ます。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "部屋をきれいにします。\n把房间弄干净。\n主动把对象改变成某种状态",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:520379bedea9c2156370777d5293c968",
+                "example_id": "example:6f7743def632274db1c70c656006df2e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "例：文字を大きくします。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "把房间弄干净。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "壁の ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "壁の色を白にします。",
+              "accepted_answers": [
+                "壁の色を白にします。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "壁の",
+                "色",
+                "を",
+                "白",
+                "にします。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "壁の色を白にします。\n把墙的颜色改为白色。\n主动把对象改变成某种状态",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:42ef838a93b6bb375ed47019e0f8ecca",
+                "example_id": "example:768147c9985bb767662bbb36cf1be5d6",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "壁の ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1357600:いろ:jmdict:1357600:sense:1",
+                  "word:jmdict:1474900:しろ:jmdict:1474900:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "把墙的颜色改为白色。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "例：文字を大きくします。",
+              "task": "排成一句话。",
+              "answer": "説明を簡単にしてください。",
+              "accepted_answers": [
+                "説明を簡単にしてください。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "説明",
+                "を",
+                "簡単",
+                "にし",
+                "てください。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "説明を簡単にしてください。\n请把说明简化一些。\n要求主动调整表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:2d0242b824e22e056d9bdbc7cf799b45",
+                "example_id": "example:add166c8137519d86551a90a1d80806e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "例：文字を大きくします。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:ichidan_irregular",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "请把说明简化一些。",
               "hint_policy": "fold_always"
             }
           ],
@@ -2636,13 +3110,31 @@
             "background_glosses": []
           },
           "ad338fdffc1d70e5cbb5d1bebb02458b72a1c2dbedd3a42fa27e043e8168fb29": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "主动把文字变大": "决定选择某物的Nにする虽有关联，但本课主要学改变性质。（句意：把文字调大）。",
+              "说字自己会变大，无人操作": "偏离了句中「大きくします」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「把文字调大」。",
+              "请对方把字号放大": "原句并非向他人发出请求、命令或催促（句意：把文字调大），与句中「大きくします」的本课用法不符。",
+              "礼貌地叙述已经写完了字": "偏离了句中「大きくします」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「把文字调大」。"
+            }
           },
           "aa0d3df0c4aa54a39ff62670eca5cf866755f96732c2e67a1a6f5270025f82dd": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "主动把房间弄干净": "决定选择某物的Nにする虽有关联，但本课主要学改变性质。（句意：把房间弄干净）。",
+              "说屋子自己会变干净": "偏离了句中「きれいにします」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「把房间弄干净」。",
+              "请对方打扫屋子": "原句并非向他人发出请求、命令或催促（句意：把房间弄干净），与句中「きれいにします」的本课用法不符。",
+              "礼貌地叙述已经打扫过了": "偏离了句中「きれいにします」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「把房间弄干净」。"
+            }
           },
           "532d6ca6bda98c1702bbc4ae04852f9e35bdf13533b71eb0337d1b16947472d6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "主动把旧仓库改成了图书室": "改变事物用途。（句意：把旧仓库改成了图书室）。",
+              "说那间旧库房自然变成了阅览室": "偏离了句中「図書室にしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「把旧仓库改成了图书室」。",
+              "请对方把库房改作阅览室": "原句并非向他人发出请求、命令或催促（句意：把旧仓库改成了图书室），与句中「図書室にしました」的本课用法不符。",
+              "礼貌地说库房并没有改造": "偏离了句中「図書室にしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「把旧仓库改成了图书室」。"
+            }
           },
           "b87c1fc24e0b6e548eccb9420500604c25dba405c5d543bcefa37fa5ec17c19b": {
             "background_glosses": [
@@ -2654,10 +3146,22 @@
                 "reading": "へや",
                 "target_id": "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "关灯后主动把房间弄暗": "动作导致状态改变。（句意：关灯把房间弄暗了）。",
+              "说屋里自己暗了下来": "偏离了句中「暗くしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「关灯把房间弄暗了」。",
+              "请对方把屋子弄黑": "原句并非向他人发出请求、命令或催促（句意：关灯把房间弄暗了），与句中「暗くしました」的本课用法不符。",
+              "礼貌地说没有把屋子弄暗": "偏离了句中「暗くしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「关灯把房间弄暗了」。"
+            }
           },
           "c472bed6d462b6df3055053914f7b51ac3f2e72984f11447cb06982a9b216d06": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "主动把携带物品整理成一览表": "主动把对象改变成某种状态（句意：为防止忘带东西，列了物品清单）。",
+              "说那份物品清单是自然形成的": "偏离了句中「にしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「为防止忘带东西，列了物品清单」。",
+              "请对方为防丢东西把随身物列成表": "原句并非向他人发出请求、命令或催促（句意：为防止忘带东西，列了物品清单），与句中「にしました」的本课用法不符。",
+              "礼貌地说没有列出清单": "偏离了句中「にしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「为防止忘带东西，列了物品清单」。"
+            }
           },
           "5848ceba8ee10802f9a82b7a188e02284222377da08cbcb81022729c1969c5f7": {
             "background_glosses": [
@@ -2669,22 +3173,58 @@
                 "reading": "りょうり",
                 "target_id": "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "主动把菜的味道调淡了一些": "い形容词用くする。（句意：把菜的味道调淡了一点）。",
+              "说口味随时间自然变淡": "偏离了句中「薄くしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「把菜的味道调淡了一点」。",
+              "请对方下次把口味调清淡": "原句并非向他人发出请求、命令或催促（句意：把菜的味道调淡了一点），与句中「薄くしました」的本课用法不符。",
+              "礼貌地说没动过咸淡": "偏离了句中「薄くしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「把菜的味道调淡了一点」。"
+            }
           },
           "5f4a1506a9cf1ca1b9635fb7fcdc09f69d2a0d427d7ffb01732e3d8962ae0366": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "図書室": "「図書室にしました」：にする表示有人主动把旧仓库改成了图书室。",
+              "教室": "与原文信息不符：原句意为「主动把对象改变成某种状态」，由句中「図書室にしました」可知正确内容应为「図書室」。",
+              "食堂": "与原文信息不符：原句意为「主动把对象改变成某种状态」，由句中「図書室にしました」可知正确内容应为「図書室」。",
+              "倉庫のまま": "与原文信息不符：原句意为「主动把对象改变成某种状态」，由句中「図書室にしました」可知正确内容应为「図書室」。"
+            }
           },
           "e1496a5a1439763c59dfd0d9346f39b568758cc26a266a31cf876709b99b7781": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "动手把房间弄干净": "い形容词去い加くする，名词／な形容词加にする，表示主动使对象发生变化。（句意：本句中：动手把房间弄干净）。",
+              "安静地打扫房间": "偏离了句中「きれいにしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「本句中：动手把房间弄干净」。",
+              "决定以后打扫房间": "此项把时间轴误读为将来／未发生，与原句时间背景不符（句意：本句中：动手把房间弄干净）。",
+              "房间本来就很干净": "偏离了句中「きれいにしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「本句中：动手把房间弄干净」。"
+            }
           },
           "f18935f2c4953f9fafd041480102075d22b6c4477badba10367a1376a3b198da": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "特意把电视音量调低": "い形容词去い加くする，名词／な形容词加にする，表示主动使对象发生变化。（句意：本句中：特意把电视音量调低）。",
+              "小声地看着电视": "偏离了句中「小さくしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「本句中：特意把电视音量调低」。",
+              "决定少看电视": "偏离了句中「小さくしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「本句中：特意把电视音量调低」。",
+              "电视机本身很小": "偏离了句中「小さくしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「本句中：特意把电视音量调低」。"
+            }
           },
           "bed9523e9dba6edb5b3b26bd095672337d40a9d051960b891b67cb874009cd10": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "做菜的人特意把菜调甜了一点": "「甘く＋しました」：い形容词甘い去い加く，再加する，表示人主动把菜变成甜的状态；菜自己变甜要说「甘くなりました」。（句意：孩子要吃，所以我把菜做得稍微甜了一点）。",
+              "菜放了一会儿自己变甜了": "偏离了句中「甘くしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「孩子要吃，所以我把菜做得稍微甜了一点」。",
+              "孩子说这道菜有点太甜了": "偏离了句中「甘くしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「孩子要吃，所以我把菜做得稍微甜了一点」。",
+              "大人们都喜欢吃甜的菜": "偏离了句中「甘くしました」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「孩子要吃，所以我把菜做得稍微甜了一点」。"
+            }
           },
           "d8db9c9b7597f4eef509fc76cfebfd17ae1096109f8d087b6ce739648bdfbe72": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "把房间收拾干净": "「きれい＋に＋します」：な形容词加に再加する，表示主动把房间变干净；时间是「今日」，不是等朋友来了以后。（句意：明天朋友要来。今天我要把房间收拾干净）。",
+              "去朋友家打扫房间": "与原文信息不符：原句意为「明天朋友要来。今天我要把房间收拾干净」，由本课语法（くする／にする：主动改变）可知正确内容应为「把房间收拾干净」。",
+              "和朋友一起出去玩": "与原文信息不符：原句意为「明天朋友要来。今天我要把房间收拾干净」，由本课语法（くする／にする：主动改变）可知正确内容应为「把房间收拾干净」。",
+              "等朋友来了再打扫": "与原文信息不符：原句意为「明天朋友要来。今天我要把房间收拾干净」，由本课语法（くする／にする：主动改变）可知正确内容应为「把房间收拾干净」。"
+            }
           },
           "60d2d7a14972a06173c5b693e14d7c19f9f9ed4974373b12291450b716186098": {
             "background_glosses": []
@@ -2693,34 +3233,87 @@
             "background_glosses": []
           },
           "065e59f3943e5bbdc1afd65365e8f4ca7891e392e0a1c4f056a3b04ad440da25": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "请对方把音量调低一点": "「小さく＋して＋ください」：请对方主动把音量变小；说的是“调小”，不是“关掉”。（句意：电视声音太大了，请调小一点）。",
+              "说电视的声音自己变小了": "句中「小さくしてください」表示「请对方把音量调低一点」（句意：电视声音太大了，请调小一点），并非“关掉”。",
+              "请对方把电视关掉": "句中「小さくしてください」表示「请对方把音量调低一点」（句意：电视声音太大了，请调小一点），并非“关掉”。",
+              "嫌电视的声音太小了": "句中「小さくしてください」表示「请对方把音量调低一点」（句意：电视声音太大了，请调小一点），并非“关掉”。"
+            }
           },
           "57dd49f6132f0abd6d9f2c3f48b384a66f4d0ba2a7957848d48bbee58caa48e3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "打开窗户，让房间变得凉快了": "「涼しく＋しました」：开窗这个动作让房间变成凉快的状态，是人主动造成的变化，不是自然变凉（涼しくなりました）。（句意：因为热，我打开窗户，让房间凉快下来）。",
+              "到了晚上房间自己凉快了": "句中「涼しくしました」表示「打开窗户，让房间变得凉快了」（句意：因为热，我打开窗户，让房间凉快下来），并非自然变凉（涼しくなりました）。",
+              "因为窗户开着，屋里变冷了": "此项误读为因果理由，原句句中「涼しくしました」在此表达的是「打开窗户，让房间变得凉快了」（句意：因为热，我打开窗户，让房间凉快下来）。",
+              "打算以后再把房间弄凉快": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「涼しくしました」的含义不符（句意：因为热，我打开窗户，让房间凉快下来）。"
+            }
           },
           "114063a1f018b510348d5e3a4a36534ee658506c422fbb68bb64b3b60b94bac0": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "把这件衣服改小一点": "「小さく＋します」：B要主动动手把这件衣服改小，不是换一件小号的。（句意：A：这件衣服有点大。B：那我把它改小一点，请等三十分钟）。",
+              "拿一件小号的衣服来": "与原文信息不符：原句意为「A：这件衣服有点大。B：那我把它改小一点，请等三十分钟」，由本课语法（くする／にする：主动改变）可知正确内容应为「把这件衣服改小一点」。",
+              "说这件衣服并不大": "与原文信息不符：原句意为「A：这件衣服有点大。B：那我把它改小一点，请等三十分钟」，由本课语法（くする／にする：主动改变）可知正确内容应为「把这件衣服改小一点」。",
+              "把这件衣服改大一点": "与原文信息不符：原句意为「A：这件衣服有点大。B：那我把它改小一点，请等三十分钟」，由本课语法（くする／にする：主动改变）可知正确内容应为「把这件衣服改小一点」。"
+            }
           },
           "33e61442a091ae9a15a2047a7316cd338c4a62813d350dbf77804bf51ff14361": {
             "background_glosses": []
           },
           "b4a4cb4b01b584b85d20be4745326208a208c1032c2f9e34ec16a583cad6fd87": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "请大家别出声，保持安静": "「静か＋に＋して＋ください」：な形容词静か加に再加する，请对方主动让周围变安静。（句意：孩子在睡觉，请安静）。",
+              "说孩子睡着后家里很安静": "偏离了句中「静かにしてください」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「孩子在睡觉，请安静」。",
+              "请大家把孩子叫醒": "偏离了句中「静かにしてください」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「孩子在睡觉，请安静」。",
+              "说房间里一直都很安静": "偏离了句中「静かにしてください」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「孩子在睡觉，请安静」。"
+            }
           },
           "aa5fca38cc32cabcaa13619fd7260897f3005bc7a9a8f5f8bd30cd8c0fcc5266": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "先把桌子上面收拾干净": "「きれいにしてから」：先主动把桌面弄干净，「てから」后面才是“玩”。（句意：妈妈：先把桌子上收拾干净，再去玩）。",
+              "先出去玩一会儿": "与原文信息不符：原句意为「妈妈：先把桌子上收拾干净，再去玩」，由本课语法（くする／にする：主动改变）可知正确内容应为「先把桌子上面收拾干净」。",
+              "把桌子搬到外面": "与原文信息不符：原句意为「妈妈：先把桌子上收拾干净，再去玩」，由本课语法（くする／にする：主动改变）可知正确内容应为「先把桌子上面收拾干净」。",
+              "和妈妈一起打扫房间": "与原文信息不符：原句意为「妈妈：先把桌子上收拾干净，再去玩」，由本课语法（くする／にする：主动改变）可知正确内容应为「先把桌子上面收拾干净」。"
+            }
           },
           "8558a596ee813c2962c063387565f8f0630cffd39127dda2135cdfeecdd4d112": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "A请店员把价格降低一点": "「安く＋して＋くれませんか」：请店员主动把价格降低；B回答「千円安くします」，也是主动降价。（句意：A：这件毛衣能便宜一点吗？B：那就便宜一千日元）。",
+              "A说这件毛衣已经很便宜了": "偏离了句中「安くしてくれませんか」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「A：这件毛衣能便宜一点吗？B：那就便宜一千日元」。",
+              "A问有没有更便宜的毛衣": "偏离了句中「安くしてくれませんか」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「A：这件毛衣能便宜一点吗？B：那就便宜一千日元」。",
+              "A说毛衣的价格会自己下降": "偏离了句中「安くしてくれませんか」在本句中的含义（くする／にする：主动改变：主动把对象改变成某种状态）；原句意为「A：这件毛衣能便宜一点吗？B：那就便宜一千日元」。"
+            }
           },
           "daf0aaa6517178ac0125e2a9317c9cb8c2e18f5ddaf3c62efdec1d162ffc0b09": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "甘く": "する前面的い形容词要变成く形：甘い→甘く（句意：放了蔬菜，把菜做得稍微甜了一点。）。",
+              "甘い": "与「甘くて」「甘さ」都不能直接接する。",
+              "甘くて": "「甘い」「甘くて」「甘さ」都不能直接接する。",
+              "甘さ": "「甘い」「甘くて」「甘さ」都不能直接接する。"
+            }
           },
           "3d06254436fb72c9d259367730d6ffc72d6b6a39abee29aa4d3cb7195f6d6c76": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "きれい是な形容词，接する时用「きれいにする」（句意：朋友要来，所以我把桌子上收拾干净了。）。",
+              "く": "不能说「きれいくする」，「で」「と」也不能连接する表示改变。",
+              "で": "不能说「きれいくする」，「で」「と」也不能连接する表示改变。",
+              "と": "不能说「きれいくする」，「で」「と」也不能连接する表示改变。"
+            }
           },
           "4111c93dcf6c6e6262345cb592ba12da62506e3dd75b9cca17bd7a8d685b618f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "短くしましょう": "A：这件衣服有点长（句意：B：では、少し短くしましょう。）。",
+              "短くなりましょう": "对应「ましょう：提议与共同意志」（提议共同实施某动作），与本句语法或语境不符。",
+              "短いにしましょう": "对应「ましょう：提议与共同意志」（提议共同实施某动作），与本句语法或语境不符。"
+            }
           },
           "5499cb08a7a34451a0fae5d27562cda916fde548669a1dd0769df5de185e3bcc": {
             "background_glosses": []
@@ -2735,10 +3328,20 @@
             "background_glosses": []
           },
           "3921c8e32b64b9fde00971ee436498e51016ac68c5251ce5e71311a815f72049": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "きれいにしました": "对象用了「を」，说明有人主动改变它，要用「きれいにしました」（句意：把书放进箱子里，把桌面收拾干净了。）。",
+              "きれいになりました": "是自然变成，前面用が。",
+              "きれいでした": "只是描述过去的状态。"
+            }
           },
           "34c99fe421b5e431ef17923c557435993a4fd664c7c60de580bb05bec3b06ca0": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "小さくして": "请别人替自己主动改变用「小さくしてもらう」（句意：这件毛衣有点大，所以请店里帮我改小了。）。",
+              "小さくなって": "是自然变化。",
+              "小さいにして": "接续或词形不符合「くする／にする：主动改变」（主动把对象改变成某种状态），此处正确形式为「小さくして」。"
+            }
           },
           "444dc378bb389d9fb0fab8066d8d66e78da2eb7adc1ddda8ec6f4fe39639ab5f": {
             "background_glosses": []
@@ -2760,6 +3363,85 @@
           },
           "8b2f110e16a103d55f820bbd6d6b3eadcf637968f0a4077b04913883ac11eca8": {
             "background_glosses": []
+          },
+          "5d9a3b70dcbe2c994e84323bb6f6ff1c0a0e78f82f2eacbfe0f4b258f1e82e44": {
+            "background_glosses": [],
+            "option_notes": {
+              "把裙子改短一些": "「短く＋しましょうか」：短い→短く，加する表示主动改变裙子的长度；「ましょうか」是主动提出为对方做。（句意：A：这条裙子有点长啊。B：那我帮您改短一点吧？）。",
+              "换一条更长的裙子": "与原文信息不符：原句意为「A：这条裙子有点长啊。B：那我帮您改短一点吧？」，由本课语法（くする／にする：主动改变）可知正确内容应为「把裙子改短一些」。",
+              "说裙子穿久了会变短": "与原文信息不符：原句意为「A：这条裙子有点长啊。B：那我帮您改短一点吧？」，由本课语法（くする／にする：主动改变）可知正确内容应为「把裙子改短一些」。",
+              "劝A别买这条裙子": "与原文信息不符：原句意为「A：这条裙子有点长啊。B：那我帮您改短一点吧？」，由本课语法（くする／にする：主动改变）可知正确内容应为「把裙子改短一些」。"
+            }
+          },
+          "fa62eb91347c14f727370a49164b25b5362ea9d0a1a5237cbfe8d147cfc2ba9f": {
+            "background_glosses": [],
+            "option_notes": {
+              "做菜时不把菜做辣": "「辛くしません」是「辛くします」的否定：B说下次做菜时不主动把菜做辣。（句意：A：这道菜有点辣。B：知道了，下次我不做得这么辣了）。",
+              "下次不再给A做菜了": "与原文信息不符：原句意为「A：这道菜有点辣。B：知道了，下次我不做得这么辣了」，由本课语法（くする／にする：主动改变）可知正确内容应为「做菜时不把菜做辣」。",
+              "下次换一道辣的菜": "与原文信息不符：原句意为「A：这道菜有点辣。B：知道了，下次我不做得这么辣了」，由本课语法（くする／にする：主动改变）可知正确内容应为「做菜时不把菜做辣」。",
+              "说菜放凉了就不辣了": "与原文信息不符：原句意为「A：这道菜有点辣。B：知道了，下次我不做得这么辣了」，由本课语法（くする／にする：主动改变）可知正确内容应为「做菜时不把菜做辣」。"
+            }
+          },
+          "c454aef64a75a4be348c729edeb8daa9b3ccd592133ebd338e612fdedc623a8a": {
+            "background_glosses": [],
+            "option_notes": {
+              "甜味是B特意做出来的": "「甘くしました」用する，表示B主动把菜做甜；自然变甜才用「甘くなりました」。（句意：A：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些）。",
+              "鸡蛋放久了自己变甜了": "与原文信息不符：原句意为「A：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些」，由本课语法（くする／にする：主动改变）可知正确内容应为「甜味是B特意做出来的」。",
+              "B也觉得这道菜太甜了": "与原文信息不符：原句意为「A：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些」，由本课语法（くする／にする：主动改变）可知正确内容应为「甜味是B特意做出来的」。",
+              "孩子往菜里加了甜的东西": "与原文信息不符：原句意为「A：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些」，由本课语法（くする／にする：主动改变）可知正确内容应为「甜味是B特意做出来的」。"
+            }
+          },
+          "a0dfcc0a0e68afaac77f9c91b8d402c2044ee9eab4e358d48f26292f1f44ccea": {
+            "background_glosses": []
+          },
+          "2dc72aefe4457412a9fbec3a566106840a34ad4000415ae72d1e48207109294e": {
+            "background_glosses": []
+          },
+          "88372524bfb2f2f7ea9ec0e0b000c7d0803d7b76ab83cb1be44e564187c2d26f": {
+            "background_glosses": []
+          },
+          "40a2edb41d40fb87bb1de35fe158b564bb1bd3920fbe715219e2d08f37d803f5": {
+            "background_glosses": [],
+            "option_notes": {
+              "大きく": "决定选择某物的Nにする虽有关联，但本课主要学改变性质（句意：把文字调大。）。",
+              "大きいに": "在活用词形、时态或肯否上与本句要求不符；按「くする／にする：主动改变」此处应填「大きく」。",
+              "大きなで": "な形容词只在直接修饰名词时才加「な」，接句尾或中顿时不能保留「な」（应为「大きく」）。"
+            }
+          },
+          "ac388790d821ae2748365d16e3f6a192b530dc8d7bc21856a68908e3fb82c883": {
+            "background_glosses": [],
+            "option_notes": {
+              "に": "决定选择某物的Nにする虽有关联，但本课主要学改变性质（句意：把房间弄干净。）。",
+              "を": "格助词「を」用于标示他动词的直接宾语或移动经过的场所，与此处句法结构不符。",
+              "が": "格助词「が」用于标示主语、存在对象或能力好恶对象（或接分句表转折），不符合此处空位功能。"
+            }
+          },
+          "96424751896128ee348cf4442185264319d9063669415d47f5f12abd51d82930": {
+            "background_glosses": [],
+            "option_notes": {
+              "把裙子改短一些": "「短く＋しましょうか」：短い→短く，加する表示主动改变裙子的长度；「ましょうか」是主动提出为对方做。（句意：A：这条裙子有点长啊。B：那我帮您改短一点吧？）。",
+              "换一条更长的裙子": "与原文信息不符：原句意为「A：这条裙子有点长啊。B：那我帮您改短一点吧？」，由本课语法（くする／にする：主动改变）可知正确内容应为「把裙子改短一些」。",
+              "说裙子穿久了会变短": "与原文信息不符：原句意为「A：这条裙子有点长啊。B：那我帮您改短一点吧？」，由本课语法（くする／にする：主动改变）可知正确内容应为「把裙子改短一些」。",
+              "劝A别买这条裙子": "与原文信息不符：原句意为「A：这条裙子有点长啊。B：那我帮您改短一点吧？」，由本课语法（くする／にする：主动改变）可知正确内容应为「把裙子改短一些」。"
+            }
+          },
+          "109077513166c0721ce201b80dcab83b91dd9907f74bbee89856d9888f75d288": {
+            "background_glosses": [],
+            "option_notes": {
+              "做菜时不把菜做辣": "「辛くしません」是「辛くします」的否定：B说下次做菜时不主动把菜做辣。（句意：A：这道菜有点辣。B：知道了，下次我不做得这么辣了）。",
+              "下次不再给A做菜了": "与原文信息不符：原句意为「A：这道菜有点辣。B：知道了，下次我不做得这么辣了」，由本课语法（くする／にする：主动改变）可知正确内容应为「做菜时不把菜做辣」。",
+              "下次换一道辣的菜": "与原文信息不符：原句意为「A：这道菜有点辣。B：知道了，下次我不做得这么辣了」，由本课语法（くする／にする：主动改变）可知正确内容应为「做菜时不把菜做辣」。",
+              "说菜放凉了就不辣了": "与原文信息不符：原句意为「A：这道菜有点辣。B：知道了，下次我不做得这么辣了」，由本课语法（くする／にする：主动改变）可知正确内容应为「做菜时不把菜做辣」。"
+            }
+          },
+          "8433c1e74efa8acd9549b34e836f55b7901ac5cd4553274298031dcc110c357d": {
+            "background_glosses": [],
+            "option_notes": {
+              "甜味是B特意做出来的": "「甘くしました」用する，表示B主动把菜做甜；自然变甜才用「甘くなりました」。（句意：A：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些）。",
+              "鸡蛋放久了自己变甜了": "与原文信息不符：原句意为「A：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些」，由本课语法（くする／にする：主动改变）可知正确内容应为「甜味是B特意做出来的」。",
+              "B也觉得这道菜太甜了": "与原文信息不符：原句意为「A：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些」，由本课语法（くする／にする：主动改变）可知正确内容应为「甜味是B特意做出来的」。",
+              "孩子往菜里加了甜的东西": "与原文信息不符：原句意为「A：这道鸡蛋菜真甜啊。B：是啊，孩子要吃，所以我做得甜一些」，由本课语法（くする／にする：主动改变）可知正确内容应为「甜味是B特意做出来的」。"
+            }
           }
         }
       }

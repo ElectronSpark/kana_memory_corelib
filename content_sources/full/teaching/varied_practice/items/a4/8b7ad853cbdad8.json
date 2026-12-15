@@ -702,6 +702,78 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "休み",
+              "task": "本课义项：休假；休息日；暂停营业。写出本课所学的假名读法。",
+              "answer": "やすみ",
+              "accepted_answers": [
+                "やすみ"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "休み：やすみ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:3319ef1db3df0f4b8b159409cbfad661",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "休み"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "この店は明日、休みです。",
+              "task": "只写句中「休み」在本课中的假名读法，不必写整句。",
+              "answer": "やすみ",
+              "accepted_answers": [
+                "やすみ"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "休み：やすみ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:e0720da92740ff144bf939a475c20760",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 9,
+                    "quote": "休み"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -2465,6 +2537,51 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "明日は学校が（　）です。",
+              "task": "补全句子：明天学校放假。",
+              "answer": "休み",
+              "accepted_answers": [
+                "休み",
+                "やすみ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "明日は学校が休みです。\n明天学校放假。\n「休み」读やすみ，休假；休息日；暂停营业。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:df23b8c1792c2eb3f172458d3dd9dc8b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
             }
           ],
           "vocab_orthography": [
@@ -3189,6 +3306,82 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "休假；休息日；暂停营业",
+              "choices": [
+                "休假；休息日；暂停营业",
+                "不喜欢；讨厌",
+                "方便；便利",
+                "漂亮；美丽"
+              ],
+              "feedback": "今天休息。\n本课指不工作、不上课或不营业的日子，不教短暂喘息的另一义项。",
+              "audio_text": "やすみ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "休假；休息日；暂停营业": "录音播放的是「休み（やすみ）」，在本课中意为「休假；休息日；暂停营业」。",
+                "不喜欢；讨厌": "「不喜欢；讨厌」在日语里读作「嫌い（きらい）」，不是录音播放的「やすみ」。",
+                "方便；便利": "「方便；便利」在日语里读作「便利（べんり）」，不是录音播放的「やすみ」。",
+                "漂亮；美丽": "「漂亮；美丽」在日语里读作「きれい」，不是录音播放的「やすみ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:ae3b1ef9c3725cc16b85929641be30bf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "休假；休息日；暂停营业",
+              "choices": [
+                "休假；休息日；暂停营业",
+                "不喜欢；讨厌",
+                "方便；便利",
+                "漂亮；美丽"
+              ],
+              "feedback": "今天休息。\n本课指不工作、不上课或不营业的日子，不教短暂喘息的另一义项。",
+              "audio_text": "やすみ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:ae3b1ef9c3725cc16b85929641be30bf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -3444,6 +3637,27 @@
           },
           "7345a1931c8a1b9f2e10073ce61f43917dd79d74783d5252fbe16098aee8356d": {
             "background_glosses": []
+          },
+          "e083b17bf66991c5f3319def5c7005fd96c10041f4eb8c3198d93da6d167a678": {
+            "background_glosses": []
+          },
+          "813168a8f086109bd382b0d5c8f20f0e02ca8618218b3a6a8de95f7b3fab1015": {
+            "background_glosses": []
+          },
+          "850d8877fac30c5125d1e939dc531ad912a9ebc369670ed0cb425e3170c928d3": {
+            "background_glosses": []
+          },
+          "b07a004bba0d6b004e65945efe039600f2730a89b665c322b3cc48a565aa4e58": {
+            "background_glosses": []
+          },
+          "c1431a60324ece8f3190995d3b86c8d5656388935031971e5e88c2d077a1f315": {
+            "background_glosses": [],
+            "option_notes": {
+              "休假；休息日；暂停营业": "录音播放的是「休み（やすみ）」，在本课中意为「休假；休息日；暂停营业」。",
+              "不喜欢；讨厌": "在日语里读作「嫌い（きらい）」，不是录音播放的「やすみ」。",
+              "方便；便利": "在日语里读作「便利（べんり）」，不是录音播放的「やすみ」。",
+              "漂亮；美丽": "在日语里读作「きれい」，不是录音播放的「やすみ」。"
+            }
           }
         }
       }

@@ -1275,6 +1275,78 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：これは何ですか。\nB：それは眼鏡です。",
+              "task": "B 的「それ」在这里表达什么？",
+              "answer": "指A手上拿着的东西",
+              "choices": [
+                "指A手上拿着的东西",
+                "指店员自己身边的商品",
+                "指离两人都很远的那件",
+                "指刚才没说完的话题"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：これは何ですか。\nB：それは眼鏡です。\nA：这是什么？B：那是眼镜。\nA用「これ」说明东西在自己手边；B回答时东西靠近对方，所以用「それ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c737aa4bf7a8694db4897be89a427d1d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 15,
+                    "quote": "それ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1577670:めがね:jmdict:1577670:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：これですか。\nB：いいえ、あれです。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "按说话者与听者的位置指示物品",
+              "choices": [
+                "按说话者与听者的位置指示物品",
+                "表示过去的身份或职业",
+                "专门用来计数小动物"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示过去的身份或职业": "表示过去身份要用「でした」，「あれ」是指代离说话双方较远物品的指示代词。",
+                "专门用来计数小动物": "计数动物需要助数词，「これ・それ・あれ」用来按远近位置指示物品。",
+                "按说话者与听者的位置指示物品": "「これ」指靠说话人的物品，「それ」指靠听者的物品，「あれ」指离双方都远的物品。"
+              },
+              "feedback": "A：これですか。\nB：いいえ、あれです。\nA：是这个吗？B：不，是（那边）那个。\n「これ」指靠说话人的物品，「それ」指靠听者的物品，「あれ」指离双方都远的物品。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:40e4d74fe66c538ab9cf0b51a6d5a7e2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 17,
+                    "quote": "あれ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2616,6 +2688,41 @@
                 "background_ids": [],
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：（　）ですか。\nB：いいえ、あれです。",
+              "task": "按给定意思补全句子：A：是你手边那个吗？B：不，是那边那个。",
+              "answer": "それ",
+              "choices": [
+                "それ",
+                "その",
+                "そこ"
+              ],
+              "feedback": "これ指靠说话者的物品，それ指靠听者或前文的物品，あれ指离双方较远的物品。\nA：是你手边那个吗？B：不，是那边那个。\n这是基本空间用法；篇章指代还要看双方是否共享信息。これ本身可以作名词成分。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:5c170f80b756fd6d8a8faf361834dbd9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:pronouns"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -4713,16 +4820,40 @@
             ]
           },
           "12134ac4a6bfa21f74c335ce3b6bb3df96a1aa27b7966eb6121bd75934418c5c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "これ": "A：那是什么？B：这是钥匙（句意：B：これは鍵です。）。",
+              "それ": "A用「それ」指B手边的物品发问，物品离说话人B自己近，B回答时要改用指物代词「これ」。",
+              "あれ": "指离对话双方都远的物品，不符合钥匙就在B手边的位置关系。",
+              "この": "后面必须接名词（如「この鍵」），不能单独接「は」作主语。"
+            }
           },
           "8bdd811fa98b8c98518c81a37add5db9de2a2a888df321f197520f9d13544867": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "あれ": "A：那边那个是表还是眼镜？B：是表（句意：B：時計です。）。",
+              "これ": "指说话人A手边的物品，不能指店里深处的商品。",
+              "それ": "指听话人B身边的物品，但B同样站在门口，离货架很远。",
+              "あの": "后面必须紧跟名词，不能直接接助词「は」。"
+            }
           },
           "09a021b6164b9e83597b769c438a2923fbe3a5137705ae41a28964d1e9b3f072": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "これ": "A：这是肉吗？B：不，那是鱼（句意：B：いいえ、それは魚です。）。",
+              "それ": "B回答时用「それ」指称A面前的菜，说明菜离A近，因此A提问时要用「これ」。",
+              "あれ": "指离双方都远的东西。",
+              "この": "是连体词，后面必须接名词，不能直接接「は」。"
+            }
           },
           "08ab732f69e4551b69c73835c2b6395e222c358abb2445564fee7319abd004f7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "あれ": "两人一起看着远处货架上的商品，东西离双方都远，单独作主题接「は」要用「あれ」（句意：那边那个很便宜。）。",
+              "これ": "指说话人自己手边的东西，不能指远处货架上的商品。",
+              "それ": "指听话人身边的东西，不符合两人一同远望货架的场景。",
+              "あの": "虽然也表远处，但后面必须接名词，不能单独接「は」。"
+            }
           },
           "0420edf83e72945c9f5d1650d96c5ff0dbdd2ac65294f8b612563e6cdc7f5c64": {
             "background_glosses": [
@@ -4734,7 +4865,12 @@
                 "meaning": "钥匙",
                 "target_id": "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "これ": "指说话人自己手里的物品，且直接接「は」作句子主题，要用指物代词「これ」（句意：这是我的钥匙。）。",
+              "この": "后面必须接名词（如「この鍵」），不能单独放在「は」前面。",
+              "ここ": "是指代地点的“这里”，不能用来指代物品“钥匙”。"
+            }
           },
           "b3cab61ca679dd607d5173c69d894697cf328d06531339b330607059716efe82": {
             "background_glosses": [
@@ -4746,7 +4882,12 @@
                 "meaning": "新的",
                 "target_id": "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "それ": "指听话人手边的物品，且后面直接接「は」，要用指物代词「それ」（句意：你手边那个是新手表吗？）。",
+              "その": "后面必须接名词，不能单独接「は」。",
+              "そこ": "是指代地点的“那里”，不能用来指代“手表”这一物品。"
+            }
           },
           "24961c821aa8e6260107f1dd00f7d804c6ef3500a692815920b16dbfdc0986c8": {
             "background_glosses": []
@@ -4774,6 +4915,35 @@
           },
           "57a9cf787e48124d47dd8c81b41db97fa98963595b20a1ea78405ecca8f882a2": {
             "background_glosses": []
+          },
+          "a613f161cd9e420be49b9ae598ee7cf6b81dbf179e734b62e18f7ff9134863e4": {
+            "background_glosses": [],
+            "option_notes": {
+              "指A手上拿着的东西": "A先用「これ」说明东西在自己手边，店员B回应时物品靠近听话人A，故改用「それ」。",
+              "指店员自己身边的商品": "若是店员B自己身边的商品，B应自称「これ」而不是「それ」。",
+              "指离两人都很远的那件": "离双方都远的物品应用「あれ」指代，且A前面已用「これ」表明东西在A手边。",
+              "指刚才没说完的话题": "两人正在店里就眼前实物问答，「それ」直接指A拿在手上的眼镜，而非抽象话题。"
+            }
+          },
+          "abd7d9388c460282ed1898c2a2d38bf049c9f563e340aa7ecc0c746df057c00d": {
+            "background_glosses": []
+          },
+          "eb40668cd366babc4f6e29310b6e2a58ddaef7f36831dcbf4cc8d1711670c38f": {
+            "background_glosses": [],
+            "option_notes": {
+              "それ": "这是基本空间用法（句意：A：是你手边那个吗？B：不，是那边那个。）。",
+              "その": "对应「この・その・あの＋名词」（在名词前指明哪一个对象），与本句语法或语境不符。",
+              "そこ": "对应「ここ・そこ・あそこ：指地点」（指示地点），与本句语法或语境不符。"
+            }
+          },
+          "6c9a91ef8a2de795e25d48559cc96c943100df2bc991af11b9e19ee90af848c8": {
+            "background_glosses": [],
+            "option_notes": {
+              "指说话人手边的东西": "「これ」按说话人与听话人的位置指示物品，指靠近说话人手边的东西（句意：您吃这个吗？）。",
+              "借参照物说出所在位置": "句中「これ」表示「指说话人手边的东西」（句意：您吃这个吗？），并非地点、归属关系，也不是用来判断类别的。",
+              "表示东西归说话人所有": "句中「これ」表示「指说话人手边的东西」（句意：您吃这个吗？），并非地点、归属关系，也不是用来判断类别的。",
+              "礼貌地判断东西的类别": "句中「これ」表示「指说话人手边的东西」（句意：您吃这个吗？），并非地点、归属关系，也不是用来判断类别的。"
+            }
           }
         },
         "history": {

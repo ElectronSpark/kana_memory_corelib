@@ -1281,6 +1281,323 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "reading_essays"
               }
+            },
+            {
+              "prompt": "A：この計画について、誰も意見を言いませんね。\nB：誰も意見を言わないということは、この計画でいいということでしょうか。",
+              "task": "B在问什么？",
+              "answer": "没人发言是否就等于赞成这个计划",
+              "choices": [
+                "没人发言是否就等于赞成这个计划",
+                "B想知道当初是谁提出了这个计划",
+                "B要求大家必须发表意见",
+                "B转述别人对计划的评价"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この計画について、誰も意見を言いませんね。\nB：誰も意見を言わないということは、この計画でいいということでしょうか。\nA：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？\nB从“没人发言”推出一个可能的结论“计划可以”，用「…ということでしょうか」提问确认。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_comprehension",
+                "context_id": "context:d91be527afdd6e33520725bdb58181b4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 60,
+                    "quote": "A：この計画について、誰も意見を言いませんね。\nB：誰も意見を言わないということは、この計画でいいということでしょうか。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:demonstrative:determiners",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:quotation:to",
+                  "grammar:topic:ni_tsuite",
+                  "grammar:topic:wa",
+                  "grammar:usage:interrogative_negative",
+                  "grammar:usage:relative_content",
+                  "grammar:verb:masen",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1156530:いけん:jmdict:1156530:sense:1",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "discussion_opinion"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "部屋の電気が消えている。もうみんな帰ったということだ。",
+              "task": "句中「帰ったということだ」起什么作用？",
+              "answer": "根据“灯灭了”这一眼前事实推导出结论（“也就是说大家都回去了”）",
+              "choices": [
+                "根据“灯灭了”这一眼前事实推导出结论（“也就是说大家都回去了”）",
+                "转述别人昨天在电话里通知的原话",
+                "规定大家离开房间时必须关灯",
+                "抱怨大家不该这么早就回家"
+              ],
+              "feedback": "部屋の電気が消えている。もうみんな帰ったということだ。\n房间的灯灭着——这也就意味着大家都已经回去了。\n结论/换言用法的「ということだ」把前文线索归纳为逻辑结论（“也就是说……／这意味着……”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:627e4ccdcc5bd669d5fc2965e597ea04",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 26,
+                    "quote": "帰ったということだ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1350040:きえる:jmdict:1350040:sense:2",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "誰も質問しないのは、説明がよく分かったということですね。",
+              "task": "句中「分かったということですね」在这句话里表达什么？",
+              "answer": "把“没人提问”换句话总结并向大家确认结论（“那就说明大家都听懂了吧”）",
+              "choices": [
+                "把“没人提问”换句话总结并向大家确认结论（“那就说明大家都听懂了吧”）",
+                "传达校长刚刚发来的通知",
+                "批评学生们上课不认真听讲",
+                "宣布今天的说明到此取消"
+              ],
+              "feedback": "誰も質問しないのは、説明がよく分かったということですね。\n没有人提问，那就说明大家把讲解都听懂了呢。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:11913340d48b4b93467a0bdcc31be7d4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 27,
+                    "quote": "分かったということですね"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1320760:しつもん:jmdict:1320760:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "一時のバスに乗れないなら、午後の会議には遅れるということだ。",
+              "task": "句中「遅れるということだ」在这句话里表达什么？",
+              "answer": "从“赶不上一点钟的公交”直接推导出必然结果“意味着下午开会要迟到”",
+              "choices": [
+                "从“赶不上一点钟的公交”直接推导出必然结果“意味着下午开会要迟到”",
+                "听说公交公司今天发出了晚点通知",
+                "希望下午的会议能够推迟举行",
+                "庆幸自己没有迟到"
+              ],
+              "feedback": "一時のバスに乗れないなら、午後の会議には遅れるということだ。\n要是坐不上一点钟的公交车，那就意味着下午的会议要迟到了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:c6f9d14ce751fd97f671987d2407c107",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 29,
+                    "quote": "遅れるということだ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1160790:いち:jmdict:1160790:sense:1",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1268990:ごご:jmdict:1268990:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "昨日より値段が百円安い。前より買いやすくなったということだ。",
+              "task": "句中「なったということだ」在这句话里表达什么？",
+              "answer": "换言概括前句事实的意义：“换句话说，比以前更容易买了”",
+              "choices": [
+                "换言概括前句事实的意义：“换句话说，比以前更容易买了”",
+                "听说下周还要再降价一百日元",
+                "规定每人只能买一百日元的东西",
+                "后悔昨天买得太早了"
+              ],
+              "feedback": "昨日より値段が百円安い。前より買いやすくなったということだ。\n价格比昨天便宜一百日元，也就是说比以前更好买了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:a44d8ac5b673479a20363d29963e2c3e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 29,
+                    "quote": "なったということだ"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "部屋の電気が消えているから、彼はもう寝たということですね。",
+              "task": "句中「もう寝たということですね」在这句话里表达什么？",
+              "answer": "由“房间灯灭着”推导出的合理结论",
+              "choices": [
+                "由“房间灯灭着”推导出的合理结论",
+                "原封不动转述报纸上的正式新闻",
+                "命令他立刻把灯关掉去睡觉",
+                "后悔自己刚才把房间的灯关掉了"
+              ],
+              "feedback": "前接推理依据（「電気が消えているから」），句末「ということだ」表示“那就意味着／由此可推出……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_meaning_choice",
+                "context_id": "context:fa7d213bbe4160482004c8eeb53e84b9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 28,
+                    "quote": "もう寝たということですね"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:kara",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1350040:きえる:jmdict:1350040:sense:2",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              },
+              "strict": true
+            },
+            {
+              "prompt": "A：この計画について、誰も意見を言いませんね。\nB：誰も意見を言わないということは、この計画でいいということでしょうか。",
+              "task": "B在问什么？",
+              "answer": "没人发言是否就等于赞成这个计划",
+              "choices": [
+                "没人发言是否就等于赞成这个计划",
+                "B想知道当初是谁提出了这个计划",
+                "B要求大家必须发表意见",
+                "B转述别人对计划的评价"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この計画について、誰も意見を言いませんね。\nB：誰も意見を言わないということは、この計画でいいということでしょうか。\nA：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？\nB从“没人发言”推出一个可能的结论“计划可以”，用「…ということでしょうか」提问确认。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:102744145a357e86a3d6500f5a994320",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 60,
+                    "quote": "A：この計画について、誰も意見を言いませんね。\nB：誰も意見を言わないということは、この計画でいいということでしょうか。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:demonstrative:determiners",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:quotation:to",
+                  "grammar:topic:ni_tsuite",
+                  "grammar:topic:wa",
+                  "grammar:usage:interrogative_negative",
+                  "grammar:usage:relative_content",
+                  "grammar:verb:masen",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1156530:いけん:jmdict:1156530:sense:1",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "discussion_opinion"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2564,6 +2881,302 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "まだ電話が来ないのは、今日は彼は来ない（　）だ。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ということ",
+              "choices": [
+                "ということ",
+                "ところ",
+                "おそれ",
+                "ばかり"
+              ],
+              "feedback": "まだ電話が来ないのは、今日は彼は来ないということだ。\n还没来电话，那就说明他今天不来了。\n「〜のは、〜ということだ」用于解释现象背后的含义或推论。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:6e06c62539dc993c69f1660ea7f5b804",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              },
+              "hint": "从“还没来电话”推导出结论“那就意味着他今天不来了”，应填哪项？"
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "試験が来週に変更になった。勉強する時間が増えた（　）ですね。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ということ",
+              "choices": [
+                "ということ",
+                "もの",
+                "とおり",
+                "さいちゅう"
+              ],
+              "feedback": "試験が来週に変更になった。勉強する時間が増えたということですね。\n考试改到下周了，也就是说复习的时间变多了呢。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:61bd062db9dacbfd286ff77d29c1e31f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1312350:しけん:jmdict:1312350:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1511040:へんこう:jmdict:1511040:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:jmdict:1602440:ふえる:jmdict:1602440:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              },
+              "hint": "换个角度概括前句事实“也就是说复习时间变多了呢”，选出恰当项。"
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "このチケットがあれば、どの電車にも乗れる（　）ですか。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ということ",
+              "choices": [
+                "ということ",
+                "ところ",
+                "ばかり",
+                "おそれ"
+              ],
+              "feedback": "このチケットがあれば、どの電車にも乗れるということですか。\n意思是说，只要有这张票，哪趟电车都能坐吗？\n日常与商务确认对方话语的含义极常用「〜ということですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:24ff7f3da0426d16afd3b0a54a2b1420",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conditional:ba",
+                  "word:jmdict:1077720:チケット:jmdict:1077720:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              },
+              "hint": "向工作人员确认规则推论“意思是说有这张票就能坐任何电车吗？”，应填哪项？"
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "誰も嫌だと言わなかったから、みんな同じ意見だ（　）になります。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ということ",
+              "choices": [
+                "ということ",
+                "ところ",
+                "最中",
+                "限り"
+              ],
+              "feedback": "誰も嫌だと言わなかったから、みんな同じ意見だということになります。\n既然没人表示反对，那就等于说大家的意见是一致的了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_cloze",
+                "context_id": "context:d9002662be49249bdb9fba5df51af901",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:reason:kara",
+                  "word:jmdict:1156530:いけん:jmdict:1156530:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:1587610:いや:jmdict:1587610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              },
+              "hint": "总结讨论结果“既然没人说不愿意，就等于说大家意见一致了”，应填哪项？"
+            },
+            {
+              "prompt": "四人で千二百円です。つまり、一人三百円（　）。",
+              "task": "按给定意思补全句子：四个人共一千二百日元，也就是每人三百日元。",
+              "answer": "ということです",
+              "choices": [
+                "ということです",
+                "ということをです",
+                "ということにです"
+              ],
+              "feedback": "普通形＋ということだ，也可以把事实换一种说法总结，或说明由前文推导出的含义。常与つまり、ということは呼应。\n四个人共一千二百日元，也就是每人三百日元。\n是否传闻要看来源及推理语境；同形不必另造读音，也不能将推导结论当成来源已证实的消息。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:0e2b7792c24c091c84dd628f349eb2b7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_de:location",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1610430:つまり:jmdict:1610430:sense:1",
+                  "word:jmdict:2149890:にん:jmdict:2149890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "受付は五時までで、今は五時十分です。もう締め切られた（　）ね。",
+              "task": "按给定意思补全句子：受理到五点，现在五点十分，也就是说已经截止了。",
+              "answer": "ということです",
+              "choices": [
+                "ということです",
+                "ということをです",
+                "ということにです"
+              ],
+              "feedback": "普通形＋ということだ，也可以把事实换一种说法总结，或说明由前文推导出的含义。常与つまり、ということは呼应。\n受理到五点，现在五点十分，也就是说已经截止了。\n是否传闻要看来源及推理语境；同形不必另造读音，也不能将推导结论当成来源已证实的消息。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:d25eef794d9e55b6ef5c17b44514acc5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:passive:form",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1335080:じゅうぶん:jmdict:1335080:sense:1",
+                  "word:jmdict:1588060:うけつけ:jmdict:1588060:sense:1",
+                  "word:jmdict:1594600:しめきる:jmdict:1594600:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:toiu_kotoda_conclusion"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "部屋の電気が消えているのは、もうみんな帰った（　）ですね。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ということ",
+              "choices": [
+                "ということ",
+                "というところ",
+                "というばかり",
+                "というまま"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "部屋の電気が消えているのは、もうみんな帰ったということですね。\n房间的灯灭着，那就意味着大家都已经回去了吧。\n「〜のは、〜ということだ／ですね」由前项事实推导出合乎逻辑的结论。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:ee83215e337f8fae0c08173225010494",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:te_iru:result",
+                  "grammar:usage:focus_no_wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1350040:きえる:jmdict:1350040:sense:2",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3188,6 +3801,60 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "reading_essays"
               }
+            },
+            {
+              "prompt": "資料がまだ届いていません。会議は来週になります。",
+              "task": "把「会議は来週になります」改为由前句推出的结论（句尾加ね确认），只写改后的部分。",
+              "answer": "会議は来週になるということですね",
+              "accepted_answers": [
+                "会議は来週になるということですね",
+                "かいぎはらいしゅうになるということですね",
+                "会議は来週になるということです",
+                "かいぎはらいしゅうになるということです",
+                "会議はらいしゅうになるということですね",
+                "かいぎは来週になるということですね",
+                "会議はらいしゅうになるということです",
+                "かいぎは来週になるということです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "資料がまだ届いていません。会議は来週になるということですね。\n资料还没到。那就是说会议要改到下周了吧。\n「なります」先变成普通形「なる」，再接「ということです」，表示由前面的事实得出的结论；「ね」用来向对方确认。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:42bf011aa84d1c7cd755807de72c61de",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 24,
+                    "quote": "資料がまだ届いていません。会議は来週になります。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:change:naru",
+                  "grammar:conversation:ne",
+                  "grammar:particle_ga:subject",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1312820:しりょう:jmdict:1312820:sense:1",
+                  "word:jmdict:1457200:とどく:jmdict:1457200:sense:2",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "meeting_work"
+              }
             }
           ],
           "targeted_correction": [
@@ -3630,10 +4297,22 @@
             "background_glosses": []
           },
           "417224ce47ab882e9b485d7388216d291c7c75369ceb6d283aa8d05802c3b23b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "由剩十页、十天推出“每天一页就来得及”的结论": "结合剩余页数和时间概括完成条件。（句意：本句中：由剩十页、十天推出“每天一页就来得及”的结论）。",
+              "只是客观地转述老师给说话人的每天写一页的建议": "提出建议“最好……”通常用「〜ほうがいい」，与原句句中「一日一ページ書けば間に合うということです」表达的「由剩十页、十天推出“每天一页就来得及”的结论」不同。",
+              "据传闻，按现在的进度是来得及的": "表示传闻“听说……”用终结形＋「そうだ／とのことだ」，与原句句中「一日一ページ書けば間に合うということです」用法不同。",
+              "与其说是来得及，不如说时间已经非常紧张": "偏离了句中「一日一ページ書けば間に合うということです」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「本句中：由剩十页、十天推出“每天一页就来得及”的结论」。"
+            }
           },
           "76faae1d79596ef2e4f5318a47cbc632e7838836b7f89ebdec4a2597e22c1996": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "由二十人、十八席推出“缺两席”的结论": "根据人数和座位数推导结论，不是转述消息。（句意：本句中：由二十人、十八席推出“缺两席”的结论）。",
+              "只是客观地转述别人告知的座位情况": "句中「二席足りないということです」表示「由二十人、十八席推出“缺两席”的结论」（句意：本句中：由二十人、十八席推出“缺两席”的结论），并非转述消息。",
+              "据传闻，会场里的座位不够用": "表示传闻“听说……”用终结形＋「そうだ／とのことだ」，与原句句中「二席足りないということです」用法不同。",
+              "与其说是缺座位，不如说座位还有富余": "句中「二席足りないということです」表示「由二十人、十八席推出“缺两席”的结论」（句意：本句中：由二十人、十八席推出“缺两席”的结论），并非转述消息。"
+            }
           },
           "7c8e60c32117ddd107bdee801ebe63c378b4db2434497e2f2905017bbaf84b2a": {
             "background_glosses": [
@@ -3645,34 +4324,82 @@
                 "reading": "じかん",
                 "target_id": "word:jmdict:1315920:じかん:jmdict:1315920:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "由往返四小时换算出单程约两小时": "把往返所需时间换算后概括。（句意：本句中：由往返四小时换算出单程约两小时）。",
+              "客观转述别人告知的路程时间": "偏离了句中「片道は約二時間ということですね」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「本句中：由往返四小时换算出单程约两小时」。",
+              "据传闻，单程要两个钟头": "表示传闻“听说……”用终结形＋「そうだ／とのことだ」，与原句句中「片道は約二時間ということですね」用法不同。",
+              "与其说是路远，不如说是交通工具太慢": "偏离了句中「片道は約二時間ということですね」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「本句中：由往返四小时换算出单程约两小时」。"
+            }
           },
           "dc0972a3fd37d6385654a09356653de512a2b618956a69a263555be604965f71": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "由全员赞成换一种说法概括为无人反对": "用另一种说法重述同一事实。（句意：本句中：由全员赞成换一种说法概括为无人反对）。",
+              "只是客观地转述别人告知的表决情况": "偏离了句中「反対した人はいないということです」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「本句中：由全员赞成换一种说法概括为无人反对」。",
+              "据传闻，这次表决没有人反对": "表示传闻“听说……”用终结形＋「そうだ／とのことだ」，与原句句中「反対した人はいないということです」用法不同。",
+              "与其说是全员赞成，不如说大家只是默认": "偏离了句中「反対した人はいないということです」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「本句中：由全员赞成换一种说法概括为无人反对」。"
+            }
           },
           "e45344b3cc174d05d36df90974c068bf9a1c5e53dbd3fd84fcd6361ac0e35398": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "由人数减少推出需重新考虑计划": "前一句是事实（人数减少），「つまり…ということです」把它归结为结论：计划要重新审视。这里没有消息来源，不是“据说”。（句意：参加的人比去年少了一百人，也就是说需要重新考虑计划）。",
+              "说话人引用别人的话说计划要变": "句中「見直す必要があるということです」表示「由人数减少推出需重新考虑计划」（句意：参加的人比去年少了一百人，也就是说需要重新考虑计划），并非“据说”。",
+              "宣布计划已经正式取消": "句中「見直す必要があるということです」表示「由人数减少推出需重新考虑计划」（句意：参加的人比去年少了一百人，也就是说需要重新考虑计划），并非“据说”。",
+              "要求大家明年多邀请一些人来参加": "礼貌邀请对方通常用「〜ませんか／〜ましょう」，原句句中「見直す必要があるということです」并非发出邀请（句意：参加的人比去年少了一百人，也就是说需要重新考虑计划）。"
+            }
           },
           "9ea5238a784d99d84fc044da3abbecba08c6e793a6898e4a692d845fc2f4b44b": {
             "background_glosses": []
           },
           "6c0f67899b8c793c761d94a80b0b40bb2a42fdb6c2a3b86ecd1e1eade789c092": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "用自己的话确认A的意思": "B用「つまり…ということですね」把A的话换一种说法总结出来，并向A确认。（句意：A：用现在的方法很费时间。B：也就是说，应该换个方法，对吧？）。",
+              "反对A的意见": "与原文信息不符：原句意为「A：用现在的方法很费时间。B：也就是说，应该换个方法，对吧？」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「用自己的话确认A的意思」。",
+              "转述老师的看法": "与原文信息不符：原句意为「A：用现在的方法很费时间。B：也就是说，应该换个方法，对吧？」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「用自己的话确认A的意思」。",
+              "提出一个新方法": "与原文信息不符：原句意为「A：用现在的方法很费时间。B：也就是说，应该换个方法，对吧？」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「用自己的话确认A的意思」。"
+            }
           },
           "6f7f1bcc7db7f3bd96d32c40bf3fd6a9d6e43376e9d87dcf613483508b9fe2d9": {
             "background_glosses": []
           },
           "1748c4fb865a781a3da9034515e5b3de4f6e77797abedbac8e37b9bb5a70ec32": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "二十张": "「つまり…ということです」把前面的条件（每人两张、十个人）换算成结论：二十张。（句意：资料每人两张，参加的人有十个，也就是说需要二十张）。",
+              "十张": "与原文信息不符：原句意为「资料每人两张，参加的人有十个，也就是说需要二十张」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「二十张」。",
+              "十二张": "与原文信息不符：原句意为「资料每人两张，参加的人有十个，也就是说需要二十张」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「二十张」。",
+              "两张": "与原文信息不符：原句意为「资料每人两张，参加的人有十个，也就是说需要二十张」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「二十张」。"
+            }
           },
           "5a7072ccbac5e4e87a35978a77198060e070d76c4e662dd6a1b178afa0399970": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "确认对方是不是说还要更多时间": "「…ということですか」：把对方的话换成自己的理解，向对方确认（句意：那是说还需要更多时间吗？）。",
+              "问对方是从哪里听来的消息": "句中「必要だということですか」表示「确认对方是不是说还要更多时间」（句意：那是说还需要更多时间吗？），并非问消息来源。",
+              "说话人断言现在的时间已经足够了": "句中「必要だということですか」表示「确认对方是不是说还要更多时间」（句意：那是说还需要更多时间吗？），并非问消息来源。",
+              "说话人反对对方的看法": "句中「必要だということですか」表示「确认对方是不是说还要更多时间」（句意：那是说还需要更多时间吗？），并非问消息来源。"
+            }
           },
           "d4eac6ebbadd700c5e86fae547a9fbe604bba8a9abeca2198f4330feb727c5fd": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "把“谁都能用”换说为“对谁都重要”": "「…ということは、…ということである」：把前面的事实换一种说法，得出结论；「である」是书面体。（句意：谁都能用，也就是说那是对谁都重要的地方）。",
+              "作者转述了政府的正式说明": "偏离了句中「大切な場所だということである」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「谁都能用，也就是说那是对谁都重要的地方」。",
+              "作者认为这个地方不太重要": "偏离了句中「大切な場所だということである」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「谁都能用，也就是说那是对谁都重要的地方」。",
+              "作者规定只有少数人能使用": "偏离了句中「大切な場所だということである」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「谁都能用，也就是说那是对谁都重要的地方」。"
+            }
           },
           "55d63717401fa06e61302f59add716b527e965c0ded17c35ce9aff2ca3eb3bb0": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "由没有通知推测安排照旧": "由“没有变更通知”推出结论“安排不变”，「でしょう」使语气留有余地；这是推导，不是转述。（句意：没有变更通知，也就是说明天的安排不变吧）。",
+              "转述上司亲口交代的明天安排": "此项把时间轴误读为将来／未发生，与原句时间背景不符（句意：没有变更通知，也就是说明天的安排不变吧）。",
+              "说话人决定修改明天的安排": "此项把时间轴误读为将来／未发生，与原句时间背景不符（句意：没有变更通知，也就是说明天的安排不变吧）。",
+              "明天的会议已经取消了": "此项把时间轴误读为将来／未发生，与原句时间背景不符（句意：没有变更通知，也就是说明天的安排不变吧）。"
+            }
           },
           "ec6d51a7ec3178685b7437f66df88ba5c87b365a1d08cde3d7d9f82d95990cc9": {
             "background_glosses": []
@@ -3681,10 +4408,22 @@
             "background_glosses": []
           },
           "3facb4887472e69ba13f494faa6fb70cb6a88ffb83fb84cf242c9ac978f15b70": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "下午的会要换房间开": "B用「ということは、…ということですね」由“房间下午被占用”推出“要换房间开会”。（句意：A：这个房间整个下午都有人用。B：那就是说，下午的会要在别的房间开了吧）。",
+              "下午的会议取消了": "与原文信息不符：原句意为「A：这个房间整个下午都有人用。B：那就是说，下午的会要在别的房间开了吧」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「下午的会要换房间开」。",
+              "这个房间上午也满了": "与原文信息不符：原句意为「A：这个房间整个下午都有人用。B：那就是说，下午的会要在别的房间开了吧」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「下午的会要换房间开」。",
+              "B要去借这个房间": "与原文信息不符：原句意为「A：这个房间整个下午都有人用。B：那就是说，下午的会要在别的房间开了吧」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「下午的会要换房间开」。"
+            }
           },
           "b545269afb6a9160dcc1ba7a2038413661bc18dc1861fd5841571833eb4bdf42": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ということです": "「つまり」后面由前面的数字得出结论，用「ということです」（句意：参加的人有二十个，资料有十五张，也就是说少了五张。）。",
+              "ことにします": "是自己决定，「ところです」是正要做，「ようにします」是有意识地去做，都不是结论。",
+              "ところです": "「ことにします」是自己决定，「ところです」是正要做，「ようにします」是有意识地去做，都不是结论。",
+              "ようにします": "「ことにします」是自己决定，「ところです」是正要做，「ようにします」是有意识地去做，都不是结论。"
+            }
           },
           "56288c7267519c55c1740b6781a9b51e2246c56b3a371dc136aa94f5cb05ab4a": {
             "background_glosses": []
@@ -3696,7 +4435,13 @@
             "background_glosses": []
           },
           "b7e317c0a7ff5d65ab94b45bff4e3572a18bfce481c71705108e631e124f1890": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ということです": "A：理由不止一个（句意：B：それは、理由がいくつもあるということですか。）。",
+              "ことにします": "与「ようにします」说的是自己的决定或努力，「はずがありません」与A的话矛盾。",
+              "はずがありません": "「ことにします」「ようにします」说的是自己的决定或努力，「はずがありません」与A的话矛盾。",
+              "ようにします": "「ことにします」「ようにします」说的是自己的决定或努力，「はずがありません」与A的话矛盾。"
+            }
           },
           "e89c88658dd8920a4e6b0e0d41f0dbd3f26c930ad2bc852373ff955421fd01f6": {
             "background_glosses": []
@@ -3708,7 +4453,13 @@
             "background_glosses": []
           },
           "131f3ab08e46326ea2f95dd832d7fdbf168d10413ceefd7cc78c909c71033312": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ということは": "「…ということは、…ということだ」前后呼应：先提出事实，再推出结论（句意：没有变更通知，也就是说明天的安排不变吧。）。",
+              "というより": "是修正说法，「のに」表示转折，「ために」表示目的，都接不上。",
+              "のに": "「というより」是修正说法，「のに」表示转折，「ために」表示目的，都接不上。",
+              "ために": "「というより」是修正说法，「のに」表示转折，「ために」表示目的，都接不上。"
+            }
           },
           "611a595ff429dbdae184d85218b7f171cc7155eddde37cd1f3e78deae3f84b86": {
             "background_glosses": []
@@ -3717,7 +4468,13 @@
             "background_glosses": []
           },
           "56433168311e2a1becc42962db5b70bc535cc6028c0e315811e146f5dcb90a99": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "かかるということです": "A：这项工作三个人要花六个小时（句意：B：つまり、一人なら十八時間かかるということですね。）。",
+              "かかってください": "是请求，「かかったことがあります」是经历，「かかるはずがありません」与推算相矛盾。",
+              "かかったことがあります": "「かかってください」是请求，「かかったことがあります」是经历，「かかるはずがありません」与推算相矛盾。",
+              "かかるはずがありません": "「かかってください」是请求，「かかったことがあります」是经历，「かかるはずがありません」与推算相矛盾。"
+            }
           },
           "8b84d58f514a886a60f0851ec18ceb36ba3fe34e4667ef65f17a07ec97392aa6": {
             "background_glosses": []
@@ -3829,22 +4586,185 @@
             "background_glosses": []
           },
           "c9cb1da253f8b4f0e9c03f09d5284d86f58dc1fc24c9f8dd353f2cf6393712c6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ということ": "「Aのは、Bということだ」用于换言解释或从现象推导结论：“没人提问，也就是说大家都听懂了”。",
+              "というもの": "接续或词形不符合「ということだ：换言或推导结论」（把前文事实概括为结论或换一种说法），此处正确形式为「ということ」。",
+              "というところ": "对应「ところ：正要・正在・刚刚」（标出动作处于开始前、进行中或刚完成的阶段），与本句语法或语境不符。",
+              "というばかり": "对应「ばかり：偏重或反复」（指出内容偏向同一类或动作反复），与本句语法或语境不符。"
+            }
           },
           "a77a2fd3595dc3561599d496794affd5719f1efb7df8dcc590235e7de94f5ff0": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "把四人一千二百日元换一种说法概括为每人三百": "是否传闻要看来源及推理语境；同形不必另造读音，也不能将推导结论当成来源已证实的消息。（句意：本句中：把四人一千二百日元换一种说法概括为每人三百）。",
+              "只是客观地转述别人告诉说话人的每人分摊金额": "偏离了句中「ということです」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「本句中：把四人一千二百日元换一种说法概括为每人三百」。",
+              "据传闻，每个人分摊的金额是三百日元": "表示传闻“听说……”用终结形＋「そうだ／とのことだ」，与原句句中「ということです」用法不同。",
+              "与其说是大家分摊，不如说是有人请客": "偏离了句中「ということです」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「本句中：把四人一千二百日元换一种说法概括为每人三百」。"
+            }
           },
           "14d2e6cdd5105352ef538c5c6e2f2bc01a51c78f042c4605a58c94f625c4f391": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "由五点截止、现在五点十分推出“已截止”的结论": "是否传闻要看来源及推理语境；同形不必另造读音，也不能将推导结论当成来源已证实的消息。（句意：本句中：由五点截止、现在五点十分推出“已截止”的结论）。",
+              "只是客观地转述接待处的人告诉说话人的截止信息": "偏离了句中「ということですね」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「本句中：由五点截止、现在五点十分推出“已截止”的结论」。",
+              "据传闻，接待处的报名受理已经全部关闭了": "表示传闻“听说……”用终结形＋「そうだ／とのことだ」，与原句句中「ということですね」用法不同。",
+              "与其说受理已经关闭，不如说是延期到了明天": "此项把时间轴误读为将来／未发生，与原句时间背景不符（句意：本句中：由五点截止、现在五点十分推出“已截止”的结论）。"
+            }
           },
           "469dabe8ea8d9f479d219a389c85cee8766d8d0caed9beaedaf4159008e2d243": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "由资料没到推断会议要延到下周": "「…ということは、…ということですね」：由前面的事实（资料没到）推出结论（会议改到下周），「ね」向对方确认。（句意：资料还没到，那就是说会议要改到下周了吧）。",
+              "转述同事的通知：会议延期": "偏离了句中「来週になるということですね」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「资料还没到，那就是说会议要改到下周了吧」。",
+              "要求大家今天把资料送来": "偏离了句中「来週になるということですね」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「资料还没到，那就是说会议要改到下周了吧」。",
+              "提醒大家其实资料早就已经寄到了": "此项把时间或状态误读为过去已完成，与原句非过去／当前语境不符（句意：资料还没到，那就是说会议要改到下周了吧）。"
+            }
           },
           "8e96e005aaf584fded95b2bc892a6d9045e2b7290828dd4f4cd1855aa19d3e59": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "由孩子减少推论学校也会变少": "「つまり…ということだ」：作者由“孩子减少”这一事实推出“学校也会减少”的结论；书面文章用「だ」体。（句意：这个镇的孩子比十年前少了，也就是说学校也会越来越少）。",
+              "转述报纸报道的新学校建设计划": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「減っていくということだ」的含义不符（句意：这个镇的孩子比十年前少了，也就是说学校也会越来越少）。",
+              "作者主张应该多建学校": "偏离了句中「減っていくということだ」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「这个镇的孩子比十年前少了，也就是说学校也会越来越少」。",
+              "作者回忆十年前的小镇": "偏离了句中「減っていくということだ」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「这个镇的孩子比十年前少了，也就是说学校也会越来越少」。"
+            }
           },
           "a2c075ed6bdb72c5bec4805298a5c0c177bc9f8f06e7316b87467e97c7c72d24": {
+            "background_glosses": [],
+            "option_notes": {
+              "沉默的人多并不等于没有问题": "「…ということではない」否定由前面事实推出的结论：沉默的人多，不能推出“没有问题”。（句意：不发表意见的人多，并不等于没有问题）。",
+              "无人表态就证明一切顺利": "偏离了句中「問題がないということではない」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「不发表意见的人多，并不等于没有问题」。",
+              "作者转述报纸上的那份调查结果": "偏离了句中「問題がないということではない」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「不发表意见的人多，并不等于没有问题」。",
+              "作者劝大家少发表意见": "偏离了句中「問題がないということではない」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「不发表意见的人多，并不等于没有问题」。"
+            }
+          },
+          "f8d8c190746bd2b282e3a7ca6d5ee61fe437dae2c05fe3421f3456c806c1f2d1": {
+            "background_glosses": [],
+            "option_notes": {
+              "没人发言是否就等于赞成这个计划": "B从“没人发言”推出一个可能的结论“计划可以”，用「…ということでしょうか」提问确认。（句意：A：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？）。",
+              "B想知道当初是谁提出了这个计划": "与原文信息不符：原句意为「A：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「没人发言是否就等于赞成这个计划」。",
+              "B要求大家必须发表意见": "表示“必须、不得不”通常用「〜なければならない」，本课语法（ということだ：换言或推导结论）在此并非强制义务（句意：A：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？）。",
+              "B转述别人对计划的评价": "与原文信息不符：原句意为「A：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「没人发言是否就等于赞成这个计划」。"
+            }
+          },
+          "f831f27680a3273da1736b26ee453ab1ca5c402b3cf6e968dac09c7f6a0ef233": {
+            "background_glosses": [],
+            "option_notes": {
+              "根据“灯灭了”这一眼前事实推导出结论（“也就是说大家都回去了”）": "结论/换言用法的「ということだ」把前文线索归纳为逻辑结论（“也就是说……／这意味着……”）。（句意：房间的灯灭着——这也就意味着大家都已经回去了）。",
+              "转述别人昨天在电话里通知的原话": "此项把时间或状态误读为过去已完成，与原句非过去／当前语境不符（句意：房间的灯灭着——这也就意味着大家都已经回去了）。",
+              "规定大家离开房间时必须关灯": "表示“必须、不得不”通常用「〜なければならない」，句中「帰ったということだ」在此并非强制义务（句意：房间的灯灭着——这也就意味着大家都已经回去了）。",
+              "抱怨大家不该这么早就回家": "此项带入消极归咎／后悔语气，与原句句中「帰ったということだ」表达的「根据“灯灭了”这一眼前事实推导出结论（“也就是说大家都回去了”）」不符。"
+            }
+          },
+          "85e3c63dea3538b4713e1ed8df706309f90a86b6b25876099848225603935506": {
+            "background_glosses": [],
+            "option_notes": {
+              "把“没人提问”换句话总结并向大家确认结论（“那就说明大家都听懂了吧”）": "没有人提问，那就说明大家把讲解都听懂了呢。",
+              "传达校长刚刚发来的通知": "此项误读为“刚做完某动作”，与原句句中「分かったということですね」的实际时态和词义不符（句意：没有人提问，那就说明大家把讲解都听懂了呢）。",
+              "批评学生们上课不认真听讲": "偏离了句中「分かったということですね」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「没有人提问，那就说明大家把讲解都听懂了呢」。",
+              "宣布今天的说明到此取消": "偏离了句中「分かったということですね」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「没有人提问，那就说明大家把讲解都听懂了呢」。"
+            }
+          },
+          "03196c81b8e5d63069d4e64312681b28a6ae1a08b45ffa95346df6cea0422ac6": {
+            "background_glosses": [],
+            "option_notes": {
+              "从“赶不上一点钟的公交”直接推导出必然结果“意味着下午开会要迟到”": "要是坐不上一点钟的公交车，那就意味着下午的会议要迟到了。",
+              "听说公交公司今天发出了晚点通知": "表示传闻“听说……”用终结形＋「そうだ／とのことだ」，与原句句中「遅れるということだ」用法不同。",
+              "希望下午的会议能够推迟举行": "偏离了句中「遅れるということだ」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「要是坐不上一点钟的公交车，那就意味着下午的会议要迟到了」。",
+              "庆幸自己没有迟到": "偏离了句中「遅れるということだ」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「要是坐不上一点钟的公交车，那就意味着下午的会议要迟到了」。"
+            }
+          },
+          "b40885f738f2d9e64e1d5a3efb20f32d392875db822139ada342cdf5cd050d24": {
+            "background_glosses": [],
+            "option_notes": {
+              "换言概括前句事实的意义：“换句话说，比以前更容易买了”": "价格比昨天便宜一百日元，也就是说比以前更好买了。",
+              "听说下周还要再降价一百日元": "表示传闻“听说……”用终结形＋「そうだ／とのことだ」，与原句句中「なったということだ」用法不同。",
+              "规定每人只能买一百日元的东西": "偏离了句中「なったということだ」在本句中的含义（ということだ：换言或推导结论：把前文事实概括为结论或换一种说法）；原句意为「价格比昨天便宜一百日元，也就是说比以前更好买了」。",
+              "后悔昨天买得太早了": "此项带入消极归咎／后悔语气，与原句句中「なったということだ」表达的「换言概括前句事实的意义：“换句话说，比以前更容易买了”」不符。"
+            }
+          },
+          "3c02c7bc266a28cc46dfc6cb24ca5b913d499cdea821ef1610a6571accbfa4a6": {
+            "background_glosses": [],
+            "option_notes": {
+              "由“房间灯灭着”推导出的合理结论": "前接推理依据（「電気が消えているから」），句末「ということだ」表示“那就意味着／由此可推出……”。",
+              "原封不动转述报纸上的正式新闻": "此项不符合句中「もう寝たということですね」的用法规则（把前文事实概括为结论或换一种说法）；结合语境「把前文事实概括为结论或换一种说法」，应选「由“房间灯灭着”推导出的合理结论」。",
+              "命令他立刻把灯关掉去睡觉": "此项不符合句中「もう寝たということですね」的用法规则（把前文事实概括为结论或换一种说法）；结合语境「把前文事实概括为结论或换一种说法」，应选「由“房间灯灭着”推导出的合理结论」。",
+              "后悔自己刚才把房间的灯关掉了": "此项带入消极归咎／后悔语气，与原句句中「もう寝たということですね」表达的「由“房间灯灭着”推导出的合理结论」不符。"
+            }
+          },
+          "0ad983e1b78800401989353b8d0eb7530e6c2296d2363a3f172ea8b4f31ffe10": {
             "background_glosses": []
+          },
+          "8d0660def527862cc8729a5b8e64e45be4713d93b1121e923f73280e6b4900cc": {
+            "background_glosses": [],
+            "option_notes": {
+              "ということ": "「〜のは、〜ということだ」用于解释现象背后的含义或推论（句意：还没来电话，那就说明他今天不来了。）。",
+              "ところ": "对应「ところ：正要・正在・刚刚」（标出动作处于开始前、进行中或刚完成的阶段），与本句语法或语境不符。",
+              "おそれ": "接续或词形不符合「ということだ：换言或推导结论」（把前文事实概括为结论或换一种说法），此处正确形式为「ということ」。",
+              "ばかり": "表示“净是、光是”或接た形后表“刚做完”，与本句语境不符。"
+            }
+          },
+          "f97c35d732c921beffd801f5eb4a7645c0d8bfdbb4a5c035f5ac4c2a177f44e6": {
+            "background_glosses": [],
+            "option_notes": {
+              "ということ": "試験が来週に変更になった（句意：考试改到下周了，也就是说复习的时间变多了呢。）。",
+              "もの": "对应「もん／もの：撒娇与辩解理由」（带委屈、撒娇或辩解语气说明理由（〜だもん／〜ないもん）），与本句语法或语境不符。",
+              "とおり": "对应「とおり／どおり：按照…」（照着前面所说、所写或预定的样子去做；或事情正如前项那样），与本句语法或语境不符。",
+              "さいちゅう": "接续或词形不符合「ということだ：换言或推导结论」（把前文事实概括为结论或换一种说法），此处正确形式为「ということ」。"
+            }
+          },
+          "ca9daf25d58ec63bfe1c663d546ab2e3568199728cb0fea0e7bed8c066146eab": {
+            "background_glosses": [],
+            "option_notes": {
+              "ということ": "日常与商务确认对方话语的含义极常用「〜ということですか」（句意：意思是说，只要有这张票，哪趟电车都能坐吗？）。",
+              "ところ": "对应「ところ：正要・正在・刚刚」（标出动作处于开始前、进行中或刚完成的阶段），与本句语法或语境不符。",
+              "ばかり": "表示“净是、光是”或接た形后表“刚做完”，与本句语境不符。",
+              "おそれ": "接续或词形不符合「ということだ：换言或推导结论」（把前文事实概括为结论或换一种说法），此处正确形式为「ということ」。"
+            }
+          },
+          "5eadd4b927247857e2377adc3be50a3320e273769c0a2a03438d87080a931a11": {
+            "background_glosses": [],
+            "option_notes": {
+              "ということ": "誰も嫌だと言わなかったから、みんな同じ意見だということになります（句意：既然没人表示反对，那就等于说大家的意见是一致的了。）。",
+              "ところ": "对应「ところ：正要・正在・刚刚」（标出动作处于开始前、进行中或刚完成的阶段），与本句语法或语境不符。",
+              "最中": "接续或词形不符合「ということだ：换言或推导结论」（把前文事实概括为结论或换一种说法），此处正确形式为「ということ」。",
+              "限り": "来自「限る（かぎる）」（意为「限定；限制」），不符合此处句意与语法要求。"
+            }
+          },
+          "14db63a0f96aa548bebb6b24662fe5f9e954131a2a7ae62c6e5cd5dfda72ef7f": {
+            "background_glosses": [],
+            "option_notes": {
+              "ということです": "是否传闻要看来源及推理语境（句意：四个人共一千二百日元，也就是每人三百日元。）。",
+              "ということをです": "对应「を：动作对象」（标明动作直接作用的对象），与本句语法或语境不符。",
+              "ということにです": "对应「に：存在的地点」（标明人或物存在的位置），与本句语法或语境不符。"
+            }
+          },
+          "094a013253cacd723900ed8603ad14c0e0cf0fc019d1dcadd69435e5ded1ec4f": {
+            "background_glosses": [],
+            "option_notes": {
+              "ということです": "是否传闻要看来源及推理语境（句意：受理到五点，现在五点十分，也就是说已经截止了。）。",
+              "ということをです": "对应「を：动作对象」（标明动作直接作用的对象），与本句语法或语境不符。",
+              "ということにです": "对应「に：存在的地点」（标明人或物存在的位置），与本句语法或语境不符。"
+            }
+          },
+          "89cee7dc43a4b6fe0244975e22744b86ecdcc7c30e36d2ea6c31e71ce87f4a42": {
+            "background_glosses": [],
+            "option_notes": {
+              "没人发言是否就等于赞成这个计划": "B从“没人发言”推出一个可能的结论“计划可以”，用「…ということでしょうか」提问确认。（句意：A：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？）。",
+              "B想知道当初是谁提出了这个计划": "与原文信息不符：原句意为「A：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「没人发言是否就等于赞成这个计划」。",
+              "B要求大家必须发表意见": "表示“必须、不得不”通常用「〜なければならない」，本课语法（ということだ：换言或推导结论）在此并非强制义务（句意：A：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？）。",
+              "B转述别人对计划的评价": "与原文信息不符：原句意为「A：关于这个计划，谁都不发表意见啊。B：没人发表意见，是不是就是说这个计划可以？」，由本课语法（ということだ：换言或推导结论）可知正确内容应为「没人发言是否就等于赞成这个计划」。"
+            }
+          },
+          "5b633955f35d9f80f60b1679c65bbd9c731c7002baab131eb351f1d0be25075d": {
+            "background_glosses": [],
+            "option_notes": {
+              "ということ": "接在判断小句后与「〜のは」呼应，根据“灯灭着”这一事实推导出“意味着大家都回去了”的结论。",
+              "というところ": "「ところ」表示时间节点或场面，不能用于从前项事实归纳出逻辑结论。",
+              "というばかり": "不能与「〜のは」呼应表达“那就意味着……”的推论。",
+              "というまま": "「まま」表示保持原状不变，没有归纳逻辑结论的用法。"
+            }
           }
         }
       }

@@ -532,6 +532,62 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "この写真の子供、まだ、はがありません。",
+              "task": "句中「は」对应本课的哪个意思？",
+              "answer": "牙齿",
+              "choices": [
+                "牙齿",
+                "名字；姓名",
+                "手",
+                "身体"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "牙齿": "照片里的孩子还小，还没长牙，「は」在这里是“牙齿”（后面接主格助词「が」）。",
+                "名字；姓名": "“名字”是「名前（なまえ）」，读音与「は」不同。",
+                "手": "“手”是单拍「手（て）」，不是「は」。",
+                "身体": "“身体”是「体（からだ）」，不是「は」。"
+              },
+              "feedback": "この写真の子供は、まだ歯がありません。\n这张照片里的孩子还没长牙。\n「は（歯）」是牙齿；后面接「が」，不是助词「は」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:a813a2224f4b6eec7e4ac0a2818b0cea",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 12,
+                    "quote": "は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masen",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1313000:は:jmdict:1313000:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "vocab_reading": [
@@ -883,6 +939,76 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "歯",
+              "task": "本课义项：牙齿。写出本课所学的假名读法。",
+              "answer": "は",
+              "accepted_answers": [
+                "は"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "歯：は。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:37c36711126452755a3d6371f1bcdb8f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "歯"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1313000:は:jmdict:1313000:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "歯を磨きます。",
+              "task": "只写句中「歯」在本课中的假名读法，不必写整句。",
+              "answer": "は",
+              "accepted_answers": [
+                "は"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "歯：は。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:e5234cb4038c986abd36c71a2fd920f0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "歯"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1523940:みがく:jmdict:1523940:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1313000:は:jmdict:1313000:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -2415,6 +2541,82 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "牙齿",
+              "choices": [
+                "牙齿",
+                "桌子；餐桌",
+                "狗",
+                "樱花；樱树"
+              ],
+              "feedback": "在医院让医生看看牙。\n本课指口中的牙齿，不指齿轮或梳子的齿。",
+              "audio_text": "は",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "牙齿": "录音播放的是「歯（は）」，在本课中意为「牙齿」。",
+                "桌子；餐桌": "「桌子；餐桌」在日语里读作「テーブル」，不是录音播放的「は」。",
+                "狗": "「狗」在日语里读作「犬（いぬ）」，不是录音播放的「は」。",
+                "樱花；樱树": "「樱花；樱树」在日语里读作「桜（さくら）」，不是录音播放的「は」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8f94f28c550425dfc0cb858878398866",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1313000:は:jmdict:1313000:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "牙齿",
+              "choices": [
+                "牙齿",
+                "桌子；餐桌",
+                "狗",
+                "樱花；樱树"
+              ],
+              "feedback": "在医院让医生看看牙。\n本课指口中的牙齿，不指齿轮或梳子的齿。",
+              "audio_text": "は",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8f94f28c550425dfc0cb858878398866",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1313000:は:jmdict:1313000:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -2615,6 +2817,27 @@
           },
           "8a1f2ffc33db221d19b5f771118bb103257024d0c885e02e27bf12f1d8069b28": {
             "background_glosses": []
+          },
+          "0dabb280881648c338b52f249fdfd875b8ff5a39319ef10c75cd5c11d90229b1": {
+            "background_glosses": []
+          },
+          "8decddecf8f8225b847a627e2083b726004262a4630fc14a092bb56ab47000b0": {
+            "background_glosses": []
+          },
+          "1654fbebc3b668e01043c4d7c7d54372d240d4c5fef0c269ae498c400550618f": {
+            "background_glosses": []
+          },
+          "b2228345ae509a99f67abff5cbfd3079807961673b5b64c89e83a2a2ea03e82d": {
+            "background_glosses": []
+          },
+          "adb98644320ca0f904e548b258754f5deb20e6a678c4be236b2ee51ac762078c": {
+            "background_glosses": [],
+            "option_notes": {
+              "牙齿": "录音播放的是「歯（は）」，在本课中意为「牙齿」。",
+              "桌子；餐桌": "在日语里读作「テーブル」，不是录音播放的「は」。",
+              "狗": "在日语里读作「犬（いぬ）」，不是录音播放的「は」。",
+              "樱花；樱树": "在日语里读作「桜（さくら）」，不是录音播放的「は」。"
+            }
           }
         },
         "history": {

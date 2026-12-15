@@ -2702,6 +2702,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：（　）行きますか。　B：はい。",
+              "task": "填入表示“已经”的本课单词（对方起身要走，你问：已经要走了吗？），用假名作答。",
+              "answer": "もう",
+              "accepted_answers": [
+                "もう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：もう行きますか。　B：はい。\nA：已经要走了吗？　B：是的。\n「もう」放在动词前，表示“已经”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:68d42f7e39bf7c26836a2aaea8f0e2e0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "reading_comprehension": [
@@ -2816,6 +2859,46 @@
               "safe": true,
               "prompt": "昨日買った本は、もう読みました。",
               "task": "句意",
+              "choices": [
+                "昨天买的书，我已经读完了。",
+                "昨天买的书还没有开始读。",
+                "那本书今天才买，打算明天读。"
+              ],
+              "answer": "昨天买的书，我已经读完了。",
+              "feedback": "昨日買った本は、もう読みました。\n昨天买的书，我已经读完了。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:4081d1a5ff455eb0ab299cde915b1295",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 10,
+                    "quote": "もう"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "昨日買った本は、もう読みました。",
+              "task": "选出整句的意思。",
               "choices": [
                 "昨天买的书，我已经读完了。",
                 "昨天买的书还没有开始读。",
@@ -3079,6 +3162,115 @@
                 "background_ids": [
                   "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
                 ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "已经",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "もう",
+              "accepted_answers": [
+                "もう",
+                "もう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "もう（もう）\n副词。本项配合已发生或已变化的情况，如もう食べました；不混入もう一つ的再一个。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:74aa66b592322b7c94c5c47977a8d288",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "已经"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "已经",
+              "choices": [
+                "已经",
+                "成功",
+                "确认；核实",
+                "社会"
+              ],
+              "feedback": "我已经吃过了。\n副词。本项配合已发生或已变化的情况，如もう食べました；不混入もう一つ的再一个。",
+              "audio_text": "もう",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "已经": "录音播放的是「もう」，在本课中意为「已经」。",
+                "成功": "「成功」在日语里读作「成功（せいこう）」，不是录音播放的「もう」。",
+                "确认；核实": "「确认；核实」在日语里读作「確認（かくにん）」，不是录音播放的「もう」。",
+                "社会": "「社会」在日语里读作「社会（しゃかい）」，不是录音播放的「もう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:87362a214fdb5ecaa7b2754e7a3028f6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "已经",
+              "choices": [
+                "已经",
+                "成功",
+                "确认；核实",
+                "社会"
+              ],
+              "feedback": "我已经吃过了。\n副词。本项配合已发生或已变化的情况，如もう食べました；不混入もう一つ的再一个。",
+              "audio_text": "もう",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:87362a214fdb5ecaa7b2754e7a3028f6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1012480:もう:jmdict:1012480:sense:1"
@@ -3429,7 +3621,13 @@
             }
           },
           "5d4e19856ccc6757fa15b6c2ed4b593f7868df4c3035ede82349d3052b2fce33": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "已经": "田中さんはもう先生です。 田中已经是老师了。 「もう」是表示“已经”的副词（不是时态上的“完成时”），既可配动词过去式，也可像本句一样配名词现在式，表示截至现在状态已经如此。其余选项：「还没；尚未」对应「まだ」，「又；再；下次再」对应「また」，「现在；此刻」对应「今」。",
+              "还没；尚未": "在日语里通常说「まだ」，不是本句中的「もう」。",
+              "又；再；下次再": "在日语里通常说「また」，不是本句中的「もう」。",
+              "现在；此刻": "在日语里通常说「今（いま）」，不是本句中的「もう」。"
+            }
           },
           "6ead1f6eaa66a41c3c6a6c87621e9c2ef7ee714bbe99dfaab2bd31afa8c4016d": {
             "background_glosses": [],
@@ -3478,6 +3676,41 @@
           },
           "d56ae57e89ff743f7aebee0ef6deacc4cafa7ac2ff74cf4caac8f515a4248728": {
             "background_glosses": []
+          },
+          "4efbfef5817f6d391d473880ad3d11158ca67b982d71cbb29d56de178730c2e5": {
+            "background_glosses": [],
+            "option_notes": {
+              "昨天买的书，我已经读完了。": "准确对应「昨日買った本」（昨天买的书）与「もう読みました」（已经读过了）。",
+              "昨天买的书还没有开始读。": "与原句「もう読みました」（已经读了）的完成状态正好相反。",
+              "那本书今天才买，打算明天读。": "既把「昨日買った」（昨天买的）错改为今天买，又把已读改成明天才读。"
+            }
+          },
+          "f164d8fc4e6928d06b56b86a6cd4c84750022f12303777d01bb21ddc56a485b5": {
+            "background_glosses": []
+          },
+          "9a2bd599a4b6b0b866b8d997073d2cbc56091152882ce7b05a5b182ec76243d6": {
+            "background_glosses": [],
+            "option_notes": {
+              "已经": "A：田中さんは着きましたか。 B：もう着きました。 A：田中到了吗？B：已经到了。 「もう」＋过去形＝已经（做完了）；不是“还没”“又/再”或“一点/稍微”。",
+              "还没；尚未": "在日语里通常说「まだ」，不是本句中的「もう」。",
+              "又；再；下次再": "在日语里通常说「また」，不是本句中的「もう」。",
+              "一点；稍微": "在日语里通常说「ちょっと」，不是本句中的「もう」。"
+            }
+          },
+          "628708dae24bff1fc2b4d33a4723f8aa59ba9f769f5111b5d147c0a78237bdd1": {
+            "background_glosses": []
+          },
+          "ac77e3aa4ec39b3488d4ec00e63d10d4d97b9ef69cf05d3f4136027d774068ec": {
+            "background_glosses": []
+          },
+          "a04289745591d43b8a4c765703b34cef83244158e4e21b15565864425e4f1841": {
+            "background_glosses": [],
+            "option_notes": {
+              "已经": "录音播放的是「もう」，在本课中意为「已经」。",
+              "成功": "在日语里读作「成功（せいこう）」，不是录音播放的「もう」。",
+              "确认；核实": "在日语里读作「確認（かくにん）」，不是录音播放的「もう」。",
+              "社会": "在日语里读作「社会（しゃかい）」，不是录音播放的「もう」。"
+            }
           }
         }
       }

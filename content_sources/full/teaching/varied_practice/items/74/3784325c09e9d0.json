@@ -1280,6 +1280,82 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "この本を（　）ください。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "読んで",
+              "choices": [
+                "読んで",
+                "読みて",
+                "読って"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "この本を読んでください。\n请读这本书。\n「ください」前接动词て形表示礼貌请求；五段动词「読む」以「む」结尾，て形是「読んで」。\n「読みて」是错误的变形，五段动词不能在「読み」后直接加「て」，必须音便为「読んで」。\n「読って」是错误的变形，「む」结尾动词不发生促音便，不存在「読って」这种形式。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:32adfd6084925d740864a3f3d140fcb3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1456130:よみ:jmdict:1456130:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              },
+              "hint": "用「読む」的て形，请对方读这本书。"
+            },
+            {
+              "prompt": "この本を（　）ください。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "読んで",
+              "choices": [
+                "読んで",
+                "読みて",
+                "読って"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "この本を読んでください。\n请读这本书。\n「ください」前接动词て形表示礼貌请求；五段动词「読む」以「む」结尾，て形是「読んで」。\n「読みて」是错误的变形，五段动词不能在「読み」后直接加「て」，必须音便为「読んで」。\n「読って」是错误的变形，「む」结尾动词不发生促音便，不存在「読って」这种形式。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:7b743d7cbe67b05852f4ad11285e277a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1456130:よみ:jmdict:1456130:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              },
+              "hint": "用「読む」的て形，请对方读这本书。"
             }
           ],
           "grammar_reorder": [
@@ -2121,6 +2197,76 @@
               },
               "hint": "老师读书，大家听。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "五段动词飲む去掉む，加んで。",
+              "task": "依次点击词块，拼出句子。",
+              "answer": "飲んで",
+              "choices": [
+                "飲",
+                "ん",
+                "で"
+              ],
+              "feedback": "五段动词飲む去掉む，加んで。",
+              "safe": false,
+              "input_mode": "reorder",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_reconstruction",
+                "context_id": "context:3ec3658bc9391141a881b8ae5031d46d",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "五段动词飲む去掉む，加んで。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_form:godan_mu"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "五段动词休む去掉む，加んで。",
+              "task": "依次点击词块，拼出句子。",
+              "answer": "休んで",
+              "choices": [
+                "休",
+                "ん",
+                "で"
+              ],
+              "feedback": "五段动词休む去掉む，加んで。",
+              "safe": false,
+              "input_mode": "reorder",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_reconstruction",
+                "context_id": "context:e522d57d73d9bb5e8c3cef3530c06907",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "五段动词休む去掉む，加んで。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_form:godan_mu"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_meaning": [
@@ -2424,6 +2570,91 @@
                 ],
                 "background_ids": [
                   "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "家でゆっくり休んでください。",
+              "task": "句中「休んで」对应本课的什么作用？",
+              "answer": "む结尾改为んで",
+              "choices": [
+                "む结尾改为んで",
+                "む结尾直接加て",
+                "む结尾改为って"
+              ],
+              "feedback": "家でゆっくり休んでください。\n请在家好好休息。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e0993cf9d54e125a094c55c2f7f71896",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "休んで"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:request:te_kudasai"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_form:godan_mu"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "明日の資料を読んでおきます。",
+              "task": "句中「読んで」对应本课的什么作用？",
+              "answer": "む结尾改为んで",
+              "choices": [
+                "む结尾改为んで",
+                "む结尾直接加て",
+                "む结尾改为って"
+              ],
+              "feedback": "明日の資料を読んでおきます。\n预先读好明天的资料。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:069929e589184d99d5f7a4349d5d0e87",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "読んで"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_oku",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_form:godan_mu"
                 ],
                 "reviewed": true
               }
@@ -2819,6 +3050,82 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "飲むて",
+              "task": "只修正标出部分，写完整句子。",
+              "answer": "飲んで",
+              "accepted_answers": [
+                "飲んで",
+                "のんで"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "飲むて"
+              ],
+              "feedback": "飲む → 飲んで。\n五段动词以「む」结尾时，把「む」发生拨音便改为「んで」，不能直接加「て」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:913a5cb0cd0fe6f7814a08e0eb81d426",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 3,
+                    "quote": "むて"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_form:godan_mu"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "休むて",
+              "task": "只修正标出部分，写完整句子。",
+              "answer": "休んで",
+              "accepted_answers": [
+                "休んで",
+                "やすんで"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "休むて"
+              ],
+              "feedback": "休む → 休んで。\n五段动词以「む」结尾时，去掉「む」改为拨音便「んで」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:055ad7a4d2a951d2342b1910894a439c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 3,
+                    "quote": "むて"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_form:godan_mu"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -4521,7 +4828,13 @@
             }
           },
           "e0e554723024519fdfd379aa92b0d10f92f17976971e854dc1a90aebcd4d934c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "飲む": "以む结尾，て形是「飲んで」；待つ、買う、帰る以つ・う・る结尾，都变促音：待って、買って、帰って。（句意：喝 等 买 回去）。",
+              "待つ": "与原文信息不符：原句意为「喝 等 买 回去」，由本课语法（む结尾五段动词的て形）可知正确内容应为「飲む」。",
+              "買う": "与原文信息不符：原句意为「喝 等 买 回去」，由本课语法（む结尾五段动词的て形）可知正确内容应为「飲む」。",
+              "帰る": "与原文信息不符：原句意为「喝 等 买 回去」，由本课语法（む结尾五段动词的て形）可知正确内容应为「飲む」。"
+            }
           },
           "98d5b7a2298ea5653e4fa2ceb0bef8ed777b495dd7606e55014727f96ba1eb46": {
             "background_glosses": [],
@@ -4657,10 +4970,20 @@
             "background_glosses": []
           },
           "ed16eb56c16f9ae81981859b6e46175dcd4dfd34a9a122778dd9c3325281decf": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "飲んで": "五段动词「飲む」以「む」结尾，变て形时要把词尾「む」改成拨音便「んで」，即「飲んで」（句意：喝（五段动词）→ 喝（て形））。",
+              "飲むて": "是错误的变形，五段动词不能在原形「飲む」后面直接加「て」。",
+              "飲って": "是错误的变形，促音便「って」用于「う・つ・る」结尾的五段动词，日语中没有「飲って」。"
+            }
           },
           "6ed43996cb13b8762fe5d62bd3f3e7fa971765b87b4c4edc52f7e6e612573f0f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "休んで": "五段动词「休む」以「む」结尾，变て形时去掉「む」加「んで」，变成「休んで」（句意：休息（五段动词）→ 休息（て形））。",
+              "休むて": "是错误的变形，不能保留原形词尾「む」直接加「て」。",
+              "休って": "是错误的变形，「む」结尾五段动词变「んで」而不发生促音便，不存在「休って」。"
+            }
           },
           "39d541de883959127524f5aa7e9b7c429177966708b6f2ccf5eecbc6699db8eb": {
             "background_glosses": [
@@ -4695,6 +5018,84 @@
           },
           "58090f4a4dc0ac4de19eab0c54f04a390ebd20c8f678c522972ac2453bb9f60f": {
             "background_glosses": []
+          },
+          "692f1fa9c3fe5abf1efd5501eaa9480c6a20ad25ea660326a063cd9f86fe0bcb": {
+            "background_glosses": [],
+            "option_notes": {
+              "む结尾改为んで": "「休む」是以「む」结尾的五段动词，变て形时发生拨音便，「む」改为「んで」成「休んで」。",
+              "む结尾直接加て": "若直接加「て」会变成错误的“休むて”，五段动词不会在词尾假名后直接接「て」。",
+              "む结尾改为って": "改为促音「って」是「う・つ・る」结尾五段动词的规则，不适用于「む」结尾。"
+            }
+          },
+          "94ab6b5f7ace872f9b0dabb24c36779460bdf77fe825bdc6066c4ea432214575": {
+            "background_glosses": [],
+            "option_notes": {
+              "む结尾改为んで": "「読む」是以「む」结尾的五段动词，变て形时按拨音便规则将「む」改为「んで」成「読んで」。",
+              "む结尾直接加て": "五段动词变て形需发生音便，不能在词尾直接接「て」写成错误的“読むて”。",
+              "む结尾改为って": "「って」是「う・つ・る」结尾五段动词的促音便，「む」结尾不能变成“読って”。"
+            }
+          },
+          "ecbca7a5b097719c27f06ae486f5f2cc729255cc5f7448deabfb3780a7b47222": {
+            "background_glosses": [
+              {
+                "start": 2,
+                "end": 3,
+                "surface": "本",
+                "reading": "ほん",
+                "meaning": "书",
+                "target_id": "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+              }
+            ],
+            "option_notes": {
+              "読んで": "「ください」前接动词て形表示礼貌请求（句意：请读这本书。）。",
+              "読みて": "是错误的变形，五段动词不能在「読み」后直接加「て」，必须音便为「読んで」。",
+              "読って": "是错误的变形，「む」结尾动词不发生促音便，不存在「読って」这种形式。"
+            }
+          },
+          "2c7ad91be570a7813be167e5e6bf1d0627a6e7c3c096244aaf26304287a9faba": {
+            "background_glosses": []
+          },
+          "c4f25a8b4b5dbf356e0f8d425af60c5edfecf32cce70ec82dcec64f55b5864fc": {
+            "background_glosses": []
+          },
+          "6bb86075a2a5d0528a35c9337f9fbbffe968a05e61d9f088bbe14c9d5ed85abd": {
+            "background_glosses": []
+          },
+          "69014280079063f1579317dd96e6cda815d82ccff1e34ced104ccf8e1c3f97ca": {
+            "background_glosses": []
+          },
+          "ddbb95d45da859fd447f1ce88104e23b0a184068696c76e42dce1e7859f27469": {
+            "background_glosses": [],
+            "option_notes": {
+              "五段动词む结尾改成んで": "五段动词「飲む」词尾为「む」，去「む」加「んで」变为「飲んで」。",
+              "任何动词后面直接加て": "偏离了本课语法（む结尾五段动词的て形）在本句中的含义（む结尾五段动词的て形：本课只学习五段动词「む→んで」这一条。）；原句意为「本课只学习五段动词「む→んで」这一条。」。",
+              "五段动词む结尾改成むて": "偏离了本课语法（む结尾五段动词的て形）在本句中的含义（む结尾五段动词的て形：本课只学习五段动词「む→んで」这一条。）；原句意为「本课只学习五段动词「む→んで」这一条。」。"
+            }
+          },
+          "fe778e8650c6c712d98d1c16527729c484fc2d846e161d7ff35857f76e5d8fe0": {
+            "background_glosses": [],
+            "option_notes": {
+              "五段动词む结尾改成んで": "五段动词「休む」词尾为「む」，去「む」加「んで」变为「休んで」。",
+              "任何动词后面直接加て": "偏离了本课语法（む结尾五段动词的て形）在本句中的含义（む结尾五段动词的て形：本课只学习五段动词「む→んで」这一条。）；原句意为「本课只学习五段动词「む→んで」这一条。」。",
+              "五段动词む结尾改成むて": "偏离了本课语法（む结尾五段动词的て形）在本句中的含义（む结尾五段动词的て形：本课只学习五段动词「む→んで」这一条。）；原句意为「本课只学习五段动词「む→んで」这一条。」。"
+            }
+          },
+          "1bab0974c8fc72fd19a2bcf0b2930afb091eaa9d9a98354fe5ce099486860f30": {
+            "background_glosses": [
+              {
+                "start": 2,
+                "end": 3,
+                "surface": "本",
+                "reading": "ほん",
+                "meaning": "书",
+                "target_id": "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+              }
+            ],
+            "option_notes": {
+              "読んで": "「ください」前接动词て形表示礼貌请求（句意：请读这本书。）。",
+              "読みて": "是错误的变形，五段动词不能在「読み」后直接加「て」，必须音便为「読んで」。",
+              "読って": "是错误的变形，「む」结尾动词不发生促音便，不存在「読って」这种形式。"
+            }
           }
         }
       }

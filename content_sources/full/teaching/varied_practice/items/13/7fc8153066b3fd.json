@@ -573,6 +573,117 @@
                 "さっき": "さっき"
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "刚才",
+              "choices": [
+                "刚才",
+                "关上（门窗等）",
+                "大；体积大",
+                "新的"
+              ],
+              "feedback": "刚才来了电话。\n名词，也可作时间副词。「さっき電話があった」表示“刚才来过电话”，口语常用；写仮名，不写「先」，正式场合说「先ほど」。",
+              "audio_text": "さっき",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "刚才": "录音播放的是「さっき」，在本课中意为「刚才」。",
+                "关上（门窗等）": "「关上（门窗等）」在日语里读作「閉める（しめる）」，不是录音播放的「さっき」。",
+                "大；体积大": "「大；体积大」在日语里读作「大きい（おおきい）」，不是录音播放的「さっき」。",
+                "新的": "「新的」在日语里读作「新しい（あたらしい）」，不是录音播放的「さっき」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:f2c1b89c4a3634414b6d23b8edd901f5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "刚才",
+              "choices": [
+                "刚才",
+                "关上（门窗等）",
+                "大；体积大",
+                "新的"
+              ],
+              "feedback": "刚才来了电话。\n名词，也可作时间副词。「さっき電話があった」表示“刚才来过电话”，口语常用；写仮名，不写「先」，正式场合说「先ほど」。",
+              "audio_text": "さっき",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:f2c1b89c4a3634414b6d23b8edd901f5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "prompt": "刚才",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "さっき",
+              "accepted_answers": [
+                "さっき",
+                "さっき"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "さっき（さっき）\n名词，也可作时间副词。「さっき電話があった」表示“刚才来过电话”，口语常用；写仮名，不写「先」，正式场合说「先ほど」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:9b621a5c8fb1cc4fc317357d882751ff",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "刚才"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -595,7 +706,13 @@
             }
           },
           "728492d2879df479196287b5200b9cefd91fc0d32da5c4d4f425ac34a045c3d1": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "刚才": "さっき、駅で山田さんと会った。 刚才在车站碰到了山田。 「さっき」＝刚才；昨天是「昨日」，早上是「朝」，现在是「今」。",
+              "昨天": "在日语里通常说「昨日（きのう）」，不是本句中的「さっき」。",
+              "早上": "在日语里通常说「朝（あさ）」，不是本句中的「さっき」。",
+              "现在": "在日语里通常说「今（いま）」，不是本句中的「さっき」。"
+            }
           },
           "6dc6d8b807eaffba061fc7845bff05a84af145fe3336df95b37ee7fc1679d75a": {
             "background_glosses": []
@@ -643,6 +760,21 @@
               "休む": "读作「やすむ」，意为“休息”，动词接「まで」语义不通，也不表示时间“刚才”。",
               "大きい": "读作「おおきい」，意为“大、体积大”，い形容词不能接「まで」表示时间点。",
               "新しい": "读作「あたらしい」，意为“新的”，形容词不能充当「まで」前的时间名词。"
+            }
+          },
+          "f4808c704519e88efec454e102ab4c70619040ce77e1754b4777867240a7e64e": {
+            "background_glosses": []
+          },
+          "df34f97979b13575dab85d3711da75fa0b594158937f88993ef68e5d641b4c35": {
+            "background_glosses": []
+          },
+          "713defb633a25367054288af7ac86b539b11960201da0edd043f31c5310b3ff0": {
+            "background_glosses": [],
+            "option_notes": {
+              "刚才": "录音播放的是「さっき」，在本课中意为「刚才」。",
+              "关上（门窗等）": "在日语里读作「閉める（しめる）」，不是录音播放的「さっき」。",
+              "大；体积大": "在日语里读作「大きい（おおきい）」，不是录音播放的「さっき」。",
+              "新的": "在日语里读作「新しい（あたらしい）」，不是录音播放的「さっき」。"
             }
           }
         }

@@ -567,6 +567,45 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "紙に名前を書きます。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "写",
+              "choices": [
+                "写",
+                "读；阅读",
+                "听；询问",
+                "买；购买"
+              ],
+              "feedback": "紙に名前を書きます。\n在纸上写名字。\n五段他动词「書く（かく）」→礼貌形「書きます（かきます）」，书写内容用「を」，书写位置用「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_word_meaning",
+                "context_id": "context:4e07d3bba95368a89d56b985e9c9adfb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "書きます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -750,6 +789,77 @@
                 ],
                 "background_ids": [
                   "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "書く",
+              "task": "本课义项：写。写出本课所学的假名读法。",
+              "answer": "かく",
+              "accepted_answers": [
+                "かく"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "書く：かく。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:c9fc25efeec244bf4220c02904f155b5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "書く"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "先生の名前を書く。",
+              "task": "只写句中「書く」在本课中的假名读法，不必写整句。",
+              "answer": "かく",
+              "accepted_answers": [
+                "かく"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "書く：かく。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:39ded61eb14fe18ef5a959127429b82a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 8,
+                    "quote": "書く"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
                 ],
                 "reviewed": true
               }
@@ -2794,6 +2904,52 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "誰が（　）か。",
+              "task": "填入表示“写”的本课单词（问：谁来写？ · 礼貌形），可写汉字或假名。",
+              "answer": "書きます",
+              "accepted_answers": [
+                "書きます",
+                "かきます",
+                "書きました",
+                "かきました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "誰が書きますか。\n谁来写？\n「書く」（读かく）的礼貌形是「書きます」（かきます）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:fe300626f97d71fde47e72e207b19c5b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "vocab_orthography": [
@@ -3156,6 +3312,55 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "友達に手紙をかきます。",
+              "task": "选出标记词的写法。",
+              "answer": "書きます",
+              "choices": [
+                "書きます",
+                "聞きます",
+                "買います",
+                "歩きます"
+              ],
+              "feedback": "友達に手紙を書きます。\n给朋友写信。\n「書く（かく）→書きます（かきます）」均为真实日语动词，不使用生造假送假名。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:7ef58de670dcfedaec9bbc86befb1b12",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 10,
+                    "quote": "かきます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2",
+                  "word:tegami:letter"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "書きます": "正确：句中「かきます」写作「書きます」（写）。",
+                "聞きます": "「聞きます」读作「ききます」（听），不是「かきます」的写法。",
+                "買います": "「買います」读作「かいます」（买；购买），不是「かきます」的写法。",
+                "歩きます": "「歩きます」读作「あるきます」（步行；走路），不是「かきます」的写法。"
+              }
             }
           ],
           "vocab_recall": [
@@ -3398,6 +3603,39 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "写",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "書く",
+              "accepted_answers": [
+                "書く",
+                "かく"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "書く（かく）\n五段他动词。内容用を、写的位置用に：ノートに名前を書く；礼貌形書きます，て形書いて。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:c271c309e0c85dfaa19a627f48021e60",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "写"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_audio_meaning": [
@@ -3432,6 +3670,88 @@
                     "start": 0,
                     "end": 2,
                     "quote": "听音"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "先播放，再选择。",
+              "audio_text": "かく",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "写",
+              "choices": [
+                "写",
+                "买",
+                "读",
+                "走"
+              ],
+              "feedback": "書く（かく）：写（注意与「買う（かう）」买区分第二拍）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:2ccc810148df6c44d6d3f7addb94593d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "audio_text": "かく",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "写",
+              "choices": [
+                "写",
+                "买",
+                "读",
+                "走"
+              ],
+              "feedback": "書く（かく）：写（注意与「買う（かう）」买区分第二拍）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:a249e41db7a8a3acfa99d68d11cf2691",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -3784,6 +4104,48 @@
           },
           "b1e39a260a5aaec18eb591acabeda148049e20f79ececf26cbb5b23cd518ac4e": {
             "background_glosses": []
+          },
+          "6337d628bfa337312ddf5525bea459566e8d209479984c084fd1eb106e4ebd61": {
+            "background_glosses": []
+          },
+          "af6d0967630a751a8a25498422a3b19dfb9ddd37e9bd124453dd8ef1ea2ff7e9": {
+            "background_glosses": [],
+            "option_notes": {
+              "写": "紙に名前を書きます。 在纸上写名字。 五段他动词「書く（かく）」→礼貌形「書きます（かきます）」，书写内容用「を」，书写位置用「に」。",
+              "读；阅读": "在日语里通常说「読む（よむ）」，不是本句中的「書く（かく）」。",
+              "听；询问": "在日语里通常说「聞く（きく）」，不是本句中的「書く（かく）」。",
+              "买；购买": "在日语里通常说「買う（かう）」，不是本句中的「書く（かく）」。"
+            }
+          },
+          "b027e03dd62673595e54971f8a3d641cecca84831996162a2bcf3323c30a603b": {
+            "background_glosses": [],
+            "option_notes": {
+              "写": "录音播放的是「書く（かく）」（第二拍为清辅音 k＋u），意为“写”。",
+              "买": "“买”是「買う（かう）」，第二拍是纯元音「う」而非「く」，注意听辨拍内辅音。",
+              "读": "“读”在日语里是「読む（よむ）」，读音完全不同。",
+              "走": "“步行／走路”是三拍的「歩く（あるく）」，不是两拍的「かく」。"
+            }
+          },
+          "8abcb82df2f1634cb864604e764c7aff4ddf0f5eecaa959667b4890ad1843860": {
+            "background_glosses": []
+          },
+          "2101b701f3222bbe4fc0812f2e1157c9b0ba8e7bfda15880746d517b623089e7": {
+            "background_glosses": []
+          },
+          "f9bbc94123d71b93965325b6ba7c66f11898d68a66fdc3137b2e86555097d834": {
+            "background_glosses": []
+          },
+          "a3243b308e4ee9791ac1795207b390dc5d196b082c85659fab4fc0680a2969f4": {
+            "background_glosses": []
+          },
+          "77673db88de6a8cc5cbb571b734c0a4daf03da792958db57578a47a597205d1a": {
+            "background_glosses": [],
+            "option_notes": {
+              "写": "录音播放的是「書く（かく）」（第二拍为清辅音 k＋u），意为“写”。",
+              "买": "“买”是「買う（かう）」，第二拍是纯元音「う」而非「く」，注意听辨拍内辅音。",
+              "读": "“读”在日语里是「読む（よむ）」，读音完全不同。",
+              "走": "“步行／走路”是三拍的「歩く（あるく）」，不是两拍的「かく」。"
+            }
           }
         },
         "history": {

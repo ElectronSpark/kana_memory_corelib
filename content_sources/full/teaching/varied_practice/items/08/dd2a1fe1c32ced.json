@@ -719,6 +719,45 @@
                 "reviewed": true,
                 "scenario_id": "campus_life"
               }
+            },
+            {
+              "prompt": "A：おはよう！\nB：（　）！",
+              "task": "文脈で選ぶ",
+              "answer": "おはよう",
+              "choices": [
+                "おはよう",
+                "いいえ",
+                "違います",
+                "そうですか"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：おはよう！\nB：おはよう！\n熟人或平辈之间早晨互道早安时，直接用亲切简短的「おはよう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:e65777d91c36776325866380b5e07c89",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:chigaimasu",
+                  "grammar:expression:sou_desu_ka",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -842,6 +881,39 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "messages_online"
+              }
+            },
+            {
+              "prompt": "早上好（随便）",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "おはよう",
+              "accepted_answers": [
+                "おはよう",
+                "おはよう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "おはよう（おはよう）\n寒暄语。「おはよう」表示“早上好”，是对家人朋友的随便说法；对老师、上司要说「おはようございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:c724c96ede8f6719eb1aabe7d13f1b86",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "早上好（随便）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1612820:おはよう:jmdict:1612820:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -1118,6 +1190,129 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "A：おはよう！\nB：あ、おはよう。今日はテストだね。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "早（早上见面的问候）",
+              "choices": [
+                "早（早上见面的问候）",
+                "拜拜",
+                "你回来啦",
+                "晚安"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：おはよう！\nB：あ、おはよう。今日はテストだね。\nA：早！B：啊，早。今天有考试呢。\nおはよう 是早上见面的随意问候。晚安是おやすみ，拜拜是じゃあね，你回来啦是おかえり。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:b1f78aec3be7ed499bce0b571590baae",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "おはよう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1079760:テスト:jmdict:1079760:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1612820:おはよう:jmdict:1612820:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "早上好（随便）",
+              "choices": [
+                "早上好（随便）",
+                "讲述；叙述",
+                "残酷",
+                "绝密"
+              ],
+              "feedback": "早啊，今天也很有精神嘛。\n寒暄语。「おはよう」表示“早上好”，是对家人朋友的随便说法；对老师、上司要说「おはようございます」。",
+              "audio_text": "おはよう",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "早上好（随便）": "录音播放的是「おはよう」，在本课中意为「早上好（随便）」。",
+                "讲述；叙述": "「讲述；叙述」在日语里读作「物語る（ものがたる）」，不是录音播放的「おはよう」。",
+                "残酷": "「残酷」在日语里读作「残酷（ざんこく）」，不是录音播放的「おはよう」。",
+                "绝密": "「绝密」在日语里读作「極秘（ごくひ）」，不是录音播放的「おはよう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:556814457016c51d67e025bc024c1513",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1612820:おはよう:jmdict:1612820:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "早上好（随便）",
+              "choices": [
+                "早上好（随便）",
+                "讲述；叙述",
+                "残酷",
+                "绝密"
+              ],
+              "feedback": "早啊，今天也很有精神嘛。\n寒暄语。「おはよう」表示“早上好”，是对家人朋友的随便说法；对老师、上司要说「おはようございます」。",
+              "audio_text": "おはよう",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:556814457016c51d67e025bc024c1513",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1612820:おはよう:jmdict:1612820:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1135,7 +1330,13 @@
             "background_glosses": []
           },
           "9a0f7ddf95f3ee14a40bfd0ea549621202560eb2280e22c0ccdf7f436e54cacf": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "早（早上见面的问候）": "A：おはよう！ B：あ、おはよう。今日はテストだね。 A：早！B：啊，早。今天有考试呢。 おはよう 是早上见面的随意问候。晚安是おやすみ，拜拜是じゃあね，你回来啦是おかえり。",
+              "拜拜": "道别「拜拜」日语说「バイバイ／じゃあね」，「おはよう」是早上见面时的问候“早”。",
+              "你回来啦": "在日语里通常说「お帰りなさい（おかえりなさい）」，不是本句中的「おはよう」。",
+              "晚安": "在日语里通常说「おやすみなさい」，不是本句中的「おはよう」。"
+            }
           },
           "7a3272557f5fbcd490e3c0da01ce01ea9a001da0ccd0b850f86a68844f2bb99b": {
             "background_glosses": []
@@ -1220,6 +1421,39 @@
           },
           "a1fa04b40438ce0b0c55adb0d001766824ffe4ca2dd4e79826a5a5cd0d017869": {
             "background_glosses": []
+          },
+          "e575bb84bc10bf4a68e5611de8100016121c7eda390c65595a1d4a0296e93cd3": {
+            "background_glosses": []
+          },
+          "5d884d74479d7eddefa023da5b9e532f4eead9d90e46a3616bc609ab167150f2": {
+            "background_glosses": []
+          },
+          "fbed2f63df90c5514ce3d8e44465ab6a1632329eba00c4ae3f81aa3cab5be739": {
+            "background_glosses": [],
+            "option_notes": {
+              "早上好（随便）": "录音播放的是「おはよう」，在本课中意为「早上好（随便）」。",
+              "讲述；叙述": "在日语里读作「物語る（ものがたる）」，不是录音播放的「おはよう」。",
+              "残酷": "在日语里读作「残酷（ざんこく）」，不是录音播放的「おはよう」。",
+              "绝密": "在日语里读作「極秘（ごくひ）」，不是录音播放的「おはよう」。"
+            }
+          },
+          "0dc5e66179ebe77b743bf2dbadfb36ecafbe11574c2795f1fba2b54d341317ba": {
+            "background_glosses": [],
+            "option_notes": {
+              "早（早上见面的问候）": "A：おはよう！ B：あ、おはよう。今日はテストだね。 A：早！B：啊，早。今天有考试呢。 おはよう 是早上见面的随意问候。晚安是おやすみ，拜拜是じゃあね，你回来啦是おかえり。",
+              "拜拜": "道别「拜拜」日语说「バイバイ／じゃあね」，「おはよう」是早上见面时的问候“早”。",
+              "你回来啦": "在日语里通常说「お帰りなさい（おかえりなさい）」，不是本句中的「おはよう」。",
+              "晚安": "在日语里通常说「おやすみなさい」，不是本句中的「おはよう」。"
+            }
+          },
+          "b01ee789bc457e5badef6af229b75b5e31ae97e06bb2f5f35595eef7d99a7345": {
+            "background_glosses": [],
+            "option_notes": {
+              "おはよう": "平辈、熟人之间回应「おはよう！」的自然早安问候。",
+              "いいえ": "否定词“不是”，不能回应早安。",
+              "違います": "礼貌否定表达“不对”，不是问候语。",
+              "そうですか": "回应新信息的“是吗”，不能回应早安。"
+            }
           }
         },
         "history": {

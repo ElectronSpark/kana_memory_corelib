@@ -739,6 +739,39 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "home_rent_move"
               }
+            },
+            {
+              "prompt": "我回来了",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "ただいま",
+              "accepted_answers": [
+                "ただいま",
+                "ただいま"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "ただいま（ただいま）\n寒暄语。「ただいま」表示“我回来了”，回到家或公司时说，对方回答「お帰りなさい」；副词义“现在、刚才”是另一义项。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:8e7c0293d3a899cbb86434076eb6e292",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "我回来了"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_meaning": [
@@ -1218,6 +1251,125 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "A：ただいま。\nB：おかえり。たくさん買ったね。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "我回来了",
+              "choices": [
+                "我回来了",
+                "现在马上去",
+                "打扰了",
+                "我出门了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：ただいま。\nB：おかえり。たくさん買ったね。\nA：我回来了。B：回来啦，买了不少东西呢。\n「ただいま」虽在正式场合可表“现在、马上”，但此处回房配「おかえり」表“我回来了”；我出门了是「いってきます」，打扰了是「お邪魔します」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:9a733f8a6a11442af67663d79ceafdfc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "ただいま"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:ta",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "我回来了",
+              "choices": [
+                "我回来了",
+                "…们（复数）",
+                "那么（口语）",
+                "啊（惊讶、想起）"
+              ],
+              "feedback": "我回来了，今天真冷。\n寒暄语。「ただいま」表示“我回来了”，回到家或公司时说，对方回答「お帰りなさい」；副词义“现在、刚才”是另一义项。",
+              "audio_text": "ただいま",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "我回来了": "录音播放的是「ただいま」，在本课中意为「我回来了」。",
+                "…们（复数）": "「…们（复数）」在日语里读作「たち」，不是录音播放的「ただいま」。",
+                "那么（口语）": "「那么（口语）」在日语里读作「じゃあ」，不是录音播放的「ただいま」。",
+                "啊（惊讶、想起）": "「啊（惊讶、想起）」在日语里读作「あっ」，不是录音播放的「ただいま」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:e04121552747db9d1ca42b32d3b0e117",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "我回来了",
+              "choices": [
+                "我回来了",
+                "…们（复数）",
+                "那么（口语）",
+                "啊（惊讶、想起）"
+              ],
+              "feedback": "我回来了，今天真冷。\n寒暄语。「ただいま」表示“我回来了”，回到家或公司时说，对方回答「お帰りなさい」；副词义“现在、刚才”是另一义项。",
+              "audio_text": "ただいま",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:e04121552747db9d1ca42b32d3b0e117",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1329,6 +1481,39 @@
           },
           "26ef55df3d899e585dc32f58ea62a0e6a0c984ebe23b79f009c9233dc7924cdd": {
             "background_glosses": []
+          },
+          "4e4cb64c9bff86b739d8743fd722ad7aaba6412802062d3fd01398585ba51814": {
+            "background_glosses": [],
+            "option_notes": {
+              "我回来了": "A：ただいま。 B：おかえり。たくさん買ったね。 A：我回来了。B：回来啦，买了不少东西呢。 「ただいま」虽在正式场合可表“现在、马上”，但此处回房配「おかえり」表“我回来了”；我出门了是「いってきます」，打扰了是「お邪魔します」。",
+              "现在马上去": "切勿按字面把「ただいま」拆成“现在马上”：回家进门单独说「ただいま」是寒暄语“我回来了”（回应「おかえり」）。",
+              "打扰了": "在日语里通常说「失礼します（しつれいします）」，不是本句中的「ただいま」。",
+              "我出门了": "出门时说的「我出门了」是「いってきます」，不是早安问候或回家时的「ただいま」。"
+            }
+          },
+          "b59337b7593ce9421da409c04aad4de403f74dae2d1e7a44c3f0b277900aa044": {
+            "background_glosses": []
+          },
+          "5b12a782309318d785120bb3133876be65092b0a08f7b34f0a50d47f6b13f168": {
+            "background_glosses": []
+          },
+          "a3872a1dfe687af38b2078fabac59ad54839e66f77b42f0099accc94a4d423f1": {
+            "background_glosses": [],
+            "option_notes": {
+              "我回来了": "录音播放的是「ただいま」，在本课中意为「我回来了」。",
+              "…们（复数）": "在日语里读作「たち」，不是录音播放的「ただいま」。",
+              "那么（口语）": "在日语里读作「じゃあ」，不是录音播放的「ただいま」。",
+              "啊（惊讶、想起）": "在日语里读作「あっ」，不是录音播放的「ただいま」。"
+            }
+          },
+          "f3de315fe9278d8f231906222e56f20cbee3b919e71ddc7f8b2acda7d18ff345": {
+            "background_glosses": [],
+            "option_notes": {
+              "我回来了": "A：ただいま。 B：おかえり。たくさん買ったね。 A：我回来了。B：回来啦，买了不少东西呢。 「ただいま」虽在正式场合可表“现在、马上”，但此处回房配「おかえり」表“我回来了”；我出门了是「いってきます」，打扰了是「お邪魔します」。",
+              "现在马上去": "切勿按字面把「ただいま」拆成“现在马上”：回家进门单独说「ただいま」是寒暄语“我回来了”（回应「おかえり」）。",
+              "打扰了": "在日语里通常说「失礼します（しつれいします）」，不是本句中的「ただいま」。",
+              "我出门了": "出门时说的「我出门了」是「いってきます」，不是早安问候或回家时的「ただいま」。"
+            }
           }
         },
         "history": {

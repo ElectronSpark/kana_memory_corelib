@@ -722,6 +722,100 @@
                 "個": "「個」读「こ」，数水果等小物件，老虎等大型动物用「頭」。",
                 "頭": "句中「とう」（头）写作「頭」。"
               }
+            },
+            {
+              "prompt": "山で熊を一とう見ました。",
+              "task": "选出标记词的写法。",
+              "answer": "頭",
+              "choices": [
+                "顔",
+                "人",
+                "個",
+                "頭"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "山で熊を一頭見ました。\n在山里看见了一头熊。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:fc970f7b8c41f33d7277c79f9b8a29f0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "とう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1217730:かお:jmdict:1217730:sense:1",
+                  "word:jmdict:1246850:くま:jmdict:1246850:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1264740:こ:jmdict:1264740:sense:1",
+                  "word:jmdict:1302680:やま:jmdict:1302680:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "顔": "「顔」读作「かお」（名词“脸”，不能直接接在数词「一」后充当量词），不是「とう」（頭）的写法。",
+                "人": "「人」单字作名词读「ひと」，作人数单位多读「にん」，且“一个人”须合读特殊音「一人（ひとり）」，不能拼成「いちひと／いちにん」，也不是「とう」（頭）的写法。",
+                "個": "「個」单字读「こ」（数小型立体物品，接「一」须促音变为「一個（いっこ）」），不是「とう」（頭）的写法。",
+                "頭": "正确：句中「一とう」的「とう」写作「頭」（头（大型动物））。"
+              }
+            },
+            {
+              "prompt": "山に虎が五とういます。",
+              "task": "选出标记词的写法。",
+              "answer": "頭",
+              "choices": [
+                "顔",
+                "人",
+                "個",
+                "頭"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "山に虎が五頭います。\n山里有五只老虎。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:2d292623fffc814a61fcabd2b3528c32",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "とう"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:quantity:counters",
+                  "word:jmdict:1217730:かお:jmdict:1217730:sense:1",
+                  "word:jmdict:1264740:こ:jmdict:1264740:sense:1",
+                  "word:jmdict:1267610:とら:jmdict:1267610:sense:1",
+                  "word:jmdict:1302680:やま:jmdict:1302680:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "顔": "「顔」读作「かお」（名词“脸”，不能直接接在数词「五」后充当量词），不是「とう」（頭）的写法。",
+                "人": "「人」单字作名词读「ひと」（接数词表人数时读「五人（…にん）」，不能按「ひと」直拼，且只用于数人），不是「とう」（頭）的写法。",
+                "個": "「個」读作「こ」（数小型物件的量词“个”，不用于本句单位），不是「とう」（頭）的写法。",
+                "頭": "正确：句中「五とう」的「とう」写作「頭」（头（大型动物））。"
+              }
             }
           ],
           "vocab_reading": [
@@ -914,6 +1008,196 @@
                 "reviewed": true,
                 "scenario_id": "bear_count_two"
               }
+            },
+            {
+              "prompt": "山に馬が八頭います。",
+              "task": "标记部分怎么读？",
+              "answer": "はっとう",
+              "accepted_answers": [
+                "はっとう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "山に馬が八頭（はっとう）います。\n山里有八匹马。\n「八頭」发生促音变，读作「はっとう」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:eaa7c2b2216d92631eb30b5fe39ee116",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "八頭"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1450690:とう:jmdict:1450690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "horse_count_eight"
+              }
+            },
+            {
+              "prompt": "山に熊が一頭います。",
+              "task": "标记部分怎么读？",
+              "answer": "いっとう",
+              "accepted_answers": [
+                "いっとう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "山に熊が一頭（いっとう）います。\n山里有一头熊。\n「一頭」发生促音变，读作「いっとう」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:2d871ada04a08eaa5e1ea63268dc73d7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "一頭"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1450690:とう:jmdict:1450690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "bear_count_one"
+              }
+            },
+            {
+              "prompt": "川に熊が二頭います。",
+              "task": "标记部分怎么读？",
+              "answer": "にとう",
+              "accepted_answers": [
+                "にとう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "川に熊が二頭（にとう）います。\n河边有两头熊。\n「二頭」不发生音变，读作「にとう」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:1e7e6c96436b968785c5fe0868d1808e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "二頭"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1450690:とう:jmdict:1450690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "bear_count_two"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "头（大型动物）",
+              "choices": [
+                "头（大型动物）",
+                "地区；区域",
+                "电；电灯",
+                "课本；教科书"
+              ],
+              "feedback": "有两头牛。\n量词。「頭」读「とう」，数牛、马等大型动物：一頭（いっとう）、二頭（にとう）、三頭（さんとう）、六頭（ろくとう）、八頭（はっとう）、十頭（じゅっとう／じっとう）、何頭（なんとう）。小动物用「匹」；与表示头部的名词「頭（あたま）」同字异读。",
+              "audio_text": "とう",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "头（大型动物）": "录音播放的是「頭（とう）」，在本课中意为「头（大型动物）」。",
+                "地区；区域": "「地区；区域」在日语里读作「地域（ちいき）」，不是录音播放的「とう」。",
+                "电；电灯": "「电；电灯」在日语里读作「電気（でんき）」，不是录音播放的「とう」。",
+                "课本；教科书": "「课本；教科书」在日语里读作「教科書（きょうかしょ）」，不是录音播放的「とう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:028c1270ab1a95dce7395983377c5491",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1450690:とう:jmdict:1450690:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "头（大型动物）",
+              "choices": [
+                "头（大型动物）",
+                "地区；区域",
+                "电；电灯",
+                "课本；教科书"
+              ],
+              "feedback": "有两头牛。\n量词。「頭」读「とう」，数牛、马等大型动物：一頭（いっとう）、二頭（にとう）、三頭（さんとう）、六頭（ろくとう）、八頭（はっとう）、十頭（じゅっとう／じっとう）、何頭（なんとう）。小动物用「匹」；与表示头部的名词「頭（あたま）」同字异读。",
+              "audio_text": "とう",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:028c1270ab1a95dce7395983377c5491",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1450690:とう:jmdict:1450690:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -983,6 +1267,45 @@
           },
           "82b26c896e2f004c37173063cc1f86f24d5c51795f0cdb6a7c62178c4b935f5d": {
             "background_glosses": []
+          },
+          "28f44b4bbc051ee3389362b7b12fd544b1af4525ac45b887685a10b4fdc8ec32": {
+            "background_glosses": [],
+            "option_notes": {
+              "顔": "「顔」读作「かお」（名词“脸”，不能直接接在数词「一」后充当量词），不是「とう」（頭）的写法。",
+              "人": "「人」单字作名词读「ひと」，作人数单位多读「にん」，且“一个人”须合读特殊音「一人（ひとり）」，不能拼成「いちひと／いちにん」，也不是「とう」（頭）的写法。",
+              "個": "「個」单字读「こ」（数小型立体物品，接「一」须促音变为「一個（いっこ）」），不是「とう」（頭）的写法。",
+              "頭": "正确：句中「一とう」的「とう」写作「頭」（头（大型动物））。"
+            }
+          },
+          "ff3c2b4d65fe255bdb6c2b419899806999d65bf1b9df8eab83fad2614cbff7fb": {
+            "background_glosses": [],
+            "option_notes": {
+              "顔": "「顔」读作「かお」（名词“脸”，不能直接接在数词「五」后充当量词），不是「とう」（頭）的写法。",
+              "人": "「人」单字作名词读「ひと」（接数词表人数时读「五人（…にん）」，不能按「ひと」直拼，且只用于数人），不是「とう」（頭）的写法。",
+              "個": "「個」读作「こ」（数小型物件的量词“个”，不用于本句单位），不是「とう」（頭）的写法。",
+              "頭": "正确：句中「五とう」的「とう」写作「頭」（头（大型动物））。"
+            }
+          },
+          "8519e1644e1beb52c7cf1998a58acd55f28130ac20ed208ad4b5c8f3d5167bd7": {
+            "background_glosses": []
+          },
+          "a48bb91e51ce91b2fb8ecc35c978b7971e18d56d8311f66c00a2bf8c9cdab1f3": {
+            "background_glosses": []
+          },
+          "5e9aa28c1a955671f5ee91e2376495709a61db71ada1d3b37cfb8f19fa264990": {
+            "background_glosses": []
+          },
+          "a3bf73fcb4d96767c21b4b2c4280c04722b18a8d28c8cf86057fc5ad4e7192b5": {
+            "background_glosses": []
+          },
+          "063791587b8aefc0cc93275dafbffac8a3f8491cc159e08e23933d88c6f40c2f": {
+            "background_glosses": [],
+            "option_notes": {
+              "头（大型动物）": "录音播放的是「頭（とう）」，在本课中意为「头（大型动物）」。",
+              "地区；区域": "在日语里读作「地域（ちいき）」，不是录音播放的「とう」。",
+              "电；电灯": "在日语里读作「電気（でんき）」，不是录音播放的「とう」。",
+              "课本；教科书": "在日语里读作「教科書（きょうかしょ）」，不是录音播放的「とう」。"
+            }
           }
         },
         "history": {

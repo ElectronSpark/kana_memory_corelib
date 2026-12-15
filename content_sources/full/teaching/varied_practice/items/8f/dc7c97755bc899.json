@@ -780,6 +780,39 @@
                 "reviewed": true,
                 "scenario_id": "school"
               }
+            },
+            {
+              "prompt": "今週",
+              "task": "本课义项：本周；这星期。写出本课所学的假名读法。",
+              "answer": "こんしゅう",
+              "accepted_answers": [
+                "こんしゅう"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "今週：こんしゅう。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:afd7ae85921f0aae877c252a508e712a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "今週"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289220:こんしゅう:jmdict:1289220:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -1644,6 +1677,97 @@
                 "reviewed": true,
                 "scenario_id": "daily_life"
               }
+            },
+            {
+              "prompt": "（　）は忙しいです。",
+              "task": "填入表示“本周；这星期”的本课单词。",
+              "answer": "今週",
+              "choices": [
+                "今週",
+                "少し",
+                "いつも",
+                "もう"
+              ],
+              "feedback": "今週は忙しいです。\n我这星期很忙。",
+              "safe": false,
+              "option_notes": {
+                "少し": "意思是“一点；稍微”，是程度副词，不能加「は」作句子的话题。",
+                "いつも": "意思是“总是”，表示频度，不表示“本周；这星期”。",
+                "もう": "意思是“已经”，是副词，不能加「は」充当本句主语或时间主题。",
+                "今週": "「今週（こんしゅう）」表示“本周”，填入句中正合“我这星期很忙”的语境与搭配。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b542e2b8a3afa45b7bcbc81ce64a4a3b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1519290:いそがしい:jmdict:1519290:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289220:こんしゅう:jmdict:1289220:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "（　）、友達が来ます。",
+              "task": "填入表示“本周；这星期”的本课单词。",
+              "answer": "今週",
+              "choices": [
+                "今週",
+                "人",
+                "店員",
+                "本"
+              ],
+              "feedback": "今週、友達が来ます。\n这星期朋友要来。",
+              "safe": false,
+              "option_notes": {
+                "人": "意思是“人”，这里需要表示“本周；这星期”的时间词，不是人物名词。",
+                "店員": "意思是“店员”，指商店工作人员，不能和后面逗号隔开的「友達が来ます」衔接。",
+                "本": "意思是“书”，是物品名词，不能用来说明朋友要来的时间。",
+                "今週": "「今週（こんしゅう）」表示“本周”，填入句中正合“这星期朋友要来”的语境与搭配。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:04b764c5e93bf9f5078e9208f73f6eec",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289220:こんしゅう:jmdict:1289220:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_orthography": [
@@ -2109,6 +2233,82 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "本周；这星期",
+              "choices": [
+                "本周；这星期",
+                "一点；少量；稍微",
+                "总是；每次都",
+                "已经"
+              ],
+              "feedback": "我这星期很忙。\n时间名词。今週说明当前这一星期；过去发生还是计划发生由句中时态和语境决定。",
+              "audio_text": "こんしゅう",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "本周；这星期": "录音播放的是「今週（こんしゅう）」，在本课中意为「本周；这星期」。",
+                "一点；少量；稍微": "「一点；少量；稍微」在日语里读作「少し（すこし）」，不是录音播放的「こんしゅう」。",
+                "总是；每次都": "「总是；每次都」在日语里读作「いつも」，不是录音播放的「こんしゅう」。",
+                "已经": "「已经」在日语里读作「もう」，不是录音播放的「こんしゅう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:55e3cd3cbceff06737edb0de62b2fac5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289220:こんしゅう:jmdict:1289220:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "本周；这星期",
+              "choices": [
+                "本周；这星期",
+                "一点；少量；稍微",
+                "总是；每次都",
+                "已经"
+              ],
+              "feedback": "我这星期很忙。\n时间名词。今週说明当前这一星期；过去发生还是计划发生由句中时态和语境决定。",
+              "audio_text": "こんしゅう",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:55e3cd3cbceff06737edb0de62b2fac5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289220:こんしゅう:jmdict:1289220:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -2306,6 +2506,27 @@
           },
           "31faa0e4170adb3652eee7c86e2a976392121ca7d2ec651755595f90d4e84a59": {
             "background_glosses": []
+          },
+          "82433a5856191a7f34b94c33f8858992abb2702e16eca2d618776cd84fc7d27b": {
+            "background_glosses": []
+          },
+          "e3a5359e604cca32e135d61d089232bdcc72cefcbb757aed3ed4184f63802991": {
+            "background_glosses": []
+          },
+          "deffda48b8051cc4f4e0bb583185b664bc81f6814da6c2f86932f05b24f3023c": {
+            "background_glosses": []
+          },
+          "68b4b0021662116e8474bf759021a0ef772edd8ad0a494b2051ed33811cc741e": {
+            "background_glosses": []
+          },
+          "e2915e93ff78fcda3d462f21f6b73252ee43bf225dc1ced0085b5bfbc36e76fd": {
+            "background_glosses": [],
+            "option_notes": {
+              "本周；这星期": "录音播放的是「今週（こんしゅう）」，在本课中意为「本周；这星期」。",
+              "一点；少量；稍微": "在日语里读作「少し（すこし）」，不是录音播放的「こんしゅう」。",
+              "总是；每次都": "在日语里读作「いつも」，不是录音播放的「こんしゅう」。",
+              "已经": "在日语里读作「もう」，不是录音播放的「こんしゅう」。"
+            }
           }
         },
         "history": {

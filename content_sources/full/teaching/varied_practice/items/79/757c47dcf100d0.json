@@ -1902,6 +1902,92 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "このスカートは少し短いです。",
+              "task": "选出整句的意思。",
+              "answer": "这条裙子有点短。",
+              "choices": [
+                "这条裙子有点短。",
+                "这条裤子有点短。",
+                "这条围巾有点短。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "这条裙子有点短。\nスカート：裙子。这条裙子有点短。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_interpretation",
+                "context_id": "context:791f9aac961e3f63cd6b9ef8e04dd173",
+                "example_id": "example:6632fb5d6525ef98d4b4547b5709d928",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "スカート"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "スカート": "スカート"
+              },
+              "option_notes": {
+                "这条裤子有点短。": "句中的「スカート」意思是裙子，并不是裤子。",
+                "这条围巾有点短。": "句中的「スカート」意思是裙子，并不是围巾。",
+                "这条裙子有点短。": "スカート：裙子。"
+              }
+            },
+            {
+              "prompt": "姉は長いスカートを履いています。",
+              "task": "选出整句的意思。",
+              "answer": "姐姐穿着长裙。",
+              "choices": [
+                "姐姐穿着长裙。",
+                "姐姐穿着长裤。",
+                "姐姐穿着长外套。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "姐姐穿着长裙。\nスカート：裙子。姐姐穿着长裙。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_interpretation",
+                "context_id": "context:e0f8ad99ff6a7a1676ab6c2a5f623c78",
+                "example_id": "example:36e4bee3bb2683458a8cf0030f0c4a3e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "スカート"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "スカート": "スカート"
+              },
+              "option_notes": {
+                "姐姐穿着长裤。": "句中的「スカート」指的是裙子，不是长裤。",
+                "姐姐穿着长外套。": "句中的「スカート」指的是裙子，不是外套。",
+                "姐姐穿着长裙。": "スカート：裙子。"
+              }
             }
           ],
           "vocab_recall": [
@@ -2032,6 +2118,82 @@
                   "word:jmdict:1357600:いろ:jmdict:1357600:sense:1",
                   "word:jmdict:1474900:しろ:jmdict:1474900:sense:1"
                 ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1067470:スカート:jmdict:1067470:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "裙子",
+              "choices": [
+                "裙子",
+                "杂志",
+                "银行",
+                "药"
+              ],
+              "feedback": "姐姐穿着长裙。\n名词。「スカートを履く」是“穿裙子”；不使用上衣常用的「着る」来练本课搭配。",
+              "audio_text": "スカート",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "裙子": "录音播放的是「スカート」，在本课中意为「裙子」。",
+                "杂志": "「杂志」在日语里读作「雑誌（ざっし）」，不是录音播放的「スカート」。",
+                "银行": "「银行」在日语里读作「銀行（ぎんこう）」，不是录音播放的「スカート」。",
+                "药": "「药」在日语里读作「薬（くすり）」，不是录音播放的「スカート」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:5f88c539aa027b2606647f2a65af3ff7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1067470:スカート:jmdict:1067470:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "裙子",
+              "choices": [
+                "裙子",
+                "杂志",
+                "银行",
+                "药"
+              ],
+              "feedback": "姐姐穿着长裙。\n名词。「スカートを履く」是“穿裙子”；不使用上衣常用的「着る」来练本课搭配。",
+              "audio_text": "スカート",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:5f88c539aa027b2606647f2a65af3ff7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1067470:スカート:jmdict:1067470:sense:1"
@@ -2234,6 +2396,24 @@
           },
           "ce04bc791beb60bcea97cf0a6ae3f1898e9ce08c226baffd6a1b4e8e16bc5db3": {
             "background_glosses": []
+          },
+          "12de0302427f3fbe313a8da4136220bb6e9b603db809408fbcea19b9dbaa472c": {
+            "background_glosses": []
+          },
+          "50ea33f506a1269f1f7dffd33fb342de9efed6116df22e629815ad716a38da79": {
+            "background_glosses": []
+          },
+          "2e783326701ad8c83c2cc65af05f6929cba6a90d98d05ffd54a5a8dbf1e9186b": {
+            "background_glosses": []
+          },
+          "14dfb02673168a4e2449648ee3e8c056edc4848058744816ed4132f1c805c9e1": {
+            "background_glosses": [],
+            "option_notes": {
+              "裙子": "录音播放的是「スカート」，在本课中意为「裙子」。",
+              "杂志": "在日语里读作「雑誌（ざっし）」，不是录音播放的「スカート」。",
+              "银行": "在日语里读作「銀行（ぎんこう）」，不是录音播放的「スカート」。",
+              "药": "在日语里读作「薬（くすり）」，不是录音播放的「スカート」。"
+            }
           }
         },
         "history": {

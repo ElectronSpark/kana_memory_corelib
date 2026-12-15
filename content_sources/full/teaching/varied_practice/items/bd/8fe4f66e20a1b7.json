@@ -2143,6 +2143,70 @@
               },
               "hint": "不知道今天下不下雨。（用「降る＋かどうか」）",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "明日、行く（　）、まだ決めていません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "かどうか",
+              "choices": [
+                "かどうか",
+                "で",
+                "を"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "明日、行くかどうか、まだ決めていません。\n还没决定明天去不去。\n动词普通形后用「かどうか」表是否。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:e1367e3ef4d3eb9de21305621dfcc171",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "invitation_plans"
+              }
+            },
+            {
+              "prompt": "この店が休み（　）確認します。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "かどうか",
+              "choices": [
+                "かどうか",
+                "だかどうか",
+                "なかどうか"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "だかどうか",
+                "なかどうか"
+              ],
+              "feedback": "この店が休みかどうか確認します。\n确认这家店是否休息。\n名词直接接「かどうか」，不用「だ」或「な」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f4d57d78572b5f560a603ec0da097287",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "shopping_money"
+              }
             }
           ],
           "grammar_reorder": [
@@ -3128,6 +3192,96 @@
                 "reviewed": true,
                 "scenario_id": "invitation_plans"
               }
+            },
+            {
+              "prompt": "この部屋は、静かだかどうか分かりません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "この部屋は、静かかどうか分かりません",
+              "accepted_answers": [
+                "この部屋は、静かかどうか分かりません",
+                "このへやは、しずかかどうかわかりません",
+                "このへやはしずかかどうかわかりません",
+                "この部屋は静かかどうか分かりません",
+                "この部屋は、しずかかどうか分かりません",
+                "この部屋はしずかかどうか分かりません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "この部屋は、静かだかどうか分かりません。"
+              ],
+              "feedback": "この部屋は、静かかどうか分かりません。\n不知道这间房间安不安静。\nな形容词现在肯定接「かどうか」时不加「だ」，须把「静かだかどうか」改为「静かかどうか」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e34bf32a4db5e907c0d79ac38134811d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 13,
+                    "quote": "静かだかどうか"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:embedded_question:ka_douka"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            },
+            {
+              "prompt": "パーティーに誰が来るかどうか分かりません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "パーティーに誰が来るか分かりません",
+              "accepted_answers": [
+                "パーティーに誰が来るか分かりません",
+                "パーティーにだれがくるかわかりません",
+                "ぱーてぃーにだれがくるかわかりません",
+                "パーティーに誰がくるか分かりません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "パーティーに誰が来るかどうか分かりません。"
+              ],
+              "feedback": "パーティーに誰が来るか分かりません。\n不知道谁会来聚会。\n句中已有疑问词「誰」，不可混用「かどうか」，只能用「来るか」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:96b6337c42c7aeb662c5fb26ee394e5e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "quote": "来るかどうか"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:embedded_question:ka_douka"
+                ],
+                "reviewed": true,
+                "scenario_id": "invitation_plans"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3524,6 +3678,28 @@
             "background_glosses": []
           },
           "f9e8a2e530cd69ad465014ba4488a8e7fa388136aa0f61ee84eb97b3056e95a5": {
+            "background_glosses": []
+          },
+          "ef45fd87ea430c5932d8cba27ec0d59e3b47e4aa0e5ba2722ae5381a2ca0be87": {
+            "background_glosses": [],
+            "option_notes": {
+              "かどうか": "把是非问“去不去”嵌进句中用「かどうか」。",
+              "で": "助词で不能把动词句「行く」嵌入疑问中。",
+              "を": "格助词を接名词，不能直接接在行く后面。"
+            }
+          },
+          "edc12d7b6099796b4678513b308620fbb865599bfa46a19a0775e0a09d132646": {
+            "background_glosses": [],
+            "option_notes": {
+              "かどうか": "名词「休み」直接接「かどうか」，不加だ。",
+              "だかどうか": "名词现在肯定接「かどうか」不能留「だ」。",
+              "なかどうか": "名词或な形容词接「かどうか」绝不加「な」。"
+            }
+          },
+          "4c784e676689075bbd4f86adcdf55415dae32e271f59131ad08103582d6c5304": {
+            "background_glosses": []
+          },
+          "096552aa1bffed536d3180e1c551e0c86e7c6dcb7904f899195d6307ed5870d9": {
             "background_glosses": []
           }
         },

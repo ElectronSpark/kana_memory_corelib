@@ -770,6 +770,49 @@
                 "reviewed": true,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "A：先生ですか。\nB：（　）、私は学生です。",
+              "task": "文脈で選ぶ",
+              "answer": "いいえ",
+              "choices": [
+                "いいえ",
+                "はい",
+                "先生",
+                "私"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：先生ですか。\nB：いいえ、私は学生です。\n否定对方的猜测（不是老师，而是学生）时，句首用「いいえ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:fbd21aaf38f1dee354510e84c82c3266",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -887,6 +930,39 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "不；不是",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "いいえ",
+              "accepted_answers": [
+                "いいえ",
+                "いいえ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "いいえ（いいえ）\n感叹词。「いいえ」表示“不、不是”，是礼貌的否定回答；别人道谢时回答「いいえ」表示“不客气”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:5176e48576dadb649be36fcf0b6dfb64",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "不；不是"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -1309,6 +1385,174 @@
                 "reviewed": true,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "A：彼は学生ですか。\nB：いいえ、先生です。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "不；不是",
+              "choices": [
+                "不；不是",
+                "是的",
+                "谢谢",
+                "对不起"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：彼は学生ですか。\nB：いいえ、先生です。\nA：他是学生吗？B：不，是老师。\n「いいえ」＝不；不是，用来否定对方问的事。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:b35e4b510cc08748558ef99cf3dcaee5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "いいえ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：お一人ですか。\nB：いいえ、二人です。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "不（不是）",
+              "choices": [
+                "不（不是）",
+                "对",
+                "请稍等",
+                "谢谢"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：お一人ですか。\nB：いいえ、二人です。\nA：您一位吗？B：不，两位。\nいいえ 是“不，不是”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:666e6d9864a25ebc8682c13e82ebc2f7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "いいえ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1582670:ふたり:jmdict:1582670:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "不；不是",
+              "choices": [
+                "不；不是",
+                "再次；再度",
+                "刚才（郑重）",
+                "晚餐"
+              ],
+              "feedback": "不，我不是学生。\n感叹词。「いいえ」表示“不、不是”，是礼貌的否定回答；别人道谢时回答「いいえ」表示“不客气”。",
+              "audio_text": "いいえ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "不；不是": "录音播放的是「いいえ」，在本课中意为「不；不是」。",
+                "再次；再度": "「再次；再度」在日语里读作「再度（さいど）」，不是录音播放的「いいえ」。",
+                "刚才（郑重）": "「刚才（郑重）」在日语里读作「先ほど（さきほど）」，不是录音播放的「いいえ」。",
+                "晚餐": "「晚餐」在日语里读作「夕食（ゆうしょく）」，不是录音播放的「いいえ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8e142e077baf6610e4ac611ffedef23f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "不；不是",
+              "choices": [
+                "不；不是",
+                "再次；再度",
+                "刚才（郑重）",
+                "晚餐"
+              ],
+              "feedback": "不，我不是学生。\n感叹词。「いいえ」表示“不、不是”，是礼貌的否定回答；别人道谢时回答「いいえ」表示“不客气”。",
+              "audio_text": "いいえ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8e142e077baf6610e4ac611ffedef23f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1435,6 +1679,48 @@
           },
           "0b76e33fa83d78e168c7f783db9cebb6d25ee96fae97aab1ae0dddeacfb10cb1": {
             "background_glosses": []
+          },
+          "213142c4052d4e62a07288ba8bc5220106c153dbfbb5f098e1ba30cdd5bbabdd": {
+            "background_glosses": [],
+            "option_notes": {
+              "不；不是": "「いいえ」意为“不、不是”，句中用来否定“他是学生”，接着补充“是老师”。",
+              "是的": "肯定对方提问要用「はい」，与句中表示否定的「いいえ」正好相反。",
+              "谢谢": "道谢应说「ありがとうございます」，与否定回答「いいえ」无关。",
+              "对不起": "道歉常用「ごめんなさい」，而「いいえ」在这里只用于否定事实。"
+            }
+          },
+          "023e098dfeb9245c0ba011e305bc9e3c9b5a83790d7eb21f32b3e154e5e6c504": {
+            "background_glosses": []
+          },
+          "d45baa5fc5ed28020baffbf28e53fa1e4bfcfcf1d2b058cdf35ef24016a058bb": {
+            "background_glosses": []
+          },
+          "c6092a817503d128c2c26e692cd75840f8e98adedf1d103dd49a34c339099902": {
+            "background_glosses": [],
+            "option_notes": {
+              "不；不是": "录音播放的是「いいえ」，在本课中意为「不；不是」。",
+              "再次；再度": "在日语里读作「再度（さいど）」，不是录音播放的「いいえ」。",
+              "刚才（郑重）": "在日语里读作「先ほど（さきほど）」，不是录音播放的「いいえ」。",
+              "晚餐": "在日语里读作「夕食（ゆうしょく）」，不是录音播放的「いいえ」。"
+            }
+          },
+          "7fd174896fbd7c57be0e76c1b3a5f8fb02c1f5e5995260f94eb162edc9dd1994": {
+            "background_glosses": [],
+            "option_notes": {
+              "不（不是）": "「いいえ」是礼貌的否定应答词，句中用来否定“您一位吗”，表示“不，是两位”。",
+              "对": "肯定对方询问要用「はい」或「そうです」，与表示否定的「いいえ」意思相反。",
+              "请稍等": "请对方等候常用「ちょっと待ってください」，与句中回答人数的「いいえ」无关。",
+              "谢谢": "表达感谢应说「ありがとうございます」，并非否定词「いいえ」。"
+            }
+          },
+          "a5786f477c294e4396d500ecbb078587d80fdfc49e0d102c48ecdc5ee67e3d44": {
+            "background_glosses": [],
+            "option_notes": {
+              "いいえ": "后句说明“我是学生”，即否定“是老师”，句首须用否定应答「いいえ」。",
+              "はい": "肯定应答“是的”，与后句“我是学生（不是老师）”自相矛盾。",
+              "先生": "名词“老师”，不是否定应答词。",
+              "私": "代词“我”，后句已有「私は」，此处需要否定应答「いいえ」。"
+            }
           }
         },
         "history": {

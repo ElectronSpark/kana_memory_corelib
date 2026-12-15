@@ -434,6 +434,213 @@
                 "reviewed": true,
                 "scenario_id": "judge_joubu_husband_error"
               }
+            },
+            {
+              "prompt": "友達に手紙を書いて、新聞を読みました。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "寄给朋友的“书信、信件”",
+              "choices": [
+                "寄给朋友的“书信、信件”",
+                "在卫生间里使用的“卫生纸”",
+                "用来擦桌子的“擦手纸巾”"
+              ],
+              "feedback": "友達に手紙を書いて、新聞を読みました。\n给朋友写了信，又看了报纸。\n日语「手紙」指书信，「新聞」指报纸。",
+              "safe": true,
+              "option_notes": {
+                "寄给朋友的“书信、信件”": "日语「手紙」专门指书信、信件，常搭配「書く・出す」使用。",
+                "在卫生间里使用的“卫生纸”": "按现代中文容易误以为是卫生纸，这是最典型的初级中日假朋友陷阱。",
+                "用来擦桌子的“擦手纸巾”": "日语的纸巾、卫生纸另有别的外来语词，绝不说成「手紙」。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:w62:05554fcc810d1678bf9d6ab7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 5,
+                    "quote": "手紙"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1362360:しんぶん:jmdict:1362360:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:tegami:letter"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:false_friends_basic"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "娘は毎日公園を走ります。この靴はとても丈夫です。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "自己的“女儿”或年轻姑娘",
+              "choices": [
+                "自己的“女儿”或年轻姑娘",
+                "自己的“母亲、娘亲”",
+                "一位年长的“奶奶”"
+              ],
+              "feedback": "娘は毎日公園を走ります。この靴はとても丈夫です。\n女儿每天在公园跑步。这双鞋非常结实。\n记住「娘」指女儿，母亲是「母／お母さん」。",
+              "safe": true,
+              "option_notes": {
+                "自己的“女儿”或年轻姑娘": "日语「娘」恰好比中文小一辈，指女儿或姑娘，与母亲完全相反。",
+                "自己的“母亲、娘亲”": "中文方言或古语常称母亲为“娘”，但日语的母亲是「母／お母さん」，不是「娘」。",
+                "一位年长的“奶奶”": "日语中「娘」专指女性晚辈或年轻姑娘，绝不指年长老人。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:w62:afe91238eec2b4e2d412a0ba",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "娘"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1402540:はしる:jmdict:1402540:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1531190:むすめ:jmdict:1531190:sense:1",
+                  "word:jobu:robust"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:false_friends_basic"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "「新聞を読みます。」と「ニュースを見ます。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "专指纸质或电子“报纸”，不同于泛指新闻的ニュース",
+              "choices": [
+                "专指纸质或电子“报纸”，不同于泛指新闻的ニュース",
+                "和「ニュース」完全同义，都是指电视播的新闻",
+                "指刚寄来的最新一封信，和报纸毫无关系"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "专指纸质或电子“报纸”，不同于泛指新闻的ニュース": "日语用「新聞」指报纸（搭配読む），而把广播电视上的新闻消息统一叫「ニュース」。",
+                "和「ニュース」完全同义，都是指电视播的新闻": "两者分工明确：看电视听广播新闻说「ニュース」，不能用「新聞」代替。",
+                "指刚寄来的最新一封信，和报纸毫无关系": "信件是「手紙」，「新聞」专指读的报纸，千万别把两者弄混。"
+              },
+              "feedback": "「新聞を読みます。」／「ニュースを見ます。」\n看报纸。／看新闻节目。\n切记日语「新聞」只指报纸，泛指新闻消息要说「ニュース」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:2717f0c32201083045abe11888148dd4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 3,
+                    "quote": "新聞"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_shinbun_news"
+              }
+            },
+            {
+              "prompt": "「この靴は丈夫です。」と「私の夫は毎日走ります。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "表示物体“结实耐用”，配偶“丈夫”则用后句的「夫」",
+              "choices": [
+                "表示物体“结实耐用”，配偶“丈夫”则用后句的「夫」",
+                "与后句的「夫」意思完全相同，都指自己的丈夫",
+                "表示“步行走路”，与后句的跑步意思正好相反"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示物体“结实耐用”，配偶“丈夫”则用后句的「夫」": "「丈夫」是形容结实或身体强健的な形容词；对外称自己丈夫必须用「夫」。",
+                "与后句的「夫」意思完全相同，都指自己的丈夫": "这是中文同形假朋友的最大坑点：日语「丈夫」绝不表示配偶丈夫。",
+                "表示“步行走路”，与后句的跑步意思正好相反": "步行走路的是「歩く」，「丈夫」用来形容鞋子结实，不是动词。"
+              },
+              "feedback": "「この靴は丈夫です。」／「私の夫は毎日走ります。」\n这双鞋很结实。／我丈夫每天跑步。\n分清「丈夫」（结实）和「夫」（配偶）才不会闹笑话。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:c025dd2a4fc5010718f44e93f9f8ca09",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "丈夫"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_joubu_otto"
+              }
+            },
+            {
+              "prompt": "「この靴は丈夫です。」と「私の夫は毎日走ります。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "表示物体“结实耐用”，配偶“丈夫”则用后句的「夫」",
+              "choices": [
+                "表示物体“结实耐用”，配偶“丈夫”则用后句的「夫」",
+                "与后句的「夫」意思完全相同，都指自己的丈夫",
+                "表示“步行走路”，与后句的跑步意思正好相反"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示物体“结实耐用”，配偶“丈夫”则用后句的「夫」": "「丈夫」是形容结实或身体强健的な形容词；对外称自己丈夫必须用「夫」。",
+                "与后句的「夫」意思完全相同，都指自己的丈夫": "这是中文同形假朋友的最大坑点：日语「丈夫」绝不表示配偶丈夫。",
+                "表示“步行走路”，与后句的跑步意思正好相反": "步行走路的是「歩く」，「丈夫」用来形容鞋子结实，不是动词。"
+              },
+              "feedback": "「この靴は丈夫です。」／「私の夫は毎日走ります。」\n这双鞋很结实。／我丈夫每天跑步。\n分清「丈夫」（结实）和「夫」（配偶）才不会闹笑话。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:c025dd2a4fc5010718f44e93f9f8ca09",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "丈夫"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_joubu_otto",
+                "opens_after_reviews": 2
+              }
             }
           ],
           "grammar_cloze": [
@@ -976,6 +1183,41 @@
                 "reviewed": true,
                 "scenario_id": "choice_kippu_vs_tegami"
               }
+            },
+            {
+              "prompt": "毎朝、公園を（　）。",
+              "task": "用假名补全句子。",
+              "answer": "はしります",
+              "accepted_answers": [
+                "はしります",
+                "走ります",
+                "はしっています",
+                "走っています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "毎朝、公園を走ります。\n每天早上在公园跑步。\n日语「走ります／走っています」表示跑步，不表示步行走路（礼貌习惯形与进行体均收）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4ea628931e149c5aabe5ea8eb3921d9f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_hashiru",
+                "opens_after_reviews": 2
+              },
+              "hint": "每天早上在公园跑步（用礼貌体）。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_reorder": [
@@ -1231,6 +1473,24 @@
             "background_glosses": []
           },
           "ba4fa5c5f91d547dd108fdbca47ec16c5aa3ff14afa03878dc09da67a4194480": {
+            "background_glosses": []
+          },
+          "6c4d0531359aa7e6f879977511a97140ff21f1299902e9068464e8cb0494d2aa": {
+            "background_glosses": []
+          },
+          "7e3c69b56857f6086e113638a71602774ad8fd617267f0b76670224585b8797b": {
+            "background_glosses": []
+          },
+          "cdfb032f83b77d3b35a0c9fc5549e5a1425f1206cba38c7ca8bd656fef1a9b90": {
+            "background_glosses": []
+          },
+          "7550a4a8357216f77d8361a153c7b98645970d6c8831c59ebb6daeb094c60c3b": {
+            "background_glosses": []
+          },
+          "e73cec22b0c110a456bb0fbcd929d5b0668b476a5eae0c46b10bec3c4ad0d58b": {
+            "background_glosses": []
+          },
+          "fb7dd56ead72bc9edacf948c12bc023ddd71ef4113d98a5e64b172c6c10fa13a": {
             "background_glosses": []
           }
         }

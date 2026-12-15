@@ -4862,6 +4862,114 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "ケーキを作ります。楽しいです。",
+              "task": "用「の」把前句名词化作主语合并两句，写出合成后的句子。",
+              "answer": "ケーキを作るのは楽しいです",
+              "accepted_answers": [
+                "ケーキを作るのは楽しいです",
+                "ケーキをつくるのはたのしいです",
+                "ケーキを作るのはたのしいです",
+                "ケーキをつくるのは楽しいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ケーキを作るのは楽しいです。\n做蛋糕很开心。\n「作ります」改成普通形「作る」，加「の」变成名词，再加「は」作话题。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:659d7b9162ed48070c2e65e216c8db6d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "ケーキを作ります。楽しいです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1207240:たのしい:jmdict:1207240:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "毎日、日本語を勉強します。それは大切です。",
+              "task": "用「こと」把前句名词化作主语合并两句，写出合成后的句子。",
+              "answer": "毎日、日本語を勉強することは大切です",
+              "accepted_answers": [
+                "毎日、日本語を勉強することは大切です",
+                "まいにち、にほんごをべんきょうすることはたいせつです",
+                "毎日日本語を勉強することはたいせつです",
+                "毎日日本語をべんきょうすることは大切です",
+                "毎日日本語をべんきょうすることはたいせつです",
+                "毎日にほんごを勉強することは大切です",
+                "毎日にほんごを勉強することはたいせつです",
+                "毎日にほんごをべんきょうすることは大切です",
+                "毎日にほんごをべんきょうすることはたいせつです",
+                "まいにち日本語を勉強することは大切です",
+                "まいにち日本語を勉強することはたいせつです",
+                "まいにち日本語をべんきょうすることは大切です",
+                "まいにち日本語をべんきょうすることはたいせつです",
+                "まいにちにほんごを勉強することは大切です",
+                "まいにちにほんごを勉強することはたいせつです",
+                "まいにちにほんごをべんきょうすることは大切です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "毎日、日本語を勉強することは大切です。\n每天学日语很重要。\n「勉強します」改成普通形「勉強する」，加「こと」变成名词，作「は」的话题，「それ」就不需要了。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:6339ff7349b8db6a1a7332c976dea488",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 21,
+                    "quote": "毎日、日本語を勉強します。それは大切です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "self_intro"
+              }
             }
           ],
           "targeted_correction": [
@@ -6480,7 +6588,12 @@
             "background_glosses": []
           },
           "a7d65734b6831fad2ee013638ebd4ab2f38d2a52f85a85a6943533d614a4838e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "「作る＋の」把“做菜”变成名词，作「上手です」的对象（句意：姐姐很会做菜。）。",
+              "と": "与「に」不能把动作变成名词。",
+              "に": "「と」「に」不能把动作变成名词。"
+            }
           },
           "a439fc7612a7df7dc05c69b30d7d97a7b69458d93fabe606bf5c1b591621194b": {
             "background_glosses": []
@@ -6492,7 +6605,12 @@
             "background_glosses": []
           },
           "beef2405acbb9f25a348be01a9db8154e04cbcf6297cf1045cd63f963a56a051": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "A：昨天去看电影了吗？B：没有（句意：B：いいえ。行くのを忘れて、家で寝ました。）。",
+              "と": "与「が」不能把动作变成名词。",
+              "が": "「と」「が」不能把动作变成名词。"
+            }
           },
           "127d0a98cfeaab13db8efa00f3d078c2d74e99cb2cacf544f4b1c4b3d7893273": {
             "background_glosses": []
@@ -6552,7 +6670,12 @@
             }
           },
           "aae97eae353df84a08257385c3199158edb235f3d2c494d594241dfa49352839": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "「聞こえる」「見える」直接感知动作，用「の」把动作变成名词（句意：练习的时候，听见隔壁房间大家在唱歌。）。",
+              "こと": "表示抽象的事情，不能接这类感知动词。",
+              "ため": "表示目的。"
+            }
           },
           "cd67e1cf1f7fb33ba9cc1b0296c77604b23c4e96d70e564a494d30d836c748de": {
             "background_glosses": []
@@ -6573,7 +6696,12 @@
             "background_glosses": []
           },
           "6641500bd5b4ef5c09e72d406ae342371201eab4a1b897ee8c0d476cd6ae6408": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "「見える」「見る」「聞こえる」这类感知动词前，用「の」把看到的动作变成名词（句意：每天早上从窗户能看见爸爸在家门前跑步。）。",
+              "こと": "表示抽象的事情，不能接感知动词。",
+              "ため": "表示目的，这里不成立。"
+            }
           },
           "cd5972444e2321e6f6f4d0032f93ab7922fc3a4d86a8be4e3c1ff37c2608e7e6": {
             "background_glosses": []
@@ -6636,22 +6764,52 @@
             "background_glosses": []
           },
           "1bc63868392394fa200d473ef903c4bd9bbef67896946acf7304f76cc61f74e5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "接在动词普通形「聞く」后面，把“听音乐”名词化，这样才能接「が好きです」作喜欢的对象（句意：喜欢听音乐。）。",
+              "を": "格助词「を」标示动作宾语、「に」标示方向或对象，都不能直接接在动词后把动作名词化，后面也无法再接「が」。",
+              "に": "格助词「を」标示动作宾语、「に」标示方向或对象，都不能直接接在动词后把动作名词化，后面也无法再接「が」。"
+            }
           },
           "e79b0101c9d6cc09ff61a59fc1ea67d8b74e12c886d8fb7dc5d57e2160f13fc6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "后接「見えました」表示亲眼看到正在发生的动作场面，要用「の」把动作名词化（句意：看见孩子们在游泳池里游泳。）。",
+              "こと": "偏重抽象事件或内容，不用于直接看见的动作场面。",
+              "もの": "指具体物品，不能把动作场面变成事件名词。"
+            }
           },
           "276c7e9c113096cffcd475bd493b5d9fe5c87e6fa1459c59f7fb18ebd01576b4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "こと": "动词辞书形接「ことができる」是表示能力或可能的固定句型，否定「ことができません」表“还不会”，因此填「こと」（句意：弟弟还不会骑自行车。）。",
+              "の": "虽可把动作名词化，但不能替换固定句型「ことができる」里的「こと」。",
+              "もの": "指具体物品，不能构成表能力的句型。"
+            }
           },
           "f22da87fec22bc9139627735eb8267db79fce7c7b314799d306bc2330c216399": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "A：昨天做了什么？B：看了哥哥在公园跑步（句意：B：兄が公園で走るのを見ました。）。",
+              "こと": "侧重抽象事情，不用于观看具体动作的「見る」前。",
+              "と": "助词「と」表引用或共同行动，后面不能接「を見ました」。"
+            }
           },
           "cd4bac344ed32b6609138e9933e4aef491a4daa9522fcbf5ea5a9070ddb27575": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "続ける": "形式名词「こと」前面必须接普通形，这里用辞书形「続ける」把“每天坚持练习”名词化（句意：每天坚持练习很重要。）。",
+              "続けます": "是结句用的礼貌形，「続けて」是连接动作的て形，两者都不能直接修饰「こと」。",
+              "続けて": "「続けます」是结句用的礼貌形，「続けて」是连接动作的て形，两者都不能直接修饰「こと」。"
+            }
           },
           "0b53a40dc0c426a0f4ad87efee8946b3a777702af00eb1dc9b99ed62d00fbcf0": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "こと": "用「趣味は〜ことです」说明爱好、目标等具体内容时，句末固定用「こと」（句意：我的爱好是看电影。）。",
+              "の": "填「の」会变成解释原因或状况的「見るのです」，不是在定义爱好的内容。",
+              "ため": "构成「見るためです」表目的（为了看电影），意思不合。"
+            }
           },
           "6c9b4d2c84454b4699bcbbbce9cce6c963d5c907068716fb8379e690cb938003": {
             "background_glosses": []
@@ -6703,6 +6861,21 @@
           },
           "16f783de607c4a443082da71f8d96e5d09ad29a30c8e0d81be98fbf43df5d9a4": {
             "background_glosses": []
+          },
+          "ed6149e4b849ce66079d28148a1a8f4d1bd361bc32134f249e339908a32aea67": {
+            "background_glosses": []
+          },
+          "125e1d901b0b2b7598ce5d6eefb59177cd0a85152dc5360a6088d91d221fe3eb": {
+            "background_glosses": []
+          },
+          "7e2cd725672e6495faa6ce931078585bd718fa102ede0860155b0bb51e16c5e7": {
+            "background_glosses": [],
+            "option_notes": {
+              "山田和田中在说话": "「…話しているのを見ました」用「の」把看到的场面变成「見る」的宾语，A亲眼看到两人说话，并非听说、讲述或等待。（句意：A：昨天我在车站看到山田和田中在说话。B：真的吗？）。",
+              "听人说山田认识田中": "与原文信息不符：原句意为「A：昨天我在车站看到山田和田中在说话。B：真的吗？」，由本课语法（こと／の：动作名词化）可知正确内容应为「山田和田中在说话」。",
+              "山田跟A讲了田中的事": "与原文信息不符：原句意为「A：昨天我在车站看到山田和田中在说话。B：真的吗？」，由本课语法（こと／の：动作名词化）可知正确内容应为「山田和田中在说话」。",
+              "田中在车站等山田": "与原文信息不符：原句意为「A：昨天我在车站看到山田和田中在说话。B：真的吗？」，由本课语法（こと／の：动作名词化）可知正确内容应为「山田和田中在说话」。"
+            }
           }
         },
         "history": {

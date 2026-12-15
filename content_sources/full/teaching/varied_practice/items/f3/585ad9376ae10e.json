@@ -2242,6 +2242,44 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "パンにチーズをのせました。",
+              "task": "选出整句的意思。",
+              "choices": [
+                "我把奶酪放在了面包上。",
+                "我把面包放在了奶酪上。",
+                "我把奶酪从面包上拿走了。"
+              ],
+              "answer": "我把奶酪放在了面包上。",
+              "feedback": "パンにチーズをのせました。\n我把奶酪放在了面包上。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:1978316aff77392d2c477a5b323bb792",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "パン"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -2457,6 +2495,115 @@
                     "start": 3,
                     "end": 6,
                     "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "面包",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "パン",
+              "accepted_answers": [
+                "パン",
+                "パン"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "パン（パン）\n本课指面包类食品，不是英语 pan 所对应的锅。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:d87ac9fe77d1eb4089dd06d2484bbff5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "面包"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "面包",
+              "choices": [
+                "面包",
+                "见面；遇见",
+                "大；体积大",
+                "新的"
+              ],
+              "feedback": "这是面包。\n本课指面包类食品，不是英语 pan 所对应的锅。",
+              "audio_text": "パン",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "面包": "录音播放的是「パン」，在本课中意为「面包」。",
+                "见面；遇见": "「见面；遇见」在日语里读作「会う（あう）」，不是录音播放的「パン」。",
+                "大；体积大": "「大；体积大」在日语里读作「大きい（おおきい）」，不是录音播放的「パン」。",
+                "新的": "「新的」在日语里读作「新しい（あたらしい）」，不是录音播放的「パン」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8411911bc04943ff623ea3fc5cf4233e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "面包",
+              "choices": [
+                "面包",
+                "见面；遇见",
+                "大；体积大",
+                "新的"
+              ],
+              "feedback": "这是面包。\n本课指面包类食品，不是英语 pan 所对应的锅。",
+              "audio_text": "パン",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8411911bc04943ff623ea3fc5cf4233e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -2762,6 +2909,29 @@
               "会う": "读作あう，意为“见面、遇见”，是动词，不能直接接「です」构成判断句。",
               "大きい": "读作おおきい，意为“大、体积大”，是形容词，表示性质而非食物“面包”。",
               "新しい": "读作あたらしい，意为“新的”，是形容词，并非题目要求填入的“面包”。"
+            }
+          },
+          "6832d6d3822581008de66034f12d0162a4ecb4db0b7bd36e6c27469bb90458cd": {
+            "background_glosses": [],
+            "option_notes": {
+              "我把奶酪放在了面包上。": "准确对应「パンに」（在面包上）与「チーズをのせました」（放上了奶酪）。",
+              "我把面包放在了奶酪上。": "颠倒了「に」（放置表面）与「を」（被放物品）的关系，是把奶酪放面包上。",
+              "我把奶酪从面包上拿走了。": "将原句的「のせました」（放上）说反成了“拿走”。"
+            }
+          },
+          "9409d69113908c77a0e00ebed47481ed05f22568651961d7e5ac29bbca894a7e": {
+            "background_glosses": []
+          },
+          "53cf7eaeca9aaa07ec502e1c3a28692eb288c2309453b2d85a22d5a0221e6cf1": {
+            "background_glosses": []
+          },
+          "2b2995de9b6f6abf2c94ccabf152b0d4fa1b85e9565f64af533c67911ffd89e9": {
+            "background_glosses": [],
+            "option_notes": {
+              "面包": "录音播放的是「パン」，在本课中意为「面包」。",
+              "见面；遇见": "在日语里读作「会う（あう）」，不是录音播放的「パン」。",
+              "大；体积大": "在日语里读作「大きい（おおきい）」，不是录音播放的「パン」。",
+              "新的": "在日语里读作「新しい（あたらしい）」，不是录音播放的「パン」。"
             }
           }
         }

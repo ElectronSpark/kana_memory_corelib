@@ -771,6 +771,85 @@
                 "reviewed": true,
                 "scenario_id": "campus_life"
               }
+            },
+            {
+              "prompt": "明日",
+              "task": "本课义项：明天。写出本课所学的假名读法。",
+              "answer": "あした",
+              "accepted_answers": [
+                "あした"
+              ],
+              "alternative_answers": [
+                "あす",
+                "みょうにち"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "明日：あした。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:3d2a08f5351bcd353f8b3e941b04e33d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "明日"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "明日は何をしますか。",
+              "task": "只写句中「明日」在本课中的假名读法，不必写整句。",
+              "answer": "あした",
+              "accepted_answers": [
+                "あした"
+              ],
+              "alternative_answers": [
+                "あす",
+                "みょうにち"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "明日：あした。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:59aaa7c85335bf8c68686eb6cb272556",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "明日"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -2437,6 +2516,54 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "今日は学校に行きません。（　）は行きます。",
+              "task": "补全句子：今天不去学校，明天去。",
+              "answer": "明日",
+              "accepted_answers": [
+                "明日",
+                "あした",
+                "あす"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "今日は学校に行きません。明日は行きます。\n今天不去学校，明天去。\n「明日」读あした，明天。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:378c93e9d0c3c99732ecc8d1fc190399",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "vocab_orthography": [
@@ -3121,6 +3248,82 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "明天",
+              "choices": [
+                "明天",
+                "看；观看",
+                "学习",
+                "提问；问题"
+              ],
+              "feedback": "明天朋友会来。\n名词兼时间表达。本课读あした；あす也是常用读法。",
+              "audio_text": "あした",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "明天": "录音播放的是「明日（あした）」，在本课中意为「明天」。",
+                "看；观看": "「看；观看」在日语里读作「見る（みる）」，不是录音播放的「あした」。",
+                "学习": "「学习」在日语里读作「勉強（べんきょう）」，不是录音播放的「あした」。",
+                "提问；问题": "「提问；问题」在日语里读作「質問（しつもん）」，不是录音播放的「あした」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:a89fef677e318b92e4f2962b2710f239",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "明天",
+              "choices": [
+                "明天",
+                "看；观看",
+                "学习",
+                "提问；问题"
+              ],
+              "feedback": "明天朋友会来。\n名词兼时间表达。本课读あした；あす也是常用读法。",
+              "audio_text": "あした",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:a89fef677e318b92e4f2962b2710f239",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -3426,6 +3629,27 @@
           },
           "12dd4bf0a99a4c2b8cf3be496dd7845b0c683aef4e8d450c9b8daa40a3808c50": {
             "background_glosses": []
+          },
+          "44d2ff6026ba9d63fff2de9220c1d802d89402afd065b7c3d2081b3d51c34384": {
+            "background_glosses": []
+          },
+          "0af9d41c19d0c62265ed2ea2769bc9a25b60599e9d1b8dda9cb048933930afad": {
+            "background_glosses": []
+          },
+          "e73eec11da4d565248a4950e6b8426e2e61e297bda3df0d9458f3eed51f540ba": {
+            "background_glosses": []
+          },
+          "c681d1cdbf7bd6ba4e99f67df5b1f2c6397cf6ce7f4091bcdb860012eff8fa21": {
+            "background_glosses": []
+          },
+          "2acfa3b23f0226fc204227188826896be723a38e4301ae0ff9ba40c51bd1e720": {
+            "background_glosses": [],
+            "option_notes": {
+              "明天": "录音播放的是「明日（あした）」，在本课中意为「明天」。",
+              "看；观看": "在日语里读作「見る（みる）」，不是录音播放的「あした」。",
+              "学习": "在日语里读作「勉強（べんきょう）」，不是录音播放的「あした」。",
+              "提问；问题": "在日语里读作「質問（しつもん）」，不是录音播放的「あした」。"
+            }
           }
         },
         "history": {

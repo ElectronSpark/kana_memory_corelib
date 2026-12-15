@@ -889,6 +889,76 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：日本語で説明しますね。\nB：すみません、ゆっくりお願いします。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "请说慢一点",
+              "choices": [
+                "请说慢一点",
+                "请再说一遍",
+                "对不起，我不知道"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "请再说一遍": "请求对方重复没听清的话用「もう一度お願いします」，本句的重点是请对方放慢语速。",
+                "对不起，我不知道": "表示自己不太明白或不清楚用「よくわかりません」，并非请求对方放慢语速。",
+                "请说慢一点": "跟不上对方说话速度时，可用「ゆっくりお願いします」礼貌请求放慢语速。"
+              },
+              "feedback": "A：日本語で説明しますね。　B：すみません、ゆっくりお願いします。\nA：我用日语来说明哦。　B：不好意思，请说慢一点。\n跟不上对方说话速度时，可用「ゆっくりお願いします」礼貌请求放慢语速。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2f28a43cf16c1cd7c747fee94faa1766",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 32,
+                    "quote": "ゆっくりお願いします"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：ここで少し説明しますね。\nB：もう少しゆっくりお願いします。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "请说慢一点",
+              "choices": [
+                "请说慢一点",
+                "不用了，没关系",
+                "请稍等一下"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不用了，没关系": "礼貌地婉拒或表示没关系用「大丈夫です」，与请对方放慢说话速度的意思无关。",
+                "请稍等一下": "自己需要一点时间、请对方等候时用「ちょっと待ってください」，不是请求说慢点。",
+                "请说慢一点": "在「ゆっくりお願いします」前加上「もう少し」，可以礼貌地请对方再放慢一些。"
+              },
+              "feedback": "A：ここで少し説明しますね。　B：もう少しゆっくりお願いします。\nA：我在这里稍微说明一下。　B：请再说慢一点。\n在「ゆっくりお願いします」前加上「もう少し」，可以礼貌地请对方再放慢一些。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6f1b47c06863bc9f175320093baccc1e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 31,
+                    "quote": "ゆっくりお願いします"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1211,7 +1281,13 @@
             "background_glosses": []
           },
           "9a1f6e7465465fa4c1a127644f7bbf405e85d0d42c8f57456164bbd89079aae5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ゆっくりお願いします": "A：车站嘛，从这里坐电车，下一站的…… B：请说慢一点（句意：B：ゆっくりお願いします。）。",
+              "やった": "是欢呼“太棒了”。",
+              "おかえり": "用于迎接回家的人“欢迎回来”。",
+              "いいですね": "表示赞同或羡慕“真不错呢”，都不能用来请对方放慢语速。"
+            }
           },
           "6d3d981ca9e2399cb7f45c128bd4f1914d3e9185703685279bdf94eac8adbaf6": {
             "background_glosses": [],
@@ -1260,6 +1336,12 @@
             "background_glosses": []
           },
           "bafaa01799ac863e00a909b79fe8bcf7ce2e6d0cef9dc400d6db2347fc105328": {
+            "background_glosses": []
+          },
+          "b9ebe95be7be2b55487cdcb5d0f4a246c1cd3007b56e354efb03e7ba4f53dde1": {
+            "background_glosses": []
+          },
+          "bce319df3851b797a34837bbfa4f7bf69eaabfeccb9736a0ad8522efc4f11909": {
             "background_glosses": []
           }
         }

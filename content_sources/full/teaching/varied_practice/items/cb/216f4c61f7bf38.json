@@ -708,6 +708,78 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "妹",
+              "task": "本课义项：妹妹。写出本课所学的假名读法。",
+              "answer": "いもうと",
+              "accepted_answers": [
+                "いもうと"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "妹：いもうと。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:241ab25f32f5cff56d9ba2cca73b795e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "妹"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "これは妹の本です。",
+              "task": "只写句中「妹」在本课中的假名读法，不必写整句。",
+              "answer": "いもうと",
+              "accepted_answers": [
+                "いもうと"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "妹：いもうと。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:4477b2059f764da4e273e9ec23a0f75c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "妹"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -2929,6 +3001,54 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "いもうとは駅にいます。",
+              "task": "选出标记词的写法。",
+              "answer": "妹",
+              "choices": [
+                "妹",
+                "姉",
+                "弟",
+                "母"
+              ],
+              "feedback": "妹は駅にいます。\n我妹妹在车站。\n「いもうと」写作「妹」；「姉」读あね（姐姐），「弟」读おとうと（弟弟），「母」读はは（母亲）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:9bec2799cd49272599e829ceaf89cc3e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "いもうと"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "妹": "正确：句中「いもうと」写作「妹」（妹妹）。",
+                "姉": "「姉」读作「あね」（姐姐），不是「いもうと」的写法。",
+                "弟": "「弟」读作「おとうと」（弟弟），不是「いもうと」的写法。",
+                "母": "「母」读作「はは」（母亲），不是「いもうと」的写法。"
+              }
             }
           ],
           "vocab_recall": [
@@ -3232,6 +3352,88 @@
                     "start": 0,
                     "end": 2,
                     "quote": "听音"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听音",
+              "task": "先播放，再选择。",
+              "audio_text": "いもうと",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "妹妹",
+              "choices": [
+                "妹妹",
+                "弟弟",
+                "姐姐",
+                "母亲"
+              ],
+              "feedback": "妹（いもうと）：妹妹（注意「もう」长音，与「弟（おとうと）」弟弟区分首音）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:44d60c00953716c9254819bf2674cfc3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "听音"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "audio_text": "いもうと",
+              "requires_audio": true,
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "妹妹",
+              "choices": [
+                "妹妹",
+                "弟弟",
+                "姐姐",
+                "母亲"
+              ],
+              "feedback": "妹（いもうと）：妹妹（注意「もう」长音，与「弟（おとうと）」弟弟区分首音）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:f3bfc671c98d1dd595e26b0c6b21a199",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -3633,10 +3835,22 @@
             "background_glosses": []
           },
           "68687c99b1dc93e57207cdd68d1843365ea432214070ff8405325ca6edb082d2": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "在车站": "「妹は今、駅にいます」中「駅にいます」直接标明妹妹现在在车站。",
+              "在家里": "存在地点「に」前面是「駅」（车站），不是「家」（家里）。",
+              "在学校": "录音中的场所词是「駅」（车站），不是「学校」。",
+              "已经不在车站了": "句尾是肯定存在「います」（在），并非否定「いません」。"
+            }
           },
           "512aa323169966cdbce6cdd3f4d0b24adc950b740809c7b9c0274e12e02937a4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "没去学校": "时间「昨日」配句尾过去否定「行きませんでした」，表明妹妹昨天没去学校。",
+              "去学校了": "句尾是过去否定「行きませんでした」（没去），听漏末尾否定会误选肯定。",
+              "妹妹现在在学校": "录音说的是「昨日」（昨天）没去学校，不是现在在学校。",
+              "明天不去学校": "开头时间词是「きのう」（昨天）且句尾为过去否定，不是明天。"
+            }
           },
           "174fb591cc5cc0cb2b6ea1d96aa55991e1f479a6ab5acecb9499e6a435102771": {
             "background_glosses": [],
@@ -3655,6 +3869,33 @@
           },
           "3f81cece193d70d1082c9f12ef71be52ce720c951bca2948156c08d02aa7456b": {
             "background_glosses": []
+          },
+          "94e86ba3526dec170af5abe20db55b1d8ee7d2b1b17c5a9ede7fb1af172d37ed": {
+            "background_glosses": []
+          },
+          "16b74ecf5e9612b86bab1579b29fd9af1c97d5e16a590d03c3e993cab2a37b03": {
+            "background_glosses": [],
+            "option_notes": {
+              "妹妹": "录音播放的是四拍词「妹（いもうと）」（首拍为「い」，中间「もう」为长音），意为“妹妹”。",
+              "弟弟": "“弟弟”读作「弟（おとうと）」，首拍是「お」且第二拍为「と」，注意区分首音。",
+              "姐姐": "“姐姐”读作「姉（あね）」或「お姉さん（おねえさん）」，不是「いもうと」。",
+              "母亲": "“母亲”读作「母（はは）」或「お母さん（おかあさん）」，与「いもうと」完全不同。"
+            }
+          },
+          "c3ba1da9241554481c1793255a8543749b59f9f585ad2442e681d63e048c5a30": {
+            "background_glosses": []
+          },
+          "11850975f391d990a9948d1c3d24213305eef1447dc7f8869ae51335b6eb3c56": {
+            "background_glosses": []
+          },
+          "715a448d95aa3df948ced7d8439138811696a5ed27295fd66dd48fa8816a60fe": {
+            "background_glosses": [],
+            "option_notes": {
+              "妹妹": "录音播放的是四拍词「妹（いもうと）」（首拍为「い」，中间「もう」为长音），意为“妹妹”。",
+              "弟弟": "“弟弟”读作「弟（おとうと）」，首拍是「お」且第二拍为「と」，注意区分首音。",
+              "姐姐": "“姐姐”读作「姉（あね）」或「お姉さん（おねえさん）」，不是「いもうと」。",
+              "母亲": "“母亲”读作「母（はは）」或「お母さん（おかあさん）」，与「いもうと」完全不同。"
+            }
           }
         },
         "history": {

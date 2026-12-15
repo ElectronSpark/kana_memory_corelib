@@ -400,6 +400,52 @@
                 "reviewed": true,
                 "scenario_id": "brother_run"
               }
+            },
+            {
+              "prompt": "（　）、六時に起きます。",
+              "task": "填入表示“每天早上”的本课单词。",
+              "answer": "毎朝",
+              "choices": [
+                "毎朝",
+                "番号",
+                "場所",
+                "エレベーター"
+              ],
+              "feedback": "毎朝、六時に起きます。\n每天早上六点起床。",
+              "safe": false,
+              "option_notes": {
+                "番号": "该词意思是号码，不能用来说明每天早上六点起床。",
+                "場所": "该词意思是地方、地点，放在句首与提示“每天早上”不符。",
+                "エレベーター": "该外来词意思是电梯，放入句中无法说明起床时间。",
+                "毎朝": "「毎朝（まいあさ）」表示“每天早上”，填入句中正合“每天早上六点起床”的语境与搭配。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:eeb85f9b10e17b17afd02778d92f0917",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:verb:masu",
+                  "word:jmdict:1030630:エレベーター:jmdict:1030630:sense:1",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1482290:ばんごう:jmdict:1482290:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_meaning": [
@@ -607,6 +653,144 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "私はまいあさ、新聞を読みます。",
+              "task": "选出标记词在本课中的意思。",
+              "answer": "每天早上",
+              "choices": [
+                "每天早上",
+                "每天",
+                "今天早上",
+                "本周；这星期"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "每天": "每天对应「毎日」（まいにち），不特指早上时段。",
+                "今天早上": "今天早上对应「今朝」（けさ），只指今天这一个早上。",
+                "本周；这星期": "这星期对应「今週」（こんしゅう），不是每天早上。",
+                "每天早上": "句中「毎朝（まいあさ）」表示“每天早上”（句意：私は毎朝、新聞を読みます）。"
+              },
+              "feedback": "私は毎朝、新聞を読みます。\n我每天早上看报纸。\n「毎朝（まいあさ）」表示每天早上。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:a5420cd395c30c19403b2d7873cca327",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "まいあさ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "newspaper_morning"
+              }
+            },
+            {
+              "prompt": "兄はまいあさ、七時に起きます。",
+              "task": "选出标记词在本课中的意思。",
+              "answer": "每天早上",
+              "choices": [
+                "每天早上",
+                "昨天",
+                "上周",
+                "今年"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "昨天": "昨天对应「昨日」（きのう），不表示每天早上的习惯。",
+                "上周": "上周对应「先週」（せんしゅう），不是每天早上。",
+                "今年": "今年对应「今年」（ことし），与早上习惯无关。",
+                "每天早上": "句中「毎朝（まいあさ）」表示“每天早上”（句意：兄は毎朝、七時に起きます）。"
+              },
+              "feedback": "兄は毎朝、七時に起きます。\n哥哥每天早上七点起床。\n「毎朝（まいあさ）」表示每天早上。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:5fa36fb36f763d8d7d35a101b230dd18",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "まいあさ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "brother_wake_up"
+              }
+            },
+            {
+              "prompt": "母はまいあさ、公園を歩きます。",
+              "task": "选出标记词在本课中的意思。",
+              "answer": "每天早上",
+              "choices": [
+                "每天早上",
+                "中午",
+                "夜晚",
+                "时间"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "中午": "中午对应「昼」（ひる），不是表示每天早上的本课词。",
+                "夜晚": "夜晚对应「夜」（よる），与早上时段相反。",
+                "时间": "时间对应「時間」（じかん），不表示每天早上。",
+                "每天早上": "句中「毎朝（まいあさ）」表示“每天早上”（句意：母は毎朝、公園を歩きます）。"
+              },
+              "feedback": "母は毎朝、公園を歩きます。\n妈妈每天早上在公园散步。\n「毎朝（まいあさ）」表示每天早上。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:e66896a6615bec80e5b4ac6b3a500112",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "まいあさ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "mom_walk_park"
+              }
             }
           ],
           "vocab_reading": [
@@ -647,6 +831,81 @@
                 "reviewed": true,
                 "scenario_id": "sister_milk"
               }
+            },
+            {
+              "prompt": "毎朝",
+              "task": "本课义项：每天早上。写出本课所学的假名读法。",
+              "answer": "まいあさ",
+              "accepted_answers": [
+                "まいあさ"
+              ],
+              "alternative_answers": [
+                "まいちょう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "毎朝：まいあさ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:2bf153a9d9f35b8fc225c581b2715945",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "毎朝"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "毎朝、パンを食べます。",
+              "task": "只写句中「毎朝」在本课中的假名读法，不必写整句。",
+              "answer": "まいあさ",
+              "accepted_answers": [
+                "まいあさ"
+              ],
+              "alternative_answers": [
+                "まいちょう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "毎朝：まいあさ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:de52fc6f6045ea613b6198d6347411a1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "毎朝"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -670,6 +929,82 @@
                     "start": 0,
                     "end": 2,
                     "quote": "毎朝"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "每天早上",
+              "choices": [
+                "每天早上",
+                "号码",
+                "地方；地点",
+                "电梯"
+              ],
+              "feedback": "每天早上六点起床。\n名词，也可作时间副词。「毎朝六時に起きる」表示“每天早上六点起床”；读「まいあさ」，「朝」在这里读「あさ」。",
+              "audio_text": "まいあさ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "每天早上": "录音播放的是「毎朝（まいあさ）」，在本课中意为「每天早上」。",
+                "号码": "「号码」在日语里读作「番号（ばんごう）」，不是录音播放的「まいあさ」。",
+                "地方；地点": "「地方；地点」在日语里读作「場所（ばしょ）」，不是录音播放的「まいあさ」。",
+                "电梯": "「电梯」在日语里读作「エレベーター」，不是录音播放的「まいあさ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:4da6599031f12014de00ac1befe29410",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "每天早上",
+              "choices": [
+                "每天早上",
+                "号码",
+                "地方；地点",
+                "电梯"
+              ],
+              "feedback": "每天早上六点起床。\n名词，也可作时间副词。「毎朝六時に起きる」表示“每天早上六点起床”；读「まいあさ」，「朝」在这里读「あさ」。",
+              "audio_text": "まいあさ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:4da6599031f12014de00ac1befe29410",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -730,6 +1065,36 @@
           },
           "74529163c04121351cbe68497372cc94ed8faf0909b8783f98bdc293418e4ca5": {
             "background_glosses": []
+          },
+          "6b1a9e7070960e88402640751be217560e781f319e09c39db7500a95845b4795": {
+            "background_glosses": []
+          },
+          "98683e879d26f607607c2ed0ee337be77c84a3b9f0f6bb94d18ac5eefcbe5c35": {
+            "background_glosses": []
+          },
+          "209b28bf57ec908db9bfcd0be88af94ecb9cb1795d0c3ce823aa8ea82b7b1406": {
+            "background_glosses": []
+          },
+          "1b4934cc3bc89fc78d2e95bf7fe5cdaedb58447b9ab92db227fae89615279eeb": {
+            "background_glosses": []
+          },
+          "dfd86898e35669adc61f5b5fedf5a27513b654a19e194f64cab6934d50068577": {
+            "background_glosses": []
+          },
+          "a2de8226784245bf317ddedb2e5ec25e0559df17a9660b40c7d85c63cd2e5696": {
+            "background_glosses": []
+          },
+          "f4d91439200f1203cdcaa4b36ac68f766832745fde8fcea899e79fbc8f8b7e8a": {
+            "background_glosses": []
+          },
+          "ba280f5180a8d138f241776d4f36c7fcbe7f992faf0e39afe4a00e4eb4716f4a": {
+            "background_glosses": [],
+            "option_notes": {
+              "每天早上": "录音播放的是「毎朝（まいあさ）」，在本课中意为「每天早上」。",
+              "号码": "在日语里读作「番号（ばんごう）」，不是录音播放的「まいあさ」。",
+              "地方；地点": "在日语里读作「場所（ばしょ）」，不是录音播放的「まいあさ」。",
+              "电梯": "在日语里读作「エレベーター」，不是录音播放的「まいあさ」。"
+            }
           }
         },
         "history": {

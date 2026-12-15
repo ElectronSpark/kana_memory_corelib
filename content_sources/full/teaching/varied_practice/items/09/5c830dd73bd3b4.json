@@ -659,6 +659,91 @@
                 "reviewed": true,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "（　）。今日も会社でしたか。",
+              "task": "用本课表示“晚上好”的单词补全，用假名作答。",
+              "answer": "こんばんは",
+              "accepted_answers": [
+                "こんばんは",
+                "今晩は"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "こんばんは。今日も会社でしたか。\n晚上好。今天也上班了吗？\n傍晚以后见面说「こんばんは」，末尾保留历史助词写法作「は」（读作「わ」）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:6d3b12b1e2d935f49e628bec223eb233",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:past",
+                  "grammar:particle_mo:additive",
+                  "grammar:question:ka",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289480:こんばんは:jmdict:1289480:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "A：こんばんは、先生。\nB：（　）。",
+              "task": "文脈で選ぶ",
+              "answer": "こんばんは",
+              "choices": [
+                "こんばんは",
+                "おはようございます",
+                "こんにちは",
+                "違います"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：こんばんは、先生。\nB：こんばんは。\n晚上见面对方道「こんばんは」时，回以「こんばんは」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:207bc5342f55e7c60bab6f213d3b8ecb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:chigaimasu",
+                  "word:jmdict:1002340:おはようございます:jmdict:1002340:sense:1",
+                  "word:jmdict:1289400:こんにちは:jmdict:1289400:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -776,6 +861,39 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "晚上好",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "こんばんは",
+              "accepted_answers": [
+                "こんばんは",
+                "こんばんは"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "こんばんは（こんばんは）\n寒暄语。「こんばんは」表示“晚上好”，用于傍晚以后见面；末尾的「は」读“わ”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:5fc0095111c96090f3fd7b52a576c69a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "晚上好"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289480:こんばんは:jmdict:1289480:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -1055,6 +1173,126 @@
                 "reviewed": true,
                 "scenario_id": "campus_life"
               }
+            },
+            {
+              "prompt": "A：もしもし、こんばんは。ケンです。\nB：あ、こんばんは。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "晚上好",
+              "choices": [
+                "晚上好",
+                "早上好",
+                "打扰了",
+                "晚安"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：もしもし、こんばんは。ケンです。\nB：あ、こんばんは。\nA：喂，晚上好。我是小健。B：啊，晚上好。\nこんばんは 是晚上见面或通话开头的问候；晚安是おやすみなさい，早上好是おはようございます。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:ec9070d8f390cade89edee1698a148a7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 12,
+                    "quote": "こんばんは"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289480:こんばんは:jmdict:1289480:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "晚上好",
+              "choices": [
+                "晚上好",
+                "飞机",
+                "酒店",
+                "窗户"
+              ],
+              "feedback": "晚上好，真冷啊。\n寒暄语。「こんばんは」表示“晚上好”，用于傍晚以后见面；末尾的「は」读“わ”。",
+              "audio_text": "こんばんは",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "晚上好": "录音播放的是「こんばんは」，在本课中意为「晚上好」。",
+                "飞机": "「飞机」在日语里读作「飛行機（ひこうき）」，不是录音播放的「こんばんは」。",
+                "酒店": "「酒店」在日语里读作「ホテル」，不是录音播放的「こんばんは」。",
+                "窗户": "「窗户」在日语里读作「窓（まど）」，不是录音播放的「こんばんは」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:9c67c44ab996cfff11254d628ad06885",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289480:こんばんは:jmdict:1289480:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "晚上好",
+              "choices": [
+                "晚上好",
+                "飞机",
+                "酒店",
+                "窗户"
+              ],
+              "feedback": "晚上好，真冷啊。\n寒暄语。「こんばんは」表示“晚上好”，用于傍晚以后见面；末尾的「は」读“わ”。",
+              "audio_text": "こんばんは",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:9c67c44ab996cfff11254d628ad06885",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1289480:こんばんは:jmdict:1289480:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1160,6 +1398,42 @@
           },
           "7b0d02ad952249db1e0e8ae53ad50a4826d0663b93f2f7c214a1691ea2d21be1": {
             "background_glosses": []
+          },
+          "6842ff95b64d333032f22eedab7c526d135f6895e0d0db6b8826dc9e22b8ce06": {
+            "background_glosses": []
+          },
+          "6b0941a61e651e13e1af27dba5e1324645216a0338e7319176eed195a6ddf533": {
+            "background_glosses": []
+          },
+          "3566f3870dd3d3d90e8fef8055b1ca79a1afa27bbe2c2e0ed97efb72541ede64": {
+            "background_glosses": [],
+            "option_notes": {
+              "晚上好": "录音播放的是「こんばんは」，在本课中意为「晚上好」。",
+              "飞机": "在日语里读作「飛行機（ひこうき）」，不是录音播放的「こんばんは」。",
+              "酒店": "在日语里读作「ホテル」，不是录音播放的「こんばんは」。",
+              "窗户": "在日语里读作「窓（まど）」，不是录音播放的「こんばんは」。"
+            }
+          },
+          "5ef81d77aec16c532a393e362491ec7443254a0dcc0fe63bbb6cd4b249ac5f72": {
+            "background_glosses": [],
+            "option_notes": {
+              "晚上好": "「こんばんは」用于傍晚到夜间的见面或电话开头，表示“晚上好”。",
+              "早上好": "早上见面或通话问候用「おはようございます」，而「こんばんは」专用于晚上。",
+              "打扰了": "进别人家门或办公场所常说「お邪魔します（おじゃまします）」，并非「こんばんは」。",
+              "晚安": "这是「おやすみなさい」的意思，用于睡前或夜里道别，而「こんばんは」用于见面开头。"
+            }
+          },
+          "c8259bfdd2afb9524f364020fca500078691961dd849ebb9f15e0ccf4c35379d": {
+            "background_glosses": []
+          },
+          "d4bf76949e2094130cb04d47176243a81c98392707471be65e1390c79bfb162e": {
+            "background_glosses": [],
+            "option_notes": {
+              "こんばんは": "夜晚见面回应「こんばんは」的问候语。",
+              "おはようございます": "早晨问候语，不用于夜晚。",
+              "こんにちは": "白天问候语，夜晚应改用「こんばんは」。",
+              "違います": "表示“不对”，不是问候语。"
+            }
           }
         },
         "history": {

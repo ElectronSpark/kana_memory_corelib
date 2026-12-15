@@ -636,6 +636,86 @@
                 "reviewed": true,
                 "scenario_id": "letter_prep"
               }
+            },
+            {
+              "prompt": "買っとく",
+              "task": "还原完整表达。",
+              "answer": "買っておく",
+              "choices": [
+                "買っておく",
+                "買っている",
+                "買ってしまう"
+              ],
+              "feedback": "っとく在这里对应っておく。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "買っておく": "此项把「っとく」还原成「っておく」，表示事先买好的完整形式。",
+                "買っている": "进行或持续状态「ている」会缩约成「ってる」，不会变成「っとく」。",
+                "買ってしまう": "表示做完或遗憾的「てしまう」会缩约成「っちゃう」，并非「っとく」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_rule",
+                "context_id": "context:d8d396efa2c7616696f35867f30b5fad",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 4,
+                    "quote": "っとく"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:contraction_toku"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "読んどく",
+              "task": "还原完整表达。",
+              "answer": "読んでおく",
+              "choices": [
+                "読んでおく",
+                "読んでいる",
+                "読んでしまう"
+              ],
+              "feedback": "でおく缩为どく。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "読んでおく": "浊音「んどく」对应浊音「んでおく」，还原回去是事先读好的完整形式。",
+                "読んでいる": "浊音持续形「でいる」在会话中会缩成「んでる」，不会变成「んどく」。",
+                "読んでしまう": "这里对应的口语缩约是「んじゃう」，与「どく」不是同一条缩约规则。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_rule",
+                "context_id": "context:4cf57f042014725cd809f882220798dd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "どく"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:contraction_toku"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "pronunciation_application": [
@@ -1366,6 +1446,86 @@
                 "reviewed": true,
                 "scenario_id": "clothes_prep"
               }
+            },
+            {
+              "prompt": "見ておく",
+              "task": "选会话中的缩约。",
+              "answer": "見とく",
+              "choices": [
+                "見とく",
+                "見てる",
+                "見ちゃう"
+              ],
+              "feedback": "ておく缩为とく。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "見とく": "题干「見ておく」遵循「ておく→とく」的缩约规则，口语中缩读为此项。",
+                "見てる": "此项是「見ている」省去「い」的结果，会丢失预先看好的意思。",
+                "見ちゃう": "此项是「見てしまう」的缩约形，并不是「見ておく」的缩约。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_application",
+                "context_id": "context:69ac3f0b3d05a13c3a62b62bfdf826da",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 4,
+                    "quote": "ておく"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:contraction_toku"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "飲んでおく",
+              "task": "选会话中的缩约。",
+              "answer": "飲んどく",
+              "choices": [
+                "飲んどく",
+                "飲んでる",
+                "飲んじゃう"
+              ],
+              "feedback": "でおく缩为どく。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "飲んどく": "题干「飲んでおく」前面的「で」是浊音，缩约时保留浊音特征作「飲んどく」。",
+                "飲んでる": "此项对应的是正在喝的「飲んでいる」，并非事先喝好的「飲んでおく」。",
+                "飲んじゃう": "此项由「飲んでしまう」缩约而来，不对应题干的「飲んでおく」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_application",
+                "context_id": "context:a858b50700348bf286382ecf1fe5c369",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "でおく"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:contraction_toku"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1458,6 +1618,18 @@
             "background_glosses": []
           },
           "e9129ca3874845c09ef3a24ce8ed0c739d0ba00290681bb21e759015345b0f76": {
+            "background_glosses": []
+          },
+          "b87262d0daedb6e751eb613dbd36031a75c80cd1477d3be288ff0816cd8242d1": {
+            "background_glosses": []
+          },
+          "1d05dfca4fcb3a28a6ec30d559b6f4de3fa6a1f1300fe27d9d0c743577eade06": {
+            "background_glosses": []
+          },
+          "e7c1204e4552f25177db87d9422035febbd92e17f27a6215659e91e1ff0f19c9": {
+            "background_glosses": []
+          },
+          "f6eac332f6e65c0d07505cf1b204b2f530806838a9a8e48aca838f76eb684096": {
             "background_glosses": []
           }
         },

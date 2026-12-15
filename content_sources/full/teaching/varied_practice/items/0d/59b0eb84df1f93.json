@@ -1368,6 +1368,43 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "omou_tegami_write_pure_jp"
               }
+            },
+            {
+              "prompt": "A：今、駅へ行こうと思います。\nB：前から海へ行こうと思っています。",
+              "task": "句中「行こうと思います」对应本课的什么作用？",
+              "answer": "表示A此刻刚刚产生的打算，区别于B长期以来的念头",
+              "choices": [
+                "表示A此刻刚刚产生的打算，区别于B长期以来的念头",
+                "表示A和B都已经到达目的地并且回来了",
+                "表示A请B替自己一个人先去车站",
+                "表示A比B的决心显得更强硬且不容更改"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示A此刻刚刚产生的打算，区别于B长期以来的念头": "A带「今」并用「と思います」，突出此刻刚萌生的想法，正好对比B的「前から…思っています」。",
+                "表示A和B都已经到达目的地并且回来了": "两人都还没有动身，句中都在说明各自的出行打算。",
+                "表示A请B替自己一个人先去车站": "「〜ようと思います」的主语只能是A自己，不指使听者。",
+                "表示A比B的决心显得更强硬且不容更改": "「と思います」语气柔和甚至带有临时的成分，并不更强硬。"
+              },
+              "feedback": "A：今、駅へ行こうと思います。　B：前から海へ行こうと思っています。\nA：我现在想去车站。　B：我之前就一直打算去海边。\n「〜ようと思う」侧重当场刚浮现的想法；「〜ようと思っている」侧重持续至今的打算。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:9661248b3948aaa17fe4347c25345312",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 14,
+                    "quote": "行こうと思います"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "omou_vs_omotteiru_nuance"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2709,6 +2746,85 @@
               },
               "hint": "打算去（〜ようと思います）",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "来年、日本へ（　）と思います。",
+              "task": "按给定意思补全句子：我打算明年去日本。",
+              "answer": "行こう",
+              "choices": [
+                "行こう",
+                "行きよう",
+                "行くう"
+              ],
+              "feedback": "意志形＋と思う表达打算；と思っている常说明已经持有的意图。\n我打算明年去日本。\n不是听来的安排，也不保证最后一定实施。",
+              "safe": false,
+              "option_notes": {
+                "行こう": "五段动词「行く」词尾变お段加「う」得「行こう」，接「と思います」表打算。",
+                "行きよう": "「行きよう」把五段动词错套成一段的「よう」接续，日语没有这个意向形。",
+                "行くう": "「行くう」直接加「う」而未把「く」变为お段「こ」，属于生造错形。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:dcfeb019bd44c010de3a88eec7f5e812",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1548220:らいねん:jmdict:1548220:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:intention:you_to_omou"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "来年、日本へ（　）と思います。",
+              "task": "按给定意思补全句子：我打算明年去日本。",
+              "answer": "行こう",
+              "choices": [
+                "行こう",
+                "行きよう",
+                "行くう"
+              ],
+              "feedback": "意志形＋と思う表达打算；と思っている常说明已经持有的意图。\n我打算明年去日本。\n不是听来的安排，也不保证最后一定实施。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:dcfeb019bd44c010de3a88eec7f5e812",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1548220:らいねん:jmdict:1548220:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:intention:you_to_omou"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3958,6 +4074,49 @@
                 "reviewed": true,
                 "scenario_id": "omou_masu_error_corr"
               }
+            },
+            {
+              "prompt": "大学で英語を勉強しますと思います。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "大学で英語を勉強しようと思います",
+              "accepted_answers": [
+                "大学で英語を勉強しようと思います",
+                "だいがくでえいごをべんきょうしようとおもいます",
+                "大学で英語をべんきょうしようとおもいます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "大学で英語を勉強しますと思います。"
+              ],
+              "feedback": "大学で英語を勉強しようと思います。\n我打算在大学学英语。\n「と思います」前面只能用普通体的意向形「勉強しよう」，不能直接把礼貌形「勉強します」接在前面。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8c258488985f76cd024017c07b15db20",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 16,
+                    "quote": "勉強しますと思います"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:intention:you_to_omou"
+                ],
+                "reviewed": true,
+                "scenario_id": "omou_masu_error_corr"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4471,6 +4630,23 @@
             "background_glosses": []
           },
           "607e368dd52afa44affc4045893ec42625106ba0492ee46ef3b2b455f79aade4": {
+            "background_glosses": []
+          },
+          "5dde3f9f65bd9446463b418bc274d27d82b86a9560b00815d3574b10b6b42edd": {
+            "background_glosses": []
+          },
+          "6fba9be485913e37fadae8bd2b0d5a121cc657a328006661773ddb390f6bc11a": {
+            "background_glosses": []
+          },
+          "006f76858a33c283a37ccc15fe5b62142f9cab589b245bc65fbddbb98217fa01": {
+            "background_glosses": [],
+            "option_notes": {
+              "行こう": "五段动词「行く」词尾变お段加「う」得「行こう」，接「と思います」表打算。",
+              "行きよう": "把五段动词错套成一段的「よう」接续，日语没有这个意向形。",
+              "行くう": "直接加「う」而未把「く」变为お段「こ」，属于生造错形。"
+            }
+          },
+          "edf351862b5dea154dd3f25d8f0c80ec7100479c6ea8ccdaaa2e8820f5022c5e": {
             "background_glosses": []
           }
         },

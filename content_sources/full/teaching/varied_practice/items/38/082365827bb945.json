@@ -4436,6 +4436,51 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "この鞄は軽いです。",
+              "task": "以「これは」开头，用「軽い」修饰「鞄」，写出整句。",
+              "answer": "これは軽い鞄です",
+              "accepted_answers": [
+                "これは軽い鞄です",
+                "これはかるいかばんです",
+                "これは軽いかばんです",
+                "これはかるい鞄です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "これは軽い鞄です。\n这是一个轻便的包。\n「軽い」作谓语时是「鞄は軽いです」，修饰名词时直接放在名词前：「軽い鞄」，不加「な」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:1bb7d5abd6821905012f0d38a162da00",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "この鞄は軽いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "store_shopping"
+              }
             }
           ],
           "targeted_correction": [
@@ -5733,28 +5778,71 @@
             "background_glosses": []
           },
           "10f69891e0452e3fe0e774b1bdb66a6734afffbcfdeca3827cac270b4f5e910e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "安い": "A：这块手表贵吗？B：不，很便宜（句意：B：いいえ、安いです。）。",
+              "高い": "意为“贵的”，与前面的否定回答「いいえ」前后矛盾。",
+              "安いな": "不能接在「です」前面，い形容词结句加「です」时中间绝不能加「な」（没有「安いなです」这种接法）。"
+            }
           },
           "9149900e462ed6183c49c59f5b8c4e47889c92644acf33742117260fe2c204d1": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "美しい": "是い形容词，直接用基本形放在名词「海」前面作修饰语（句意：从这里能看见美丽的大海。）。",
+              "美しいな": "混淆了词类，い形容词修饰名词时不能像な形容词那样在后面加「な」。",
+              "きれい": "虽以「い」结尾却是な形容词，修饰「海」必须加「な」（说成「きれいな海」），不能直接接名词。",
+              "静か": "是な形容词，修饰名词「海」时必须加「な」（说成「静かな海」），不能直接接名词。"
+            }
           },
           "694e22c152afb8ce819d84e5c8c583c9175ac20820cfdfd5e24a7b1252627417": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "安い": "い形容词作礼貌体谓语时，用基本形「安い」直接接句末的「です」（句意：这家超市蔬菜很便宜。）。",
+              "安いな": "不能接「です」，い形容词与「です」之间绝不能加「な」。",
+              "安いだ": "本身就是错误接法，い形容词后面不能接判断词「だ」，更不能再接「です」。"
+            }
           },
           "56f330d512a3d717aa4288a98442bcc05b166836853df6afb3004274b8e701e3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "高い": "い形容词「高い」直接用基本形修饰后面的名词「山」（句意：能看见高山。）。",
+              "高いな": "在修饰名词时是错误接法，い形容词修饰名词不能像な形容词那样加「な」。",
+              "高いの": "放在名词「山」前是错误接法，い形容词修饰具体名词时中间不能受中文“的”影响多加「の」。"
+            }
           },
           "ee52dbb45c5210d6f52b667105304e1ad111dffa2e509bb094c2fdfb0b9cadb5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "狭い": "い形容词「狭い」在礼貌句末直接接「です」，即可说明道路的性质（句意：这条路很窄。）。",
+              "狭いな": "后面不能接「です」，い形容词和「です」之间绝不加「な」。",
+              "狭います": "是不存在的错误变形，「ます」只能接动词，い形容词不能加「ます」。"
+            }
           },
           "55885caffa60c3689dc94c2e008450d2be1756f9ceb054cdd151bab838926989": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "安い": "い形容词「安い」直接放在名词「鞄」前面，表示“便宜的包”（句意：有便宜的包吗？）。",
+              "安いな": "用于修饰名词是错误接法，い形容词接名词中间不能加「な」。",
+              "安いの": "不能直接修饰后面的名词「鞄」，い形容词与被修饰名词之间不加「の」。",
+              "安いです": "是句末礼貌谓语形式，「です」不能插在形容词和名词「鞄」中间（没有「安いです鞄」这种说法）。"
+            }
           },
           "3a61c68d52046f6666ce6c1cc534175d7d97af0effd5c55759e78d47ffa05314": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "古い": "い形容词「古い」直接修饰名词「町」，再由句末「です」构成礼貌判断句（句意：这里是一座古老的城镇。）。",
+              "古いな": "放在名词前是错误接法，い形容词修饰名词时不能加「な」。",
+              "古いの": "后面不能再接名词「町」，い形容词修饰具体名词时不加「の」。",
+              "古いです": "是结句形式，不能放在名词「町」前面作定语（不存在「古いです町」这种说法）。"
+            }
           },
           "d21b084244d60d1ae8d4bce4bf7ede37f64e122e85e55e46978da54350c9639f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "古い": "い形容词「古い」直接以基本形连接后面的名词「家」（句意：山上有一座老房子。）。",
+              "古いな": "修饰名词是错误接法，い形容词接名词不能像な形容词那样加「な」。",
+              "古いの": "后面不能再接名词「家」，い形容词与被修饰的名词之间不能加「の」。"
+            }
           },
           "e9dcc9f919121a5c661fad3b899b25bf5b91745f966f96af74111777c1fa598c": {
             "background_glosses": []
@@ -5763,6 +5851,9 @@
             "background_glosses": []
           },
           "6973c106559ecaa3e16457bc73c25e4a8b38cbd998e70dfdd8e3127faf1e74c4": {
+            "background_glosses": []
+          },
+          "ac9bac1d141ccc0066596d0ee5ae3a57ed379f33c219526a8e1d5a6257ccbcb1": {
             "background_glosses": []
           }
         },

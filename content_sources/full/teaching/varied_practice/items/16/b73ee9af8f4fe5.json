@@ -618,6 +618,76 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "それはいくらですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "多少钱？",
+              "choices": [
+                "多少钱？",
+                "晚安（家人、朋友之间的随意说法）",
+                "是吗；这样啊（听到新消息时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "晚安（家人、朋友之间的随意说法）": "“晚安”说成「おやすみ」，而「いくら」是询问价格的疑问词，整句问“那个多少钱？”。",
+                "是吗；这样啊（听到新消息时）": "听到新消息表示领会说「そうですか」，「いくらですか」专用于购物时询问商品价格。",
+                "多少钱？": "「いくら」是问价钱的疑问词，买东西询问物品价格时常说「〜はいくらですか」。"
+              },
+              "feedback": "それはいくらですか。\n那个多少钱？\n「いくら」是问价钱的疑问词，买东西询问物品价格时常说「〜はいくらですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:7098c205625e9071aaf99b578a338d6e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "quote": "いくらですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "すみません、その傘はいくらですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "多少钱？",
+              "choices": [
+                "多少钱？",
+                "不对，不是（礼貌地否定）",
+                "那个……（开口搭话、有点犹豫时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定）": "礼貌否定应说「違います」，而这句招呼店员之后接的「いくらですか」是在问价钱。",
+                "那个……（开口搭话、有点犹豫时）": "开头呼唤店员用了「すみません」，后面的「いくらですか」则是直接询问那把伞多少钱。",
+                "多少钱？": "在商店里可以先叫「すみません」，再接「〜はいくらですか」询问价格。"
+              },
+              "feedback": "すみません、その傘はいくらですか。\n不好意思，请问那把伞多少钱？\n在商店里可以先叫「すみません」，再接「〜はいくらですか」询问价格。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:41cc12c99a73da2717486591ba5c729a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "quote": "いくらですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -878,7 +948,13 @@
             "background_glosses": []
           },
           "9c5f55bae9d35713647170d29cb86d497067fe8b100e79c6d296752d85e0e9d8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "千円です。": "A：不好意思，这个多少钱？B：一千日元（句意：B：千円です。）。",
+              "いらっしゃいませ。": "对应「いらっしゃいませ」（欢迎光临（店员对顾客说）），与本句语法或语境不符。",
+              "そうですか。": "对应「そうですか」（是吗；这样啊（听到新消息时）），与本句语法或语境不符。",
+              "はい、どうぞ。": "接续或词形不符合「いくらですか」（多少钱？），此处正确形式为「千円です。」。"
+            }
           },
           "06f1a4273ec42e5bc6f9c9db84567eb1afcd0787e109538885e8cc83b602d158": {
             "background_glosses": [],
@@ -895,7 +971,13 @@
             "background_glosses": []
           },
           "786b47a803ac6cc31af46974e3990ac4a41d5fc21a0f59809d82c572c5824d66": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "いくらですか": "A：这块蛋糕多少钱？B：三百日元（句意：B：三百円です。）。",
+              "何ですか": "问“是什么”，「誰ですか」问“是谁”，「どうですか」问“味道或感觉怎么样”，都不能引出价格回答。",
+              "誰ですか": "「何ですか」问“是什么”，「誰ですか」问“是谁”，「どうですか」问“味道或感觉怎么样”，都不能引出价格回答。",
+              "どうですか": "「何ですか」问“是什么”，「誰ですか」问“是谁”，「どうですか」问“味道或感觉怎么样”，都不能引出价格回答。"
+            }
           },
           "6608156fd0d16ed9e425b8a49d9b72304fb30254db2fba89f4b4378eae697f4e": {
             "background_glosses": [],
@@ -924,6 +1006,12 @@
             "background_glosses": []
           },
           "c24b6375be88a9d58ba64460afa18611a7c596091b5b147c496077386815de51": {
+            "background_glosses": []
+          },
+          "805158d66c67d730c98df4addd5bff9cd6d273b99c77cb7181d87be09ff0c1c3": {
+            "background_glosses": []
+          },
+          "03abdefab3a4db7c55669c0cf4b247553b3a5025e78ca6287bf4de4534313fe0": {
             "background_glosses": []
           }
         }

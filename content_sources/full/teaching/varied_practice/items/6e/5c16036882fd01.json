@@ -1245,6 +1245,199 @@
                 "reviewed": true,
                 "scenario_id": "travel_hotel"
               }
+            },
+            {
+              "prompt": "（ホテルで）A：ここに名前も書きますか。\nB：いいえ、書かなくてもいいです。",
+              "task": "句中「書かなくてもいいです」在这句话里表达什么？",
+              "answer": "B说不写也没关系",
+              "choices": [
+                "B说不写也没关系",
+                "B说一定要写上名字",
+                "B不准A在这里写字",
+                "B替A把名字写好了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "（ホテルで）A：ここに名前も書きますか。\nB：いいえ、書かなくてもいいです。\n（在酒店）A：这里也要写名字吗？B：不，不写也可以。\nA问要不要写名字，B用「書かなくてもいいです」回答不写也可以。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1122283515f8c4a98162c22dac33f1c6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 37,
+                    "quote": "書かなくてもいいです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              },
+              "option_notes": {
+                "B说一定要写上名字": "先回答了「いいえ」，再用「書かなくてもいいです」免除写名字的义务，并非必须写。",
+                "B不准A在这里写字": "表示不准写要用「書いてはいけません」，并非表示不写也可以的「書かなくてもいいです」。",
+                "B替A把名字写好了": "句中没有出现表示替别人做或已经写完的表达，只说明不必写名字。",
+                "B说不写也没关系": "A问要不要写名字，B用「書かなくてもいいです」回答不写也可以。"
+              }
+            },
+            {
+              "prompt": "（ホテルで）朝ご飯は予約しなくてもいいです。",
+              "task": "句中「予約しなくてもいいです」在这句话里表达什么？",
+              "answer": "早饭不必事先预约",
+              "choices": [
+                "早饭不必事先预约",
+                "早饭一定要提前订",
+                "今天早上不供应早饭",
+                "请客人先付早饭钱"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "（ホテルで）朝ご飯は予約しなくてもいいです。\n（在酒店）早饭不用预约。\n「予約する」→「予約しない」→「予約しなくてもいいです」，表示不预约也可以。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c7b967e0982181066a8ee3a546b49df2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 21,
+                    "quote": "予約しなくてもいいです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_de:location",
+                  "grammar:topic:wa",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              },
+              "option_notes": {
+                "早饭一定要提前订": "表示必须提前预订要用「予約しなければならない」，本句说的是不预约也行。",
+                "今天早上不供应早饭": "句意只是不必事先预约，并没有说不供应早饭，也不是禁止预约。",
+                "请客人先付早饭钱": "句中没有提到付钱，只说早饭可以不用提前预约。",
+                "早饭不必事先预约": "「予約する」→「予約しない」→「予約しなくてもいいです」，表示不预约也可以。"
+              }
+            },
+            {
+              "prompt": "A：この仕事は今日しますか。\nB：いいえ。急がなくてもいいです。",
+              "task": "句中「急がなくてもいいです」在这句话里表达什么？",
+              "answer": "B说这件工作不用赶",
+              "choices": [
+                "B说这件工作不用赶",
+                "B催A今天一定做完",
+                "B说工作已经做好了",
+                "B不准A今天做这件事"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この仕事は今日しますか。\nB：いいえ。急がなくてもいいです。\nA：这项工作今天做吗？B：不，不用急。\n急ぐ的ない形是「急がない」，「急がなくてもいいです」表示不着急也可以。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2a178bc25643893d2b852f703d553268",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 31,
+                    "quote": "急がなくてもいいです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1228650:いそぐ:jmdict:1228650:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "office_daily"
+              },
+              "option_notes": {
+                "B催A今天一定做完": "先回答「いいえ」，又用「急がなくてもいいです」表示不用赶，并非催促今天做完。",
+                "B说工作已经做好了": "句中用的是「急がなくてもいいです」，并不是表示已经完成的「もうしました」。",
+                "B不准A今天做这件事": "「急がなくてもいい」是不必着急，并不禁止今天去做这项工作。",
+                "B说这件工作不用赶": "急ぐ的ない形是「急がない」，「急がなくてもいいです」表示不着急也可以。"
+              }
+            },
+            {
+              "prompt": "A：もうお腹は痛くありません。\n医者：この薬はもう飲まなくてもいいです。",
+              "task": "句中「飲まなくてもいいです」在这句话里表达什么？",
+              "answer": "医生说这药可以不再吃了",
+              "choices": [
+                "医生说这药可以不再吃了",
+                "医生让他继续每天吃药",
+                "医生禁止他碰任何药物",
+                "医生问他肚子还疼不疼"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：もうお腹は痛くありません。\n医者：この薬はもう飲まなくてもいいです。\n病人：肚子已经不疼了。医生：这个药可以不用再吃了。\n肚子不疼了，所以医生说可以不吃：「飲まなくてもいい」，不是禁止。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:76e5310355a4aeeea402670819163e30",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 35,
+                    "quote": "飲まなくてもいいです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1002610:おなか:jmdict:1002610:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "clinic_hospital"
+              },
+              "option_notes": {
+                "医生让他继续每天吃药": "因为肚子已经不疼了，医生说「飲まなくてもいいです」，不必再吃，而非继续吃药。",
+                "医生禁止他碰任何药物": "表示禁止吃药要用「飲んではいけません」，没有义务继续吃不等于禁止。",
+                "医生问他肚子还疼不疼": "是病人主动说明「もうお腹は痛くありません」，医生随后给出不必再吃药的答复。",
+                "医生说这药可以不再吃了": "肚子不疼了，所以医生说可以不吃：「飲まなくてもいい」，不是禁止。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2654,6 +2847,366 @@
                 "reviewed": true,
                 "scenario_id": "school_class"
               }
+            },
+            {
+              "prompt": "今日は（　）いいです。",
+              "task": "按给定意思补全句子：今天不来也可以。",
+              "answer": "来なくても",
+              "choices": [
+                "来なくても",
+                "来ては",
+                "来なければ"
+              ],
+              "feedback": "ない形去い接くてもいい，表示不做也可以。\n今天不来也可以。\n不做也可以不等于禁止做；保留两种选择。",
+              "safe": false,
+              "option_notes": {
+                "来ては": "「ては＋いいです」不成立，「ては」通常接「いけない」构成禁止句型，且与句意不符。",
+                "来なければ": "接上「いいです」意为“只要不来就好”，不是“不来也可以”；表示不必来要用「来なくても」＋「いいです」。",
+                "来なくても": "ない形去い接くてもいい，表示不做也可以。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b06d6eb153901beebc52f3f5035ddd12",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "名前を（　）いいです。",
+              "task": "按给定意思补全句子：不写名字也可以。",
+              "answer": "書かなくても",
+              "choices": [
+                "書かなくても",
+                "書いては",
+                "書かなければ"
+              ],
+              "feedback": "ない形去い接くてもいい，表示不做也可以。\n不写名字也可以。\n不做也可以不等于禁止做；保留两种选择。",
+              "safe": false,
+              "option_notes": {
+                "書いては": "「ては」需接「いけない」表示禁止，不能与后面的「いいです」搭配成“不必写”。",
+                "書かなければ": "接上「いいです」意为“只要不写就好”，不是“不写也可以”；表示不必写要用「書かなくても」＋「いいです」。",
+                "書かなくても": "ない形去い接くてもいい，表示不做也可以。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:12c516596724e51acc9cf8852a7447f7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_o:object",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "（ホテルで）A：ここに住所も書きますか。\nB：いいえ、住所は（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "書かなくてもいいです",
+              "choices": [
+                "書かなくてもいいです",
+                "書いてください",
+                "書きました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "（ホテルで）A：ここに住所も書きますか。\nB：いいえ、住所は書かなくてもいいです。\n（在酒店）A：这里也要写地址吗？B：不，地址可以不写。\nB说「いいえ」，表示不必写：「書かなくてもいいです」；「書いてください」是请对方写。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:b341ab99f24c5ec502729634961435f8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 33,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1334080:じゅうしょ:jmdict:1334080:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              },
+              "option_notes": {
+                "書いてください": "前句已回答「いいえ」（不用写），再接请对方写自相矛盾。",
+                "書きました": "表示已经写了的过去式，既不符合「いいえ」的否定回应，也不符合对话语境。",
+                "書かなくてもいいです": "B说「いいえ」，表示不必写：「書かなくてもいいです」；「書いてください」是请对方写。"
+              }
+            },
+            {
+              "prompt": "A：明日も会社に来ますか。\nB：いいえ、明日は休みです。（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "来なくてもいいです",
+              "choices": [
+                "来なくてもいいです",
+                "来なければなりません",
+                "来てください"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：明日も会社に来ますか。\nB：いいえ、明日は休みです。来なくてもいいです。\nA：明天也来公司吗？B：不，明天放假，不来也可以。\n明天放假，所以是不来也行：「来なくてもいいです」；「来なければなりません」和「来てください」都和放假矛盾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:da1ef98c768be2a926307d374205f602",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 31,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              },
+              "option_notes": {
+                "来なければなりません": "明天放假，回答「いいえ」后应说不用来；表示必须来与休假矛盾。",
+                "来てください": "明天休息却请对方来公司，与前句的「いいえ、明日は休みです」语意相反。",
+                "来なくてもいいです": "明天放假，所以是不来也行：「来なくてもいいです」；「来なければなりません」和「来てください」都和放假矛盾。"
+              }
+            },
+            {
+              "prompt": "（ホテルで）A：明日の朝ご飯も予約しますか。\nB：いいえ、（　）。いつでもいいです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "予約しなくてもいいです",
+              "choices": [
+                "予約しなくてもいいです",
+                "予約してください",
+                "予約してはいけません"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "（ホテルで）A：明日の朝ご飯も予約しますか。\nB：いいえ、予約しなくてもいいです。いつでもいいです。\n（在酒店）A：明天的早饭也要预约吗？B：不，不用预约，什么时候都可以。\nB说「いいえ」又说什么时候都行，所以是不必预约：「予約しなくてもいいです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:1362ad5ce8d74c1f3c6fec07ac955e9f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 32,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "travel_hotel"
+              },
+              "option_notes": {
+                "予約してください": "先回答了「いいえ」并说什么时候都行，不会反过来要求对方一定要预约。",
+                "予約してはいけません": "「てはいけません」是严厉禁止预约，语气不对，也与不必预约的语境不符。",
+                "予約しなくてもいいです": "B说「いいえ」又说什么时候都行，所以是不必预约：「予約しなくてもいいです」。"
+              }
+            },
+            {
+              "prompt": "頭はもう痛くありません。今日は（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "休まなくてもいいです",
+              "choices": [
+                "休まなくてもいいです",
+                "休まなければなりません",
+                "休んではいけません"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "頭はもう痛くありません。今日は休まなくてもいいです。\n头已经不疼了，今天可以不休息。\n头不疼了，所以是不休息也可以：「休まなくてもいいです」；另外两项是必须休息和不准休息。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:012b07f1765c19b726f7d5cc4d353c8a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:existence:aru_iru",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1582310:あたま:jmdict:1582310:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "clinic_hospital"
+              },
+              "option_notes": {
+                "休まなければなりません": "头已经不疼了，这里强调不必因此休息；表示必须休息与前句因果相反。",
+                "休んではいけません": "表示禁止休息，头不疼后只是没有必须休息的义务，并非不准休息。",
+                "休まなくてもいいです": "头不疼了，所以是不休息也可以：「休まなくてもいいです」；另外两项是必须休息和不准休息。"
+              }
+            },
+            {
+              "prompt": "（ホテルで）A：ここに住所も書きますか。\nB：いいえ、住所は（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "書かなくてもいいです",
+              "choices": [
+                "書かなくてもいいです",
+                "書いてください",
+                "書きました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "（ホテルで）A：ここに住所も書きますか。\nB：いいえ、住所は書かなくてもいいです。\n（在酒店）A：这里也要写地址吗？B：不，地址可以不写。\nB说「いいえ」，表示不必写：「書かなくてもいいです」；「書いてください」是请对方写。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:ced22afb395f2d8e709cb2fa7bfc723c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 33,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1334080:じゅうしょ:jmdict:1334080:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              }
+            },
+            {
+              "prompt": "（ホテルで）A：明日の朝ご飯も予約しますか。\nB：いいえ、（　）。いつでもいいです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "予約しなくてもいいです",
+              "choices": [
+                "予約しなくてもいいです",
+                "予約してください",
+                "予約してはいけません"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "（ホテルで）A：明日の朝ご飯も予約しますか。\nB：いいえ、予約しなくてもいいです。いつでもいいです。\n（在酒店）A：明天的早饭也要预约吗？B：不，不用预约，什么时候都可以。\nB说「いいえ」又说什么时候都行，所以是不必预约：「予約しなくてもいいです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:093c69572563d08421807409bc6c9392",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 32,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "travel_hotel"
+              }
             }
           ],
           "grammar_reorder": [
@@ -3843,6 +4396,54 @@
                 "reviewed": true,
                 "scenario_id": "shop_counter"
               }
+            },
+            {
+              "prompt": "住所は書かなくてはいいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "住所は書かなくてもいいです",
+              "accepted_answers": [
+                "住所は書かなくてもいいです",
+                "じゅうしょはかかなくてもいいです",
+                "住所は書かなくていいです",
+                "じゅうしょはかかなくていいです",
+                "住所は書かなくてもよいです",
+                "じゅうしょはかかなくてもよいです",
+                "住所は書かなくてよいです",
+                "じゅうしょはかかなくてよいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "住所は書かなくてはいいです。"
+              ],
+              "feedback": "住所は書かなくてもいいです。\n地址不写也可以。\n“不做也可以”是「〜なくても」＋「いいです」；「なくては」后面一般接「いけません」，表示必须。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8d4064cf71c36fcecafb5882cbc606cf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 9,
+                    "quote": "は"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true,
+                "scenario_id": "shop_counter"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4252,6 +4853,55 @@
             "background_glosses": []
           },
           "cfcfdc6596e6fcaed1cb879a2ffcb7ca70c2348eeec869aa03aaa01d3198a90f": {
+            "background_glosses": []
+          },
+          "21927403adf003ac196880f4518a8b3579539e170373e07bf31f4bb8c8adc4c4": {
+            "background_glosses": []
+          },
+          "d00f7e763e5ce3d526877b1929cc477e9be97807e930ce4a2739f727c3272d15": {
+            "background_glosses": []
+          },
+          "039b1d258b04edf7773c388e76f2bc2052872dbafc725aa0bef0a6d730fe537d": {
+            "background_glosses": []
+          },
+          "ece16635949a970eb63bcaf59c0b29926e89c21b6c6a9bff7e20d00c90f8fe72": {
+            "background_glosses": []
+          },
+          "ae86a8ae36cd5401c1b3103dfcf6c1c912aab2afff1620b669faa0544b5418bd": {
+            "background_glosses": []
+          },
+          "c89edd189b4303f7c58d19609cf8bc50899f7ad265c1d7a23a3a31459ee64f66": {
+            "background_glosses": []
+          },
+          "9d82681fac90141b041a2c41c7c3d4e861e5b1e5a655a78a847efa181f3b45ed": {
+            "background_glosses": []
+          },
+          "0b5f5d7cb2aec7a7b27a5b17135e3e03ae6b9b98e38ba9ace3d2fa59b01eb89f": {
+            "background_glosses": []
+          },
+          "a0b834a6fc10156c43b2fd4f8bb4bbbf90b39962e8b1e5fb6e071b7ba6f4d7aa": {
+            "background_glosses": []
+          },
+          "bbe46a521ad4706fce942b8a1bbb9726d0966a521b48f67d106f9a6016ca5f86": {
+            "background_glosses": []
+          },
+          "b402ebb3eaeef32afe53494b0054efe730e3974d96c757abf9afde665005518e": {
+            "background_glosses": [],
+            "option_notes": {
+              "書いてください": "前句已回答「いいえ」（不用写），再接请对方写自相矛盾。",
+              "書きました": "表示已经写了的过去式，既不符合「いいえ」的否定回应，也不符合对话语境。",
+              "書かなくてもいいです": "B说「いいえ」，表示不必写：「書かなくてもいいです」；「書いてください」是请对方写。"
+            }
+          },
+          "419797e27216131ac3c4e7eca5786e20075a8ded6a4b3b8ac083516af7d5e90a": {
+            "background_glosses": [],
+            "option_notes": {
+              "予約してください": "先回答了「いいえ」并说什么时候都行，不会反过来要求对方一定要预约。",
+              "予約してはいけません": "「てはいけません」是严厉禁止预约，语气不对，也与不必预约的语境不符。",
+              "予約しなくてもいいです": "B说「いいえ」又说什么时候都行，所以是不必预约：「予約しなくてもいいです」。"
+            }
+          },
+          "3a261ffeacc4b4754c7061665b43f73a1921e3733f0ad7f0acfff70e2686727f": {
             "background_glosses": []
           }
         },

@@ -3559,6 +3559,46 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "A：京都は一人で行きましたか。　B：友達（　）行きました。",
+              "task": "补全括号中的部分。",
+              "answer": "と",
+              "choices": [
+                "と",
+                "で",
+                "に",
+                "を"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：京都は一人で行きましたか。　B：友達と行きました。\nA：京都是你一个人去的吗？　B：和朋友一起去的。\n接具体同伴要用「と」，不能套用「で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:5d454aa9f83fcdb42108162c6d58edf8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "sightseeing"
+              }
             }
           ],
           "grammar_reorder": [
@@ -4487,6 +4527,47 @@
             {
               "prompt": "友達が京都へ行きます。",
               "task": "改为“和朋友一起去”，只写改后的「友達が」。",
+              "answer": "友達と",
+              "accepted_answers": [
+                "友達と",
+                "ともだちと"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "友達と京都へ行きます。\n和朋友一起去京都。\n「友達が」说的是朋友去；改成「友達と」才表示朋友是同伴。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:caba760be7d65fd76d99a4b2841afeb4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "友達が京都へ行きます。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "sightseeing"
+              }
+            },
+            {
+              "prompt": "友達が京都へ行きます。",
+              "task": "改为“和朋友一起去”（改「友達が」），只写改后的部分。",
               "answer": "友達と",
               "accepted_answers": [
                 "友達と",
@@ -5680,7 +5761,12 @@
             "background_glosses": []
           },
           "e942647e735f35335983c1ab29575f27c447fc0422ff49e00bae3b7ab45b8d65": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "人＋と表示和这个人一起做动作（句意：山田和老师一起吃了饭。）。",
+              "を": "已经用在「ご飯」后面，「へ」表示方向。",
+              "へ": "「を」已经用在「ご飯」后面，「へ」表示方向。"
+            }
           },
           "7b0fbd4e5dd3d2df8c23e3c5c6e23fcae29a38aae0933df33e2106d3b756ca1b": {
             "background_glosses": []
@@ -5856,7 +5942,12 @@
                 "meaning": "朋友",
                 "target_id": "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "と": "A：和谁一起吃午饭？B：和朋友一起吃（句意：B：友達と食べます。）。",
+              "を": "标吃的东西，填进去会变成“吃朋友”。",
+              "へ": "标移动前往的方向，不能标一起吃饭的人。"
+            }
           },
           "326f8a441bf1675cfa28ddf6a86fad146211a87158c4b5fe9b668febb7701fdc": {
             "background_glosses": [
@@ -5875,28 +5966,62 @@
                 "reading": "にほんご",
                 "meaning": "日语"
               }
-            ]
+            ],
+            "option_notes": {
+              "と": "表示“和某人交谈、互动”时，用「と」标明交谈的另一方“老师”（句意：和老师用日语交谈了。）。",
+              "を": "标说话的内容（如讲故事），不能标交谈的对象“老师”。",
+              "へ": "标移动方向，口语交谈不接「先生へ話しました」。"
+            }
           },
           "cbbbec8ed24cda79f2dd7e71596acd806715e5da4b0edda3988af0a8f3a38577": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "「田中さん」是一起去旅行的同伴，用「と」标明共同参与者（句意：我和田中一起游览京都。）。",
+              "に": "标目的地或单向动作对象，不表结伴同行。",
+              "を": "在句中已标游览经过的「京都」，不能标同伴。",
+              "で": "接具体人名后不能表“和某人一起”。"
+            }
           },
           "37c62008a01a1d48d99080db2ffdf1824d7aec82f1ad10f0fac5f751c192d5b6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "「先生」是一同前往东京的同伴，用「と」标明一起行动的人（句意：下次和老师一起去东京。）。",
+              "に": "标目的地或给予等对象，不能表同去的人。",
+              "を": "标动作对象，不标同伴。",
+              "で": "表场所、手段或人数范围，接「先生」后不表结伴。"
+            }
           },
           "2b1ab0f2ae984118640dca39ae181f38075d5edd11241dab822d515061cf46bd": {
             "background_glosses": []
           },
           "907040837c6ca39251d505fd3f9c260d580e30f794a8621d5a3f309a44eab809": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "「友達」是一起去看电影的同伴，用「と」标明共同参与者（句意：周末和朋友一起去看电影。）。",
+              "に": "在后文「見に」中表目的，接「友達」后不表同伴。",
+              "を": "已用于「映画を」标看的对象。",
+              "で": "表场所或方式，不表和朋友同行。"
+            }
           },
           "1c184f8168ed322b4540d81e8b51a83cf2e0928236aac90fe2094c8fee8f608d": {
             "background_glosses": []
           },
           "6ede7f6d2a842a73641b1576abb5fdb4f719898c8c7596f14b6fe117ec4d8f49": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "A：明天做什么？B：和山田一起去京都（句意：B：山田さんと京都へ行きます。）。",
+              "に": "标目的地或单向对象，不表结伴同去。",
+              "で": "表场所或交通手段，接人名后不表同行。",
+              "を": "标动作对象，不能标同去的人。"
+            }
           },
           "a43abb481c41308a5f851d6a8d63adb7dd32b58a3516c9888bcf5b8a1e96de85": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "と": "A：和谁一起吃？B：和大家一起吃（句意：B：皆と食べます。）。",
+              "を": "标吃的对象，填进去会变成“吃大家”。",
+              "が": "标主语，“大家吃”答非所问，没有回应“和谁一起吃”。"
+            }
           },
           "6457486a90531754e2033e7a6622b2a5bc319bdfdedc30c365faacd4c1a4e30e": {
             "background_glosses": [
@@ -5916,7 +6041,12 @@
                 "meaning": "看",
                 "target_id": "word:jmdict:1259290:みる:jmdict:1259290:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "と": "表示“和朋友一起”看电影时，用「人＋と」标明共同参与动作的人（句意：和朋友一起看电影。）。",
+              "を": "已用于标看的对象「映画」，填在「友達」后既重复又意思不通。",
+              "から": "表时间、地点起点或来源（“从朋友那里”），不表结伴看电影。"
+            }
           },
           "baa99ca7075af741a0b86e930d4a43c49c1294e3cd665fcc5e24e18922b26106": {
             "background_glosses": [
@@ -5928,7 +6058,12 @@
                 "meaning": "散步",
                 "target_id": "word:jmdict:1303620:さんぽ:jmdict:1303620:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "と": "表示“和妹妹一起”散步时，用「と」标明共同行动的同伴（句意：和妹妹一起散步。）。",
+              "へ": "标移动前往的方向，不能接在表人的「妹」后表一起散步的同伴。",
+              "を": "接「散歩する」只表散步经过的场所（如公园），不能标妹妹。"
+            }
           },
           "bea220356b9897f041de293194c0f4683c2dd9dd5b5e072719842e8fd4b3effb": {
             "background_glosses": []
@@ -5989,6 +6124,26 @@
           },
           "d84feb625ac1328fb28d568a170c2f7ee567798824af6b5985e11a3c9488cb76": {
             "background_glosses": []
+          },
+          "fb851a2f14ecab39469bc04e960ef51ffef12602944dfe86eba5c1f97c4f7421": {
+            "background_glosses": []
+          },
+          "3ea9eeb2e6b384a752c7a2e9c077ad3f196ec0ee838b0135004eeb5b47ecc3fc": {
+            "background_glosses": [],
+            "option_notes": {
+              "妹妹": "和妹妹一起看了。",
+              "姐姐": "与原文信息不符：原句意为「和妹妹一起看了」，由句中「妹と」可知正确内容应为「妹妹」。",
+              "没有同伴": "与原文信息不符：原句意为「和妹妹一起看了」，由句中「妹と」可知正确内容应为「妹妹」。"
+            }
+          },
+          "bc0a05286bcb7c1660d5b80294ee3919703086008aff1429c8875c5bd651ca0d": {
+            "background_glosses": [],
+            "option_notes": {
+              "と": "接在人后，标出同行的同伴。",
+              "で": "只表人数状态，不接具体同伴。",
+              "に": "标目的地，不能接人表结伴同去。",
+              "を": "标对象或经过场所，不标同伴。"
+            }
           }
         },
         "history": {

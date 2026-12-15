@@ -186,6 +186,191 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "l2a_u250_w"
               }
+            },
+            {
+              "prompt": "おじさんは、会社員です。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "叔叔；伯伯；（称呼不认识的中年男子）大叔",
+              "choices": [
+                "叔叔；伯伯；（称呼不认识的中年男子）大叔",
+                "爷爷；外公；老爷爷",
+                "姑姑；阿姨；伯母；大婶",
+                "哥哥（说自己的哥哥）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "爷爷；外公；老爷爷": "对应 5 拍的长音词「おじいさん」，比「おじさん」多出长音「い」并指祖父辈男性。",
+                "姑姑；阿姨；伯母；大婶": "对应女性亲属或中年女性称呼「おばさん」，而非男性「おじさん」。",
+                "哥哥（说自己的哥哥）": "对应「兄」或「お兄さん」，是指同辈的兄长而非长辈或中年男性。",
+                "叔叔；伯伯；（称呼不认识的中年男子）大叔": "4 拍词「おじさん」用于指叔叔伯伯。"
+              },
+              "feedback": "おじさんは、会社員です。\n叔叔是公司职员。「おじさん」共 4 拍，没有长音「い」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:be43e0c5dfa7988057332f27188fb511",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "おじさん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2261490:おじさん:jmdict:2261490:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u250_w"
+              }
+            },
+            {
+              "prompt": "日曜日に、おじさんの家へご飯を食べに行きました。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "叔叔；伯伯；（称呼不认识的中年男子）大叔",
+              "choices": [
+                "叔叔；伯伯；（称呼不认识的中年男子）大叔",
+                "爷爷；外公；老爷爷",
+                "奶奶；老奶奶",
+                "姑姑；阿姨；伯母；大婶"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "爷爷；外公；老爷爷": "指 5 拍词「おじいさん」，此处少一个长音「い」，表示父辈而非祖父辈。",
+                "奶奶；老奶奶": "指 5 拍词「おばあさん」，表示女性长辈，与「おじさん」词形不同。",
+                "姑姑；阿姨；伯母；大婶": "指「おばさん」，是父辈女性或中年女性称呼，而非「おじさん」。",
+                "叔叔；伯伯；（称呼不认识的中年男子）大叔": "4 拍词「おじさん」指去家里做客的叔叔。"
+              },
+              "feedback": "日曜日に、おじさんの家へご飯を食べに行きました。\n星期天去叔叔家吃饭了。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:0f6ab9e6647a0e4fe2abffe0d7e1a0be",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "おじさん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2261490:おじさん:jmdict:2261490:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u250_w"
+              }
+            },
+            {
+              "prompt": "公園でおじさんが犬と遊んでいます。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "叔叔；伯伯；（称呼不认识的中年男子）大叔",
+              "choices": [
+                "叔叔；伯伯；（称呼不认识的中年男子）大叔",
+                "哥哥（说自己的哥哥）",
+                "老师",
+                "爷爷；外公；老爷爷"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "哥哥（说自己的哥哥）": "指自己的同辈兄长「兄」，不会用「おじさん」称呼自己哥哥。",
+                "老师": "指特定职业「先生」，在公园遛狗的中年男子用「おじさん」指称。",
+                "爷爷；外公；老爷爷": "写作「おじいさん」读作 5 拍，此处为 4 拍的「おじさん」。"
+              },
+              "feedback": "公園でおじさんが犬と遊んでいます。\n一位大叔正在公园里和小狗玩。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:97e71e05b6c12e2f03756747c9d0d6da",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "おじさん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2261490:おじさん:jmdict:2261490:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u250_w"
+              }
+            },
+            {
+              "prompt": "公園でおじさんが犬と遊んでいます。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "叔叔；伯伯；（称呼不认识的中年男子）大叔",
+              "choices": [
+                "叔叔；伯伯；（称呼不认识的中年男子）大叔",
+                "哥哥（说自己的哥哥）",
+                "老师",
+                "爷爷；外公；老爷爷"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "哥哥（说自己的哥哥）": "指自己的同辈兄长「兄」，不会用「おじさん」称呼自己哥哥。",
+                "老师": "指特定职业「先生」，在公园遛狗的中年男子用「おじさん」指称。",
+                "爷爷；外公；老爷爷": "写作「おじいさん」读作 5 拍，此处为 4 拍的「おじさん」。",
+                "叔叔；伯伯；（称呼不认识的中年男子）大叔": "句中「おじさん」表示“叔叔；伯伯；（称呼不认识的中年男子）大叔”（句意：一位大叔正在公园里和小狗玩）。"
+              },
+              "feedback": "公園でおじさんが犬と遊んでいます。\n一位大叔正在公园里和小狗玩。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:97e71e05b6c12e2f03756747c9d0d6da",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "おじさん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2261490:おじさん:jmdict:2261490:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u250_w"
+              }
             }
           ],
           "reading_comprehension": [
@@ -204,6 +389,51 @@
               "option_notes": {
                 "上周和爷爷一起拍了照片。": "原文是 4 拍的「おじさん」（叔叔），而不是带长音 5 拍的「おじいさん」（爷爷）。",
                 "上周和阿姨一起去了公园。": "人物应是「おじさん」（叔叔），且动作是「写真を撮りました」（拍了照片）。"
+              },
+              "feedback": "先週、おじさんと一緒に写真を撮りました。\n上周和叔叔一起拍了照片。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:ca237b9e7c93abc18d191a421fedd8da",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 20,
+                    "quote": "先週、おじさんと一緒に写真を撮りました。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2261490:おじさん:jmdict:2261490:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u250_w"
+              }
+            },
+            {
+              "prompt": "先週、おじさんと一緒に写真を撮りました。",
+              "task": "选出整句的意思。",
+              "answer": "上周和叔叔一起拍了照片。",
+              "choices": [
+                "上周和叔叔一起拍了照片。",
+                "上周和爷爷一起拍了照片。",
+                "上周和阿姨一起去了公园。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "上周和爷爷一起拍了照片。": "原文是 4 拍的「おじさん」（叔叔），而不是带长音 5 拍的「おじいさん」（爷爷）。",
+                "上周和阿姨一起去了公园。": "人物应是「おじさん」（叔叔），且动作是「写真を撮りました」（拍了照片）。",
+                "上周和叔叔一起拍了照片。": "句中「おじさん」表示“叔叔”，该项与原句的词汇和语法完全对应。"
               },
               "feedback": "先週、おじさんと一緒に写真を撮りました。\n上周和叔叔一起拍了照片。",
               "support": {
@@ -417,6 +647,21 @@
             "background_glosses": []
           },
           "c74ce3c7449f7fb0fc243a3020cf10a0cc6e26d0750f5281f7327f9741be9faa": {
+            "background_glosses": []
+          },
+          "ebc343858a6c0431a0e0c7a75cba011e47b0efc68a74a34622ac64f8ee778346": {
+            "background_glosses": []
+          },
+          "45484659c89b60872a0894f100b98603e2a6987e847d124ef232aad834c6260d": {
+            "background_glosses": []
+          },
+          "8ccdfc46d31c042d17c4cfae24835bd7d0e0682826bb17e927698d220f1a3a2c": {
+            "background_glosses": []
+          },
+          "5d04eadce5c1578d2bf2e225df053de509e15e41e8938ab42232dd54337cd4b5": {
+            "background_glosses": []
+          },
+          "3397938b27d38b2b8ba224024cb07ac6753e37e5322a030073fd87c640736ac7": {
             "background_glosses": []
           }
         }

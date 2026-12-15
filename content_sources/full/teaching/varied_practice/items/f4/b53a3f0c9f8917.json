@@ -3382,6 +3382,55 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "advice_worries"
               }
+            },
+            {
+              "prompt": "A：日本語の新聞が読みたいです。\nB：読みたいですか。毎日少しずつ読んでください。",
+              "task": "把 B 句的「読みたいですか」改为“想读的话”（なら形），只写改后的部分。",
+              "answer": "読みたいなら",
+              "accepted_answers": [
+                "読みたいなら",
+                "よみたいなら"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：日本語の新聞が読みたいです。\nB：読みたいなら、毎日少しずつ読んでください。\nA：我想读日语报纸。B：想读的话，请每天读一点。\n「読みたい」是い形容词型，直接接なら：「読みたいなら」，承接A的愿望给出建议。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:b62cffcf02f677bee9ef7723461ba2f9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 41,
+                    "quote": "A：日本語の新聞が読みたいです。\nB：読みたいですか。毎日少しずつ読んでください。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:desire:tai",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:zutsu",
+                  "grammar:question:ka",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1362360:しんぶん:jmdict:1362360:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "advice_worries"
+              }
             }
           ],
           "targeted_correction": [
@@ -4196,7 +4245,13 @@
             }
           },
           "f94feb10dd2e9d9077e52308e5e38741bb842a9f87baaaf987298e70e0369011": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "行くなら": "A：我明天去京都（句意：B：京都へ行くなら、今夜は早く寝てください。）。",
+              "行ったら": "表示去了以后，「行くと」表示每次必然的结果，「行っても」是“即使去”。",
+              "行くと": "「行ったら」表示去了以后，「行くと」表示每次必然的结果，「行っても」是“即使去”。",
+              "行っても": "「行ったら」表示去了以后，「行くと」表示每次必然的结果，「行っても」是“即使去”。"
+            }
           },
           "76c9189665615e4431f1467d2d824e46b58652d3a9d7f703b9f241213b316460": {
             "background_glosses": []
@@ -4208,7 +4263,13 @@
             "background_glosses": []
           },
           "9bd542f2d09a5744ec8c38f5739047b37f90e9d6311368c9c9ca2ac81e484f90": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "相談するなら": "A：我想找老师商量（句意：B：先生に相談するなら、午後がいいです。午前は忙しいですから。）。",
+              "相談すると": "「相談したら」是商量完以后，「相談すると」表示必然结果，「相談しても」是“即使商量”。",
+              "相談したら": "是商量完以后，「相談すると」表示必然结果，「相談しても」是“即使商量”。",
+              "相談しても": "「相談したら」是商量完以后，「相談すると」表示必然结果，「相談しても」是“即使商量”。"
+            }
           },
           "73ad35a622fcfdfd8384824092b4d1a525f7250c701729fde24e7a4d61594634": {
             "background_glosses": []
@@ -4217,7 +4278,13 @@
             "background_glosses": []
           },
           "9d435627f23eb812fa688a791e2a653a31287546c258337828858ae861dd29b6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "なら": "A：我想吃甜的（句意：B：甘い物なら、この店のケーキがおいしいです。）。",
+              "でも": "是“即使”，「から」表示起点或理由，「のに」表示意外，都接不上后面的推荐。",
+              "から": "「でも」是“即使”，「から」表示起点或理由，「のに」表示意外，都接不上后面的推荐。",
+              "のに": "「でも」是“即使”，「から」表示起点或理由，「のに」表示意外，都接不上后面的推荐。"
+            }
           },
           "d7a37b39f4583e22fe390ec83499e6bea8062d1746f223b32e9d6e039cb1d7f9": {
             "background_glosses": []
@@ -4229,7 +4296,13 @@
             "background_glosses": []
           },
           "495a1105e3eb2aadc109e63bee2c2a1abe4f998cb1fbbd1e611c635c72b94149": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "働くなら": "A：将来我想在日本工作（句意：B：日本で働くなら、今から日本語を勉強してください。）。",
+              "働いたら": "是工作以后，「働くと」是必然结果，「働いても」是“即使工作”。",
+              "働くと": "「働いたら」是工作以后，「働くと」是必然结果，「働いても」是“即使工作”。",
+              "働いても": "「働いたら」是工作以后，「働くと」是必然结果，「働いても」是“即使工作”。"
+            }
           },
           "d3b0c2a573fa705be8a5a93403489259c16668e5aa277e1d4690706127cd85f4": {
             "background_glosses": []
@@ -4359,6 +4432,15 @@
             "background_glosses": []
           },
           "9cfce3cae52802f1f191ef3ecf6956407f1126620d4f5aba4e55e9b3ee85b8e3": {
+            "background_glosses": [],
+            "option_notes": {
+              "なら": "承接对方刚提到的前提（“如果你接下来要去车站的话”）并提出建议或请求时，最自然的是「なら」。",
+              "たら": "对应「たら：假定与完成后的条件」（把前项成立或完成作为后项条件），与本句语法或语境不符。",
+              "ので": "对应「の：所属与名词修饰」（用前一名词限定后一名词），与本句语法或语境不符。",
+              "し": "对应「し：列举多个理由或特征」（并列多个理由或特点（“既……又……，所以……”）），与本句语法或语境不符。"
+            }
+          },
+          "a8e8cc0df1c2fa405dfcc798a80e2819ee7c7443d7ad4e58b92a84c3548a3ae8": {
             "background_glosses": []
           }
         },

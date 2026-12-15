@@ -668,6 +668,78 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "出口",
+              "task": "本课义项：出口。写出本课所学的假名读法。",
+              "answer": "でぐち",
+              "accepted_answers": [
+                "でぐち"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "出口：でぐち。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:9992b04f5a8a6a04716fa6689b739d19",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "出口"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "出口に人がいます。",
+              "task": "只写句中「出口」在本课中的假名读法，不必写整句。",
+              "answer": "でぐち",
+              "accepted_answers": [
+                "でぐち"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "出口：でぐち。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:5dd0d0d400a294be3d1d7fec55be7707",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "出口"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -2008,6 +2080,261 @@
                 "这句话在询问最远的入口在哪里。": "原句问的是「一番近い出口」，既不是最远也不是入口。",
                 "这句话断言最近的出口已经关闭。": "原句用「どこですか」询问位置，并没有说出口关闭。"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この出口から出てください。",
+              "task": "选出整句的意思。",
+              "choices": [
+                "请从这个出口出去。",
+                "请留在里面，不要从这个出口出去。",
+                "请从这个入口进来。"
+              ],
+              "answer": "请从这个出口出去。",
+              "feedback": "この出口から出てください。\n请从这个出口出去。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:2fa005ead28c12a63c5b20d5b7411496",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "出口"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "请留在里面，不要从这个出口出去。": "日语用的是肯定请求「出てください」，意思恰好相反。",
+                "请从这个入口进来。": "原句说的是「出口から出る」，既不是入口也不是进来。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "出口のドアが開いています。",
+              "task": "选出整句的意思。",
+              "choices": [
+                "出口的门开着。",
+                "出口的门紧紧关着。",
+                "出口根本没有门。"
+              ],
+              "answer": "出口的门开着。",
+              "feedback": "出口のドアが開いています。\n出口的门开着。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:3283e87f5908f5fcc1bdb22412029759",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "出口"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "出口的门紧紧关着。": "句中的「開いています」表示门开着，并不是关着。",
+                "出口根本没有门。": "句中明确提到了「出口のドア」，并不是没有门。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "一番近い出口はどこですか。",
+              "task": "选出整句的意思。",
+              "choices": [
+                "最近的出口在哪里？",
+                "这句话在询问最远的入口在哪里。",
+                "这句话断言最近的出口已经关闭。"
+              ],
+              "answer": "最近的出口在哪里？",
+              "feedback": "一番近い出口はどこですか。\n最近的出口在哪里？",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:ee6b5b67f161e65ded9e741d5fdbd8a6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "出口"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "这句话在询问最远的入口在哪里。": "原句问的是「一番近い出口」，既不是最远也不是入口。",
+                "这句话断言最近的出口已经关闭。": "原句用「どこですか」询问位置，并没有说出口关闭。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この出口から出てください。",
+              "task": "选出整句的意思。",
+              "choices": [
+                "请从这个出口出去。",
+                "请留在里面，不要从这个出口出去。",
+                "请从这个入口进来。"
+              ],
+              "answer": "请从这个出口出去。",
+              "feedback": "この出口から出てください。\n请从这个出口出去。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:2fa005ead28c12a63c5b20d5b7411496",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "出口"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "请留在里面，不要从这个出口出去。": "日语用的是肯定请求「出てください」，意思恰好相反。",
+                "请从这个入口进来。": "原句说的是「出口から出る」，既不是入口也不是进来。",
+                "请从这个出口出去。": "句中「出口（でぐち）」表示“出口”，该项与原句的词汇和语法完全对应。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "出口のドアが開いています。",
+              "task": "选出整句的意思。",
+              "choices": [
+                "出口的门开着。",
+                "出口的门紧紧关着。",
+                "出口根本没有门。"
+              ],
+              "answer": "出口的门开着。",
+              "feedback": "出口のドアが開いています。\n出口的门开着。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:3283e87f5908f5fcc1bdb22412029759",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "出口"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "出口的门紧紧关着。": "句中的「開いています」表示门开着，并不是关着。",
+                "出口根本没有门。": "句中明确提到了「出口のドア」，并不是没有门。",
+                "出口的门开着。": "句中「出口（でぐち）」表示“出口”，该项与原句的词汇和语法完全对应。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "一番近い出口はどこですか。",
+              "task": "选出整句的意思。",
+              "choices": [
+                "最近的出口在哪里？",
+                "这句话在询问最远的入口在哪里。",
+                "这句话断言最近的出口已经关闭。"
+              ],
+              "answer": "最近的出口在哪里？",
+              "feedback": "一番近い出口はどこですか。\n最近的出口在哪里？",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:ee6b5b67f161e65ded9e741d5fdbd8a6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "出口"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "这句话在询问最远的入口在哪里。": "原句问的是「一番近い出口」，既不是最远也不是入口。",
+                "这句话断言最近的出口已经关闭。": "原句用「どこですか」询问位置，并没有说出口关闭。",
+                "最近的出口在哪里？": "句中「出口（でぐち）」表示“出口”，该项与原句的词汇和语法完全对应。"
+              }
             }
           ],
           "vocab_orthography": [
@@ -2421,6 +2748,82 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "出口",
+              "choices": [
+                "出口",
+                "肉；食用肉",
+                "头；头部",
+                "行李；包裹"
+              ],
+              "feedback": "出口在那边。\n指离开建筑物或场所的位置，与「入口」区别。",
+              "audio_text": "でぐち",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "出口": "录音播放的是「出口（でぐち）」，在本课中意为「出口」。",
+                "肉；食用肉": "「肉；食用肉」在日语里读作「肉（にく）」，不是录音播放的「でぐち」。",
+                "头；头部": "「头；头部」在日语里读作「頭（あたま）」，不是录音播放的「でぐち」。",
+                "行李；包裹": "「行李；包裹」在日语里读作「荷物（にもつ）」，不是录音播放的「でぐち」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:038ac761818d011fba8ae9dcb534fef7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "出口",
+              "choices": [
+                "出口",
+                "肉；食用肉",
+                "头；头部",
+                "行李；包裹"
+              ],
+              "feedback": "出口在那边。\n指离开建筑物或场所的位置，与「入口」区别。",
+              "audio_text": "でぐち",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:038ac761818d011fba8ae9dcb534fef7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -2617,6 +3020,42 @@
           },
           "27ee23ebaa49a17a9229e1fa2d97b410242357f990317906427ea3d7cea6494d": {
             "background_glosses": []
+          },
+          "976e14d922cf60fbaa5e47fdc35cd4fd7cbe176f8cf60f1c649d4cdacb0d6d72": {
+            "background_glosses": []
+          },
+          "4f89d41660b5b96b2c86b1f4465cb5b1f12c1e01c9439ce17a6e89550f105c41": {
+            "background_glosses": []
+          },
+          "c67ed173c8bd06ea731297a4cc731e3c05acb1fbe6452476c24e54d4bc097789": {
+            "background_glosses": []
+          },
+          "0f5a28a2b7dd88e503bddf9746f44fdbd92cbaa2c9a5148a96febb4391d86b3b": {
+            "background_glosses": []
+          },
+          "e489bdefb3b4eee03340a720548876c78568fb986d832227ce9db538e37df42b": {
+            "background_glosses": []
+          },
+          "575c5bc2f9267519562215f37f735a245908a95cd99a920d183ebc853efb5ec1": {
+            "background_glosses": []
+          },
+          "b8d88e78e1a4983e71bfae77a495535b087aaa1ca4d94f6dc29805c31d68e2be": {
+            "background_glosses": []
+          },
+          "c8d889438007c1ed7268cf2f1d075cac6ef471305f523b229b86d5137f4efc5e": {
+            "background_glosses": []
+          },
+          "710c6d24a506500857a527bcbe8e82436216f9a09e549ea716529e9291e36440": {
+            "background_glosses": []
+          },
+          "71e876663b0c8706c3c34eee5886a284cbc56c1d5e55fa510279f304c5b7348d": {
+            "background_glosses": [],
+            "option_notes": {
+              "出口": "录音播放的是「出口（でぐち）」，在本课中意为「出口」。",
+              "肉；食用肉": "在日语里读作「肉（にく）」，不是录音播放的「でぐち」。",
+              "头；头部": "在日语里读作「頭（あたま）」，不是录音播放的「でぐち」。",
+              "行李；包裹": "在日语里读作「荷物（にもつ）」，不是录音播放的「でぐち」。"
+            }
           }
         }
       }

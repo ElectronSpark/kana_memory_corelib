@@ -2383,6 +2383,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "このケーキはおいしそうですね。",
+              "task": "选出整句的意思。",
+              "choices": [
+                "这蛋糕看起来好吃。",
+                "这块蛋糕看起来不好吃。",
+                "说话人已经尝过蛋糕，确认它不好吃。"
+              ],
+              "answer": "这蛋糕看起来好吃。",
+              "feedback": "このケーキはおいしそうですね。\n这蛋糕看起来好吃。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:8862ced18af6a9b6e03f22bbbc9b4ae0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "ケーキ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:demonstrative:determiners",
+                  "grammar:evidence:sou_appearance",
+                  "grammar:topic:wa"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -2633,6 +2676,115 @@
                   "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
                   "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
                 ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "蛋糕",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "ケーキ",
+              "accepted_answers": [
+                "ケーキ",
+                "ケーキ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "ケーキ（ケーキ）\n名词。「ケーキを買う」是“买蛋糕”；计件可用一個、一切れ等。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:02069826f785e845faa9a8eae4d7aa4a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "蛋糕"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "蛋糕",
+              "choices": [
+                "蛋糕",
+                "酒店",
+                "窗户",
+                "报纸"
+              ],
+              "feedback": "生日时做蛋糕。\n名词。「ケーキを作る」是“做蛋糕”；计件可用一個、一切れ等。",
+              "audio_text": "ケーキ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "蛋糕": "录音播放的是「ケーキ」，在本课中意为「蛋糕」。",
+                "酒店": "「酒店」在日语里读作「ホテル」，不是录音播放的「ケーキ」。",
+                "窗户": "「窗户」在日语里读作「窓（まど）」，不是录音播放的「ケーキ」。",
+                "报纸": "「报纸」在日语里读作「新聞（しんぶん）」，不是录音播放的「ケーキ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:f055f4c65fb9cd6478eb51104d77b386",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "蛋糕",
+              "choices": [
+                "蛋糕",
+                "酒店",
+                "窗户",
+                "报纸"
+              ],
+              "feedback": "生日时做蛋糕。\n名词。「ケーキを作る」是“做蛋糕”；计件可用一個、一切れ等。",
+              "audio_text": "ケーキ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:f055f4c65fb9cd6478eb51104d77b386",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1"
@@ -3036,6 +3188,29 @@
           },
           "b17f6f695c3e983d6c07f63c28449d9a40cb24dc4f0692da477f7d3252cd6ff2": {
             "background_glosses": []
+          },
+          "eaad8c8f8385da60fb01d26fd594e8896118d9c1d1790424d4f7a7706edcfb32": {
+            "background_glosses": [],
+            "option_notes": {
+              "这蛋糕看起来好吃。": "准确对应「このケーキ」（这蛋糕）及表示外观推测的「おいしそう」（看起来好吃）。",
+              "这块蛋糕看起来不好吃。": "原句用的是肯定的「おいしそう」（看起来好吃），并非否定“不好吃”。",
+              "说话人已经尝过蛋糕，确认它不好吃。": "「おいしそう」仅是凭外观判断“看起来好吃”，并未说已尝过，评价也说反了。"
+            }
+          },
+          "803bb66dba1f0aa3ea1d86e899c3355239dcd4246688dc05b22e1b10ee9ba797": {
+            "background_glosses": []
+          },
+          "81fb32b03877770f4fe74af3e61ff2048b54ff5b40f34230e97663b7063280f2": {
+            "background_glosses": []
+          },
+          "b1454a503ca0f08a19a2d67f6e6a745f4b370ee9dccf255e168a454046068e66": {
+            "background_glosses": [],
+            "option_notes": {
+              "蛋糕": "录音播放的是「ケーキ」，在本课中意为「蛋糕」。",
+              "酒店": "在日语里读作「ホテル」，不是录音播放的「ケーキ」。",
+              "窗户": "在日语里读作「窓（まど）」，不是录音播放的「ケーキ」。",
+              "报纸": "在日语里读作「新聞（しんぶん）」，不是录音播放的「ケーキ」。"
+            }
           }
         },
         "history": {

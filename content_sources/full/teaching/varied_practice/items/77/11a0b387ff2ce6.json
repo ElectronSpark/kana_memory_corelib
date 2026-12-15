@@ -690,6 +690,84 @@
                 "background_ids": [],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "机",
+              "task": "本课义项：桌子；书桌。写出本课所学的假名读法。",
+              "answer": "つくえ",
+              "accepted_answers": [
+                "つくえ"
+              ],
+              "alternative_answers": [
+                "つき"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "机：つくえ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:3d92fdad9d11e070bf777d53c89c7ca0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "机"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "机の上に本があります。",
+              "task": "只写句中「机」在本课中的假名读法，不必写整句。",
+              "answer": "つくえ",
+              "accepted_answers": [
+                "つくえ"
+              ],
+              "alternative_answers": [
+                "つき"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "机：つくえ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:7d27355952472d6595d1e708da6106c8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "机"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:location:relative",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -3250,6 +3328,39 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "桌子；书桌",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "机",
+              "accepted_answers": [
+                "机",
+                "つくえ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "机（つくえ）\n通常指写字、学习或办公用的桌子；餐桌常用「テーブル」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:2a7d933dba6e6a7cc8618568c034029b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "桌子；书桌"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_zh_ja_contrast": [
@@ -3337,6 +3448,170 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "昨日、店で机を買いました。",
+              "task": "选出整句的意思。",
+              "answer": "昨天在店里买了书桌。",
+              "choices": [
+                "昨天在店里买了书桌。",
+                "昨天在店里买了机器。",
+                "昨天在店里买了笔记本。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "昨天在店里买了机器。": "中文“机”字面直译陷阱；日语「机（つくえ）」专指书桌或课桌，不表示机器或手机。",
+                "昨天在店里买了笔记本。": "语境邻近干扰项；笔记本在日语中是「ノート」，句中的「机」指学习办公用的书桌。",
+                "昨天在店里买了书桌。": "日语「机（つくえ）」专指书桌、课桌，不是中文的“机器、手机”。"
+              },
+              "feedback": "昨日、店で机を買いました。\n昨天在店里买了书桌。\n日语「机（つくえ）」专指书桌、课桌，不是中文的“机器、手机”。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:2590420791fd6fd8bfe2085a8180981e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "机"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "教室に机が二つあります。",
+              "task": "选出整句的意思。",
+              "answer": "教室里有两张课桌。",
+              "choices": [
+                "教室里有两张课桌。",
+                "教室里有两台机器。",
+                "教室里有两个书包。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "教室里有两台机器。": "误把「机」按中文“机器”理解；日语「机（つくえ）」指课桌、书桌，句中也是在数桌子。",
+                "教室里有两个书包。": "书包在日语中是「鞄」，本句的「机」是指学生上课使用的课桌或书桌。",
+                "教室里有两张课桌。": "日语「机」指书桌、课桌，不指机器设备。"
+              },
+              "feedback": "教室に机が二つあります。\n教室里有两张课桌。\n日语「机」指书桌、课桌，不指机器设备。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:6ab8b7d0c90472c8f99266bfc6bee15c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "机"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "桌子；书桌",
+              "choices": [
+                "桌子；书桌",
+                "地址；住址",
+                "地方；地点",
+                "电梯"
+              ],
+              "feedback": "这是我的书桌。\n通常指写字、学习或办公用的桌子；餐桌常用「テーブル」。",
+              "audio_text": "つくえ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "桌子；书桌": "录音播放的是「机（つくえ）」，在本课中意为「桌子；书桌」。",
+                "地址；住址": "「地址；住址」在日语里读作「住所（じゅうしょ）」，不是录音播放的「つくえ」。",
+                "地方；地点": "「地方；地点」在日语里读作「場所（ばしょ）」，不是录音播放的「つくえ」。",
+                "电梯": "「电梯」在日语里读作「エレベーター」，不是录音播放的「つくえ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:0014e98838ea8f02f161204c15daf018",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "桌子；书桌",
+              "choices": [
+                "桌子；书桌",
+                "地址；住址",
+                "地方；地点",
+                "电梯"
+              ],
+              "feedback": "这是我的书桌。\n通常指写字、学习或办公用的桌子；餐桌常用「テーブル」。",
+              "audio_text": "つくえ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:0014e98838ea8f02f161204c15daf018",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ]
@@ -3686,6 +3961,33 @@
           },
           "ceacd486ba49f9d3fa8aca0eb3ccda2f72345f1361456bb5ff3d497aea6e15dd": {
             "background_glosses": []
+          },
+          "b7ce23aa12844b9855cd5be43e0e7cbd5e842348673fad5fb84a207adc7399c9": {
+            "background_glosses": []
+          },
+          "41f9d0140a0bcdd3213550fa271a1147e2a1f6176f2c6c265c5b6ccd86084629": {
+            "background_glosses": []
+          },
+          "4eee82f67eadb496111ce539c477d9f3e58db7efcd43dd5e70a5b5567f1437b1": {
+            "background_glosses": []
+          },
+          "a3749aba1e906b2fb0493d53db46209142d4fc64d27d424c88c4256aeb3ada87": {
+            "background_glosses": []
+          },
+          "06b3f6a89f760f7da8db4d7b1f717ee90b7e072b51f62dafd78127ac36fa2ab3": {
+            "background_glosses": []
+          },
+          "39c96cb44ee5286b3318ec26c03095b3a9dfaf0cc80609f90c9e0888d7cfa3f1": {
+            "background_glosses": []
+          },
+          "febaba6adb7d901712116e7d1c7e05db5374233ef78d772dd038480f6b3c1e45": {
+            "background_glosses": [],
+            "option_notes": {
+              "桌子；书桌": "录音播放的是「机（つくえ）」，在本课中意为「桌子；书桌」。",
+              "地址；住址": "在日语里读作「住所（じゅうしょ）」，不是录音播放的「つくえ」。",
+              "地方；地点": "在日语里读作「場所（ばしょ）」，不是录音播放的「つくえ」。",
+              "电梯": "在日语里读作「エレベーター」，不是录音播放的「つくえ」。"
+            }
           }
         },
         "history": {

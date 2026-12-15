@@ -583,6 +583,46 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "朝はパンを食べます。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "早晨；早上",
+              "choices": [
+                "早晨；早上",
+                "夜晚；晚上",
+                "昨天",
+                "明天"
+              ],
+              "feedback": "朝はパンを食べます。\n早上吃面包。\n「朝（あさ）」指早晨、早上这一时段。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_word_meaning",
+                "context_id": "context:1782db00526797629492382c27f36461",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "朝"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -830,6 +870,78 @@
                 ],
                 "background_ids": [
                   "word:jmdict:1269060:ごぜん:jmdict:1269060:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "朝",
+              "task": "本课义项：早晨；早上。写出本课所学的假名读法。",
+              "answer": "あさ",
+              "accepted_answers": [
+                "あさ"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "朝：あさ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:f4c67dbbfbcafb84073bf43b5a8d0380",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "朝"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "朝の公園を歩きます。",
+              "task": "只写句中「朝」在本课中的假名读法，不必写整句。",
+              "answer": "あさ",
+              "accepted_answers": [
+                "あさ"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "朝：あさ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:d76018196da045071e862259d77f8591",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "朝"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
                 ],
                 "reviewed": true
               }
@@ -3328,6 +3440,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "あさ、学校へ行きます。",
+              "task": "选出标记词的写法。",
+              "answer": "朝",
+              "choices": [
+                "朝",
+                "今",
+                "家",
+                "店"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "朝、学校へ行きます。\n早上去学校。\n表示“早晨、早上”的「あさ」汉字写作「朝」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:03be8bf64e8318b4f04ef253eb9bacfa",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "あさ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -3587,6 +3742,115 @@
                     "start": 0,
                     "end": 1,
                     "quote": "朝"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "早晨；早上",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "朝",
+              "accepted_answers": [
+                "朝",
+                "あさ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "朝（あさ）\n名词，也可放句首交代时间。朝ご飯是早餐；本项的朝本身只表示早晨这一时段。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:cd89297206c0130498e751dd5d6fad4b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "早晨；早上"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "早晨；早上",
+              "choices": [
+                "早晨；早上",
+                "喝",
+                "大；体积大",
+                "新的"
+              ],
+              "feedback": "我早上吃面包。\n名词，也可放句首交代时间。朝ご飯是早餐；本项的朝本身只表示早晨这一时段。",
+              "audio_text": "あさ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "早晨；早上": "录音播放的是「朝（あさ）」，在本课中意为「早晨；早上」。",
+                "喝": "「喝」在日语里读作「飲む（のむ）」，不是录音播放的「あさ」。",
+                "大；体积大": "「大；体积大」在日语里读作「大きい（おおきい）」，不是录音播放的「あさ」。",
+                "新的": "「新的」在日语里读作「新しい（あたらしい）」，不是录音播放的「あさ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:e50d02c1e54df7a6c4864da2f5e86143",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "早晨；早上",
+              "choices": [
+                "早晨；早上",
+                "喝",
+                "大；体积大",
+                "新的"
+              ],
+              "feedback": "我早上吃面包。\n名词，也可放句首交代时间。朝ご飯是早餐；本项的朝本身只表示早晨这一时段。",
+              "audio_text": "あさ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:e50d02c1e54df7a6c4864da2f5e86143",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -4034,6 +4298,45 @@
           },
           "bed5d77d732aca4973f47eddddee9348637fca27eb8e68dfacf1f3304692126a": {
             "background_glosses": []
+          },
+          "9735ef0f521940156e9da6afa03526dedeb07fc3cc173fe347a6dc108498f580": {
+            "background_glosses": [],
+            "option_notes": {
+              "早晨；早上": "朝はパンを食べます。 早上吃面包。 「朝（あさ）」指早晨、早上这一时段。",
+              "夜晚；晚上": "在日语里通常说「夜（よる）」，不是本句中的「朝（あさ）」。",
+              "昨天": "在日语里通常说「昨日（きのう）」，不是本句中的「朝（あさ）」。",
+              "明天": "在日语里通常说「明日（あした）」，不是本句中的「朝（あさ）」。"
+            }
+          },
+          "266075234a61b26938f28ce4ebeaf64f610cc3b12de62fbaf0f31d0e2d07a874": {
+            "background_glosses": []
+          },
+          "9900804ddb9ee3bd36afdfb175d2f5fd7d680b75abf0b207992f9beb005c5f9e": {
+            "background_glosses": []
+          },
+          "57ce8c8d143b136da8504c37f9ba16995972ecc08593ba11b2ce7986ded02acf": {
+            "background_glosses": []
+          },
+          "019a7cb749f3bb3ee5b81c2333ac8e65e6da9431d1fb9e33b09c7a52163bc14f": {
+            "background_glosses": []
+          },
+          "2e4ba01d70e04b640462160c994375a2cb3acebb85f1c6772758bfe27e3dcf01": {
+            "background_glosses": [],
+            "option_notes": {
+              "早晨；早上": "录音播放的是「朝（あさ）」，在本课中意为「早晨；早上」。",
+              "喝": "在日语里读作「飲む（のむ）」，不是录音播放的「あさ」。",
+              "大；体积大": "在日语里读作「大きい（おおきい）」，不是录音播放的「あさ」。",
+              "新的": "在日语里读作「新しい（あたらしい）」，不是录音播放的「あさ」。"
+            }
+          },
+          "f1e653e43d68386ce13e08ea502585d20185487600f9735ecb8b8bba8224682d": {
+            "background_glosses": [],
+            "option_notes": {
+              "朝": "正确：表示“早晨”的「あさ」汉字写作「朝」。",
+              "今": "读作「いま」（现在），不是「あさ」。",
+              "家": "读作「いえ」（家），不是「あさ」。",
+              "店": "读作「みせ」（商店），不是「あさ」。"
+            }
           }
         }
       }

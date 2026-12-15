@@ -139,6 +139,52 @@
                 "reviewed": true,
                 "scenario_id": "l1b_u215_w"
               }
+            },
+            {
+              "prompt": "せき",
+              "task": "「せき」在本课中的意思是？",
+              "answer": "座位；席位",
+              "choices": [
+                "座位；席位",
+                "车票",
+                "房间",
+                "行李"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "せき＝席\n名词：座位、席位。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:1c37b3ca9593edd3a319267f3ffb272f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "せき"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1382250:せき:jmdict:1382250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              },
+              "option_notes": {
+                "车票": "“车票”在日语里是「切符（きっぷ）」，与本课「せき（席）」不同。",
+                "房间": "“房间”在日语里是「部屋（へや）」，并不是「せき」的意思。",
+                "行李": "“行李”在日语里是「荷物（にもつ）」，与“座位；席位”含义不同。",
+                "座位；席位": "「席（せき）」在本课的词义正是“座位；席位”（例：せき＝席）。"
+              }
             }
           ],
           "vocab_orthography": [
@@ -565,6 +611,77 @@
                 "reviewed": true,
                 "scenario_id": "l1b_u215_w"
               }
+            },
+            {
+              "prompt": "席",
+              "task": "本课义项：座位；席位。写出本课所学的假名读法。",
+              "answer": "せき",
+              "accepted_answers": [
+                "せき"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "席：せき。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:c7c773874829da44cc77b189f046348e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "席"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1382250:せき:jmdict:1382250:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "田中さんの席はあそこです。",
+              "task": "只写句中「席」在本课中的假名读法，不必写整句。",
+              "answer": "せき",
+              "accepted_answers": [
+                "せき"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "席：せき。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:b641f4c9ed007c6e7bcc08db9a847307",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "席"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1382250:せき:jmdict:1382250:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -588,6 +705,82 @@
                     "start": 0,
                     "end": 1,
                     "quote": "席"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1382250:せき:jmdict:1382250:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "座位；席位",
+              "choices": [
+                "座位；席位",
+                "对待；处理",
+                "放（水）；使流",
+                "登上；上（山、楼梯）"
+              ],
+              "feedback": "订了电影的座位。\n名词。「席」指座位；席位：「席を予約する」（订座位）、「席に荷物を置く」（把行李放在座位上）、「席はどこですか」（座位在哪里）。",
+              "audio_text": "せき",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "座位；席位": "录音播放的是「席（せき）」，在本课中意为「座位；席位」。",
+                "对待；处理": "「对待；处理」在日语里读作「扱う（あつかう）」，不是录音播放的「せき」。",
+                "放（水）；使流": "「放（水）；使流」在日语里读作「流す（ながす）」，不是录音播放的「せき」。",
+                "登上；上（山、楼梯）": "「登上；上（山、楼梯）」在日语里读作「上る（のぼる）」，不是录音播放的「せき」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:7d43de4b6c18e44d5e6b58a6f70f4632",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1382250:せき:jmdict:1382250:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "座位；席位",
+              "choices": [
+                "座位；席位",
+                "对待；处理",
+                "放（水）；使流",
+                "登上；上（山、楼梯）"
+              ],
+              "feedback": "订了电影的座位。\n名词。「席」指座位；席位：「席を予約する」（订座位）、「席に荷物を置く」（把行李放在座位上）、「席はどこですか」（座位在哪里）。",
+              "audio_text": "せき",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:7d43de4b6c18e44d5e6b58a6f70f4632",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -639,6 +832,27 @@
           },
           "1620b48f6b074d31afdc40f23d5ce87572c28d0b5a296e37a832aff6ce89e129": {
             "background_glosses": []
+          },
+          "ae0c1eb54bd64668f593069fd668d557afa14237cfbde068ab5a505c06997819": {
+            "background_glosses": []
+          },
+          "c30650c947f8939ee2a623c9b1659d90b37af53c9008263acc4512de381fae83": {
+            "background_glosses": []
+          },
+          "4c1d290777f03fcb1999808f1b9922afbf90ea0345d83ea23feacea8ab3f639c": {
+            "background_glosses": []
+          },
+          "0d520535438ca6ccd6a06be2d79e30bcdb4bb22cff04545eca260268ed58f32c": {
+            "background_glosses": []
+          },
+          "af13e45747a70393f82257dd55f018d82d461c785d20ee0676f0f6c36b695800": {
+            "background_glosses": [],
+            "option_notes": {
+              "座位；席位": "录音播放的是「席（せき）」，在本课中意为「座位；席位」。",
+              "对待；处理": "在日语里读作「扱う（あつかう）」，不是录音播放的「せき」。",
+              "放（水）；使流": "在日语里读作「流す（ながす）」，不是录音播放的「せき」。",
+              "登上；上（山、楼梯）": "在日语里读作「上る（のぼる）」，不是录音播放的「せき」。"
+            }
           }
         },
         "history": {

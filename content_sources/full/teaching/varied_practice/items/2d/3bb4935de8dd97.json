@@ -150,6 +150,91 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "わたしは先生です。",
+              "task": "选出标记词的写法。",
+              "answer": "私",
+              "choices": [
+                "私",
+                "先生",
+                "先",
+                "生"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "私は先生です。\n我是老师。\n第一人称“我”读作「わたし」，写作单汉字「私」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:423cf09e0a7995b4b7a7ad867810710f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "わたし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              },
+              "known_wrong": [
+                "先",
+                "生"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "prompt": "先生、わたしです。",
+              "task": "选出标记词的写法。",
+              "answer": "私",
+              "choices": [
+                "私",
+                "先生",
+                "先",
+                "生"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生、私です。\n老师，是我。\n句中自称“我”的「わたし」写作「私」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:7f27146692ec62493c177db0c5c5b101",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "わたし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              },
+              "known_wrong": [
+                "先",
+                "生"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_usage": [
@@ -931,6 +1016,49 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "（　）は先生です。",
+              "task": "填入表示“我”的本课单词（自我介绍：我是老师 · 男女通用的一般说法），可写汉字或假名。",
+              "answer": "私",
+              "accepted_answers": [
+                "私",
+                "わたし"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "私は先生です。\n我是老师。\n「私は〜です」＝我是…。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:d03c84c4b479e5f5f67d29850b8ea00f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
             }
           ],
           "vocab_meaning": [
@@ -1184,6 +1312,39 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "先生、私です。",
+              "task": "句中「私」对应本课的哪个意思？",
+              "answer": "我",
+              "choices": [
+                "我",
+                "老师",
+                "是",
+                "话题"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "先生、私です。\n老师，是我。\n句中「私（わたし）」表示第一人称“我”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:610d43319b0b57db874439cbf710e62a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "私"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -1213,6 +1374,218 @@
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "我",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "私",
+              "accepted_answers": [
+                "私",
+                "わたし"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "私（わたし）\n代词。「私」读“わたし”，是男女、场合都能用的最通用第一人称，如「私は学生です」表示“我是学生”；郑重场合读“わたくし”，男性随和时多说「僕」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:aa9216f27a08793aede23d5268305061",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "我"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "我",
+              "choices": [
+                "我",
+                "辛苦了",
+                "姐姐（亲昵）",
+                "休息；休假（礼貌）"
+              ],
+              "feedback": "我是学生。\n代词。「私」读“わたし”，是男女、场合都能用的最通用第一人称，如「私は学生です」表示“我是学生”；郑重场合读“わたくし”，男性随和时多说「僕」。",
+              "audio_text": "わたし",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "我": "录音播放的是「私（わたし）」，在本课中意为「我」。",
+                "辛苦了": "「辛苦了」在日语里读作「お疲れ様（おつかれさま）」，不是录音播放的「わたし」。",
+                "姐姐（亲昵）": "「姐姐（亲昵）」在日语里读作「お姉ちゃん（おねえちゃん）」，不是录音播放的「わたし」。",
+                "休息；休假（礼貌）": "「休息；休假（礼貌）」在日语里读作「お休み（おやすみ）」，不是录音播放的「わたし」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:ffa2ce775b5478de0ef04b7d83c27f26",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "我",
+              "choices": [
+                "我",
+                "辛苦了",
+                "姐姐（亲昵）",
+                "休息；休假（礼貌）"
+              ],
+              "feedback": "我是学生。\n代词。「私」读“わたし”，是男女、场合都能用的最通用第一人称，如「私は学生です」表示“我是学生”；郑重场合读“わたくし”，男性随和时多说「僕」。",
+              "audio_text": "わたし",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:ffa2ce775b5478de0ef04b7d83c27f26",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "私",
+              "task": "本课义项：我。写出本课所学的假名读法。",
+              "answer": "わたし",
+              "accepted_answers": [
+                "わたし"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "私：わたし。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:080bac53dcec2a0350db9da005deebab",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "私"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "先生、私です。",
+              "task": "只写句中「私」在本课中的假名读法，不必写整句。",
+              "answer": "わたし",
+              "accepted_answers": [
+                "わたし"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "私：わたし。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:d89b894eadee2131dbc1c1a2db1d5d3b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "私"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "私は先生です。",
+              "task": "只写句中「私」在本课中的假名读法，不必写整句。",
+              "answer": "わたし",
+              "accepted_answers": [
+                "わたし"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "私：わたし\n私は先生です。（我是老师。）",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:177a2aedbabc891eba614a9cd7b39d87",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "私"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
                 ],
                 "reviewed": true
               }
@@ -1360,6 +1733,60 @@
           },
           "191f6bc8da5855e4ca1ac37d196e4e5a5cc1f186a16e39bf138d4b75ba884f42": {
             "background_glosses": []
+          },
+          "a2c70f0abdbf5b2e95cdc5fac7e93e0ac4a13f2a49f1ca3afe99d92c6736df98": {
+            "background_glosses": []
+          },
+          "44b562d5b89ab2283188d4eb996e11ad75f9322e834b876dc7c6cfd822f0f2db": {
+            "background_glosses": []
+          },
+          "fa11ef6fbc39323787ef011c0eddd121c6540bc22a9acfc044ad4db337064696": {
+            "background_glosses": []
+          },
+          "c5ad6d782bc1324a546211015ccc6863e2878c6e3e96d45a039353b1d3ef67c7": {
+            "background_glosses": []
+          },
+          "a929b3859c63c077e434079e3b7dbe0bc1d8716edf7ef57fd481217edadebe95": {
+            "background_glosses": []
+          },
+          "33a7c5217329dbca746350cbbb1b6189468eea7f2bb5fd6f924424822a8d528e": {
+            "background_glosses": [],
+            "option_notes": {
+              "我": "录音播放的是「私（わたし）」，在本课中意为「我」。",
+              "辛苦了": "在日语里读作「お疲れ様（おつかれさま）」，不是录音播放的「わたし」。",
+              "姐姐（亲昵）": "在日语里读作「お姉ちゃん（おねえちゃん）」，不是录音播放的「わたし」。",
+              "休息；休假（礼貌）": "在日语里读作「お休み（おやすみ）」，不是录音播放的「わたし」。"
+            }
+          },
+          "ca8eac1d5239cd61891a8c3cc9b132741cb4b3ed32e8879fd6957f80de4761b3": {
+            "background_glosses": [],
+            "option_notes": {
+              "私": "正确：表示“我”的「わたし」汉字写作「私」。",
+              "先生": "读作「せんせい」（老师），不是「わたし」。",
+              "先": "「先生」的前字，不读作「わたし」。",
+              "生": "「先生」的后字，不读作「わたし」。"
+            }
+          },
+          "d324589f7ec1c105a83b2f0200b28baabe871365f5151e128e38fbfd4a10b028": {
+            "background_glosses": [],
+            "option_notes": {
+              "私": "正确：自称“是我”的「わたし」写作「私」。",
+              "先生": "读作「せんせい」（老师），句首已经出现。",
+              "先": "「先生」的首字，不表示「わたし」。",
+              "生": "「先生」的末字，不表示「わたし」。"
+            }
+          },
+          "599da4732d0852b0485fdac4cec529777dc490dc09f9c58793eb01c9be2ed522": {
+            "background_glosses": []
+          },
+          "7015e8b4db2576376c99c4a5121cd6c9124126df8d4a6d9218f890a7254cac16": {
+            "background_glosses": [],
+            "option_notes": {
+              "我": "正确：「私（わたし）」在本课中表示第一人称“我”。",
+              "老师": "“老师”是句首的「先生（せんせい）」。",
+              "是": "“是”对应句末礼貌判断词「です」。",
+              "话题": "「私」是人称代词“我”，不是语法术语。"
+            }
           }
         },
         "history": {

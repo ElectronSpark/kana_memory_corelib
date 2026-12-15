@@ -514,6 +514,76 @@
                 "reviewed": true,
                 "scenario_id": "customer_service"
               }
+            },
+            {
+              "prompt": "このご飯、温めますか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "需要加热吗？（便利店店员问话）",
+              "choices": [
+                "需要加热吗？（便利店店员问话）",
+                "需要塑料袋吗？（便利店店员问话）",
+                "需要加一双筷子吗？（确认餐具）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "需要塑料袋吗？（便利店店员问话）": "询问要不要塑料袋说「袋いりますか」，「温めますか」是店员确认食物要不要加热。",
+                "需要加一双筷子吗？（确认餐具）": "句中没有提到餐具，「温めますか」用来询问买的面包、饭菜等食品要不要微波加热。",
+                "需要加热吗？（便利店店员问话）": "在便利店买热食、面包或饭菜结账时，店员常问「温めますか」。"
+              },
+              "feedback": "このご飯、温めますか。\n这份米饭需要加热吗？\n在便利店买热食、面包或饭菜结账时，店员常问「温めますか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2a233f10a1e913b537db40f4ce3daee5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：魚ですね。温めますか。\nB：いいえ、これでいいです。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "需要加热吗？（便利店店员问话）",
+              "choices": [
+                "需要加热吗？（便利店店员问话）",
+                "这样可以吗？（向对方确认意见）",
+                "这样就好了（顾客表示不用麻烦）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "这样可以吗？（向对方确认意见）": "询问“这样可以吗”应说「これでいいですか」，A 句是店员在询问食品要不要加热。",
+                "这样就好了（顾客表示不用麻烦）": "表达“这样就好”的是 B 句的「これでいいです」，A 句的「温めますか」是在问要不要加热。",
+                "需要加热吗？（便利店店员问话）": "店员问要不要加热食物时，若不加热可用「〜でいいです」或「大丈夫です」礼貌回应。"
+              },
+              "feedback": "A：魚ですね。温めますか。\nB：いいえ、これでいいです。\nA：是一份鱼，对吧。需要加热吗？　B：不用了，这样就行。\n店员问要不要加热食物时，若不加热可用「〜でいいです」或「大丈夫です」礼貌回应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:a880e722ec109c4f99aa52e724683047",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 12,
+                    "quote": "温めますか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ]
         },
@@ -558,6 +628,12 @@
             "background_glosses": []
           },
           "e1bcd36737d1ca717d3b5d86c0633aea7aab35a4b4890fe0f39752ba353cc3d0": {
+            "background_glosses": []
+          },
+          "8a600827f815ef473dcb4e1f5bd7ee52e2d4a62c430480c3837abcc0eec0ed39": {
+            "background_glosses": []
+          },
+          "b1e716be733a1ba9947a9f1c5555f713656fc8a947bbeb0adf99685ffe00732c": {
             "background_glosses": []
           }
         },

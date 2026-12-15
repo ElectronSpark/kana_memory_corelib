@@ -4530,6 +4530,54 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "祖父は先生でした。",
+              "task": "把「でした」改为跟家人聊天用的普通体，只写改后的部分。",
+              "answer": "だった",
+              "accepted_answers": [
+                "だった",
+                "先生だった",
+                "せんせいだった",
+                "祖父は先生だった",
+                "祖父はせんせいだった",
+                "そふは先生だった",
+                "そふはせんせいだった"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "祖父は先生だった。\n祖父以前是老师。\n礼貌体でした对应普通体だった。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:925e6de22a32f06cfe879396937dcc67",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "祖父は先生でした。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:past",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1396840:そふ:jmdict:1396840:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "memories_past"
+              },
+              "known_wrong": [
+                "でした"
+              ]
             }
           ],
           "targeted_correction": [
@@ -5977,40 +6025,100 @@
             "background_glosses": []
           },
           "9037bdc95505af8fe69ea22e1a2145195f4b0b09efe5f81ce07568f19d531de7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だった": "题目提示用过去时，名词「学生」在普通体中表过去肯定用「だった」（句意：他以前是学生。）。",
+              "だ": "是普通体的非过去形，表示“现在是学生”，与题目要求的过去时态不符。",
+              "な": "用于な形容词修饰名词，不能接在名词「学生」后作过去判断谓语。"
+            }
           },
           "6aeeb0afdd9ff245dbeecb6a9734267e95fba1b8bdd513fb83d2ec70b216d90f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だった": "句首有过去时间词「昨日の朝」，な形容词「静か」作普通体过去谓语要用「だった」（句意：昨天早上很安静。）。",
+              "だ": "是非过去形，不能描述「昨日」已经过去的状态。",
+              "な": "用于修饰后面的名词，不能单独放在句末作陈述谓语。"
+            }
           },
           "814ea3293d58efbb0e7354dd611a7efd116de6f37c3ad45db9aa87a761c2ec7f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だ": "A：那个人是谁？ B：是我大学的朋友（句意：B：大学の友達だ。）。",
+              "な": "接在な形容词后修饰名词，不能接在名词「友達」后作判断谓语。",
+              "の": "名词直接加「の」表所属“朋友的……”，话没说完（口语解释语气也要说「友達なの」），不能单独表“是朋友”。"
+            }
           },
           "a3c46e9d69c37d121ab2fc8b38915b5569f6de9c6f11a4f6c466eccc26521586": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だ": "な形容词「静か」在普通体句末作肯定谓语时，词干后面接「だ」（句意：妈妈的房间很安静。）。",
+              "な": "用于修饰后面的名词（如「静かな部屋」），不能留在句末结句。",
+              "の": "接在名词后面，不能直接接在な形容词词干「静か」后面。"
+            }
           },
           "931783ff486b9a5fa06388e7c1d4c977b0fa099197cb6f5441264633aac5636b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だった": "后句「もう先生ではない」说明现在已经不是老师，因此前句说的是过去的身份，要用过去形「だった」（句意：祖父以前是老师，现在已经不是老师了。）。",
+              "だ": "表示现在是老师，与后句直接矛盾。",
+              "ではない": "表示“不是老师”，填进去会变成“不是老师，已经不是老师了”，语义不通。"
+            }
           },
           "5de91cb45ddc2ad7a8a11a6470d37ffd58d55d351c012d28a075e3a2acc1c101": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だった": "「子供の時」表示过去的时间，名词「公園」作普通体过去肯定谓语要用「だった」（句意：小时候，这里曾是公园。）。",
+              "だ": "是非过去肯定形，不能搭配过去时间「子供の時」。",
+              "ではない": "是非过去否定形（过去否定应为「ではなかった」），时态同样与「子供の時」冲突。"
+            }
           },
           "438be18725e30b9bf02cefafd3b0bebdaf28ca7e701e236f3fa4550df0785a28": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だ": "家人间用普通体叫人吃饭，名词「ご飯」后接判断词「だ」再加提醒语气词「よ」，构成自然的「ご飯だよ」（句意：爸爸，吃饭啦！）。",
+              "な": "不能接在名词「ご飯」后代替「だ」（不说「ご飯なよ」）。",
+              "の": "名词「ご飯」后也不能直接接「の」再加「よ」（即使女性口语也要说「ご飯なのよ」）。"
+            }
           },
           "5af633c6a4dba709e0420ecdb4d9fd4e2a948447da972b0714dc1e334adc4f6d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だ": "「と思う」前面接普通体，且预测的是「明日」的天气，所以名词「雨」后用非过去普通体「だ」（句意：妈妈：我觉得明天会下雨。）。",
+              "です": "是礼貌体，不能直接接在表示心里想法的「と思う」前面（不说「雨ですと思う」）。",
+              "だった": "是过去形，与表示未来的「明日」时态矛盾。"
+            }
           },
           "704c62273330289d7864f249e1b4a9a0360b31a98455f243a5ee37c064069b93": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だ": "A：那个人是老师吗？ B：嗯，是大学老师（句意：B：うん、大学の先生だ。）。",
+              "だった": "表示“以前曾是老师”，与询问当前身份的语境不合。",
+              "ではない": "表示否定“不是”，与前面的肯定应答「うん」自相矛盾。"
+            }
           },
           "ab3b0ff6ee3291c7837236e2c961e864bb8d9988d9aaa42e18ff989a8f9f877e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "先生じゃない": "A：那个人是大学老师吗？ B：不是老师，是我的朋友（句意：B：先生じゃない。私の友達だ。）。",
+              "先生じゃありません": "与「先生ではありません」虽然意思也是“不是老师”，但都属于礼貌体，与朋友间随意的普通体语境不一致。",
+              "先生ではありません": "「先生じゃありません」和「先生ではありません」虽然意思也是“不是老师”，但都属于礼貌体，与朋友间随意的普通体语境不一致。"
+            }
           },
           "53c433b2f11f44e391cbc8fed8fe54945a2d26dd93950a5b227256d362ead434": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だ": "名词「図書館」在普通体句末表示肯定判断“是……”，后面接「だ」（句意：这里是图书馆。）。",
+              "ます": "是动词礼貌体词尾，不能接在名词后面。",
+              "た": "是动词过去形词尾，名词后也不能直接接「た」（名词过去形应为「だった」）。"
+            }
           },
           "f703b5f42602cb8458db5ba1c51a23431a7559e2238a5517ae09fc1a83383589": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "だった": "句中有过去时间「昨日」，な形容词「静か」的普通体过去形是词干加「だった」（句意：昨天的公园很安静。）。",
+              "かった": "是い形容词变过去形的词尾（如「高かった」），不能接在な形容词「静か」后面。",
+              "ました": "是动词礼貌体的过去词尾，也不能接在な形容词后面。"
+            }
           },
           "4d6e000992383e173b7a225fb5a44829b3da6ba64256472b1fbaa56940ddbc06": {
             "background_glosses": []
@@ -6031,6 +6139,9 @@
             "background_glosses": []
           },
           "17b3e11801075a41c31acab5fda7cd2e5b794660a9ff24caf696dd32e70d409a": {
+            "background_glosses": []
+          },
+          "3bcea27024e6f58c7d0f79307ed39f179b1aea308346e0adf270e0854b96f3ca": {
             "background_glosses": []
           }
         }

@@ -4410,6 +4410,50 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "田中さんは妹に本をあげました。",
+              "task": "妹妹是我方：把「あげました」改为我方视角的授受动词，只写出改后的动词。",
+              "answer": "くれました",
+              "accepted_answers": [
+                "くれました",
+                "くれた"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "田中さんは妹に本をくれました。\n田中给了我妹妹一本书。\n接受者是自己家的人，从我这一方看东西是“来到”的，用くれる。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:0799c1fd5f761ec383851f4d5c074db3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "田中さんは妹に本をあげました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1269130:くれる:jmdict:1269130:sense:1",
+                  "word:jmdict:1352320:あげる:jmdict:1352320:sense:5",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "targeted_correction": [
@@ -5895,31 +5939,76 @@
                 "meaning": "书",
                 "target_id": "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "くれました": "主语是给予者「先生が」，接受者是「私に」，表示别人给“我”东西要用「くれました」（句意：昨天老师给了我一本书。）。",
+              "もらいました": "（得到）和「借りました」（借来）都以接受方为主语，不能表示主语「先生が」把书送给「私に」（且日语不说「先生が私にもらいました」），授受方向颠倒。",
+              "借りました": "「もらいました」（得到）和「借りました」（借来）都以接受方为主语，不能表示主语「先生が」把书送给「私に」（且日语不说「先生が私にもらいました」），授受方向颠倒。"
+            }
           },
           "fb4f1dc88ab0d891d9ae7f873eb92daf09755cc0c7fbe2118dfb8eb7e96d195a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "くれました": "田中把礼物给“我”（「私に」），且发生在昨天，因此用「くれる」的过去形「くれました」（句意：在昨天的派对上，田中送了我礼物。）。",
+              "あげました": "用于向外送给别人，不能用于别人送给「私」。",
+              "くれます": "是非过去形，与过去时间「昨日」冲突。"
+            }
           },
           "eca979d79a086e6b09d609953fa211ad87eb8ab1c4c515b3b329fb3298a2906f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "くれました": "接受者是「私に」，且「昔」表示过去发生的事，所以用过去形「くれました」（句意：以前爷爷给了我一块旧手表。）。",
+              "あげました": "用于给别人，不能用于别人给「私」。",
+              "くれます": "是非过去形，不能描述「昔」的往事。"
+            }
           },
           "6629ccad7fe532950b9f420d2a1aaad7b6adf7254c3a7d61a1507b6ca4816d60": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "くれました": "别人把东西给「私たちに」（我们这一方）且时间是「昨日」，要用过去形「くれました」（句意：昨天田中给了我们京都的地图。）。",
+              "あげました": "用于向外送给他人，不能用于给「私たち」。",
+              "くれます": "是非过去形，与「昨日」的过去语境不符。"
+            }
           },
           "33e2a8d141c6787c7d012b1645e1d738c8dcb35f35421a915df2c6e44dd754d8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "くれました": "A：那束花是谁的？B：是我的（句意：B：私のです。友達がくれました。）。",
+              "あげました": "表送给别人，不能表示送给说话人自己。",
+              "くれます": "是非过去形，不能说明手里这束花已经收到的来历。"
+            }
           },
           "3bca69435299385b5d8b497cd59d28c4338091da7232a5d5c5d7fd4aba5e9278": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "くれました": "A：那本词典是买的吗？B：不是，是哥哥给我的（句意：B：いいえ、兄がくれました。）。",
+              "あげました": "用于向外给别人，不能表示给“我”。",
+              "くれます": "是非过去形，与询问这本词典过往来源的语境不符。"
+            }
           },
           "d04e67b26d1bbb49ada6bb96051ebabaf507d69fd99ed6492affe19d57c4e58d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "くれました": "山田送给「私に」，且发生在「昨日のパーティー」，所以用过去形「くれました」（句意：这副耳环是昨天派对上山田送给我的。）。",
+              "あげました": "用于向外送给别人，不能搭配接受者「私に」。",
+              "くれます": "是非过去形，与「昨日」时态冲突。"
+            }
           },
           "9fac48eb7c76da8461c6c1f86cf34c4a87084225a9521db4335a24d27df5e381": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "くれました": "A：那张地图是买的吗？B：不是，是车站的人给我的（句意：B：いいえ、駅の人がくれました。）。",
+              "あげました": "不能用于别人给“我”。",
+              "くれます": "是非过去形，不能回应「買いましたか」对地图过往来源的询问。"
+            }
           },
           "14935ed6e86b621958b32eeae6ee6073ca362c1905da6cb757770635f4019f99": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "くれました": "主语是给予者「友達が」，接受者是「私に」，表示别人给“我”要用「くれました」（句意：朋友给了我地图。）。",
+              "もらいました": "（得到）和「借りました」（借来）都以接受方为主语，不能表示主语「友達が」把地图给「私に」（且日语不说「友達が私にもらいました」），授受方向相反。",
+              "借りました": "「もらいました」（得到）和「借りました」（借来）都以接受方为主语，不能表示主语「友達が」把地图给「私に」（且日语不说「友達が私にもらいました」），授受方向相反。"
+            }
           },
           "fc3ee0104b1de9de24da40fb76ee92dfacd70ef4a8228c699877b4266dae5fb5": {
             "background_glosses": [
@@ -5931,7 +6020,12 @@
                 "meaning": "我们",
                 "target_id": "word:jmdict:1311300:わたしたち:jmdict:1311300:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "くれました": "主语是给予者「先生が」，接受者是自己一方的「私たちに」，因此用「くれました」（句意：老师给了我们照片。）。",
+              "もらいました": "（得到）和「受け取りました」（收下）都以接收方为主语表示“收到”，不能表示主语「先生が」把照片送给「私たちに」。",
+              "受け取りました": "「もらいました」（得到）和「受け取りました」（收下）都以接收方为主语表示“收到”，不能表示主语「先生が」把照片送给「私たちに」。"
+            }
           },
           "4e289f59a290ebd5e93cd8ff45c1bdaf83328f6aa3393259177dfb998bbb7d2b": {
             "background_glosses": []
@@ -5968,6 +6062,9 @@
             "background_glosses": []
           },
           "7b95f33e09d9a62f891e6681418169168fb32ff75fa302dbce6ee12f4bd284c2": {
+            "background_glosses": []
+          },
+          "882813c79bfd2945119ae23d742d2ff906c4d0c541fa17578cfce5fa00f932a4": {
             "background_glosses": []
           }
         },

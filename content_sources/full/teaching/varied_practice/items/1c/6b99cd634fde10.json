@@ -74,6 +74,266 @@
                 "reviewed": true,
                 "scenario_id": "cloze_guillemet_to_double_hook"
               }
+            },
+            {
+              "prompt": "この本は（　）の本です。",
+              "task": "补全句子：这本书是关于东京、大阪、京都的书。",
+              "answer": "東京・大阪・京都",
+              "choices": [
+                "東京・大阪・京都",
+                "東京、大阪、京都",
+                "東京〜大阪〜京都",
+                "東京ー大阪ー京都"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "東京、大阪、京都": "受中文顿号习惯影响易误选「、」；日语「、」只作句内逗号，不能用来并列地名。",
+                "東京〜大阪〜京都": "波浪号「〜」只表示“从……到……”的起止范围，不能用来并列三个城市名。",
+                "東京ー大阪ー京都": "「ー」是片假名长音符，用来拉长片假名音拍，不能放在汉字词之间作并列符号。",
+                "東京・大阪・京都": "日语同类名词紧凑并列用中黑点「・」，不用中文的顿号「、」。"
+              },
+              "feedback": "この本は東京・大阪・京都の本です。\n这本书是关于东京、大阪、京都的书。\n日语同类名词紧凑并列用中黑点「・」，不用中文的顿号「、」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c4bf025851220fdd989254f5d8970278",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_nakaguro_items"
+              }
+            },
+            {
+              "prompt": "この本は（　）です。",
+              "task": "补全句子：这本书是《东京》。",
+              "answer": "『東京』",
+              "choices": [
+                "『東京』",
+                "《東京》",
+                "“東京”",
+                "【東京】"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "《東京》": "「《 》」是中文标准的书名号，现代日语规范写作中通常不使用。",
+                "“東京”": "弯双引号「“ ”」属于中文或西文习惯，日语写作不用它标注书名。",
+                "【東京】": "方头括号「【 】」多用于标题标签或栏目提示，并非日语标准书名号。",
+                "『東京』": "日语书名号用「『 』」，不用中文书名号「《 》」或弯引号「“ ”」。"
+              },
+              "feedback": "この本は『東京』です。\n这本书是《东京》。\n日语书名号用「『 』」，不用中文书名号「《 》」或弯引号「“ ”」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:feaf2edeef473cc690ad86b25c1d4bea",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_book_title_brackets"
+              }
+            },
+            {
+              "prompt": "友達：（　）",
+              "task": "补全句子：引述朋友说的话“早安”。",
+              "answer": "「おはよう」",
+              "choices": [
+                "「おはよう」",
+                "“おはよう。”",
+                "《おはよう》",
+                "‘おはよう’"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "“おはよう。”": "日语不用弯引号「“ ”」，且使用「」时末尾一般不在后引号前加句号「。」。",
+                "《おはよう》": "「《 》」是中文书名号，既不合日语排版规范也不用于引述人物说话。",
+                "‘おはよう’": "弯单引号「‘ ’」不是日语标准引号，引述对话应使用单钩括号「」。",
+                "「おはよう」": "日语用「」作引号，不用“”，且规范排版中后引号「」前通常不打「。」。"
+              },
+              "feedback": "友達：「おはよう」\n朋友：“早安”\n日语用「」作引号，不用“”，且规范排版中后引号「」前通常不打「。」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:92af8226f077fd7e361b25a6241bee5c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_speech_hook_quotes"
+              }
+            },
+            {
+              "prompt": "A：この本は何の本ですか。\nB：（　）の本です。",
+              "task": "补全句子：是东京到大阪（路线）的书。",
+              "answer": "東京〜大阪",
+              "choices": [
+                "東京〜大阪",
+                "東京ー大阪",
+                "東京・大阪",
+                "東京、大阪"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "東京ー大阪": "「ー」是片假名长音符，专用于拉长片假名元音，不能当起止范围符号使用。",
+                "東京・大阪": "中黑点「・」只表示两地名词并列，不表示“从……到……”的区间范围。",
+                "東京、大阪": "読点「、」是句内逗号，既不能表示起止范围，也不用来并列两个地名。",
+                "東京〜大阪": "起止范围用波浪号「〜」，切勿误敲片假名长音符「ー」。"
+              },
+              "feedback": "A：この本は何の本ですか。\nB：東京〜大阪の本です。\nA：这本书是什么书？\nB：是东京到大阪（路线）的书。\n起止范围用波浪号「〜」，切勿误敲片假名长音符「ー」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b46e0d02f5b18e90cb3c293cd04367b1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_wave_dash_range"
+              }
+            },
+            {
+              "prompt": "あの店は（　）の店です。",
+              "task": "选出符合日语标点规范的写法：那家店是卖书和伞的店。",
+              "answer": "本・傘",
+              "choices": [
+                "本・傘",
+                "本、傘",
+                "本〜傘",
+                "本ー傘"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "本、傘": "受中文顿号习惯影响易误选；日语「、」只作句内逗号，紧凑并列名词须用「・」。",
+                "本〜傘": "波浪号「〜」只表示起止范围，“从书到伞”不合句意，并列物品应使用中黑点「・」。",
+                "本ー傘": "长音符「ー」专用于拉长片假名元音，不能放在汉字名词之间充当并列连接符号。",
+                "本・傘": "日语无助词紧凑并列同类名词不用中文顿号「、」，须改用中黑点「・」。"
+              },
+              "feedback": "あの店は本・傘の店です。\n那家店是卖书和伞的店。\n日语无助词紧凑并列同类名词不用中文顿号「、」，须改用中黑点「・」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:82f8f4d9ebaea94909a5b68e54521616",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_dunhao_to_nakaguro"
+              }
+            },
+            {
+              "prompt": "あれは（　）の本です。",
+              "task": "选出符合日语书名号规范的写法：那本是《朋友》的书。",
+              "answer": "『ともだち』",
+              "choices": [
+                "『ともだち』",
+                "《ともだち》",
+                "“ともだち”",
+                "「ともだち。」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "《ともだち》": "双尖括号「《 》」是中文标准书名号，现代日语规范排版通常不采用这种写法。",
+                "“ともだち”": "弯双引号「“ ”」属于中文或西文习惯，日语写作既不用作引号也不用作书名号。",
+                "「ともだち。」": "单钩括号「」只用于引语而非书名，且日语规范引号末尾前通常不加句号「。」。",
+                "『ともだち』": "日语标示书名须用双钩括号「『 』」，不用中文「《 》」或弯引号「“ ”」，且引号内末尾不加「。」。"
+              },
+              "feedback": "あれは『ともだち』の本です。\n那本是《朋友》的书。\n日语标示书名须用双钩括号「『 』」，不用中文「《 》」或弯引号「“ ”」，且引号内末尾不加「。」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a479b8031fc07dd59260c811d101c8de",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_guillemet_to_double_hook"
+              }
+            },
+            {
+              "prompt": "あれは（　）の本です。",
+              "task": "选出符合日语书名号规范的写法：那本是《朋友》的书。",
+              "answer": "『ともだち』",
+              "choices": [
+                "『ともだち』",
+                "《ともだち》",
+                "“ともだち”",
+                "「ともだち。」"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "《ともだち》": "双尖括号「《 》」是中文标准书名号，现代日语规范排版通常不采用这种写法。",
+                "“ともだち”": "弯双引号「“ ”」属于中文或西文习惯，日语写作既不用作引号也不用作书名号。",
+                "「ともだち。」": "单钩括号「」只用于引语而非书名，且日语规范引号末尾前通常不加句号「。」。",
+                "『ともだち』": "日语标示书名须用双钩括号「『 』」，不用中文「《 》」或弯引号「“ ”」，且引号内末尾不加「。」。"
+              },
+              "feedback": "あれは『ともだち』の本です。\n那本是《朋友》的书。\n日语标示书名须用双钩括号「『 』」，不用中文「《 》」或弯引号「“ ”」，且引号内末尾不加「。」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a479b8031fc07dd59260c811d101c8de",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_guillemet_to_double_hook",
+                "opens_after_reviews": 2
+              }
             }
           ],
           "grammar_reorder": [
@@ -115,6 +375,160 @@
                 "scenario_id": "reorder_book_title_double_hook"
               }
             }
+          ],
+          "grammar_meaning": [
+            {
+              "prompt": "A：学生ですか。\nB：はい、私は大学の学生です。",
+              "task": "句中「、」在这句话里表达什么？",
+              "focus": "、",
+              "answer": "表示句内自然停顿，相当于中文里的逗号",
+              "choices": [
+                "表示句内自然停顿，相当于中文里的逗号",
+                "用来并列同类名词，相当于中文里的顿号",
+                "用来隔开日语词界，提醒助词前后要分开",
+                "表示话还没说完，提醒读者把前字拖长读"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "用来并列同类名词，相当于中文里的顿号": "日语并列同类名词时不打「、」，无助词紧凑并列要改用中黑点「・」。",
+                "用来隔开日语词界，提醒助词前后要分开": "日语靠汉字与假名交替自然断句，词与助词之间既不留空格也不用「、」切开。",
+                "表示话还没说完，提醒读者把前字拖长读": "「、」只负责句内逗号停顿，拖长片假名音拍用的是长音符「ー」。",
+                "表示句内自然停顿，相当于中文里的逗号": "日语「、」相当于中文的逗号，同时词与助词间不留空格。"
+              },
+              "feedback": "A：学生ですか。\nB：はい、私は大学の学生です。\nA：是学生吗？\nB：是的，我是大学的学生。\n日语「、」相当于中文的逗号，同时词与助词间不留空格。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:b9f86147662e5c32a262f4b8d9ffd627",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 14,
+                    "quote": "、"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "punct_touten_comma"
+              }
+            },
+            {
+              "prompt": "A：あの店は何の店ですか。\nB：本・傘の店です。",
+              "task": "句中「・」在这句话里表达什么？",
+              "focus": "・",
+              "answer": "紧凑并列同类名词，替代中文顿号的分列作用",
+              "choices": [
+                "紧凑并列同类名词，替代中文顿号的分列作用",
+                "表示从前项到后项的起止范围，相当于“从书到伞”",
+                "用来连接前后句的逗号停顿，相当于中文逗号",
+                "表示两个词读音需要连成一拍，类似长音符号"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示从前项到后项的起止范围，相当于“从书到伞”": "表达“从……到……”的起止范围应当使用波浪号「〜」，不是中黑点「・」。",
+                "用来连接前后句的逗号停顿，相当于中文逗号": "标示句内停顿或句间逗号停顿的是読点「、」，不是中黑点「・」。",
+                "表示两个词读音需要连成一拍，类似长音符号": "「・」是并列或分隔词项的书写标点，并不改变词语本身的音拍长度。",
+                "紧凑并列同类名词，替代中文顿号的分列作用": "并列同类名词不用「、」，不加助词紧凑并列用中黑点「・」。"
+              },
+              "feedback": "A：あの店は何の店ですか。\nB：本・傘の店です。\nA：那家店是卖什么的店？\nB：是卖书和伞的店。\n并列同类名词不用「、」，不加助词紧凑并列用中黑点「・」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d8a3c91b98c658c1e0b8e4eda04c1f8d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 18,
+                    "quote": "・"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "punct_nakaguro_list"
+              }
+            },
+            {
+              "prompt": "A：それは何の本ですか。\nB：これは『東京』です。",
+              "task": "句中「『東京』」在这句话里表达什么？",
+              "focus": "『東京』",
+              "answer": "标出书名或作品名称，对应中文书名号《东京》",
+              "choices": [
+                "标出书名或作品名称，对应中文书名号《东京》",
+                "表示直接引述人物对话，对应中文双引号“东京”",
+                "表示这是地名省略写法，需要补充为整个句子",
+                "说明这里需要重读强调，提醒对方注意该地名"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示直接引述人物对话，对应中文双引号“东京”": "直接引述人物说话内容或强调词语通常用单钩括号「」，书名才用「『 』」。",
+                "表示这是地名省略写法，需要补充为整个句子": "双钩括号「『 』」在这里标示这本书的书名，并不表示句子成分省略。",
+                "说明这里需要重读强调，提醒对方注意该地名": "前句已问「何の本ですか」，「『東京』」标明的是书名而非单纯重读地名。",
+                "标出书名或作品名称，对应中文书名号《东京》": "日语书名号用「『 』」而不是中文的「《 》」。"
+              },
+              "feedback": "A：それは何の本ですか。\nB：これは『東京』です。\nA：那是什么书？\nB：这本是《东京》。\n日语书名号用「『 』」而不是中文的「《 》」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2b07f59bbb2189153f38d3f2bee3a62b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 22,
+                    "quote": "『東京』"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "punct_double_hook_title"
+              }
+            },
+            {
+              "prompt": "A：この人は私の友達です。\nB：そうですか？　名前は「田中」ですか。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "focus": "？　",
+              "answer": "用口语疑问号「？」结句，后空一全角格接下句",
+              "choices": [
+                "用口语疑问号「？」结句，后空一全角格接下句",
+                "此处漏打了句号「。」和顿号，属于未完成半句",
+                "表示词与词之间的间隔，相当于英文的词间空格",
+                "表示正式书面提问写法，常在问号后叠打句号"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "此处漏打了句号「。」和顿号，属于未完成半句": "日语里「？」本身已算句末标点，后面不需要再补打句号「。」或顿号。",
+                "表示词与词之间的间隔，相当于英文的词间空格": "日语词间不留空格，这里的全角空格只用在「？」或「！」与下一句之间。",
+                "表示正式书面提问写法，常在问号后叠打句号": "正式书面语有「か」时多直接写「。」（如「そうですか。」），不在「？」后叠「。」。",
+                "用口语疑问号「？」结句，后空一全角格接下句": "「？」后不叠打「。」，正式排版紧接下句时常空一个全角空格。"
+              },
+              "feedback": "A：この人は私の友達です。\nB：そうですか？　名前は「田中」ですか。\nA：这个人是我的朋友。\nB：是吗？　名字叫“田中”吗？\n「？」后不叠打「。」，正式排版紧接下句时常空一个全角空格。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:4b32848228a7bcb95b1ff6b7fceb07b6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 23,
+                    "quote": "？　"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "punct_question_fullwidth_space"
+              }
+            }
           ]
         },
         "contexts": {
@@ -125,6 +539,39 @@
             "background_glosses": []
           },
           "693aeaa8ef0e04eb41d929af8677a31d3bc48cab75c2e5d9ae0c24ee67ad4d98": {
+            "background_glosses": []
+          },
+          "d9c8bed16c4d2a407efec46f0b83d85cdef5427e4b9d1e9c4fa943910a3b7e0c": {
+            "background_glosses": []
+          },
+          "f313ea7f70e58b3f1608e3946fa58d58d7cafa0e25ab53ec54fb500b8f576eec": {
+            "background_glosses": []
+          },
+          "3851c75a3bb52fdb728d53b4eb04d0a8d745c9b4b174f5f3c2fceec486b953f5": {
+            "background_glosses": []
+          },
+          "f9fd3561b4f566a65b5ef2c10b25a5b05a0f126e403bc6956a4cdd64885bead8": {
+            "background_glosses": []
+          },
+          "53dfbe981805d049eec10f5e966b775ec5d16e2665a7cbdcf944216763f30705": {
+            "background_glosses": []
+          },
+          "ce5db8b120af11900150512ded4a0e063f1627f825663e21ec500911925e72d4": {
+            "background_glosses": []
+          },
+          "c2ff41bedd5e7f7f40f73b23391e10635ed182b27d99b1e72decb40c4e0361d9": {
+            "background_glosses": []
+          },
+          "4792f8b2c8a1ed5a118c98e1e8eb083f3c1f768ed385232e2eff2fbf0bc4d0fd": {
+            "background_glosses": []
+          },
+          "8e9fe712dad2bed10db9cc79daf7eff4a6916a64d456728a148ce197ccc5c99c": {
+            "background_glosses": []
+          },
+          "e8ed5831b9e91cafb55bed6c7d54e757d2cfec2fb42a82e90bd7d395d0ffd965": {
+            "background_glosses": []
+          },
+          "aa57abbbd058cb0d1259f252078f16bae1efdf68d91f31e67289cb643481983e": {
             "background_glosses": []
           }
         }

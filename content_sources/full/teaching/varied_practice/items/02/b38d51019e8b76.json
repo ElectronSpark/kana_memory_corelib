@@ -733,6 +733,79 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "静か",
+              "task": "本课义项：安静。写出本课所学的假名读法。",
+              "answer": "しずか",
+              "accepted_answers": [
+                "しずか"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "静か：しずか。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:b933fc23f5ae70f3d46bb16a7cbb9b36",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "静か"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "図書館では静かに話します。",
+              "task": "只写句中「静か」在本课中的假名读法，不必写整句。",
+              "answer": "しずか",
+              "accepted_answers": [
+                "しずか"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "静か：しずか。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:5e52f90358b2becf6aaeeb7e26a511c8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "静か"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:particle_de:location",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -2507,6 +2580,51 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "この図書館はいつも（　）です。",
+              "task": "补全句子：这个图书馆总是很安静。",
+              "answer": "静か",
+              "accepted_answers": [
+                "静か",
+                "しずか"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "この図書館はいつも静かです。\n这个图书馆总是很安静。\n「静か」读しずか，安静。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:43253cdcf8287a75fe7a43bbb865c6e2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
             }
           ],
           "vocab_orthography": [
@@ -3395,6 +3513,82 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "安静",
+              "choices": [
+                "安静",
+                "道路；路",
+                "机场",
+                "飞机"
+              ],
+              "feedback": "这个房间很安静。\nな形容词。静かな＋名词；静かに＋动词表示安静地做。",
+              "audio_text": "しずか",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "安静": "录音播放的是「静か（しずか）」，在本课中意为「安静」。",
+                "道路；路": "「道路；路」在日语里读作「道（みち）」，不是录音播放的「しずか」。",
+                "机场": "「机场」在日语里读作「空港（くうこう）」，不是录音播放的「しずか」。",
+                "飞机": "「飞机」在日语里读作「飛行機（ひこうき）」，不是录音播放的「しずか」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:c50477f0be469f1352bb8f19bcdbbef3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "安静",
+              "choices": [
+                "安静",
+                "道路；路",
+                "机场",
+                "飞机"
+              ],
+              "feedback": "这个房间很安静。\nな形容词。静かな＋名词；静かに＋动词表示安静地做。",
+              "audio_text": "しずか",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:c50477f0be469f1352bb8f19bcdbbef3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -3682,6 +3876,27 @@
           },
           "69309cdd6cb66858e6ab57a82b1f36b20804d37f436e8f4d737b4a932f493db1": {
             "background_glosses": []
+          },
+          "f9d5f0011b0fbbb6a6e305fd1bc7e7d273da8e3ba332b9e1ded2fdb3b8e293d8": {
+            "background_glosses": []
+          },
+          "46bd86d0aeb68d599f6e012721a03ac7c6dad7744d19530299f04a24e4291a28": {
+            "background_glosses": []
+          },
+          "bc4c4379d183c81be2a7ad58214e4f2dce36e63912a94097db6b77302b3f8acb": {
+            "background_glosses": []
+          },
+          "92578265f83078d44d6ad6d7b5b510565c4abd35734d6e68f32aa8cd1fb1b17c": {
+            "background_glosses": []
+          },
+          "51d933fff441c3b2823d1800aa8c2f77e79ddffa4c18dda71c8148a4f2953fbc": {
+            "background_glosses": [],
+            "option_notes": {
+              "安静": "录音播放的是「静か（しずか）」，在本课中意为「安静」。",
+              "道路；路": "在日语里读作「道（みち）」，不是录音播放的「しずか」。",
+              "机场": "在日语里读作「空港（くうこう）」，不是录音播放的「しずか」。",
+              "飞机": "在日语里读作「飛行機（ひこうき）」，不是录音播放的「しずか」。"
+            }
           }
         }
       }

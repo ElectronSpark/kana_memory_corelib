@@ -922,6 +922,90 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "A：ごちそうさま。\nB：え、もう？",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "吃好了",
+              "choices": [
+                "吃好了",
+                "再来一碗",
+                "开动了",
+                "好烫"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：ごちそうさま。\nB：え、もう？\nA：吃好了。B：诶，这么快？\nごちそうさま 是吃完饭的随意说法。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:d1a73b293b12ac6fc735c0c1a44d2759",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "quote": "ごちそうさま"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "ごちそうさま！",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "他吃完了，在道谢",
+              "choices": [
+                "他吃完了，在道谢",
+                "他想再吃一碗",
+                "他刚准备开始吃",
+                "他觉得饭太烫"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "ごちそうさま！\n吃好了！\nごちそうさま 是吃完后的道谢。准备开吃说いただきます。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:e35266d550b216116b143b216028eb88",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "ごちそうさま"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cooking_home"
+              }
             }
           ],
           "vocab_recall": [
@@ -962,6 +1046,115 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "我吃好了（随便）",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "ごちそうさま",
+              "accepted_answers": [
+                "ごちそうさま",
+                "ごちそうさま"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "ごちそうさま（ごちそうさま）\n寒暄语。「ごちそうさま」在吃完饭时说，表示“我吃好了、谢谢款待”，是家人朋友间的随便说法；礼貌形式是「ごちそうさまでした」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:5df37da450f48576cba1bd2a3798333b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "我吃好了（随便）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "我吃好了（随便）",
+              "choices": [
+                "我吃好了（随便）",
+                "好吃；好喝；味道好",
+                "喜欢",
+                "方便；便利"
+              ],
+              "feedback": "我吃好了，蛋糕也很好吃。\n寒暄语。「ごちそうさま」在吃完饭时说，表示“我吃好了、谢谢款待”，是家人朋友间的随便说法；礼貌形式是「ごちそうさまでした」。",
+              "audio_text": "ごちそうさま",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "我吃好了（随便）": "录音播放的是「ごちそうさま」，在本课中意为「我吃好了（随便）」。",
+                "好吃；好喝；味道好": "「好吃；好喝；味道好」在日语里读作「おいしい」，不是录音播放的「ごちそうさま」。",
+                "喜欢": "「喜欢」在日语里读作「好き（すき）」，不是录音播放的「ごちそうさま」。",
+                "方便；便利": "「方便；便利」在日语里读作「便利（べんり）」，不是录音播放的「ごちそうさま」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:bd71e53b2387e2d4580d6c6a622d5d25",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "我吃好了（随便）",
+              "choices": [
+                "我吃好了（随便）",
+                "好吃；好喝；味道好",
+                "喜欢",
+                "方便；便利"
+              ],
+              "feedback": "我吃好了，蛋糕也很好吃。\n寒暄语。「ごちそうさま」在吃完饭时说，表示“我吃好了、谢谢款待”，是家人朋友间的随便说法；礼貌形式是「ごちそうさまでした」。",
+              "audio_text": "ごちそうさま",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:bd71e53b2387e2d4580d6c6a622d5d25",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ]
@@ -1071,6 +1264,39 @@
           },
           "959295a37901a03da86483b9ff48178f4bc7bd19388938d4d408ca1b4b9e91f6": {
             "background_glosses": []
+          },
+          "f2fe7099172c72ce0fe5d923da2c3e90fca8a1288727beb3944b58c3c9fdb681": {
+            "background_glosses": []
+          },
+          "c8adf56284d925eefa97b55b6ae15f0246230e96e52a4a5cd8cbbbabf2a70f59": {
+            "background_glosses": []
+          },
+          "d202912ffe4d34d212563f2f245159405ac17a427ca80f84b58cdacfe94860e1": {
+            "background_glosses": [],
+            "option_notes": {
+              "我吃好了（随便）": "录音播放的是「ごちそうさま」，在本课中意为「我吃好了（随便）」。",
+              "好吃；好喝；味道好": "在日语里读作「おいしい」，不是录音播放的「ごちそうさま」。",
+              "喜欢": "在日语里读作「好き（すき）」，不是录音播放的「ごちそうさま」。",
+              "方便；便利": "在日语里读作「便利（べんり）」，不是录音播放的「ごちそうさま」。"
+            }
+          },
+          "4bc0c6167ff2c197fcfda8548deef452dfd9286498fab271ca4ae46c33e707b9": {
+            "background_glosses": [],
+            "option_notes": {
+              "吃好了": "句中 A 放下碗筷说「ごちそうさま」，是饭后表达感谢的随意说法，意为“吃好了”。",
+              "再来一碗": "想要添饭常说「おかわり」，而不是饭后结束用餐的「ごちそうさま」。",
+              "开动了": "饭前准备动筷时说「いただきます」，与饭后的「ごちそうさま」时机正好相反。",
+              "好烫": "食物烫口应说「熱い（あつい）」，并非用餐结束的寒暄语。"
+            }
+          },
+          "802b693cc373610da1dcf488eac0643e08060faf12c3004e9def937264366c1c": {
+            "background_glosses": [],
+            "option_notes": {
+              "他吃完了，在道谢": "日语「ごちそうさま」是用餐完毕后对做饭或款待者的道谢，说明弟弟吃完了在感谢你。",
+              "他想再吃一碗": "想添饭应说「おかわり」，说「ごちそうさま」意味着已经吃完不再吃了。",
+              "他刚准备开始吃": "饭前开吃时说「いただきます」，「ごちそうさま」专用于饭后。",
+              "他觉得饭太烫": "表达太烫用「熱い（あつい）」，与饭后感谢用语无关。"
+            }
           }
         },
         "history": {

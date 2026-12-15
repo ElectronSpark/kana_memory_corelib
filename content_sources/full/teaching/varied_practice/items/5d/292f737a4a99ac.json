@@ -955,6 +955,125 @@
                 "reviewed": true,
                 "scenario_id": "sightseeing"
               }
+            },
+            {
+              "prompt": "私は山田です。医者です。",
+              "task": "句中「私は」在这里表达什么？",
+              "answer": "先提出“我”作话题，再介绍自己",
+              "choices": [
+                "先提出“我”作话题，再介绍自己",
+                "回答“哪位是山田”，指出就是我",
+                "和别人对比：别人不是医生，我是",
+                "表示“我”是某个动作的对象"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "私は山田です。医者です。\n我是山田，是医生。\n初次见面主动介绍自己，先用「私は」提出“我”这个话题，再说明名字和职业；「私が山田です」是在对方问“哪位是山田？”时才用，用が指出要找的人。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3e3966677a60c31ee642d1a1f5254e52",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "私は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：田中さんの仕事は何ですか。\nB：私は学校の先生です。",
+              "task": "B 的「私は」在这里表达什么？",
+              "answer": "“我”是已知话题，重点是后面的职业",
+              "choices": [
+                "“我”是已知话题，重点是后面的职业",
+                "A问谁是老师，B指出就是自己",
+                "B在和别人对比，只有自己是老师",
+                "“我”是“教”这个动作的对象"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：田中さんの仕事は何ですか。\nB：私は学校の先生です。\nA：田中，你做什么工作？B：我是学校的老师。\nA问的是职业，“我”是双方都知道的话题，用「私は」提出，新信息在后面的「学校の先生」；如果A问的是“谁是老师？”，才用「私が先生です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:eafecdca5d988ca61900c20b2a87caf8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 20,
+                    "quote": "私は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：犬はどこにいますか。\nB：犬は今、庭にいます。",
+              "task": "B 的「犬は」在这里表达什么？",
+              "answer": "狗是A问到的已知话题，B说明它在哪儿",
+              "choices": [
+                "狗是A问到的已知话题，B说明它在哪儿",
+                "B发现院子里有狗，把这个新消息告诉A",
+                "B在对比：狗在院子里，别的动物不在",
+                "狗是B正要到院子里去找的东西"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：犬はどこにいますか。\nB：犬は今、庭にいます。\nA：狗在哪儿？B：狗现在在院子里。\nA已经问到“狗”，它是已知话题，用「犬は」提出，再说明位置；把新发现的事物告诉对方时才用が，例如「部屋に犬がいます」（屋里有一只狗）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:348b70b642b4a03a2ebb3f2ca809915b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 17,
+                    "quote": "犬は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:question:ka",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1436130:にわ:jmdict:1436130:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2689,6 +2808,142 @@
                 "reviewed": true,
                 "scenario_id": "sightseeing"
               }
+            },
+            {
+              "prompt": "山田（　）先生です。",
+              "task": "补全句子：山田是老师。",
+              "answer": "は",
+              "accepted_answers": [
+                "は"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "山田は先生です。\n山田是老师。\n「は」提出要说的人（山田），后面再说明他的身份。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:099397999c17756727fa5b562d44ef53",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "はじめまして。私（　）李です。",
+              "task": "补全句子：初次见面，我姓李。",
+              "answer": "は",
+              "accepted_answers": [
+                "は"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "はじめまして。私は李です。\n初次见面，我姓李。\n主动介绍自己时，“我”是话题，用「私は」；「私が李です」是在对方问“哪位是李？”时的回答，用在开头的自我介绍里不自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:5b909a49745849d9830a62e5140d327c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1625780:はじめまして:jmdict:1625780:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "この町（　）静かです。",
+              "task": "补全句子：这座城镇很安静。",
+              "answer": "は",
+              "choices": [
+                "は",
+                "を",
+                "の"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "この町は静かです。\n这座城镇很安静。\n用「は」把「この町」提作话题，再说明它很安静。「を」标示他动词宾语，不能接在状态谓语「静かです」前；「の」用于连接两个名词表修饰，而这里的「静か」直接作谓语，不能用「の」连接。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:bab50666a1728db76673263a69d7877a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "私（　）学生です。",
+              "task": "补全句子：我是学生。",
+              "answer": "は",
+              "choices": [
+                "は",
+                "に",
+                "で"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "私は学生です。\n我是学生。\n用「は」提出话题「私」，再用「学生です」说明身份。「に」标示目的地、时间或对象，「で」标示场所或手段，都不能在「です」判断句中提示主语话题。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8c62c9eef167758535d0c5a7fada5594",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 4,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_reorder": [
@@ -3774,6 +4029,51 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "兄（　）大学の先生です。",
+              "task": "补全句子：我哥哥是大学老师。",
+              "answer": "は",
+              "accepted_answers": [
+                "は"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "兄は大学の先生です。\n我哥哥是大学老师。\n介绍哥哥的身份，“哥哥”是话题，用「は」；这里不是回答“谁是大学老师？”，所以不用「が」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:ee2563b55915b5ca1b3752b8c437751c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "兄（　）大学の先生です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:topic:wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "self_intro"
+              }
             }
           ]
         },
@@ -4204,25 +4504,55 @@
             ]
           },
           "eb92850a03731ca1f0ef1bfd9fa9775f2a0c6d46a15c24d350a529520da6a87a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "父は医者です。": "A：你爸爸做什么工作？B：我爸爸是医生（句意：B：父は医者です。）。",
+              "父が医者です。": "接续或词形不符合「は：提示话题」（先提出谈论对象，再作说明），此处正确形式为「父は医者です。」。",
+              "医者が父です。": "接续或词形不符合「は：提示话题」（先提出谈论对象，再作说明），此处正确形式为「父は医者です。」。"
+            }
           },
           "a473283d2fdc347410488007d660f5010b7896c8ef3f65f69b461c0d107a0d7b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "は": "初次见面主动自我介绍时，用「は」提出话题「私」，再说明名字（句意：我是田中，是大学生。）。",
+              "が": "会把焦点放在「私」上，变成回答“哪位是田中？”时的“我才是田中”。",
+              "を": "标示他动词宾语，不能用于「です」判断句。"
+            }
           },
           "1a4e6e823f72e923d699b0596dbdfc86de3a156e8c76c6fdc9df00709a41f29e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "は": "前一句已经介绍了奶奶，接着说明她的情况时，已知对象「祖母」用「は」提示为话题（句意：这是我奶奶。奶奶身体很好。）。",
+              "が": "用于突出新信息主语（如回答“谁身体很好？”），不符合顺承介绍的语境。",
+              "を": "标示动作对象，不能用在形容词或形容动词谓语句中。"
+            }
           },
           "b7360a282edf16a9fe00b5a8dfb07dda10534f5a2ab1c09e206dc3f6f45662ca": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "は": "A：你好，我是铃木（句意：B：こんにちは。名前は高橋です。）。",
+              "を": "提示他动词的动作对象，不能用于「です」判断句。",
+              "で": "表示场所、工具或原因等，不能提示判断句的话题。"
+            }
           },
           "9883c80eee7600fa5344be0f790c64dd2f8e69cf187a603734b4d091e8e3bf09": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "は": "第二句切换到新话题「先生」，用「は」提出后再说明是高木老师（句意：我姓李。老师是高木老师。）。",
+              "を": "标示他动词宾语，不能用于「です」判断句。",
+              "で": "表示场所或方式等，不能用来提示判断句的话题。"
+            }
           },
           "716d507e4b5c9983d7dc1ce6938863be07f6312c15fa5febb346a5c88f8d6c09": {
             "background_glosses": []
           },
           "569cd73eb538c8b324e30fadc985377e5a58e55ba8b2c30abb566fd1157d454f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "は": "用「は」提出谈论对象「鈴木さん」，再用「先生です」说明身份（句意：铃木是老师。）。",
+              "を": "标示他动词宾语，「に」标示存在位置、目的地或对象，都不能在「です」判断句中提示话题。",
+              "に": "「を」标示他动词宾语，「に」标示存在位置、目的地或对象，都不能在「です」判断句中提示话题。"
+            }
           },
           "c6fa735b4094601c5475eca60d0da2396faee1738990c2192723d36286d5d2be": {
             "background_glosses": [
@@ -4279,7 +4609,123 @@
                 "reading": "くじ",
                 "meaning": "九点"
               }
+            ],
+            "option_notes": {
+              "は": "用「は」把已知对象「この店」提作话题，再说明它几点开门（句意：这家店九点开门。）。",
+              "を": "提示他动词的动作对象，而这里表示“（店门）开”的自动词不接「を」。",
+              "へ": "表移动方向，不能搭配非移动动词「開きます」。"
+            }
+          },
+          "8538903adc4bd97aa72b0cba8a2ef30d00c7125d4baf072653ff497fa8ce9daa": {
+            "background_glosses": [],
+            "option_notes": {
+              "先提出“我”作话题，再介绍自己": "初次见面主动介绍自己时，用「私は」提出话题“我”，再说明姓名和职业。",
+              "回答“哪位是山田”，指出就是我": "回答“哪位是山田”并指出新信息焦点时要用「私が山田です」，而非「私は」。",
+              "和别人对比：别人不是医生，我是": "题干语境是主动自我介绍，句中没有对比对象，这里的「は」是中性话题提示。",
+              "表示“我”是某个动作的对象": "标示动作对象通常用助词「を」或「に」，且本句是名词判断句并无动作动词。"
+            }
+          },
+          "c01c5b72e397f663afdfda66e89591689168b745448d6eb1be98dd503286a1a6": {
+            "background_glosses": [],
+            "option_notes": {
+              "“我”是已知话题，重点是后面的职业": "A已经问到田中的工作，“我”是已知话题，用「私は」引出后文的新信息“学校老师”。",
+              "A问谁是老师，B指出就是自己": "A问的是「仕事は何ですか」（做什么工作）而非“谁是老师”，因此不用焦点助词「が」。",
+              "B在和别人对比，只有自己是老师": "对话只问B一个人的职业，没有对比语境，也不是为了强调“只有自己”。",
+              "“我”是“教”这个动作的对象": "句中是名词句「先生です」，既没有动词“教”，「は」也不标示动作对象。"
+            }
+          },
+          "6b8f84cf59b965039e626bc2ff768a9d4f0d88a9ebcdd8bbc3283ca5218782fd": {
+            "background_glosses": [],
+            "option_notes": {
+              "狗是A问到的已知话题，B说明它在哪儿": "A前句刚提过“狗”，因此狗已成为已知话题，B用「犬は」承接再说明其位置。",
+              "B发现院子里有狗，把这个新消息告诉A": "汇报新发现的存在事物才用「庭に犬がいます」，而这里狗是A早已问到的对象。",
+              "B在对比：狗在院子里，别的动物不在": "语境只是直接回答狗在哪里，并未提及其他动物作对比。",
+              "狗是B正要到院子里去找的东西": "原句谓语是「います」（在），表示存在而非“去找”，「は」也不是宾语助词。"
+            }
+          },
+          "2f0ba775899214ae6201cf4397c459c7e916b4169c37dd0eb49cc750b9783ebb": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "山田",
+                "reading": "やまだ",
+                "meaning": "山田（姓）"
+              }
             ]
+          },
+          "6c8bfbc778fe6424f6982c4a651a94be74dff004ba18dc6030d0d62bee5bab46": {
+            "background_glosses": [
+              {
+                "start": 11,
+                "end": 12,
+                "surface": "李",
+                "reading": "り",
+                "meaning": "李（姓）"
+              }
+            ]
+          },
+          "b9da6d3462249c8da85bd29c5d3be254dcf9804f346d2e3dd5611ed76e2508cf": {
+            "background_glosses": [
+              {
+                "start": 2,
+                "end": 3,
+                "surface": "町",
+                "reading": "まち",
+                "meaning": "城镇",
+                "target_id": "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+              },
+              {
+                "start": 6,
+                "end": 8,
+                "surface": "静か",
+                "reading": "しずか",
+                "meaning": "安静",
+                "target_id": "word:jmdict:1381820:しずか:jmdict:1381820:sense:1"
+              }
+            ],
+            "option_notes": {
+              "は": "用「は」把「この町」提作话题，再说明它很安静（句意：这座城镇很安静。）。",
+              "を": "标示他动词宾语，不能接在状态谓语「静かです」前。",
+              "の": "用于连接两个名词表修饰，而这里的「静か」直接作谓语，不能用「の」连接。"
+            }
+          },
+          "59229db7e9620cf79589965a7b07530c35498762b45d0d0e9fd7097bf92b1691": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 1,
+                "surface": "私",
+                "reading": "わたし",
+                "meaning": "我",
+                "target_id": "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+              }
+            ],
+            "option_notes": {
+              "は": "用「は」提出话题「私」，再用「学生です」说明身份（句意：我是学生。）。",
+              "に": "标示目的地、时间或对象，「で」标示场所或手段，都不能在「です」判断句中提示主语话题。",
+              "で": "「に」标示目的地、时间或对象，「で」标示场所或手段，都不能在「です」判断句中提示主语话题。"
+            }
+          },
+          "031a9116c4c256d5b381717e004be0b0af497c824caabdd5bd0d1ad20b615582": {
+            "background_glosses": []
+          },
+          "f0e814f6c786a1e8541a11ec920d958271c4569203b99bf779a434261286cfb2": {
+            "background_glosses": [],
+            "option_notes": {
+              "は": "A：这位是田中，是老师（句意：B：いいえ、先生は山本先生です。）。",
+              "を": "标示动作宾语，「に」标示时间点、目的地或动作对象，都不能提示「です」判断句的话题。",
+              "に": "「を」标示动作宾语，「に」标示时间点、目的地或动作对象，都不能提示「です」判断句的话题。"
+            }
+          },
+          "5d11fe52de3d69892f851261911e7702a6f295007f244b7916bac237ac5e0a82": {
+            "background_glosses": [],
+            "option_notes": {
+              "B接过“老师”话题，说是林老师": "B用「先生は」接过A刚提到的“老师”话题，再补充说明老师是林老师。不符合句意。（句意：A：那位是老师。B：老师是林老师）。",
+              "B反问A想找哪一位老师": "此项误作“反问”，而句中「先生は」在本句中表达「B接过“老师”话题，说是林老师」（句意：A：那位是老师。B：老师是林老师）。",
+              "B说林老师现在正在别的教室上课": "此项误作“去向”，而句中「先生は」在本句中表达「B接过“老师”话题，说是林老师」（句意：A：那位是老师。B：老师是林老师）。",
+              "B表示这群人都归林老师管": "此项误作“管辖关系”，而句中「先生は」在本句中表达「B接过“老师”话题，说是林老师」（句意：A：那位是老师。B：老师是林老师）。"
+            }
           }
         },
         "history": {

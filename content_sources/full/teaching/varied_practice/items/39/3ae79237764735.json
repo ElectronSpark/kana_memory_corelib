@@ -568,6 +568,99 @@
                 "reviewed": true,
                 "scenario_id": "please_return_umbrella_tomorrow"
               }
+            },
+            {
+              "prompt": "図書館に本を（　）。",
+              "task": "填入表示“归还”的本课单词。",
+              "answer": "返す",
+              "choices": [
+                "返す",
+                "音",
+                "顔",
+                "病気"
+              ],
+              "feedback": "図書館に本を返す。\n把书还给图书馆。",
+              "safe": false,
+              "option_notes": {
+                "音": "意思是“声音”，是名词，不能接在「本を」后面作谓语。",
+                "顔": "意思是“脸”，是名词，无法表达把书还给图书馆。",
+                "病気": "意思是“生病”，不是还书的动作动词。",
+                "返す": "「返す（かえす）」表示“归还”，填入句中正合“把书还给图书馆”的语境与搭配。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:e1daaf5cc21b59d3f83994651ed7f75d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1217730:かお:jmdict:1217730:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1490230:びょうき:jmdict:1490230:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1576900:おと:jmdict:1576900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "友達にお金を（　）。",
+              "task": "填入表示“归还”的本课单词。",
+              "answer": "返す",
+              "choices": [
+                "返す",
+                "病気",
+                "安全",
+                "見る"
+              ],
+              "feedback": "友達にお金を返す。\n把钱还给朋友。",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "返す": "此处应填入「返す（かえす）」（归还）：把钱还给朋友。",
+                "病気": "「病気（びょうき）」意为「疾病；生病」，填入此处不符合句意。",
+                "安全": "「安全（あんぜん）」意为「安全」，填入此处不符合句意。",
+                "見る": "「見る（みる）」意为「看；观看」，填入此处不符合句意。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:5eceec52e7b92b1b9354d605815915df",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1001820:おかね:jmdict:1001820:sense:1",
+                  "word:jmdict:1153930:あんぜん:jmdict:1153930:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1490230:びょうき:jmdict:1490230:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_meaning": [
@@ -781,6 +874,98 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "昨日、田中さんに傘をかえしました。",
+              "task": "句中「かえしました」对应本课的哪个意思？",
+              "answer": "归还",
+              "choices": [
+                "归还",
+                "洗",
+                "付（钱）；支付",
+                "找；寻找"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "洗": "这是动词「洗う（あらう）」的意思，不是把东西还给别人。",
+                "付（钱）；支付": "这是动词「払う（はらう）」的意思，通常用于付款而非还伞。",
+                "找；寻找": "这是动词「探す（さがす）」的意思，不接「田中さんに」表示还伞。",
+                "归还": "句中「返す（かえす）」表示“归还”（句意：昨日、田中さんに傘を返しました）。"
+              },
+              "feedback": "昨日、田中さんに傘を返しました。\n昨天把伞还给了田中。\n「かえしました」是「返す」的礼貌过去式，表示归还。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:90e534aeb8b71feda362715325c6dc83",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "quote": "かえしました"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "return_umbrella_tanaka"
+              }
+            },
+            {
+              "prompt": "明日、友達にこの本をかえします。",
+              "task": "句中「かえします」对应本课的哪个意思？",
+              "answer": "归还",
+              "choices": [
+                "归还",
+                "脱（衣服、鞋等）",
+                "决定",
+                "记住"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "脱（衣服、鞋等）": "这是动词「脱ぐ（ぬぐ）」的意思，用于衣物或鞋子。",
+                "决定": "这是动词「決める（きめる）」的意思，不表示还给别人东西。",
+                "记住": "这是动词「覚える（おぼえる）」的意思，指记忆或掌握。",
+                "归还": "句中「返す（かえす）」表示“归还”（句意：明日、友達にこの本を返します）。"
+              },
+              "feedback": "明日、友達にこの本を返します。\n明天把这本书还给朋友。\n「かえします」是「返す」的礼貌体，表示归还。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:1d97252084db19a456ada7104d455ae6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 15,
+                    "quote": "かえします"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "return_book_tomorrow"
+              }
             }
           ],
           "vocab_reading": [
@@ -902,6 +1087,77 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "返す",
+              "task": "本课义项：归还。写出本课所学的假名读法。",
+              "answer": "かえす",
+              "accepted_answers": [
+                "かえす"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "返す：かえす。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:4b029e4f4787c4357c245abf1b60ab19",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "返す"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "友達にお金を返す。",
+              "task": "只写句中「返す」在本课中的假名读法，不必写整句。",
+              "answer": "かえす",
+              "accepted_answers": [
+                "かえす"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "返す：かえす。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:25aec3292ed0bfa6b90db8a469dd464f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 8,
+                    "quote": "返す"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1001820:おかね:jmdict:1001820:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -925,6 +1181,115 @@
                     "start": 0,
                     "end": 2,
                     "quote": "返す"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "归还\n把钱还给朋友。",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "返す",
+              "accepted_answers": [
+                "返す",
+                "かえす"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "返す（かえす）\n五段他动词。「友達に本を返す」表示“把书还给朋友”，对象用に、东西用を；礼貌形「返します」，て形「返して」；与「帰る」“回去”同音。本课不学“翻过来”“回话”的义项。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:32dab6da90e80ef42a0f78a12c091826",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "归还"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "归还",
+              "choices": [
+                "归还",
+                "声音；声响",
+                "脸",
+                "疾病；生病"
+              ],
+              "feedback": "把书还给图书馆。\n五段他动词。「図書館に本を返す」表示“把书还给图书馆”，对象用「に」、东西用「を」；礼貌形「返します」，て形「返して」；与「帰る」（かえる）词头同读 かえ、汉字与词义不同：「返す」是把物品归还他人，「帰る」是人回到某处。本课不学“翻过来”“回话”的义项。",
+              "audio_text": "かえす",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "归还": "录音播放的是「返す（かえす）」，在本课中意为「归还」。",
+                "声音；声响": "「声音；声响」在日语里读作「音（おと）」，不是录音播放的「かえす」。",
+                "脸": "「脸」在日语里读作「顔（かお）」，不是录音播放的「かえす」。",
+                "疾病；生病": "「疾病；生病」在日语里读作「病気（びょうき）」，不是录音播放的「かえす」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:27f2d82375846c3a2eff6759cc7fd3b3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "归还",
+              "choices": [
+                "归还",
+                "声音；声响",
+                "脸",
+                "疾病；生病"
+              ],
+              "feedback": "把书还给图书馆。\n五段他动词。「図書館に本を返す」表示“把书还给图书馆”，对象用「に」、东西用「を」；礼貌形「返します」，て形「返して」；与「帰る」（かえる）词头同读 かえ、汉字与词义不同：「返す」是把物品归还他人，「帰る」是人回到某处。本课不学“翻过来”“回话”的义项。",
+              "audio_text": "かえす",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:27f2d82375846c3a2eff6759cc7fd3b3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -1003,6 +1368,39 @@
           },
           "62adc2fc5c9f35159ac9faea4bd1830f8112c1d274c5774135298d9e9b34c7ba": {
             "background_glosses": []
+          },
+          "cd4ae7de7630164d1c9154f0bacb051698cb0254bce8615921e530978baa572d": {
+            "background_glosses": []
+          },
+          "2e1790fc7caa42eb1b7a360476f7f5d89f0c5a08d126cdcbcf4e4b61625b5dc4": {
+            "background_glosses": []
+          },
+          "37f6f6968438c0c5f960158ceaa4ccb230bba395323d5aeda7d998121a283b01": {
+            "background_glosses": []
+          },
+          "be0a723cf7866e59ed6c5748949029cac9fb7ee8298670853b42cae179d59829": {
+            "background_glosses": []
+          },
+          "ccb4ccaaea39c4d7b9cea9caefdf610217a052e67acf35cf42ba85d2c8476cd1": {
+            "background_glosses": []
+          },
+          "59ef0194148b26ef9d1b487e26a97edfbd2522bfc8869a4f4b307a0f5cbc7d91": {
+            "background_glosses": []
+          },
+          "0514f60a03e81d0434fe3b19b7655bda1fa0a0df223a11b2385b7caf38688774": {
+            "background_glosses": []
+          },
+          "cd4d9166e98d55d76856c04cb867bd77cddcb6a8071dcebc0464b44d0af37082": {
+            "background_glosses": []
+          },
+          "384ce8d7aadf7b2dd5267ff63f22cfa38be7216d6e7f87fed2f87922ca3b50a5": {
+            "background_glosses": [],
+            "option_notes": {
+              "归还": "录音播放的是「返す（かえす）」，在本课中意为「归还」。",
+              "声音；声响": "在日语里读作「音（おと）」，不是录音播放的「かえす」。",
+              "脸": "在日语里读作「顔（かお）」，不是录音播放的「かえす」。",
+              "疾病；生病": "在日语里读作「病気（びょうき）」，不是录音播放的「かえす」。"
+            }
           }
         },
         "history": {

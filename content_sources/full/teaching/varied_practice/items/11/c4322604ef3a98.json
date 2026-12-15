@@ -3360,6 +3360,41 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "午後、駅（　）行きます。",
+              "task": "补全句子：下午去车站。",
+              "answer": "に／へ",
+              "choices": [
+                "に／へ",
+                "を",
+                "と"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "午後、駅に／へ行きます。\n下午去车站。\n「駅」是「行きます」前往的地点，用「に／へ」标明移动目标或方向。\n「を」标动作对象或离开、经过处，不标去往的目的地；「と」表共同行动的同伴（“和……”），车站不是同伴。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8e64a9e49a1d3acc89190c75302ff21f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1268990:ごご:jmdict:1268990:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_reorder": [
@@ -5627,6 +5662,56 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "asking_way"
               }
+            },
+            {
+              "prompt": "交番で地図を見ます。",
+              "task": "把「地図を見ます」换成「行きます」（注意调整助词），写出改后的整句。",
+              "answer": "交番に行きます",
+              "accepted_answers": [
+                "交番に行きます",
+                "交番へ行きます",
+                "こうばんにいきます",
+                "こうばんへいきます",
+                "交番にいきます",
+                "こうばんに行きます",
+                "交番へいきます",
+                "こうばんへ行きます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "交番に行きます。\n去派出所。\n「交番で地図を見ます」的で表示看地图的地点；换成移动动词「行きます」，目的地要改用に或へ。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:4748a0011a193ef9d5a79abccad2adb3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "交番で地図を見ます。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1272500:こうばん:jmdict:1272500:sense:1",
+                  "word:jmdict:1421290:ちず:jmdict:1421290:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "asking_way"
+              }
             }
           ]
         },
@@ -6064,28 +6149,67 @@
             ]
           },
           "f0cfe51ee0d46c548be48217cfaa90665529ca33df6952e92db1a672f7feecb8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に／へ": "「北海道」是移动动词「行きました」前往的目的地，用「に／へ」标明目标或方向都正确（句意：老师去了北海道。）。",
+              "を": "标动作对象（接移动动词只表离开或经过处），不标去的目的地。",
+              "で": "表动作场所或交通工具。",
+              "が": "标主语，会把北海道当成“去的人”。"
+            }
           },
           "4a63fdcbbc4c29f6e474a8013501e346ab190ab4da6b400e3f694066d44fca91": {
             "background_glosses": []
           },
           "0a296b788574dbea1c81f2ccc6e27e48422276f8f10d7eb10d7de71749ec2d05": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に／へ": "表示去往「東京駅」这一目的地或方向时，「行きます」前用「に／へ」都自然正确（句意：我去东京站。）。",
+              "で": "表动作进行的场所或交通工具，不标去处。",
+              "を": "不标「行く」的目的地。",
+              "が": "标主语，不能标前往的车站。"
+            }
           },
           "d86d4e00ca63d47d5d3a3f27402e79e0e62bc19a8ac4911d3986d9f0fcbfe92d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に／へ": "前半句「行って」是移动动词，「海」是去的目的地，因此用「に／へ」标明去处（句意：周末去了海边，拍了照片。）。",
+              "で": "表动作发生的场所（若直接修饰拍照才说「海で写真を撮る」），不能标「行く」的目的地。",
+              "を": "不标去处。",
+              "が": "标主语。"
+            }
           },
           "7a16278228c8459f6052bdaa486a3ab42bcd9d9db6764a85d14baa5c8d2abda1": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に／へ": "「帰ります」是移动动词，回到的目的地「東京」用「に／へ」标明（句意：坐下一班电车回东京。）。",
+              "を": "不标回去的目的地。",
+              "で": "在前文「電車で」中已表交通手段，接在「東京」后不能表归处。",
+              "が": "标主语，不能标目的地。"
+            }
           },
           "546fc871c8735803b2dfff3879e182486e955ee50d578c93378989ac06d66822": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に／へ": "「病院」是「行きます」前往的目的地，用「に／へ」标明目标或方向都正确（句意：有点发烧，所以去医院。）。",
+              "で": "表动作发生的场所（如在医院看病），不能标「行く」的目的地。",
+              "を": "标动作对象或经过、离开处，不能标去往的医院。"
+            }
           },
           "2acfb4e718db3084ecd11bdf30d90eca98c4c0d0cab06b1104087a378be856d4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "へ": "「名古屋」是「行きました」前往的地方，用「へ」标明移动方向（助词「へ」读作え）（句意：他去了名古屋。）。",
+              "を": "标动作对象或离开、经过的场所，不能标「行く」的目的地。",
+              "が": "标主语，填进去会变成“名古屋去了”。"
+            }
           },
           "8d00b36b09b8f308d7df255571cc60cd170ce2ebf6695f230713563eee11ad80": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "「横浜」是移动动词「来ました」抵达的目的地，用「に」标明目标地点（句意：老师来到了横滨。）。",
+              "を": "不标「来ました」的目的地。",
+              "で": "表动作进行的场所或交通工具，不能标“来到哪里”。"
+            }
           },
           "16ffcf174250e352758fad8bbb03239fd804e89194541f2a7a4d64dabae81a3a": {
             "background_glosses": []
@@ -6127,7 +6251,12 @@
                 "reading": "きょうと",
                 "meaning": "京都（地名）"
               }
-            ]
+            ],
+            "option_notes": {
+              "に／へ": "「京都」是「行きます」前往的目的地，用「に／へ」标明目标或方向（句意：下周去京都。）。",
+              "で": "表动作进行的场所，不能标「行く」的目的地。",
+              "の": "用于名词修饰名词（“京都的……”），后面不能直接接动词「行きます」。"
+            }
           },
           "80d55d6a042d8286732e252b9b19f3334d3cfe6a3678df5a275f8bc6898f8b70": {
             "background_glosses": []
@@ -6169,7 +6298,12 @@
             "background_glosses": []
           },
           "c44cede06d1deb20760eb8825278ae0c63fd134d4d6a86189be2c5a9d9cea8c6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "「着きます」要求标明最终抵达的点，车站「東京駅」后必须接「に」（前一个「八時に」则是具体时间）（句意：这趟电车八点到达东京站。）。",
+              "で": "表动作场所或交通手段，日语不说「駅で着きます」。",
+              "を": "不能标「着く」到达的地点。"
+            }
           },
           "1daa4bc0da157a4f7660b958891fd848eb5dc0b73b26a41e00c9484be7595f74": {
             "background_glosses": [],
@@ -6224,6 +6358,52 @@
           },
           "337852e0d7f31e95dbee1cc0474b361e93309e9c77f04792ac3a65ce860b29c9": {
             "background_glosses": []
+          },
+          "d113a91b3f45c9f7c8291e9c8fc484aa4331eee4e18b0041123b04cbd351b4f1": {
+            "background_glosses": []
+          },
+          "55c53facdaed620787d5c399b94fcaed6c6ffb4794ca1d293b1c9b1382e58965": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "午後",
+                "reading": "ごご",
+                "meaning": "下午",
+                "target_id": "word:jmdict:1268990:ごご:jmdict:1268990:sense:1"
+              },
+              {
+                "start": 3,
+                "end": 4,
+                "surface": "駅",
+                "reading": "えき",
+                "meaning": "车站（铁路）",
+                "target_id": "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+              }
+            ],
+            "option_notes": {
+              "に／へ": "「駅」是「行きます」前往的地点，用「に／へ」标明移动目标或方向（句意：下午去车站。）。",
+              "を": "标动作对象或离开、经过处，不标去往的目的地。",
+              "と": "表共同行动的同伴（“和……”），车站不是同伴。"
+            }
+          },
+          "40b8160f8f3d6d03036e28cb13e69bed0aa4c32fb1a2f7946956d8b15756603e": {
+            "background_glosses": [],
+            "option_notes": {
+              "に": "A：朋友已经到了吗？B：已经到东京站了（句意：B：もう東京駅に着きました。）。",
+              "を": "不能标到达点。",
+              "で": "表在某地做动作（如在车站买票），不能标「着く」的到达点。",
+              "が": "标主语，会变成“东京站到了”。"
+            }
+          },
+          "7303cece5dad048bcf09cfde8c7a87d6e0e3d9b104eaaf4f792942b6783c307d": {
+            "background_glosses": [],
+            "option_notes": {
+              "に／へ": "A：大家已经去了吗？B：大家早上去东京了（句意：B：皆、朝に東京に／へ行きました。）。",
+              "で": "表做事的场所或交通手段，不标去处。",
+              "を": "不标「行く」的目的地。",
+              "が": "标主语，而本句主语是「皆」。"
+            }
           }
         },
         "history": {

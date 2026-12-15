@@ -2272,6 +2272,172 @@
                 "reviewed": true,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "私は音楽が好きです。",
+              "task": "句中「音楽が」起什么作用？",
+              "answer": "“喜欢”不是动作，喜欢的东西不算对象",
+              "choices": [
+                "“喜欢”不是动作，喜欢的东西不算对象",
+                "音乐是“听”这个动作的对象，后面省略了动词",
+                "强调喜欢音乐的是我，不是别人",
+                "音乐是新话题，要和别的爱好对比"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "私は音楽が好きです。\n我喜欢音乐。\n「好き」是な形容词，不是动作动词，喜欢的对象用が：「音楽が好きです」；中文“喜欢音乐”像动宾结构，但不能说「音楽を好きです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:bc63c119a6186347c057d5ac6af1aa5a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "音楽が"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "A：この言葉の意味が分かりますか。\nB：はい、分かります。",
+              "task": "句中「意味が」起什么作用？",
+              "answer": "“懂”表示状态，懂的内容不当动作对象",
+              "choices": [
+                "“懂”表示状态，懂的内容不当动作对象",
+                "“意思”是A和B接下来要谈的话题",
+                "强调懂的是意思，不是这个词的读音",
+                "意思是“问”这个动作直接作用的对象"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この言葉の意味が分かりますか。\nB：はい、分かります。\nA：你懂这个词的意思吗？B：懂。\n「分かる」表示“懂、明白”的状态，懂的内容用が：「意味が分かります」；中文“懂意思”像动宾结构，但不说「意味を分かります」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3c3352a17b3f2880be5e6c922728b82e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "意味が"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1264540:ことば:jmdict:1264540:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "妹は料理ができます。",
+              "task": "句中「料理が」起什么作用？",
+              "answer": "“会”表示能力，会的事不当动作对象",
+              "choices": [
+                "“会”表示能力，会的事不当动作对象",
+                "做菜的人是妹妹，不是家里的别人",
+                "菜是妹妹现在正在厨房里动手做的东西",
+                "菜是要谈的话题，先提出来再说明"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "妹は料理ができます。\n妹妹会做菜。\n「できる」表示能力，会做的事用が：「料理ができます」；「料理をします」才是“做菜”这个动作，对象用を。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:27a99735b757278257b41446190f281a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "料理が"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "先生：今日は誰が日本語の本を読みますか。\n学生：田中さんが読みます。",
+              "task": "句中「田中さんが」起什么作用？",
+              "answer": "老师问“谁”，回答指出读的人就是田中",
+              "choices": [
+                "老师问“谁”，回答指出读的人就是田中",
+                "田中是大家都知道的话题，学生在介绍他平时做什么",
+                "拿田中和别人对比：只有田中会读",
+                "表示田中是“读”这个动作的对象"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "先生：今日は誰が日本語の本を読みますか。\n学生：田中さんが読みます。\n老师：今天谁来读日语书？学生：田中来读。\n「今日は」是话题；疑问词「誰」做主语用「誰が」，回答时被问到的人也用が：「田中さんが」。用「田中さんは」就变成介绍田中这个话题，答不上“谁”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e5d6ac4077138c820d9b516ae654dfe4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 29,
+                    "quote": "田中さんが"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "grammar_cloze": [
@@ -4996,6 +5162,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "先生：じゃあ、誰（　）読みますか。\n学生：あ、私です。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "が",
+              "choices": [
+                "が",
+                "は",
+                "を",
+                "に"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生：じゃあ、誰が読みますか。\n学生：あ、私です。\n老师：那么，谁来读？学生：啊，我来。\n询问“谁来读”时，疑问词「誰」作主语，后面必须接「が」。\n「は」标已知话题，不能接在未知疑问词后说「誰は」；「を」标阅读的内容，填进去会变成“读谁”；「に」标对象或目的地，不能标主语。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:28d6440af4cd0f9c579d334d78c2dddf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1005900:じゃあ:jmdict:1005900:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "grammar_reorder": [
@@ -7598,6 +7807,188 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：誰が読みますか。\nB：［友達は］読みます。",
+              "task": "回答 A“谁来读？”：把「友達は」改为焦点主语（勿写问句的词），只写改后的部分。",
+              "answer": "友達が",
+              "accepted_answers": [
+                "友達が",
+                "ともだちが"
+              ],
+              "choices": [],
+              "feedback": "A：誰が読みますか。\nB：友達が読みます。\nA：谁来读？B：我朋友来读。\n回答疑问词主语「誰が」时，答句中被点出的具体人物要用助词「が」（友達が），不用话题「は」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "focus_subject_particle_rewrite",
+                "context_id": "context:3a70942a0266c25b7380a8f40643e978",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "quote": "［友達は］"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：誰が来ますか。\nB：［先生は］来ます。",
+              "task": "回答 A“谁会来？”：把「先生は」改为焦点主语，只写改后的部分。",
+              "answer": "先生が",
+              "accepted_answers": [
+                "先生が",
+                "せんせいが"
+              ],
+              "choices": [],
+              "feedback": "A：誰が来ますか。\nB：先生が来ます。\nA：谁会来？B：老师会来。\n填补「誰が」未知焦点的主语用「が」：「先生が」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "focus_subject_particle_rewrite",
+                "context_id": "context:7d3c0406b9d9553d5bde09e6f83d04a9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "quote": "［先生は］"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 1
+              }
+            },
+            {
+              "prompt": "A：誰が晩ご飯を作りましたか。\nB：（　）晩ご飯を作りました。\n（原句：母は晩ご飯を作りました。）",
+              "task": "根据 A 的提问「誰が…」，把原句中的「母は」改写后填入（　）（只填改后的主语＋助词）。",
+              "answer": "母が",
+              "accepted_answers": [
+                "母が",
+                "ははが"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：誰が晩ご飯を作りましたか。\nB：母が晩ご飯を作りました。\n（谁做了晚饭？——我妈妈做的。）\n回答疑问词「誰が」提出的新焦点主语时，要把原句的话题助词「は」换成主格助词「が」→「母が」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:22c4ab604f57d3cf1e46605744e16242",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1601340:ばんごはん:jmdict:1601340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2
+              }
+            },
+            {
+              "prompt": "A：店の前に何がありますか。\nB：店の前に（　）あります。\n（原句：野菜は店の前にあります。）",
+              "task": "根据 A 的提问「何が…」，把原句中的「野菜は」改写后填入（　）（只填改后的主语＋助词）。",
+              "answer": "野菜が",
+              "accepted_answers": [
+                "野菜が",
+                "やさいが"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：店の前に何がありますか。\nB：店の前に野菜があります。\n（店门前有什么？——店门前有蔬菜。）\n回答「何がありますか」点出存在的新信息主体时，把原句的话题「野菜は」改为主格「野菜が」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:c717d9358e8ddfe349bde129b1ed9cba",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:location:relative",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ga:subject"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -9091,25 +9482,63 @@
             "background_glosses": []
           },
           "008b6127f5f5460bcaef9a9c9b07e5c321bc6803390450bdd9d4f8c43699b5ba": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "A：这家超市什么便宜？B：今天是蔬菜便宜（句意：B：今日は野菜です。）。",
+              "は": "标已知话题，疑问词后不能说「何は」。",
+              "を": "标他动词的动作对象，形容词「安い」不带「を」。",
+              "に": "标时间或目的地，不能标「安い」的主语。"
+            }
           },
           "862bdb34d1d52b948dc30c4252effda4e14f245e6bb4623f2e690cab671a64f2": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "老师：那么，谁来读？学生：啊，我来（句意：学生：あ、私です。）。",
+              "は": "标已知话题，不能接在未知疑问词后说「誰は」。",
+              "を": "标阅读的内容，填进去会变成“读谁”。",
+              "に": "标对象或目的地，不能标主语。"
+            }
           },
           "a6243e6d053ad13e9246332c02aa365961e57a7b404bf554d1a11fb88458ccd8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "A：请问，哪位是小李？B：我就是小李（句意：B：私が李です。）。",
+              "の": "表所属修饰（“我的小李”），意思不通。",
+              "を": "标动作对象，「です」判断句不接「を」。",
+              "に": "标时间、地点或方向，不能作判断句主语。"
+            }
           },
           "7445409c1cb6d5bdb3c210d5cf8c8a82244f146d14224cc5bea40f21e5cc1fd1": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "A：你懂英语吗？B：嗯，懂一点（句意：B：はい、少し分かります。）。",
+              "を": "中文虽说“懂英语”，但「分かる」不是操控对象的他动词，不能接「を」。",
+              "に": "标时间、地点或对象，不能标「分かる」的内容。"
+            }
           },
           "0ff879aa5227c0f16f9d75ead1665fb9eab993b6d05e92dc7089f4d4daf75ef3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "「ほしい」是い形容词，表示想要某物时，想要的对象用「が」标明（句意：我想要这个红色的包。）。",
+              "を": "用于「買います」这类动作动词标直接宾语，形容词「ほしい」本课基本句型配「が」而不填「を」。",
+              "で": "表场所或手段，不能标想要的物品。"
+            }
           },
           "c0b4bdc3f40cf87865b19aa8b453644644cc2212fdbd99ffde4af16b4a9fbc0d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "A：是谁写了这本书？B：是山田老师（句意：B：山田先生です。）。",
+              "は": "不能接在主语疑问词后说「誰は」。",
+              "を": "标写的对象，句中已有「この本を」，再填「を」既重复又把“谁”当成了被写的东西。"
+            }
           },
           "ff13aa4d7bda5c6decd19b6802b1c8c01ec10839738502f54ec402b49657a2f2": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "存在句「～に～があります」中，存在的事物“水果”是主语，用「が」标明（句意：那边有新到的水果。）。",
+              "を": "中文虽说“有水果”，但日语「あります」表存在状态而非作用对象的动作，不能用「を」。",
+              "で": "表动作场所或手段，不能标存在的主语。"
+            }
           },
           "d1254b20e3f63ed3e8783ca0996a9b8f0369ace1d37155af3e66ceb96f238d49": {
             "background_glosses": []
@@ -9118,13 +9547,29 @@
             "background_glosses": []
           },
           "9a5eea33901413b4f7b14e8e0e300f79a4b9485dcc2f873db9d87782b35571ff": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "A：谁来写？B：我来写（句意：B：私が書きます。）。",
+              "は": "用于铺垫已知话题或对比，不直接回答“是谁”。",
+              "を": "标写的内容，会变成“写我”。",
+              "で": "表场所或书写工具，不标写的人。"
+            }
           },
           "33f0406c95d05bcf934eefa63610f10a9519fe1dc7eb6783a181c4426ee588c7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "A：谁吃？B：我吃（句意：B：私が食べます。）。",
+              "は": "标已知话题或对比，不直接回应「誰が」。",
+              "で": "表吃饭的场所或餐具手段，不能标吃东西的人。"
+            }
           },
           "0db2da0279713d21cb12e81ed55c3311ec3669ec7acebaa07a7b6aaf0e4f0716": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "A：今天谁来？B：铃木来（句意：B：鈴木さんが来ます。）。",
+              "は": "标已知话题，不适合用来回答“谁来”。",
+              "で": "表场所或交通工具，不能标明前来的主语。"
+            }
           },
           "8976bfa7e0455bc799eaf607e93fc73702865a3fe91d5bcec21154d5fc8c4581": {
             "background_glosses": [
@@ -9136,7 +9581,12 @@
                 "meaning": "妹妹",
                 "target_id": "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "が": "回答“谁来”时，“妹妹”是承担「来ます」动作的主语，用「が」标出焦点（句意：谁来？妹妹来。）。",
+              "を": "标动作对象，「来ます」不能把来的人接在「を」前。",
+              "で": "表场所或交通手段，不能标来的人。"
+            }
           },
           "6a134381c7e39f688083a4b6c83d41b6487662e1d695853178c618b3d22ef96a": {
             "background_glosses": [
@@ -9148,7 +9598,12 @@
                 "meaning": "钥匙",
                 "target_id": "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "が": "回答「何が」的提问时，掉落的物品“钥匙”作「落ちました」的主语，用「が」标明（句意：什么掉了？钥匙掉了。）。",
+              "に": "接「落ちる」表掉到的位置（如掉在地上），不标掉落的东西。",
+              "と": "表共同参与者或并列，不能单独标掉落的主语。"
+            }
           },
           "099654cde191411d0ff98f3818ecfb932f699aa3685f819a94bb7035cac6b8db": {
             "background_glosses": []
@@ -9283,12 +9738,93 @@
             "background_glosses": []
           },
           "2fef8d27713e66f5281a92cf4c55853cac4d6bec752efccbda02d9cee1236dee": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "が": "A：谁会来？B：老师会来（句意：B：先生が来ます。）。",
+              "は": "助词「は」用于提示句子话题或对比，不能替代此处所需的语法成分。",
+              "の": "助词「の」用于连接名词修饰名词（“的”）或将分句名词化，不能直接充当此处所需成分。",
+              "か": "助词「か」用于构成疑问句、不确定选择或间接疑问，不符合此处陈述／接续要求。"
+            }
           },
           "9a54fdc754622019ae6d1225f4849068c4eac50f00c57da3e6ef2cb4b382b62a": {
             "background_glosses": []
           },
           "b31947400bf8b7c58b42495e07a5c422d8d98bb1ae524b39c8d8eacca947bdad": {
+            "background_glosses": []
+          },
+          "ae64b200e79a710956306becaa8d1708ce37874749b6faef8b5d61e69e23b0e0": {
+            "background_glosses": [],
+            "option_notes": {
+              "“喜欢”不是动作，喜欢的东西不算对象": "「好き」是な形容词而非动作动词，日语里喜好对象用主语助词「が」标明，不用「を」。",
+              "音乐是“听”这个动作的对象，后面省略了动词": "句中「好きです」本身就是完整谓语，并没有省略「聞く」，若是“听音乐”才会用「音楽を」。",
+              "强调喜欢音乐的是我，不是别人": "句首用的是话题助词「私は」而非「私が」，并没有强调“是我而不是别人”。",
+              "音乐是新话题，要和别的爱好对比": "提出话题或作对比通常用助词「は」，这里「音楽が」只是「好きです」的固定搭配。"
+            }
+          },
+          "01f2303559b38c4ac0894fb22d3dd9f89a52d5987662baf4344e5bd697f29dd2": {
+            "background_glosses": [],
+            "option_notes": {
+              "“懂”表示状态，懂的内容不当动作对象": "「分かる」表示理解、明白的状态而非施动动作，明白的内容固定用「が」标明。",
+              "“意思”是A和B接下来要谈的话题": "提出话题应使用助词「は」，这里用「が」是由动词「分かる」的语法性质决定的。",
+              "强调懂的是意思，不是这个词的读音": "原句没有涉及读音对比，用「意味が」是「分かる」的常规语法搭配。",
+              "意思是“问”这个动作直接作用的对象": "句中谓语是「分かります」（懂）而不是“问”，且动作直接对象才用「を」。"
+            }
+          },
+          "bd3fc7e3f29dcad1caab031c42c008c9b7c88898cc24ffef70ebcf2b3e29cf98": {
+            "background_glosses": [],
+            "option_notes": {
+              "“会”表示能力，会的事不当动作对象": "「できる」表示具备某种能力，所擅长的事项用「が」标明，不用动作对象助词「を」。",
+              "做菜的人是妹妹，不是家里的别人": "妹妹后面用的是话题助词「は」（妹は），并非强调“只有妹妹”的「妹が」。",
+              "菜是妹妹现在正在厨房里动手做的东西": "「できます」说的是具备会做菜的能力，并非正在动手做菜（料理をしています）。",
+              "菜是要谈的话题，先提出来再说明": "本句的话题是「妹は」（妹妹），「料理が」是「できます」所搭配的能力对象。"
+            }
+          },
+          "3e9b017dda56c82cd70c817101640d6b6a5c61d37f90273484f4949e127a7382": {
+            "background_glosses": [],
+            "option_notes": {
+              "老师问“谁”，回答指出读的人就是田中": "疑问词「誰」作主语配「が」，回答被问到的主语人选时同样要用「が」点出焦点。",
+              "田中是大家都知道的话题，学生在介绍他平时做什么": "若介绍已知人物平时做什么应用「田中さんは」，这样就无法正面回答“今天谁来读”。",
+              "拿田中和别人对比：只有田中会读": "这里不是在说谁具备能力，而是回答今天轮到谁读，对比通常用「は」而非「が」。",
+              "表示田中是“读”这个动作的对象": "“读”的对象是「日本語の本」（日语书），「田中さんが」标明的是去读的人。"
+            }
+          },
+          "108255f4d0e926822979587585d9839221b08313e70c782f054667025ed7a337": {
+            "background_glosses": []
+          },
+          "ba12d150a1b01685387149a6028674f4368fda0c1d1f85028015ebd6b7a1bb75": {
+            "background_glosses": []
+          },
+          "72ef2fe872db2d214204b7ad2a7c2ea31183e91f9253d341c2a452429a9081d1": {
+            "background_glosses": [],
+            "option_notes": {
+              "が": "A：蛋糕已经吃了吗？B：弟弟吃掉了（句意：B：弟が食べました。）。",
+              "を": "标吃的对象，填进去会变成“吃了弟弟”。",
+              "で": "表场所或工具手段。",
+              "に": "标时间、目的地或动作指向的对象，都不能标做动作的人。"
+            }
+          },
+          "f981ae376d57588daba42e8d5b41e4706490dd2926e742c98450a281ca2ec743": {
+            "background_glosses": [],
+            "option_notes": {
+              "说明要去的人是他": "回答「誰が」的问题时用「が」点出新信息：去的人是他。说成「彼は」就变成把他当作话题；也不是“想和大家一起去”或“已经去过”。（句意：A：谁去？B：他去）。",
+              "说明他想和大家一起去": "句中「彼が」表示「说明要去的人是他」（句意：A：谁去？B：他去），并非“想和大家一起去”或“已经去过”。",
+              "把他当作话题来谈": "句中「彼が」表示「说明要去的人是他」（句意：A：谁去？B：他去），并非“想和大家一起去”或“已经去过”。",
+              "说明他已经去过那里了": "句中「彼が」表示「说明要去的人是他」（句意：A：谁去？B：他去），并非“想和大家一起去”或“已经去过”。"
+            }
+          },
+          "116a9f9422ca3fa431c17d7f61b442dfc7ce3cc321388f769a93dc6fd0cd2a7d": {
+            "background_glosses": [],
+            "option_notes": {
+              "が": "老师：那么，谁来读？学生：啊，我来（句意：学生：あ、私です。）。",
+              "は": "标已知话题，不能接在未知疑问词后说「誰は」。",
+              "を": "标阅读的内容，填进去会变成“读谁”。",
+              "に": "标对象或目的地，不能标主语。"
+            }
+          },
+          "ecf031c91fdebc2a5d8555ab27093ff24f17ab7fb0e5c68f16112b950f9f941c": {
+            "background_glosses": []
+          },
+          "da2861a93b3a8a0af36d01cfd54241b729251016026a16abd236985e14533582": {
             "background_glosses": []
           }
         },

@@ -4416,6 +4416,55 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "昨日、本を買いました。",
+              "task": "改为以「本」为中心词的名词短语（昨天买的书），写出整个名词短语。",
+              "answer": "昨日買った本",
+              "accepted_answers": [
+                "昨日買った本",
+                "きのうかったほん",
+                "昨日買ったほん",
+                "昨日かった本",
+                "昨日かったほん",
+                "きのう買った本",
+                "きのう買ったほん",
+                "きのうかった本"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日買った本\n昨天买的书\n把「昨日、本を買いました」变成修饰「本」的说法：动词改成普通形「買った」，放在「本」前面，「を」去掉。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:083edb2efcf3027272c3e0ed32251762",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "昨日、本を買いました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "library_reading"
+              }
             }
           ],
           "targeted_correction": [
@@ -5231,7 +5280,12 @@
             "background_glosses": []
           },
           "ec8a184774739dbb4d7874e3b9925c518b748c7c39eb9356899bddf1d6c70fe7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "落とした": "从句主语是「あなたが」，要用他动词「落とした」修饰「財布」（句意：（在派出所）这是你在车站弄丢的钱包吗？）。",
+              "落ちた": "是自动词，不能带「あなたが」做动作的人。",
+              "落とすの": "多了「の」。"
+            }
           },
           "c24408cce81a06cba44b9f1015007acbb2f770e515d4c9b099c17de8e49d9299": {
             "background_glosses": []
@@ -5400,25 +5454,62 @@
             "background_glosses": []
           },
           "8ffb441ffc5a7715b1a00f732472862cbf432b2261861075f4f51506ab6a023f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "見た": "句中有「昨日」，修饰后面的名词「映画」要用动词过去普通形「見た」直接接名词（句意：昨天看的电影很有意思。）。",
+              "見て": "是连接动作或请求的て形，不能直接修饰名词。",
+              "見ました": "是句末礼貌形，也不能直接放在名词前作定语。"
+            }
           },
           "ea40218f412dbaa68f6591d35dff3c0378dc76a01ddc245f1f8d2580cfe501a7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "落とした": "句中有「昨日」，修饰名词「傘」要用过去普通形「落とした」直接接在名词前（句意：昨天在车站弄丢的伞就是这把。）。",
+              "落としました": "是句末礼貌形，不能直接修饰名词。",
+              "落としたの": "日语动词修饰名词不加「の」，不能说「落としたの」接「傘」。",
+              "落とす": "是非过去形，与「昨日」时态矛盾。"
+            }
           },
           "a208e34104aa7a06dc83a873b89d4deb00bc03830fb6cded45aa0e7f62aa5410": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "見た": "A：买哪双鞋？B：买刚才看的那双鞋（句意：B：さっき見た靴を買います。）。",
+              "見ました": "是句末礼貌形，不能直接修饰名词。",
+              "見たの": "日语动词修饰名词不加「の」，所以「見たの」后面不能再接「靴」。"
+            }
           },
           "b61c740f8da3d35ed7185fc748328766414e1191c4b3babeb1b0294f12476794": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "着た": "句末「でした」说明聚会已结束，修饰名词「服」要用过去普通形「着た」直接接续（句意：在聚会上穿的那件衣服，是向姐姐借的衣服。）。",
+              "着ました": "是句末礼貌形，不能直接修饰名词。",
+              "着るの": "既是非过去时态，又多了「の」，不能接在「服」前面。"
+            }
           },
           "432555527905ca769dcdc64c1e39793dee8e131947baa60839265cbf3b792b45": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "作った": "面包已经做好，修饰名词「パン」要用过去普通形「作った」直接放在名词前（句意：这是爸爸做的面包。）。",
+              "作って": "是连接动作或请求的て形，不能直接修饰名词。",
+              "作りました": "是句末礼貌形，不能放在「パン」前作定语。"
+            }
           },
           "806492221d3369135000289a9dd2a66e5ca49aa865e69fa90d65f9017c64db2c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "書いた": "表示“老师写的书”，修饰名词「本」要用过去普通形「書いた」直接接名词（句意：这是老师写的书。）。",
+              "書きました": "是礼貌形，不能直接修饰名词。",
+              "書いたの": "动词修饰名词不加「の」，不能用「書いたの」接「本」。",
+              "書いて": "是て形，不能直接作定语。"
+            }
           },
           "6884c7ea4be6688f9f07ebfc2ff4fa7013324584ecc69440c25903158de12f26": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "買った": "表示“昨天买的”，修饰名词「本」要用过去普通形「買った」直接放在「本」前（句意：读昨天买的书。）。",
+              "買ったの": "日语动词修饰名词不加「の」，所以「買ったの」不能接「本」。",
+              "買ったです": "本身是错误接法（动词普通形后不直接加「です」），也不能修饰名词。"
+            }
           },
           "b1f23ff791071c1691f703a878a1f5c09ccca980222b64975a726595f219b47b": {
             "background_glosses": [
@@ -5430,10 +5521,20 @@
                 "meaning": "公共汽车；巴士",
                 "target_id": "word:jmdict:1098390:バス:jmdict:1098390:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "行く": "说明公交车的行驶方向（去车站的），用非过去普通形「行く」直接修饰后面的名词「バス」（句意：去车站的公交车就是这辆。）。",
+              "行くの": "动词修饰名词不加「の」，不能用「行くの」接「バス」。",
+              "行くます": "是错误变形（礼貌形应为「行きます」，且礼貌形也不能修饰名词）。"
+            }
           },
           "33aa4c1a6a7178daae8002c075b476a881ce9ba6044ea57a9fac6cbeb83a841f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "買った": "A：那本书是什么？B：是在车站买的书（句意：B：駅で買った本です。）。",
+              "買いました": "是句末礼貌形，不能直接放在名词前。",
+              "買うの": "既是非过去形，又多了「の」，不能直接修饰「本」。"
+            }
           },
           "ed517590293a5a9a381aeeff3b3019643161633edf372c4e6d894028555463d9": {
             "background_glosses": []
@@ -5448,6 +5549,9 @@
             "background_glosses": []
           },
           "eb90f5451814d126af696a8271ee63bf1b6435f7f0299c39ccea48e64af41ea9": {
+            "background_glosses": []
+          },
+          "f9ea310f717858bdad9da6cf6bb369fc95f5a74adbdb1d04bfacdcd3fec682f0": {
             "background_glosses": []
           }
         },

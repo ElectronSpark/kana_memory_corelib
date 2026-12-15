@@ -574,6 +574,63 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "daily_life"
               }
+            },
+            {
+              "prompt": "この写真のスポーツは何ですか。",
+              "task": "句中「スポーツ」对应本课的哪个意思？",
+              "answer": "体育运动",
+              "choices": [
+                "体育运动",
+                "歌曲",
+                "电影",
+                "公园"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "この写真のスポーツは何ですか。\n这张照片里的运动是什么？\n「スポーツ」是体育运动；歌曲是「歌」，电影是「映画」，公园是「公園」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:264284c9d29417c3a76e56cbd21839f9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "スポーツ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1073210:スポーツ:jmdict:1073210:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "hobby_sports"
+              },
+              "readings": {
+                "スポーツ": "スポーツ"
+              },
+              "option_notes": {
+                "歌曲": "这是「歌」的意思，与指体育运动的「スポーツ」不同。",
+                "电影": "这是「映画」的意思，指影视作品，不指体育运动。",
+                "公园": "这是「公園」的意思，指场所地点，不是运动项目。",
+                "体育运动": "句中「スポーツ」表示“体育运动”（句意：这张照片里的运动是什么？）。"
+              }
             }
           ],
           "vocab_usage": [
@@ -1900,6 +1957,48 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "どんなスポーツが好きですか。",
+              "task": "选出整句的意思。",
+              "answer": "你喜欢什么运动？",
+              "choices": [
+                "你喜欢什么运动？",
+                "你喜欢什么音乐？",
+                "你喜欢什么电影？"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "你喜欢什么运动？\nスポーツ：体育运动。你喜欢什么运动？",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_interpretation",
+                "context_id": "context:fad151eb210caf3e9147ca018ac76389",
+                "example_id": "example:27d1972debc5d15c6d391e37cfb51f25",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "スポーツ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:preference:ga",
+                  "grammar:question:ka"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "スポーツ": "スポーツ"
+              },
+              "option_notes": {
+                "你喜欢什么音乐？": "“音乐”对应的是「音楽」，而原句说的是「スポーツ」。",
+                "你喜欢什么电影？": "“电影”对应的是「映画」，与原句里的「スポーツ」不符。",
+                "你喜欢什么运动？": "スポーツ：体育运动。"
+              }
             }
           ],
           "vocab_recall": [
@@ -2070,6 +2169,82 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "daily_life"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "体育运动",
+              "choices": [
+                "体育运动",
+                "黑色",
+                "声音（人或动物发出的）",
+                "脸"
+              ],
+              "feedback": "周末做运动。\n名词。スポーツをする是运动；长音和ツ都要保留。",
+              "audio_text": "スポーツ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "体育运动": "录音播放的是「スポーツ」，在本课中意为「体育运动」。",
+                "黑色": "「黑色」在日语里读作「黒（くろ）」，不是录音播放的「スポーツ」。",
+                "声音（人或动物发出的）": "「声音（人或动物发出的）」在日语里读作「声（こえ）」，不是录音播放的「スポーツ」。",
+                "脸": "「脸」在日语里读作「顔（かお）」，不是录音播放的「スポーツ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:19122ba56d7b4407404fa5c5c135a46f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1073210:スポーツ:jmdict:1073210:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "体育运动",
+              "choices": [
+                "体育运动",
+                "黑色",
+                "声音（人或动物发出的）",
+                "脸"
+              ],
+              "feedback": "周末做运动。\n名词。スポーツをする是运动；长音和ツ都要保留。",
+              "audio_text": "スポーツ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:19122ba56d7b4407404fa5c5c135a46f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1073210:スポーツ:jmdict:1073210:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ]
@@ -2342,6 +2517,24 @@
           },
           "7283172d4520719b0100db297d82cc5b0873144ee61560a89b7cb6a26292b934": {
             "background_glosses": []
+          },
+          "3c08807cca95fe8251136c1fc1476ed43a4663971702a7508d0800a1991f6924": {
+            "background_glosses": []
+          },
+          "e1c03f269b2dc59b0d3252d9772226b93bf4d98585d741cc4f9c1daa18841021": {
+            "background_glosses": []
+          },
+          "78c18eef39fd3dcae7799421ebed0b81baa5c940672494c093f10431b0d90e28": {
+            "background_glosses": []
+          },
+          "9132d11d82dfe520a4f9ea70a7810bdd9dc297428a84da1aaec14f0785504d37": {
+            "background_glosses": [],
+            "option_notes": {
+              "体育运动": "录音播放的是「スポーツ」，在本课中意为「体育运动」。",
+              "黑色": "在日语里读作「黒（くろ）」，不是录音播放的「スポーツ」。",
+              "声音（人或动物发出的）": "在日语里读作「声（こえ）」，不是录音播放的「スポーツ」。",
+              "脸": "在日语里读作「顔（かお）」，不是录音播放的「スポーツ」。"
+            }
           }
         },
         "history": {

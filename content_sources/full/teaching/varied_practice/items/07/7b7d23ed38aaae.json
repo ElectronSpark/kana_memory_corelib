@@ -1043,6 +1043,76 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "私の傘はそこです。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "指示地点",
+              "choices": [
+                "指示地点",
+                "表示一个动作发生的次数",
+                "表示某件物品归谁所有"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示一个动作发生的次数": "表示动作次数需要使用「回」等量词，而「ここ・そこ・あそこ」专门指代地点。",
+                "表示某件物品归谁所有": "表示所属关系的是前面的助词「の」，「そこ」是指示听话人附近位置的地点词。",
+                "指示地点": "「ここ」指说话人所在地，「そこ」指听话人所在地，「あそこ」指离双方较远处。"
+              },
+              "feedback": "私の傘はそこです。\n我的伞在（你）那里。\n「ここ」指说话人所在地，「そこ」指听话人所在地，「あそこ」指离双方较远处。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e897f0524eb725ee9dff84b722c384bd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "そこ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：友達はここですか。\nB：いいえ、あそこです。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "指示地点",
+              "choices": [
+                "指示地点",
+                "表示一个动作发生的次数",
+                "在名词前指明哪一件物品"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示一个动作发生的次数": "「あそこ」不表示次数，而是指离说话人和听话人都较远的那个地点。",
+                "在名词前指明哪一件物品": "修饰名词指物品要用「この・その・あの」，「あそこ」可单独用来指示远处地点。",
+                "指示地点": "「ここ・そこ・あそこ」分别从近、中、远三个位置指示地点。"
+              },
+              "feedback": "A：友達はここですか。\nB：いいえ、あそこです。\nA：朋友在这里吗？B：不，在那边。\n「ここ・そこ・あそこ」分别从近、中、远三个位置指示地点。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ed50e497162997110f1bc75fd10484f1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "あそこ"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2386,6 +2456,76 @@
                   "grammar:demonstrative:pronouns",
                   "grammar:topic:wa",
                   "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:places"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "（　）は学校です。",
+              "task": "按给定意思补全句子：我们这里是学校。",
+              "answer": "ここ",
+              "choices": [
+                "ここ",
+                "この",
+                "これ"
+              ],
+              "feedback": "ここ指说话者所在一带，そこ指听者一带，あそこ指离双方较远处。\n我们这里是学校。\n場所（地点）不能直接用この代替；この需要后接場所等名词。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8a0e1020886ec576c64697fca7801570",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:places"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "（　）は駅です。",
+              "task": "按给定意思补全句子：远处那里是车站。",
+              "answer": "あそこ",
+              "choices": [
+                "あそこ",
+                "あの",
+                "この"
+              ],
+              "feedback": "ここ指说话者所在一带，そこ指听者一带，あそこ指离双方较远处。\n远处那里是车站。\n場所（地点）不能直接用この代替；この需要后接場所等名词。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:cf3a7893f4c87363e744b785a6582822",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
                 ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
@@ -4314,22 +4454,56 @@
             "background_glosses": []
           },
           "f67ab20adbf34ddc3364aea79c3fe432d4b34172d1dc50d86d9929ccaaf07923": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ここ": "A：出口在哪里？B：就在这里（句意：B：ここです。）。",
+              "そこ": "指听话人A所在的位置，与出口在B脚下的情景不符。",
+              "あそこ": "指离A和B都远的地方，不能指B正站着的位置。",
+              "この": "后面必须接名词，不能单独接「です」回答地点。"
+            }
           },
           "b585b6662d68b0c5d5356f06fe8f0880ad557e28f827ccbdf584e83e7250c4c8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ここ": "A和B正站在A家门口，以说话人当前所在地为起点接「から」，要用「ここ」（句意：从这里走到车站。）。",
+              "そこ": "指听话人那边而离说话人稍远的位置，两人站在一起出发时不用「そこ」。",
+              "あそこ": "指离双方都远的地方，不能指脚下正站着的家门口。",
+              "この": "后面必须接名词，不能直接接助词「から」。"
+            }
           },
           "14c95c7d1f3fbe4cc3681ad7b4bad7a78f22259e53181e5925fdae4668f51859": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ここ": "A：这里离车站近吗？B：很近（句意：B：近いです。）。",
+              "この": "后面必须接名词（如「この部屋」），不能单独接助词「は」。",
+              "そこ": "指靠近对方而自己不在的位置，两人同处一室谈论脚下这套房时不用「そこ」。",
+              "あそこ": "指离双方都远的地方，不能指正身处其中的房间。"
+            }
           },
           "1d9240da158467ca8ec4649eaff4621028db38a93cecc9af32d0bb5c90965c69": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "あそこにあります。": "A：邮局在哪里？B：在那边（句意：B：あそこにあります。）。",
+              "あれがあります。": "接续或词形不符合「ここ・そこ・あそこ：指地点」（指示地点），此处正确形式为「あそこにあります。」。",
+              "あそこへ行きます。": "接续或词形不符合「ここ・そこ・あそこ：指地点」（指示地点），此处正确形式为「あそこにあります。」。",
+              "あの郵便局です。": "接续或词形不符合「ここ・そこ・あそこ：指地点」（指示地点），此处正确形式为「あそこにあります。」。"
+            }
           },
           "511f33de4c747e9e3404332367dc9c4358fc32dafce3e8ded578d871b6b8ae8e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ここ": "介绍说话人所在这一带是什么场所时，用表示近处地点的代词「ここ」（句意：这里是接待处。）。",
+              "この": "后面必须接名词，不能单独接「は」作主语。",
+              "これ": "用于指代具体物品，而「受付」是场所“接待处”，应使用指地点的「ここ」。"
+            }
           },
           "a28f9b066f99ec0557005b384615d1d681e75f2be5633ee3b4041003ad0b03f3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "あそこ": "指代离说话人和听话人都远的地点且直接接「は」，要用地点代词「あそこ」（句意：远处那里是公园。）。",
+              "あの": "虽表远处，但后面必须接名词，不能单独接「は」。",
+              "この": "既表示近处，又必须后接名词，远近位置和语法接续都不对。"
+            }
           },
           "21a9253588fb49dd19e2d5d4408a56c110ef6cf7783cb35624e1259045189cb3": {
             "background_glosses": []
@@ -4353,10 +4527,44 @@
             "background_glosses": []
           },
           "1cda7ec9e3acf95d94d891881fed2073f4d5a726f691fc828feef1c29143fca6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ここ": "作谓语「〜です」表示“在这里”，用地点代词「ここ」（句意：我的伞在这里。）。",
+              "この": "对应「この・その・あの＋名词」（在名词前指明哪一个对象），与本句语法或语境不符。",
+              "その": "对应「この・その・あの＋名词」（在名词前指明哪一个对象），与本句语法或语境不符。",
+              "あの": "来自「あの」（意为「那个……（搭话、犹豫时）」），不符合此处句意与语法要求。"
+            }
           },
           "d660eaac03b737471702cd1a17b566ed8a9012cec7a49cf3ded566894af21d15": {
+            "background_glosses": [],
+            "option_notes": {
+              "あそこ": "表示人所在的远处地点用「あそこ」（句意：朋友在那边（远处）。）。",
+              "あの": "「あれ／それ」指物不指地点，「あの」不能单独接「です」。",
+              "あれ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。",
+              "それ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。"
+            }
+          },
+          "6ecc5bc92cbf0c8d81a455e301dffe7a55707263fb3c6e8067108e757fb5777f": {
             "background_glosses": []
+          },
+          "b329ddc06afc04dd567a4b7645aa6c80225ee797ee54e7c4945d317ec67e37e0": {
+            "background_glosses": []
+          },
+          "f1975c53054b024b2365512aedd6790c221d3f83e521c849c93671743c43d984": {
+            "background_glosses": [],
+            "option_notes": {
+              "ここ": "場所（地点）不能直接用この代替（句意：我们这里是学校。）。",
+              "この": "对应「この・その・あの＋名词」（在名词前指明哪一个对象），与本句语法或语境不符。",
+              "これ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。"
+            }
+          },
+          "554864b8d94aac6aaf0318a614a241e6b27425cd4b94e7bbab4da508a4a36eff": {
+            "background_glosses": [],
+            "option_notes": {
+              "あそこ": "場所（地点）不能直接用この代替（句意：远处那里是车站。）。",
+              "あの": "来自「あの」（意为「那个……（搭话、犹豫时）」），不符合此处句意与语法要求。",
+              "この": "对应「この・その・あの＋名词」（在名词前指明哪一个对象），与本句语法或语境不符。"
+            }
           }
         },
         "history": {

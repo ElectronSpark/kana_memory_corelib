@@ -559,6 +559,54 @@
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "（　）が悪いですね。",
+              "task": "填入表示“天气”的本课单词。",
+              "answer": "天気",
+              "choices": [
+                "天気",
+                "上がる",
+                "気づく",
+                "掲げる"
+              ],
+              "feedback": "天気が悪いですね。\n天气不好啊。",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "天気": "此处应填入「天気（てんき）」（天气）：天气不好啊。",
+                "上がる": "「上がる（あがる）」意为「上升；上去」，填入此处不符合句意。",
+                "気づく": "「気づく（きづく）」意为「注意到；察觉」，填入此处不符合句意。",
+                "掲げる": "「掲げる（かかげる）」意为「悬挂；张挂（旗、牌）」，填入此处不符合句意。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4f0ce0ade09c5a003138250a3963c771",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1151260:わるい:jmdict:1151260:sense:1",
+                  "word:jmdict:1250600:かかげる:jmdict:1250600:sense:1",
+                  "word:jmdict:1352290:あがる:jmdict:1352290:sense:1",
+                  "word:jmdict:1591330:きづく:jmdict:1591330:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1438690:てんき:jmdict:1438690:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -675,6 +723,78 @@
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "天気",
+              "task": "本课义项：天气。写出本课所学的假名读法。",
+              "answer": "てんき",
+              "accepted_answers": [
+                "てんき"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "天気：てんき。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:ab560413f6f7e0a8002cb81cfb895192",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "天気"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1438690:てんき:jmdict:1438690:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "天気が悪いですね。",
+              "task": "只写句中「天気」在本课中的假名读法，不必写整句。",
+              "answer": "てんき",
+              "accepted_answers": [
+                "てんき"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "天気：てんき。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:7470c9d11b3e97ba7c113e123755cbf7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "天気"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1151260:わるい:jmdict:1151260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1438690:てんき:jmdict:1438690:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -708,11 +828,93 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "天气",
+              "choices": [
+                "天气",
+                "而且；更加",
+                "模糊地；笼统地",
+                "匆忙；临时"
+              ],
+              "feedback": "今天天气好，去公园吧。\n名词。「天気がいい」＝天气好，「天気が悪い」＝天气不好；问天气说「明日の天気は？」。日常会话里「いい天気」常常就指晴天。「気」读 き（和已学的「元気」「病気」一样），整词读 てんき。",
+              "audio_text": "てんき",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "天气": "录音播放的是「天気（てんき）」，在本课中意为「天气」。",
+                "而且；更加": "「而且；更加」在日语里读作「さらに」，不是录音播放的「てんき」。",
+                "模糊地；笼统地": "「模糊地；笼统地」在日语里读作「漠然（ばくぜん）」，不是录音播放的「てんき」。",
+                "匆忙；临时": "「匆忙；临时」在日语里读作「急遽（きゅうきょ）」，不是录音播放的「てんき」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:1639e109fd7a7b5bf944a303c5513caf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1438690:てんき:jmdict:1438690:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "天气",
+              "choices": [
+                "天气",
+                "而且；更加",
+                "模糊地；笼统地",
+                "匆忙；临时"
+              ],
+              "feedback": "今天天气好，去公园吧。\n名词。「天気がいい」＝天气好，「天気が悪い」＝天气不好；问天气说「明日の天気は？」。日常会话里「いい天気」常常就指晴天。「気」读 き（和已学的「元気」「病気」一样），整词读 てんき。",
+              "audio_text": "てんき",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:1639e109fd7a7b5bf944a303c5513caf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1438690:てんき:jmdict:1438690:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
           "2768a1d86c5b74a3a9967a583f95280dda2662d60e45d4793b556608cc73750e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "天气": "てんき＝天気 名词：天气。",
+              "风": "在日语里通常说「風（かぜ）」，不是本题中的「天気（てんき）」。",
+              "雪": "在日语里通常说「雪（ゆき）」，不是本题中的「天気（てんき）」。",
+              "时间": "在日语里通常说「時間（じかん）」，不是本题中的「天気（てんき）」。"
+            }
           },
           "a088f80373108b0a8d03073a5442e4ef7c06a7e2adc7b2c3df4f345f47ba0ead": {
             "background_glosses": [],
@@ -776,6 +978,27 @@
           },
           "e194e376cbac9d0fd25570de89bbc7abf99d6f1b300bd71095f8fe9b11369b07": {
             "background_glosses": []
+          },
+          "39e1cffbf6827cf3b2c6c8a506631494172e1c54a42d0bfc5e21bb70bab56d13": {
+            "background_glosses": []
+          },
+          "d6be7021ad69873e3ad673eff29f15ee1c42586153f7ae59124b0f560f23d5ff": {
+            "background_glosses": []
+          },
+          "09bd514afd6cf57a14263195fc43950e4c69549ac3a6ab206d4c61d1919399ab": {
+            "background_glosses": []
+          },
+          "3c82f5b49ab9ca53fe125a4639609776de4f24089fe58032ec5f507fc17d0307": {
+            "background_glosses": []
+          },
+          "798ebd235abbffa8fd07abd807f0069c6f26928024fc9a574302331e438e8f18": {
+            "background_glosses": [],
+            "option_notes": {
+              "天气": "录音播放的是「天気（てんき）」，在本课中意为「天气」。",
+              "而且；更加": "在日语里读作「さらに」，不是录音播放的「てんき」。",
+              "模糊地；笼统地": "在日语里读作「漠然（ばくぜん）」，不是录音播放的「てんき」。",
+              "匆忙；临时": "在日语里读作「急遽（きゅうきょ）」，不是录音播放的「てんき」。"
+            }
           }
         },
         "history": {

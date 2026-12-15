@@ -220,6 +220,53 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "弟は本を二ふん読みました。",
+              "task": "选出标记词的写法。",
+              "answer": "分",
+              "choices": [
+                "分",
+                "時",
+                "人"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "分": "正确：句中「二ふん」的「ふん」写作「分」（分钟；分）。",
+                "時": "「時」读作「じ」（钟点单位“…点钟”（注意「四時・七時・九時」读「よじ・しちじ・くじ」）），不表示本句的「ふん」（分）。",
+                "人": "「人」单字作名词读「ひと」，且“两个人”在日语中须合读特殊音「二人（ふたり）」，不能把数词与「ひと」直接拼接，也不是「ふん」（分）的写法。"
+              },
+              "feedback": "弟は本を二分読みました。\n弟弟看了两分钟书。\n「ふん」写作「分」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:4b9e7062e79b83381354fedf3a215730",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "ふん"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
             }
           ],
           "vocab_usage": [
@@ -782,6 +829,151 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "分",
+              "task": "本课义项：分钟；分。写出本课所学的假名读法。",
+              "answer": "ふん",
+              "accepted_answers": [
+                "ふん"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "分：ふん。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:1f51a72d272aca0fbf7ec5cb34d1f9b9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "分"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "八時五分です。",
+              "task": "只写句中「分」在本课中的假名读法，不必写整句。",
+              "answer": "ふん",
+              "accepted_answers": [
+                "ふん"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "分：ふん。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:d6d441229d7256f20815eeb2fc07ea1d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "分"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "分钟；分",
+              "choices": [
+                "分钟；分",
+                "很；非常；相当",
+                "差不多该；快要",
+                "又；再；下次再"
+              ],
+              "feedback": "到车站要十五分钟。\n名词。本课读作 ふん，接在数字后表示几分钟，如「五分」；一、三、四、六、八、十后面音变为 ぷん，如 10 分钟的【十＋分】连读促音化读作 じゅっぷん（或 じっぷん），不读 じゅうふん。",
+              "audio_text": "ふん",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "分钟；分": "录音播放的是「分（ふん）」，在本课中意为「分钟；分」。",
+                "很；非常；相当": "「很；非常；相当」在日语里读作「ずいぶん」，不是录音播放的「ふん」。",
+                "差不多该；快要": "「差不多该；快要」在日语里读作「そろそろ」，不是录音播放的「ふん」。",
+                "又；再；下次再": "「又；再；下次再」在日语里读作「また」，不是录音播放的「ふん」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:2c121c873df727816da1cee42a9e58ff",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "分钟；分",
+              "choices": [
+                "分钟；分",
+                "很；非常；相当",
+                "差不多该；快要",
+                "又；再；下次再"
+              ],
+              "feedback": "到车站要十五分钟。\n名词。本课读作 ふん，接在数字后表示几分钟，如「五分」；一、三、四、六、八、十后面音变为 ぷん，如 10 分钟的【十＋分】连读促音化读作 じゅっぷん（或 じっぷん），不读 じゅうふん。",
+              "audio_text": "ふん",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:2c121c873df727816da1cee42a9e58ff",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -842,6 +1034,32 @@
           },
           "8497692be2fd173a14f501f31a8c106bc315638f4bde6fd77783c56ef8080146": {
             "background_glosses": []
+          },
+          "52d89bf63895341c8cd3c1f9efb287dacb55f079ab9053d17730fa7cc9b3dde3": {
+            "background_glosses": [],
+            "option_notes": {
+              "分": "正确：句中「二ふん」的「ふん」写作「分」（分钟；分）。",
+              "時": "「時」读作「じ」（钟点单位“…点钟”（注意「四時・七時・九時」读「よじ・しちじ・くじ」）），不表示本句的「ふん」（分）。",
+              "人": "「人」单字作名词读「ひと」，且“两个人”在日语中须合读特殊音「二人（ふたり）」，不能把数词与「ひと」直接拼接，也不是「ふん」（分）的写法。"
+            }
+          },
+          "baa3f5a1fb451aadef6c00d5ec5bb6fccbcb64d123a7f6b2a49011ddd4744c1c": {
+            "background_glosses": []
+          },
+          "e000ff020a4ab901f7455dd870a1b06561c90fa0297c298b02a1d88436933f51": {
+            "background_glosses": []
+          },
+          "15dd8634a0d9524e302852bd793e8c168a5fc8708c5889e2d7e1975255631b55": {
+            "background_glosses": []
+          },
+          "e1e491ccbbf774f87f2b61b374a8ae7b350ed61c04de760e3502516beeb68731": {
+            "background_glosses": [],
+            "option_notes": {
+              "分钟；分": "录音播放的是「分（ふん）」，在本课中意为「分钟；分」。",
+              "很；非常；相当": "在日语里读作「ずいぶん」，不是录音播放的「ふん」。",
+              "差不多该；快要": "在日语里读作「そろそろ」，不是录音播放的「ふん」。",
+              "又；再；下次再": "在日语里读作「また」，不是录音播放的「ふん」。"
+            }
           }
         },
         "history": {

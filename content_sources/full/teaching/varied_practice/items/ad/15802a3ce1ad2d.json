@@ -1247,6 +1247,116 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "今、雨が降っています。",
+              "task": "句中「降っています」在这句话里表达什么？",
+              "answer": "正在下雨",
+              "choices": [
+                "正在下雨",
+                "雨已经停了",
+                "以后才会下雨"
+              ],
+              "feedback": "今、雨が降っています。\n现在正在下雨。",
+              "support": {
+                "reading_safe": true,
+                "accent_safe": true,
+                "audio_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ff32da0a7b2ba3b5c0e6d8ec7923d99c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "quote": "降っています"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:progressive"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "母は今、家で料理を作っています。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "表示动作此刻正在进行",
+              "choices": [
+                "表示动作此刻正在进行",
+                "表示动作昨天已经结束",
+                "请求对方现在去做某事"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示动作昨天已经结束": "表示过去已经完成做过某事需用「作りました」，而「ています」说明眼下正在做。",
+                "请求对方现在去做某事": "礼貌请求对方实施动作需用「作ってください」，「ています」是陈述正在进行。",
+                "表示动作此刻正在进行": "持续性动词的て形接「います」，用来说明动作此时此刻正在进行。"
+              },
+              "feedback": "母は今、家で料理を作っています。\n妈妈现在正在家里做菜。\n持续性动词的て形接「います」，用来说明动作此时此刻正在进行。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5fb00b38e0f4c0ed82202b076d3df4b3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 15,
+                    "quote": "作っています"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "妹は今、公園で友達と遊んでいます。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "说明此刻正持续做某动作",
+              "choices": [
+                "说明此刻正持续做某动作",
+                "邀请朋友一起去做某事",
+                "说明明天计划去做的事"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "邀请朋友一起去做某事": "提议或邀请他人一起行动用「遊びましょう／ませんか」，并非描述正在进行。",
+                "说明明天计划去做的事": "「〜ています」搭配「今」表示眼下正在发生的动作，不表示将来的计划。",
+                "说明此刻正持续做某动作": "五段动词「遊ぶ」的て形为「遊んで」，接「います」表示动作正在进行。"
+              },
+              "feedback": "妹は今、公園で友達と遊んでいます。\n妹妹现在正在公园里和朋友玩。\n五段动词「遊ぶ」的て形为「遊んで」，接「います」表示动作正在进行。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ebb27c9adf80e44ae2e91490e8557c54",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "quote": "遊んでいます"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3978,6 +4088,44 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "子どもが泳ぐ。",
+              "task": "表示孩子现在正在游泳（把「泳ぐ」改为礼貌进行式），只写出改后的动词。",
+              "answer": "泳いでいます",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "泳ぐ→泳いで＋います，表示正在游泳。",
+              "accepted_answers": [
+                "泳いでいます",
+                "およいでいます",
+                "泳いでます",
+                "およいでます"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:829960e452aaefd92f21a24823c94820",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "泳ぐ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:te_form:godan_bu_nu",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_form:iku_exception"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -6375,6 +6523,96 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "今、音楽を聞くいます。",
+              "task": "只修正标出部分，写完整句子。",
+              "answer": "今、音楽を聞いています。",
+              "accepted_answers": [
+                "今、音楽を聞いています。",
+                "今、音楽を聞いています",
+                "いま、おんがくをきいています。",
+                "いま、おんがくをきいています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今、音楽を聞くいます。"
+              ],
+              "feedback": "今、音楽を聞いています。\n现在正在听音乐。\n「〜ています」前面必须接动词て形（「聞く」→「聞いて」），不能直接用原形接「います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:327eb6b3a86e0212fb7f681a88129a72",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 7,
+                    "quote": "く"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:progressive"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "今、ご飯を食べるいます。",
+              "task": "只修正标出部分，写完整句子。",
+              "answer": "今、ご飯を食べています。",
+              "accepted_answers": [
+                "今、ご飯を食べています。",
+                "今、ご飯を食べています",
+                "いま、ごはんをたべています。",
+                "いま、ごはんをたべています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今、ご飯を食べるいます。"
+              ],
+              "feedback": "今、ご飯を食べています。\n现在正在吃饭。\n一段动词「食べる」接「います」表正在进行时，要先去掉「る」变成て形「食べて」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:6db16e6f9d95090caeeb9ac8a8aed995",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 8,
+                    "quote": "る"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:progressive"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -7556,10 +7794,20 @@
             "background_glosses": []
           },
           "5be84837e6369a98b21293fe38ac372db5b1e2192e3f3cc23ecf5692ddcc28ea": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "降っています": "A：要用伞吗？B：要，因为正在下雨（句意：B：はい、雨が降っていますから。）。",
+              "降っていません": "与「降りませんでした」都是没有下，和「はい」矛盾。",
+              "降りませんでした": "「降っていません」「降りませんでした」都是没有下，和「はい」矛盾。"
+            }
           },
           "9b4bc28e02148deed82f6664ca04e8d152be3dfc454a5a9224c9795241731cb6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "作っています": "A：现在方便说话吗？B：不方便，我正在做晚饭（句意：B：いいえ、今、晩ご飯を作っています。後でかけます。）。",
+              "作りません": "是不做，「作ってください」是请对方做。",
+              "作ってください": "「作りません」是不做，「作ってください」是请对方做。"
+            }
           },
           "80fc04e8ed3f680014e0f77f0b6f571ce6f4b41440b4e6a2e377d94be910fd11": {
             "background_glosses": []
@@ -7571,7 +7819,12 @@
             "background_glosses": []
           },
           "51b12d9175f37ed0b31127f304db5007538cb1df9a8abf832d6b5c0c26be8b35": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "降っています": "「今」加上看得见雪，说的是此刻正在下：「降って＋います」（句意：从窗户能看到雪。现在正在下雪。）。",
+              "降っていました": "是过去，「降るでしょう」是推测将来。",
+              "降るでしょう": "「降っていました」是过去，「降るでしょう」是推测将来。"
+            }
           },
           "0de007ac7b37869286e2a0fc58162cdfded5f032e1b4d8f298ee1054de5a6a92": {
             "background_glosses": []
@@ -7631,7 +7884,12 @@
             }
           },
           "180338533d4f8ec6bc19190db21e8e43750e6b518f0c0a70d8a5eb1f1e291108": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "降っています": "A：冷吗？B：嗯，非常冷（句意：B：はい、とても寒いです。今、雪がたくさん降っています。）。",
+              "降る": "原形「降る」表示将来会下（而且和礼貌体不配），「降っていました」是过去，都和「今」不配。",
+              "降っていました": "原形「降る」表示将来会下（而且和礼貌体不配），「降っていました」是过去，都和「今」不配。"
+            }
           },
           "ac9eb265320ae11b302dae53ed9f2b92932d8df0d4ed9925ec1e8cc5d97542e6": {
             "background_glosses": []
@@ -7715,7 +7973,12 @@
             }
           },
           "c4d40524e76cc9665a1df560c84b93279bfd3d6a4957953513e0faec1d678e35": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "勉強しています": "老师：你现在在家吗？我：在家（句意：私：家です。今、日本語を勉強しています。）。",
+              "勉強してる": "与「勉強している」是普通体，朋友之间才用。",
+              "勉強している": "「勉強してる」「勉強している」是普通体，朋友之间才用。"
+            }
           },
           "94d3c055dbf4c6e43c5644b286a0b82d639c4023f5b9cba6c2d01f0ddfa7c0b8": {
             "background_glosses": []
@@ -7745,10 +8008,20 @@
             "background_glosses": []
           },
           "2cc2b54f6f26c11c1cb1577f728b6b71071a9aeae94c6455705ad12b36c491c5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "聞いています": "「今」表示此刻动作正在进行，「聞く」要先变成て形「聞いて」再接「います」，即「聞いています」（句意：现在正在听音乐。）。",
+              "聞くいます": "与「聞くました」都是错误的变形：日语没有动词原形直接加「います」或「ました」的接法（过去礼貌形应为「聞きました」）。",
+              "聞くました": "「聞くいます」和「聞くました」都是错误的变形：日语没有动词原形直接加「います」或「ました」的接法（过去礼貌形应为「聞きました」）。"
+            }
           },
           "12e1a92027f3c25ca788b315d01eaadd55c2da208d4b5c257ce994a4e67ad234": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "食べています": "表示现在正在吃饭，一段动词「食べる」去掉「る」变成「食べて」再接「います」，即「食べています」（句意：现在正在吃饭。）。",
+              "食べるいます": "与「食べるました」都是不存在的错误变形：动词原形不能直接接「います」或「ました」（过去礼貌形应去掉「る」作「食べました」）。",
+              "食べるました": "「食べるいます」和「食べるました」都是不存在的错误变形：动词原形不能直接接「います」或「ました」（过去礼貌形应去掉「る」作「食べました」）。"
+            }
           },
           "967e97b83203f0dbb73cfcc3a8814df2218f2d8e1d6c8d49df38fdf7f1263030": {
             "background_glosses": [
@@ -7767,10 +8040,20 @@
                 "meaning": "信",
                 "target_id": "word:tegami:letter"
               }
-            ]
+            ],
+            "option_notes": {
+              "書いています": "A：你现在在做什么？B：正在写信（句意：B：手紙を書いています。）。",
+              "書きました": "（写了）是过去肯定，「書きませんでした」（没写）是过去否定，都说的是过去的事，不能回答现在正在做什么。",
+              "書きませんでした": "「書きました」（写了）是过去肯定，「書きませんでした」（没写）是过去否定，都说的是过去的事，不能回答现在正在做什么。"
+            }
           },
           "60961c2c1e21e1fc1d5823586a5fea552b2386e7611d0fc7868a0325c17e599f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "歩いています": "A：喂，已经到家了吗？B：不，还没有（句意：B：いいえ、まだです。今、家まで歩いています。）。",
+              "着いています": "表示“已经到了”的结果状态，与「まだです」矛盾。",
+              "着きます": "表示“到达”，到达点要用「家に着きます」，不能搭配表示路程终点的「家まで」说此刻正在进行的动作。"
+            }
           },
           "3ad101ffead8632f37a4867e314f6e1be8cc260541ddf34e7d99a00e053eac57": {
             "background_glosses": []
@@ -7910,6 +8193,71 @@
           },
           "ed38466463f40283a464fc45606cae7c3ae8de50cdb389606c296cf3300f3876": {
             "background_glosses": []
+          },
+          "4616d43b180786dcd674c626d3436fca75645296def80819fd918c3881368327": {
+            "background_glosses": [],
+            "option_notes": {
+              "正在下雨": "「今」搭配「降っています」，说明眼下正在下雨。",
+              "雨已经停了": "表示雨已经停了应说「やみました」，「降っています」说明雨还在下。",
+              "以后才会下雨": "表示将来要下雨会用「降ります」，而「降っています」指此刻正在下。"
+            }
+          },
+          "0bbab545d91961a2aa1c674c4d2d5b2979f7642213197eb5ad71158182938d10": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 3,
+                "surface": "子ども",
+                "meaning": "孩子"
+              }
+            ]
+          },
+          "1b2923c2d6d68793fe7fe65fd4275aec7bc63a8fa306ce0ef820ffc9ae81676f": {
+            "background_glosses": []
+          },
+          "0b402e7e60efdd54888155ba0273761a7ab3a28e1b7c38e06a6ec54692ee06f1": {
+            "background_glosses": []
+          },
+          "fce4a3a369e447f71f6db867bd9525497172c53b798e24d03ebd6bbb4f231283": {
+            "background_glosses": []
+          },
+          "4a1bdd142f3eb9c01221b42f28c909d36cc278a3bfdbc37280c4e8fa41eaed0e": {
+            "background_glosses": []
+          },
+          "4291996ed30cad6bcb3c0dc994d83552792383301f9b3847fd0393ba51316ceb": {
+            "background_glosses": [],
+            "option_notes": {
+              "しています": "A：哥哥在哪儿呢？B：他正在房间里写作业（句意：B：部屋で宿題をしています。）。",
+              "しましょう": "是提议一起做，「しました」是已经做了，「してください」是请求。",
+              "しました": "「しましょう」是提议一起做，「しました」是已经做了，「してください」是请求。",
+              "してください": "「しましょう」是提议一起做，「しました」是已经做了，「してください」是请求。"
+            }
+          },
+          "ad7a46eae4c645eb0b172a2ea9770686bb1bf30a25f9f26a0a5c6cbc96c6e7a4": {
+            "background_glosses": [],
+            "option_notes": {
+              "妈妈这会儿正在屋里写信": "「書いて＋います」表示此刻动作正在进行：A问妈妈在哪儿，B说她现在正在写信（句意：A：妈妈在哪儿呢？B：她正在房间里写信）。",
+              "那封信早就寄出去了": "此项把时间或状态误读为过去已完成，与原句非过去／当前语境不符（句意：A：妈妈在哪儿呢？B：她正在房间里写信）。",
+              "她晚上才打算动笔": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「書いています」的含义不符（句意：A：妈妈在哪儿呢？B：她正在房间里写信）。",
+              "她每周都给家里写信": "句中「書いています」表示「妈妈这会儿正在屋里写信」（句意：A：妈妈在哪儿呢？B：她正在房间里写信），并非过去完成、未来打算或每周习惯。"
+            }
+          },
+          "90f0beeadd7ace3a11e28476806b8db4f2ba039f6c2ede16fcff926dc8be0d90": {
+            "background_glosses": [],
+            "option_notes": {
+              "正在院子里洗车": "「洗って＋います」表示此刻正在洗车（句意：A：爸爸在哪儿呢？B：他正在院子里洗车）。",
+              "开车出门了": "与原文信息不符：原句意为「A：爸爸在哪儿呢？B：他正在院子里洗车」，由本课语法（〜ている：动作进行）可知正确内容应为「正在院子里洗车」。",
+              "在车里睡觉": "不是开车出门、在车里睡觉，也不是说他的职业。",
+              "在洗车店上班": "与原文信息不符：原句意为「A：爸爸在哪儿呢？B：他正在院子里洗车」，由本课语法（〜ている：动作进行）可知正确内容应为「正在院子里洗车」。"
+            }
+          },
+          "8bf9a991ff6df121f870c21112febf066f2ffb841db5320035497619c9f1d385": {
+            "background_glosses": [],
+            "option_notes": {
+              "読んでいる": "口语里「ている」常缩成「てる」：「読んでいる」→「読んでる」；「読む」是词典形，“看书”；「読んでください」是请求“请看”。（句意：现在正在房间里看书）。",
+              "読む": "是词典形，“看书”。",
+              "読んでください": "是请求“请看”。"
+            }
           }
         }
       }

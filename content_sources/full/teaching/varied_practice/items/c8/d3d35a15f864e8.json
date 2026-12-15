@@ -393,6 +393,91 @@
                 "reviewed": true,
                 "scenario_id": "u201_w_r2"
               }
+            },
+            {
+              "prompt": "メニュー",
+              "task": "「メニュー」在本课中的意思是？",
+              "answer": "菜单",
+              "choices": [
+                "菜单",
+                "纸",
+                "银行",
+                "药"
+              ],
+              "feedback": "先看菜单。\n名词。「メニューを見る」是“看菜单”；请求菜单可说「メニューをお願いします」。",
+              "safe": true,
+              "readings": {
+                "メニュー": "メニュー"
+              },
+              "option_notes": {
+                "纸": "“纸”在日语里是「紙」，与外来语「メニュー」含义不同。",
+                "银行": "“银行”在日语里是「銀行」，并非餐厅里点菜用的清单。",
+                "药": "“药”在日语里是「薬」，与餐饮场景的「メニュー」无关。",
+                "菜单": "「メニュー」在本课的词义正是“菜单”（例：先看菜单）。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_meaning",
+                "context_id": "context:c78a1da2e2d7b3b250b761c3d13f8a63",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "メニュー"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1133790:メニュー:jmdict:1133790:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "まずメニューを見ます。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "菜单",
+              "choices": [
+                "菜单",
+                "纸",
+                "银行",
+                "药"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "先看菜单。\nメニュー：菜单。先看菜单。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:2bd08ff1b16b36251863e54fa23878d6",
+                "example_id": "example:54ede497dbef3f29317254b2da5306a7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "メニュー"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "メニュー": "メニュー"
+              },
+              "option_notes": {
+                "纸": "“纸”对应的日语是「紙」，句中进店先看的是供点菜用的「メニュー」。",
+                "银行": "“银行”对应的日语是「銀行」，这里明显是在餐饮点单场景看清单。",
+                "药": "“药”对应的日语是「薬」，与「見る」搭配的点单语境不符。",
+                "菜单": "句中「メニュー」表示“菜单”（句意：先看菜单）。"
+              }
             }
           ],
           "vocab_usage": [
@@ -1624,6 +1709,50 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "この店のメニューは写真付きです。",
+              "task": "选出整句的意思。",
+              "answer": "这家店的菜单有照片。",
+              "choices": [
+                "这家店的菜单有照片。",
+                "这家店的地图有照片。",
+                "这家店的节目单有照片。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "这家店的菜单有照片。\nメニュー：菜单。这家店的菜单有照片。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_interpretation",
+                "context_id": "context:a525e7af0ddb9eaa4b2f363f7cd7b7e2",
+                "example_id": "example:cad2d7118f775a5c859e2d6f5f1693fb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "メニュー"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "メニュー": "メニュー"
+              },
+              "option_notes": {
+                "这家店的地图有照片。": "店里带照片供点菜用的是「メニュー」（菜单），并非表示路线的地图。",
+                "这家店的节目单有照片。": "本课「メニュー」用于餐厅场景，指的是有菜品照片的菜单，不是节目单。",
+                "这家店的菜单有照片。": "メニュー：菜单。"
+              }
             }
           ],
           "vocab_recall": [
@@ -1754,6 +1883,47 @@
                   "word:jmdict:1013980:アイスクリーム:jmdict:1013980:sense:1",
                   "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1"
                 ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1133790:メニュー:jmdict:1133790:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "菜单",
+              "choices": [
+                "菜单",
+                "纸",
+                "银行",
+                "药"
+              ],
+              "feedback": "先看菜单。\n名词。「メニューを見る」是“看菜单”；请求菜单可说「メニューをお願いします」。",
+              "audio_text": "メニュー",
+              "safe": false,
+              "option_notes": {
+                "纸": "“纸”在日语里是「紙」，与外来语「メニュー」含义不同。",
+                "银行": "“银行”在日语里是「銀行」，并非餐厅里点菜用的清单。",
+                "药": "“药”在日语里是「薬」，与餐饮场景的「メニュー」无关。",
+                "菜单": "录音播放的是「メニュー」，本课词义正是“菜单”（例：先看菜单）。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8ab7152344db81dc6dd8f4a4aef22aee",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1133790:メニュー:jmdict:1133790:sense:1"
@@ -1961,6 +2131,27 @@
             "background_glosses": []
           },
           "a3150a8d5894aaed8b95b08e9b191c5c0dd60fcb48510d1cffe59b5dc86a74fb": {
+            "background_glosses": []
+          },
+          "84ad85824f525ae23ba06bb521348103c667dcd0a1234a2cd458ac3ee1cb42bd": {
+            "background_glosses": [
+              {
+                "start": 9,
+                "end": 11,
+                "surface": "写真",
+                "meaning": "照片",
+                "reading": "しゃしん",
+                "target_id": "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1"
+              }
+            ]
+          },
+          "a25743201b4b1d5aca0d4dc8093db6e68e587ecde939121d20327dbdd1c05c58": {
+            "background_glosses": []
+          },
+          "390ec1332c8e4fa802299cf218df0ae45818083ed64fbd7cbefa7ee4e685eb66": {
+            "background_glosses": []
+          },
+          "8f91f94b0465aa3566015423768ff86426d042e8de037cfa13d87da4c0f1ec64": {
             "background_glosses": []
           }
         },

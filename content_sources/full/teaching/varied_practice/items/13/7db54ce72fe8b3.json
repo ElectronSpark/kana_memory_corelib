@@ -4597,6 +4597,138 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "sightseeing"
               }
+            },
+            {
+              "prompt": "この町はきれいです。",
+              "task": "以「ここは」开头，用「きれい」修饰「町」，写出整句。",
+              "answer": "ここはきれいな町です",
+              "accepted_answers": [
+                "ここはきれいな町です",
+                "ここはきれいなまちです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ここはきれいな町です。\n这里是个漂亮的城镇。\nきれい作谓语用「きれいです」，修饰名词要说「きれいな町」；指自己所在的地方用ここ。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:20a039644e9782f6fb3726cce7724036",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "この町はきれいです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:topic:wa",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "sightseeing"
+              }
+            },
+            {
+              "prompt": "この場所は不便です。",
+              "task": "以「ここは」开头，用「不便」修饰「場所」，写出整句。",
+              "answer": "ここは不便な場所です",
+              "accepted_answers": [
+                "ここは不便な場所です",
+                "ここは不便なばしょです",
+                "ここはふべんな場所です",
+                "ここはふべんなばしょです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ここは不便な場所です。\n这里是个不方便的地方。\n作谓语用「不便です」，修饰名词用「不便な場所」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:ff72affa4064632fc395a4b21b0429c2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "この場所は不便です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:topic:wa",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1494860:ふべん:jmdict:1494860:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "あの建物は有名です。",
+              "task": "以「あれは」开头，用「有名」修饰「建物」，写出整句。",
+              "answer": "あれは有名な建物です",
+              "accepted_answers": [
+                "あれは有名な建物です",
+                "あれはゆうめいなたてものです",
+                "あれは有名なたてものです",
+                "あれはゆうめいな建物です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "あれは有名な建物です。\n那是一座有名的建筑。\n作谓语时说「建物は有名です」；修饰名词时要加「な」：「有名な建物」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:cd388a4f3f6e1b678dac92d95348ca72",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "あの建物は有名です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1257540:たてもの:jmdict:1257540:sense:1",
+                  "word:jmdict:1541620:ゆうめい:jmdict:1541620:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "sightseeing"
+              }
             }
           ],
           "targeted_correction": [
@@ -5776,7 +5908,12 @@
             }
           },
           "94aa09269e760e9c5b8bb95b5257ac7b2c72a21003211fb3bb89513371ccbf5e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "有名です": "句末作谓语用词干＋です（句意：那座图书馆很有名，是座老图书馆。）。",
+              "有名な": "在活用词形、时态或肯否上与本句要求不符；按「な形容词：修饰与判断」此处应填「有名です」。",
+              "有名の": "接续或词形不符合「な形容词：修饰与判断」（区分な形容词修饰名词和作谓语），此处正确形式为「有名です」。"
+            }
           },
           "308bac13721bba6b4ffafe5ba04f8de0c752f7bc3a95a62b535a29e760db74bc": {
             "background_glosses": [],
@@ -5967,40 +6104,100 @@
             "background_glosses": []
           },
           "520244a9b876ac2b49ecc20f7249ca72c527bb6ec572a4e694fbe66e17cc3dec": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "です": "「きれい」是な形容词，在礼貌体句末作谓语时直接接「です」（句意：那家店很漂亮。）。",
+              "い": "「きれい」虽然以假名「い」结尾，但本身就是词干而非い形容词，后面不能再加「い」。",
+              "の": "接在名词后面，不能接在な形容词词干后作礼貌体结句谓语。"
+            }
           },
           "a214199e652426a070275aedd0a4fbcd9400c9cdafa0f5d0325bbd52503599b8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "な": "「静か」是な形容词，修饰后面的名词「部屋」时要加「な」（句意：这是一个安静的房间。）。",
+              "の": "用于名词修饰名词，な形容词「静か」后不能接「の」。",
+              "です": "用于句末结句，不能直接放在名词「部屋」前面作修饰语。"
+            }
           },
           "5bf7830542fc7db1e6d8478f1c01185c32aee2a9ef23d17713ca2c6c91f55da5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "な": "A：昨天做了什么？ B：读了一本有名的书（句意：B：有名な本を読みました。）。",
+              "の": "用于名词修饰名词，不能接在な形容词「有名」后面。",
+              "に": "接在な形容词后用于修饰动词，不能修饰名词「本」。"
+            }
           },
           "5a94a7cda387430b59b679f2b943efdee37f8bef3ea931e023ef40ae232d4a0c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "きれいな": "「きれい」是な形容词，修饰后面的名词「写真」时要用「きれいな」（句意：在这里拍了漂亮的照片。）。",
+              "きれい": "是な形容词，修饰后面的名词「写真」时要用「きれいな」。",
+              "きれいです": "是句末礼貌体谓语，不能直接放在名词「写真」前面作定语。"
+            }
           },
           "b957fb9fe5dd7952e6fb87057b059b02689471199650f960c4d8a2ecfdc07fd2": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "な": "A：那家店的蛋糕好吃吗？ B：好吃，是一家很有名的店（句意：B：はい、とても有名な店です。）。",
+              "の": "用于名词修饰名词，な形容词「有名」后不接「の」。",
+              "です": "是句末礼貌判断词，不能直接放在名词「店」前面修饰它。"
+            }
           },
           "c6dd06ad0811cb130450ac4b278c08329c8908fc11a5934be49c5c32a8b4d74b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "きれいな": "「きれい」虽然以「い」结尾，但属于な形容词，修饰名词「公園」时要用「きれいな」（句意：这里是一个漂亮的公园。）。",
+              "きれい": "虽然以「い」结尾，但属于な形容词，修饰名词「公園」时要用「きれいな」。",
+              "きれいの": "误加了连接名词的「の」，な形容词修饰名词不能用「の」。"
+            }
           },
           "c97aebfc8976249699512bf6a71948c2d4341af86e0a94fad9a6a38245f6a639": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "便利です": "な形容词在礼貌体句末作谓语时用“词干＋です”，所以填「便利です」（句意：这个房间离车站近，非常方便。）。",
+              "便利なです": "是错误接法，修饰名词用的「な」不能保留在「です」前面。",
+              "便利だです": "也是错误接法，普通体的「だ」和礼貌体的「です」不能叠用。"
+            }
           },
           "c3ec1a48fa85c14d1dd7a65725c3247310bc3cecb8d19ec23d51366ff3546015": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "です": "「有名」是な形容词，在礼貌体句末作谓语时直接接「です」（句意：这种面包很有名。）。",
+              "い": "是い形容词词尾，不能加在な形容词「有名」后面。",
+              "の": "用于连接名词，不能接在「有名」后作礼貌体结句谓语。"
+            }
           },
           "267d5032ad707410e4c2517b675020a7a5914a4467758546f700f6e1856abdd5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "です": "「きれい」是な形容词，在礼貌体句末作谓语时直接接「です」（句意：这个钱包很漂亮。）。",
+              "い": "「きれい」本身就是词干，不是い形容词，后面不能再加「い」。",
+              "の": "接在名词后面，不能接在な形容词「きれい」后作礼貌体谓语。"
+            }
           },
           "6b05c5366f5fdf97ecfd0b55e71bc40286a48dfda6e155498d7aff6f36b0b2c4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "有名": "后面紧接礼貌判断词「です」，な形容词直接用词干「有名」构成「有名です」（句意：那所学校很有名，老师也很好。）。",
+              "有名な": "用于修饰后面的名词，不能放在「です」前面。",
+              "有名の": "是错误接法（连接名词的「の」不能接在な形容词「有名」后面，不能说「有名のです」）。"
+            }
           },
           "6caf88319d6003f124bcab3a9694e4782b154eafb6d14ffec40cd67ddd9061a4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "静かな": "「静か」是な形容词，修饰后面的名词「部屋」时要用「静かな」（句意：选择安静的房间。）。",
+              "静かい": "是错误的变形（不存在这个词，「静か」不是い形容词）。",
+              "静かの": "也是错误的接法，な形容词修饰名词要加「な」而不是「の」。"
+            }
           },
           "b5331f9fc931fa18a745a420110006b2884421a8b6e264dd63ff9fe47e61088d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "安全": "后面紧接「です」作礼貌体谓语，な形容词直接用词干「安全」构成「安全です」（句意：这条路很安全。）。",
+              "安全な": "用于修饰后面的名词，不能放在「です」前面。",
+              "安全い": "是错误的变形（不存在这种说法，「安全」是な形容词而不是い形容词）。"
+            }
           },
           "de12133228a08305e2d5619e18be59aa25d6b9d04fa24439180497ed41c269c6": {
             "background_glosses": []
@@ -6024,6 +6221,15 @@
             "background_glosses": []
           },
           "e57f940c38092d1ef24ff5a854a8b5c346f538df58cedf6cb9e20ab53eb833a3": {
+            "background_glosses": []
+          },
+          "08307b921b6f7596d1beb0a3379336d637ab373b5b6f08fda87721c2087a914e": {
+            "background_glosses": []
+          },
+          "cbe90f493d6ca532ca7ecb93062bc58dfec3f520f245b7d439679e4c883a1e7e": {
+            "background_glosses": []
+          },
+          "e099aa0dd2a97a483090b1df2b47d5cd05333ec088eb2f4835cef45824115f76": {
             "background_glosses": []
           }
         },

@@ -909,6 +909,94 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：お茶をどうぞ。B：いいえ、もう結構です。",
+              "task": "选出整句的意思。",
+              "answer": "A：请喝茶。 B：不用了，已经够了。",
+              "choices": [
+                "A：请喝茶。 B：不用了，已经够了。",
+                "A：请喝茶。 B：不，这个结构太差了。",
+                "A：请喝茶。 B：谢谢，已经喝完了。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "A：请喝茶。 B：不，这个结构太差了。": "中文“结构”字面直译陷阱；日语「いいえ、もう結構です」在应答中表示“不用了、够了”。",
+                "A：请喝茶。 B：谢谢，已经喝完了。": "语境邻近干扰项；B 是在礼貌婉拒对方递过来的茶，并非说自己已经喝完了。",
+                "A：请喝茶。 B：不用了，已经够了。": "应答中的「いいえ、結構です」表示礼貌婉拒，不表示“结构、构造”。"
+              },
+              "feedback": "A：お茶をどうぞ。B：いいえ、もう結構です。\nA：请喝茶。 B：不用了，已经够了。\n应答中的「いいえ、結構です」表示礼貌婉拒，不表示“结构、构造”。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:ca4adc04bec53eafeba95fa7ed106b9d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 19,
+                    "quote": "結構"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "この小さい部屋で結構です。",
+              "task": "选出整句的意思。",
+              "answer": "这间小房间就可以了。",
+              "choices": [
+                "这间小房间就可以了。",
+                "这间小房间的结构是这样的。",
+                "这间小房间已经打扫好了。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "这间小房间的结构是这样的。": "误把「結構」按中文“建筑结构、构造”理解；日语「〜で結構です」表示“……就可以了”。",
+                "这间小房间已经打扫好了。": "语境邻近干扰项；句中没有提到打扫，是在表态“用这间小房间就可以了”。",
+                "这间小房间就可以了。": "「〜で結構です」表示“这样就可以”，与房屋的“建筑结构”无关。"
+              },
+              "feedback": "この小さい部屋で結構です。\n这间小房间就可以了。\n「〜で結構です」表示“这样就可以”，与房屋的“建筑结构”无关。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:b3a53963ff7fb18cb5f3c469240dc243",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 10,
+                    "quote": "結構"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "vocab_recall": [
@@ -935,6 +1023,188 @@
                   }
                 ],
                 "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "可以了；不用了",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "結構",
+              "accepted_answers": [
+                "結構",
+                "けっこう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "結構（けっこう）\nな形容词。读「けっこう」，与中文“结构”义不同：「結構です」在应答中表示“可以、够了”，前面加「いいえ」则是婉拒“不用了”；「結構な＋名词」表示“很好的、相当的”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:99f0ae9f4b4dbf1d414b0114c917b54c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "可以了；不用了"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "可以了；不用了",
+              "choices": [
+                "可以了；不用了",
+                "推；按",
+                "摞起；叠放",
+                "停止；使停下；关掉"
+              ],
+              "feedback": "不，不用了。\nな形容词。读「けっこう」，与中文“结构”义不同：「結構です」在应答中表示“可以、够了”，前面加「いいえ」则是婉拒“不用了”；「結構な＋名词」表示“很好的、相当的”。",
+              "audio_text": "けっこう",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "可以了；不用了": "录音播放的是「結構（けっこう）」，在本课中意为「可以了；不用了」。",
+                "推；按": "「推；按」在日语里读作「押す（おす）」，不是录音播放的「けっこう」。",
+                "摞起；叠放": "「摞起；叠放」在日语里读作「重ねる（かさねる）」，不是录音播放的「けっこう」。",
+                "停止；使停下；关掉": "「停止；使停下；关掉」在日语里读作「止める（とめる）」，不是录音播放的「けっこう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:7f80eaf1a26ed14f0ca04a9e813a72d5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "可以了；不用了",
+              "choices": [
+                "可以了；不用了",
+                "推；按",
+                "摞起；叠放",
+                "停止；使停下；关掉"
+              ],
+              "feedback": "不，不用了。\nな形容词。读「けっこう」，与中文“结构”义不同：「結構です」在应答中表示“可以、够了”，前面加「いいえ」则是婉拒“不用了”；「結構な＋名词」表示“很好的、相当的”。",
+              "audio_text": "けっこう",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:7f80eaf1a26ed14f0ca04a9e813a72d5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "結構",
+              "task": "本课义项：可以了；不用了。写出本课所学的假名读法。",
+              "answer": "けっこう",
+              "accepted_answers": [
+                "けっこう"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "結構：けっこう。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:690cb9f577e891be994e7844a6a4b338",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "結構"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "この部屋で結構です。",
+              "task": "只写句中「結構」在本课中的假名读法，不必写整句。",
+              "answer": "けっこう",
+              "accepted_answers": [
+                "けっこう"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "結構：けっこう。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:fc24b692bc4261820ddafc64f58645e5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "結構"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3"
@@ -1058,6 +1328,33 @@
           },
           "7122bf304cd33e9cf418591ee878843bbdaa72d5c5d29bd77523b0e2d2fd780f": {
             "background_glosses": []
+          },
+          "a462da701ed0361f1f3e04e31be054dc1692a05651e17527ca522173f30aee58": {
+            "background_glosses": []
+          },
+          "54cfbf2b2eca15a80429df632096d5995dd5ede8da02fc030b66cf3062295bd4": {
+            "background_glosses": []
+          },
+          "bae514cc8f15048dfb495cce1800c08abc16bb1efd03da345fbacc2fd6d32149": {
+            "background_glosses": []
+          },
+          "da282387a3055b77a9030992386698f4ff4943b60fbd5d3410530f2be6d70a37": {
+            "background_glosses": []
+          },
+          "4b26fba2bbd4abaae238d0f2f9d3cd995ac0b3ca1b2c13b4180b503970e6ee44": {
+            "background_glosses": []
+          },
+          "cf3ac65cce9c5ca78e0204a7ab999bd8902dd6cc0f863595a385ec983d835a3f": {
+            "background_glosses": []
+          },
+          "6418c5319f78d14623d26db395cefc377f2276382c427b5ef989d3061badd0ee": {
+            "background_glosses": [],
+            "option_notes": {
+              "可以了；不用了": "录音播放的是「結構（けっこう）」，在本课中意为「可以了；不用了」。",
+              "推；按": "在日语里读作「押す（おす）」，不是录音播放的「けっこう」。",
+              "摞起；叠放": "在日语里读作「重ねる（かさねる）」，不是录音播放的「けっこう」。",
+              "停止；使停下；关掉": "在日语里读作「止める（とめる）」，不是录音播放的「けっこう」。"
+            }
           }
         },
         "history": {

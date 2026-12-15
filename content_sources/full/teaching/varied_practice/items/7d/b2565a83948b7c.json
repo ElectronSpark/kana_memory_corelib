@@ -723,6 +723,76 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "教室の電気はもう消えています。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "表示灯灭后的状态仍在持续",
+              "choices": [
+                "表示灯灭后的状态仍在持续",
+                "表示灯此刻正在慢慢熄灭",
+                "表示还没去按开关关掉灯"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表示灯此刻正在慢慢熄灭": "「消える」是瞬间完成的动作，接「ています」不表示正在熄灭的过程，而表示灭着的状态。",
+                "表示还没去按开关关掉灯": "表示“还没关”要用「まだ消していません」或「まだ消えていません」，与本句相反。",
+                "表示灯灭后的状态仍在持续": "「消える」这类表变化的自动词接「ています」，表示变化完成后的状态持续到现在。"
+              },
+              "feedback": "教室の電気はもう消えています。\n教室的灯已经熄灭了。\n「消える」这类表变化的自动词接「ています」，表示变化完成后的状态持续到现在。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c7d6afd4eda32bdf603038745420788a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 14,
+                    "quote": "消えています"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "駅の前の店はもう閉まっています。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "说明商店处于关门后的状态",
+              "choices": [
+                "说明商店处于关门后的状态",
+                "说明店员正在动手拉下门",
+                "说明商店过一会儿才要关门"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "说明店员正在动手拉下门": "描写店员正在关门的动作需用他动词「閉めています」，自动词「閉まっています」表示状态。",
+                "说明商店过一会儿才要关门": "表示将要关门可用「これから閉まります」，「もう閉まっています」说明目前已经关着了。",
+                "说明商店处于关门后的状态": "自动词「閉まる」接「ています」不表动作进行，而表示关门之后一直关着的状态。"
+              },
+              "feedback": "駅の前の店はもう閉まっています。\n车站前的商店已经关门了。\n自动词「閉まる」接「ています」不表动作进行，而表示关门之后一直关着的状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:51788c8a3a2509a93ce031c36a9d43bd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 15,
+                    "quote": "閉まっています"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3476,6 +3546,142 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "housework"
               }
+            },
+            {
+              "prompt": "窓が開く。",
+              "task": "把「開く」改为状态持续的礼貌体（て形＋います），只写出改后的动词。",
+              "answer": "開いています",
+              "choices": [],
+              "feedback": "窗户已经打开，现在仍开着。",
+              "safe": false,
+              "input_mode": "text",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:w69:d7eb1734bd705b5d9a26dda8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "開く"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:te_form:godan_ku_gu",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "ドアが閉まる。",
+              "task": "把「閉まる」改为状态持续的礼貌体（て形＋います），只写出改后的动词。",
+              "answer": "閉まっています",
+              "choices": [],
+              "feedback": "门已经关闭，现在仍关着。",
+              "safe": false,
+              "input_mode": "text",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:w69:e68af3f97e8b1ee33058ec83",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "閉まる"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:te_form:godan_tsu_ru_u",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "窓が開く。",
+              "task": "把「開く」改为状态持续的礼貌体（て形＋います），只写出改后的动词。",
+              "answer": "開いています",
+              "choices": [],
+              "feedback": "窗户已经打开，现在仍开着。",
+              "safe": false,
+              "input_mode": "text",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:w69:d7eb1734bd705b5d9a26dda8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "開く"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "ドアが閉まる。",
+              "task": "把「閉まる」改为状态持续的礼貌体（て形＋います），只写出改后的动词。",
+              "answer": "閉まっています",
+              "choices": [],
+              "feedback": "门已经关闭，现在仍关着。",
+              "safe": false,
+              "input_mode": "text",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:w69:e68af3f97e8b1ee33058ec83",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "閉まる"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:te_form:godan_uru_tsu",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "targeted_correction": [
@@ -4373,6 +4579,116 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "朋友来了，现在就在这里。",
+              "task": "友達／来る。用礼貌的て形＋います造句。",
+              "answer": "友達が来ています",
+              "accepted_answers": [
+                "友達が来ています",
+                "友達が来てます",
+                "ともだちがきています",
+                "ともだちがきてます",
+                "友達は来ています",
+                "友達は来てます",
+                "ともだちはきています",
+                "ともだちはきてます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "友達が来ています。\n朋友来了（现在在这儿）。\n「来ています」表示“来了以后还在这里”的结果状态，不是“正在来的路上”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:99d4373afbddcfd0cadaf069725fc93e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "朋友来了，现在就在这里。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "scenario_id": "party_gifts"
+              }
+            },
+            {
+              "prompt": "姐姐去了图书馆，现在在那里。",
+              "task": "姉／図書館／行く。用礼貌的て形＋います造句。",
+              "answer": "姉は図書館に行っています",
+              "accepted_answers": [
+                "姉は図書館に行っています",
+                "姉は図書館へ行っています",
+                "姉は図書館に行ってます",
+                "姉は図書館へ行ってます",
+                "あねはとしょかんにいっています",
+                "あねはとしょかんへいっています",
+                "あねはとしょかんにいってます",
+                "あねはとしょかんへいってます",
+                "姉が図書館に行っています",
+                "姉が図書館へ行っています",
+                "姉が図書館に行ってます",
+                "姉が図書館へ行ってます",
+                "あねがとしょかんにいっています",
+                "あねがとしょかんへいっています",
+                "あねがとしょかんにいってます",
+                "あねがとしょかんへいってます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "姉は図書館に行っています。\n姐姐去图书馆了（现在在那儿）。\n「行っています」表示“去了、人在那边”的结果状态，不是“正在去的路上”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:e4b070c5c86695ad454c112493301920",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "姐姐去了图书馆，现在在那里。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:te_iru:result"
+                ],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              }
             }
           ]
         },
@@ -4636,7 +4952,12 @@
             }
           },
           "6e59ab1ce0a520a9de485f16a4274a9415f9108918181a26b84884f7d6feb235": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "落ちています": "A：你知道我的伞在哪儿吗？B：入口前面掉着一把伞（句意：B：入口の前に傘が落ちています。）。",
+              "落としています": "是他动词，前面不能用「傘が」。",
+              "落ちます": "是将要掉。"
+            }
           },
           "d6f3f5176a033c5d2ce80cdf288a4585d8a1f9720f2879b341942a080cf1de50": {
             "background_glosses": []
@@ -4648,7 +4969,12 @@
             "background_glosses": []
           },
           "19655da0da90d50da631d2b0ec421552a7a3e5378d4d4a1db6505e1630383a5d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "知っています": "A：你认识这个人吗？B：认识，是我的朋友小李（句意：B：はい、私の友達の李さんです。）。",
+              "知ります": "不能这样用，「知りたいです」是想知道，和B的回答对不上。",
+              "知りたいです": "「知ります」不能这样用，「知りたいです」是想知道，和B的回答对不上。"
+            }
           },
           "6e0c884e3f30625528e7858b5c072659a86872ef4d1145bb8e704447fcd55ebf": {
             "background_glosses": []
@@ -4675,7 +5001,12 @@
             "background_glosses": []
           },
           "e0d7d044b80e1ab9c6841803ad610543c4383108c300fe7c0b69d41a43bd4964": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "壊れています": "A：这台电视我可以看吗？B：那台电视坏了，看不了（句意：B：そのテレビは壊れていますから、見ることができません。）。",
+              "壊しています": "是有人正在弄坏，「壊れません」是不会坏。",
+              "壊れません": "「壊しています」是有人正在弄坏，「壊れません」是不会坏。"
+            }
           },
           "5e3f708a29fbc7c2d6421446092398f5985fd1086bc82e10189ffe77a80c9521": {
             "background_glosses": []
@@ -4725,19 +5056,46 @@
                 "reading": "でんき",
                 "meaning": "灯；电灯"
               }
-            ]
+            ],
+            "option_notes": {
+              "ついています": "A：房间暗吗？B：不，灯亮着呢（句意：B：いいえ、電気がついています。）。",
+              "つきますか": "是疑问句“会亮吗？”，不符合回答语境。",
+              "つきませんでした": "意为“没亮”，那样房间就会是暗的，与「いいえ」矛盾。"
+            }
           },
           "56ff96e010e4dff346dee7128bee7fec8f0c007364c9de27107d4888d342264a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "開いています": "A：有点冷（句意：B：窓が開いていますから、閉めましょう。）。",
+              "開けています": "是他动词形式，表示人“正在开窗／把窗开着”，不能搭配「窓が」描述窗户自身状态。",
+              "閉まっています": "意为“关着”，「開きません」意为“打不开”，都与后句“关上吧”矛盾。",
+              "開きません": "「閉まっています」意为“关着”，「開きません」意为“打不开”，都与后句“关上吧”矛盾。"
+            }
           },
           "d55174e2d8c350a16d0ea140ac95b2babf5f143f745d8d8f940eeeaac209e31c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "止まっています": "主语是「時計が」，描述钟停下后一直停着的状态，用自动词的「止まっています」（句意：因为钟停了，所以不知道时间。）。",
+              "止めています": "是他动词形式（人把某物停下），与「時計が」描述自身状态不符。",
+              "止まりません": "意为“不停”，不会导致不知道时间。",
+              "止まってください": "是请求“请停下”，后面不能接表原因的「から」，也不合句意。"
+            }
           },
           "8fd0b4a01018a4f4ad7c1d216b13d68cf1b994afd459a1b295e55039923b8d1a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "開いています": "描述窗户打开后持续至今的结果状态，要用自动词「開く」的て形加「います」，即「開いています」（句意：窗户开着。）。",
+              "開くいます": "与「開くたいです」都是错误的变形（动词原形「開く」后面不能直接接「います」或「たいです」）。",
+              "開くたいです": "「開くいます」和「開くたいです」都是错误的变形（动词原形「開く」后面不能直接接「います」或「たいです」）。"
+            }
           },
           "c947ff4fb31869b73dfe2c2c9aadb8972245cea4c043f4eccd07a1d5144ddfa7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "閉まっています": "描述门关上后保持关闭的结果状态，要用自动词「閉まる」的て形加「います」，即「閉まっています」（句意：门关着。）。",
+              "閉まるいます": "与「閉まるたいです」都是错误的变形（动词原形「閉まる」后面不能直接接「います」或「たいです」）。",
+              "閉まるたいです": "「閉まるいます」和「閉まるたいです」都是错误的变形（动词原形「閉まる」后面不能直接接「います」或「たいです」）。"
+            }
           },
           "750dee5a4f018133df11dbea7aa0f1957155d69dd744747a5e2ae101116b00ca": {
             "background_glosses": []
@@ -4828,6 +5186,39 @@
             "background_glosses": []
           },
           "7d2182143436a4b1aaf3b51499f8a67c0bf7518429c4c40ee608eea85e4cf12f": {
+            "background_glosses": []
+          },
+          "ca204b68d1c590f62ef7ca319ebe8157035aca69c2abb89f1601de1ac47a5255": {
+            "background_glosses": []
+          },
+          "41738493847e283e0549468162c120045473958810bfedb0648f8fad285bd9c1": {
+            "background_glosses": []
+          },
+          "f3d0271c0f3a8876e7c05e342d06d6c70ca8e0fd9ff2bb4a82291ce806f0bb29": {
+            "background_glosses": []
+          },
+          "37a3530a72c9777feddc660e9e00b8d07a943e949ba5d2979b69e872006245f6": {
+            "background_glosses": []
+          },
+          "5b0359591e18f563608a5eee4ec60a68273ea74cd3c9f3f0f2aa72355119af7b": {
+            "background_glosses": []
+          },
+          "d6d08397c06e5af103f335ba1dd05a905f9ad1321c027c16f9531fc01bc1c56c": {
+            "background_glosses": []
+          },
+          "d092c596c5db61df58a965615f9095ac8ed1e3506ad6112993def10941452233": {
+            "background_glosses": [],
+            "option_notes": {
+              "门已经关好，现在关着": "「閉まる」是表示变化的自动词，「閉まって＋います」表示关上以后的结果状态现在仍持续着，不是正在慢慢关、待会儿关或B现在去关。（句意：A：门没问题吧？B：是的，没问题，已经关好了）。",
+              "门正在慢慢地一点点关上": "此项误读为正在进行或持续状态，与原句句中「閉まっています」表达的「门已经关好，现在关着」不同。",
+              "门待会儿才会自动关": "句中「閉まっています」表示「门已经关好，现在关着」（句意：A：门没问题吧？B：是的，没问题，已经关好了），并非正在慢慢关、待会儿关或B现在去关。",
+              "B说他现在就去关门": "句中「閉まっています」表示「门已经关好，现在关着」（句意：A：门没问题吧？B：是的，没问题，已经关好了），并非正在慢慢关、待会儿关或B现在去关。"
+            }
+          },
+          "0654163e72d34919f0eeb475d240a7091f96ba1c3df9f9529dc0381bb9f50e87": {
+            "background_glosses": []
+          },
+          "65fce761ae114539ce33e6681dcdc66f59ef2287b101ef56dd135967d9d28463": {
             "background_glosses": []
           }
         }

@@ -748,6 +748,39 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "asking_way"
               }
+            },
+            {
+              "prompt": "对不起；劳驾",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "すみません",
+              "accepted_answers": [
+                "すみません",
+                "すみません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "すみません（すみません）\n寒暄语。「すみません」既表示“对不起”，也用来叫店员、问路时说“劳驾”；口语里常说成「すいません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:b6aaa0ccd7a95d82fd4dbe645f753715",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "对不起；劳驾"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_meaning": [
@@ -1136,6 +1169,127 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "A：すみません、降ります。\nB：あ、はい。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "劳驾（请让一下）",
+              "choices": [
+                "劳驾（请让一下）",
+                "谢谢",
+                "我错了，请原谅我",
+                "再见"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：すみません、降ります。\nB：あ、はい。\nA：不好意思，我要下车。B：啊，好的。\n在人群里请人让路用すみません。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:732679d27631671eb8b5308e14ef781d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "quote": "すみません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "对不起；劳驾",
+              "choices": [
+                "对不起；劳驾",
+                "意外地；出乎意料",
+                "几个；多少",
+                "首先；先"
+              ],
+              "feedback": "对不起，我今天要请假。\n寒暄语。「すみません」既表示“对不起”，也用来叫店员、问路时说“劳驾”；口语里常说成「すいません」。",
+              "audio_text": "すみません",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "对不起；劳驾": "录音播放的是「すみません」，在本课中意为「对不起；劳驾」。",
+                "意外地；出乎意料": "「意外地；出乎意料」在日语里读作「案外（あんがい）」，不是录音播放的「すみません」。",
+                "几个；多少": "「几个；多少」在日语里读作「いくつ」，不是录音播放的「すみません」。",
+                "首先；先": "「首先；先」在日语里读作「まず」，不是录音播放的「すみません」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8fd2be5b1296af3dcf7f363677d63c97",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "对不起；劳驾",
+              "choices": [
+                "对不起；劳驾",
+                "意外地；出乎意料",
+                "几个；多少",
+                "首先；先"
+              ],
+              "feedback": "对不起，我今天要请假。\n寒暄语。「すみません」既表示“对不起”，也用来叫店员、问路时说“劳驾”；口语里常说成「すいません」。",
+              "audio_text": "すみません",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8fd2be5b1296af3dcf7f363677d63c97",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1250,6 +1404,30 @@
           },
           "6bf503de3bfe2d8edf67bef228deb0484d4370a6b21089c43617bd0a0f158e40": {
             "background_glosses": []
+          },
+          "e9984fc652c546d0789b0bf1a8b9231d88d18a406d383c4a253b3ebad661e1e2": {
+            "background_glosses": []
+          },
+          "e1691977b469c2c2b51823d94392b73f0250dc40ca65d322eedded90e362648e": {
+            "background_glosses": []
+          },
+          "d084c41c096670d367900e76194e3dcf2c61137bfb0ae77f23bbc823d20e14b6": {
+            "background_glosses": [],
+            "option_notes": {
+              "对不起；劳驾": "录音播放的是「すみません」，在本课中意为「对不起；劳驾」。",
+              "意外地；出乎意料": "在日语里读作「案外（あんがい）」，不是录音播放的「すみません」。",
+              "几个；多少": "在日语里读作「いくつ」，不是录音播放的「すみません」。",
+              "首先；先": "在日语里读作「まず」，不是录音播放的「すみません」。"
+            }
+          },
+          "d6c9e7ad1595487a89160661580db5292124e22535c84463e4441f91817f01e9": {
+            "background_glosses": [],
+            "option_notes": {
+              "劳驾（请让一下）": "在拥挤电车里要下车时说「すみません」，是礼貌地请挡路的乘客让开一下。",
+              "谢谢": "「すみません」有时可表微弱谢意，但此处是要挤出去下车，并非道谢，道谢用「ありがとうございます」。",
+              "我错了，请原谅我": "虽然「すみません」常用于道歉，但此处只是下车请人让路，并非犯错求原谅。",
+              "再见": "告别应说「さようなら」或「またね」，「すみません」在此用于请人让路而非道别。"
+            }
           }
         },
         "history": {

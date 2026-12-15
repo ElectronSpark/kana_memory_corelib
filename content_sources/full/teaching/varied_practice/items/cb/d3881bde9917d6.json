@@ -2921,6 +2921,38 @@
                 "reviewed": true,
                 "scenario_id": "cloze_wind_strong_window"
               }
+            },
+            {
+              "prompt": "部屋が静か（　）、よく休めました。",
+              "task": "用假名补全句子。",
+              "answer": "で",
+              "accepted_answers": [
+                "で"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "部屋が静かで、よく休めました。\n房间很安静，好好休息了。\nな形容词「静か」接「で」连接自然产生的结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c2b03048eb8a090af560ca85fd00f919",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "cloze_type_quiet_de"
+              },
+              "hint": "房间很安静，因此好好休息了（不用「から」「ので」）（用本课「て／で」表示原因，不用「から」「ので」）。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_reorder": [
@@ -4130,6 +4162,95 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "correction_cold_park"
               }
+            },
+            {
+              "prompt": "昨日は雨が降った、出かけられませんでした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "昨日は雨が降って、出かけられませんでした",
+              "accepted_answers": [
+                "昨日は雨が降って、出かけられませんでした",
+                "きのうはあめがふって、でかけられませんでした",
+                "昨日は雨がふって、出かけられませんでした",
+                "昨日は雨がふって出かけられませんでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "昨日は雨が降った、出かけられませんでした。"
+              ],
+              "feedback": "昨日は雨が降って、出かけられませんでした。\n昨天下雨了，没能出门。\n连接自然原因须用て形「降って」，后项用非意志可能否定「出かけられませんでした」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:ef04dba3db6431f7662ccabd3df4d250",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "降った"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:te"
+                ],
+                "reviewed": true,
+                "scenario_id": "correction_rain_goout"
+              }
+            },
+            {
+              "prompt": "昨日は寒かった、公園へ行けませんでした。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "昨日は寒くて、公園へ行けませんでした",
+              "accepted_answers": [
+                "昨日は寒くて、公園へ行けませんでした",
+                "きのうはさむくて、こうえんへいけませんでした",
+                "昨日はさむくて、公園へ行けませんでした",
+                "昨日はさむくて公園へ行けませんでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "昨日は寒かった、公園へ行けませんでした。"
+              ],
+              "feedback": "昨日は寒くて、公園へ行けませんでした。\n昨天很冷，没能去公园。\nい形容词连接原因须用「寒くて」，后项用非意志可能否定「行けませんでした」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:4587ab3c396f45a8b53096b695ca3f2f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "寒かった"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:te"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "correction_cold_park"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4713,6 +4834,15 @@
             "background_glosses": []
           },
           "8f8a33790e5a3ddf26d01d12555a693665047d1de0f72298143fcbc26ebd406d": {
+            "background_glosses": []
+          },
+          "098a2199decf1f77d35b4199311a96426097fae9b6757ee2f70b0d4af363ab7a": {
+            "background_glosses": []
+          },
+          "7512cd3bfd831de009221c70cd292d09a1e8b57420eed2dfb824ded2e6185df6": {
+            "background_glosses": []
+          },
+          "b2a42fa54e21d1186c3e73240b1b9cbd30f729711e83628d19807d39208bac13": {
             "background_glosses": []
           }
         },

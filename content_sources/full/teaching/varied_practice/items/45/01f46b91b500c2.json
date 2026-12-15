@@ -706,6 +706,75 @@
                 "reviewed": true,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "降りる",
+              "task": "本课义项：下车；下交通工具。写出本课所学的假名读法。",
+              "answer": "おりる",
+              "accepted_answers": [
+                "おりる"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "降りる：おりる。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:08bf80d9a7ff65119274a1602bbc0cc3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "降りる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "ここで降りる。",
+              "task": "只写句中「降りる」在本课中的假名读法，不必写整句。",
+              "answer": "おりる",
+              "accepted_answers": [
+                "おりる"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "降りる：おりる。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:78cf2588771be2900775b283a8069b1c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "降りる"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -1815,6 +1884,91 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "prompt": "次の駅で電車を（　）。",
+              "task": "补全句子：我在下一站下电车。",
+              "choices": [],
+              "feedback": "次の駅で電車を降りる。\n我在下一站下电车。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "降りる",
+              "accepted_answers": [
+                "降りる",
+                "おりる"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:85cdb4cff73f7f5a70954a402cf2f08e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "この駅で電車を（　）。",
+              "task": "文脈で選ぶ",
+              "answer": "降ります",
+              "choices": [
+                "降ります",
+                "乗ります",
+                "読みます",
+                "寝ます"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "この駅で電車を降ります。\n在这个车站下电车。\n注意助词搭配：下车用「電車を降ります」（を标明离开的交通工具），而上车要用「電車に乗ります」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:998c28528d88f3f17df0e747a0fc2b22",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_orthography": [
@@ -2479,6 +2633,148 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "下车；下交通工具",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "降りる",
+              "accepted_answers": [
+                "降りる",
+                "おりる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "降りる（おりる）\n一段动词。本课用「電車を降りる」表示“下电车”；礼貌形「降ります」，て形「降りて」，不混入下山、下楼等义项。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:cd6b9d112f4fe064a22f378838716acc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "下车；下交通工具"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "下车；下交通工具\n我在这里下车。",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "降りる",
+              "accepted_answers": [
+                "降りる",
+                "おりる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "降りる（おりる）\n一段动词。本课用「電車を降りる」表示“下电车”；礼貌形「降ります」，て形「降りて」，不混入下山、下楼等义项。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:f2d85eb4f95009ad8711aaed4d1bd45f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "下车；下交通工具"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "下车；下交通工具",
+              "choices": [
+                "下车；下交通工具",
+                "眼镜",
+                "房屋；家",
+                "店；商店"
+              ],
+              "feedback": "我在下一站下电车。\n一段动词。本课用「電車を降りる」表示“下电车”；礼貌形「降ります」，て形「降りて」，不混入下山、下楼等义项。",
+              "audio_text": "おりる",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "下车；下交通工具": "录音播放的是「降りる（おりる）」，在本课中意为「下车；下交通工具」。",
+                "眼镜": "「眼镜」在日语里读作「眼鏡（めがね）」，不是录音播放的「おりる」。",
+                "房屋；家": "「房屋；家」在日语里读作「家（いえ）」，不是录音播放的「おりる」。",
+                "店；商店": "「店；商店」在日语里读作「店（みせ）」，不是录音播放的「おりる」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:ab0ee435adb343969e0120dc55dbeda2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "下车；下交通工具",
+              "choices": [
+                "下车；下交通工具",
+                "眼镜",
+                "房屋；家",
+                "店；商店"
+              ],
+              "feedback": "我在下一站下电车。\n一段动词。本课用「電車を降りる」表示“下电车”；礼貌形「降ります」，て形「降りて」，不混入下山、下楼等义项。",
+              "audio_text": "おりる",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:ab0ee435adb343969e0120dc55dbeda2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -2710,6 +3006,42 @@
           },
           "a1b05b626922c2b49595a3878b5b8d35bca8ee20be2c34330b7a9ffe6e978958": {
             "background_glosses": []
+          },
+          "dae6f12141470f548b09fec05a360326c1a55e1c16e6f47e39124b761846fbfa": {
+            "background_glosses": []
+          },
+          "14a202582508d167df4a4483fd3776f913dad6b89eb40f445fddde069672fe1b": {
+            "background_glosses": []
+          },
+          "f3ba6982ca8268fac41cf39231ba2f141f3b45e5009d788495c2d882214e55c4": {
+            "background_glosses": []
+          },
+          "489618c3a3533800393cfa4780b97c8ee9e3fdf877ec5217a6f37d6ff2c6a66c": {
+            "background_glosses": []
+          },
+          "e9d799379b5f8fbbf2ebb35faba5eceed89ba748fceeeb8ed1c17a6c84f752ed": {
+            "background_glosses": []
+          },
+          "bf6ef35a7250a117063657cd426e204056b878e202f7cec58c583a2cdc67c337": {
+            "background_glosses": []
+          },
+          "fa0800c7e8e3c055096a61222caf392890fe78ed2fd7b08349ded9fe4eb23faf": {
+            "background_glosses": [],
+            "option_notes": {
+              "下车；下交通工具": "录音播放的是「降りる（おりる）」，在本课中意为「下车；下交通工具」。",
+              "眼镜": "在日语里读作「眼鏡（めがね）」，不是录音播放的「おりる」。",
+              "房屋；家": "在日语里读作「家（いえ）」，不是录音播放的「おりる」。",
+              "店；商店": "在日语里读作「店（みせ）」，不是录音播放的「おりる」。"
+            }
+          },
+          "425b4a79dbadd38283b2e2428703d9f87b0f7576b42f521bc4f41050be5959dd": {
+            "background_glosses": [],
+            "option_notes": {
+              "降ります": "下交通工具用「を＋降ります」，「この駅で電車を降ります」即“在这站下电车”。",
+              "乗ります": "“上车／乘坐”必须搭配助词「に」（電車に乗ります），不能接在「電車を」后面。",
+              "読みます": "“读”，不能以「電車」为宾语。",
+              "寝ます": "自动词“睡觉”，不能带宾语「電車を」。"
+            }
           }
         },
         "history": {

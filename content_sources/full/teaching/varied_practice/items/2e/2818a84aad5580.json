@@ -194,6 +194,86 @@
                 "reviewed": true,
                 "scenario_id": "pronunciation_on_nasal_codas"
               }
+            },
+            {
+              "prompt": "先生（せんせい）",
+              "task": "「先」用ん、「生」用い长音的原因？",
+              "answer": "せん＋せい（先收 -n 变ん，生收 -ng 变长音）",
+              "choices": [
+                "せん＋せい（先收 -n 变ん，生收 -ng 变长音）",
+                "せん＋せん（普通话鼻音韵尾一律对应拨音ん）",
+                "せん＋せ（日语汉字词中绝不能带长音い）"
+              ],
+              "feedback": "「先生（せんせい）」为前拨后长：先(-n)→せん，生(-ng)→せい。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "ui"
+              },
+              "option_notes": {
+                "せん＋せい（先收 -n 变ん，生收 -ng 变长音）": "中文 -n 多对应「ん」，-ng 多对应「う／い」长音。",
+                "せん＋せん（普通话鼻音韵尾一律对应拨音ん）": "只有 -n/-m 多变「ん」，-ng 多对应长音而非「ん」。",
+                "せん＋せ（日语汉字词中绝不能带长音い）": "え段长音如「せい」「えい」正是用「い」表示，十分常见。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_rule",
+                "context_id": "context:ea84049190d8043d4924379fcc011840",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "先生"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:on_nasal_codas"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "店員（てんいん）",
+              "task": "两字均带拨音「ん」，中文韵尾特点是？",
+              "answer": "てん＋いん（两字普通话韵尾均收前鼻音 -n）",
+              "choices": [
+                "てん＋いん（两字普通话韵尾均收前鼻音 -n）",
+                "てん＋いん（两字普通话韵尾均收后鼻音 -ng）",
+                "てん＋いん（两字均发生了古入声促音化）"
+              ],
+              "feedback": "「店員（てんいん）」两字均收 -n，故读音都包含拨音「ん」。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "ui"
+              },
+              "option_notes": {
+                "てん＋いん（两字普通话韵尾均收前鼻音 -n）": "「店 diàn」与「員 yuán」均收前鼻音 -n，因此两字音读都带拨音「ん」。",
+                "てん＋いん（两字普通话韵尾均收后鼻音 -ng）": "后鼻音 -ng 在日语音读中对应长音「う／い」，不会两字都带「ん」。",
+                "てん＋いん（两字均发生了古入声促音化）": "促音化产生小「っ」，与带拨音「ん」的鼻音韵尾对应规律不同。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_rule",
+                "context_id": "context:e231cfbfdbf97ecbe9dc0aa37d929e76",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "店員"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:on_nasal_codas"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "pronunciation_application": [
@@ -388,6 +468,86 @@
                 "reviewed": true,
                 "scenario_id": "pronunciation_on_nasal_codas"
               }
+            },
+            {
+              "prompt": "先生",
+              "task": "依 -n/-ng 规律判断两字韵尾结构。",
+              "answer": "ん＋い（前字拨音ん · 后字长音い）",
+              "choices": [
+                "ん＋い（前字拨音ん · 后字长音い）",
+                "ん＋ん（前后两字均带拨音ん）",
+                "い＋ん（前字长音い · 后字拨音ん）"
+              ],
+              "feedback": "「先生（せんせい）」为前字「ん」、后字长音「い」，切勿读成せいせい或せんせん。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "ui"
+              },
+              "option_notes": {
+                "ん＋い（前字拨音ん · 后字长音い）": "「先」收前鼻音 -n 对应「せん」，「生」收后鼻音 -ng 对应长音「せい」。",
+                "ん＋ん（前后两字均带拨音ん）": "「生」收后鼻音 -ng，不能读作带拨音的「せん」。",
+                "い＋ん（前字长音い · 后字拨音ん）": "前后韵尾顺序写反了；「先」收前鼻音 -n，「生」收后鼻音 -ng。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_application",
+                "context_id": "context:be518f776b1a56292f76abdc840fc07d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "先生"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:on_nasal_codas"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "勉強",
+              "task": "依勉(-n)・強(-ng)判断韵尾结构。",
+              "answer": "ん＋う（前字拨音ん · 后字长音う）",
+              "choices": [
+                "ん＋う（前字拨音ん · 后字长音う）",
+                "う＋ん（前字长音う · 后字拨音ん）",
+                "ん＋ん（前后两字均带拨音ん）"
+              ],
+              "feedback": "「勉強（べんきょう）」对照了 -n 变「ん」与 -ng 变「う」长音的两类对应。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "ui"
+              },
+              "option_notes": {
+                "ん＋う（前字拨音ん · 后字长音う）": "「勉」收 -n 故读「べん」，「強」收 -ng 故读长音「きょう」。",
+                "う＋ん（前字长音う · 后字拨音ん）": "顺序恰好写反：-n 才对应拨音「ん」，-ng 才对应长音「う」。",
+                "ん＋ん（前后两字均带拨音ん）": "只有「勉」收 -n 对应「ん」，「強」收 -ng 须用长音「う」而非「ん」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_application",
+                "context_id": "context:1aacd0452b3a1eaab45de88a0cbf0423",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "勉強"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:on_nasal_codas"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -414,6 +574,18 @@
             "background_glosses": []
           },
           "db2311a8eeb69bd5e9903a496af65a836b5a2bc257310f1f71ac76a8896f7da2": {
+            "background_glosses": []
+          },
+          "029b610750e0bcdb95c93a59a3c394d1aed5b1158f8d24a36778694f0a8b3547": {
+            "background_glosses": []
+          },
+          "ce0406203ba85a1d29931a45d14c662e5edad5028bab161cf87576444b46df32": {
+            "background_glosses": []
+          },
+          "93573800ef334a23374c13853b218ec5261e65fdda6501e36558906487b8602e": {
+            "background_glosses": []
+          },
+          "11c56abe0df0c335a75606790581c901a0710336343b5cc868be768afa578bb6": {
             "background_glosses": []
           }
         }

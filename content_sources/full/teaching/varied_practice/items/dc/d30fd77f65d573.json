@@ -530,6 +530,95 @@
                 "reviewed": true,
                 "scenario_id": "campus_life"
               }
+            },
+            {
+              "prompt": "田中さんはいますか。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "有；在（人或动物）",
+              "choices": [
+                "有；在（人或动物）",
+                "有；存在（物体）",
+                "成为；变成",
+                "说"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "田中さんはいますか。\n田中在吗？\n人或动物的“在、有”用「いる」（礼貌形「います」）；物体的“有”用「ある」，成为是「なる」，说是「言う」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:44c220c7b54fa3e099f19117120b75fc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "います"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              },
+              "readings": {
+                "います": "います"
+              }
+            },
+            {
+              "prompt": "A：田中さん、いる？\nB：いる。あそこ。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "有；在（人或动物）",
+              "choices": [
+                "有；在（人或动物）",
+                "有；存在（物体）",
+                "来"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "有；在（人或动物）": "问田中在不在，人用「いる」；随口回答时重复「いる」就是“在”。",
+                "有；存在（物体）": "东西的“有”用「ある」；田中是人，所以用「いる」。",
+                "来": "“来”是「来る」，这里问的是在不在。"
+              },
+              "feedback": "A：田中さん、いる？　B：いる。あそこ。\nA：田中在吗？　B：在，在那边。\n人和动物的“在、有”用「いる」，礼貌形「います」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:cdbe087d349e0d0b8394b8bd6e6840f8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 9,
+                    "quote": "いる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
             }
           ],
           "vocab_usage": [
@@ -2232,6 +2321,131 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "はい、山田は（　）。",
+              "task": "填入表示“有；在（人或动物）”的本课单词（有人问山田在不在，你回答：嗯，山田在 · 用词典形），用假名作答。",
+              "answer": "いる",
+              "accepted_answers": [
+                "いる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "はい、山田はいる。\n嗯，山田在。\n人的存在用「いる」，不用「ある」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:a03ebb4d3381e1e25da1ee2270a379b3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "先生、山田さんは（　）か。",
+              "task": "填入表示“（人）在”的本课单词（问老师：山田在吗？ · 人），用假名作答。",
+              "answer": "います",
+              "accepted_answers": [
+                "います"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生、山田さんはいますか。\n老师，山田在吗？\n问人在不在用「いる」；对老师用礼貌体「いますか」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:b09d16b569b5bfb8dce1733e3d4e61bf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "あ、先生が（　）。",
+              "task": "文脈で選ぶ",
+              "answer": "います",
+              "choices": [
+                "います",
+                "食べます",
+                "見ます",
+                "します"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "あ、先生がいます。\n啊，老师在（有老师）。\n表示有生命的人（先生）“在／存在”时，用「が＋います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:f9a675c76c5b3b10ffa747f4625d2126",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -2441,6 +2655,115 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "有；在（人或动物）",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "いる",
+              "accepted_answers": [
+                "いる",
+                "いる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "いる（いる）\n一段动词。本课表示人或动物存在，用場所に人がいる；礼貌形います。本课不学习动词て形后面的いる。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:0f4b2c9f72cd8bcc32f121680036cb35",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "有；在（人或动物）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "有；在（人或动物）",
+              "choices": [
+                "有；在（人或动物）",
+                "队；团队",
+                "测验；考试",
+                "游泳池"
+              ],
+              "feedback": "教室里有老师。\n一段动词。本课表示人或动物存在，用場所に人がいる；礼貌形います。本课不学习动词て形后面的いる。",
+              "audio_text": "いる",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "有；在（人或动物）": "录音播放的是「いる」，在本课中意为「有；在（人或动物）」。",
+                "队；团队": "「队；团队」在日语里读作「チーム」，不是录音播放的「いる」。",
+                "测验；考试": "「测验；考试」在日语里读作「テスト」，不是录音播放的「いる」。",
+                "游泳池": "「游泳池」在日语里读作「プール」，不是录音播放的「いる」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:d2f4f00bac2c121059fb36965176a97b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "有；在（人或动物）",
+              "choices": [
+                "有；在（人或动物）",
+                "队；团队",
+                "测验；考试",
+                "游泳池"
+              ],
+              "feedback": "教室里有老师。\n一段动词。本课表示人或动物存在，用場所に人がいる；礼貌形います。本课不学习动词て形后面的いる。",
+              "audio_text": "いる",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:d2f4f00bac2c121059fb36965176a97b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ]
@@ -2702,6 +3025,48 @@
           },
           "9cd0bc2f50cbcb785d378f8cb568475990da44035313ee9b5f8173342594398f": {
             "background_glosses": []
+          },
+          "bf2ba8b3dc3fbe1ea0b022441e74b968fc7b153fe96f0f4eb8bd3f41ee69f5ad": {
+            "background_glosses": [],
+            "option_notes": {
+              "有；在（人或动物）": "田中さんはいますか。 田中在吗？ 人或动物的“在、有”用「いる」（礼貌形「います」）；物体的“有”用「ある」，成为是「なる」，说是「言う」。",
+              "有；存在（物体）": "在日语里通常说「ある」，不是本句中的「いる」。",
+              "成为；变成": "在日语里通常说「なる」，不是本句中的「いる」。",
+              "说": "在日语里通常说「言う（いう）」，不是本句中的「いる」。"
+            }
+          },
+          "eb1d571087ffb6b5a2ee3e14fb6c2b548a8bce350f64716befcd23033f5e29f5": {
+            "background_glosses": []
+          },
+          "fe9dd8b5a0fdca0e90f50c4f9f6c35db45412517010f1994b77e833d407542c0": {
+            "background_glosses": []
+          },
+          "1d4b258fda272a1b950a8b2d6b12c3aa2db895bac1f05966872aba4ca18e85a4": {
+            "background_glosses": []
+          },
+          "c73336b179f1df913b1b59980c42fbb008c478865263929d530fafb03a9469a4": {
+            "background_glosses": []
+          },
+          "84a1967c71e234882acd7325af69c5500bf3c21db8e990b508269226210fdf06": {
+            "background_glosses": []
+          },
+          "f06b3a83cb75240659ef2a24dd2ad8539346032a5e6dd72152ecf544d9e036aa": {
+            "background_glosses": [],
+            "option_notes": {
+              "有；在（人或动物）": "录音播放的是「いる」，在本课中意为「有；在（人或动物）」。",
+              "队；团队": "在日语里读作「チーム」，不是录音播放的「いる」。",
+              "测验；考试": "在日语里读作「テスト」，不是录音播放的「いる」。",
+              "游泳池": "在日语里读作「プール」，不是录音播放的「いる」。"
+            }
+          },
+          "a4087f73079ec62e1b30371f48cd9eb6a4ac41b49e2260bb1ce9283837f13db7": {
+            "background_glosses": [],
+            "option_notes": {
+              "います": "主语是有生命的「先生」，用「先生がいます」自然表示“老师在那边”。",
+              "食べます": "他动词“吃”，在「あ、先生が…」发现某人在场的语境下缺少宾语且不表存在。",
+              "見ます": "他动词“看”，不表示“老师在场”。",
+              "します": "“做”，不表示人的存在。"
+            }
           }
         },
         "history": {

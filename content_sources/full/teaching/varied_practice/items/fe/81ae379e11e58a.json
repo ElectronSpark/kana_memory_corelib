@@ -1008,6 +1008,41 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "もっと大きい傘がほしいです。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "表达说话人想得到某种物品",
+              "choices": [
+                "表达说话人想得到某种物品",
+                "说明别人把物品送给了自己",
+                "表达说话人想做某一个动作"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "说明别人把物品送给了自己": "「〜がほしいです」表示自己心里渴望得到某物，而不是描述已经从别人那里收到物品。",
+                "表达说话人想做某一个动作": "想做动作要用动词ます词干加「〜たいです」，而「名词＋がほしいです」专门接物品等名词。",
+                "表达说话人想得到某种物品": "「名词＋がほしい（です）」表示说话人想要某件物品，对象助词用「が」不用「を」。"
+              },
+              "feedback": "もっと大きい傘がほしいです。\n我想要一把更大的伞。\n「名词＋がほしい（です）」表示说话人想要某件物品，对象助词用「が」不用「を」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:dcc077f045c483838715d9ee590ef62e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "がほしいです"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1945,6 +1980,132 @@
                 "background_ids": [],
                 "reviewed": true,
                 "scenario_id": "birthday_gift"
+              }
+            },
+            {
+              "prompt": "今は車が（　）です。",
+              "task": "按给定意思补全句子：我现在不想要车。",
+              "answer": "ほしくない",
+              "choices": [
+                "ほしくない",
+                "ほしいない",
+                "ほしなかった"
+              ],
+              "feedback": "对象がほしい表示想得到物品；ほしい按い形容词变化。\n我现在不想要车。\n与请求别人做事的てほしい分开；也要注意第三人称内心状态的表达限制。",
+              "safe": false,
+              "option_notes": {
+                "ほしくない": "「ほしい」按い形容词变化，否定要把词尾「い」改成「く」再加「ない」，因此“不想要”是「ほしくない」。",
+                "ほしいない": "变否定时漏掉了去掉词尾「い」的步骤，い形容词不能直接接「ない」，必须把「い」改成「く」再接「ない」。",
+                "ほしなかった": "把「ほしい」的否定与过去变形混拼了；「ほしい」的否定应为「ほしくない」，过去形是「ほしかった」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c1c56ff0f326d49a32993bedab080f60",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1323080:くるま:jmdict:1323080:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:desire:hoshii"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：プレゼントは傘がいいですか。\nB：いいえ、傘は（　）です。もうあります。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ほしくない",
+              "choices": [
+                "ほしくない",
+                "ほしい",
+                "ほしかった"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：プレゼントは傘がいいですか。\nB：いいえ、傘はほしくないです。もうあります。\nA：礼物送伞好吗？B：不，伞我不想要，我已经有了。\nB说「いいえ」又说已经有了，所以用否定「ほしくない」；「ほしい」意思相反，「ほしかった」是过去的“想要过”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:01d343a7ee8d6a3688b199c70ea1c0a9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1116840:プレゼント:jmdict:1116840:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "party_gifts"
+              }
+            },
+            {
+              "prompt": "A：何を買いますか。\nB：新しいスカートが（　）です。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ほしい",
+              "choices": [
+                "ほしい",
+                "買う",
+                "買いました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：何を買いますか。\nB：新しいスカートがほしいです。\nA：你要买什么？B：我想要一条新裙子。\n「Nが＋ほしいです」表示想要某物；「買う」「買いました」是动词，不能放在「が～です」中间。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bebe997d2c245bf82bc1e308eb79e39b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1067470:スカート:jmdict:1067470:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clothes_shopping"
               }
             }
           ],
@@ -3324,6 +3485,92 @@
                 "reviewed": true,
                 "scenario_id": "error_fix_particle"
               }
+            },
+            {
+              "prompt": "今は新しい鞄がほしいではありません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今は新しい鞄がほしくないです",
+              "accepted_answers": [
+                "今は新しい鞄がほしくないです",
+                "いまはあたらしいかばんがほしくないです",
+                "今は新しい鞄がほしくありません",
+                "いまはあたらしいかばんがほしくありません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今は新しい鞄がほしいではありません。"
+              ],
+              "feedback": "今は新しい鞄がほしくないです。\n我现在不想要新包。\n「ほしい」是い形容词，否定不能加「ではありません」，要改成「ほしくないです」或「ほしくありません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:753ed71c8fb1516a85dfc9360ea8101c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 17,
+                    "quote": "ほしいではありません"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:desire:hoshii"
+                ],
+                "reviewed": true,
+                "scenario_id": "error_fix_neg"
+              }
+            },
+            {
+              "prompt": "私は新しい靴をほしいです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "私は新しい靴がほしいです",
+              "accepted_answers": [
+                "私は新しい靴がほしいです",
+                "わたしはあたらしいくつがほしいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "私は新しい靴をほしいです。"
+              ],
+              "feedback": "私は新しい靴がほしいです。\n我想要新鞋。\n「ほしい」的对象助词固定用「が」，不用表示动作宾语的「を」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:8aea15bc370fccc4e88bd70ba1ec5c9c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 7,
+                    "quote": "を"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:desire:hoshii"
+                ],
+                "reviewed": true,
+                "scenario_id": "error_fix_particle"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3669,6 +3916,34 @@
             "background_glosses": []
           },
           "a01a4f20bb30fb1bdd8dfc037f307d7a46168cc36ce39fae6b164179eda622fa": {
+            "background_glosses": []
+          },
+          "bea80e8591e80ad9fc012e864cc9e92fcb943ce38268a812d63c7c92b7c38544": {
+            "background_glosses": []
+          },
+          "e818a32c9afe41194c33b0b2c540ca791b49fe83fbbf1d284fb8e5814c9d1ab2": {
+            "background_glosses": []
+          },
+          "a22d5cfcba86f1c1b9cb74638b1d0c53674ec61b3471e3a138ab379c08444fca": {
+            "background_glosses": [],
+            "option_notes": {
+              "ほしくない": "前面说「いいえ」、后面说「もうあります」（已经有了），所以中间填否定「ほしくない」。",
+              "ほしい": "前面有「いいえ」且后面说明已经有伞了，填肯定「ほしい」与文意矛盾。",
+              "ほしかった": "表示过去“曾经想要”，与现在拒绝礼物“已经有了”的语境不符。"
+            }
+          },
+          "520262466134c52910490b28c32dfb5f78c8f2ea1360d628da09609e47076172": {
+            "background_glosses": [],
+            "option_notes": {
+              "ほしい": "前面是「新しいスカートが」且空格后紧跟「です」，只有「ほしい」能接在「〜が…です」里。",
+              "買う": "动词辞书形「買う」前面通常用「を」且不能直接接礼貌判断词「です」。",
+              "買いました": "已经是礼貌过去形，后面不能再接「です」，而且前面用了「が」。"
+            }
+          },
+          "653ef58c56a88e8181bf623228770b0dd19cfc52f5af6ef0a09b389d8fc453e4": {
+            "background_glosses": []
+          },
+          "fbb8e70f831356abe8916b16d4ef4097e9c5244bf9d5ea5c720feff00725a728": {
             "background_glosses": []
           }
         },

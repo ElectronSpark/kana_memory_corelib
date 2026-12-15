@@ -93,6 +93,524 @@
                 "reviewed": true,
                 "scenario_id": "tc_formal_oniisan"
               }
+            },
+            {
+              "prompt": "先生、私のお兄さんは学校の先生です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "先生、私の兄は学校の先生です。",
+              "accepted_answers": [
+                "先生、私の兄は学校の先生です。",
+                "先生、私のあには学校の先生です。",
+                "せんせい、わたしのあにはがっこうのせんせいです。",
+                "せんせい、わたしの兄はがっこうのせんせいです。",
+                "先生、わたしのあには学校の先生です。"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "先生、私のお兄さんは学校の先生です。"
+              ],
+              "feedback": "先生、私の兄は学校の先生です。\n老师，我哥哥是学校老师。\n向老师等外人正式提起自家人（ウチ）时，应卸掉敬称改用「兄」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:a85bab9949738af99ac83b114c1186e9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "お兄さん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "tc_formal_oniisan",
+                "opens_after_reviews": 2
+              }
+            }
+          ],
+          "grammar_meaning": [
+            {
+              "prompt": "お父さん、おはよう。",
+              "task": "句中「お父さん」在这句话里表达什么？",
+              "answer": "在家里当面称呼自己的父亲",
+              "choices": [
+                "在家里当面称呼自己的父亲",
+                "向公司上司正式汇报自己父亲的情况",
+                "在家里直接呼唤自己弟弟的名字",
+                "在学校礼貌称呼老师的哥哥"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "向公司上司正式汇报自己父亲的情况": "正式对外人或上司介绍自己父亲时，应卸掉敬称改用「父」。",
+                "在家里直接呼唤自己弟弟的名字": "「お父さん」指父亲而非弟弟，且在家里叫弟弟直接喊名字。",
+                "在学校礼貌称呼老师的哥哥": "称呼别人的哥哥用「お兄さん」，句子里是当面跟爸爸说早安。",
+                "在家里当面称呼自己的父亲": "在家里当面叫爸爸必须用「お父さん」等敬称或亲昵称呼，绝不喊「父」。"
+              },
+              "feedback": "お父さん、おはよう。\n爸，早上好。\n在家里当面叫爸爸必须用「お父さん」等敬称或亲昵称呼，绝不喊「父」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e52d4f0624f33c225b9bb837ea4f2950",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "お父さん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gm_home_father"
+              }
+            },
+            {
+              "prompt": "田中さん、お姉さんは大学の学生ですか。",
+              "task": "句中「お姉さん」在这句话里表达什么？",
+              "answer": "礼貌询问对方田中同学的姐姐",
+              "choices": [
+                "礼貌询问对方田中同学的姐姐",
+                "正式向田中同学提起自己的姐姐",
+                "在家里直接当面叫自己的妹妹",
+                "向老师正式汇报自己哥哥的近况"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "正式向田中同学提起自己的姐姐": "向外人提起自家姐姐时应卸掉敬称改用「姉」。",
+                "在家里直接当面叫自己的妹妹": "在家里对妹妹当面直呼其名，绝不称呼「お姉さん」或「妹」。",
+                "向老师正式汇报自己哥哥的近况": "向外人提自家哥哥用「兄」，「お姉さん」专指女性姐姐。",
+                "礼貌询问对方田中同学的姐姐": "问候或提起别人家的姐姐时用「お姉さん」。"
+              },
+              "feedback": "田中さん、お姉さんは大学の学生ですか。\n田中，你姐姐是大学生吗？\n问候或提起别人家的姐姐时用「お姉さん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:07a6c5e221ee6646f6a090bfabf1644a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "お姉さん"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gm_ask_other_sister"
+              }
+            },
+            {
+              "prompt": "先生、私の父は大阪にいます。",
+              "task": "句中「父」在这句话里表达什么？",
+              "answer": "正式向老师提起自己的父亲",
+              "choices": [
+                "正式向老师提起自己的父亲",
+                "在家里当面喊爸爸吃饭或打招呼",
+                "礼貌问候老师家的父亲",
+                "跟好朋友聊起朋友的哥哥"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "在家里当面喊爸爸吃饭或打招呼": "在家里当面叫爸爸要用「お父さん」等敬称，绝不直接喊「父」。",
+                "礼貌问候老师家的父亲": "称呼老师或他人的父亲必须加敬称说「お父さん」，不能说「父」。",
+                "跟好朋友聊起朋友的哥哥": "「父」指自己的父亲，称呼朋友的哥哥用「お兄さん」。",
+                "正式向老师提起自己的父亲": "向老师等外人正式提起自家人（ウチ）时用「父・母・兄・姉」。"
+              },
+              "feedback": "先生、私の父は大阪にいます。\n老师，我父亲在大阪。\n向老师等外人正式提起自家人（ウチ）时用「父・母・兄・姉」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5c8c30a4b1be7440d715764a24b2e340",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "父"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gm_formal_chichi"
+              }
+            },
+            {
+              "prompt": "健太、おはよう。花子もいますか。",
+              "task": "句中「健太」在这句话里表达什么？",
+              "answer": "在家里对弟弟当面直接叫名字",
+              "choices": [
+                "在家里对弟弟当面直接叫名字",
+                "向学校老师正式介绍自己的弟弟",
+                "礼貌称呼陌生同学家的弟弟",
+                "正式对外人介绍自己的父亲"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "向学校老师正式介绍自己的弟弟": "向老师正式介绍自家弟弟身份时，通常会说明关系说「弟」。",
+                "礼貌称呼陌生同学家的弟弟": "称呼别人家的弟弟应加「さん」说「弟さん」，不会只叫裸名。",
+                "正式对外人介绍自己的父亲": "「健太」是男孩名字，用于直接叫家里弟弟，不是称呼父亲。",
+                "在家里对弟弟当面直接叫名字": "在家里对弟弟妹妹当面直接叫名字，绝不当面喊「弟！」「妹！」。"
+              },
+              "feedback": "健太、おはよう。花子もいますか。\n健太，早上好。花子也在吗？\n在家里对弟弟妹妹当面直接叫名字，绝不当面喊「弟！」「妹！」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ee69a742a6ba895978ec99a3ce1a40bc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "健太"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gm_younger_name"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "（　）、おはよう。",
+              "task": "补全句子：在家里当面跟自己的哥哥打招呼。",
+              "answer": "お兄さん",
+              "choices": [
+                "お兄さん",
+                "兄",
+                "弟",
+                "姉"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "兄": "「兄」只用于向外人提起自家哥哥，在家里绝不当面喊「兄」。",
+                "弟": "在家里对弟弟当面也直接叫名字，不喊「弟」，更不能用于哥哥。",
+                "姉": "「姉」用于向外人提自家姐姐，家里不当面喊，且指女性而非哥哥。",
+                "お兄さん": "记住铁律：在家里当面叫哥哥绝不喊「兄」。"
+              },
+              "feedback": "お兄さん、おはよう。\n哥，早上好。\n记住铁律：在家里当面叫哥哥绝不喊「兄」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:31791012af9b8fe429182b8f9624664f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gc_call_brother_home"
+              }
+            },
+            {
+              "prompt": "先生、私の（　）は東京にいます。",
+              "task": "补全句子：正式向老师提起自己的母亲。",
+              "answer": "母",
+              "choices": [
+                "母",
+                "お母さん",
+                "お姉さん",
+                "妹"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "お母さん": "向老师等长辈/外人正式说自家母亲时用「お母さん」不够得体，应改用「母」。",
+                "お姉さん": "「お姉さん」指当面叫姐姐或他人姐姐，不是自己的母亲。",
+                "妹": "「妹」指自己的妹妹，并不是母亲。",
+                "母": "正式对外人提起自家母亲时用「母」。"
+              },
+              "feedback": "先生、私の母は東京にいます。\n老师，我母亲在东京。\n正式对外人提起自家母亲时用「母」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9826bf2d6e59c71037a602c481fe997f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gc_tell_teacher_mother"
+              }
+            },
+            {
+              "prompt": "佐藤さんの（　）は学校にいますか。",
+              "task": "补全句子：礼貌询问佐藤同学的妹妹是否在学校。",
+              "answer": "妹さん",
+              "choices": [
+                "妹さん",
+                "妹",
+                "お姉さん",
+                "弟"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "妹": "光说「妹」用于对外人提自己的妹妹，问别人的妹妹通常加「さん」。",
+                "お姉さん": "「お姉さん」指姐姐而非妹妹，不符合询问妹妹的语意。",
+                "弟": "「弟」指自己的弟弟，既不符合性别也不能直接用来指对方亲属。",
+                "妹さん": "称呼或询问别人的弟弟妹妹时用「弟さん」「妹さん」。"
+              },
+              "feedback": "佐藤さんの妹さんは学校にいますか。\n佐藤同学的妹妹在学校吗？\n称呼或询问别人的弟弟妹妹时用「弟さん」「妹さん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:27fa1724a38f74f0054903025e15c240",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gc_other_imoutosan"
+              }
+            },
+            {
+              "prompt": "（　）、ごめん。",
+              "task": "补全句子：在家里当面跟弟弟道抱歉。",
+              "answer": "健太",
+              "choices": [
+                "健太",
+                "弟",
+                "兄",
+                "お姉さん"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "弟": "家里当面绝不喊「弟！」，「弟」只用来向外人说明那是自己的弟弟。",
+                "兄": "「兄」只用于对外人说自家哥哥，既不是叫弟弟也不能当面喊。",
+                "お姉さん": "「お姉さん」是叫姐姐，不是跟弟弟道晚安。",
+                "健太": "在家里对弟弟妹妹当面直接喊名字，绝不当面喊「弟」「妹」。"
+              },
+              "feedback": "健太、ごめん。\n健太，抱歉。\n在家里对弟弟妹妹当面直接喊名字，绝不当面喊「弟」「妹」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a66d848f069993e9305ee5b9e531c5e6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gc_call_younger_name"
+              }
+            },
+            {
+              "prompt": "（　）、おはよう。",
+              "task": "补全句子：在家里当面跟自己的哥哥打招呼。",
+              "answer": "お兄さん",
+              "choices": [
+                "お兄さん",
+                "兄",
+                "弟",
+                "姉"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "お兄さん、おはよう。\n哥，早上好。\n记住铁律：在家里当面叫哥哥绝不喊「兄」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:31791012af9b8fe429182b8f9624664f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gc_call_brother_home"
+              }
+            },
+            {
+              "prompt": "先生、私の（　）は東京にいます。",
+              "task": "补全句子：正式向老师提起自己的母亲。",
+              "answer": "母",
+              "choices": [
+                "母",
+                "お母さん",
+                "お姉さん",
+                "妹"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生、私の母は東京にいます。\n老师，我母亲在东京。\n正式对外人提起自家母亲时用「母」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9826bf2d6e59c71037a602c481fe997f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gc_tell_teacher_mother"
+              }
+            },
+            {
+              "prompt": "佐藤さんの（　）は学校にいますか。",
+              "task": "补全句子：礼貌询问佐藤同学的妹妹是否在学校。",
+              "answer": "妹さん",
+              "choices": [
+                "妹さん",
+                "妹",
+                "お姉さん",
+                "弟"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "佐藤さんの妹さんは学校にいますか。\n佐藤同学的妹妹在学校吗？\n称呼或询问别人的弟弟妹妹时用「弟さん」「妹さん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:27fa1724a38f74f0054903025e15c240",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gc_other_imoutosan"
+              }
+            },
+            {
+              "prompt": "（　）、ごめん。",
+              "task": "补全句子：在家里当面跟弟弟道抱歉。",
+              "answer": "健太",
+              "choices": [
+                "健太",
+                "弟",
+                "兄",
+                "お姉さん"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "健太、ごめん。\n健太，抱歉。\n在家里对弟弟妹妹当面直接喊名字，绝不当面喊「弟」「妹」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a66d848f069993e9305ee5b9e531c5e6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true,
+                "scenario_id": "gc_call_younger_name"
+              }
             }
           ]
         },
@@ -101,6 +619,69 @@
             "background_glosses": []
           },
           "0ee2bf58cea4779b1267f376cce109441e39cb678a09ba75530acfd1471f3abd": {
+            "background_glosses": []
+          },
+          "20bb5afe85da3e839bc60841470b15b5dc66e39ceb0e789387c006ec65013e9a": {
+            "background_glosses": []
+          },
+          "ade14290e882b017b12712f323f420b22fe7ddeafab0e674cb7dc329e6286b74": {
+            "background_glosses": []
+          },
+          "aaa0d675c8426a837cbbcd25f29b311b68c96b1cbb10203c183effb13575db00": {
+            "background_glosses": []
+          },
+          "3eb9ab00304a0d786698279fb639b7e3b7964a210bb53b5a8e77faa566b06f51": {
+            "background_glosses": []
+          },
+          "db134e58344cf619f67f080a99a6d2ddc495c4e59fa34dd6dc0e2b578f3f8eec": {
+            "background_glosses": []
+          },
+          "27ae6aa74b558236579575b23fa2a4d4509be4b83980ee4d757709a7ad201d6c": {
+            "background_glosses": []
+          },
+          "606118f22cb8585549a83680940add38941a9df43b8a14bb3b6e48166a312eff": {
+            "background_glosses": []
+          },
+          "89f328896956e94f0a73500cc212afacaf0b1c7f85a551367eedeb73774bc626": {
+            "background_glosses": []
+          },
+          "4bbd005b8b850ef8d8e7b4ac89af0dbe9ef9c8eb80ca0f53542f4080e4b6d957": {
+            "background_glosses": [],
+            "option_notes": {
+              "お兄さん": "记住铁律：在家里当面叫哥哥绝不喊「兄」。",
+              "兄": "只用于向外人提起自家哥哥，在家里绝不当面喊「兄」。",
+              "弟": "在家里对弟弟当面也直接叫名字，不喊「弟」，更不能用于哥哥。",
+              "姉": "用于向外人提自家姐姐，家里不当面喊，且指女性而非哥哥。"
+            }
+          },
+          "966a19990814c1ac9459761de798c98434d6a4fc9372cb09628b672143808f46": {
+            "background_glosses": [],
+            "option_notes": {
+              "母": "正式对外人提起自家母亲时用「母」。",
+              "お母さん": "向老师等长辈/外人正式说自家母亲时用「お母さん」不够得体，应改用「母」。",
+              "お姉さん": "指当面叫姐姐或他人姐姐，不是自己的母亲。",
+              "妹": "指自己的妹妹，并不是母亲。"
+            }
+          },
+          "1f51cd99a764aa4c9edbe35502d87c1008bea91528d263b1905f28981bb4b452": {
+            "background_glosses": [],
+            "option_notes": {
+              "妹さん": "称呼或询问别人的弟弟妹妹时用「弟さん」「妹さん」。",
+              "妹": "光说「妹」用于对外人提自己的妹妹，问别人的妹妹通常加「さん」。",
+              "お姉さん": "指姐姐而非妹妹，不符合询问妹妹的语意。",
+              "弟": "指自己的弟弟，既不符合性别也不能直接用来指对方亲属。"
+            }
+          },
+          "25b3d0738d58db4602e8edb294dfdab3938cecb21083d642a36316f976b28cc2": {
+            "background_glosses": [],
+            "option_notes": {
+              "健太": "在家里对弟弟妹妹当面直接喊名字，绝不当面喊「弟」「妹」。",
+              "弟": "家里当面绝不喊「弟！」，「弟」只用来向外人说明那是自己的弟弟。",
+              "兄": "只用于对外人说自家哥哥，既不是叫弟弟也不能当面喊。",
+              "お姉さん": "是叫姐姐，不是跟弟弟道晚安。"
+            }
+          },
+          "2e63e02efd8d178ed0184baf427d72ff13ee866b962e7670c5d44ae7b9ddcac7": {
             "background_glosses": []
           }
         }

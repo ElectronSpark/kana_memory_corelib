@@ -513,6 +513,41 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "日本語ですか。すみません、よくわかりません。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "对不起，我不太明白（不太清楚）",
+              "choices": [
+                "对不起，我不太明白（不太清楚）",
+                "明白了；好的（听懂并接受指示）",
+                "晚安（家人、朋友之间睡前告别）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "明白了；好的（听懂并接受指示）": "听懂并答应对方时说「わかりました」，这里「わかりません」是否定形，表示没听懂。",
+                "晚安（家人、朋友之间睡前告别）": "睡前道晚安应说「おやすみ」，句中说话人在委婉表示自己对日语不太听得懂。",
+                "对不起，我不太明白（不太清楚）": "听不懂对方的话时，用「すみません、よくわかりません」礼貌告知。"
+              },
+              "feedback": "日本語ですか。すみません、よくわかりません。\n是日语吗？对不起，我不太明白。\n听不懂对方的话时，用「すみません、よくわかりません」礼貌告知。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:fd116bbb684e5ebb541a631e24a00eaa",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 21,
+                    "quote": "すみません、よくわかりません"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -720,7 +755,13 @@
             "background_glosses": []
           },
           "8c97b77e6d10f928ad66535ecbfa78e31116229b830d259a7f37249eb7947fd7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "すみません、よくわかりません": "A：这是什么？ B：对不起，我不太清楚（句意：B：すみません、よくわかりません。）。",
+              "いいですね": "意为“真不错呢”。",
+              "やった": "表示欢呼“太棒了”。",
+              "おかえり": "意为“欢迎回来”，都无法回应“这是什么”的提问。"
+            }
           },
           "630f78a7b1596886978505e304910c85771ecc9d5bcc3c30fe30646071f161a8": {
             "background_glosses": [],
@@ -748,6 +789,9 @@
             "background_glosses": []
           },
           "93effc0efaa3b9402c127fc584cc2d245edccea3b333541b687ef59d83653d82": {
+            "background_glosses": []
+          },
+          "2c2697bd4df498df4404dd093cdd8695cfd58004d8377c0f0890510d2db2319f": {
             "background_glosses": []
           }
         }

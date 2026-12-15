@@ -465,6 +465,272 @@
                 "reviewed": true,
                 "scenario_id": "judge_masu_in_modifier_error"
               }
+            },
+            {
+              "prompt": "昨日、駅の前の店で買った黒い靴は軽くて安かったです。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "动词普通体与い形容词直接左接名词“买的黑鞋”",
+              "choices": [
+                "动词普通体与い形容词直接左接名词“买的黑鞋”",
+                "因为前面有“昨天在店里”，句意变成“鞋子买了店”",
+                "中间漏掉了助词「の」，属于口语省字错误"
+              ],
+              "feedback": "昨日、駅の前の店で買った黒い靴は軽くて安かったです。\n昨天在车站前的店里买的黑鞋子又轻又便宜。\n名词之间「駅の前の店」才用「の」，动词「買った」和い形「黒い」直接连名词。",
+              "safe": true,
+              "option_notes": {
+                "动词普通体与い形容词直接左接名词“买的黑鞋”": "日语所有定语都在名词左边，动词过去普通体「買った」和い形容词「黒い」直接修饰「靴」，不加「の」。",
+                "因为前面有“昨天在店里”，句意变成“鞋子买了店”": "「駅の前の店で」靠「で」标明购买场所，「買った」修饰后面的「靴」，即“在店里买的鞋”。",
+                "中间漏掉了助词「の」，属于口语省字错误": "动词普通体和い形容词修饰名词时本来就绝不能加「の」，并非漏字。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:w62:cc356d9148194d9ae2754cd8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 15,
+                    "quote": "買った黒い靴"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:copula:polite",
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1",
+                  "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:left_branching_order"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "先生が書いた日本語の本を友達に貸しました。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "“（老师）写的日语书”，定语从句全部在名词左边",
+              "choices": [
+                "“（老师）写的日语书”，定语从句全部在名词左边",
+                "表示“写日语书把老师借给了朋友”",
+                "表示“朋友昨天把书退还给了老师”"
+              ],
+              "feedback": "先生が書いた日本語の本を友達に貸しました。\n把老师写的日语书借给了朋友。\n定语「先生が書いた」放在名词左边，助词「に／を」和句尾「貸しました」锁死全句关系。",
+              "safe": true,
+              "option_notes": {
+                "“（老师）写的日语书”，定语从句全部在名词左边": "「先生が書いた」用普通体直接放「日本語の本」左边作左分支定语，最后由句尾「貸しました」定出动作。",
+                "表示“写日语书把老师借给了朋友”": "「先生が」是「書いた」的主语（老师写的），被「を」锚定作宾语借出去的是「本」（书）。",
+                "表示“朋友昨天把书退还给了老师”": "句中用「友達に」标接收方、「貸しました」表借出，整句谓语殿后锁定“借给朋友”。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:w62:c09a3ac5c4e42c212cd9af1c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "書いた日本語の本"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1411160:かす:jmdict:1411160:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:left_branching_order"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "「昨日買った本」と「先生の本」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "动词普通体直接连名词不加「の」，与名词＋「の」不同",
+              "choices": [
+                "动词普通体直接连名词不加「の」，与名词＋「の」不同",
+                "前组漏掉了「の」，应该和后组一样加上「の」才规范",
+                "前组表示“明天的书”，后组表示“昨天写的书”"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "动词普通体直接连名词不加「の」，与名词＋「の」不同": "「先生」是名词所以要加「の」作「先生の本」；「買った」是动词普通体，必须直接连「本」，禁加「の」。",
+                "前组漏掉了「の」，应该和后组一样加上「の」才规范": "把「昨日買った本」改成「昨日買ったの本」是中文母语者最常踩的冗余加「の」错句。",
+                "前组表示“明天的书”，后组表示“昨天写的书”": "「昨日」是昨天，「先生の本」意为老师的书，两者意思均不相干。"
+              },
+              "feedback": "「昨日買った本」／「先生の本」\n昨天买的书（不加の）／老师的书（名词＋の＋名词）\n动词／い形直连名词不加「の」，只有名词之间才用「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:360fdc7ad90db58c51c7bbabd7681f96",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 7,
+                    "quote": "昨日買った本"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_verb_vs_noun_no"
+              }
+            },
+            {
+              "prompt": "「私が友達に本をあげました。」と「友達に私が本をあげました。」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "靠格助词锚定角色，调序后仍和前句一样指“我给朋友书”",
+              "choices": [
+                "靠格助词锚定角色，调序后仍和前句一样指“我给朋友书”",
+                "由于调换了前两项位置，意思反过来变成“朋友给我书”",
+                "只有前句语序合法，后句违背了日语谓语殿后铁律"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "靠格助词锚定角色，调序后仍和前句一样指“我给朋友书”": "只要「私が」和「友達に」上的助词牌子没换，两句的动作施受角色 100% 相同。",
+                "由于调换了前两项位置，意思反过来变成“朋友给我书”": "日语不靠词序前后决定主宾，接收者一直由「に」标定，施动者由「が」标定。",
+                "只有前句语序合法，后句违背了日语谓语殿后铁律": "两句的谓语「あげました」都在句尾殿后，句内成分靠助词锚定均完全合法。"
+              },
+              "feedback": "「私が友達に本をあげました。」／「友達に私が本をあげました。」\n我把书给了朋友。（两句意思相同）\n助词「が／に／を」像行李牌一样锁死角色，核心谓语稳居句尾即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:e5aa145bb194601ebafb5324e3c5bbb0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 22,
+                    "quote": "友達に私が"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_role_invariance"
+              }
+            },
+            {
+              "prompt": "「新しい靴」と「駅の前の店」",
+              "task": "这两句在语气或用法上有什么区别？",
+              "answer": "い形容词直接左接名词不加「の」，后组名词间才用「の」",
+              "choices": [
+                "い形容词直接左接名词不加「の」，后组名词间才用「の」",
+                "前组其实也可以随便写成「新しいの靴」来表强调",
+                "后组中的「駅の前の」必须移到「店」右边才自然"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "い形容词直接左接名词不加「の」，后组名词间才用「の」": "い形容词「新しい」直接修饰名词「靴」，禁加「の」；后组「駅」「前」「店」全是名词，故用「の」串联。",
+                "前组其实也可以随便写成「新しいの靴」来表强调": "日语不存在「新しいの靴」的说法，い形容词修饰名词时绝不能插「の」。",
+                "后组中的「駅の前の」必须移到「店」右边才自然": "日语是严格的全左分支修饰语言，定语绝不能放在被修饰名词的右边。"
+              },
+              "feedback": "「新しい靴」／「駅の前の店」\n新鞋子（い形直连）／车站前的店（名词＋の＋名词）\n看见中文里的“的”，先分清前面是名词还是动词／い形容词。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "nuance_contrast",
+                "context_id": "context:92ff9b75b04848464d8aaa72b4f83e83",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 5,
+                    "quote": "新しい靴"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "contrast_iadj_vs_noun_no"
+              }
+            },
+            {
+              "prompt": "先生が書いた日本語の本を友達に貸しました。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "“（老师）写的日语书”，定语从句全部在名词左边",
+              "choices": [
+                "“（老师）写的日语书”，定语从句全部在名词左边",
+                "表示“写日语书把老师借给了朋友”",
+                "表示“朋友昨天把书退还给了老师”"
+              ],
+              "feedback": "先生が書いた日本語の本を友達に貸しました。\n把老师写的日语书借给了朋友。\n定语「先生が書いた」放在名词左边，助词「に／を」和句尾「貸しました」锁死全句关系。",
+              "safe": true,
+              "option_notes": {
+                "“（老师）写的日语书”，定语从句全部在名词左边": "「先生が書いた」用普通体直接放「日本語の本」左边作左分支定语，最后由句尾「貸しました」定出动作。",
+                "表示“写日语书把老师借给了朋友”": "「先生が」是「書いた」的主语（老师写的），被「を」锚定作宾语借出去的是「本」（书）。",
+                "表示“朋友昨天把书退还给了老师”": "句中用「友達に」标接收方、「貸しました」表借出，整句谓语殿后锁定“借给朋友”。"
+              },
+              "input_mode": "choice",
+              "strict": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:w62:c09a3ac5c4e42c212cd9af1c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 11,
+                    "quote": "書いた日本語の本"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1411160:かす:jmdict:1411160:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:left_branching_order"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2
+              }
             }
           ],
           "grammar_cloze": [
@@ -875,6 +1141,38 @@
                 "reviewed": true,
                 "scenario_id": "choice_final_predicate"
               }
+            },
+            {
+              "prompt": "駅の前の店（　）黒い靴を買いました。",
+              "task": "用假名补全句子。",
+              "answer": "で",
+              "accepted_answers": [
+                "で"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "駅の前の店で黒い靴を買いました。\n在车站前的店里买了黑鞋。\n动作发生的场所用「で」标明，然后核心谓语「買いました」押尾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f695bbf0202cc92c3c645aa36a15214e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "cloze_type_particle_de",
+                "opens_after_reviews": 2
+              },
+              "hint": "在车站前的店里买了黑鞋。（填动作场所助词）",
+              "hint_policy": "fold_always"
             }
           ],
           "targeted_correction": [
@@ -1011,6 +1309,92 @@
               "accepted_answers": [
                 "あねがまいにちつかうとけいはこれです",
                 "姉が毎日使う時計はこれです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "姉が毎日使います時計はこれです。"
+              ],
+              "feedback": "姉が毎日使う時計はこれです。\n姐姐每天用的手表是这个。\n修饰名词的左分支从句必须使用普通体「使う」，礼貌体只留在句尾。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:3c1e4602fd32409a791022fd11375581",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 10,
+                    "quote": "使います時計"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:left_branching_order"
+                ],
+                "reviewed": true,
+                "scenario_id": "correct_masu_modifier"
+              }
+            },
+            {
+              "prompt": "昨日買ったの本を読みました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "昨日買った本を読みました",
+              "accepted_answers": [
+                "昨日買った本を読みました",
+                "きのうかったほんをよみました",
+                "昨日かったほんを読みました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "昨日買ったの本を読みました。"
+              ],
+              "feedback": "昨日買った本を読みました。\n读了昨天买的书。\n动词普通体「買った」直接修饰名词「本」，不能受中文“的”影响多加「の」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:cd9a4c8a37bad919e3b1aa98d4ce22f2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "quote": "買ったの本"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:left_branching_order"
+                ],
+                "reviewed": true,
+                "scenario_id": "correct_extra_no"
+              }
+            },
+            {
+              "prompt": "姉が毎日使います時計はこれです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "姉が毎日使う時計はこれです",
+              "accepted_answers": [
+                "姉が毎日使う時計はこれです",
+                "あねがまいにちつかうとけいはこれです",
+                "姉が毎日つかうとけいはこれです"
               ],
               "choices": [],
               "input_mode": "text",
@@ -1405,6 +1789,33 @@
             "background_glosses": []
           },
           "8ad4c5d8b0a98fe7ffc015bb004942f07fccc21f02374ec9400678e819837f78": {
+            "background_glosses": []
+          },
+          "09328ab3422d4c67a355e90ab4d81a1f735bcf6d645a6fcfaf29602f9f99a969": {
+            "background_glosses": []
+          },
+          "8957484adad17510f6fe345c745b4e86c2a83b00720551b3b0764f4655b14298": {
+            "background_glosses": []
+          },
+          "361097799622e970d8d52a48d09028f0920ead1cf3f047f0390b15630d1e81ee": {
+            "background_glosses": []
+          },
+          "0f77965ffdaeab0e339ea04fe1707216a5e0b12b977e9c91c2ec96c14122b45d": {
+            "background_glosses": []
+          },
+          "67a35da50d8fbd547e1936f9e95395a88479362b6cd3cfaf5bf18c7bf6322e01": {
+            "background_glosses": []
+          },
+          "90336438d18d31cc398154d6f2c2fe103b7e146fa35955a3fdac42b1a3eb3ec3": {
+            "background_glosses": []
+          },
+          "27134a8f94a16afbfbda7edea46434b524e491b5a1a8994991dec904c2fb70b4": {
+            "background_glosses": []
+          },
+          "dfe477105227b0d69af2a649586ebfa2529bf0c8a21475a75d08623178b58f68": {
+            "background_glosses": []
+          },
+          "a2f1b16b17f1f7c7fe0f54e46a5aee525b339faaf1e543cda5e2d8bbf2b25095": {
             "background_glosses": []
           }
         }

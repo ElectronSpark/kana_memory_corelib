@@ -734,6 +734,78 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "お茶",
+              "task": "本课义项：茶。写出本课所学的假名读法。",
+              "answer": "おちゃ",
+              "accepted_answers": [
+                "おちゃ"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "お茶：おちゃ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:f494a3d75d6cda526711a3be122b4014",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "お茶"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "母とお茶を飲みます。",
+              "task": "只写句中「お茶」在本课中的假名读法，不必写整句。",
+              "answer": "おちゃ",
+              "accepted_answers": [
+                "おちゃ"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "お茶：おちゃ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:df555d77caf5dca3632213432e79b9e3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "お茶"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:masu",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -2439,6 +2511,50 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "日本の（　）を飲みました。",
+              "task": "补全句子：喝了日本茶。",
+              "answer": "お茶",
+              "accepted_answers": [
+                "お茶",
+                "おちゃ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "日本のお茶を飲みました。\n喝了日本茶。\n「お茶」读おちゃ，茶。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:fd49f254dee916b4d4320580b68cfe89",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "vocab_orthography": [
@@ -2867,6 +2983,82 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "茶",
+              "choices": [
+                "茶",
+                "地方；地点",
+                "经历；经验",
+                "电梯"
+              ],
+              "feedback": "休息时喝茶。\n名词。「お茶を飲む」是“喝茶”；「お」是常见礼貌形式的一部分，不表示复数。",
+              "audio_text": "おちゃ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "茶": "录音播放的是「お茶（おちゃ）」，在本课中意为「茶」。",
+                "地方；地点": "「地方；地点」在日语里读作「場所（ばしょ）」，不是录音播放的「おちゃ」。",
+                "经历；经验": "「经历；经验」在日语里读作「経験（けいけん）」，不是录音播放的「おちゃ」。",
+                "电梯": "「电梯」在日语里读作「エレベーター」，不是录音播放的「おちゃ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:de7d190dbdc73981318fd5d6b33b4cf7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "茶",
+              "choices": [
+                "茶",
+                "地方；地点",
+                "经历；经验",
+                "电梯"
+              ],
+              "feedback": "休息时喝茶。\n名词。「お茶を飲む」是“喝茶”；「お」是常见礼貌形式的一部分，不表示复数。",
+              "audio_text": "おちゃ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:de7d190dbdc73981318fd5d6b33b4cf7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -3091,6 +3283,27 @@
           },
           "037604eb84b25c301c3c4770054998012326bcec94ad3d592206c5995ab343d7": {
             "background_glosses": []
+          },
+          "623179615e658c29caa08a8b9f5098336452dcee067fe3d51a98dd85afe3382d": {
+            "background_glosses": []
+          },
+          "65070a5f6e493f3b9a23aa89644ae274c80e514cf559f15cebfb484119973870": {
+            "background_glosses": []
+          },
+          "90dcedfe13d25a45c69236c2e8794a6275ed34ebfa0c396edc7a7fbf892429f8": {
+            "background_glosses": []
+          },
+          "83bb3049e00662446a4324eb862786c5c89915de7be1eed9096cbf73f18dfcbd": {
+            "background_glosses": []
+          },
+          "bc66bb70f05e1dc0d79321f794a554686bd8b0c8548adb3ffc2e72b9bc91fa8c": {
+            "background_glosses": [],
+            "option_notes": {
+              "茶": "录音播放的是「お茶（おちゃ）」，在本课中意为「茶」。",
+              "地方；地点": "在日语里读作「場所（ばしょ）」，不是录音播放的「おちゃ」。",
+              "经历；经验": "在日语里读作「経験（けいけん）」，不是录音播放的「おちゃ」。",
+              "电梯": "在日语里读作「エレベーター」，不是录音播放的「おちゃ」。"
+            }
           }
         },
         "history": {

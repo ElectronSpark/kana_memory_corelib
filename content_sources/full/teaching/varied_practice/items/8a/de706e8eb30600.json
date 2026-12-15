@@ -672,6 +672,51 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "A：これは先生の傘です。\nB：あ、（　）。",
+              "task": "文脈で選ぶ",
+              "answer": "ありがとうございます",
+              "choices": [
+                "ありがとうございます",
+                "おはようございます",
+                "こんにちは",
+                "違います"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：これは先生の傘です。\nB：あ、ありがとうございます。\n对方帮自己递来或找回雨伞时，礼貌致谢用「ありがとうございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:1355935606b8de65d92f649699152378",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:expression:chigaimasu",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002340:おはようございます:jmdict:1002340:sense:1",
+                  "word:jmdict:1289400:こんにちは:jmdict:1289400:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -792,6 +837,39 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "bus_taxi"
+              }
+            },
+            {
+              "prompt": "谢谢（礼貌）",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "ありがとうございます",
+              "accepted_answers": [
+                "ありがとうございます",
+                "ありがとうございます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "ありがとうございます（ありがとうございます）\n固定表达。「ありがとうございます」表示“谢谢”，是礼貌形式；感谢已经发生的事用过去形「ありがとうございました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:bd7c4fd53e910686f03096044733ade0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "谢谢（礼貌）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -1071,6 +1149,129 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "A：すみません、これ…。\nB：あ、私の財布！ありがとうございます。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "谢谢您",
+              "choices": [
+                "谢谢您",
+                "不客气",
+                "对不起",
+                "请收下"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：すみません、これ…。\nB：あ、私の財布！ありがとうございます。\nA：不好意思，这个……。B：啊，我的钱包！谢谢您。\nありがとうございます 是礼貌的道谢。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:ea64dcfd941f72b33804668e7e039d38",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 32,
+                    "quote": "ありがとうございます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "lost_and_found"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "谢谢（礼貌）",
+              "choices": [
+                "谢谢（礼貌）",
+                "淋；冲（水）",
+                "想起；回忆起",
+                "寻找"
+              ],
+              "feedback": "谢谢您的联系。\n固定表达。「ありがとうございます」表示“谢谢”，是礼貌形式；感谢已经发生的事用过去形「ありがとうございました」。",
+              "audio_text": "ありがとうございます",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "谢谢（礼貌）": "录音播放的是「ありがとうございます」，在本课中意为「谢谢（礼貌）」。",
+                "淋；冲（水）": "「淋；冲（水）」在日语里读作「浴びる（あびる）」，不是录音播放的「ありがとうございます」。",
+                "想起；回忆起": "「想起；回忆起」在日语里读作「思い出す（おもいだす）」，不是录音播放的「ありがとうございます」。",
+                "寻找": "「寻找」在日语里读作「探す（さがす）」，不是录音播放的「ありがとうございます」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:94af07dfec4f5328f7301d8f5e710eb7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "谢谢（礼貌）",
+              "choices": [
+                "谢谢（礼貌）",
+                "淋；冲（水）",
+                "想起；回忆起",
+                "寻找"
+              ],
+              "feedback": "谢谢您的联系。\n固定表达。「ありがとうございます」表示“谢谢”，是礼貌形式；感谢已经发生的事用过去形「ありがとうございました」。",
+              "audio_text": "ありがとうございます",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:94af07dfec4f5328f7301d8f5e710eb7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1176,6 +1377,39 @@
           },
           "3e1e2b6c79f0b1a02da227f59fc04245d839626546a0413ced8810839b760380": {
             "background_glosses": []
+          },
+          "79b71127487be43ddbcb5d57baad7f4c6ccdd06d8eacab6bf8efe71ca9811329": {
+            "background_glosses": []
+          },
+          "44cb62072434564c29bd6d00674625d7f00cc4e45af92ef9de7b070a6364c9fb": {
+            "background_glosses": []
+          },
+          "3ed176e874d825e32dcd1e1c2c7bd613ffcd9ad5549fecb3452827150665b0a3": {
+            "background_glosses": [],
+            "option_notes": {
+              "谢谢（礼貌）": "录音播放的是「ありがとうございます」，在本课中意为「谢谢（礼貌）」。",
+              "淋；冲（水）": "在日语里读作「浴びる（あびる）」，不是录音播放的「ありがとうございます」。",
+              "想起；回忆起": "在日语里读作「思い出す（おもいだす）」，不是录音播放的「ありがとうございます」。",
+              "寻找": "在日语里读作「探す（さがす）」，不是录音播放的「ありがとうございます」。"
+            }
+          },
+          "927f85dba3cf8eca301384eac5908df4b2b3bdf500057f3b2feacda470302eb4": {
+            "background_glosses": [],
+            "option_notes": {
+              "谢谢您": "「ありがとうございます」是礼貌的感谢语，句中 B 对拾金不昧的陌生路人道谢时非常得体。",
+              "不客气": "这是回应别人感谢时说的「どういたしまして」，而 B 是接过钱包的一方，应在道谢。",
+              "对不起": "这是道歉语「ごめんなさい」，与捡回钱包向路人致谢的语境不符。",
+              "请收下": "递东西请人收下会说「どうぞ」等，而句中是路人归还钱包、B 表达感谢。"
+            }
+          },
+          "74f6bee420fe0d1e496f2e9d97cf04d2510d6351c901e1f13db067e0b38b7e1d": {
+            "background_glosses": [],
+            "option_notes": {
+              "ありがとうございます": "受到对方帮助（递来雨伞）时表达礼貌感谢“谢谢您”。",
+              "おはようございます": "早晨见面问候语，不能用来向提供帮助的人致谢。",
+              "こんにちは": "白天见面问候语，不表示道谢。",
+              "違います": "意为“不对”，与惊喜致谢「あ、…」语境不符。"
+            }
           }
         },
         "history": {

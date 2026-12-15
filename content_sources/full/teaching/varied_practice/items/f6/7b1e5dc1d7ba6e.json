@@ -870,6 +870,73 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "学生じゃありません。",
+              "task": "句中「じゃありません」表达什么语气？",
+              "answer": "礼貌的口头对话中",
+              "choices": [
+                "礼貌的口头对话中",
+                "正式的书面文章中",
+                "只在亲近朋友之间"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "学生じゃありません。\n我不是学生。\n「じゃありません」（还有更轻松的「じゃないです」）是礼貌的口语说法，对老师、店员都可以用；书面文章写「ではありません」；朋友之间说「じゃない」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ea5ef917d2655bb2951c27e7a765ede3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 9,
+                    "quote": "じゃありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:plain:copula",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "学生じゃありません。",
+              "task": "句中「じゃありません」表达什么语气？",
+              "answer": "礼貌的口头对话中",
+              "choices": [
+                "礼貌的口头对话中",
+                "正式的书面文章中",
+                "只在亲近朋友之间"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "学生じゃありません。\n我不是学生。\n「じゃありません」（还有更轻松的「じゃないです」）是礼貌的口语说法，对老师、店员都可以用；书面文章写「ではありません」；朋友之间说「じゃない」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ea5ef917d2655bb2951c27e7a765ede3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 9,
+                    "quote": "じゃありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:plain:copula",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom",
+                "opens_after_reviews": 2
+              }
             }
           ],
           "grammar_cloze": [
@@ -2248,6 +2315,41 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "これは切符（　）。",
+              "task": "补全句子：不是（礼貌体）",
+              "answer": "ではありません",
+              "choices": [
+                "ではありません",
+                "です",
+                "になります"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "これは切符ではありません。\n这不是车票。\n礼貌地否定物品类别用名词加「ではありません」。「です」是肯定判断“是车票”，与题意相反；「になります」表示变化结果“变成……”，同样不是否定判断。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:1f07fbe487539ea93e6e4375f6cb77d6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:kippu:ticket"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine",
+                "opens_after_reviews": 2
+              }
             }
           ],
           "grammar_reorder": [
@@ -3046,6 +3148,54 @@
                 "reviewed": true,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "山田さんは先生です。",
+              "task": "把「です」改为礼貌否定，只写改后的部分。",
+              "answer": "ではありません",
+              "accepted_answers": [
+                "ではありません",
+                "じゃありません",
+                "ではないです",
+                "じゃないです",
+                "せんせいではありません",
+                "せんせいじゃありません",
+                "せんせいではないです",
+                "せんせいじゃないです",
+                "先生ではありません",
+                "先生じゃありません",
+                "先生ではないです",
+                "先生じゃないです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "山田さんは先生ではありません。\n山田不是老师。\n「です」的礼貌否定是「ではありません」；说话随意一些时用「じゃありません」或「じゃないです」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:f301da9a01e3a2aa962c99d8af549332",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 9,
+                    "quote": "です"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
             }
           ]
         },
@@ -3436,10 +3586,20 @@
             }
           },
           "9a408b48a396a8279148f9125c6ff570267a09dc8b91fe7b2dd862c51864d5d2": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ではありません": "后一句更正为「中村です」，前一句需用「ではありません」礼貌地否定“是佐藤”（句意：名字不是佐藤，是中村。）。",
+              "です": "表示肯定判断，与后句矛盾。",
+              "で": "是助词或中顿形式，没有否定含义也不能单独结句。"
+            }
           },
           "8f75771b50fa9f9718fc5b4a4e9f88f0cd037fd6e8ae7a28e06a078860612775": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ではありません": "句首有「いいえ」且后句更正为「小川です」，需用「ではありません」礼貌地否定名字（句意：不，我不是高桥，我是小川。）。",
+              "です": "表示肯定，与「いいえ」及后句冲突。",
+              "は": "是提示话题的助词，不能放在句末充当否定谓语。"
+            }
           },
           "9cc51da67843e14739feec9ea1da00c4441f0f42abeca6747575b285436e09c9": {
             "background_glosses": []
@@ -3462,7 +3622,12 @@
                 "meaning": "医生",
                 "target_id": "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "ではありません": "表达礼貌体的“不是”，名词「医者」后接「ではありません」（句意：我不是医生。）。",
+              "です": "是现在的肯定“是”，「でした」是过去的肯定“以前是”，两者都不表示否定。",
+              "でした": "「です」是现在的肯定“是”，「でした」是过去的肯定“以前是”，两者都不表示否定。"
+            }
           },
           "e6cf5d3c0c20518a1bc976a2d55572069c0dcb53a479f3f3c96924613b8e6ac2": {
             "background_glosses": [
@@ -3474,7 +3639,73 @@
                 "meaning": "票",
                 "target_id": "word:kippu:ticket"
               }
+            ],
+            "option_notes": {
+              "ではありません": "礼貌地否定物品类别用名词加「ではありません」（句意：这不是车票。）。",
+              "です": "是肯定判断“是车票”，与题意相反。",
+              "になります": "表示变化结果“变成……”，同样不是否定判断。"
+            }
+          },
+          "e330276a282b5285c1eb011fcb27b3eaeb936471bf44385808ae1d3c833e8776": {
+            "background_glosses": [],
+            "option_notes": {
+              "礼貌的口头对话中": "「じゃありません」保留了礼貌句尾「ありません」，同时将「では」缩约，适合礼貌口语。",
+              "正式的书面文章中": "正式书面文章通常使用不缩约的「ではありません」，而非口语缩约的「じゃありません」。",
+              "只在亲近朋友之间": "亲近朋友间的普通体会说「学生じゃない」，而「じゃありません」仍属礼貌表达。"
+            }
+          },
+          "8b1b54ad10e813aded152e2a4109c090ceb59fd0cda63d4db9ccd95ee7713d13": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "山田",
+                "reading": "やまだ",
+                "meaning": "山田（姓）"
+              }
             ]
+          },
+          "5e0b494cf5260ac9836a72e1e17190183019dc2be5b77c389d86a2459277d71b": {
+            "background_glosses": [],
+            "option_notes": {
+              "ではありません": "A：田中是老师（句意：B：いいえ、私は先生ではありません。）。",
+              "です": "是肯定判断“是老师”，与「いいえ」矛盾。",
+              "は": "是话题助词，不能单独在句末结句。"
+            }
+          },
+          "2e32004e1d9fa88d4c6d46ec1e026623183990d086f37819ef5e1b23d9b56977": {
+            "background_glosses": [],
+            "option_notes": {
+              "B否认那人是教师": "名词＋「ではありません」礼貌地否定身份或类别，B借此否认那人是教师。不符合句意。（句意：A：他是老师。B：不，他不是老师）。",
+              "B反问他当不当老师": "此项误作“反问”，而句中「先生ではありません」在本句中表达「B否认那人是教师」（句意：A：他是老师。B：不，他不是老师）。",
+              "B说老师就在附近": "此项误作“位置”，而句中「先生ではありません」在本句中表达「B否认那人是教师」（句意：A：他是老师。B：不，他不是老师）。",
+              "B说这是老师的书": "此项误作“物品归属”，而句中「先生ではありません」在本句中表达「B否认那人是教师」（句意：A：他是老师。B：不，他不是老师）。"
+            }
+          },
+          "a118699edc0374d1c0e3ecfe19aa2d1095d7682379dfa6ea57a9a8efc1f8627a": {
+            "background_glosses": [],
+            "option_notes": {
+              "礼貌的口头对话中": "「じゃありません」保留了礼貌句尾「ありません」，同时将「では」缩约，适合礼貌口语。",
+              "正式的书面文章中": "正式书面文章通常使用不缩约的「ではありません」，而非口语缩约的「じゃありません」。",
+              "只在亲近朋友之间": "亲近朋友间的普通体会说「学生じゃない」，而「じゃありません」仍属礼貌表达。"
+            }
+          },
+          "2c6c4a78898bd842dc3485b24c9eb32de9ece704bd1bfa499385306e518516b3": {
+            "background_glosses": [
+              {
+                "start": 3,
+                "end": 5,
+                "surface": "切符",
+                "reading": "きっぷ",
+                "meaning": "票",
+                "target_id": "word:kippu:ticket"
+              }
+            ],
+            "option_notes": {
+              "ではありません": "礼貌地否定物品类别用名词加「ではありません」（句意：这不是车票。）。",
+              "です": "是肯定判断“是车票”，与题意相反。",
+              "になります": "表示变化结果“变成……”，同样不是否定判断。"
+            }
           }
         },
         "history": {

@@ -676,6 +676,111 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：私は先生です。\nB：そうですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "是吗；这样啊（听到新消息时）",
+              "choices": [
+                "是吗；这样啊（听到新消息时）",
+                "晚安（家人、朋友之间的随意说法）",
+                "好啊；不错呢（赞同提议、称赞）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "晚安（家人、朋友之间的随意说法）": "“晚安”在日语里是「おやすみ」，「そうですか」用于回应刚刚听到的信息。",
+                "好啊；不错呢（赞同提议、称赞）": "赞同提议或称赞事物用「いいですね」，此句表示听到新情况后领会了。",
+                "是吗；这样啊（听到新消息时）": "听到原本不知道的信息时，用下降语调说「そうですか」表示“原来如此”。"
+              },
+              "feedback": "A：私は先生です。\nB：そうですか。\nA：我是老师。B：这样啊。\n听到原本不知道的信息时，用下降语调说「そうですか」表示“原来如此”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:14423385081bf2ba1b732ae023be3a11",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "quote": "そうですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：いいえ、違います。学生です。\nB：そうですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "是吗；这样啊（听到新消息时）",
+              "choices": [
+                "是吗；这样啊（听到新消息时）",
+                "不对，不是（礼貌地否定）",
+                "好啊；不错呢（赞同提议、称赞）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定）": "礼貌否定的是前面的「違います」，B 说的「そうですか」表示收到并理解了新信息。",
+                "好啊；不错呢（赞同提议、称赞）": "「いいですね」才用于称赞或赞成提议，「そうですか」表示“原来如此”。",
+                "是吗；这样啊（听到新消息时）": "听完对方纠正或说明后，可以用下降语调的「そうですか」承接。"
+              },
+              "feedback": "A：いいえ、違います。学生です。\nB：そうですか。\nA：不，不是。我是学生。B：是吗，这样啊。\n听完对方纠正或说明后，可以用下降语调的「そうですか」承接。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2c9c51e8cd5d98ae4565f89cfdb8551f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 24,
+                    "quote": "そうですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：先生ですか。\nB：はい、そうです。\nA：そうですか。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "是吗；这样啊（听到新消息时）",
+              "choices": [
+                "是吗；这样啊（听到新消息时）",
+                "不对，不是（礼貌地否定）",
+                "请再说一遍（没听清时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定）": "否定对方应说「いいえ、違います」，这里 A 听完 B 的确认后表示“原来如此”。",
+                "请再说一遍（没听清时）": "没听清请求对方重说并不是这个意思，此句是听到确认消息后的平缓回应。",
+                "是吗；这样啊（听到新消息时）": "听到新得知的情况时，用下降语调说「そうですか」。"
+              },
+              "feedback": "A：先生ですか。\nB：はい、そうです。\nA：そうですか。\nA：您是老师吗？B：是的，没错。A：这样啊。\n听到新得知的情况时，用下降语调说「そうですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:04cae8f2c72d255bc81e5c3a088cfbe0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 27,
+                    "quote": "そうですか"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -965,7 +1070,13 @@
             "background_glosses": []
           },
           "0b11045ce1989e9038828f6a48c5e720455decb076c72d175201c4168838d4e0": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "そうですか": "A：小林是大学老师（句意：B：そうですか。）。",
+              "おかえり": "用于迎接别人回家（“欢迎回来”），「おやすみ」是睡前道别的“晚安”，「頑張って」是鼓励对方“加油”，三者都接不上介绍职业的话。",
+              "おやすみ": "「おかえり」用于迎接别人回家（“欢迎回来”），「おやすみ」是睡前道别的“晚安”，「頑張って」是鼓励对方“加油”，三者都接不上介绍职业的话。",
+              "頑張って": "「おかえり」用于迎接别人回家（“欢迎回来”），「おやすみ」是睡前道别的“晚安”，「頑張って」是鼓励对方“加油”，三者都接不上介绍职业的话。"
+            }
           },
           "e4c2b1f65a250ba70cce2a894221f1b8237162f1d6f98873159910d2125b3ce1": {
             "background_glosses": [],
@@ -1008,6 +1119,15 @@
             "background_glosses": []
           },
           "25f76cf2a59ba7e30597cb3748a6ebee8b22ffe3ddd84f46b0cddb6ab7a1bf7f": {
+            "background_glosses": []
+          },
+          "3d593d7bf3162a868fff5b845b375ecdec031849443e0b7a004c8c3f3993f76e": {
+            "background_glosses": []
+          },
+          "418b11eb55d2b04e80995fe11a0236768f207c187394a16c571c6acb78fd8dcd": {
+            "background_glosses": []
+          },
+          "aa9dce55b35ed9a48faf23ddb60b43931fa97a604a0c0e969d02b2cc6e129ea6": {
             "background_glosses": []
           }
         },

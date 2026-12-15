@@ -754,6 +754,214 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "phone_call"
               }
+            },
+            {
+              "prompt": "A：もしもし、今、大丈夫ですか。\nB：今から出かけるところです。",
+              "task": "B现在是什么情况？",
+              "answer": "正要出门",
+              "choices": [
+                "正要出门",
+                "刚刚到家",
+                "正在外面办事",
+                "已经出门很久了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：もしもし、今、大丈夫ですか。\nB：今から出かけるところです。\nA：喂，现在方便吗？B：我现在正要出门。\n「出かける（辞书形）＋ところです」：动作正要开始，还没有出门。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_comprehension",
+                "context_id": "context:900224142cac89b1248d9b17934a3ec5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 32,
+                    "quote": "A：もしもし、今、大丈夫ですか。\nB：今から出かけるところです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:question:ka",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1598550:でかける:jmdict:1598550:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "A：もう電車に乗りましたか。\nB：はい、今、乗ったところです。",
+              "task": "B 的「乗ったところです」在这里表达什么？",
+              "answer": "刚刚上了电车",
+              "choices": [
+                "刚刚上了电车",
+                "还在等下一班",
+                "正在站台等电车",
+                "上车已经很久了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：もう電車に乗りましたか。\nB：はい、今、乗ったところです。\nA：已经上电车了吗？B：是的，刚刚上车。\n「た形＋ところ」：动作刚刚完成；「今」也说明就是刚才。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:55c9df07a273ae5c5c38c8458f40a734",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 30,
+                    "quote": "乗ったところです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "train_station"
+              }
+            },
+            {
+              "prompt": "A：もしもし、今、話してもいいですか。\nB：今、会議をしているところです。",
+              "task": "B为什么不方便说话？",
+              "answer": "正在开会",
+              "choices": [
+                "正在开会",
+                "会议马上要开始",
+                "会议刚刚结束",
+                "要赶去开会的地方"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：もしもし、今、話してもいいですか。\nB：今、会議をしているところです。\nA：喂，现在可以说话吗？B：我现在正在开会。\n「している＋ところ」：会议正在进行中，所以不方便接电话。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_comprehension",
+                "context_id": "context:9f2b4f450d2f1f769fa49888f3b5630b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 37,
+                    "quote": "A：もしもし、今、話してもいいですか。\nB：今、会議をしているところです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:question:ka",
+                  "grammar:te_iru:progressive",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "A：もしもし、今、大丈夫ですか。\nB：今から出かけるところです。",
+              "task": "B现在是什么情况？",
+              "answer": "正要出门",
+              "choices": [
+                "正要出门",
+                "刚刚到家",
+                "正在外面办事",
+                "已经出门很久了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：もしもし、今、大丈夫ですか。\nB：今から出かけるところです。\nA：喂，现在方便吗？B：我现在正要出门。\n「出かける（辞书形）＋ところです」：动作正要开始，还没有出门。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:2991b814398733584cb36776727b571c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 32,
+                    "quote": "A：もしもし、今、大丈夫ですか。\nB：今から出かけるところです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:question:ka",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1598550:でかける:jmdict:1598550:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              }
+            },
+            {
+              "prompt": "A：もしもし、今、話してもいいですか。\nB：今、会議をしているところです。",
+              "task": "B为什么不方便说话？",
+              "answer": "正在开会",
+              "choices": [
+                "正在开会",
+                "会议马上要开始",
+                "会议刚刚结束",
+                "要赶去开会的地方"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：もしもし、今、話してもいいですか。\nB：今、会議をしているところです。\nA：喂，现在可以说话吗？B：我现在正在开会。\n「している＋ところ」：会议正在进行中，所以不方便接电话。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:f0810cc521519456da569a048490edb2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 37,
+                    "quote": "A：もしもし、今、話してもいいですか。\nB：今、会議をしているところです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:question:ka",
+                  "grammar:te_iru:progressive",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "phone_call"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1695,6 +1903,121 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "今から昼ご飯を（　）ところです。",
+              "task": "按给定意思补全句子：现在正准备吃午饭。",
+              "answer": "食べる",
+              "choices": [
+                "食べる",
+                "食べた",
+                "食べないだった"
+              ],
+              "feedback": "辞书形＋ところ是正要做，ているところ是正在做，たところ是刚做完。\n现在正准备吃午饭。\nところ还可指地点；本课只练动作阶段，须注意前面的形式。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:26caa4497ecb8fc9264a5668bfd5057f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1602340:ひるごはん:jmdict:1602340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:phase:tokoro"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "たった今、駅に（　）ところです。",
+              "task": "按给定意思补全句子：刚刚到车站。",
+              "answer": "着いた",
+              "choices": [
+                "着いた",
+                "着く",
+                "着くない"
+              ],
+              "feedback": "辞书形＋ところ是正要做，ているところ是正在做，たところ是刚做完。\n刚刚到车站。\nところ还可指地点；本课只练动作阶段，须注意前面的形式。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a9cce8a3806c490a05a85081dc9c18a9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:ta",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1422970:つく:jmdict:1422970:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:phase:tokoro"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "今ちょうど、昼ご飯を（　）ところです。",
+              "task": "按给定意思补全句子：现在正好正在吃午饭。",
+              "answer": "食べている",
+              "choices": [
+                "食べている",
+                "食べた",
+                "食べる"
+              ],
+              "feedback": "辞书形＋ところ是正要做，ているところ是正在做，たところ是刚做完。\n现在正好正在吃午饭。\nところ还可指地点；本课只练动作阶段，须注意前面的形式。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:09cfe7f547d9e9335d772b43122d5bfa",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1427340:ちょうど:jmdict:1427340:sense:1",
+                  "word:jmdict:1602340:ひるごはん:jmdict:1602340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:phase:tokoro"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2142,6 +2465,89 @@
               },
               "hint": "（电话里）会议刚刚结束。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "ちょうど ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "ちょうど駅に着いたところです。",
+              "accepted_answers": [
+                "ちょうど駅に着いたところです。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "ちょうど",
+                "駅",
+                "に",
+                "着いたところ",
+                "です。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "ちょうど駅に着いたところです。\n正好刚到车站。\n辞书形＋ところ是正要做，ているところ是正在，たところ是刚做完。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:dff0d1ca5006fcdc36664bcb7e9c51f4",
+                "example_id": "example:1c724243956ae8322360395e0d91a775",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "ちょうど ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:ta",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "正好刚到车站。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "部屋の ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "部屋の掃除が終わったところです。",
+              "accepted_answers": [
+                "部屋の掃除が終わったところです。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "部屋の",
+                "掃除",
+                "が",
+                "終わったところ",
+                "です。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "部屋の掃除が終わったところです。\n房间刚打扫完。\n辞书形＋ところ是正要做，ているところ是正在，たところ是刚做完。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:d6e975952a2eec741313411f0307b1ce",
+                "example_id": "example:c01e55d65a390d68ae894f2a0bb55009",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "部屋の ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:ta",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "房间刚打扫完。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -2464,22 +2870,58 @@
             "background_glosses": []
           },
           "7dc80882e222fa7354beac983aadf771e306c9f84d5fa84d44e1aac40d5791f7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "标出正要开始吃午饭": "ところ还可指地点；本课只练动作阶段，须注意前面的形式。（句意：现在正准备吃午饭）。",
+              "礼貌地叙述午餐用过了": "偏离了句中「食べるところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「现在正准备吃午饭」。",
+              "说明每天用午餐的习惯": "偏离了句中「食べるところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「现在正准备吃午饭」。",
+              "表示曾有过用午餐的经历": "偏离了句中「食べるところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「现在正准备吃午饭」。"
+            }
           },
           "76f8c6627de8fb3476b53ffe4113062b0e8b61ac2455d5b8095ea5abfe013593": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "标出刚刚到达车站": "ところ还可指地点；本课只练动作阶段，须注意前面的形式。（句意：刚刚到车站）。",
+              "说明打算待会儿去车站": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「着いたところ」的含义不符（句意：刚刚到车站）。",
+              "说明每天到站台的习惯": "偏离了句中「着いたところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「刚刚到车站」。",
+              "表达想早点到站的愿望": "偏离了句中「着いたところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「刚刚到车站」。"
+            }
           },
           "ad0386acb7146808e16a67390cdcaa67e75704452d0581cb3c356dd6003a7fa8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "标出此刻正在吃午饭": "ところ还可指地点；本课只练动作阶段，须注意前面的形式。（句意：现在正好正在吃午饭）。",
+              "礼貌地叙述午餐用过了": "偏离了句中「食べているところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「现在正好正在吃午饭」。",
+              "说明每天用午餐的习惯": "偏离了句中「食べているところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「现在正好正在吃午饭」。",
+              "邀请对方一起吃午饭": "礼貌邀请对方通常用「〜ませんか／〜ましょう」，原句句中「食べているところ」并非发出邀请（句意：现在正好正在吃午饭）。"
+            }
           },
           "bbd17893f7ef284077f142404f907dd4b0376a5ef88c313e3170756998c164fb": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "标出正要给负责人打电话": "辞书形＋ところ是正要做，ているところ是正在，たところ是刚做完。（句意：正要给负责人打电话）。",
+              "礼貌地叙述给负责人去过电话": "偏离了句中「電話するところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「正要给负责人打电话」。",
+              "说明经常给负责人去电话": "偏离了句中「電話するところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「正要给负责人打电话」。",
+              "表示曾给负责人去过电话": "偏离了句中「電話するところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「正要给负责人打电话」。"
+            }
           },
           "198fc0170d910fbc52c2e3de635f2f9df20c8cfb0765e8a76b81a9097ee24236": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "标出刚刚交了文件": "辞书形＋ところ是正要做，ているところ是正在，たところ是刚做完。（句意：刚提交了文件）。",
+              "说明打算明天再交材料": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「提出したところ」的含义不符（句意：刚提交了文件）。",
+              "说明经常递交材料": "偏离了句中「提出したところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「刚提交了文件」。",
+              "请对方递交文件": "原句并非向他人发出请求、命令或催促（句意：刚提交了文件），与句中「提出したところ」的本课用法不符。"
+            }
           },
           "de47b9a9c05174a7284aba1213aec4eeea5916d8c67bc8f33d7cc4e3bb466429": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "标出会议正要开始": "辞书形＋ところ是正要做，ているところ是正在，たところ是刚做完。（句意：现在正要开始开会）。",
+              "礼貌地叙述会议开过了": "偏离了句中「始めるところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「现在正要开始开会」。",
+              "说明每天开会的习惯": "偏离了句中「始めるところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「现在正要开始开会」。",
+              "表示曾开过会": "偏离了句中「始めるところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「现在正要开始开会」。"
+            }
           },
           "91b505a4a1e4d6e06fec496723dd29426a92d7027eec0891783ce84fbf795743": {
             "background_glosses": [
@@ -2491,52 +2933,125 @@
                 "reading": "おちゃ",
                 "target_id": "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "标出正要泡茶": "辞书形＋ところ是正要做，ているところ是正在，たところ是刚做完。（句意：正要泡茶）。",
+              "礼貌地叙述沏过茶了": "偏离了句中「入れるところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「正要泡茶」。",
+              "说明每天沏茶的习惯": "偏离了句中「入れるところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「正要泡茶」。",
+              "表示曾沏过茶": "偏离了句中「入れるところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「正要泡茶」。"
+            }
           },
           "c8b50822d8d8cee615c4a756a32d4105160eb652f1354c43b5c38ac635b19f6b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "はい、たった今着いた": "「着いたところです」：た形＋ところ表示刚刚完成。",
+              "いいえ、これから着く": "与原文信息不符：原句意为「标出动作处于开始前、进行中或刚完成的阶段」，由句中「着いたところ」可知正确内容应为「はい、たった今着いた」。",
+              "いいえ、まだ家にいる": "与原文信息不符：原句意为「标出动作处于开始前、进行中或刚完成的阶段」，由句中「着いたところ」可知正确内容应为「はい、たった今着いた」。",
+              "はい、昨日着いた": "与原文信息不符：原句意为「标出动作处于开始前、进行中或刚完成的阶段」，由句中「着いたところ」可知正确内容应为「はい、たった今着いた」。"
+            }
           },
           "99b0797f2902963b23b601370a59cd91b44fecb72003106b0128c7df807e07a7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "食べる": "辞书形＋ところ：正要做（句意：现在正要吃午饭。）。",
+              "食べて": "在活用词形、时态或肯否上与本句要求不符；按「ところ：正要・正在・刚刚」此处应填「食べる」。",
+              "食べ": "接续或词形不符合「ところ：正要・正在・刚刚」（标出动作处于开始前、进行中或刚完成的阶段），此处正确形式为「食べる」。"
+            }
           },
           "b33e4544e48cc1b5ec6cfe7284977b9a391d8cceebc47b66e08cb07f0c87a89b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "着いた": "辞书形＋ところ：正要做（句意：刚到车站。）。",
+              "着く": "在活用词形、时态或肯否上与本句要求不符；按「ところ：正要・正在・刚刚」此处应填「着いた」。",
+              "着いて": "在活用词形、时态或肯否上与本句要求不符；按「ところ：正要・正在・刚刚」此处应填「着いた」。"
+            }
           },
           "043e98e8948946db6e4dbec0011e10d994b662109c98704b4b9cdf9aa31851e0": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "马上就要开始吃午饭": "辞书形＋ところ：正要做；ている＋ところ：正在做；た形＋ところ：刚做完。（句意：本句中：马上就要开始吃午饭）。",
+              "吃午饭那时候在车站": "偏离了句中「食べるところです」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「本句中：马上就要开始吃午饭」。",
+              "曾经吃过这种午饭": "偏离了句中「食べるところです」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「本句中：马上就要开始吃午饭」。",
+              "打算下午再吃午饭": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「食べるところです」的含义不符（句意：本句中：马上就要开始吃午饭）。"
+            }
           },
           "42ab73e99617a1ac75be30df0ab802a1315dd74a062ddd527dd43bb2be1cc162": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "刚刚才抵达车站": "辞书形＋ところ：正要做；ている＋ところ：正在做；た形＋ところ：刚做完。（句意：本句中：刚刚才抵达车站）。",
+              "到车站时正在下雨": "此项误读为正在进行或持续状态，与原句句中「着いたところです」表达的「刚刚才抵达车站」不同。",
+              "以前来过这个车站": "此项把时间或状态误读为过去已完成，与原句非过去／当前语境不符（句意：本句中：刚刚才抵达车站）。",
+              "打算等会儿去车站": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「着いたところです」的含义不符（句意：本句中：刚刚才抵达车站）。"
+            }
           },
           "54fab0ec5eca9a8cce6b8cddeef78da5466c9272fc9d2e3142ca7ed8ed8d4d41": {
             "background_glosses": []
           },
           "088e3807e349a64d43fc0de43c5f2f45eb64bab265c3c7383053eeb921e0783f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "此刻正在切菜": "「ている＋ところ」：动作正在进行中；正要做用辞书形，刚做完用た形。（句意：我现在正在切菜）。",
+              "正要开始切菜": "偏离了句中「切っているところ」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「我现在正在切菜」。",
+              "菜刚刚切好了": "此项误读为“刚做完某动作”，与原句句中「切っているところ」的实际时态和词义不符（句意：我现在正在切菜）。",
+              "打算等一会儿再切": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「切っているところ」的含义不符（句意：我现在正在切菜）。"
+            }
           },
           "f2632b6e67f25cddba54c320e3e2ac09f7395913ecbb4b979989f0e8d5a38e27": {
             "background_glosses": []
           },
           "bd8874ff8af267f0c7e31e0c63cca833b0bac27db2cf14240b45e10bc6ece65a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "还没吃，正准备吃": "「いいえ」说明还没吃，「食べる（辞书形）＋ところ」表示马上就要吃。（句意：（电话里）A：晚饭已经吃了吗？B：没有，现在正要吃）。",
+              "刚刚吃完": "此项误读为“刚做完某动作”，与原句本课语法（ところ：正要・正在・刚刚）的实际时态和词义不符（句意：（电话里）A：晚饭已经吃了吗？B：没有，现在正要吃）。",
+              "正在吃": "此项误读为正在进行或持续状态，与原句本课语法（ところ：正要・正在・刚刚）表达的「还没吃，正准备吃」不同。",
+              "今天不打算吃": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句本课语法（ところ：正要・正在・刚刚）的含义不符（句意：（电话里）A：晚饭已经吃了吗？B：没有，现在正要吃）。"
+            }
           },
           "a12536a6af04d3fc31d1af0eab329bb7d7425f3e800f91ece477b9f0407d7c96": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "鸡蛋才刚下锅": "「入れた（た形）＋ところ」：动作刚刚完成，不是很早以前。（句意：我刚把鸡蛋放进去）。",
+              "正要往里加": "句中「入れたところ」表示「鸡蛋才刚下锅」（句意：我刚把鸡蛋放进去），并非很早以前。",
+              "正在打鸡蛋": "此项误读为正在进行或持续状态，与原句句中「入れたところ」表达的「鸡蛋才刚下锅」不同。",
+              "早就放好了": "此项把时间或状态误读为过去已完成，与原句非过去／当前语境不符（句意：我刚把鸡蛋放进去）。"
+            }
           },
           "58fe41eb092bee683ecb9af56da09402baec2a0a2368f877ae37ebdb2db995b9": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "刚下电车，马上出站": "「降りた＋ところ」是刚下车；「今から駅を出ます」说明接下来要出站。（句意：（电话里）A：你现在在哪儿？B：我刚下电车，现在要出站了）。",
+              "还坐在电车上": "与原文信息不符：原句意为「（电话里）A：你现在在哪儿？B：我刚下电车，现在要出站了」，由本课语法（ところ：正要・正在・刚刚）可知正确内容应为「刚下电车，马上出站」。",
+              "正要上电车": "与原文信息不符：原句意为「（电话里）A：你现在在哪儿？B：我刚下电车，现在要出站了」，由本课语法（ところ：正要・正在・刚刚）可知正确内容应为「刚下电车，马上出站」。",
+              "已经出站很久了": "与原文信息不符：原句意为「（电话里）A：你现在在哪儿？B：我刚下电车，现在要出站了」，由本课语法（ところ：正要・正在・刚刚）可知正确内容应为「刚下电车，马上出站」。"
+            }
           },
           "3b1eef14adbe1b2cbe757ed6d64b4f8bc7bdd2e68e35da1e11284c21aa020d51": {
             "background_glosses": []
           },
           "69f20274c62af909280581dc2c1b169f3cea4bdc8149529d5e36ad60cb3befd3": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "煮ている": "正在进行用「ている＋ところ」：煮ている（句意：我现在正在煮肉，请稍等。）。",
+              "煮る": "是正要煮，「煮た」是刚煮好。",
+              "煮た": "「煮る」是正要煮，「煮た」是刚煮好。"
+            }
           },
           "4ab10bfc95a64a90cb759a63a18e92af378d869edddcc19a8bef412af8cc48ba": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "着いた": "A：已经到车站了吗？B：是的，刚刚到（句意：B：はい、今、着いたところです。）。",
+              "着く": "是正要到，「着いている」不接这里的ところ。",
+              "着いている": "「着く」是正要到，「着いている」不接这里的ところ。"
+            }
           },
           "cdc053c8e5ebe9e22faca360392e5ba89f25c473cf1ffd6b40348f0fa071f163": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "乗る": "「今から」表示马上要做，用辞书形「乗る＋ところ」（句意：（电话里）我现在正要上电车。等会儿再打给你。）。",
+              "乗った": "是刚上车，「乗っている」是正在车上。",
+              "乗っている": "「乗った」是刚上车，「乗っている」是正在车上。"
+            }
           },
           "546a915d401a1f682681e29a77a5b0dc3bbe4ef69e649fd88d48ad7b791e3071": {
             "background_glosses": []
@@ -2576,6 +3091,81 @@
           },
           "021782e2e077e469a5e3c3eb024f7f7480b6ee2662dfab4a7856bd8cc849d56e": {
             "background_glosses": []
+          },
+          "72d9689459a4c4544a6dd7416d0e2cfdb89633060905b444d06e9c44ff220f43": {
+            "background_glosses": [],
+            "option_notes": {
+              "正要出门": "「出かける（辞书形）＋ところです」：动作正要开始，还没有出门。（句意：A：喂，现在方便吗？B：我现在正要出门）。",
+              "刚刚到家": "此项误读为“刚做完某动作”，与原句本课语法（ところ：正要・正在・刚刚）的实际时态和词义不符（句意：A：喂，现在方便吗？B：我现在正要出门）。",
+              "正在外面办事": "此项误读为正在进行或持续状态，与原句本课语法（ところ：正要・正在・刚刚）表达的「正要出门」不同。",
+              "已经出门很久了": "与原文信息不符：原句意为「A：喂，现在方便吗？B：我现在正要出门」，由本课语法（ところ：正要・正在・刚刚）可知正确内容应为「正要出门」。"
+            }
+          },
+          "cdaf314eceb040d26fe251431a819c2b65d165ffe7b83824463a78df3cbdee12": {
+            "background_glosses": [],
+            "option_notes": {
+              "刚刚上了电车": "「た形＋ところ」：动作刚刚完成；「今」也说明就是刚才。（句意：A：已经上电车了吗？B：是的，刚刚上车）。",
+              "还在等下一班": "偏离了句中「乗ったところです」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「A：已经上电车了吗？B：是的，刚刚上车」。",
+              "正在站台等电车": "此项误读为正在进行或持续状态，与原句句中「乗ったところです」表达的「刚刚上了电车」不同。",
+              "上车已经很久了": "偏离了句中「乗ったところです」在本句中的含义（ところ：正要・正在・刚刚：标出动作处于开始前、进行中或刚完成的阶段）；原句意为「A：已经上电车了吗？B：是的，刚刚上车」。"
+            }
+          },
+          "fee3825b6c61f5d53c72188a268b100e38b6f7b42a15e3be18bc392baa1cb267": {
+            "background_glosses": [],
+            "option_notes": {
+              "正在开会": "「している＋ところ」：会议正在进行中，所以不方便接电话。（句意：A：喂，现在可以说话吗？B：我现在正在开会）。",
+              "会议马上要开始": "与原文信息不符：原句意为「A：喂，现在可以说话吗？B：我现在正在开会」，由本课语法（ところ：正要・正在・刚刚）可知正确内容应为「正在开会」。",
+              "会议刚刚结束": "此项误读为“刚做完某动作”，与原句本课语法（ところ：正要・正在・刚刚）的实际时态和词义不符（句意：A：喂，现在可以说话吗？B：我现在正在开会）。",
+              "要赶去开会的地方": "与原文信息不符：原句意为「A：喂，现在可以说话吗？B：我现在正在开会」，由本课语法（ところ：正要・正在・刚刚）可知正确内容应为「正在开会」。"
+            }
+          },
+          "d143f96421f296f17ab6d182cee21352fe707364cf11676b4f2b1cb1917ca622": {
+            "background_glosses": []
+          },
+          "84693cb1a22a41c77a959034af69ccd080ba11d169cffd08fc9e1747e8253554": {
+            "background_glosses": []
+          },
+          "db19673306ebfa2c8102a7cc7f8bd07e8bc2f0a1bb4751d81b0dec95ef3ae301": {
+            "background_glosses": [],
+            "option_notes": {
+              "食べる": "ところ还可指地点（句意：现在正准备吃午饭。）。",
+              "食べた": "在活用词形、时态或肯否上与本句要求不符；按「ところ：正要・正在・刚刚」此处应填「食べる」。",
+              "食べないだった": "接续或词形不符合「ところ：正要・正在・刚刚」（标出动作处于开始前、进行中或刚完成的阶段），此处正确形式为「食べる」。"
+            }
+          },
+          "8bfa669925696e71eea5b4bbe67f3f8f70a5a1348153caebc8bc5a0a2e63a044": {
+            "background_glosses": [],
+            "option_notes": {
+              "着いた": "ところ还可指地点（句意：刚刚到车站。）。",
+              "着く": "在活用词形、时态或肯否上与本句要求不符；按「ところ：正要・正在・刚刚」此处应填「着いた」。",
+              "着くない": "接续或词形不符合「ところ：正要・正在・刚刚」（标出动作处于开始前、进行中或刚完成的阶段），此处正确形式为「着いた」。"
+            }
+          },
+          "94ff789e8e74562e679d399091eda36294649e30ee580657f470247441492b17": {
+            "background_glosses": [],
+            "option_notes": {
+              "食べている": "ところ还可指地点（句意：现在正好正在吃午饭。）。",
+              "食べた": "来自「食べる（たべる）」（意为「吃」），不符合此处句意与语法要求。",
+              "食べる": "来自「食べる（たべる）」（意为「吃」），不符合此处句意与语法要求。"
+            }
+          },
+          "65dde1b3d1439c7347d160a022ec9bd1a52c862fc817f2f0049f7e2b80a31385": {
+            "background_glosses": [],
+            "option_notes": {
+              "正要出门": "「出かける（辞书形）＋ところです」：动作正要开始，还没有出门。（句意：A：喂，现在方便吗？B：我现在正要出门）。",
+              "刚刚到家": "此项误读为“刚做完某动作”，与原句本课语法（ところ：正要・正在・刚刚）的实际时态和词义不符（句意：A：喂，现在方便吗？B：我现在正要出门）。",
+              "正在外面办事": "此项误读为正在进行或持续状态，与原句本课语法（ところ：正要・正在・刚刚）表达的「正要出门」不同。",
+              "已经出门很久了": "与原文信息不符：原句意为「A：喂，现在方便吗？B：我现在正要出门」，由本课语法（ところ：正要・正在・刚刚）可知正确内容应为「正要出门」。"
+            }
+          },
+          "36622c63bbaee7375d7ef9d121e203c5711fdd29547f986ccc41d24ab0c465bd": {
+            "background_glosses": [],
+            "option_notes": {
+              "正在开会": "「している＋ところ」：会议正在进行中，所以不方便接电话。（句意：A：喂，现在可以说话吗？B：我现在正在开会）。",
+              "会议马上要开始": "与原文信息不符：原句意为「A：喂，现在可以说话吗？B：我现在正在开会」，由本课语法（ところ：正要・正在・刚刚）可知正确内容应为「正在开会」。",
+              "会议刚刚结束": "此项误读为“刚做完某动作”，与原句本课语法（ところ：正要・正在・刚刚）的实际时态和词义不符（句意：A：喂，现在可以说话吗？B：我现在正在开会）。",
+              "要赶去开会的地方": "与原文信息不符：原句意为「A：喂，现在可以说话吗？B：我现在正在开会」，由本课语法（ところ：正要・正在・刚刚）可知正确内容应为「正在开会」。"
+            }
           }
         }
       }

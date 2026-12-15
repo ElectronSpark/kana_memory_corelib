@@ -4204,6 +4204,50 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "妹は部屋で本を読みます。",
+              "task": "把「部屋で」改为配存在动词表位置的说法，只写地点和助词。",
+              "answer": "部屋に",
+              "accepted_answers": [
+                "部屋に",
+                "へやに"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "妹は部屋にいます。\n妹妹在房间里。\n读书是动作，地点用で；改成存在动词います后，地点要换成に。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:55398ffccfda441048a5785f2848b295",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "妹は部屋で本を読みます。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "targeted_correction": [
@@ -6029,7 +6073,12 @@
                 "meaning": "教室；课室",
                 "target_id": "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "に": "A：老师在哪里？B：在教室里（句意：B：教室にいます。）。",
+              "を": "标示动作的宾语或经过、离开的场所，不能与「います」搭配表所在。",
+              "と": "表示“和某人一起”，不能接地点名词「教室」表位置。"
+            }
           },
           "5f2231781285a992d0b9f472b58013761e571ecebb7430bb273adf4be3835fe2": {
             "background_glosses": [
@@ -6056,28 +6105,61 @@
                 "meaning": "银行",
                 "target_id": "word:jmdict:1243490:ぎんこう:jmdict:1243490:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "に": "「あります」表示建筑物或物品存在，标明存在的位置「駅の前」要用「に」（句意：车站前面有一家银行。）。",
+              "を": "用于动作宾语或移动经过的场所，不能接「あります」。",
+              "から": "表示起点“从……”，不能用来说明银行坐落的位置。"
+            }
           },
           "ad401eb7a829ae95cd471beed126815a9c0250e8ea044e31f58d3878abe67888": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "说明人静态存在于某处（「部屋＋います」），地点后面用「に」（句意：祖父在房间里。）。",
+              "で": "标示动作进行的场所，不用于说明人静态待在某处。",
+              "を": "标示宾语或移动经过、离开的地点。",
+              "へ": "标示移动方向，都不能与「います」搭配。"
+            }
           },
           "f8ea9d5d38609abe48ea554dea5280ac8dbcb36ff2cb688d9802fea1d0fca743": {
             "background_glosses": []
           },
           "b5490150314da9260ede0e7e6062244b1566c5c039317d252d6939956ac57618": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "「あります」表示事物存在，标明银行所在的地点「この町」要用「に」（句意：这个镇上有两家银行。）。",
+              "で": "用于动作或活动举行的场所，不用于说明建筑物存在。",
+              "を": "标示宾语或移动经过的场所。",
+              "へ": "标示移动方向，都不能与「あります」搭配。"
+            }
           },
           "517310ad17b88c00d39f0bd3d6cdc6bc41f9eb342d37505d8a78dc6755b98ec1": {
             "background_glosses": []
           },
           "f003cfaf09b7e0e77607d655773f88924f336f95b3dea1f69bc110fb7625e706": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "A：邮局在哪里？B：在银行前面（句意：B：銀行の前にあります。）。",
+              "で": "标示动作或活动举行的场所。",
+              "へ": "标示移动的方向。",
+              "を": "标示动作宾语或移动经过的场所，这三项都不能与表示建筑物存在的「あります」搭配。"
+            }
           },
           "e6b5e32d5b1e50deba1a88c7d9b671781da3eb470a6c6248f9ac72aaf127285c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "谓语「います」表示人待在某处，标明存在的地点「自分の部屋」用「に」（句意：妹妹现在在自己的房间里。）。",
+              "で": "用于动作进行的场所（如在房间看书），不用于单纯表示“人在房间”。",
+              "へ": "表示移动方向，不能接「います」。"
+            }
           },
           "b0e456006aa32e98b0848f61b5c3777e1582818f238560ee4f7a5996cf42392b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "に": "谓语「あります」表示物品存在，标明水果所在的地点「このスーパー」用「に」（句意：这家超市里有很多便宜的水果。）。",
+              "で": "标示买卖等动作进行的场所，不能直接配这里的存在句「あります」。",
+              "を": "标示动作宾语，不能用来表示存在地点。"
+            }
           },
           "bdf88adcd9d315dbb620dd31e72adb0aae3f5375fa4036f21f2eebe25072169e": {
             "background_glosses": []
@@ -6138,6 +6220,36 @@
           },
           "328a9ab5008e88bd416a8497066f40faa294d48e3639c48fcf66438899328a46": {
             "background_glosses": []
+          },
+          "5b381d885c84fff8b28e640babfb575cae12638ef72b2e17036dfdbedeedd4a5": {
+            "background_glosses": []
+          },
+          "68e2637f57b83610b47455a2b52fd86396581c16d01005eceff8971c21173446": {
+            "background_glosses": [],
+            "option_notes": {
+              "に": "A：店员在哪儿呢？B：在出口那里（句意：B：出口にいます。）。",
+              "で": "用于动作发生的场所，不用于单纯说明人在某处。",
+              "から": "表示起点“从……”。",
+              "を": "用于「出口を出る」等移动离开动作，都不能接「います」。"
+            }
+          },
+          "afef20942950d5aeca4e22b36d82315c4ceb02b76f73e5d8ce779e6250b720b8": {
+            "background_glosses": [],
+            "option_notes": {
+              "に": "A：妈妈，我的包在哪儿呢？B：在椅子上面（句意：B：椅子の上にあります。）。",
+              "で": "标示动作场所，不与表示物品存在的「あります」搭配。",
+              "を": "不能接「あります」。",
+              "が": "用来标示存在的物品本身，填「が」会变成“有椅子上面”，不合文意。"
+            }
+          },
+          "e3324f836b48956c0811c8fb7ae11ff5b68ee23f8bb6f1622cf5202c5330eb97": {
+            "background_glosses": [],
+            "option_notes": {
+              "B说狗此刻待在院子里": "「庭に」＋「います」说明狗此刻待在院子里（动物用「います」）（句意：A：狗在哪儿呢？B：在院子里）。",
+              "B说狗被带去院子了": "原句并未使用被动句式表达“被……”，句意为：A：狗在哪儿呢？B：在院子里。",
+              "B说狗刚从院子跑出来": "此项误读为“刚做完某动作”，与原句句中「庭に」的实际时态和词义不符（句意：A：狗在哪儿呢？B：在院子里）。",
+              "B表示院子里没有狗": "句中「庭に」表示「B说狗此刻待在院子里」（句意：A：狗在哪儿呢？B：在院子里），并非被带去、跑出来或不在院子里。"
+            }
           }
         },
         "history": {

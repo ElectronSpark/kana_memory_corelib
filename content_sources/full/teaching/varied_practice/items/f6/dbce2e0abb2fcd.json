@@ -245,6 +245,76 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：今日、映画を見ませんか。\nB：いいですね。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "好啊；不错呢（赞同提议、称赞）",
+              "choices": [
+                "好啊；不错呢（赞同提议、称赞）",
+                "晚安（家人、朋友之间的随意说法）",
+                "是吗；这样啊（听到新消息时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "晚安（家人、朋友之间的随意说法）": "“晚安”在日语中是「おやすみ」，此句里 B 是赞同 A 提出的今天一起看电影的建议。",
+                "是吗；这样啊（听到新消息时）": "平缓接受新信息用「そうですか」，而面对邀请赞同说“好啊”要使用「いいですね」。",
+                "好啊；不错呢（赞同提议、称赞）": "赞同对方的提议，或称赞某样事物很不错时，使用「いいですね」。"
+              },
+              "feedback": "A：今日、映画を見ませんか。\nB：いいですね。\nA：今天要不要看电影？B：好啊（不错呢）。\n赞同对方的提议，或称赞某样事物很不错时，使用「いいですね」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5692501d777fa8aaad9aa39fac5a9113",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 22,
+                    "quote": "いいですね"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "その本、いいですね。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "好啊；不错呢（赞同提议、称赞）",
+              "choices": [
+                "好啊；不错呢（赞同提议、称赞）",
+                "不对，不是（礼貌地否定）",
+                "可以啊，行（答应请求）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定）": "「違います」才表示不对，而这句看着那本书说「いいですね」，是称赞“真不错”。",
+                "可以啊，行（答应请求）": "答应别人的请求要说「いいですよ」，看到好东西表示赞叹时则要说「いいですね」。",
+                "好啊；不错呢（赞同提议、称赞）": "看到喜欢的事物进行称赞时也用「いいですね」，注意区分答应请求用的「いいですよ」。"
+              },
+              "feedback": "その本、いいですね。\n那本书真不错啊。\n看到喜欢的事物进行称赞时也用「いいですね」，注意区分答应请求用的「いいですよ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:cf4db21fc185eb6db5e151510490ff50",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "いいですね"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -859,10 +929,22 @@
             "background_glosses": []
           },
           "e5e008ca151032db63366237febccda73b5d24af1a82a6babf9e7ec9b2b313dc": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "いいですね！": "A：明天下午去不去海边？B：好啊！ 对方用「〜ませんか」发出一起去某地的邀请，自己欣然赞同时说「いいですね！」（好啊！真不错！）（句意：B：いいですね！）。",
+              "いただきます。": "来自「いただきます」（意为「我开动了」），不符合此处句意与语法要求。",
+              "違います。": "对应「違います」（不对，不是（礼貌地否定）），与本句语法或语境不符。",
+              "いいですよ。どうぞ。": "接续或词形不符合「いいですね」（好啊；不错呢（赞同提议、称赞）），此处正确形式为「いいですね！」。"
+            }
           },
           "16f3a966b14b80f131ae0aa3fd5bed07835d5cebf864af4bc563f431a98a4412": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "いいですね": "A：这是新包（句意：B：いいですね。）。",
+              "おかえり": "是对回家的人说“你回来啦”。",
+              "大丈夫ですか": "用于关心对方“没事吧？”，接在新包后面不合常理。",
+              "わかりました": "意为“明白了、照办”，用于接受说明或指示，不用于夸奖物品。"
+            }
           },
           "0489bbfdf697e655aa6b13bfec566805991f357eb389917c9cf941e7e4da62e5": {
             "background_glosses": [],
@@ -899,6 +981,12 @@
             "background_glosses": []
           },
           "a0b8db653f8b5c7e18adaaa6e433b68ff9d1390c151b8de57e3b28ea300fa669": {
+            "background_glosses": []
+          },
+          "2d39830ad87e0df19a153d8957cde62e7b163487a82a890cf502e00b42f4f632": {
+            "background_glosses": []
+          },
+          "5704b42bebbe011de16396e428cfd0531c11cbb0975de85837f926faf7dc7a06": {
             "background_glosses": []
           }
         },

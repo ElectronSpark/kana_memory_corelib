@@ -1124,6 +1124,94 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "明日も時間は大丈夫ですか。",
+              "task": "选出整句的意思。",
+              "answer": "明天时间也没问题吗？",
+              "choices": [
+                "明天时间也没问题吗？",
+                "明天也像男子汉大丈夫一样守时吗？",
+                "明天几点有空呀？"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "明天也像男子汉大丈夫一样守时吗？": "中文直译陷阱；「大丈夫」指“没问题”，无关男子汉。",
+                "明天几点有空呀？": "语境干扰；句中并未问具体几点，仅确认时间可否。",
+                "明天时间也没问题吗？": "「大丈夫」意为“没问题、不要紧”，并非“男子汉”。"
+              },
+              "feedback": "明日も時間は大丈夫ですか。\n明天时间也没问题吗？\n「大丈夫」意为“没问题、不要紧”，并非“男子汉”。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:d045f5f1835976b922d833c168b8835e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "大丈夫"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "この古い自転車で大丈夫ですか。",
+              "task": "选出整句的意思。",
+              "answer": "骑这辆旧自行车没问题吗？",
+              "choices": [
+                "骑这辆旧自行车没问题吗？",
+                "骑这辆旧自行车像男子汉大丈夫吗？",
+                "这辆旧自行车还可以卖掉吗？"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "骑这辆旧自行车像男子汉大丈夫吗？": "中文直译陷阱；「大丈夫」指“没问题、行得通”。",
+                "这辆旧自行车还可以卖掉吗？": "语境干扰；句中未提“卖”，只问骑它是否可行。",
+                "骑这辆旧自行车没问题吗？": "「〜で大丈夫ですか」确认“用……没问题吗”。"
+              },
+              "feedback": "この古い自転車で大丈夫ですか。\n骑这辆旧自行车没问题吗？\n「〜で大丈夫ですか」确认“用……没问题吗”。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:99ad60bd20542faf354e17ac07ffe05b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "大丈夫"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "vocab_recall": [
@@ -1150,6 +1238,193 @@
                   }
                 ],
                 "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "没问题；没关系",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "大丈夫",
+              "accepted_answers": [
+                "大丈夫",
+                "だいじょうぶ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "大丈夫（だいじょうぶ）\nな形容词。读「だいじょうぶ」，与中文“大丈夫”无关：「大丈夫です」表示“没问题、不要紧”，「大丈夫ですか」用来问候“你还好吗”，修饰名词用「大丈夫な＋名词」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:e8e267421e867e3c25da717463857272",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "没问题；没关系"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "没问题；没关系",
+              "choices": [
+                "没问题；没关系",
+                "热；物体温度高",
+                "早；时间早",
+                "快；速度快"
+              ],
+              "feedback": "我没事。\nな形容词。读「だいじょうぶ」，与中文“大丈夫”无关：「大丈夫です」表示“没问题、不要紧”，「大丈夫ですか」用来问候“你还好吗”，修饰名词用「大丈夫な＋名词」。",
+              "audio_text": "だいじょうぶ",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "没问题；没关系": "录音播放的是「大丈夫（だいじょうぶ）」，在本课中意为「没问题；没关系」。",
+                "热；物体温度高": "「热；物体温度高」在日语里读作「熱い（あつい）」，不是录音播放的「だいじょうぶ」。",
+                "早；时间早": "「早；时间早」在日语里读作「早い（はやい）」，不是录音播放的「だいじょうぶ」。",
+                "快；速度快": "「快；速度快」在日语里读作「速い（はやい）」，不是录音播放的「だいじょうぶ」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:844e8f03057c8c1614e006bebae685b8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "没问题；没关系",
+              "choices": [
+                "没问题；没关系",
+                "热；物体温度高",
+                "早；时间早",
+                "快；速度快"
+              ],
+              "feedback": "我没事。\nな形容词。读「だいじょうぶ」，与中文“大丈夫”无关：「大丈夫です」表示“没问题、不要紧”，「大丈夫ですか」用来问候“你还好吗”，修饰名词用「大丈夫な＋名词」。",
+              "audio_text": "だいじょうぶ",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:844e8f03057c8c1614e006bebae685b8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "大丈夫",
+              "task": "本课义项：没问题；没关系。写出本课所学的假名读法。",
+              "answer": "だいじょうぶ",
+              "accepted_answers": [
+                "だいじょうぶ"
+              ],
+              "alternative_answers": [
+                "だいじょぶ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "大丈夫：だいじょうぶ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:7ed52af3fc2914389c8851b188d26801",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "大丈夫"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "明日でも大丈夫ですか。",
+              "task": "只写句中「大丈夫」在本课中的假名读法，不必写整句。",
+              "answer": "だいじょうぶ",
+              "accepted_answers": [
+                "だいじょうぶ"
+              ],
+              "alternative_answers": [
+                "だいじょぶ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "大丈夫：だいじょうぶ。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:89717c8f3f77523ed1382772b44965a9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "大丈夫"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:question:ka",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1"
@@ -1282,6 +1557,33 @@
           },
           "6b1c612455cabf533c8f49345d4514c4e4ef18891ec9a9325695f2aa216e96c4": {
             "background_glosses": []
+          },
+          "b2e73b546f81d5f815d550cbd6227a28bb0cc19c7f2407ef0c335efd6aee0567": {
+            "background_glosses": []
+          },
+          "34118eaa1c7c2216cb1a040a539d3a377511313b738a59befb3e31b8954e0653": {
+            "background_glosses": []
+          },
+          "999acc94659484a5499e53dd1e9d99f67fe23221f01d1fcf48a06e096be8d2ea": {
+            "background_glosses": []
+          },
+          "4f82f34b197d53e91f2005bd79e98e4341eb185c7be5b689b1da54a9248438ab": {
+            "background_glosses": []
+          },
+          "db4192ff57a1cee28d0949309e9fcea9d5d5be2fe2badd490196ec80fe11dafa": {
+            "background_glosses": []
+          },
+          "ef9577aadaca6bb2c8134e863007de3220c31589217e2df4e694f28751a2719c": {
+            "background_glosses": []
+          },
+          "a82a36e7a23d4b75d260ed995e6d6891a70c1ae7f7311a9d1edbf66475679d2b": {
+            "background_glosses": [],
+            "option_notes": {
+              "没问题；没关系": "录音播放的是「大丈夫（だいじょうぶ）」，在本课中意为「没问题；没关系」。",
+              "热；物体温度高": "在日语里读作「熱い（あつい）」，不是录音播放的「だいじょうぶ」。",
+              "早；时间早": "在日语里读作「早い（はやい）」，不是录音播放的「だいじょうぶ」。",
+              "快；速度快": "在日语里读作「速い（はやい）」，不是录音播放的「だいじょうぶ」。"
+            }
           }
         },
         "history": {

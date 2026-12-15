@@ -219,6 +219,56 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "店で五十えんを出しました。",
+              "task": "选出标记词的写法。",
+              "answer": "円",
+              "choices": [
+                "円",
+                "人",
+                "本",
+                "駅"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "option_notes": {
+                "円": "正确：句中「五十えん」的「えん」写作「円」（日元）。",
+                "人": "「人」单字作名词读「ひと」（接数词表人数时读「五十人（…にん）」，不能按「ひと」直拼，且只用于数人），不是「えん」（円）的写法。",
+                "本": "「本」作名词“书”读「ほん」（不能把“书”义直接拼在数词「五十」后；作细长物量词时另有「ほん／ぼん／ぽん」音变），不是「えん」（円）的写法。",
+                "駅": "「駅」读作「えき」（名词“车站”，不能直接接在数词「五十」后充当量词），不是「えん」（円）的写法。"
+              },
+              "feedback": "店で五十円を出しました。\n在店里拿出了五十日元。\nえん 写作「円」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:e69937cac5d0cba384cb877a0f72c5fd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "えん"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
             }
           ],
           "vocab_usage": [
@@ -703,6 +753,39 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "百円のパンを買いました。",
+              "task": "「円」在本课中的意思是？",
+              "answer": "日元",
+              "choices": [
+                "日元",
+                "美元",
+                "港元；港币",
+                "价格；价钱"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "readings": {
+                "円": "えん"
+              },
+              "feedback": "我买了一个一百日元的面包。\n名词。「円」读“えん”是日本货币单位，放在数字后面，如「百円」读“ひゃくえん”、「千円」读“せんえん”、「一万円」读“いちまんえん”；「四円」读“よえん”，问价钱说「いくらですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:d2ae2058e170595fad3b9c36dcfbebfd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 2,
+                    "quote": "円"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -819,6 +902,222 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "円",
+              "task": "本课义项：日元。写出本课所学的假名读法。",
+              "answer": "えん",
+              "accepted_answers": [
+                "えん"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "円：えん。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:c4c0cf529c6fe7a966a28b29af4d5e69",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "円"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "百円のパンを買いました。",
+              "task": "只写句中「円」在本课中的假名读法，不必写整句。",
+              "answer": "えん",
+              "accepted_answers": [
+                "えん"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "円：えん。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:da3153010bf0d8c9ba231aa729837471",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 2,
+                    "quote": "円"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "日元",
+              "choices": [
+                "日元",
+                "深切地；痛感",
+                "一起；共同",
+                "立刻；马上"
+              ],
+              "feedback": "这本书五百日元。\n名词。「円」读“えん”是日本货币单位，放在数字后面，如「百円」读“ひゃくえん”、「千円」读“せんえん”、「一万円」读“いちまんえん”；「四円」读“よえん”，问价钱说「いくらですか」。",
+              "audio_text": "えん",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "日元": "录音播放的是「円（えん）」，在本课中意为「日元」。",
+                "深切地；痛感": "「深切地；痛感」在日语里读作「つくづく」，不是录音播放的「えん」。",
+                "一起；共同": "「一起；共同」在日语里读作「ともに」，不是录音播放的「えん」。",
+                "立刻；马上": "「立刻；马上」在日语里读作「早速（さっそく）」，不是录音播放的「えん」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:9fb651c06887899ab7d1263114f9bd2b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "日元",
+              "choices": [
+                "日元",
+                "深切地；痛感",
+                "一起；共同",
+                "立刻；马上"
+              ],
+              "feedback": "这本书五百日元。\n名词。「円」读“えん”是日本货币单位，放在数字后面，如「百円」读“ひゃくえん”、「千円」读“せんえん”、「一万円」读“いちまんえん”；「四円」读“よえん”，问价钱说「いくらですか」。",
+              "audio_text": "えん",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:9fb651c06887899ab7d1263114f9bd2b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "prompt": "日元",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "円",
+              "accepted_answers": [
+                "円",
+                "えん"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "円（えん）\n名词。「円」读“えん”是日本货币单位，放在数字后面，如「百円」读“ひゃくえん”、「千円」读“せんえん”、「一万円」读“いちまんえん”；「四円」读“よえん”，问价钱说「いくらですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:f02d3acdc11daef15f99970aa2d60fbf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "日元"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "日元\n我买了一个一百日元的面包。",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "円",
+              "accepted_answers": [
+                "円",
+                "えん"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "円（えん）\n名词。「円」读“えん”是日本货币单位，放在数字后面，如「百円」读“ひゃくえん”、「千円」读“せんえん”、「一万円」读“いちまんえん”；「四円」读“よえん”，问价钱说「いくらですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:a9164eb10b414869b629576293dc920f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "日元"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -826,29 +1125,41 @@
           "47bb904881319f071b7431569ffec5029dc68b4d465b45d503ba76d1e6bd2ce9": {
             "background_glosses": [],
             "option_notes": {
-              "冊": "「冊」读作「さつ」（册；本），不是「えん」的写法。",
-              "万": "「万」读作「まん」（万），不是「えん」的写法。",
-              "円": "正确：句中「えん」写作「円」（日元）。",
-              "番": "「番」读作「ばん」（…号），不是「えん」的写法。"
+              "冊": "「冊」读作「さつ」（数书籍本册的量词“册/本”（接一/八/十有「いっさつ」等促音变）），不表示本句的「えん」（円）。",
+              "万": "「万」读作「まん」（数位单位“万”），不表示本句的「えん」（円）。",
+              "円": "正确：句中「百五十えん」的「えん」写作「円」（日元）。",
+              "番": "「番」读作「ばん」（顺序编号单位“…号”），不表示本句的「えん」（円）。"
             }
           },
           "7842f76c136b45293fb56e7a7124d173cdfd690d76f91a21e05360b7969116ee": {
             "background_glosses": [],
             "option_notes": {
-              "冊": "「冊」读作「さつ」（册；本），不是「えん」的写法。",
-              "万": "「万」读作「まん」（万），不是「えん」的写法。",
-              "円": "正确：句中「えん」写作「円」（日元）。",
-              "番": "「番」读作「ばん」（…号），不是「えん」的写法。"
+              "冊": "「冊」读作「さつ」（数书籍本册的量词“册/本”（接一/八/十有「いっさつ」等促音变）），不表示本句的「えん」（円）。",
+              "万": "「万」读作「まん」（数位单位“万”），不表示本句的「えん」（円）。",
+              "円": "正确：句中「八百えん」的「えん」写作「円」（日元）。",
+              "番": "「番」读作「ばん」（顺序编号单位“…号”），不表示本句的「えん」（円）。"
             }
           },
           "1abc3bab9f184d439b083a69394691fd4ee0eec5eec3779da4f12b4001733ee7": {
             "background_glosses": []
           },
           "c6b1477c89d8b4c71e3b446fe0516e31a372b89d4e12292bc5565eb095a05649": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "日元": "这本书五百日元。 名词。「円」读“えん”是日本货币单位，放在数字后面，如「百円」读“ひゃくえん”、「千円」读“せんえん”、「一万円」读“いちまんえん”；「四円」读“よえん”，问价钱说「いくらですか」。",
+              "美元": "日语是外来语「ドル」，日语汉字「円（えん）」专指日本货币“日元”。",
+              "欧元": "日语是外来语「ユーロ」，「円（えん）」专指日元。",
+              "韩元": "日语是外来语「ウォン」，「円（えん）」专指日元。"
+            }
           },
           "0458c0ced8430509b4bac8fad37365bfd83cf46e2a0ed0f1cf5ff8e581a72d2e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "日元": "我买了一个一百日元的面包。 名词。「円」读“えん”是日本货币单位，放在数字后面，如「百円」读“ひゃくえん”、「千円」读“せんえん”、「一万円」读“いちまんえん”；「四円」读“よえん”，问价钱说「いくらですか」。",
+              "美元": "日语是外来语「ドル」，日语汉字「円（えん）」专指日本货币“日元”。",
+              "港元；港币": "日语说「香港（ホンコン）ドル」，「円（えん）」专指日元。",
+              "价格；价钱": "在日语里通常说「値段（ねだん）」，不是本句中的「円（えん）」。"
+            }
           },
           "4e8bf8c094d95eedfcafa6c3b2952e2a0a72d857ef4610385034e99e02496330": {
             "background_glosses": []
@@ -894,6 +1205,48 @@
           },
           "c962a3c94a0a33865bb4fce6491405af76cb419bf946ced3651e7d9a5d6a3985": {
             "background_glosses": []
+          },
+          "8cb1449d816f94d96f34613729b365f79e7739021e4d5323f1e23f172c35677b": {
+            "background_glosses": [],
+            "option_notes": {
+              "円": "正确：句中「五十えん」的「えん」写作「円」（日元）。",
+              "人": "「人」单字作名词读「ひと」（接数词表人数时读「五十人（…にん）」，不能按「ひと」直拼，且只用于数人），不是「えん」（円）的写法。",
+              "本": "「本」作名词“书”读「ほん」（不能把“书”义直接拼在数词「五十」后；作细长物量词时另有「ほん／ぼん／ぽん」音变），不是「えん」（円）的写法。",
+              "駅": "「駅」读作「えき」（名词“车站”，不能直接接在数词「五十」后充当量词），不是「えん」（円）的写法。"
+            }
+          },
+          "5ac21c80964bd14cfce4bdd592950b1f675ca2585350289d93b62e113093d8f7": {
+            "background_glosses": []
+          },
+          "8c7cb7f3dd8ee5e952e7949f61c0bd28e2fa21c8972c0ad5dba49c9eba1b3410": {
+            "background_glosses": []
+          },
+          "7ac06e9aa4209d9f4f97f7170c9339f29df0ca5654b6540bbe92b853bad514b5": {
+            "background_glosses": []
+          },
+          "23a957cfac9913b84a84a2405168cb5613a49054f28f156fe62448c51100916c": {
+            "background_glosses": []
+          },
+          "027790939cc04088be5311e544343a21ab6ad3c8716b6c74cd233148f87c9f92": {
+            "background_glosses": []
+          },
+          "b3d91e5335f4f2f0fb1e8c2f5fe7cbb3542dc06e93b3722b8d5e491e9d752b1c": {
+            "background_glosses": [],
+            "option_notes": {
+              "日元": "录音播放的是「円（えん）」，在本课中意为「日元」。",
+              "深切地；痛感": "在日语里读作「つくづく」，不是录音播放的「えん」。",
+              "一起；共同": "在日语里读作「ともに」，不是录音播放的「えん」。",
+              "立刻；马上": "在日语里读作「早速（さっそく）」，不是录音播放的「えん」。"
+            }
+          },
+          "71d4f87923940b898c77f51aa279c3b856feb1d6d45676f8f3f009c9a59e0db8": {
+            "background_glosses": [],
+            "option_notes": {
+              "日元": "我买了一个一百日元的面包。 名词。「円」读“えん”是日本货币单位，放在数字后面，如「百円」读“ひゃくえん”、「千円」读“せんえん”、「一万円」读“いちまんえん”；「四円」读“よえん”，问价钱说「いくらですか」。",
+              "美元": "日语是外来语「ドル」，日语汉字「円（えん）」专指日本货币“日元”。",
+              "港元；港币": "日语说「香港（ホンコン）ドル」，「円（えん）」专指日元。",
+              "价格；价钱": "在日语里通常说「値段（ねだん）」，不是本句中的「円（えん）」。"
+            }
           }
         }
       }

@@ -2299,6 +2299,45 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "時間が（　）、明日も家へ来てください。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "あれば",
+              "choices": [
+                "あれば",
+                "あるば",
+                "あったのに"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "時間があれば、明日も家へ来てください。\n如果有时间的话，明天也请来家里。\n五段动词「ある」的ば形是将词尾「る」变为え段「れ」加「ば」作「あれば」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2117c44e79480ba3cd941c3f4b2d0561",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -4039,10 +4078,20 @@
             }
           },
           "499de238d48ac1250c4f4e5c8f6efa2d3a006f1e944c4bee0a9e513ded80f50b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "歩けば": "歩く→歩け＋ば：「歩けば」（句意：沿这条路走，就到车站。）。",
+              "歩かなければ": "意思相反，「歩いたのに」是过去的转折，接不上“会到车站”。",
+              "歩いたのに": "「歩かなければ」意思相反，「歩いたのに」是过去的转折，接不上“会到车站”。"
+            }
           },
           "f3b0248c37ff59ae1269d503419a46def28d876efce0e4078721368128098e35": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "なければ": "「ない」→「なければ」：没有鸡蛋是“做不了”的条件（句意：没有鸡蛋的话，这个蛋糕做不了。）。",
+              "あれば": "意思相反，「なくても」表示让步，不合句意。",
+              "なくても": "「あれば」意思相反，「なくても」表示让步，不合句意。"
+            }
           },
           "5f5cd91a3427e1d02886498020a980fb2dd5f351c7c3c37475a45110d4e088be": {
             "background_glosses": []
@@ -4063,7 +4112,12 @@
             "background_glosses": []
           },
           "ad24e4f69e6a88964799a0a75d2fc6e6f838b42b80116259c4f21bf6fbd4877c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "高くなければ": "A：药吃了，可还有点发烧（句意：B：熱が高くなければ、大丈夫です。）。",
+              "高ければ": "意思相反，「高かったのに」是过去的转折。",
+              "高かったのに": "「高ければ」意思相反，「高かったのに」是过去的转折。"
+            }
           },
           "18802da951d2e2d17ba47dc4c694f16899a46ea4605f8ae66e9028e8f53898c0": {
             "background_glosses": []
@@ -4075,13 +4129,23 @@
             "background_glosses": []
           },
           "79421c8394030ea4532d9f31c1bd51b78265d61a0cb170f99b999428415c7aeb": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "辛ければ": "辛い→「辛ければ」（句意：菜要是辣，孩子就不吃。）。",
+              "辛くなければ": "变成“不辣就不吃”，意思相反，「辛かったのに」是过去的转折。",
+              "辛かったのに": "「辛くなければ」变成“不辣就不吃”，意思相反，「辛かったのに」是过去的转折。"
+            }
           },
           "99c9a39a727afa0408819942015b9b09bc7adeadd0807e8bcaa673e8ce7ce7c2": {
             "background_glosses": []
           },
           "87012a2496bc04a469eb61349a566f5f2479454ebf2ee312d42aefde183e9dc7": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "行けば": "A：医院远吗？B：不远（句意：B：いいえ。あの橋まで行けば、見えます。）。",
+              "行かなければ": "意思相反，「行ったのに」是过去的转折。",
+              "行ったのに": "「行かなければ」意思相反，「行ったのに」是过去的转折。"
+            }
           },
           "dc0595004b5e9daa42d28deea7625c00acd9a586734b56e55567c030a32ae6fb": {
             "background_glosses": []
@@ -4132,10 +4196,20 @@
             "background_glosses": []
           },
           "5702e2300d057092037eb698f76ed17a7ac1dc47d1e09f6dc5a039cf0393e744": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "安ければ": "い形容词变条件形时要去掉词尾「い」再加「ければ」，「安い」变成「安ければ」（句意：便宜的话就买。）。",
+              "安いれば": "保留了「い」直接加「れば」，「安くれば」误用「く」接「れば」，日语中都不存在这两种变形。",
+              "安くれば": "「安いれば」保留了「い」直接加「れば」，「安くれば」误用「く」接「れば」，日语中都不存在这两种变形。"
+            }
           },
           "ec33f914f7cd440e1a06d769490521d0186b238f21fc0e261605e706ff3bbdc5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "あれば": "五段动词「ある」把词尾「る」变成え段「れ」再加「ば」，构成条件形「あれば」，表示“有钱的话”（句意：有钱的话就去旅行。）。",
+              "あるば": "把辞书形直接加「ば」，是不存在的错误变形。",
+              "あった": "过去形「あった」用于结句或修饰名词，不能单独作条件连接后句。"
+            }
           },
           "bae7a254c9295b25e6bdd253e29060d99f31584cee893e78a747afb4fefd0f54": {
             "background_glosses": []
@@ -4145,6 +4219,14 @@
           },
           "723c0d59274cffc6ca9e2083147db06c575d9c29bcc790c4849a1a07e6ed45c2": {
             "background_glosses": []
+          },
+          "16a7d9581b3bc70d736755c5893b3d85f71057e9f0102179386afed9963c3c8b": {
+            "background_glosses": [],
+            "option_notes": {
+              "あれば": "五段动词「ある」将词尾「る」变为「れ」接「ば」，表示“如果有时间的话”这一假定条件。",
+              "あるば": "五段动词原形不能直接接「ば」，须先变为え段假名「れ」。",
+              "あったのに": "表示既成事实与预期相反的遗憾转折，后面不能接请求句「来てください」。"
+            }
           }
         }
       }

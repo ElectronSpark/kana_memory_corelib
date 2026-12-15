@@ -1981,6 +1981,115 @@
               "known_wrong": [
                 "起きます"
               ]
+            },
+            {
+              "prompt": "食べる → （　）",
+              "task": "补全句子：把一段动词改为て形",
+              "answer": "食べて",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "一段动词「食べる」去「る」加「て」，变为「食べて」。",
+              "accepted_answers": [
+                "食べて",
+                "たべて"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:342cf059195cfa489456611e09837c71",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "食べる"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:groups"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "勉強する → （　）",
+              "task": "补全句子：改为て形（写完整词形）",
+              "answer": "勉強して",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "する的て形是して，所以是勉強して。",
+              "accepted_answers": [
+                "勉強して",
+                "べんきょうして"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:cf333dfd9c41a5b01275d2dcf52b6456",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "勉強する"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:groups"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "教室で名前を確認します。本を読みます。",
+              "task": "用て形连接两句，把「確認します」改为て形；只写改后的部分。",
+              "answer": "確認して",
+              "accepted_answers": [
+                "確認して",
+                "かくにんして"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "教室で名前を確認して、本を読みます。\n在教室核对名字，然后读书。\nする→して：確認します→確認して。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:05e5e44f4e3b5da6265b1ef420e44a96",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 19,
+                    "quote": "教室で名前を確認します。本を読みます。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1205900:かくにん:jmdict:1205900:sense:1",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              },
+              "known_wrong": [
+                "確認します"
+              ]
             }
           ],
           "grammar_cloze": [
@@ -6635,7 +6744,13 @@
             }
           },
           "a58a07a7ae6dfe2a91a82cbbaeea28f0a6b9a761b4cf2970c8f3c147c1f91b1d": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "来る": "是不规则动词，て形是「来て（きて）」；聞く是きいて，切る是きって，消える是きえて。（句意：昨天朋友来家里，看了书）。",
+              "聞く": "与原文信息不符：原句意为「昨天朋友来家里，看了书」，由句中「きて」可知正确内容应为「来る」。",
+              "切る": "与原文信息不符：原句意为「昨天朋友来家里，看了书」，由句中「きて」可知正确内容应为「来る」。",
+              "消える": "与原文信息不符：原句意为「昨天朋友来家里，看了书」，由句中「きて」可知正确内容应为「来る」。"
+            }
           },
           "a67e93ef5752f4b2eb5dbc2594a7bfeeeff06506edf530c736277b5709312a56": {
             "background_glosses": [],
@@ -6743,16 +6858,34 @@
             }
           },
           "0979cecaee8a4bb8a35a4030f9a1deb1449f018f020e176b77f6d3fccbb0ab46": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "いる": "「いて」是一段动词「いる」的て形；「ある」是五段动词，て形是あって；言う、行く的て形都读いって。",
+              "ある": "是五段动词，て形是あって。",
+              "言う": "与原文信息不符：原句意为「构成一段或不规则动词的て形」，由句中「いて」可知正确内容应为「いる」。",
+              "行く": "与原文信息不符：原句意为「构成一段或不规则动词的て形」，由句中「いて」可知正确内容应为「いる」。"
+            }
           },
           "d0fe642254480e0e6ab26a4581e13673a084dfb015abbc3c7a4be462b8c17b9f": {
             "background_glosses": []
           },
           "2b73d07df42f67670b553a45c9409c6ed6ef5c24253ebd4bde6226eef8d5958a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "借りる": "是一段动词：借りる→借りて。帰る、入る、切る虽然也以る结尾，却是五段动词，る要变促音：帰って、入って、切って。（句意：借 回去 进入 切）。",
+              "帰る": "与原文信息不符：原句意为「借 回去 进入 切」，由本课语法（一段・不规则动词：て形）可知正确内容应为「借りる」。",
+              "入る": "与原文信息不符：原句意为「借 回去 进入 切」，由本课语法（一段・不规则动词：て形）可知正确内容应为「借りる」。",
+              "切る": "与原文信息不符：原句意为「借 回去 进入 切」，由本课语法（一段・不规则动词：て形）可知正确内容应为「借りる」。"
+            }
           },
           "37f1f446bdc76120793d42f7cb6e619ccbcbcaf473a59dd3cf85757ced182a31": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "着て": "穿衣服用一段动词「着る」，去る加て：「着て」（句意：因为冷，爸爸穿上毛衣到院子里去了。）。",
+              "切って": "是五段「切る」（切），「着いて」是「着く」（到达），「来て」是「来る」，意思都不对。",
+              "着いて": "「切って」是五段「切る」（切），「着いて」是「着く」（到达），「来て」是「来る」，意思都不对。",
+              "来て": "「切って」是五段「切る」（切），「着いて」是「着く」（到达），「来て」是「来る」，意思都不对。"
+            }
           },
           "2361ae0e92c08acdacf54f1940469424d632cc828a3a1c5212538cb03f46b27a": {
             "background_glosses": []
@@ -6902,7 +7035,13 @@
             "background_glosses": []
           },
           "2841903d89c36e113596fb7ace21822cc979aac9247b63bbc562917530f33d07": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "出る": "「でて」是一段动词「出る」（出去）的て形：去る加て。同一个汉字的「出す」（拿出）是す结尾的五段动词，て形是「だして」；「出かける」的て形是「でかけて」，「寝る」是「ねて」。（句意：父亲每天早上出了家门，走到车站）。",
+              "出す": "同一个汉字的「出す」（拿出）是す结尾的五段动词，て形是「だして」。",
+              "出かける": "て形是「でかけて」，「寝る」是「ねて」。",
+              "寝る": "「出かける」的て形是「でかけて」，「寝る」是「ねて」。"
+            }
           },
           "4e43b6e5d36b4988b0fd61686f2fe3c743949acc09828fe2a5cf18b7d19f18ae": {
             "background_glosses": []
@@ -6917,28 +7056,69 @@
             "background_glosses": []
           },
           "85995cf0367719237392207c85bb31a091b91aa098b6ec7d8785f308071ac6eb": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "いて": "有生命的人“在某处”用一段动词「いる」，句中连接后续动作要去掉「る」加「て」变为「いて」（句意：爸爸从早上起就在大学，做了说明。）。",
+              "あって": "是「ある」的て形，用于无生命的物品或事件，不能用于「父」（人）。",
+              "いる": "有生命的人“在某处”用一段动词「いる」，句中连接后续动作要去掉「る」加「て」变为「いて」。",
+              "いました": "「いる」（辞书形）和「いました」（礼貌过去形）都是结句形式，不能直接在句中连后项。"
+            }
           },
           "0327535cd32556e882e2af4f5b97a00cdfd718c6e404c4b1ed4f85d30176d5d1": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "確認して": "句中按顺序连接两个动作要用て形，不规则动词「確認する」把「する」变为「して」，即「確認して」（句意：在车站核对了车票，然后坐电车去了大学。）。",
+              "確認します": "（礼貌非过去形）和「確認する」（辞书形）都是结句形式，不能直接加逗号在句中连接下一个动作。",
+              "確認する": "句中按顺序连接两个动作要用て形，不规则动词「確認する」把「する」变为「して」，即「確認して」。"
+            }
           },
           "916c6dcf4b91f9101c119f41f6e318476a87a2fc34aa2aa8ba1b759ec1b926d5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "見て": "A：看过地图了吗？B：在家看了，然后去的车站（句意：B：家で見て、駅へ行きました。）。",
+              "見ます": "（礼貌非过去形）和「見る」（辞书形）都是结句形式，不能直接在句中连接后一个动作。",
+              "見る": "是一段动词，去掉「る」加「て」构成「見て」，在句中连接先后动作“先看地图、再去车站”。"
+            }
           },
           "e55f29213f294a9ee0bf00f0e66bbc80694a15583a1fe23cff3163cc23ef0e62": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "寝て": "A：田中在做什么？B：正在房间里睡觉呢（句意：B：部屋で寝ています。）。",
+              "寝ます": "（礼貌形）和「寝る」（辞书形）都不能直接接辅助动词「います」。",
+              "寝る": "一段动词「寝る」去「る」加「て」变为「寝て」。"
+            }
           },
           "5d06f1db46eb0ce09695b944b389c984f404367b583a7612a5a335247498ccbb": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "見て": "「見る」是一段动词，直接去掉词尾「る」接「て」变成「見て」，在句中连接先后动作（句意：在店里看了看包，然后回家了。）。",
+              "見って": "误把一段动词按五段「る→って」促音变处理，「見んで」误套用了「ぬ・ぶ・む→んで」拨音变，日语里都不存在这两种变形。",
+              "見んで": "「見って」误把一段动词按五段「る→って」促音变处理，「見んで」误套用了「ぬ・ぶ・む→んで」拨音变，日语里都不存在这两种变形。"
+            }
           },
           "c7ee40b389b14e9f43302b91af28b70fd9b4f3f1dbd0f77fc5ed6a8da4ba72a2": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "開けて": "「〜てください」前接て形，「開ける」是一段动词，去掉「る」直接加「て」变为「開けて」（句意：请打开窗户。）。",
+              "開けるて": "没有去掉词尾「る」就直接加「て」，「開けって」误加了五段动词的促音「っ」，两者都是不存在的错误变形。",
+              "開けって": "「開けるて」没有去掉词尾「る」就直接加「て」，「開けって」误加了五段动词的促音「っ」，两者都是不存在的错误变形。"
+            }
           },
           "575fcc9733cde802c51ee23dae96821dc932760dc721eed104110538c0ba5898": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "して": "「〜てください」前接て形，不规则动词「する」的て形固定是「して」（与「練習」合为「練習して」）（句意：请在这里练习。）。",
+              "するて": "把辞书形直接加「て」，「しって」给「する」误加了促音「っ」，都不是「する」的て形，属于错误变形。",
+              "しって": "「するて」把辞书形直接加「て」，「しって」给「する」误加了促音「っ」，都不是「する」的て形，属于错误变形。"
+            }
           },
           "f70381faf7f0e4d63887695fb2c4ad6db7967377d7577d58497ee6470a66c1bd": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "食べて": "「食べる」是一段动词，去掉「る」直接接「て」变为「食べて」，用来连接先后两个动作（句意：早上吃了面包，然后去车站。）。",
+              "食べって": "误加了五段动词的促音「っ」，「食べいて」误套用了「く→いて」音变，日语中都不存在这两种变形。",
+              "食べいて": "「食べって」误加了五段动词的促音「っ」，「食べいて」误套用了「く→いて」音变，日语中都不存在这两种变形。"
+            }
           },
           "aeedfefc103d7b34b98e71f07e825e5025124dba30f5f004cd2a644432b31673": {
             "background_glosses": []
@@ -6965,6 +7145,15 @@
             "background_glosses": []
           },
           "da163d995224a18d3aa641d5c0fae581bd83f418fc5d7335d6ac4b167cd2f822": {
+            "background_glosses": []
+          },
+          "a4d2ddf9a74d2ad02b26772a12030cbf223d95a561a42c89db87175204fbbc90": {
+            "background_glosses": []
+          },
+          "ff163c5253bd8aeb431fa51bb520d0d18e977e994f8da14c214e3386b3f6dbd8": {
+            "background_glosses": []
+          },
+          "5ee5b716777d3da82ff9ebd1f66e77aef5fd3bde0c281535f724255461a62840": {
             "background_glosses": []
           }
         },

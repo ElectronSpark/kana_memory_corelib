@@ -2215,6 +2215,77 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "l2a_u244_g"
               }
+            },
+            {
+              "prompt": "朝ご飯を食べてから、学校へ行きました。",
+              "task": "把「食べてから」改为“没吃就……”的ない形＋で（用假名），只写改后的部分。",
+              "answer": "たべないで",
+              "accepted_answers": [
+                "たべないで",
+                "食べないで"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "朝ご飯を食べないで、学校へ行きました。\n没吃早饭就去学校了。\n二类动词「食べる」的ない形「食べない」加「で」即「食べないで」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:ca24f6b3075ace0e15364952d2d6e127",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 9,
+                    "quote": "食べてから"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "l2a_u244_g"
+              }
+            },
+            {
+              "prompt": "今朝は薬を飲んでから、家を出ました。",
+              "task": "把「飲んでから」改为“没喝就……”的ない形＋で（用假名），只写改后的部分。",
+              "answer": "のまないで",
+              "accepted_answers": [
+                "のまないで",
+                "飲まないで"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "今朝は薬を飲まないで、家を出ました。\n今天早上没吃药就出了家门。\n一类动词「飲む」词尾「む」变「ま」加「ないで」为「飲まないで」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:1fe82e7d00a38c4a7b2c164655f41dbd",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "飲んでから"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u244_g"
+              }
             }
           ],
           "grammar_reorder": [
@@ -2941,6 +3012,104 @@
                 "今日はかさを持たないで、家を出ました",
                 "今日はかさを持たないで家を出ました",
                 "きょうはかさをもたないで、いえをでました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今日はかさを持たない、家を出ました。"
+              ],
+              "feedback": "今日は傘を持たないで、家を出ました。\n今天没带伞就出了门。\n「ない形」后面接动作必须加助词「で」变成「持たないで」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:08949f2526a588adaa33493038bd4fd8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "quote": "持たない、"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:sequence:naide"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u244_g"
+              }
+            },
+            {
+              "prompt": "今はテレビを見ないでください、寝ます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今はテレビを見ないで、寝ます",
+              "accepted_answers": [
+                "今はテレビを見ないで、寝ます",
+                "いまはテレビをみないでねます",
+                "今はテレビを見ないで寝ます",
+                "いまはテレビをみないで、ねます",
+                "いまはてれびをみないで、ねます",
+                "いまはてれびをみないでねます",
+                "今はテレビをみないで、寝ます",
+                "今はテレビをみないで寝ます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "今はテレビを見ないでください、寝ます。"
+              ],
+              "feedback": "今はテレビを見ないで、寝ます。\n现在不看电视，直接睡觉。\n句中连接两个动作须用「見ないで」，不能夹入句末请求「見ないでください」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:c668194db4309cd7b39b674f4495a63d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 15,
+                    "quote": "見ないでください、"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:sequence:naide"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u244_g"
+              }
+            },
+            {
+              "prompt": "今日はかさを持たない、家を出ました。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "今日はかさを持たないで、家を出ました",
+              "accepted_answers": [
+                "今日はかさを持たないで、家を出ました",
+                "きょうはかさをもたないでいえをでました",
+                "今日は傘を持たないで、家を出ました",
+                "今日は傘を持たないで家を出ました",
+                "今日はかさを持たないで家を出ました",
+                "きょうはかさをもたないで、いえをでました",
+                "今日はかさをもたないで、家を出ました",
+                "今日はかさをもたないで家を出ました"
               ],
               "choices": [],
               "input_mode": "text",
@@ -4615,6 +4784,18 @@
             "background_glosses": []
           },
           "e184093510c8081a1cb79c38ee6ac4b913406a42c36ad7320cda3903c713e960": {
+            "background_glosses": []
+          },
+          "f9e297a3469ffa58a25e29940e0b8e79d329fbd63ad06e030b4f5fe43c02e49a": {
+            "background_glosses": []
+          },
+          "8b476d4691bdce724eef21798e42a87d6697514127e5f1b883e75b4354740ca2": {
+            "background_glosses": []
+          },
+          "867b732b9cebf0b254e0c2b7889e2b5df9327d0dea5ec4907371cef17873a9d9": {
+            "background_glosses": []
+          },
+          "926ab371c289a79b679cbb0e5c25a36b0bc72f83a6fa6715ec35883c8e764dc8": {
             "background_glosses": []
           }
         }

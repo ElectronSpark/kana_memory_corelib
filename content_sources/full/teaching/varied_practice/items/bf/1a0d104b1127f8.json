@@ -806,6 +806,48 @@
                 "reviewed": true,
                 "scenario_id": "campus_life"
               }
+            },
+            {
+              "prompt": "A：これ、鍵です。\nB：あ、（　）！",
+              "task": "文脈で選ぶ",
+              "answer": "ありがとう",
+              "choices": [
+                "ありがとう",
+                "おはよう",
+                "いいえ",
+                "違います"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：これ、鍵です。\nB：あ、ありがとう！\n朋友之间接过钥匙道谢时，用亲切随意的「ありがとう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:00a44d3dfd3a07f13791c365b9259b91",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:expression:chigaimasu",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1612820:おはよう:jmdict:1612820:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -929,6 +971,39 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "messages_online"
+              }
+            },
+            {
+              "prompt": "谢谢（随便）",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "ありがとう",
+              "accepted_answers": [
+                "ありがとう",
+                "ありがとう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "ありがとう（ありがとう）\n寒暄语。「ありがとう」表示“谢谢”，对家人朋友说；对老师、上司、店员要说「ありがとうございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:c2e793e53aec6317251a1aeee94a2caa",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "谢谢（随便）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -1251,6 +1326,126 @@
                 "reviewed": true,
                 "scenario_id": "campus_life"
               }
+            },
+            {
+              "prompt": "A：はい、プレゼント。\nB：わあ、ありがとう！",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "谢谢",
+              "choices": [
+                "谢谢",
+                "不用了",
+                "对不起",
+                "生日快乐"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：はい、プレゼント。\nB：わあ、ありがとう！\nA：给，礼物。B：哇，谢谢！\nありがとう 是朋友间的“谢谢”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:228fa5c24c6df74db59ac2e96088098c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 22,
+                    "quote": "ありがとう"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1116840:プレゼント:jmdict:1116840:sense:1",
+                  "word:jmdict:2087950:わあ:jmdict:2087950:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "party_gifts"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "谢谢（随便）",
+              "choices": [
+                "谢谢（随便）",
+                "几个；多少",
+                "首先；先",
+                "简直像；宛如"
+              ],
+              "feedback": "谢谢你的礼物。\n寒暄语。「ありがとう」表示“谢谢”，对家人朋友说；对老师、上司、店员要说「ありがとうございます」。",
+              "audio_text": "ありがとう",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "谢谢（随便）": "录音播放的是「ありがとう」，在本课中意为「谢谢（随便）」。",
+                "几个；多少": "「几个；多少」在日语里读作「いくつ」，不是录音播放的「ありがとう」。",
+                "首先；先": "「首先；先」在日语里读作「まず」，不是录音播放的「ありがとう」。",
+                "简直像；宛如": "「简直像；宛如」在日语里读作「まるで」，不是录音播放的「ありがとう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:170a0c0d3cac95f1999188d180e2228b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "谢谢（随便）",
+              "choices": [
+                "谢谢（随便）",
+                "几个；多少",
+                "首先；先",
+                "简直像；宛如"
+              ],
+              "feedback": "谢谢你的礼物。\n寒暄语。「ありがとう」表示“谢谢”，对家人朋友说；对老师、上司、店员要说「ありがとうございます」。",
+              "audio_text": "ありがとう",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:170a0c0d3cac95f1999188d180e2228b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1362,6 +1557,39 @@
           },
           "bbf15807fb6ef9f82599c03c420fcab10182f5b1cc630147a357a99c988b717d": {
             "background_glosses": []
+          },
+          "e80e1cde88d42eb4ea9dc18d449618776b0cc1e344aa7e5b4ea4bd9f68d10568": {
+            "background_glosses": []
+          },
+          "40b4c872a50f1dcb07aaefef365bedf01fe2b833c2b764b3eb77bba1acf25e07": {
+            "background_glosses": []
+          },
+          "4ef92f2cb6248617f886df239ea4e11efed49dfb1483067285e69e4efe2fdd75": {
+            "background_glosses": [],
+            "option_notes": {
+              "谢谢（随便）": "录音播放的是「ありがとう」，在本课中意为「谢谢（随便）」。",
+              "几个；多少": "在日语里读作「いくつ」，不是录音播放的「ありがとう」。",
+              "首先；先": "在日语里读作「まず」，不是录音播放的「ありがとう」。",
+              "简直像；宛如": "在日语里读作「まるで」，不是录音播放的「ありがとう」。"
+            }
+          },
+          "7777ceab8478ad6898c440dc16cc20ce211e1f1d601c08781b40dcd54519389c": {
+            "background_glosses": [],
+            "option_notes": {
+              "谢谢": "句中「ありがとう」是朋友之间随意的道谢用语，表示收到礼物后的“谢谢”。",
+              "不用了": "婉拒对方时常用「いいえ、結構です（けっこうです）」或「大丈夫です（だいじょうぶです）」，不是「ありがとう」。",
+              "对不起": "这是「ごめんなさい」等道歉用语的意思，与收到礼物表达感谢相反。",
+              "生日快乐": "祝贺生日应说「お誕生日おめでとう（おたんじょうびおめでとう）」，而「ありがとう」是寿星用来道谢的。"
+            }
+          },
+          "7b662370d53baedb6c56a48cbb018c1a05d7202b51c319c116b230c8f7bbf852": {
+            "background_glosses": [],
+            "option_notes": {
+              "ありがとう": "朋友、熟人之间接过物品时自然随意的道谢“谢谢”。",
+              "おはよう": "早晨打招呼的“早安”，不是道谢用语。",
+              "いいえ": "否定应答词“不”，不用于接过东西后致谢。",
+              "違います": "礼貌否定“不对”，与道谢语境相反。"
+            }
           }
         },
         "history": {

@@ -523,6 +523,100 @@
                 "reviewed": true,
                 "scenario_id": "dining"
               }
+            },
+            {
+              "prompt": "この料理は少し（　）です。",
+              "task": "填入表示“辣的”的本课单词。",
+              "answer": "辛い",
+              "choices": [
+                "辛い",
+                "静か",
+                "見る",
+                "勉強"
+              ],
+              "feedback": "この料理は少し辛いです。\n这道菜有点辣。",
+              "safe": false,
+              "option_notes": {
+                "静か": "意思是“安静”，用于形容环境声音，不能形容菜肴辣不辣。",
+                "見る": "意思是“看；观看”，是动词，不能用「少し〜です」作谓语形容味道。",
+                "勉強": "意思是“学习”，与「この料理は少し…」的味道描述不符。",
+                "辛い": "「辛い（からい）」表示“辣的”，填入句中正合“这道菜有点辣”的语境与搭配。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4d14595de45da711b408b55c001aea22",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1365850:からい:jmdict:1365850:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "（　）料理をよく食べます。",
+              "task": "填入表示“辣的”的本课单词。",
+              "answer": "辛い",
+              "choices": [
+                "辛い",
+                "旅行",
+                "質問",
+                "場所"
+              ],
+              "feedback": "辛い料理をよく食べます。\n我常吃辣的菜。",
+              "safe": false,
+              "option_notes": {
+                "旅行": "意思是“旅行”，名词不直接接名词说「旅行料理」。",
+                "質問": "意思是“提问；问题”，不能用来修饰「料理」表示辣菜。",
+                "場所": "意思是“地方；场所”，不能用于描述食物口味。",
+                "辛い": "「辛い（からい）」表示“辣的”，填入句中正合“我常吃辣的菜”的语境与搭配。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:cf3ca0dd6d757cddae80862027e43523",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1320760:しつもん:jmdict:1320760:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1365850:からい:jmdict:1365850:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_meaning": [
@@ -811,6 +905,45 @@
                 "reviewed": true,
                 "scenario_id": "dining"
               }
+            },
+            {
+              "prompt": "辛い料理をよく食べます。",
+              "task": "只写句中「辛い」在本课中的假名读法，不必写整句。",
+              "answer": "からい",
+              "accepted_answers": [
+                "からい"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "辛い：からい。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:e908910e9b176e3ae59a8a0a66130f86",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "辛い"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1365850:からい:jmdict:1365850:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -834,6 +967,82 @@
                     "start": 0,
                     "end": 2,
                     "quote": "辛い"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1365850:からい:jmdict:1365850:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "辣的",
+              "choices": [
+                "辣的",
+                "安静",
+                "看；观看",
+                "学习"
+              ],
+              "feedback": "这道菜有点辣。\nい形容词，读「からい」，意思为“辣的”。修饰名词直接接：「辛い料理」（辣的菜），句末「辛いです」，て形「辛くて」，否定「辛くない」，过去「辛かった」。",
+              "audio_text": "からい",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "辣的": "录音播放的是「辛い（からい）」，在本课中意为「辣的」。",
+                "安静": "「安静」在日语里读作「静か（しずか）」，不是录音播放的「からい」。",
+                "看；观看": "「看；观看」在日语里读作「見る（みる）」，不是录音播放的「からい」。",
+                "学习": "「学习」在日语里读作「勉強（べんきょう）」，不是录音播放的「からい」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:81b417e0c42abe4c36f0a5b7711a2ded",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1365850:からい:jmdict:1365850:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "辣的",
+              "choices": [
+                "辣的",
+                "安静",
+                "看；观看",
+                "学习"
+              ],
+              "feedback": "这道菜有点辣。\nい形容词，读「からい」，意思为“辣的”。修饰名词直接接：「辛い料理」（辣的菜），句末「辛いです」，て形「辛くて」，否定「辛くない」，过去「辛かった」。",
+              "audio_text": "からい",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:81b417e0c42abe4c36f0a5b7711a2ded",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -906,6 +1115,27 @@
           },
           "8846893b0aa5623c29949da4c23ecaab0da250ae18adb614bc566300e5141702": {
             "background_glosses": []
+          },
+          "ceeac321a06f2c3ee2c45b98a6618797e90c1b35949341fdd3c8a1c4a2c4e76b": {
+            "background_glosses": []
+          },
+          "dd8853dd0ba6bbce52f3f2cd9a7a216cb0d811c837ef1904589bc463a71ae1b3": {
+            "background_glosses": []
+          },
+          "77aa2c9288879774a8ffa4be82c2644a91085b5d3ec639d6ca50eacfc3963685": {
+            "background_glosses": []
+          },
+          "fd4891cd643b48e20646409cf51c9a07bb00a897ea11853da5cd163b9909039e": {
+            "background_glosses": []
+          },
+          "70d86077e6963a3a2ac2a1446121fd093d1b43f77d5d02c65ffc5b6b95562d7f": {
+            "background_glosses": [],
+            "option_notes": {
+              "辣的": "录音播放的是「辛い（からい）」，在本课中意为「辣的」。",
+              "安静": "在日语里读作「静か（しずか）」，不是录音播放的「からい」。",
+              "看；观看": "在日语里读作「見る（みる）」，不是录音播放的「からい」。",
+              "学习": "在日语里读作「勉強（べんきょう）」，不是录音播放的「からい」。"
+            }
           }
         },
         "history": {

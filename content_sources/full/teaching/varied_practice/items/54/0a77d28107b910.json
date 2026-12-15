@@ -779,6 +779,94 @@
                 "reviewed": true,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "彼も食べる？",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "吃",
+              "choices": [
+                "吃",
+                "去",
+                "来"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "吃": "「食べる」是“吃”，这里问他要不要也一起吃。",
+                "去": "“去”是「行く」，和「食べる」不是一个词。",
+                "来": "“来”是「来る」，读法和意思都和「食べる」不同。"
+              },
+              "feedback": "彼も食べる？\n他也吃吗？\n「食べる」＝吃，读作「たべる」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:5353307589993b88657ae5c965a6f2d8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "食べる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "A：田中さんは？\nB：田中さんも食べる。",
+              "task": "句中「食べる」对应本课的哪个意思？",
+              "answer": "吃",
+              "choices": [
+                "吃",
+                "来",
+                "去"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "吃": "「田中さんも食べる」＝田中也吃，「食べる」是“吃”。",
+                "来": "“来”要说「来る」，这里的词是「食べる」。",
+                "去": "“去”要说「行く」，这里的词是「食べる」。"
+              },
+              "feedback": "A：田中さんは？　B：田中さんも食べる。\nA：田中呢？　B：田中也吃。\n「食べる」＝吃；「も」表示也一样。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:085744c59cfbab600beb9accb5fca248",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "食べる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
             }
           ],
           "vocab_reading": [
@@ -994,6 +1082,75 @@
                 ],
                 "background_ids": [
                   "word:jmdict:1169870:のむ:jmdict:1169870:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "食べる",
+              "task": "本课义项：吃。写出本课所学的假名读法。",
+              "answer": "たべる",
+              "accepted_answers": [
+                "たべる"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "食べる：たべる。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:0d8bb99284d0dd0f6da548d27ee14d71",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "食べる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "私も食べる！",
+              "task": "只写句中「食べる」在本课中的假名读法，不必写整句。",
+              "answer": "たべる",
+              "accepted_answers": [
+                "たべる"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "食べる：たべる。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:9dd4aeb012426e81f7c02519a1bdc473",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "食べる"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
                 ],
                 "reviewed": true
               }
@@ -3867,6 +4024,115 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "吃",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "食べる",
+              "accepted_answers": [
+                "食べる",
+                "たべる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "食べる（たべる）\n一段他动词。食物用を：パンを食べる；礼貌形是食べます，て形是食べて。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:97cb38cbf6787b30498991131454a20a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "吃"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "吃",
+              "choices": [
+                "吃",
+                "烹饪；菜肴",
+                "中午",
+                "雨"
+              ],
+              "feedback": "我吃早饭。\n一段他动词。食物用を：パンを食べる；礼貌形是食べます，て形是食べて。",
+              "audio_text": "たべる",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "吃": "录音播放的是「食べる（たべる）」，在本课中意为「吃」。",
+                "烹饪；菜肴": "「烹饪；菜肴」在日语里读作「料理（りょうり）」，不是录音播放的「たべる」。",
+                "中午": "「中午」在日语里读作「昼（ひる）」，不是录音播放的「たべる」。",
+                "雨": "「雨」在日语里读作「雨（あめ）」，不是录音播放的「たべる」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:0e06d0bd7b0b0fb2c0ffba2bb349cf6f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "吃",
+              "choices": [
+                "吃",
+                "烹饪；菜肴",
+                "中午",
+                "雨"
+              ],
+              "feedback": "我吃早饭。\n一段他动词。食物用を：パンを食べる；礼貌形是食べます，て形是食べて。",
+              "audio_text": "たべる",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:0e06d0bd7b0b0fb2c0ffba2bb349cf6f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -4156,7 +4422,13 @@
             "background_glosses": []
           },
           "2e91d686e5478bc12bb593a71daad2542616c17d604f4998a64b1b46eec406e4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "吃": "先生はもう食べました。 老师已经吃过了。 「食べました」是动词「食べる」（吃）的礼貌过去肯定形，表示“吃了”；「日；一天」「雨」「公园」都是名词词义，与动词「食べる」不符。",
+              "日；一天": "在日语里通常说「日（ひ）」，不是本句中的「食べる（たべる）」。",
+              "雨": "在日语里通常说「雨（あめ）」，不是本句中的「食べる（たべる）」。",
+              "公园": "在日语里通常说「公園（こうえん）」，不是本句中的「食べる（たべる）」。"
+            }
           },
           "fa9247a82328292c3255a9f7f5abde7a6499d95c8f70b4a5b06d6a4289d72737": {
             "background_glosses": [],
@@ -4287,6 +4559,42 @@
           },
           "216d65b05aee975262b502f3e9f581cfcd40e73c358ec71f4b17af3a04959098": {
             "background_glosses": []
+          },
+          "3e08fc3653e625c6761a3e1c69b2b27d2e0c7815729ce20045a8496e4ace2433": {
+            "background_glosses": []
+          },
+          "c66eb352f8df14ecab467363384aa112d47950398b0548b6d3c89601ca9f7bd9": {
+            "background_glosses": []
+          },
+          "5212775b95f8073800e4b2d62b9fd16900b2eef44bc38a1cb0b9f70de0c11ef4": {
+            "background_glosses": [],
+            "option_notes": {
+              "吃": "A：田中さんは食べますか。 B：食べます。 A：田中吃吗？B：吃。 「食べます」是「食べる」（吃）的礼貌形；吃什么看场景就清楚，日语里常不说出来；不是“喝”“买”或“读”。",
+              "喝": "在日语里通常说「飲む（のむ）」，不是本句中的「食べる（たべる）」。",
+              "买；购买": "在日语里通常说「買う（かう）」，不是本句中的「食べる（たべる）」。",
+              "读；阅读": "在日语里通常说「読む（よむ）」，不是本句中的「食べる（たべる）」。"
+            }
+          },
+          "45c6f119f035bbb01e7b3a85f159bec132a20cfd739908ed12cc74ed5de05eff": {
+            "background_glosses": []
+          },
+          "b737a10c5a5aaaddc9e8298afc8a20b27adaabe93639e94c3989ea4869e5ce23": {
+            "background_glosses": []
+          },
+          "24ecace1bce9b3da2f662fc3103425d98589004fb9d64fe23ab57b9d44770427": {
+            "background_glosses": []
+          },
+          "a3a654b8978795d0da2d401fae2504388bf59382bb6885203dcaf93a8329d857": {
+            "background_glosses": []
+          },
+          "1a95d84f038ce1fcd7cc67e21440d000208eacac95ba68c9c6cf002a2b6ec9c8": {
+            "background_glosses": [],
+            "option_notes": {
+              "吃": "录音播放的是「食べる（たべる）」，在本课中意为「吃」。",
+              "烹饪；菜肴": "在日语里读作「料理（りょうり）」，不是录音播放的「たべる」。",
+              "中午": "在日语里读作「昼（ひる）」，不是录音播放的「たべる」。",
+              "雨": "在日语里读作「雨（あめ）」，不是录音播放的「たべる」。"
+            }
           }
         },
         "history": {

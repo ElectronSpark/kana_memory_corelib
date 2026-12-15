@@ -4517,6 +4517,91 @@
                 "reviewed": true,
                 "scenario_id": "memories_past"
               }
+            },
+            {
+              "prompt": "田中さんは学生です。",
+              "task": "把「です」改为礼貌过去式，只写改后的部分。",
+              "answer": "でした",
+              "accepted_answers": [
+                "でした",
+                "学生でした",
+                "がくせいでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "田中さんは学生でした。\n田中以前是学生。\n名词句的过去肯定：です→でした，名词本身不变。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:567c88a3ff3acc279faed71fe04d7f07",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "田中さんは学生です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "山田さんは先生ではありません。",
+              "task": "把「ではありません」改为礼貌过去否定，只写改后的部分。",
+              "answer": "ではありませんでした",
+              "accepted_answers": [
+                "ではありませんでした",
+                "じゃありませんでした",
+                "先生ではありませんでした",
+                "せんせいではありませんでした",
+                "ではなかったです",
+                "じゃなかったです",
+                "先生ではなかったです",
+                "先生じゃなかったです",
+                "先生じゃありませんでした",
+                "せんせいじゃありませんでした"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "山田さんは先生ではありませんでした。\n山田那时不是老师。\n过去否定：在ではありません后面加でした。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:152228bc02733cab5a95613085db90ab",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "山田さんは先生ではありません。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "memories_past"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5457,7 +5542,12 @@
             "background_glosses": []
           },
           "e71d6af666c525b294b395402dc249386f1f19f36089b7364d62274101410152": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "でした": "「去年」是过去，所以用でした（句意：去年还是学生，现在是老师。）。",
+              "です": "是礼貌体非过去肯定句尾，时态、肯否或句中接续位置与本题要求不符。",
+              "ではありません": "是礼貌体非过去否定形式，时态或肯否语义与本句语境不符。"
+            }
           },
           "609c1b8cddeedb515b8305fb5c9c225bfe235dbacb49ac81e89712f43dd8790a": {
             "background_glosses": []
@@ -5736,10 +5826,21 @@
             ]
           },
           "58f3528efbc4046e15b2d67d23b3c9a4e58acd3e7391745767c92755337b0ccc": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ではありませんでした": "后句「先生でした」表明谈论的是过去，前句否定过去的身份要用「ではありませんでした」（句意：田中那时不是学生，是老师。）。",
+              "ではありません": "只否定现在，缺少过去时态。",
+              "でした": "是过去肯定，与后句冲突。",
+              "です": "是现在肯定，时态和肯否都不对。"
+            }
           },
           "d2ce46bcae93add1274c220b1e839aed0163442e3958bb9ef1c48075d3586150": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ではありませんでした": "A：去年的老师是田中吗？B：不，不是田中，是山田（句意：B：いいえ、田中さんではありませんでした。山田さんでした。）。",
+              "ではありません": "是非过去否定，不能说明过去。",
+              "でした": "是过去肯定，与「いいえ」及后句矛盾。"
+            }
           },
           "50b0b0050faafead201988425319b14f95ba453bcecb4b476054fc82f86d4336": {
             "background_glosses": [
@@ -5751,7 +5852,12 @@
                 "meaning": "以前",
                 "target_id": "word:jmdict:1382370:むかし:jmdict:1382370:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "でした": "「昔」表示过去，肯定说明以前的身份用「でした」（句意：佐藤以前是老师。）。",
+              "です": "是非过去肯定，不能搭配「昔」表过去状态。",
+              "ではありません": "是非过去否定，时态和肯否都与题意不符。"
+            }
           },
           "41ba5f6c621e73215410d073ea526fd19306f2bbef58ded22f5121d335d311fe": {
             "background_glosses": []
@@ -5766,7 +5872,12 @@
                 "meaning": "以前",
                 "target_id": "word:jmdict:1382370:むかし:jmdict:1382370:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "ではありませんでした": "「昔」提示过去时间，表达“以前不是”要用过去否定「ではありませんでした」（句意：小王以前不是老师。）。",
+              "ではありません": "只否定现在，缺少过去时态。",
+              "です": "是现在肯定，时态和肯否都不符。"
+            }
           },
           "e3c955e3b22e802b8513923c59e308cd9f18cdf71865a75c4184a824ee3fb6be": {
             "background_glosses": []
@@ -5784,7 +5895,12 @@
                 "meaning": "以前",
                 "target_id": "word:jmdict:1382370:むかし:jmdict:1382370:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "でした": "句首「昔」表明说的是过去，肯定说明以前是谁用「でした」（句意：以前，老师是山田老师。）。",
+              "です": "表示现在的判断，与「昔」的过去时态不合。",
+              "で": "是助词或中顿形式，不能在句末完成判断结句。"
+            }
           },
           "558e04ef999149b4dbebd6908c50f21eb79419f88ee118cdc1e5ebdaf273332d": {
             "background_glosses": [
@@ -5804,7 +5920,12 @@
                 "meaning": "休假",
                 "target_id": "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2"
               }
-            ]
+            ],
+            "option_notes": {
+              "でした": "「昨日」是过去时间，表达礼貌体的肯定“是”用「でした」（句意：昨天是休息日。）。",
+              "ではありませんでした": "是过去否定“昨天不是休息日”，与题意相反。",
+              "ではありません": "是非过去否定，时态和肯否都不符。"
+            }
           },
           "b832a0dfd007e634bdd77d008b9cb1837ae5c4f9fd7817538e53fb4a03cb4fb8": {
             "background_glosses": [
@@ -5824,7 +5945,12 @@
                 "meaning": "休假",
                 "target_id": "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2"
               }
-            ]
+            ],
+            "option_notes": {
+              "ではありませんでした": "「先週」是过去时间，表达礼貌体的过去否定“不是”要用「ではありませんでした」（句意：上周不是假期。）。",
+              "でした": "是过去肯定，肯否与题意相反。",
+              "です": "是现在肯定，时态和肯否都不对。"
+            }
           },
           "a17890a9ddf96227ee875b5a2f680ce14f5b43097a24a7df9513bd1b74f2b429": {
             "background_glosses": [
@@ -5848,6 +5974,54 @@
           },
           "9ea77dc3754e68fd2776e03c227dbf4c4be7349790c6f1a1c81292ce7d50eefa": {
             "background_glosses": []
+          },
+          "175d5ecfd8d1233a3ad7c47a80e3a67556d425ed4c6501e13464bef52a2d29ec": {
+            "background_glosses": []
+          },
+          "87ae99311be5bc5fb67a6f69f2544b1135b6a76223081c0ea9041f7a53c151d2": {
+            "background_glosses": []
+          },
+          "223452e27bd090def2ef2400634a2b48951a31d972438d5b0908a8e26f6d4556": {
+            "background_glosses": [],
+            "option_notes": {
+              "でした": "A：佐藤以前是老师（句意：B：はい、先生でした。）。",
+              "です": "表示现在的身份，与过去时态不一致。",
+              "で": "A提到过去的身份「先生でした」，B以「はい」肯定附和过去的情况应接「でした」。"
+            }
+          },
+          "ac45b94c7653ffeb81623e9189a90826ade49aab3025149d41be70a125441f9d": {
+            "background_glosses": [],
+            "option_notes": {
+              "でした": "A：名字是叫木村（句意：B：はい、木村でした。）。",
+              "ではありませんでした": "是过去否定，与「はい」矛盾。",
+              "で": "不能在句末单独作礼貌判断结句。"
+            }
+          },
+          "29d0719c40aa692ac80621f40e08506edda573de6884aa166eff637b14e0ded0": {
+            "background_glosses": [],
+            "option_notes": {
+              "ではありませんでした": "A：名字是叫田中（句意：B：田中ではありませんでした。高橋でした。）。",
+              "ではありません": "是非过去否定，时态不匹配。",
+              "です": "是非过去肯定，时态与肯否均不对。"
+            }
+          },
+          "aa877105a255a950d87d51b9f8bf18a3bab8c431d61bb0b27b3a291de87baaa3": {
+            "background_glosses": [],
+            "option_notes": {
+              "B纠正说小李那时是老师": "B用「でした」说明过去的身份，纠正A的回忆：不是学生，那时是老师。不符合句意。（句意：A：小李那时是学生。B：是老师）。",
+              "B同意小李当时就是学生": "此项误作“同意”，而句中「先生でした」在本句中表达「B纠正说小李那时是老师」（句意：A：小李那时是学生。B：是老师）。",
+              "B说小李以后打算去教书": "此项误作“将来计划”，而句中「先生でした」在本句中表达「B纠正说小李那时是老师」（句意：A：小李那时是学生。B：是老师）。",
+              "B问小李的老师是哪一位": "此项误作“提问”，而句中「先生でした」在本句中表达「B纠正说小李那时是老师」（句意：A：小李那时是学生。B：是老师）。"
+            }
+          },
+          "1e02de6ef6af93cb7ef31ded16ae878e193942ebedf6fd5f3f1954bfeafbf95b": {
+            "background_glosses": [],
+            "option_notes": {
+              "B说明铃木以前是老师": "「でした」表示过去的身份（现在不一定还是），B借此说明铃木以前是老师。不符合句意。（句意：A：我以前不是老师。B：铃木以前是老师）。",
+              "B说她如今在学校教书": "此项误作“现在的职业”，而句中「先生でした」在本句中表达「B说明铃木以前是老师」（句意：A：我以前不是老师。B：铃木以前是老师）。",
+              "B打听对方的职业": "此项误作“打听职业”，而句中「先生でした」在本句中表达「B说明铃木以前是老师」（句意：A：我以前不是老师。B：铃木以前是老师）。",
+              "B说没听说过这个人": "此项误作“不认识”，而句中「先生でした」在本句中表达「B说明铃木以前是老师」（句意：A：我以前不是老师。B：铃木以前是老师）。"
+            }
           }
         },
         "history": {

@@ -248,6 +248,93 @@
               },
               "hint": "A：这里是我的店。B：是吗，小健，恭喜！A：谢谢！",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "A：（　）！\nB：ありがとう！",
+              "task": "填入表示“恭喜（随便）”的本课单词。",
+              "answer": "おめでとう",
+              "choices": [
+                "おめでとう",
+                "名前",
+                "学校",
+                "駅"
+              ],
+              "feedback": "A：おめでとう！\nB：ありがとう！\nA：恭喜！B：谢谢！",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "おめでとう": "此处应填入「おめでとう」（恭喜（随便））：B：ありがとう！",
+                "名前": "「名前（なまえ）」意为「名字；姓名」，填入此处不符合句意。",
+                "学校": "「学校（がっこう）」意为「学校」，填入此处不符合句意。",
+                "駅": "「駅（えき）」意为「车站（铁路）」，填入此处不符合句意。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:18f7e52d83ac51969b1bbf98f0d439b2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "ケン、（　）！",
+              "task": "填入表示“恭喜（随便）”的本课单词。",
+              "answer": "おめでとう",
+              "choices": [
+                "おめでとう",
+                "大学",
+                "名前",
+                "駅"
+              ],
+              "feedback": "ケン、おめでとう！\n小健，恭喜！",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "おめでとう": "此处应填入「おめでとう」（恭喜（随便））：小健，恭喜！",
+                "大学": "「大学（だいがく）」意为「大学」，填入此处不符合句意。",
+                "名前": "「名前（なまえ）」意为「名字；姓名」，填入此处不符合句意。",
+                "駅": "「駅（えき）」意为「车站（铁路）」，填入此处不符合句意。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:d98e8d5474109000c82996e1a759125d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_meaning": [
@@ -425,6 +512,471 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：ケン、先生ですか。\nB：はい、そうです。\nA：そうですか。おめでとう！",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "恭喜（随便）",
+              "choices": [
+                "恭喜（随便）",
+                "谢谢（随便）",
+                "不客气"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "谢谢（随便）": "“谢谢（随便）”是「ありがとう」，用于回应对方的祝贺，不是道贺。",
+                "不客气": "“不客气”是「どういたしまして」，用来回应道谢；这里 A 在向朋友道贺。"
+              },
+              "feedback": "A：ケン、先生ですか。\nB：はい、そうです。\nA：そうですか。おめでとう！\n确认对方确实成为老师后，再用「おめでとう」向朋友道贺。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:b6f97d07a54cf1158de97886087ac605",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 31,
+                    "end": 36,
+                    "quote": "おめでとう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：ケン、先生ですか。\nB：はい、そうです。\nA：そうですか。おめでとう！",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "恭喜（随便）",
+              "choices": [
+                "恭喜（随便）",
+                "谢谢（随便）",
+                "不客气"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "谢谢（随便）": "“谢谢（随便）”是「ありがとう」，用于回应对方的祝贺，不是道贺。",
+                "不客气": "“不客气”是「どういたしまして」，用来回应道谢；这里 A 在向朋友道贺。",
+                "恭喜（随便）": "句中「おめでとう」表示“恭喜（随便）”（句意：确认对方确实成为老师后，再用「おめでとう」向朋友道贺）。"
+              },
+              "feedback": "A：ケン、先生ですか。\nB：はい、そうです。\nA：そうですか。おめでとう！\n确认对方确实成为老师后，再用「おめでとう」向朋友道贺。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:b6f97d07a54cf1158de97886087ac605",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 31,
+                    "end": 36,
+                    "quote": "おめでとう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "おめでとう",
+              "task": "「おめでとう」在本课中的意思是？",
+              "answer": "恭喜（随便）",
+              "choices": [
+                "恭喜（随便）",
+                "迅速；及时",
+                "不可或缺",
+                "克服；渡过（困难）"
+              ],
+              "feedback": "A：恭喜！B：谢谢！\n寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "safe": true,
+              "readings": {
+                "おめでとう": "おめでとう"
+              },
+              "input_mode": "choice",
+              "option_notes": {
+                "恭喜（随便）": "A：恭喜！B：谢谢！ 寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+                "迅速；及时": "「迅速；及时」在日语里通常说「速やか（すみやか）」，不是本课的「おめでとう」。",
+                "不可或缺": "「不可或缺」在日语里通常说「不可欠（ふかけつ）」，不是本课的「おめでとう」。",
+                "克服；渡过（困难）": "「克服；渡过（困难）」在日语里通常说「乗り越える（のりこえる）」，不是本课的「おめでとう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_meaning",
+                "context_id": "context:f2cad2647256a1a1cccd89b273382271",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "おめでとう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "ケン、おめでとう！",
+              "task": "「おめでとう」在本课中的意思是？",
+              "answer": "恭喜（随便）",
+              "choices": [
+                "恭喜（随便）",
+                "侵犯；侵入",
+                "不利",
+                "一概（不）；笼统地"
+              ],
+              "feedback": "小健，恭喜！\n寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "safe": true,
+              "readings": {
+                "おめでとう": "おめでとう"
+              },
+              "input_mode": "choice",
+              "option_notes": {
+                "恭喜（随便）": "小健，恭喜！ 寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+                "侵犯；侵入": "「侵犯；侵入」在日语里通常说「侵す（おかす）」，不是本句的「おめでとう」。",
+                "不利": "「不利」在日语里通常说「不利（ふり）」，不是本句的「おめでとう」。",
+                "一概（不）；笼统地": "「一概（不）；笼统地」在日语里通常说「一概に（いちがいに）」，不是本句的「おめでとう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:252daa1282f3df45be0edba76b41585e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "quote": "おめでとう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "おめでとう",
+              "task": "「おめでとう」在本课中的意思是？",
+              "answer": "恭喜（随便）",
+              "choices": [
+                "恭喜（随便）",
+                "迅速；及时",
+                "不可或缺",
+                "克服；渡过（困难）"
+              ],
+              "feedback": "A：恭喜！B：谢谢！\n寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "safe": true,
+              "readings": {
+                "おめでとう": "おめでとう"
+              },
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_meaning",
+                "context_id": "context:f2cad2647256a1a1cccd89b273382271",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "おめでとう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "ケン、おめでとう！",
+              "task": "「おめでとう」在本课中的意思是？",
+              "answer": "恭喜（随便）",
+              "choices": [
+                "恭喜（随便）",
+                "侵犯；侵入",
+                "不利",
+                "一概（不）；笼统地"
+              ],
+              "feedback": "小健，恭喜！\n寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "safe": true,
+              "readings": {
+                "おめでとう": "おめでとう"
+              },
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:252daa1282f3df45be0edba76b41585e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "quote": "おめでとう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：おめでとう、ユキ！\nB：ありがとう！",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "恭喜；祝贺（随便）",
+              "choices": [
+                "恭喜；祝贺（随便）",
+                "谢谢（随便）",
+                "早上好（随便）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：おめでとう、ユキ！　B：ありがとう！\nA：生日快乐，由纪！　B：谢谢！\n朋友、家人之间祝贺时，用随便的「おめでとう」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:030d32a77e6bc2808664e3714a18cdb9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 7,
+                    "quote": "おめでとう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "party_gifts"
+              }
+            },
+            {
+              "prompt": "A：先生、こんにちは。\nB：ケン、おめでとう。\nA：ありがとうございます。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "恭喜（对晚辈的随便说法）",
+              "choices": [
+                "恭喜（对晚辈的随便说法）",
+                "谢谢",
+                "对不起"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：先生、こんにちは。　B：ケン、おめでとう。　A：ありがとうございます。\nA：老师好。　B：小健，恭喜你。　A：谢谢老师。\n长辈对晚辈、朋友之间，祝贺可以说「おめでとう」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:e9ad1a767ac8f47b1ec63d6874c0feca",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 22,
+                    "quote": "おめでとう"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "恭喜（随便）",
+              "choices": [
+                "恭喜（随便）",
+                "迅速；及时",
+                "不可或缺",
+                "克服；渡过（困难）"
+              ],
+              "feedback": "A：恭喜！B：谢谢！\n寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "audio_text": "おめでとう",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "恭喜（随便）": "录音播放的是「おめでとう」，在本课中意为「恭喜（随便）」。",
+                "迅速；及时": "「迅速；及时」在日语里读作「速やか（すみやか）」，不是录音播放的「おめでとう」。",
+                "不可或缺": "「不可或缺」在日语里读作「不可欠（ふかけつ）」，不是录音播放的「おめでとう」。",
+                "克服；渡过（困难）": "「克服；渡过（困难）」在日语里读作「乗り越える（のりこえる）」，不是录音播放的「おめでとう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:e3c7c2ea35d6776f12813662fee7c1a8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "恭喜（随便）",
+              "choices": [
+                "恭喜（随便）",
+                "迅速；及时",
+                "不可或缺",
+                "克服；渡过（困难）"
+              ],
+              "feedback": "A：恭喜！B：谢谢！\n寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "audio_text": "おめでとう",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:e3c7c2ea35d6776f12813662fee7c1a8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_recall": [
+            {
+              "prompt": "恭喜（随便）",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "おめでとう",
+              "accepted_answers": [
+                "おめでとう",
+                "おめでとう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "おめでとう（おめでとう）\n寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:13d7bcbeb121c7e7afbcec1a19ab0880",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "恭喜（随便）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "恭喜（随便）\n小健，恭喜！",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "おめでとう",
+              "accepted_answers": [
+                "おめでとう",
+                "おめでとう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "おめでとう（おめでとう）\n寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:210ed006e8544f79c798f920a619e081",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "恭喜（随便）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270700:おめでとう:jmdict:1270700:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -458,6 +1010,76 @@
           },
           "243267091695267ea43c211fb2f3fa1042f210721b76539fd5ae5b499fe3127f": {
             "background_glosses": []
+          },
+          "c240568d3fa56bc647c9a8aeffa2f37faab8e44f0c86a3230ad61326b51a1d98": {
+            "background_glosses": []
+          },
+          "e87441ae982fafabaaa1b9a25a6e5c69bf8ab1a136c4ad1aa3391b7a25d8eb9f": {
+            "background_glosses": []
+          },
+          "8f92aef6d972d45d087715b9f0c1a1b6c15e758212075641ec6114b61cadd0dc": {
+            "background_glosses": []
+          },
+          "0b1269c35e2d00fde5f0f2fea1dfb5cb782b1d42691d1927c92a02e3a73059e8": {
+            "background_glosses": []
+          },
+          "5b6d9cfeca0d5cd69649c80ada6af50c5cf34c6be1b6c888721370955cddf677": {
+            "background_glosses": []
+          },
+          "6df67d3a8fa7be61f4fdb3e51dd6a06d254d6dffd7e018c957d494ba468134f8": {
+            "background_glosses": []
+          },
+          "b3fbdfd1a1de98a49e602ac25c4d28be696441f50d51b1b935ac7079fbf48612": {
+            "background_glosses": []
+          },
+          "4c84783d892dd7fdbc042e0a2ac7574c26e4d802efe5eb6740e35a348afc02af": {
+            "background_glosses": []
+          },
+          "339fe4770425dcd4155c52e1e657c7ac7c1d970836bbd6d31f2b02961f38b817": {
+            "background_glosses": []
+          },
+          "dc337470a0bd19c0222976176e45754bcbe3fd93fb58790d9aae3d549154c03c": {
+            "background_glosses": [],
+            "option_notes": {
+              "恭喜（随便）": "A：恭喜！B：谢谢！ 寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "迅速；及时": "在日语里通常说「速やか（すみやか）」，不是本课的「おめでとう」。",
+              "不可或缺": "在日语里通常说「不可欠（ふかけつ）」，不是本课的「おめでとう」。",
+              "克服；渡过（困难）": "在日语里通常说「乗り越える（のりこえる）」，不是本课的「おめでとう」。"
+            }
+          },
+          "32d09c347edb5ca8859a104cfa4c71ad06caec23ecea579737a2bc11d5b94755": {
+            "background_glosses": [],
+            "option_notes": {
+              "恭喜（随便）": "小健，恭喜！ 寒暄语。「おめでとう」表示“恭喜”，接在祝贺的事情后面，如「誕生日おめでとう！」（生日快乐！）；也可以先叫对方，如「ケン、おめでとう！」（小健，恭喜！）；对长辈要说「おめでとうございます」。",
+              "侵犯；侵入": "在日语里通常说「侵す（おかす）」，不是本句的「おめでとう」。",
+              "不利": "在日语里通常说「不利（ふり）」，不是本句的「おめでとう」。",
+              "一概（不）；笼统地": "在日语里通常说「一概に（いちがいに）」，不是本句的「おめでとう」。"
+            }
+          },
+          "e9bb85ff592bc38091a72134da0f4e1539a50d29220e1afd76f8ba50d580a693": {
+            "background_glosses": [],
+            "option_notes": {
+              "恭喜（随便）": "录音播放的是「おめでとう」，在本课中意为「恭喜（随便）」。",
+              "迅速；及时": "在日语里读作「速やか（すみやか）」，不是录音播放的「おめでとう」。",
+              "不可或缺": "在日语里读作「不可欠（ふかけつ）」，不是录音播放的「おめでとう」。",
+              "克服；渡过（困难）": "在日语里读作「乗り越える（のりこえる）」，不是录音播放的「おめでとう」。"
+            }
+          },
+          "8364dd33d162693ab440c6a762b0071d9b60fe7088f7cd269bef71490cf726f2": {
+            "background_glosses": [],
+            "option_notes": {
+              "恭喜；祝贺（随便）": "好朋友之间祝贺生日，随便地说「おめでとう」。",
+              "谢谢（随便）": "随便的“谢谢”是「ありがとう」，是 B 的回答。",
+              "早上好（随便）": "随便的“早上好”是「おはよう」，和「おめでとう」不同。"
+            }
+          },
+          "4675883e8a201f28e99100833cd3220a607007151aef591545f61be581568fbc": {
+            "background_glosses": [],
+            "option_notes": {
+              "恭喜（对晚辈的随便说法）": "老师对考上大学的学生道贺，对晚辈可以用随便的「おめでとう」。",
+              "谢谢": "“谢谢”是「ありがとう」，老师是在祝贺，不是在道谢。",
+              "对不起": "老师没有做错什么，不是在道歉。"
+            }
           }
         },
         "history": {

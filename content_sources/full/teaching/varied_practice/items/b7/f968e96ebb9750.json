@@ -2430,6 +2430,84 @@
                 "reviewed": true,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "コーヒーを飲みます。",
+              "task": "把「飲みます」改为礼貌非过去否定（ません形），只写出改后的动词。",
+              "answer": "飲みません",
+              "accepted_answers": [
+                "飲みません",
+                "のみません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "飲みます改为飲みません，表示不喝。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:fb84e42114a5a402b216a67951239acc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "飲みます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1049180:コーヒー:jmdict:1049180:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "日曜日も働きます。",
+              "task": "把「働きます」改为礼貌非过去否定（ません形），只写出改后的动词。",
+              "answer": "働きません",
+              "accepted_answers": [
+                "働きません",
+                "はたらきません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "働きます的礼貌否定是働きません。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:21f63754ece23c6a519915960b167017",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "働きます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_cloze": [
@@ -7240,7 +7318,12 @@
             ]
           },
           "8c54625f5661992ad0172ec46dc0229a4707299fd4f7cdc4dff24a5857d8f668": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "来ません": "是「来る」礼貌的否定：不来（句意：老师，他不来。）。",
+              "来ます": "是肯定，意思是“会来”，正好说反了。",
+              "来る": "「来ません」是「来る」礼貌的否定：不来。"
+            }
           },
           "2255cc7f12ae5052321d20a090a8c3d9f45f098ddcb827dcbd9290dc86bf9d67": {
             "background_glosses": []
@@ -7274,19 +7357,44 @@
                 "meaning": "今天",
                 "target_id": "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "行きません": "A：今天去学校吗？B：不，今天不去（句意：B：いいえ、今日は行きません。）。",
+              "行きます": "是肯定“去”，「行きました」是过去肯定“去了”，都与「いいえ」及否定语境矛盾。",
+              "行きました": "「行きます」是肯定“去”，「行きました」是过去肯定“去了”，都与「いいえ」及否定语境矛盾。"
+            }
           },
           "494a087ce78d7908c4af7cb5721d6c4431849efc93f71157dbe36b70231299aa": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "読みません": "A：这本书你读吗？B：不，不读（句意：B：いいえ、読みません。）。",
+              "読みます": "是肯定“读”，与「いいえ」相反。",
+              "読みませんでした": "是过去否定“以前没读”，时态与问句不符。"
+            }
           },
           "c9d72b53165ef9d6291e9bf84f8cdd54ae4e59b78c8ccce215231938a21ab014": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "ません": "A：山田来吗？B：山田不来，铃木来（句意：B：山田さんは来ません。鈴木さんは来ます。）。",
+              "ます": "表示肯定“来”，失去前后对比。",
+              "です": "不能接在动词活用形「来」后面，属于不存在的错误接法。"
+            }
           },
           "4fbc87fece9830cba09776c9ae3053e204811fbc56b9b1d34312a0d21e98834b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "見ません": "A：林，你看电影吗？B：不，我不看（句意：B：いいえ、私は見ません。）。",
+              "見ます": "是礼貌肯定“看”，与「いいえ」相反。",
+              "見る": "是简体肯定，既不表示否定，语体也不够礼貌。"
+            }
           },
           "2536654bb06bfdbe871d7c3a2ea8c28958f6eb7d93c4dd12e098fd856d17289c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "やりません": "A：铃木，你做吗？B：不，我不做（句意：B：いいえ、私はやりません。）。",
+              "やります": "是礼貌肯定“做”，与「いいえ」矛盾。",
+              "やる": "是简体肯定，既不表示否定，语体也不匹配。"
+            }
           },
           "42d62ffbd7c2b7c2adcb6f6b9cccb6d9004b9a1ebfc80feca6f16dc4e8532b49": {
             "background_glosses": [
@@ -7298,7 +7406,12 @@
                 "meaning": "今天",
                 "target_id": "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "出かけません": "表达“今天不出门”需把「出かけます」的「ます」换成「ません」，用礼貌非过去否定「出かけません」（句意：今天不出门。）。",
+              "出かけます": "表达“今天不出门”需把「出かけます」的「ます」换成「ません」，用礼貌非过去否定「出かけません」。",
+              "出かけました": "「出かけます」是非过去肯定“出门”，「出かけました」是过去肯定“出过门了”，都不表示否定。"
+            }
           },
           "a1c22728c3c4e1d6eb11248577f5e0589277e240ddae8b22d018b1f71daba69f": {
             "background_glosses": [
@@ -7309,7 +7422,12 @@
                 "reading": "さけ",
                 "meaning": "酒（饮料）"
               }
-            ]
+            ],
+            "option_notes": {
+              "飲みません": "说明“不喝酒”的习惯，五段动词「飲む」把词尾「む」变为「み」再接「ません」，即「飲みません」（句意：我不喝酒。）。",
+              "飲むません": "在词典形后直接加「ません」，是不存在的错误变形。",
+              "飲みました": "是过去肯定“喝了”，不表示否定。"
+            }
           },
           "bfcd96ed239af1fb218dee3ed6e748e4fae6fc7c884a9f7fa2be4c2d4d03f1ed": {
             "background_glosses": []
@@ -7333,7 +7451,35 @@
             "background_glosses": []
           },
           "31ece60fc9c0758c82f008e5c0a99346fcfb3d2d5952838fd4727a631ff0c006": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "行きません": "礼貌体非过去否定将「行きます」的「ます」改为「ません」：「行きません」（句意：B：いいえ、兄は行きません。）。",
+              "行きます": "礼貌体非过去否定将「行きます」的「ます」改为「ません」：「行きません」。",
+              "行く": "对应「行く：行って」（识别行く的って例外），与本句语法或语境不符。",
+              "行き": "在活用词形、时态或肯否上与本句要求不符；按「ません：礼貌否定」此处应填「行きません」。"
+            }
+          },
+          "226cd540e5c14f409a3f9ab3a9531c11b997fe2f5573bf1c9785d5d2f8ec47ad": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 4,
+                "surface": "コーヒー",
+                "reading": "コーヒー",
+                "meaning": "咖啡"
+              }
+            ]
+          },
+          "e1708655430e80eca0bf13975df60bb4bb680e2699342601ce5c2212b26856c9": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 3,
+                "surface": "日曜日",
+                "reading": "にちようび",
+                "meaning": "星期日"
+              }
+            ]
           }
         },
         "history": {

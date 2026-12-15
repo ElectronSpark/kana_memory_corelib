@@ -679,6 +679,76 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "こんにちは、お邪魔します。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "打扰了（进别人家、房间时）",
+              "choices": [
+                "打扰了（进别人家、房间时）",
+                "晚安（家人、朋友之间睡前告别）",
+                "我回来了（回到自己家里时说）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "晚安（家人、朋友之间睡前告别）": "睡前道晚安应说「おやすみ」，进别人家或房间门时才说「お邪魔します」表示“打扰了”。",
+                "我回来了（回到自己家里时说）": "回到自己家里说的是「ただいま」，去别人家做客、进门时则要礼貌地说「お邪魔します」。",
+                "打扰了（进别人家、房间时）": "受邀去别人家或进别人房间时，进门打招呼要说「お邪魔します」。"
+              },
+              "feedback": "こんにちは、お邪魔します。\n你好，打扰了。\n受邀去别人家或进别人房间时，进门打招呼要说「お邪魔します」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:50d1b32db4d3de30ad5c6108cd757b53",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 12,
+                    "quote": "お邪魔します"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：さあ、部屋に入りましょう。\nB：お邪魔します。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "打扰了（进别人家、房间时）",
+              "choices": [
+                "打扰了（进别人家、房间时）",
+                "不对，不是（礼貌地否定对方）",
+                "告辞了（离开别人家准备回去时）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不对，不是（礼貌地否定对方）": "礼貌否定应说「違います」，这里 A 邀请进房间，B 回应「お邪魔します」表示“打扰了”。",
+                "告辞了（离开别人家准备回去时）": "离开别人家时要说过去形「お邪魔しました」，进门或刚进房间时则说现在形「お邪魔します」。",
+                "打扰了（进别人家、房间时）": "被主人请进家门或房间时，用「お邪魔します」表示礼貌的问候。"
+              },
+              "feedback": "A：さあ、部屋に入りましょう。\nB：お邪魔します。\nA：来，我们进房间吧。　B：打扰了。\n被主人请进家门或房间时，用「お邪魔します」表示礼貌的问候。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f6e00875f3c51bbfb26b11e50e29f0cc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 24,
+                    "quote": "お邪魔します"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1032,10 +1102,22 @@
             "background_glosses": []
           },
           "6549bd2d51f6b6188b2a2971a44ceeff9755acd6b67c5e99b9ba52f3664e55fc": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "どうぞ。": "A：打扰了（句意：B：どうぞ。）。",
+              "お邪魔しました。": "对应「お邪魔しました」（打扰了（离开别人家时）），与本句语法或语境不符。",
+              "いってらっしゃい。": "来自「いってらっしゃい」（意为「路上小心；慢走」），不符合此处句意与语法要求。",
+              "おかえり。": "对应「おかえり」（回来啦（家人、朋友之间迎接回来的人）），与本句语法或语境不符。"
+            }
           },
           "2adc017d92823ccae933f18e9d2f0cff118b38ac258b525076fbff5ac289ffad": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "お邪魔します": "A：小健，我家就在这儿（句意：B：お邪魔します。）。",
+              "おかえり": "是迎接自家人回来时说的“欢迎回来”。",
+              "やった": "表示欢呼“太棒了”。",
+              "頑張って": "用于给别人鼓劲“加油”，都不适合进别人家门时说。"
+            }
           },
           "db3827fe8384e91e20dd89e7eb590d448a14f968f1ed424e43791aecf97f8a6e": {
             "background_glosses": [],
@@ -1078,6 +1160,12 @@
             "background_glosses": []
           },
           "186fd6fd131a36785610fd4133ea572902e99669ed457f0bba47634413750546": {
+            "background_glosses": []
+          },
+          "86d0f109182dad301527faea0521de60be8d1f6909c1a294af6e90ae29b3202d": {
+            "background_glosses": []
+          },
+          "08cb90b0c1c58267931ea88d20ebbd5b8060bb89b37a8223bb352a23c6bf7726": {
             "background_glosses": []
           }
         },

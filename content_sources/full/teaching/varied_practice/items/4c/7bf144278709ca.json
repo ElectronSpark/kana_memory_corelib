@@ -497,6 +497,86 @@
                 "知っていた": "这个选项是表示过去的「〜ていた／でいた」，而题干并没有过去时态，时态对不上。",
                 "知っていない": "这个选项是否定「〜ていない／でない」，题干里明明是肯定形式，意思相反。"
               }
+            },
+            {
+              "prompt": "読んでる",
+              "task": "还原完整表达。",
+              "answer": "読んでいる",
+              "choices": [
+                "読んでいる",
+                "読んだ",
+                "読んでおく"
+              ],
+              "feedback": "でる在这里由でいる缩短。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "読んでいる": "浊音「でる」是由「でいる」在口语中省去「い」缩短而成的，还原回去是「読んでいる」。",
+                "読んだ": "这是表示过去动作“读了”的た形，与持续状态的口语缩约不是同一回事。",
+                "読んでおく": "这里加上了“提前做好某事”的助动词，并非省略「い」得来的缩约形。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_rule",
+                "context_id": "context:9466165d2133ef7e5cc0601461494989",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "でる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:contraction_teru"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "見てる",
+              "task": "还原完整表达。",
+              "answer": "見ている",
+              "choices": [
+                "見ている",
+                "見た",
+                "見ておく"
+              ],
+              "feedback": "てる在这里由ている缩短。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "見ている": "「てる」是由「ている」在会话中省去「い」缩短而成，完整形式为「見ている」。",
+                "見た": "这是单纯表示过去动作“看了”的た形，失去了「ている」原有的持续含义。",
+                "見ておく": "这是表示“先看一看作准备”的另外搭配，不是「ている→てる」的读音缩约。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_rule",
+                "context_id": "context:19ead3cd004075474f5090351b5267dc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 3,
+                    "quote": "てる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:contraction_teru"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "pronunciation_application": [
@@ -1078,6 +1158,86 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "待っている",
+              "task": "选会话中的缩约。",
+              "answer": "待ってる",
+              "choices": [
+                "待ってる",
+                "待ったる",
+                "待ついる"
+              ],
+              "feedback": "ている缩为てる。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "待ってる": "「待っている」在口语中直接省去「い」，缩约成「待ってる」。",
+                "待ったる": "缩约规则只省去「ている」的「い」，不会把「て」改成「た」。",
+                "待ついる": "变形缩约是在て形基础上省略「い」，不能直接拿辞书形「待つ」去接。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_application",
+                "context_id": "context:67c5ec912b23e98ad275e39e91b9a20f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "ている"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:contraction_teru"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "遊んでいる",
+              "task": "选会话中的缩约。",
+              "answer": "遊んでる",
+              "choices": [
+                "遊んでる",
+                "遊んだる",
+                "遊ぶいる"
+              ],
+              "feedback": "でいる缩为でる。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "遊んでる": "「遊んでいる」在口语中省去「でいる」里的「い」，缩读为「遊んでる」。",
+                "遊んだる": "缩约只是省略「い」，不会把浊音「で」替换成「だ」。",
+                "遊ぶいる": "日语缩约要在已经接好的「遊んでいる」上删去「い」，不能直接用辞书形拼接。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_application",
+                "context_id": "context:c15fba5b4527ddef7353898383df645a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "でいる"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:contraction_teru"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1152,6 +1312,18 @@
             "background_glosses": []
           },
           "3f7665508c37ef2f51dda5e1a121ee9f5a38c514ded81f667e0f32445a4d39c6": {
+            "background_glosses": []
+          },
+          "6907d642be93f1b340db569d7c244eb8c76877b5887dd57954601f7a39d49818": {
+            "background_glosses": []
+          },
+          "33ab2c20292e54f78ea6989beb3936d862ef943eff147923fff27f6c47eecc74": {
+            "background_glosses": []
+          },
+          "c7ae3921a9edf5365ea452f0f9add516e24bc3c8fdd9b08c62ff780b7af546e0": {
+            "background_glosses": []
+          },
+          "8356809774da0a61a408c5f3aec066c753a9809a2608e7cdee5dda6d35e5497c": {
             "background_glosses": []
           }
         },

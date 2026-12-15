@@ -485,6 +485,43 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "あの人はだいがくの学生です。",
+              "task": "句中「だいがく」在本课中的意思是？",
+              "answer": "大学",
+              "choices": [
+                "大学",
+                "学校",
+                "学生",
+                "名字"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "あの人は大学の学生です。\n那个人是大学的学生。\n「だいがく」写作「大学」，意思是“大学”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "kana_form_meaning",
+                "context_id": "context:30d333bbfcfeb7c6ffe84ad1719ff822",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "だいがく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_reading": [
@@ -777,6 +814,111 @@
                   "word:jmdict:1017070:アドバイス:jmdict:1017070:sense:1",
                   "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
                   "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "大学",
+              "task": "本课义项：大学。写出本课所学的假名读法。",
+              "answer": "だいがく",
+              "accepted_answers": [
+                "だいがく"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "大学：だいがく。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:f3f226ec651adc0829987d966bb61531",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "大学"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "あの人は大学の先生です。",
+              "task": "只写句中「大学」在本课中的假名读法，不必写整句。",
+              "answer": "だいがく",
+              "accepted_answers": [
+                "だいがく"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "大学：だいがく。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:87399d18a9ed6350cc0a56200395edb8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "大学"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "ここは大学です。",
+              "task": "只写句中「大学」在本课中的假名读法，不必写整句。",
+              "answer": "だいがく",
+              "accepted_answers": [
+                "だいがく"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "大学：だいがく\nここは大学です。（这里是大学。）",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:7d196a48da5947541f636758ea301294",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 5,
+                    "quote": "大学"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:topic:wa"
                 ],
                 "reviewed": true
               }
@@ -3769,6 +3911,93 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "ここはだいがくです。",
+              "task": "选出标记词的写法。",
+              "answer": "大学",
+              "choices": [
+                "大学",
+                "学校",
+                "学生",
+                "先生"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "ここは大学です。\n这里是大学。\n「だいがく」汉字写作「大学」（大＝だい，学＝がく）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:717c053e0b2bad679976930c6f9b70c5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "だいがく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "prompt": "あの人はだいがくの先生です。",
+              "task": "选出标记词的写法。",
+              "answer": "大学",
+              "choices": [
+                "大学",
+                "学校",
+                "学生",
+                "名前"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "あの人は大学の先生です。\n那个人是大学老师。\n句中「だいがくの先生」的「だいがく」写作「大学」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:cdf16b2af04b0184be55c36e2bfcdb1c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "だいがく"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -4008,6 +4237,82 @@
                     "start": 0,
                     "end": 2,
                     "quote": "大学"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "大学",
+              "choices": [
+                "大学",
+                "脸",
+                "疾病；生病",
+                "安全"
+              ],
+              "feedback": "姐姐在上大学。\n名词。「大学に通う」表示“在大学就读”；「大学生」才是大学生这个人。",
+              "audio_text": "だいがく",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "大学": "录音播放的是「大学（だいがく）」，在本课中意为「大学」。",
+                "脸": "「脸」在日语里读作「顔（かお）」，不是录音播放的「だいがく」。",
+                "疾病；生病": "「疾病；生病」在日语里读作「病気（びょうき）」，不是录音播放的「だいがく」。",
+                "安全": "「安全」在日语里读作「安全（あんぜん）」，不是录音播放的「だいがく」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:4f5c8a455ce62e027ac272c14735791e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "大学",
+              "choices": [
+                "大学",
+                "脸",
+                "疾病；生病",
+                "安全"
+              ],
+              "feedback": "姐姐在上大学。\n名词。「大学に通う」表示“在大学就读”；「大学生」才是大学生这个人。",
+              "audio_text": "だいがく",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:4f5c8a455ce62e027ac272c14735791e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -4524,6 +4829,54 @@
           },
           "b077a71daedadce9b96e03520650dab880bf840a67fac51cecab2879f60e322c": {
             "background_glosses": []
+          },
+          "54d05c27a394d57d54942ffef4dd425acbc645688dc27c992ffc3ca9fe54e5e3": {
+            "background_glosses": []
+          },
+          "dc3f764062e00a6122565188a71b3a7c5c3f6e992593ca715c9bae8320e97636": {
+            "background_glosses": []
+          },
+          "dc6ba542a847790f899e35d53ef6e94b05ac5db3623e7a7a0585b86f84518b12": {
+            "background_glosses": []
+          },
+          "6fb02354011f9c2bbafef97d1d88ba4b741e40a05e7848b1b96543b29a22080e": {
+            "background_glosses": [],
+            "option_notes": {
+              "大学": "录音播放的是「大学（だいがく）」，在本课中意为「大学」。",
+              "脸": "在日语里读作「顔（かお）」，不是录音播放的「だいがく」。",
+              "疾病；生病": "在日语里读作「病気（びょうき）」，不是录音播放的「だいがく」。",
+              "安全": "在日语里读作「安全（あんぜん）」，不是录音播放的「だいがく」。"
+            }
+          },
+          "57b3617e1a8cfa3b183092e4e304bed67b9ed1b8ae92463813a488ec08f9bbee": {
+            "background_glosses": [],
+            "option_notes": {
+              "大学": "正确：读作「だいがく」的“大学”写作「大学」。",
+              "学校": "读作「がっこう」（学校），不是「だいがく」。",
+              "学生": "读作「がくせい」（学生），不是「だいがく」。",
+              "先生": "读作「せんせい」（老师），不是「だいがく」。"
+            }
+          },
+          "08eae43eeb83d1b4e3fbaaa0a8c9a9debb6d4d5e8ebf7a334fe8504be1387f31": {
+            "background_glosses": [],
+            "option_notes": {
+              "大学": "正确：「だいがく」汉字写作「大学」。",
+              "学校": "读作「がっこう」，带促音，不是「だいがく」。",
+              "学生": "读作「がくせい」，指学生而非大学。",
+              "名前": "读作「なまえ」（名字），不是「だいがく」。"
+            }
+          },
+          "220705e06daa221f571794d3255b836bdf213c01a5d8b592be1553ebf6b26ddd": {
+            "background_glosses": []
+          },
+          "1351aaaf60b2dbba5f8dff6bb4be88485a6f22b795a33c9fd876e7b4dfcff762": {
+            "background_glosses": [],
+            "option_notes": {
+              "大学": "正确：「だいがく」写作「大学」，表示“大学”。",
+              "学校": "泛指“学校”是「学校（がっこう）」。",
+              "学生": "“学生”是后面的「学生（がくせい）」。",
+              "名字": "“名字”是「名前（なまえ）」。"
+            }
           }
         },
         "history": {

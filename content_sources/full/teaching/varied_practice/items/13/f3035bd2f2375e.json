@@ -2252,6 +2252,73 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "ここに座って（　）。",
+              "task": "补全句子：请坐在这里。",
+              "answer": "ください",
+              "accepted_answers": [
+                "ください",
+                "下さい"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ここに座ってください。\n请坐在这里。\n动词て形＋ください，请对方做某事。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a59902570d78a1351eb4e3a45e88f155",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:particle_ni:destination",
+                  "word:jmdict:1291800:すわる:jmdict:1291800:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "もう一度説明して（　）。",
+              "task": "补全句子：请再说明一次。",
+              "answer": "ください",
+              "accepted_answers": [
+                "ください",
+                "下さい"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "もう一度説明してください。\n请再说明一次。\n动词て形＋ください，请对方做某事。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:86417f6ac0148da3da5dd2b66d867af5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:2005860:もういちど:jmdict:2005860:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_transform": [
@@ -2751,6 +2818,42 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "asking_way"
+              }
+            },
+            {
+              "prompt": "この本を読みます。",
+              "task": "把「読みます」改为请对方读书的礼貌请求，只写动词到句尾。",
+              "answer": "読んでください",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "请求读书用読む的て形読んで＋ください。",
+              "accepted_answers": [
+                "読んでください",
+                "よんでください"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:095f1c12d12bae8a613e3f485f2a4e22",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "読みます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:te_form:godan_bu_nu",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_form:iku_exception"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -3704,6 +3807,86 @@
               },
               "hint": "请用词典确认这个词的意思。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "大きく ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "大きく書いてください。",
+              "accepted_answers": [
+                "大きく書いてください。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "大きく",
+                "書い",
+                "て",
+                "ください。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "大きく書いてください。\n请写大一点。\nい形容词副词形「大きく」修饰动词，句尾用て形「書いて」加「ください」礼貌请求对方写大一些。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:6c98735bd007f481f2fb5223f91f48eb",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "大きく ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              },
+              "hint": "请写大一点。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "ゆっくり ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "ゆっくり話してください。",
+              "accepted_answers": [
+                "ゆっくり話してください。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "ゆっくり",
+                "話し",
+                "て",
+                "ください。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "ゆっくり話してください。\n请慢慢说。\n副词「ゆっくり」修饰动词，句尾用て形「話して」加「ください」礼貌请求对方慢慢说。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:b9ca112c7937ad15264130fdb3b0ccb0",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "ゆっくり ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1013050:ゆっくり:jmdict:1013050:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              },
+              "hint": "请慢慢说。",
+              "hint_policy": "fold_always"
             }
           ],
           "targeted_correction": [
@@ -4516,7 +4699,13 @@
             }
           },
           "eef4357808115551a3a256a2af593132814da5b1fca45d2181923b591a418116": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "降りて": "A：在哪里下车？B：请在下一站下车（句意：B：次の駅で降りてください。）。",
+              "降りる": "是词典形，「降りた」是た形，「降りない」是ない形，都不能直接接ください。",
+              "降りた": "「降りる」是词典形，「降りた」是た形，「降りない」是ない形，都不能直接接ください。",
+              "降りない": "「降りる」是词典形，「降りた」是た形，「降りない」是ない形，都不能直接接ください。"
+            }
           },
           "47442b391dc1bfaf429a71fb5cb01f61d28a04b7c6fa6a5f8458d4303b368598": {
             "background_glosses": []
@@ -4531,7 +4720,12 @@
             "background_glosses": []
           },
           "cb5125e7c1ee87d6daff8a7e8291a84f918d3040e68bd785999e46dd93a27715": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "閉めてください": "觉得冷就请司机关窗，用「閉めてください」（句意：（在出租车里）有点冷，请把窗户关上。）。",
+              "閉めた": "「開けてください」和“冷”相反，「閉めた」是普通体过去式，说的是已经关了，不是请求。",
+              "開けてください": "与“冷”相反，「閉めた」是普通体过去式，说的是已经关了，不是请求。"
+            }
           },
           "fbbc414afc4b21d97dda8f68bb3eb9387d33a1c2648bc980ecf1d464e4fc4f07": {
             "background_glosses": []
@@ -4630,7 +4824,12 @@
                 "meaning": "窗户",
                 "target_id": "word:jmdict:1401400:まど:jmdict:1401400:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "ください": "A：有点冷，请把窗户关上（句意：B：はい。）。",
+              "います": "接「います」构成「閉めています」表示正在关窗的陈述，不是请求。",
+              "ありました": "接「ありました」表示过去早已关好的状态（且通常说「窓が閉めてありました」），不能用来请对方现在关窗。"
+            }
           },
           "30131bfc1a674fa9786082f34fa106507ec6a5f59650179841d4e4e21fa17ec0": {
             "background_glosses": [
@@ -4642,13 +4841,29 @@
                 "meaning": "名字",
                 "target_id": "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "書いてください": "题目要求请对方写名字，用动词て形加「ください」，填「書いてください」（句意：请在这里写上名字。）。",
+              "書きました": "是过去肯定形，表示“已经写了”。",
+              "書きません": "是非过去否定形，表示“不写”，两者都是陈述句而不是礼貌请求。"
+            }
           },
           "06317214c720e8239a885f76d81ca5d746e7e5ed951f348638ff3d0687abbef6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "見てください": "A：邮局在哪里？ B：请看这张地图，在这里（句意：B：この地図を見てください。ここです。）。",
+              "見てくれました": "表示“别人（在过去）为我看了”，方向和时态都不对。",
+              "見えます": "是自动词“看得见”，对象助词用「が」而不用「を」（不说「地図を見えます」），也不是请对方看的请求。"
+            }
           },
           "9138c6c69864975ec7a84865eb21a6e1647c5a3ef82f8bb25009c3ceb7bb6d5a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "急いで": "「ください」前面必须接动词て形，「急ぐ」的て形是「急いで」，构成礼貌请求「急いでください」（句意：（在出租车里）请快点开到机场，没时间了。）。",
+              "急ぐ": "「ください」前面必须接动词て形，「急ぐ」的て形是「急いで」，构成礼貌请求「急いでください」。",
+              "急いだ": "「急ぐ」是原形、「急いだ」是过去形（た形），都不能直接接「ください」。",
+              "急げ": "是生硬的命令形，对司机说既失礼也不能接「ください」。"
+            }
           },
           "c88f26c37bd7015d43c2011d89d37dc5c57fdcf5338c3fdd3766b4838a85a6bc": {
             "background_glosses": []
@@ -4699,6 +4914,29 @@
             "background_glosses": []
           },
           "bab31df3516a1316f75379b71ade5b58abe68cbbfa51a9937722fca94362a064": {
+            "background_glosses": []
+          },
+          "a15a21f9ff6f0a9ed2b19c193be27f00459738e5f5e61e8e186aa716363d321a": {
+            "background_glosses": [
+              {
+                "start": 2,
+                "end": 3,
+                "surface": "本",
+                "meaning": "书",
+                "target_id": "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+              }
+            ]
+          },
+          "3a3472f64e25bf357bc47dad45230db86fdd897e3c77340c21572da43fa9b375": {
+            "background_glosses": []
+          },
+          "1ced6556f929220831af187a5649b9ce9d15a981aa16d6ba38b077e6a3edc794": {
+            "background_glosses": []
+          },
+          "958c1aca2fd708de78e8b58aefa94383513cc22a9f1d6ad17c84b9bc088341be": {
+            "background_glosses": []
+          },
+          "1da75d05ab8762f4a37f54547b8ccf4de316bb6bba8a8ec23f94424acc0c2be4": {
             "background_glosses": []
           }
         },

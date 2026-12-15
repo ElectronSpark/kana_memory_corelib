@@ -1388,6 +1388,43 @@
                 "reviewed": true,
                 "scenario_id": "meaning_brother_swim_100m"
               }
+            },
+            {
+              "prompt": "田中さんは日本語を話すことができます。山田さんはできません。",
+              "task": "谁会说日语？",
+              "answer": "田中",
+              "choices": [
+                "田中",
+                "山田",
+                "两个人都会",
+                "两个人都不会"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "田中": "前句肯定「田中さんは話すことができます」。",
+                "山田": "后句写「山田さんはできません」，山田不会。",
+                "两个人都会": "山田被「できません」否定，并非两人都会。",
+                "两个人都不会": "前句明确肯定田中会说日语，非都不会。"
+              },
+              "feedback": "田中さんは日本語を話すことができます。\n田中会说日语，山田不会。\n「話すことができます」表具备说的能力。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:e49a5357bfccd84f8b5f26f5c4bba9ef",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "quote": "話すことができます"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "meaning_tanaka_yamada_speak"
+              }
             }
           ],
           "grammar_cloze": [
@@ -4870,6 +4907,49 @@
                 "reviewed": true,
                 "scenario_id": "correction_dict_form"
               }
+            },
+            {
+              "prompt": "ここで本を読みますことができます。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "ここで本を読むことができます",
+              "accepted_answers": [
+                "ここで本を読むことができます",
+                "ここでほんをよむことができます",
+                "ここで本をよむことができます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "ここで本を読みますことができます。"
+              ],
+              "feedback": "ここで本を読むことができます。\n可以在这里看书。\n「ことができる」前面必须接动词辞书形「読む」，不能用礼貌体「読みます」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:4135d6ee5a8a8cfcc5db9c935ddb0c05",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "読みます"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:ability:koto_ga_dekiru"
+                ],
+                "reviewed": true,
+                "scenario_id": "correction_dict_form"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -5536,6 +5616,12 @@
             "background_glosses": []
           },
           "747e2f52502fefd329865ec8329c30e30c68d798666e49be1d855f90d74e3f75": {
+            "background_glosses": []
+          },
+          "3aafd7dded5724de9509f57774b769b09e78b63c952eda7b8684ccf543e3c2f3": {
+            "background_glosses": []
+          },
+          "0d5fde079f2a70b5a02c5b841a77c58229e15473b0692c3de06f5f595cfbc3d4": {
             "background_glosses": []
           }
         }

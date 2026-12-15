@@ -1219,6 +1219,43 @@
                 "reviewed": true,
                 "scenario_id": "tsumori_negative_dialogue"
               }
+            },
+            {
+              "prompt": "A：今、駅へ行こうと思います。\nB：私は朝から車で行くつもりです。",
+              "task": "句中 B 的「行くつもりです」对应本课的什么作用？",
+              "answer": "表明早就定好的计划，比A临时刚想到的说法更笃定",
+              "choices": [
+                "表明早就定好的计划，比A临时刚想到的说法更笃定",
+                "表示B刚才临时突然改变主意开车去",
+                "向A请教明天去车站应该怎么坐车",
+                "说B昨天早上已经开车去过车站了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "表明早就定好的计划，比A临时刚想到的说法更笃定": "「〜つもりです」突出说话前早就敲定的打算，比「〜ようと思う」更明确笃定。",
+                "表示B刚才临时突然改变主意开车去": "临时冒出来的想法倾向用「〜ようと思う」，「つもり」相反地代表预先定好。",
+                "向A请教明天去车站应该怎么坐车": "B陈述自己的交通方式，句中没有任何请求指教的疑问成分。",
+                "说B昨天早上已经开车去过车站了": "动词词典形接「つもりです」表示未发生的未来打算，并非昨天已去过。"
+              },
+              "feedback": "A：今、駅へ行こうと思います。　B：私は朝から車で行くつもりです。\nA：我现在打算去车站。　B：我打算从早上就开车去。\n相比#921学过的「〜ようと思う」（多为当下萌生的打算），「〜つもりです」体现的是早已定下的计划。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:7455cbd4a1d04e367d7da848f7bf62db",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 32,
+                    "quote": "行くつもりです"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "tsumori_vs_omou_contrast"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3436,6 +3473,92 @@
                 "reviewed": true,
                 "scenario_id": "tsumori_ikinai_error_corr"
               }
+            },
+            {
+              "prompt": "きょうはうちで本を読みますつもりです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "きょうはうちで本を読むつもりです",
+              "accepted_answers": [
+                "きょうはうちで本を読むつもりです",
+                "きょうはうちでほんをよむつもりです",
+                "きょうはうちで本をよむつもりです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "きょうはうちで本を読みますつもりです。"
+              ],
+              "feedback": "きょうはうちで本を読むつもりです。\n我今天打算在家看书。\n「つもりです」前面必须接动词的普通体（词典形「読む」），不能直接加在礼貌形「読みます」后面。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:6b33727c6fe517e89c808ff18c4ca5c3",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "quote": "読みますつもりです"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:intention:tsumori"
+                ],
+                "reviewed": true,
+                "scenario_id": "tsumori_masu_error_corr"
+              }
+            },
+            {
+              "prompt": "あしたは会社に行きないつもりです。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "あしたは会社に行かないつもりです",
+              "accepted_answers": [
+                "あしたは会社に行かないつもりです",
+                "あしたはかいしゃにいかないつもりです",
+                "あしたは会社にいかないつもりです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "あしたは会社に行きないつもりです。"
+              ],
+              "feedback": "あしたは会社に行かないつもりです。\n明天我打算不去公司了。\n「行く」是五段动词，否定形「ない形」要把「く」变成あ段「か」再加「ない」，写作「行かない」，不是「行きない」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:b7a3caaa51d5920ed54641b2c2372e20",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "行きない"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:intention:tsumori"
+                ],
+                "reviewed": true,
+                "scenario_id": "tsumori_ikinai_error_corr"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -3889,6 +4012,15 @@
             "background_glosses": []
           },
           "102451d6d63673ce6bef2acdc5794bbebbc050f2ac2a63e72e6d23e6120ab513": {
+            "background_glosses": []
+          },
+          "4a3a9247d2eabfd4cff1a477e2303556d137153faa7fb61178c41c2f70163e62": {
+            "background_glosses": []
+          },
+          "862ee626e7a62bd439cd4cfa39ddf26a272ab9f8a75b4b09ecf15981995101ca": {
+            "background_glosses": []
+          },
+          "575cfaca0d4eaced33c0e9cb7a3b3782ff484265bfffb38a18086bd309556a76": {
             "background_glosses": []
           }
         },

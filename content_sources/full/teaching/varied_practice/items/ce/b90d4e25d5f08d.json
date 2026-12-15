@@ -1695,6 +1695,96 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：はじめまして。ケンです。よろしくお願いします。\nB：こちらこそ。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "请多关照",
+              "choices": [
+                "请多关照",
+                "打扰了",
+                "我回来了",
+                "请进"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：はじめまして。ケンです。よろしくお願いします。\nB：こちらこそ。\nA：初次见面，我是小健。请多关照。B：我才要请您多关照。\nよろしくお願いします 是“请多关照”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:23485ae8688fad82f1474c6ee8e053fd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 24,
+                    "quote": "よろしくお願いします"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:focus:koso",
+                  "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                  "word:jmdict:1625780:はじめまして:jmdict:1625780:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2133750:よろしくおねがいします:jmdict:2133750:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "じゃあ、この手紙、よろしくお願いします。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "这封信就拜托你了",
+              "choices": [
+                "这封信就拜托你了",
+                "这封信请你读一下",
+                "初次见面，请多关照",
+                "这封信是给你的"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "じゃあ、この手紙、よろしくお願いします。\n那这封信就拜托你了。\nよろしくお願いします 也有“拜托了”的意思。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:deac5b145ee9e2b56000e47cdeeb8627",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 19,
+                    "quote": "よろしくお願いします"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "word:jmdict:1005900:じゃあ:jmdict:1005900:sense:1",
+                  "word:tegami:letter"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2133750:よろしくおねがいします:jmdict:2133750:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "office_daily"
+              }
             }
           ],
           "vocab_recall": [
@@ -1855,6 +1945,39 @@
                     "start": 0,
                     "end": 10,
                     "quote": "よろしくお願いします"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2133750:よろしくおねがいします:jmdict:2133750:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "请多关照",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "よろしくお願いします",
+              "accepted_answers": [
+                "よろしくお願いします",
+                "よろしくおねがいします"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "よろしくお願いします（よろしくおねがいします）\n固定表达。「よろしくお願いします」表示“请多关照”，用于自我介绍结尾和拜托别人的时候；更郑重可以说「どうぞよろしくお願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:002adc566962ae487f4e0883c66a6bdf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "请多关照"
                   }
                 ],
                 "background_ids": [],
@@ -2031,6 +2154,151 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "よろしくお願いします",
+              "task": "本课义项：请多关照。写出本课所学的假名读法。",
+              "answer": "よろしくおねがいします",
+              "accepted_answers": [
+                "よろしくおねがいします"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "よろしくお願いします：よろしくおねがいします。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:357f8933e774142101b4adbce757f7ac",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "よろしくお願いします"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2133750:よろしくおねがいします:jmdict:2133750:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "今日からよろしくお願いします。",
+              "task": "只写句中「よろしくお願いします」在本课中的假名读法，不必写整句。",
+              "answer": "よろしくおねがいします",
+              "accepted_answers": [
+                "よろしくおねがいします"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "よろしくお願いします：よろしくおねがいします。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:783071cc35b6c9432c199f5ebad0765f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 14,
+                    "quote": "よろしくお願いします"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2133750:よろしくおねがいします:jmdict:2133750:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "请多关照",
+              "choices": [
+                "请多关照",
+                "体育运动",
+                "电视",
+                "相机"
+              ],
+              "feedback": "初次见面，请多关照。\n固定表达。「よろしくお願いします」表示“请多关照”，用于自我介绍结尾和拜托别人的时候；更郑重可以说「どうぞよろしくお願いします」。",
+              "audio_text": "よろしくおねがいします",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "请多关照": "录音播放的是「よろしくお願いします（よろしくおねがいします）」，在本课中意为「请多关照」。",
+                "体育运动": "「体育运动」在日语里读作「スポーツ」，不是录音播放的「よろしくおねがいします」。",
+                "电视": "「电视」在日语里读作「テレビ」，不是录音播放的「よろしくおねがいします」。",
+                "相机": "「相机」在日语里读作「カメラ」，不是录音播放的「よろしくおねがいします」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8f1af5765c8d1195615576fc994176e7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2133750:よろしくおねがいします:jmdict:2133750:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "请多关照",
+              "choices": [
+                "请多关照",
+                "体育运动",
+                "电视",
+                "相机"
+              ],
+              "feedback": "初次见面，请多关照。\n固定表达。「よろしくお願いします」表示“请多关照”，用于自我介绍结尾和拜托别人的时候；更郑重可以说「どうぞよろしくお願いします」。",
+              "audio_text": "よろしくおねがいします",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8f1af5765c8d1195615576fc994176e7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:2133750:よろしくおねがいします:jmdict:2133750:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ]
@@ -2250,6 +2518,45 @@
           },
           "c1ad3e575ec6ef31c7503e9c876d9f1a753d99f7ce2ee4288631e4667266d41a": {
             "background_glosses": []
+          },
+          "d0d8b75c83e85feb8a769153adeda5b64498c0b16e6294f4054cc507aff8d69b": {
+            "background_glosses": []
+          },
+          "ba8a79cae5f5d60f96adef99e85b55266b22868ddf91d29fff0e502e1beb30c2": {
+            "background_glosses": []
+          },
+          "5d53a485bcaa88dbbe6f94466f91ab5b5f1e91dcba3f390682aa400fd6615406": {
+            "background_glosses": []
+          },
+          "17dc3763365cc56754bb53a7152cbd35ad0a5b1821c586567ee703bd70126151": {
+            "background_glosses": []
+          },
+          "c2227cf8c65bf789a8d05620351e960e23867142535d79bd47390b92bf7e17ae": {
+            "background_glosses": [],
+            "option_notes": {
+              "请多关照": "录音播放的是「よろしくお願いします（よろしくおねがいします）」，在本课中意为「请多关照」。",
+              "体育运动": "在日语里读作「スポーツ」，不是录音播放的「よろしくおねがいします」。",
+              "电视": "在日语里读作「テレビ」，不是录音播放的「よろしくおねがいします」。",
+              "相机": "在日语里读作「カメラ」，不是录音播放的「よろしくおねがいします」。"
+            }
+          },
+          "7251425148b2e47b710dafea2ecdab9c017d6526d78d5cb84995ab24763d1611": {
+            "background_glosses": [],
+            "option_notes": {
+              "请多关照": "搬家后初次向邻居做自我介绍，结尾用「よろしくお願いします」表示“请多关照”。",
+              "打扰了": "进屋拜访时说「お邪魔します（おじゃまします）」，不是自我介绍结尾的「よろしくお願いします」。",
+              "我回来了": "这是回家进门时说的「ただいま」，与向新邻居打招呼的「よろしくお願いします」无关。",
+              "请进": "请客人进屋应说「どうぞ（お入りください）」，而非访客说的「よろしくお願いします」。"
+            }
+          },
+          "cb71406ab16fde6b87426bf5dc1ec67b825dc75b74c51f1dc57ea735f1c59110": {
+            "background_glosses": [],
+            "option_notes": {
+              "这封信就拜托你了": "「よろしくお願いします」除初次见面外，也常用于托付事务，意为“那就拜托你了”。",
+              "这封信请你读一下": "请对方读信要说「読んでください」，这里同事是把寄信的事交给你办。",
+              "初次见面，请多关照": "虽然「よろしくお願いします」常用于初次见面，但同事托你寄信时表示“拜托了”。",
+              "这封信是给你的": "语境是同事请你帮忙寄信，并非送给你的，「よろしくお願いします」表达托付之意。"
+            }
           }
         }
       }

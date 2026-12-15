@@ -770,6 +770,87 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "今日",
+              "task": "本课义项：今天。写出本课所学的假名读法。",
+              "answer": "きょう",
+              "accepted_answers": [
+                "きょう"
+              ],
+              "alternative_answers": [
+                "こんにち",
+                "こんち",
+                "こんじつ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "今日：きょう。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:1a574d21b4b1cc99c4e27873df3b29f5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "今日"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "今日、日本語の本を買います。",
+              "task": "只写句中「今日」在本课中的假名读法，不必写整句。",
+              "answer": "きょう",
+              "accepted_answers": [
+                "きょう"
+              ],
+              "alternative_answers": [
+                "こんにち",
+                "こんち",
+                "こんじつ"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "今日：きょう。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:f964977c6e4bb255333010e178a0e746",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "今日"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_usage": [
@@ -2480,6 +2561,54 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "昨日は学校に行きました。（　）は図書館に行きます。",
+              "task": "补全句子：昨天去了学校，今天去图书馆。",
+              "answer": "今日",
+              "accepted_answers": [
+                "今日",
+                "きょう"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日は学校に行きました。今日は図書館に行きます。\n昨天去了学校，今天去图书馆。\n「今日」读きょう，今天。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:492ba0761738a0b8e4c2ff45cda7df03",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "vocab_orthography": [
@@ -3049,6 +3178,82 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "今天",
+              "choices": [
+                "今天",
+                "绿色",
+                "声音（人或动物发出的）",
+                "脸"
+              ],
+              "feedback": "今天休息。\n名词兼时间表达。今日通常不加に就能放在句首；本课读きょう。",
+              "audio_text": "きょう",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "今天": "录音播放的是「今日（きょう）」，在本课中意为「今天」。",
+                "绿色": "「绿色」在日语里读作「緑（みどり）」，不是录音播放的「きょう」。",
+                "声音（人或动物发出的）": "「声音（人或动物发出的）」在日语里读作「声（こえ）」，不是录音播放的「きょう」。",
+                "脸": "「脸」在日语里读作「顔（かお）」，不是录音播放的「きょう」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:90f5e6e36a49f67eb8e7e9b98a45fca6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "今天",
+              "choices": [
+                "今天",
+                "绿色",
+                "声音（人或动物发出的）",
+                "脸"
+              ],
+              "feedback": "今天休息。\n名词兼时间表达。今日通常不加に就能放在句首；本课读きょう。",
+              "audio_text": "きょう",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:90f5e6e36a49f67eb8e7e9b98a45fca6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
           ]
         },
         "contexts": {
@@ -3358,6 +3563,27 @@
           },
           "c76bf5337b52476daf212a7192a10097df272f0717360bae44c887b871acdbd9": {
             "background_glosses": []
+          },
+          "c09e5a96b283bc7a39311dd0246c65c4eadd5ca1f8eb5a831cdd0e53e7f47f44": {
+            "background_glosses": []
+          },
+          "1145c73f375ea794e365a44587d5f036440bb497ab477bf87898460a6f799b11": {
+            "background_glosses": []
+          },
+          "de8cf13de1eb7afe2636c17104fddb046f3ef4b4fb9584c62b232ce71c96357d": {
+            "background_glosses": []
+          },
+          "544e0aa6c223326629ae2ebfc20ec4e4aad2fa4fd5568559fe11a356dfc60611": {
+            "background_glosses": []
+          },
+          "d845bc5e6507546497faf1b6865366d99ee683489621292cfb23dca6e29586c0": {
+            "background_glosses": [],
+            "option_notes": {
+              "今天": "录音播放的是「今日（きょう）」，在本课中意为「今天」。",
+              "绿色": "在日语里读作「緑（みどり）」，不是录音播放的「きょう」。",
+              "声音（人或动物发出的）": "在日语里读作「声（こえ）」，不是录音播放的「きょう」。",
+              "脸": "在日语里读作「顔（かお）」，不是录音播放的「きょう」。"
+            }
           }
         },
         "history": {

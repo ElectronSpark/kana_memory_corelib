@@ -487,6 +487,46 @@
                 "水だ／け／飲みます。": "把助词「だけ」从中间扯断，导致读音和语义同时破碎。",
                 "水／だ／け／飲／み／ま／す／。": "逐拍点读的零碎分法不是连贯朗读练习目标。"
               }
+            },
+            {
+              "prompt": "駅へ行きます。",
+              "task": "按“词＋助词”连成组。",
+              "answer": "駅へ／行きます。",
+              "choices": [
+                "駅へ／行きます。",
+                "駅／へ行きます。",
+                "駅へ行／きます。"
+              ],
+              "feedback": "へ与前面的駅相连；这里不声称实际朗读只有一种短语边界。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "駅へ／行きます。": "方向助词「へ」紧跟在名词「駅」后面构成基本朗读组，中间不切开。",
+                "駅／へ行きます。": "把助词「へ」从前面名词切开并挂到动词前，破坏了“词＋助词”结构。",
+                "駅へ行／きます。": "硬生生从动词「行きます」的词干中间拆开，打断了词汇完整性。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_rule",
+                "context_id": "context:ed872e9fe6083d07b6dea4965d849e4a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "駅へ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:connected_phrasing"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "pronunciation_application": [
@@ -1560,6 +1600,86 @@
                 "‖": "必须停顿",
                 "×": "删去助词"
               }
+            },
+            {
+              "prompt": "私は駅へ行きます。",
+              "task": "选择本课建议的初步分组。",
+              "answer": "私は／駅へ／行きます。",
+              "choices": [
+                "私は／駅へ／行きます。",
+                "私／は駅／へ行／きます。",
+                "私／は／駅／へ／行／き／ま／す。"
+              ],
+              "feedback": "把助词先和前面的名词组成练习组。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "私は／駅へ／行きます。": "主语组「私は」、方向组「駅へ」和动词各按短语连接，清晰自然。",
+                "私／は駅／へ行／きます。": "把助词「は」「へ」错挂到下一词开头，还劈开了动词词干。",
+                "私／は／駅／へ／行／き／ま／す。": "全句每个音节都用斜线拆散，无法练习短语连读。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_application",
+                "context_id": "context:aa714541dbc0b2356769258a2e6d042b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "私は駅へ"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:connected_phrasing"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "本を読みます。",
+              "task": "选择保留结构的连贯朗读分组。",
+              "answer": "本を／読みます。",
+              "choices": [
+                "本を／読みます。",
+                "本／読／み／ます。",
+                "本を読／みま／す。"
+              ],
+              "feedback": "本を作为一个基本练习组，不能因此删助词。",
+              "safe": false,
+              "text_roles": {
+                "prompt": "study",
+                "answer": "study"
+              },
+              "option_notes": {
+                "本を／読みます。": "名词与宾格助词「を」先连贯读出（保留ん拍位），再接动词。",
+                "本／読／み／ます。": "不但把助词「を」漏掉，还把动词拆散，不能随意删掉必要音拍。",
+                "本を読／みま／す。": "在动词「読みます」中间胡乱划线切断，没有按短语切分。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "pronunciation_application",
+                "context_id": "context:e59a9e6804c1a75070e7530dc1ba2d15",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "本を"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "pronunciation:connected_phrasing"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1664,6 +1784,15 @@
             "background_glosses": []
           },
           "243d09bb03dd396f5c7e0d9ebd2521459fb9c3f83dc8386ad5c6ea3fb9e902cb": {
+            "background_glosses": []
+          },
+          "15e73ab57a46c440d57ac7b08b643db7f8414d2b6049723ca2b2d60f348f2b93": {
+            "background_glosses": []
+          },
+          "74def994f9e42f8d62bcf58e1ee0cd4b5c4a0cc7f52e222e9590709ed3af7248": {
+            "background_glosses": []
+          },
+          "b689cce950d0a8fcc8076521800d1e7f157fbf0a18b7efd80b98c05fc2e80896": {
             "background_glosses": []
           }
         },

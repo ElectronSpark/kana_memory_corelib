@@ -434,6 +434,52 @@
                 "reviewed": true,
                 "scenario_id": "study_school"
               }
+            },
+            {
+              "prompt": "夜のニュースを見ます。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "新闻消息",
+              "choices": [
+                "新闻消息",
+                "身体",
+                "疾病；生病",
+                "安全"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "看晚间新闻。\nニュース：新闻消息。看晚间新闻。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:ba1a2690d2a2cbb61f4d85bf08452ae3",
+                "example_id": "example:49eebcbeecc1175cc83f26c04a8a0ab2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "ニュース"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "ニュース": "ニュース"
+              },
+              "option_notes": {
+                "身体": "日语中“身体”是「体（からだ）」，不是外来词「ニュース」。",
+                "疾病；生病": "日语中“疾病；生病”是「病気（びょうき）」，与看新闻无关。",
+                "安全": "日语中“安全”是「安全（あんぜん）」，不读作「ニュース」。",
+                "新闻消息": "句中「ニュース」表示“新闻消息”（句意：看晚间新闻）。"
+              }
             }
           ],
           "vocab_usage": [
@@ -1519,6 +1565,94 @@
                 "reviewed": true,
                 "scenario_id": "daily_life"
               }
+            },
+            {
+              "prompt": "夜の（　）を見ます。",
+              "task": "填入表示“新闻消息”的本课单词。",
+              "answer": "ニュース",
+              "choices": [
+                "ニュース",
+                "体",
+                "病気",
+                "安全"
+              ],
+              "feedback": "夜のニュースを見ます。\n看晚间新闻。",
+              "safe": false,
+              "option_notes": {
+                "体": "意思是“身体”，句中搭配「夜の…を見ます」指晚间电视新闻，不是看身体。",
+                "病気": "意思是“疾病；生病”，不与「夜の…を見ます」自然搭配。",
+                "安全": "意思是“安全”，无法与「見る」搭配表示观看晚间节目。",
+                "ニュース": "「ニュース」表示“新闻消息”，填入句中正合“看晚间新闻”的语境与搭配。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f7ae874c62776bbb5f951edb0e2d10ee",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1153930:あんぜん:jmdict:1153930:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1409140:からだ:jmdict:1409140:sense:1",
+                  "word:jmdict:1490230:びょうき:jmdict:1490230:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "夜の（　）を見ます。",
+              "task": "填入表示“新闻消息”的本课单词。",
+              "answer": "ニュース",
+              "choices": [
+                "ニュース",
+                "体",
+                "病気",
+                "安全"
+              ],
+              "feedback": "夜のニュースを見ます。\n看晚间新闻。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f7ae874c62776bbb5f951edb0e2d10ee",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1153930:あんぜん:jmdict:1153930:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1409140:からだ:jmdict:1409140:sense:1",
+                  "word:jmdict:1490230:びょうき:jmdict:1490230:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "reading_comprehension": [
@@ -1690,6 +1824,50 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "夜のニュースを見ます。",
+              "task": "选出整句的意思。",
+              "answer": "看晚间新闻。",
+              "choices": [
+                "看晚间新闻。",
+                "看晚间广告。",
+                "看晚间纪录片。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "看晚间新闻。\nニュース：新闻消息。看晚间新闻。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_interpretation",
+                "context_id": "context:ba1a2690d2a2cbb61f4d85bf08452ae3",
+                "example_id": "example:49eebcbeecc1175cc83f26c04a8a0ab2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "ニュース"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "ニュース": "ニュース"
+              },
+              "option_notes": {
+                "看晚间广告。": "句中「ニュース」是“新闻消息”，不是广告，不能译作“看晚间广告”。",
+                "看晚间纪录片。": "句中「ニュース」指新闻消息，并不是纪录片。",
+                "看晚间新闻。": "ニュース：新闻消息。"
+              }
             }
           ],
           "vocab_recall": [
@@ -1817,6 +1995,115 @@
                   "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
                   "word:jmdict:1305990:つかう:jmdict:1305990:sense:1"
                 ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "新闻消息",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "ニュース",
+              "accepted_answers": [
+                "ニュース",
+                "ニュース"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "ニュース（ニュース）\n名词。「ニュースを見る」是“看新闻”；报纸这个载体则是「新聞」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:555d1c2f50e6adbee1e1a43e42015da1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "新闻消息"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "新闻消息",
+              "choices": [
+                "新闻消息",
+                "身体",
+                "疾病；生病",
+                "安全"
+              ],
+              "feedback": "看晚间新闻。\n名词。「ニュースを見る」是“看新闻”；报纸这个载体则是「新聞」。",
+              "audio_text": "ニュース",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "新闻消息": "录音播放的是「ニュース」，在本课中意为「新闻消息」。",
+                "身体": "「身体」在日语里读作「体（からだ）」，不是录音播放的「ニュース」。",
+                "疾病；生病": "「疾病；生病」在日语里读作「病気（びょうき）」，不是录音播放的「ニュース」。",
+                "安全": "「安全」在日语里读作「安全（あんぜん）」，不是录音播放的「ニュース」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:383e2169e250c145c7486bf1bafafb88",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "新闻消息",
+              "choices": [
+                "新闻消息",
+                "身体",
+                "疾病；生病",
+                "安全"
+              ],
+              "feedback": "看晚间新闻。\n名词。「ニュースを見る」是“看新闻”；报纸这个载体则是「新聞」。",
+              "audio_text": "ニュース",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:383e2169e250c145c7486bf1bafafb88",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1091500:ニュース:jmdict:1091500:sense:1"
@@ -2130,6 +2417,57 @@
           },
           "febb68c6b3dcae4048a5a2dc4d8ca34bb5e232028fcd2467ef5fc27efb8f83d8": {
             "background_glosses": []
+          },
+          "680544b58f33a24f6e2a53e80ef95e720b2108389f4cc8da1d8fcd68bf32ae5c": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 1,
+                "surface": "夜",
+                "meaning": "夜晚",
+                "reading": "よる",
+                "target_id": "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+              }
+            ]
+          },
+          "d910c76e7156b1571b6793bf614ed9e80f37981882357a7fc9b1ea067112009b": {
+            "background_glosses": []
+          },
+          "e77edeba272e3b562d87ab0c17e62915b3dbea049b1b35499763d06862a07fa6": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 1,
+                "surface": "夜",
+                "meaning": "夜晚",
+                "reading": "よる",
+                "target_id": "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+              }
+            ]
+          },
+          "4020fa332ae4e4bf5c983fea8b99f4aa373610813d650f026ee5be2c27301eea": {
+            "background_glosses": []
+          },
+          "10bb78c1c8c8339aea7181a4d36cdae75bbdca262e19898b1686462f0297bde5": {
+            "background_glosses": []
+          },
+          "6d259a502a55077b66da9e278317a7755a24feb6fdd690d4f518803023d39523": {
+            "background_glosses": [],
+            "option_notes": {
+              "ニュース": "表示“新闻消息”，填入句中正合“看晚间新闻”的语境与搭配。",
+              "体": "意思是“身体”，句中搭配「夜の…を見ます」指晚间电视新闻，不是看身体。",
+              "病気": "意思是“疾病；生病”，不与「夜の…を見ます」自然搭配。",
+              "安全": "意思是“安全”，无法与「見る」搭配表示观看晚间节目。"
+            }
+          },
+          "7bee94a62791cb37292a5a9ca536d7387e55abab6e850c1e057322544054126c": {
+            "background_glosses": [],
+            "option_notes": {
+              "新闻消息": "录音播放的是「ニュース」，在本课中意为「新闻消息」。",
+              "身体": "在日语里读作「体（からだ）」，不是录音播放的「ニュース」。",
+              "疾病；生病": "在日语里读作「病気（びょうき）」，不是录音播放的「ニュース」。",
+              "安全": "在日语里读作「安全（あんぜん）」，不是录音播放的「ニュース」。"
+            }
           }
         },
         "history": {

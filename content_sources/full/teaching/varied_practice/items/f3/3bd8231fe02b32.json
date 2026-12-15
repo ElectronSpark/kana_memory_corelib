@@ -1281,6 +1281,45 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "先生が帰るまで日本語をやります。",
+              "task": "句中「帰るまで」在这句话里表达什么？",
+              "answer": "标明学日语一直持续到老师回去为止",
+              "choices": [
+                "标明学日语一直持续到老师回去为止",
+                "指定老师回去之后才开始学的时刻",
+                "标明老师回去时要前往的那个地方",
+                "标明老师回去时乘坐的是什么工具"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "本句中：标明学日语一直持续到老师回去为止。\n先生が帰るまで日本語をやります。\n一直学日语，直到老师回去。\n动词词典形＋まで，表示动作持续到那件事发生为止。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6ec8886829e7e53c3222fa0133c136ce",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "帰るまで"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012980:やる:jmdict:1012980:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3124,6 +3163,74 @@
                   "grammar:particle_kara_made:range"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "九時（　）五時まで働きます。",
+              "task": "补全句子：从九点工作到五点。",
+              "answer": "から",
+              "choices": [
+                "から",
+                "まで",
+                "を"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "九時から五時まで働きます。\n从九点工作到五点。\n后面有「五時まで」标出结束时间，前面用「から」标明开始工作的起点是九点。\n「まで」标终点，再填会缺少起点；「を」标动作宾语或经过的场所，不能接在时刻「九時」后表开始时间。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:79d0e47f0ea287b83d3b700aadceaec1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "駅から家（　）歩きます。",
+              "task": "补全句子：从车站走到家。",
+              "answer": "まで",
+              "choices": [
+                "まで",
+                "から",
+                "の"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "駅から家まで歩きます。\n从车站走到家。\n前面「駅から」标出起点，这里用「まで」标出步行的终点是家。\n「から」标起点，不能与「駅から」重复；「の」用于连接两个名词，后面不能直接跟动词「歩きます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2d76a4b5054c59ae43633d088c2a68d3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
               }
             }
           ],
@@ -6118,6 +6225,54 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "昨日は朝（　）夜まで日本語を勉強しました。",
+              "task": "补全句子：我昨天从早到晚都在学习日语。",
+              "answer": "から",
+              "accepted_answers": [
+                "から"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日は朝から夜まで日本語を勉強しました。\n我昨天从早到晚都在学习日语。\n「朝から」标起点，「夜まで」标终点。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:15e63d8732113c149dab3027a44c185c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 21,
+                    "quote": "昨日は朝（　）夜まで日本語を勉強しました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              }
             }
           ]
         },
@@ -6513,7 +6668,12 @@
             "background_glosses": []
           },
           "9de4335c08455b4b7203d4d875c56f36eed0cbd60b11aec6a8ed433d1ab0349a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "から": "から表示起点，まで表示终点（句意：和他一起从家走到车站。）。",
+              "へ": "表示方向，「で」表示动作的地点，都不能和「まで」一起表示起点。",
+              "で": "「へ」表示方向，「で」表示动作的地点，都不能和「まで」一起表示起点。"
+            }
           },
           "caf0771785d2c530a65c394b39e38c5213a910a17836daf7431489186524c3ed": {
             "background_glosses": [],
@@ -6661,28 +6821,74 @@
                 "meaning": "学校；院校",
                 "target_id": "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "まで": "前面「駅から」标出起点，这里用「まで」标出步行的终点是学校（句意：今天从车站走到学校。）。",
+              "から": "标起点，不能与前面的「駅から」重复。",
+              "を": "搭配「歩きます」时「を」表示在某处内部走动或经过某条路，不能标出这段路程的终点。"
+            }
           },
           "9853d7cbdbb31a15e4c6b30b5c8d2745302570ae009d319d139ebe5dd10bcc1b": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "まで": "前面有「京都から」标出起点，这里用「まで」标明旅行到达的终点是东京（句意：从京都一路旅行到了东京。）。",
+              "が": "标动作主语，东京不是去旅行的人。",
+              "は": "提示话题，不能代替「まで」标出移动的终点。"
+            }
           },
           "9d117bea0939d314c75b8676326ce414dc7bee19aed53927a4d03ae656d8aff8": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "から": "后面有「京都まで」标明终点，前面用「から」标出旅行出发的起点是大阪（句意：我和朋友从大阪旅行到了京都。）。",
+              "まで": "标终点，会与「京都まで」重复。",
+              "で": "标动作发生的场所，「に」标存在地或目的地，都不能标出发起点。",
+              "に": "「で」标动作发生的场所，「に」标存在地或目的地，都不能标出发起点。"
+            }
           },
           "e8bf7b6d5585c03642b2e6d552e2db469414f72239706c4cdabf4a5b4d54ca95": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "まで": "前面「家から」是出发的起点，车站是步行的终点，用「まで」（句意：我从家走到了车站。）。",
+              "から": "标起点，不能重复使用。",
+              "で": "表示在车站这一范围内走动，不表到达终点。",
+              "が": "标主语，车站不是走路的主体。"
+            }
           },
           "5c0801d2f5ae7ecb605e26890ff68701f56a4ba7b4b6bddbf028383f1b4c371f": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "から": "后面有「大学まで」标明终点，前面用「から」标出步行的起点是车站（句意：每天早上从车站走到大学。）。",
+              "まで": "标终点，会与后面重复。",
+              "で": "标动作场所，不标起点。",
+              "を": "配「歩きます」表示在车站里走或穿过车站，不能表“从车站出发”。"
+            }
           },
           "ce4cf53a8d4bd6fb7742a9c1ff3f2b289aa0003ec11c1bb7fbe64bbd824608e1": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "から": "前句说早上没有，说明中午是开始售卖的时间起点，用「から」（句意：店员：早上没有面包，从中午开始卖。）。",
+              "まで": "表示持续到中午为止，与“早上没有”矛盾。",
+              "で": "不能接时间点「昼」表开始时间。",
+              "を": "标卖的商品，不能把时间「昼」当成售卖对象。"
+            }
           },
           "2769de09432aacf013b996812b5e231ca158761c5b8f897bbc2f13140f29b500": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "まで": "后句说从明天起变贵，说明便宜的价格持续到今天结束，用「まで」标终点（句意：店员：面包到今天为止便宜，从明天起就贵了。）。",
+              "から": "表起点，“从今天起便宜”与后句矛盾。",
+              "で": "不能直接修饰形容词「安いです」表持续终点。",
+              "に": "相对时间词「今日」后不加时间点助词「に」，且「に」也不表截止。"
+            }
           },
           "ce82d4bc01a98eb5497be31a64f9e0f2c17625e870729228e77aaf597ed1c048": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "から": "后面有「郵便局まで」标出终点，前面用「から」标明坐车出发的起点是车站（句意：邮局很远。请从车站坐公交车去邮局。）。",
+              "まで": "标终点，不能与「郵便局まで」重复。",
+              "で": "标动作场所或交通工具（如「バスで」），「に」标目的地，都不能标出发起点。",
+              "に": "「で」标动作场所或交通工具（如「バスで」），「に」标目的地，都不能标出发起点。"
+            }
           },
           "1029a85b73eaebcfbd1786e758b002398b42abfcb7d7cd009983b1d01391bb2f": {
             "background_glosses": [
@@ -6731,7 +6937,12 @@
                 "reading": "じゅうじ",
                 "meaning": "十点"
               }
-            ]
+            ],
+            "option_notes": {
+              "から": "A：课从几点开始？B：从十点开始（句意：B：十時からです。）。",
+              "まで": "标终点，会变成“到十点为止”。",
+              "を": "标动作宾语或经过的场所，不能接在时间词后配「です」。"
+            }
           },
           "9ff10aa0460deb642b87778b5f207d62ab9cc58a2aecf45f0c57c3aecaf0b892": {
             "background_glosses": [
@@ -6752,6 +6963,58 @@
             "background_glosses": []
           },
           "a78529cff1baf386178d35559beee6cc0ad31860060ac2ceecc0eb8147945475": {
+            "background_glosses": [],
+            "option_notes": {
+              "まで": "「から」标出起点，「まで」标出终点（到五点为止）（句意：图书馆从九点开到五点。）。",
+              "を": "格助词「を」用于标示他动词的直接宾语或移动经过的场所，与此处句法结构不符。",
+              "が": "格助词「が」用于标示主语、存在对象或能力好恶对象（或接分句表转折），不符合此处空位功能。",
+              "も": "助词「も」表示同类追加“也”或全面肯定／否定，不符合此处语法关系。"
+            }
+          },
+          "95c06c0c9cd8810ff83ff061acc85fc169737b8afc7e0adb7290e453de523382": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明学日语一直持续到老师回去为止": "动词词典形「帰る」后接「まで」，表示学日语这个动作会一直持续到老师回去为止。",
+              "指定老师回去之后才开始学的时刻": "「まで」标出的是动作结束的终点，不是“回去之后才开始”。",
+              "标明老师回去时要前往的那个地方": "标明移动目的地要用「に／へ」，原句未提及老师回去的地点。",
+              "标明老师回去时乘坐的是什么工具": "标明交通工具要用助词「で」，句中根本没有提到交通方式。"
+            }
+          },
+          "1ef05ee9efb7be91241dfcd2424d1ef6a655f66a0a47f2d58553e4fa0bffa076": {
+            "background_glosses": [
+              {
+                "start": 9,
+                "end": 13,
+                "surface": "働きます",
+                "reading": "はたらきます",
+                "meaning": "工作",
+                "target_id": "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1"
+              }
+            ],
+            "option_notes": {
+              "から": "后面有「五時まで」标出结束时间，前面用「から」标明开始工作的起点是九点（句意：从九点工作到五点。）。",
+              "まで": "标终点，再填会缺少起点。",
+              "を": "标动作宾语或经过的场所，不能接在时刻「九時」后表开始时间。"
+            }
+          },
+          "a102ad96d317bf86524ecf8d4ed74a4afc8955fcd7ee50251ef2fa6876a3cf21": {
+            "background_glosses": [
+              {
+                "start": 3,
+                "end": 4,
+                "surface": "家",
+                "reading": "いえ",
+                "meaning": "房屋；家",
+                "target_id": "word:jmdict:1191730:いえ:jmdict:1191730:sense:1"
+              }
+            ],
+            "option_notes": {
+              "まで": "前面「駅から」标出起点，这里用「まで」标出步行的终点是家（句意：从车站走到家。）。",
+              "から": "标起点，不能与「駅から」重复。",
+              "の": "用于连接两个名词，后面不能直接跟动词「歩きます」。"
+            }
+          },
+          "1702acbd6f3be08255721450f535478db0b98dbefed1d81d615988b8879a01d7": {
             "background_glosses": []
           }
         },

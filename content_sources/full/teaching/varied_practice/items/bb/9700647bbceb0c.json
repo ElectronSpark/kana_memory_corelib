@@ -1250,6 +1250,76 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "その本は何ですか。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "在名词前指明哪一个对象",
+              "choices": [
+                "在名词前指明哪一个对象",
+                "把句中的动作变成过去式",
+                "单独作主语而不接名词"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "把句中的动作变成过去式": "礼貌过去式由「ました」等句尾变化表达，「その」放在名词前指明具体对象。",
+                "单独作主语而不接名词": "可以单独作名词成分的是「これ・それ・あれ」，「この・その・あの」后面必须接名词。",
+                "在名词前指明哪一个对象": "「この・その・あの」后必须紧接名词，分别对应这、那和远处那一个。"
+              },
+              "feedback": "その本は何ですか。\n（你手边）那本书是什么书？\n「この・その・あの」后必须紧接名词，分别对应这、那和远处那一个。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e7e0a8d10569af2688dc24d3db909ada",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "その"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：この傘ですか。\nB：いいえ、あの傘です。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "在名词前指明哪一个对象",
+              "choices": [
+                "在名词前指明哪一个对象",
+                "把句中的动作变成过去式",
+                "对名词的数量进行否定"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "把句中的动作变成过去式": "句中没有出现过去式变化，「あの」加在「傘」前指离双方都远的那把伞。",
+                "对名词的数量进行否定": "否定数量需借助否定助动词与数量词，「あの」只负责在名词前指示远处的对象。",
+                "在名词前指明哪一个对象": "「この・その・あの」修饰后面的名词，按位置区分指代哪一个。"
+              },
+              "feedback": "A：この傘ですか。\nB：いいえ、あの傘です。\nA：是这把伞吗？B：不，是（远处）那把伞。\n「この・その・あの」修饰后面的名词，按位置区分指代哪一个。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:939d81612dcd6d7f1745a8c33e375638",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 18,
+                    "quote": "あの"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2741,6 +2811,78 @@
                   "grammar:demonstrative:pronouns",
                   "grammar:question:ka",
                   "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:determiners"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "（　）人は先生です。",
+              "task": "按给定意思补全句子：我身边这位是老师。",
+              "answer": "この",
+              "choices": [
+                "この",
+                "これ",
+                "ここ"
+              ],
+              "feedback": "この・その・あの后面必须接名词，分别对应这、那、远处那。\n我身边这位是老师。\nこれ可单独作名词成分，这组形式不可在不接名词时直接当“这个”。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:d3be701be6463cd4b0f08c1a1593026b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:determiners"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "（　）人は学生です。",
+              "task": "按给定意思补全句子：远处那个人是学生。",
+              "answer": "あの",
+              "choices": [
+                "あの",
+                "あれ",
+                "あそこ"
+              ],
+              "feedback": "この・その・あの后面必须接名词，分别对应这、那、远处那。\n远处那个人是学生。\nこれ可单独作名词成分，这组形式不可在不接名词时直接当“这个”。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:20b64379c14cb19df93ca11ef976f97d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
                 ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
@@ -5065,19 +5207,49 @@
             ]
           },
           "c8bfea6a90370827a1f51e9c0f1f27e9474e7505140c74b9e4abedbb96b90ac5": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "あの": "A：我买那边那个包（句意：B：あれですか。）。",
+              "あれ": "是独立代词，后面不能直接接名词「鞄」。",
+              "この": "指说话人A手边的包，若是如此B会用「それ」而不会用「あれ」反问。",
+              "その": "指听话人B身边的包，若是如此B会用「これ」而不会用「あれ」确认。"
+            }
           },
           "b64cee67f7a8c0b6cfb552931546d74512c8a1532ac433f3b425b5574579633e": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "この": "伞拿在说话人A自己手里，修饰后面的名词「傘」要用表示近处的「この」（句意：我昨天买了这把伞。）。",
+              "これ": "是代词，后面不能直接接名词「傘」。",
+              "その": "指听话人B手边的伞，不符合A拿着伞给B看的情景。",
+              "あの": "指离双方都远处的伞，不能指自己手里的伞。"
+            }
           },
           "3744afff8766c40c21c1d7d0e33965f276b1c03c94141a7903b07d327914e3a6": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "この": "鞋正穿在说话人A自己脚上，离自己最近，修饰名词「靴」要用「この」（句意：这双鞋有点大。）。",
+              "その": "指听话人（店员）那边的鞋，不能指穿在自己脚上的鞋。",
+              "あの": "指离双方都远处的鞋，与正在试穿的语境不符。",
+              "これ": "是独立代词，不能直接放在名词「靴」前面修饰名词。"
+            }
           },
           "db429ba6f4acc29d6baf8271da865e7c8a2c891556f94e936a315a207ed29b52": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "あの": "两人站在山上眺望远处的河，河离双方都远，修饰名词「川」要用「あの」（句意：远处那条河非常漂亮。）。",
+              "あれ": "是代词，不能直接修饰后面的名词「川」。",
+              "その": "用于靠近听话人一侧的事物，两人并肩远望时不用「その」。",
+              "この": "指就在眼前的河，不符合从山上远望河景的情境。"
+            }
           },
           "572f30ed992d5b2273c7df428170252996623129cdbef12948b485e43401f433": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "この": "A：这个蔬菜很便宜（句意：B：その野菜ですか。）。",
+              "その": "指B手边的蔬菜。",
+              "あの": "指离两人都远处的蔬菜。",
+              "これ": "是代词，不能直接接在名词「野菜」前面作修饰语。"
+            }
           },
           "2e16d99a44cafb22b88d92e94c853734904c2b5558c709239a42ceee78ecd3d2": {
             "background_glosses": [
@@ -5097,7 +5269,12 @@
                 "meaning": "轻",
                 "target_id": "word:jmdict:1252560:かるい:jmdict:1252560:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "この": "伞就在说话人手边，后面紧接名词「傘」，要用连体词「この」修饰（句意：这把伞很轻。）。",
+              "これ": "是独立代词，不能直接接在名词「傘」前面。",
+              "ここ": "是地点代词“这里”，既不指物品也不能直接修饰名词。"
+            }
           },
           "7186842878f50247744b1c462f10716ba49e166d28c11d85c0f7d036960a4c42": {
             "background_glosses": [
@@ -5117,7 +5294,12 @@
                 "meaning": "医院",
                 "target_id": "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "あの": "指远处的建筑且后面紧跟名词「建物」，要用「あの」作定语修饰（句意：远处那座建筑是医院。）。",
+              "あれ": "是代词“那个东西”，不能直接接在名词「建物」前面。",
+              "あそこ": "是地点代词“那边”，不能直接放在名词「建物」前作修饰语。"
+            }
           },
           "ea7090a92a201c8fc5571e00afcc756f971c3ebbb7a29623ece80f221cbf84a4": {
             "background_glosses": []
@@ -5153,10 +5335,44 @@
             "background_glosses": []
           },
           "9855ea801e10bc63bcde5e1c3fbe04e2268e917a233812480b15fe3155c331e4": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "その": "后面紧接名词「本」时，必须用连体词「その」（不能直接用代词「それ／これ／あれ」接名词）（句意：那本书是老师的吗？）。",
+              "それ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。",
+              "これ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。",
+              "あれ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。"
+            }
           },
           "fd540ae4e81693040b4957b2be02cf74d75407b0b9b7d9b704b9efcdda4a6d8e": {
+            "background_glosses": [],
+            "option_notes": {
+              "この": "直接修饰名词「鍵」且指说话人手边的物品，用「この」（句意：是这把钥匙吗？）。",
+              "これ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。",
+              "それ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。",
+              "あれ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。"
+            }
+          },
+          "830ef8d3b3e52f4087c67f4857834a1f71c5f3d4bc5037d4201fc83ab93fc115": {
             "background_glosses": []
+          },
+          "6769bdd2a4142d7cbe1e8c85b8abb45c36c689bd797699ac7b5c2dcb4eed7ecf": {
+            "background_glosses": []
+          },
+          "63fcf2f836ee13690b853b9d0ebab5553990e78906822cdfbab20d2c4bb579c9": {
+            "background_glosses": [],
+            "option_notes": {
+              "この": "これ可单独作名词成分，这组形式不可在不接名词时直接当“这个”（句意：我身边这位是老师。）。",
+              "これ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。",
+              "ここ": "对应「ここ・そこ・あそこ：指地点」（指示地点），与本句语法或语境不符。"
+            }
+          },
+          "0ed2c36400ecd1ee5a32a42dff0b9bd62baa94ace7999925490c6980459804f3": {
+            "background_glosses": [],
+            "option_notes": {
+              "あの": "これ可单独作名词成分，这组形式不可在不接名词时直接当“这个”（句意：远处那个人是学生。）。",
+              "あれ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。",
+              "あそこ": "对应「ここ・そこ・あそこ：指地点」（指示地点），与本句语法或语境不符。"
+            }
           }
         },
         "history": {

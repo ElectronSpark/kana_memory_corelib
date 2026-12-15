@@ -788,6 +788,50 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "先生のはなしを聞きます。",
+              "task": "选出标记词的写法。",
+              "answer": "話",
+              "choices": [
+                "話",
+                "本",
+                "名前",
+                "仕事"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生の話を聞きます。\n听老师讲话。\n名词“话、谈话”读作「はなし」，写作单汉字「話」（没有送假名「す」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_orthography",
+                "context_id": "context:cc0cfdc521cc3372066f51603195910e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "はなし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -814,6 +858,156 @@
                   }
                 ],
                 "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "话；谈话",
+              "choices": [
+                "话；谈话",
+                "打（电话）",
+                "放回；退回",
+                "摞起；叠放"
+              ],
+              "feedback": "听老师讲话。\n名词。「話」读“はなし”，是动词「話す」的名词形，一般不写送假名「し」；「話をする」表示“谈话”，「先生の話を聞く」表示“听老师讲话”；“话题”“故事”等义项本课不教。",
+              "audio_text": "はなし",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "话；谈话": "录音播放的是「話（はなし）」，在本课中意为「话；谈话」。",
+                "打（电话）": "「打（电话）」在日语里读作「かける」，不是录音播放的「はなし」。",
+                "放回；退回": "「放回；退回」在日语里读作「戻す（もどす）」，不是录音播放的「はなし」。",
+                "摞起；叠放": "「摞起；叠放」在日语里读作「重ねる（かさねる）」，不是录音播放的「はなし」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8c72aa96d204ca6195d4a4189d9f7e95",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "话；谈话",
+              "choices": [
+                "话；谈话",
+                "打（电话）",
+                "放回；退回",
+                "摞起；叠放"
+              ],
+              "feedback": "听老师讲话。\n名词。「話」读“はなし”，是动词「話す」的名词形，一般不写送假名「し」；「話をする」表示“谈话”，「先生の話を聞く」表示“听老师讲话”；“话题”“故事”等义项本课不教。",
+              "audio_text": "はなし",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:8c72aa96d204ca6195d4a4189d9f7e95",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_reading": [
+            {
+              "prompt": "話",
+              "task": "本课义项：话；谈话。写出本课所学的假名读法。",
+              "answer": "はなし",
+              "accepted_answers": [
+                "はなし"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "話：はなし。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:e617b8e740cb4b32f8239025d2d99d44",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "話"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "友達と話をします。",
+              "task": "只写句中「話」在本课中的假名读法，不必写整句。",
+              "answer": "はなし",
+              "accepted_answers": [
+                "はなし"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "話：はなし。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:0877f424d53f96951ede49f843539bec",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "話"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
@@ -901,6 +1095,33 @@
           },
           "2ed10b076767024260a704d7e12e99e2754b95f0e4cba6d9609be719ccfda180": {
             "background_glosses": []
+          },
+          "464d7eedf0d2e473e0be29f88ad22d6e237c1d3efc08da01e9e7b7e1cd8adc30": {
+            "background_glosses": []
+          },
+          "4085a99e6265f879bf96fba2e2c124b4beaf6524681594fbaedb355f674565c6": {
+            "background_glosses": []
+          },
+          "d3e1c7b207f0cc3702a63c9da7a350cab11cb70130a51ccfe99a9f95a5cffac0": {
+            "background_glosses": []
+          },
+          "f2988a949398f0f39fcbe1a802588fd49710f704e605c3064f455c943e40ca98": {
+            "background_glosses": [],
+            "option_notes": {
+              "话；谈话": "录音播放的是「話（はなし）」，在本课中意为「话；谈话」。",
+              "打（电话）": "在日语里读作「かける」，不是录音播放的「はなし」。",
+              "放回；退回": "在日语里读作「戻す（もどす）」，不是录音播放的「はなし」。",
+              "摞起；叠放": "在日语里读作「重ねる（かさねる）」，不是录音播放的「はなし」。"
+            }
+          },
+          "ab34b3e9c130d46a0c6fcbd13c387603da018895be4c89d5aaaaf0dc8820dc2c": {
+            "background_glosses": [],
+            "option_notes": {
+              "話": "正确：名词“话、讲话”读作「はなし」，写作「話」。",
+              "本": "读作「ほん」（书），不是「はなし」。",
+              "名前": "读作「なまえ」（名字），不是「はなし」。",
+              "仕事": "读作「しごと」（工作），不是「はなし」。"
+            }
           }
         }
       }

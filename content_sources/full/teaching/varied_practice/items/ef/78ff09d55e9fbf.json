@@ -2538,6 +2538,96 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "何を（　）？",
+              "task": "填入表示“做；进行”的本课单词。",
+              "answer": "する",
+              "choices": [
+                "する",
+                "本",
+                "鍵",
+                "家"
+              ],
+              "feedback": "何をする？\n做什么？",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "する": "此处应填入「する」（做；进行）：做什么？",
+                "本": "「本（ほん）」意为「书；书籍」，填入此处不符合句意。",
+                "鍵": "「鍵（かぎ）」意为「钥匙」，填入此处不符合句意。",
+                "家": "「家（いえ）」意为「房屋；家」，填入此处不符合句意。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:dd33fe3399fbaf0dd9dcf99ac0455166",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：あなたも（　）か。\nB：はい、私もします。",
+              "task": "文脈で選ぶ",
+              "answer": "します",
+              "choices": [
+                "します",
+                "傘",
+                "鍵",
+                "学校"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：あなたもしますか。\nB：はい、私もします。\n不规则动词「する」（做）的礼貌形是「します」，与答句「私もします」直接呼应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:e293b099ede270360bf9f8cc963c7ef9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -2739,6 +2829,115 @@
                 "background_ids": [
                   "grammar:particle_de:location"
                 ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "做；进行",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "する",
+              "accepted_answers": [
+                "する",
+                "する"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "する（する）\n不规则动词。活动名词＋をする表示做某事；礼貌形します，て形して。本课只学进行活动，不混入使变成、花费等义项。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:f5be9f045b2ff68891110460bf7883dc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "做；进行"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "做；进行",
+              "choices": [
+                "做；进行",
+                "蛋糕",
+                "桌子；餐桌",
+                "狗"
+              ],
+              "feedback": "我早上做体操。\n不规则动词。活动名词＋をする表示做某事；礼貌形します，て形して。本课只学进行活动，不混入使变成、花费等义项。",
+              "audio_text": "する",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "做；进行": "录音播放的是「する」，在本课中意为「做；进行」。",
+                "蛋糕": "「蛋糕」在日语里读作「ケーキ」，不是录音播放的「する」。",
+                "桌子；餐桌": "「桌子；餐桌」在日语里读作「テーブル」，不是录音播放的「する」。",
+                "狗": "「狗」在日语里读作「犬（いぬ）」，不是录音播放的「する」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:c4c090f1d265708518dd350872d9603e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "做；进行",
+              "choices": [
+                "做；进行",
+                "蛋糕",
+                "桌子；餐桌",
+                "狗"
+              ],
+              "feedback": "我早上做体操。\n不规则动词。活动名词＋をする表示做某事；礼貌形します，て形して。本课只学进行活动，不混入使变成、花费等义项。",
+              "audio_text": "する",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:c4c090f1d265708518dd350872d9603e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1157170:する:jmdict:1157170:sense:1"
@@ -3052,6 +3251,42 @@
           },
           "1b2e133e7dca303d3bca4c1360b3111e80dc6746fc96cc51ba693d3757a106a2": {
             "background_glosses": []
+          },
+          "d9edbce2327d2937f03238976416be254a30951ff19b3df0db08bb27ef425731": {
+            "background_glosses": [],
+            "option_notes": {
+              "做；进行": "A：田中さんはしますか。　B：いいえ。 A：田中做吗？　B：不做。 「します」是「する」（做；进行）的礼貌形；不是“有；存在”“成为”或“去”。",
+              "有；存在（物体）": "在日语里通常说「ある」，不是本句中的「する」。",
+              "成为；变成": "在日语里通常说「なる」，不是本句中的「する」。",
+              "去": "在日语里通常说「行く（いく）」，不是本句中的「する」。"
+            }
+          },
+          "b0a7263723648040d075dc56968ce4e5de23009d038816822aa8757a82e486e3": {
+            "background_glosses": []
+          },
+          "be0c3e29bb4d25db43858814ae5427616dcc33bef360f7c367c19597be909c6f": {
+            "background_glosses": []
+          },
+          "886576b84cd36938feb0707356cbde58525a71703b1f7941cc001ef002030e1f": {
+            "background_glosses": []
+          },
+          "68242a7cd341c402327824a8a4018cc3e9c0a96498f51793825e7b320e9a93aa": {
+            "background_glosses": [],
+            "option_notes": {
+              "做；进行": "录音播放的是「する」，在本课中意为「做；进行」。",
+              "蛋糕": "在日语里读作「ケーキ」，不是录音播放的「する」。",
+              "桌子；餐桌": "在日语里读作「テーブル」，不是录音播放的「する」。",
+              "狗": "在日语里读作「犬（いぬ）」，不是录音播放的「する」。"
+            }
+          },
+          "45b7bbd2998dfa20e8fa455b71850c397ff826b93088d81c1e36eac6410687bc": {
+            "background_glosses": [],
+            "option_notes": {
+              "します": "不规则动词「する」的ます形，询问“你也做吗？”，与答句「私もします」呼应。",
+              "傘": "名词“伞”，后面直接接疑问助词「か」（无「です」）不成礼貌句且与答句不符。",
+              "鍵": "名词“钥匙”，不能与答句「私もします」呼应。",
+              "学校": "名词“学校”，不能充当动作谓语回应「私もします」。"
+            }
           }
         },
         "history": {

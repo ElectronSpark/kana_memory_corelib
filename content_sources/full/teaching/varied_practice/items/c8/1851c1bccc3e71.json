@@ -664,6 +664,129 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "学生：（　）、先生。\n先生：おはようございます。",
+              "task": "文脈で選ぶ",
+              "answer": "おはようございます",
+              "choices": [
+                "おはようございます",
+                "違います",
+                "そうですか",
+                "いいえ"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "学生：おはようございます、先生。\n先生：おはようございます。\n早晨向老师问好并用礼貌体呼应老师的「おはようございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:12d8978c8e34ddf4f817090ebacb41ab",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:chigaimasu",
+                  "grammar:expression:sou_desu_ka",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "prompt": "A：おはようございます。\nB：（　）。",
+              "task": "文脈で選ぶ",
+              "answer": "おはようございます",
+              "choices": [
+                "おはようございます",
+                "いいえ",
+                "違います",
+                "そうです"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：おはようございます。\nB：おはようございます。\n对方用礼貌早安问候时，礼貌地回以「おはようございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:5b6be6c0c64e87e7cb1ef3ca0932c111",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:chigaimasu",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "prompt": "A：（　）。学生ですか。\nB：おはようございます。はい、そうです。",
+              "task": "文脈で選ぶ",
+              "answer": "おはようございます",
+              "choices": [
+                "おはようございます",
+                "違います",
+                "いいえ",
+                "そうです"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：おはようございます。学生ですか。\nB：おはようございます。はい、そうです。\n从 B 回应的「おはようございます」可知，A 先礼貌地问了早安。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:51a16208ad2366140531c3e46f969eb0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:chigaimasu",
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "reviewed": true
+              },
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "vocab_recall": [
@@ -781,6 +904,39 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "office_daily"
+              }
+            },
+            {
+              "prompt": "早上好（礼貌）",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "おはようございます",
+              "accepted_answers": [
+                "おはようございます",
+                "おはようございます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "おはようございます（おはようございます）\n寒暄语。「おはようございます」表示“早上好”，是礼貌形式，对任何人都可以说；在一些职场里一天中第一次见面都用它。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:ff580784969403a1ad8efba2284351b6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "早上好（礼貌）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1002340:おはようございます:jmdict:1002340:sense:1"
+                ],
+                "reviewed": true
               }
             }
           ],
@@ -1060,6 +1216,130 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "A：あ、おはようございます。\nB：おはようございます。今日は寒いですね。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "早上好",
+              "choices": [
+                "早上好",
+                "晚上好",
+                "初次见面",
+                "我出门了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：あ、おはようございます。\nB：おはようございます。今日は寒いですね。\nA：啊，早上好。B：早上好。今天真冷啊。\nおはようございます 是早上见面的礼貌问候。晚上好是こんばんは，我出门了是いってきます，初次见面是はじめまして。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:2f36d3ac66697a148aaa3bfbe1b0be13",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "quote": "おはようございます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1002340:おはようございます:jmdict:1002340:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "home_rent_move"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "早上好（礼貌）",
+              "choices": [
+                "早上好（礼貌）",
+                "专心于；彻底做",
+                "提高；增强",
+                "创造出；产生"
+              ],
+              "feedback": "老师，早上好。\n寒暄语。「おはようございます」表示“早上好”，是礼貌形式，对任何人都可以说；在一些职场里一天中第一次见面都用它。",
+              "audio_text": "おはようございます",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "早上好（礼貌）": "录音播放的是「おはようございます」，在本课中意为「早上好（礼貌）」。",
+                "专心于；彻底做": "「专心于；彻底做」在日语里读作「徹する（てっする）」，不是录音播放的「おはようございます」。",
+                "提高；增强": "「提高；增强」在日语里读作「高める（たかめる）」，不是录音播放的「おはようございます」。",
+                "创造出；产生": "「创造出；产生」在日语里读作「生み出す（うみだす）」，不是录音播放的「おはようございます」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:99cc5eaca5bbdddaa2ac67a9f2273217",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1002340:おはようございます:jmdict:1002340:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "早上好（礼貌）",
+              "choices": [
+                "早上好（礼貌）",
+                "专心于；彻底做",
+                "提高；增强",
+                "创造出；产生"
+              ],
+              "feedback": "老师，早上好。\n寒暄语。「おはようございます」表示“早上好”，是礼貌形式，对任何人都可以说；在一些职场里一天中第一次见面都用它。",
+              "audio_text": "おはようございます",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:99cc5eaca5bbdddaa2ac67a9f2273217",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1002340:おはようございます:jmdict:1002340:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -1077,7 +1357,13 @@
             "background_glosses": []
           },
           "0b5ec4a9415b2625387a97be8db3be909306b67581ef5a18fb476394c693cebc": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "早上好": "A：あ、おはようございます。 B：おはようございます。今日は寒いですね。 A：啊，早上好。B：早上好。今天真冷啊。 おはようございます 是早上见面的礼貌问候。晚上好是こんばんは，我出门了是いってきます，初次见面是はじめまして。",
+              "晚上好": "在日语里通常说「こんばんは」，不是本句中的「おはようございます」。",
+              "初次见面": "在日语里通常说「はじめまして」，不是本句中的「おはようございます」。",
+              "我出门了": "出门时说的「我出门了」是「いってきます」，不是早安问候或回家时的「ただいま」。"
+            }
           },
           "dcb3eabe6dbcb91114040b9af697a3b79f7873fa57f24a81f54538a28d7d5d72": {
             "background_glosses": []
@@ -1159,6 +1445,57 @@
           },
           "bd119aa2a14d9e9b2ee59dfe6960a46be3693dd0a82b636b64a93f0d2577b54d": {
             "background_glosses": []
+          },
+          "95736ec5620c46db79bf2a510c2cb2f9ed7d0c4851ca9b3a4ade925e554c4b6e": {
+            "background_glosses": []
+          },
+          "28036bbf07a63b644533400f192d760e86e9708d5b381eeb96e170831f7d625e": {
+            "background_glosses": []
+          },
+          "9fc58523cea5b568d80e39670b7f20f7bdcfbea8770e6c68a3c7a0873273c88d": {
+            "background_glosses": [],
+            "option_notes": {
+              "早上好（礼貌）": "录音播放的是「おはようございます」，在本课中意为「早上好（礼貌）」。",
+              "专心于；彻底做": "在日语里读作「徹する（てっする）」，不是录音播放的「おはようございます」。",
+              "提高；增强": "在日语里读作「高める（たかめる）」，不是录音播放的「おはようございます」。",
+              "创造出；产生": "在日语里读作「生み出す（うみだす）」，不是录音播放的「おはようございます」。"
+            }
+          },
+          "1c4033d53ba70a1397ec49b3b2945154f049c7b8075705b25e7dfff8709e237a": {
+            "background_glosses": [],
+            "option_notes": {
+              "早上好": "A：あ、おはようございます。 B：おはようございます。今日は寒いですね。 A：啊，早上好。B：早上好。今天真冷啊。 おはようございます 是早上见面的礼貌问候。晚上好是こんばんは，我出门了是いってきます，初次见面是はじめまして。",
+              "晚上好": "在日语里通常说「こんばんは」，不是本句中的「おはようございます」。",
+              "初次见面": "在日语里通常说「はじめまして」，不是本句中的「おはようございます」。",
+              "我出门了": "出门时说的「我出门了」是「いってきます」，不是早安问候或回家时的「ただいま」。"
+            }
+          },
+          "55e890a74519e0b2c855ad8f4f23355c2e5b4e88f925cd8c0e5085ecd05f2694": {
+            "background_glosses": [],
+            "option_notes": {
+              "おはようございます": "早晨对老师使用的礼貌问候语，与老师回答的「おはようございます」自然呼应。",
+              "違います": "表示“不对、不是”，不能用作早晨见面的问候语。",
+              "そうですか": "表示听到新消息时的“是吗、这样啊”，不是问候语。",
+              "いいえ": "否定应答词“不”，不能用于向老师问早安。"
+            }
+          },
+          "db6a0011db4e36f1e0d8cdac6fbc842079df2b9ef7f5c1541e416e3d0a773511": {
+            "background_glosses": [],
+            "option_notes": {
+              "おはようございます": "回应对方「おはようございます」的标准礼貌早安问候。",
+              "いいえ": "否定应答词，不能用来回应早安问候。",
+              "違います": "意为“不对”，回应问候语不合语境。",
+              "そうです": "意为“是那样”，不能用来回答早安问候。"
+            }
+          },
+          "cefbc52a7799edcb6e3ab32f428ef98135f44bb09f5196e906fb576016f780cf": {
+            "background_glosses": [],
+            "option_notes": {
+              "おはようございます": "与 B 首句回应的「おはようございます」呼应，用于早晨礼貌寒暄。",
+              "違います": "意为“不对”，开场尚未提问时不能无故否定。",
+              "いいえ": "否定应答词“不”，不能作见面第一句早安问候。",
+              "そうです": "确认前文的“是那样”，不能充当早安问候语。"
+            }
           }
         },
         "history": {

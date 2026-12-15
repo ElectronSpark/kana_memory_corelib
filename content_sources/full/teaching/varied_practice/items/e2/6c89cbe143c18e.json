@@ -186,6 +186,51 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "l2a_u250_w"
               }
+            },
+            {
+              "prompt": "危ないですから、この道は渡らないでください。",
+              "task": "选出整句的意思。",
+              "answer": "因为危险，请不要过这条马路。",
+              "choices": [
+                "因为危险，请不要过这条马路。",
+                "因为危险，请在这里等车。",
+                "请快点过这座大桥。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "因为危险，请在这里等车。": "句末是否定请求「渡らないでください」（请不要穿过），不是等车。",
+                "请快点过这座大桥。": "句中名词是「この道」（这条路），且意思为禁止横穿，并非劝人快点过桥。",
+                "因为危险，请不要过这条马路。": "句中「渡る（わたる）」表示“过（马路、河）”，该项与原句的词汇和语法完全对应。"
+              },
+              "feedback": "危ないですから、この道は渡らないでください。\n因为危险，请不要过这条马路。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "reading_comprehension",
+                "context_id": "context:63a96718f8de90b0a652ad7200d6aa67",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 22,
+                    "quote": "危ないですから、この道は渡らないでください。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1444680:わたる:jmdict:1444680:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u250_w"
+              }
             }
           ],
           "vocab_reading": [
@@ -302,6 +347,120 @@
                 "reviewed": true,
                 "scenario_id": "l2a_u250_w"
               }
+            },
+            {
+              "prompt": "橋を渡る。",
+              "task": "标记部分怎么读？",
+              "answer": "わたる",
+              "accepted_answers": [
+                "わたる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "渡る：わたる。\n本字「渡」与「渡す（わたす）」同读「わた」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:cf866c624fcb8e20a7cd7bf09a156d51",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "渡る"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1444680:わたる:jmdict:1444680:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u250_w"
+              }
+            },
+            {
+              "prompt": "毎日、大きい道を渡ります。",
+              "task": "标记部分怎么读？",
+              "answer": "わたります",
+              "accepted_answers": [
+                "わたります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "渡ります：わたります。\n五段动词连用形「渡り」加礼貌助动词「ます」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:e4fe87fa6f9385d725b45b71c844fc4b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 12,
+                    "quote": "渡ります"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1444680:わたる:jmdict:1444680:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u250_w"
+              }
+            },
+            {
+              "prompt": "きのう、家族で橋を渡りました。",
+              "task": "标记部分怎么读？",
+              "answer": "わたりました",
+              "accepted_answers": [
+                "わたりました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "渡りました：わたりました。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:332ae90aa33cb1ca7efae43941b76ccf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 14,
+                    "quote": "渡りました"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1444680:わたる:jmdict:1444680:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u250_w"
+              }
             }
           ],
           "vocab_usage": [
@@ -384,6 +543,121 @@
             {
               "prompt": "この道を（　）と、すぐ銀行があります。",
               "task": "用本课表示“过（马路）”的动词（词典形）补全，用假名作答。",
+              "answer": "わたる",
+              "accepted_answers": [
+                "わたる"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "この道を渡ると、すぐ銀行があります。\n过了这条马路马上就有一家银行。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:cd11950170ce726d7e20242601ca4cf8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1444680:わたる:jmdict:1444680:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "l2a_u250_w"
+              }
+            },
+            {
+              "prompt": "車が少ないときに、気をつけて道を（　）。",
+              "task": "用本课表示“过（马路）”的单词补全（礼貌体非过去时），用假名作答。",
+              "answer": "わたります",
+              "accepted_answers": [
+                "わたります"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "車が少ないときに、気をつけて道を渡ります。\n车少的时候小心过马路。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:b15a9483232c1c9abcb36a80af7497af",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1444680:わたる:jmdict:1444680:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u250_w"
+              }
+            },
+            {
+              "prompt": "橋を（　）、右へ曲がってください。",
+              "task": "用本课表示“过（桥）”的单词补全（て形），用假名作答。",
+              "answer": "わたって",
+              "accepted_answers": [
+                "わたって"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "橋を渡って、右へ曲がってください。\n过了桥之后请往右拐。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:da39bd4ef1e92fa4330929e0cd25b85d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1444680:わたる:jmdict:1444680:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "l2a_u250_w"
+              }
+            },
+            {
+              "prompt": "この道を（　）と、すぐ銀行があります。",
+              "task": "用本课表示“过（马路）”的单词补全（词典形），用假名作答。",
               "answer": "わたる",
               "accepted_answers": [
                 "わたる"
@@ -686,6 +960,27 @@
             "background_glosses": []
           },
           "48836342c7d356a9b184a2f729a0a31dd57511b3f239b1127ef356acc08d4bd5": {
+            "background_glosses": []
+          },
+          "c2aecab95fa3e0a8b70bdddf33604fbbb273bf38429ec125d65219f84b60cd50": {
+            "background_glosses": []
+          },
+          "5d47fd9816ad57a48ae5b34c36742e6e2a53dc968fe34f5db6c66e5ff6123a60": {
+            "background_glosses": []
+          },
+          "56c3940f352fbdab936238e38df879bde4954db03ec2cc492581d434515d7fc8": {
+            "background_glosses": []
+          },
+          "05a674ae46b551cc14952226450919b380c0580fa0d565b548a8d1d094f33763": {
+            "background_glosses": []
+          },
+          "ebeb8b3ea54f224131764377beda77983e990262990121febcfd74bff8bf7e99": {
+            "background_glosses": []
+          },
+          "8ca52f0f0063f144f78edae2f865330532a799a4855cca36456c4298d319a7ee": {
+            "background_glosses": []
+          },
+          "11babb940d6b2d7c319000c15a286fdf0b801d3b58c472cde486952f934bb134": {
             "background_glosses": []
           }
         }

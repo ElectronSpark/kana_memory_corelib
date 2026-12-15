@@ -1225,6 +1225,81 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "あの人は姉の大学の友達です。",
+              "task": "句中「姉の大学の友達」是什么意思？",
+              "answer": "姐姐在大学里认识的朋友",
+              "choices": [
+                "姐姐在大学里认识的朋友",
+                "姐姐的一位同学的家人",
+                "姐姐上的那所大学里的老师",
+                "我自己上大学时交到的好朋友"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "あの人は姉の大学の友達です。\n那个人是我姐姐的大学同学。\n名词＋の＋名词的顺序和中文“的”一样：修饰的在前，中心词在最后；「姉の大学の友達」的中心词是「友達」，前面的「姉の大学の」说明是姐姐大学里的朋友。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1693aebe3174f6a95f928b4417a5a12d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "quote": "姉の大学の友達"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "これは友達の鍵です。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "用前一名词限定后一名词",
+              "choices": [
+                "用前一名词限定后一名词",
+                "说明动作发生的时间",
+                "礼貌地向对方发问"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "说明动作发生的时间": "句中没有出现任何时间词，这里的「の」连接两个名词，用来说明钥匙属于谁。",
+                "礼貌地向对方发问": "句末是肯定判断的「です」，没有疑问助词「か」，并不是在向对方提问。",
+                "用前一名词限定后一名词": "名词A＋「の」＋名词B，用前面的名词限定后面的名词，说明所属、类别等关系。"
+              },
+              "feedback": "名词A＋「の」＋名词B，用前面的名词限定后面的名词，说明所属、类别等关系。\n这是朋友的钥匙。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d17415315af7b4dc08bc671b687e4f10",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "の"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3079,6 +3154,115 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "これは先生（　）傘です。",
+              "task": "按给定意思补全句子：这是老师的伞。",
+              "answer": "の",
+              "choices": [
+                "の",
+                "を",
+                "へ"
+              ],
+              "feedback": "名词A＋の＋名词B，说明B与A的所属、类别等关系。\n这是老师的伞。\n并非所有中文“的”都用の：动词从句和い形容词修饰名词另有规则。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f8d6e9463599f4014bfc99b4715fd9e7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "これは兄（　）自転車です。",
+              "task": "补全句子：这是哥哥的自行车。",
+              "answer": "の",
+              "choices": [
+                "の",
+                "を",
+                "へ"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "これは兄の自転車です。\n这是哥哥的自行车。\n用「の」连接名词「兄」和「自転車」，说明自行车属于哥哥。\n「を」标动作宾语，「へ」标移动方向，两者都不能连接两个名词表示所属关系。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:775a917ff117922c979f17bd07ba1c76",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1318290:じてんしゃ:jmdict:1318290:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "日本語（　）本を買います。",
+              "task": "补全句子：买一本日语书。",
+              "answer": "の",
+              "choices": [
+                "の",
+                "に",
+                "と"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "日本語の本を買います。\n买一本日语书。\n名词「日本語」修饰名词「本」说明类别与内容，中间用「の」连接。\n「に」标时间、地点或对象，不能连接两个名词表“日语的书”；「と」表并列“和”，填进去会变成不合常理的“买日语和书”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9f329547ea3f4e89bf6d24ad679885d5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_reorder": [
@@ -4818,6 +5002,97 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "self_intro"
               }
+            },
+            {
+              "prompt": "兄は東京の病院（　）医者です。",
+              "task": "补全句子：我哥哥是东京一家医院的医生。",
+              "answer": "の",
+              "accepted_answers": [
+                "の"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "兄は東京の病院の医者です。\n我哥哥是东京一家医院的医生。\n用两个「の」：东京的医院，医院的医生。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:fb07b05a825a72735cc08910ce56f0b1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "兄は東京の病院（　）医者です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "self_intro"
+              }
+            },
+            {
+              "prompt": "私は大学の英語（　）先生です。",
+              "task": "补全句子：我是大学的英语老师。",
+              "answer": "の",
+              "accepted_answers": [
+                "の"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "私は大学の英語の先生です。\n我是大学的英语老师。\n名词一层层修饰中心词「先生」，每两个名词之间都加「の」；日语不能说「英語先生」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:07c68ce137688f46819e65e49d4e3595",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "私は大学の英語（　）先生です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1174420:えいご:jmdict:1174420:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "self_intro"
+              }
             }
           ],
           "grammar_transform": [
@@ -5587,7 +5862,12 @@
                 "meaning": "书",
                 "target_id": "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "の": "A：那本书是田中的吗？B：不，是我的书（句意：B：いいえ、私の本です。）。",
+              "を": "标动作宾语，「で」标动作场所或方式，后面接的是名词谓语「本です」而非动作动词，都不能用来表所属。",
+              "で": "「を」标动作宾语，「で」标动作场所或方式，后面接的是名词谓语「本です」而非动作动词，都不能用来表所属。"
+            }
           },
           "e145dc8ab0a728f0b791c5a987f4c77f02e3cb658cc304c5e34eaebd8a4248aa": {
             "background_glosses": [
@@ -5607,28 +5887,73 @@
                 "meaning": "图书馆",
                 "target_id": "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1"
               }
-            ]
+            ],
+            "option_notes": {
+              "の": "名词「学校」修饰后面的名词「図書館」说明所属关系，中间用「の」连接（句意：这是学校的图书馆。）。",
+              "を": "标动作宾语，「へ」标移动方向，两者后面都需要配相应动词，不能直接连接两个名词表示“学校的图书馆”。",
+              "へ": "「を」标动作宾语，「へ」标移动方向，两者后面都需要配相应动词，不能直接连接两个名词表示“学校的图书馆”。"
+            }
           },
           "c48d007899a7e79ae90654232ede39a9addc20c44ca447a7211b452d0b96e0bc": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "两个名词之间用「の」连接，说明小李所属的学校是北京大学（句意：小李是北京大学的学生。）。",
+              "は": "提示话题、「が」标主语、「も」表同类追加“也”，填进去都会把「北京大学」变成主语，变成不合逻辑的“北京大学（也）是学生”。",
+              "が": "「は」提示话题、「が」标主语、「も」表同类追加“也”，填进去都会把「北京大学」变成主语，变成不合逻辑的“北京大学（也）是学生”。",
+              "も": "「は」提示话题、「が」标主语、「も」表同类追加“也”，填进去都会把「北京大学」变成主语，变成不合逻辑的“北京大学（也）是学生”。"
+            }
           },
           "4b61c3be96e54ffe80fcbc31cd63070bf6fc583501e6ddf40ccab7987374fe37": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "名词「妹」与「財布」之间用「の」连接，说明钱包属于妹妹（句意：这是妹妹的钱包。）。",
+              "が": "填主格「が」或话题助词「は」都会变成荒唐的“妹妹是钱包”。",
+              "は": "填主格「が」或话题助词「は」都会变成荒唐的“妹妹是钱包”。",
+              "を": "标动作宾语，不能直接连接两个名词表所属。"
+            }
           },
           "741044825f24b0eb726498865bd8fe2663f1d757da568a1c557bbf88ddf8391a": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "母のです": "A：那是谁的伞？B：是我妈妈的（句意：B：母のです。）。",
+              "母です": "少了「の」，会变成“那把伞是我妈妈本人”。",
+              "母がです": "用于回答“谁做了某事／谁是某人”而非所属。",
+              "母はです": "把「は」直接接在「です」前，不合日语语法。"
+            }
           },
           "b58532dd3fec9532c37f36c64fe48451d302c261c18ac584e0953d3ef0262b82": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "名词「学校」修饰名词「先生」说明工作单位，中间用「の」连接（句意：我父亲是学校的老师。）。",
+              "で": "标动作发生的地点，「に」标存在的位置，后面没有动词时都不能直接修饰名词「先生」。",
+              "に": "「で」标动作发生的地点，「に」标存在的位置，后面没有动词时都不能直接修饰名词「先生」。",
+              "が": "填「が」会变成“学校是老师”，语义不通。"
+            }
           },
           "81d68f04fe751ca2c147cd90cb72572884348c2609e4e5131107d93f44a392f0": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "私の母です。": "A：这张照片里的人是谁？B：是我母亲（句意：B：私の母です。）。",
+              "私が母です。": "接续或词形不符合「の：所属与名词修饰」（用前一名词限定后一名词），此处正确形式为「私の母です。」。",
+              "母の私です。": "接续或词形不符合「の：所属与名词修饰」（用前一名词限定后一名词），此处正确形式为「私の母です。」。",
+              "私は母です。": "接续或词形不符合「の：所属与名词修饰」（用前一名词限定后一名词），此处正确形式为「私の母です。」。"
+            }
           },
           "ad85f62f58dfaf8ed851a2041adbca8b3456584cd68a15b6863c1343ee8bc18c": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "の": "A：那个人是谁？B：是我的朋友（句意：B：私の友達です。）。",
+              "な": "用于な形容词修饰名词，不能接在代词「私」后面。",
+              "が": "填「が」会变成「私が友達です」（我就是那个朋友），与句意不符。"
+            }
           },
           "0a67742f666e20c6037496dcacbd1ebca549db2c71377eacc2b0c102d0203d14": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "静かな": "「静か」是な形容词，修饰后面的名词「部屋」时必须接「な」，用「静かな」（句意：这里是一个安静的房间。）。",
+              "静かの": "是错误接法，日语中「の」用于名词修饰名词，な形容词不能加「の」。",
+              "静か": "是な形容词，修饰后面的名词「部屋」时必须接「な」，用「静かな」。"
+            }
           },
           "072156519f8ec566e6ec20b7d9698f870625d1b1f3c3d88181f78adb048afbbd": {
             "background_glosses": [
@@ -5696,6 +6021,74 @@
             "background_glosses": []
           },
           "19f791873fe52a8b9cb87affc8d16cb53c0494e9e5aa713e8cffaff791107e48": {
+            "background_glosses": []
+          },
+          "4c2b44b31491248bde5762f777425ed98d0191bc5461f2a6da5430fea6fb684b": {
+            "background_glosses": [],
+            "option_notes": {
+              "姐姐在大学里认识的朋友": "「姉の大学の友達」中心词在最后「友達」，前面两层「の」依次限定为姐姐大学里的朋友。",
+              "姐姐的一位同学的家人": "中心词是「友達」（朋友）而非“家人”，不能把修饰关系倒过来理解。",
+              "姐姐上的那所大学里的老师": "最后被修饰的中心词是「友達」（朋友），不是「先生」（老师）。",
+              "我自己上大学时交到的好朋友": "最前面的限定词是「姉の」（姐姐的），说明是姐姐的大学而非“我”的大学。"
+            }
+          },
+          "90db2fac2cabf3bd7c421f4b564bdae84a1ce37b6f1f40db287b6b93921b9bcb": {
+            "background_glosses": []
+          },
+          "5fd0e5555b3a1b936e869cfe53b669752d16ff6d21b4cdd905c279c759738b9d": {
+            "background_glosses": [],
+            "option_notes": {
+              "の": "并非所有中文“的”都用の：动词从句和い形容词修饰名词另有规则（句意：这是老师的伞。）。",
+              "を": "格助词「を」用于标示他动词的直接宾语或移动经过的场所，与此处句法结构不符。",
+              "へ": "助词「へ」主要标示移动动作朝向的方向或目的地，不符合此处语法功能。"
+            }
+          },
+          "819f493011f872269f596d010f60e2c6d32d5c1b9e84b6942af6eee2feca49a5": {
+            "background_glosses": [
+              {
+                "start": 3,
+                "end": 4,
+                "surface": "兄",
+                "reading": "あに",
+                "meaning": "哥哥（说自己的哥哥）",
+                "target_id": "word:jmdict:1249900:あに:jmdict:1249900:sense:1"
+              },
+              {
+                "start": 7,
+                "end": 10,
+                "surface": "自転車",
+                "reading": "じてんしゃ",
+                "meaning": "自行车",
+                "target_id": "word:jmdict:1318290:じてんしゃ:jmdict:1318290:sense:1"
+              }
+            ],
+            "option_notes": {
+              "の": "用「の」连接名词「兄」和「自転車」，说明自行车属于哥哥（句意：这是哥哥的自行车。）。",
+              "を": "标动作宾语，「へ」标移动方向，两者都不能连接两个名词表示所属关系。",
+              "へ": "「を」标动作宾语，「へ」标移动方向，两者都不能连接两个名词表示所属关系。"
+            }
+          },
+          "6f1bd8195055c1b40a53cc64ed4ada87d61d73befe89724be239d72d41d4a8e1": {
+            "background_glosses": [
+              {
+                "start": 6,
+                "end": 7,
+                "surface": "本",
+                "reading": "ほん",
+                "meaning": "书",
+                "target_id": "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+              }
+            ],
+            "option_notes": {
+              "の": "名词「日本語」修饰名词「本」说明类别与内容，中间用「の」连接（句意：买一本日语书。）。",
+              "に": "标时间、地点或对象，不能连接两个名词表“日语的书”。",
+              "と": "表并列“和”，填进去会变成不合常理的“买日语和书”。"
+            }
+          },
+          "8991e8d5391d958f9c9a4b5bc2462982167659d8bab2602b6cb6ee83685fa62a": {
+            "background_glosses": []
+          },
+          "6ee2458e8bcc667caf3a206c02ec2c1c7aa6aacd2289fead84fbf462093e14b9": {
             "background_glosses": []
           }
         },

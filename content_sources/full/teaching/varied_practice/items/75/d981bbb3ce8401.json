@@ -629,6 +629,39 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "谢谢；你好（简略）",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "どうも",
+              "accepted_answers": [
+                "どうも",
+                "どうも"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "どうも（どうも）\n感叹词。「どうも」单独使用是“谢谢”的简略说法，也作随便的打招呼；正式场合要说完整的「どうもありがとうございます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:b6063ab9515da5c97a38a2b430dd94e4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "谢谢；你好（简略）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009000:どうも:jmdict:1009000:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_meaning": [
@@ -802,6 +835,167 @@
               "readings": {
                 "どうも": "どうも"
               }
+            },
+            {
+              "prompt": "A：どうも。\nB：ありがとうございます。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "谢谢（简短的道谢）",
+              "choices": [
+                "谢谢（简短的道谢）",
+                "对不起",
+                "请开快点",
+                "再见，明天见"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：どうも。\nB：ありがとうございます。\nA：谢了。B：谢谢您。\nどうも 在这里是简短的“谢谢”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:f4941356916e382b95f124f8b8a508a8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "どうも"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009000:どうも:jmdict:1009000:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "bus_taxi"
+              }
+            },
+            {
+              "prompt": "あ、どうも。",
+              "task": "标记部分在这里是什么意思？",
+              "answer": "向你表示感谢",
+              "choices": [
+                "向你表示感谢",
+                "问你去哪儿",
+                "向你道歉",
+                "请你先走"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "あ、どうも。\n啊，谢谢。\nどうも 是简短的道谢或致意。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:d10dba6571dc76f1f9aaececb461d5c4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "どうも"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009000:どうも:jmdict:1009000:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "谢谢；你好（简略）",
+              "choices": [
+                "谢谢；你好（简略）",
+                "剩余；多余",
+                "寄存；托付",
+                "拒绝；谢绝"
+              ],
+              "feedback": "嗨，你好。\n感叹词。「どうも」单独使用是“谢谢”的简略说法，也作随便的打招呼；正式场合要说完整的「どうもありがとうございます」。",
+              "audio_text": "どうも",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "谢谢；你好（简略）": "录音播放的是「どうも」，在本课中意为「谢谢；你好（简略）」。",
+                "剩余；多余": "「剩余；多余」在日语里读作「余る（あまる）」，不是录音播放的「どうも」。",
+                "寄存；托付": "「寄存；托付」在日语里读作「預ける（あずける）」，不是录音播放的「どうも」。",
+                "拒绝；谢绝": "「拒绝；谢绝」在日语里读作「断る（ことわる）」，不是录音播放的「どうも」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:cc69f3569b4ae44958c63dc143b8b753",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009000:どうも:jmdict:1009000:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "谢谢；你好（简略）",
+              "choices": [
+                "谢谢；你好（简略）",
+                "剩余；多余",
+                "寄存；托付",
+                "拒绝；谢绝"
+              ],
+              "feedback": "嗨，你好。\n感叹词。「どうも」单独使用是“谢谢”的简略说法，也作随便的打招呼；正式场合要说完整的「どうもありがとうございます」。",
+              "audio_text": "どうも",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:cc69f3569b4ae44958c63dc143b8b753",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1009000:どうも:jmdict:1009000:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -897,6 +1091,39 @@
               "余る": "读作 あまる，动词，意为“剩余；多余”，动词不能放在句首逗号前引出问候语。",
               "預ける": "读作 あずける，动词，意为“寄存；托付”，词性与语义都无法用于见面打招呼。",
               "断る": "读作 ことわる，动词，意为“拒绝；谢绝”，不能放在「こんにちは」前作寒暄语。"
+            }
+          },
+          "0d09e77e7d1ab3a5f561e782ee65cc69b637df19c0bde06a78663a5f019ce1d0": {
+            "background_glosses": []
+          },
+          "0bb104f6bb168672536e32c55f2483ea402c422d84fd118ad15215698be0b991": {
+            "background_glosses": []
+          },
+          "6f1e415508661fce4ce0654b74a21abbf0fc44a2e482f32dd6f4069bf84adfce": {
+            "background_glosses": [],
+            "option_notes": {
+              "谢谢；你好（简略）": "录音播放的是「どうも」，在本课中意为「谢谢；你好（简略）」。",
+              "剩余；多余": "在日语里读作「余る（あまる）」，不是录音播放的「どうも」。",
+              "寄存；托付": "在日语里读作「預ける（あずける）」，不是录音播放的「どうも」。",
+              "拒绝；谢绝": "在日语里读作「断る（ことわる）」，不是录音播放的「どうも」。"
+            }
+          },
+          "19122e464ebeec00d50d73d00011bb318ec9f5ffdb7d0cf61bb11b3050438b85": {
+            "background_glosses": [],
+            "option_notes": {
+              "谢谢（简短的道谢）": "句中「どうも」是省略后的简短寒暄语，下车付款时对司机说表示轻快的“谢谢”。",
+              "对不起": "这是「ごめんなさい」的意思，用于赔礼道歉，此处没有道歉语境。",
+              "请开快点": "催促开快点应说「急いでください（いそいでください）」等，而此时已经到达目的地。",
+              "再见，明天见": "告别说明天见用「また明日（またあした）」，对刚下车的出租车司机不会这样说。"
+            }
+          },
+          "e8b685e7a6a73d345e94eee723d748864b0fa3acda4ce26fe8c7cf73e13fdb61": {
+            "background_glosses": [],
+            "option_notes": {
+              "向你表示感谢": "句中「あ、どうも」是对帮忙扶门的人说的简短道谢，表达“啊，谢谢”。",
+              "问你去哪儿": "询问去向应说「どこへ行きますか（どこへいきますか）」，「どうも」不含提问之意。",
+              "向你道歉": "道歉常用「すみません」或「ごめんなさい」，此处对方是回应你的善意扶门。",
+              "请你先走": "请对方先走应说「お先にどうぞ（おさきにどうぞ）」，而这里说话人自己走了过去。"
             }
           }
         }

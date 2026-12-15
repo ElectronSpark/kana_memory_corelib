@@ -916,6 +916,76 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "邪魔",
+              "task": "本课义项：碍事；妨碍。写出本课所学的假名读法。",
+              "answer": "じゃま",
+              "accepted_answers": [
+                "じゃま"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "邪魔：じゃま。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_reading",
+                "context_id": "context:f0407494ed7e6355f2dd921545561a91",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "邪魔"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "すみません、邪魔ですか。",
+              "task": "只写句中「邪魔」在本课中的假名读法，不必写整句。",
+              "answer": "じゃま",
+              "accepted_answers": [
+                "じゃま"
+              ],
+              "alternative_answers": [],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "邪魔：じゃま。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_reading",
+                "context_id": "context:8dcf60b976854fe64a6e2bb1d2e19f64",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 8,
+                    "quote": "邪魔"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_zh_ja_contrast": [
@@ -1004,6 +1074,94 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "入口の箱は少し邪魔です。",
+              "task": "选出整句的意思。",
+              "answer": "门口的箱子有点碍事。",
+              "choices": [
+                "门口的箱子有点碍事。",
+                "门口的箱子有点邪门。",
+                "门口的箱子是别人的。"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "门口的箱子有点邪门。": "中文“邪魔”字面直译陷阱；日语「邪魔」在日常用语中指“碍事、挡路”，不含鬼怪邪气义。",
+                "门口的箱子是别人的。": "语境邻近干扰项；句中的「邪魔です」描写箱子摆在门口挡路碍事，并未提及箱子的归属。",
+                "门口的箱子有点碍事。": "日语「邪魔」在日常生活中表示“碍事、挡路、妨碍”，不是中文的“邪门、妖魔”。"
+              },
+              "feedback": "入口の箱は少し邪魔です。\n门口的箱子有点碍事。\n日语「邪魔」在日常生活中表示“碍事、挡路、妨碍”，不是中文的“邪门、妖魔”。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:c6333739b5aed2c61fdb50208af86f6e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 9,
+                    "quote": "邪魔"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "すみません、この鞄は邪魔ですか。",
+              "task": "选出整句的意思。",
+              "answer": "不好意思，这个包挡着您了吗？",
+              "choices": [
+                "不好意思，这个包挡着您了吗？",
+                "不好意思，这个包有点邪门吗？",
+                "不好意思，这个包是您的吗？"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "不好意思，这个包有点邪门吗？": "误按中文“邪魔”字面直译；日语「邪魔ですか」是礼貌询问“是否碍事、挡着对方”。",
+                "不好意思，这个包是您的吗？": "语境邻近干扰项；句末问的是这个包「邪魔ですか」（是否挡路碍事），并非询问包的归属。",
+                "不好意思，这个包挡着您了吗？": "日语「邪魔ですか」常用来客气地确认物品或人是否碍事、挡路。"
+              },
+              "feedback": "すみません、この鞄は邪魔ですか。\n不好意思，这个包挡着您了吗？\n日语「邪魔ですか」常用来客气地确认物品或人是否碍事、挡路。",
+              "support": {
+                "audio_safe": true,
+                "reading_safe": true,
+                "accent_safe": true
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_zh_ja_contrast",
+                "context_id": "context:b1d9cd9072d0c99e3c6ddfa63de0a785",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 12,
+                    "quote": "邪魔"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "vocab_recall": [
@@ -1027,6 +1185,115 @@
                     "start": 0,
                     "end": 2,
                     "quote": "邪魔"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "碍事；妨碍",
+              "task": "写出本课所学的单词基本形，可用本课汉字写法或假名。",
+              "answer": "邪魔",
+              "accepted_answers": [
+                "邪魔",
+                "じゃま"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "邪魔（じゃま）\nな形容词。读「じゃま」，不是中文的“邪魔”：句末说「邪魔です」，如「この机は邪魔です」“这张桌子碍事”；拜访时说「お邪魔します」是“打扰了”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "expression_recall",
+                "context_id": "context:a339bc3440005d9d5a9c2d0e2e9fc822",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "碍事；妨碍"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1"
+                ],
+                "reviewed": true
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "碍事；妨碍",
+              "choices": [
+                "碍事；妨碍",
+                "夜晚",
+                "雨",
+                "公园"
+              ],
+              "feedback": "这张桌子碍事。\nな形容词。读「じゃま」，不是中文的“邪魔”：「邪魔な荷物」表示“碍事的行李”，句末「邪魔です」；拜访时说「お邪魔します」是“打扰了”。",
+              "audio_text": "じゃま",
+              "safe": false,
+              "input_mode": "choice",
+              "option_notes": {
+                "碍事；妨碍": "录音播放的是「邪魔（じゃま）」，在本课中意为「碍事；妨碍」。",
+                "夜晚": "「夜晚」在日语里读作「夜（よる）」，不是录音播放的「じゃま」。",
+                "雨": "「雨」在日语里读作「雨（あめ）」，不是录音播放的「じゃま」。",
+                "公园": "「公园」在日语里读作「公園（こうえん）」，不是录音播放的「じゃま」。"
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:0cc344311dbdf23825d1838c59b2e918",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "听单词，选择本课所学的意思。",
+              "task": "先播放，再选择。",
+              "answer": "碍事；妨碍",
+              "choices": [
+                "碍事；妨碍",
+                "夜晚",
+                "雨",
+                "公园"
+              ],
+              "feedback": "这张桌子碍事。\nな形容词。读「じゃま」，不是中文的“邪魔”：「邪魔な荷物」表示“碍事的行李”，句末「邪魔です」；拜访时说「お邪魔します」是“打扰了”。",
+              "audio_text": "じゃま",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "audio_meaning_choice",
+                "context_id": "context:0cc344311dbdf23825d1838c59b2e918",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "听单词，选择本课所学的意思。"
                   }
                 ],
                 "background_ids": [],
@@ -1062,7 +1329,13 @@
             }
           },
           "283b581e3ee84682535a4cca18f27b201b17fe6a7ab1b296c1b77c1897931582": {
-            "background_glosses": []
+            "background_glosses": [],
+            "option_notes": {
+              "碍事；妨碍": "弟の声が、勉強の邪魔だ。 弟弟的声音妨碍我学习。 「勉強の邪魔」＝妨碍学习；开始是「始まり」，最后是「最後」，理由是「理由」。",
+              "开始": "在日语里通常说「始まる（はじまる）」，不是本句中的「邪魔（じゃま）」。",
+              "最后": "在日语里通常说「最後（さいご）」，不是本句中的「邪魔（じゃま）」。",
+              "理由": "在日语里通常说「理由（りゆう）」，不是本句中的「邪魔（じゃま）」。"
+            }
           },
           "cf0fcb3908027b870c32f3cba361a89889db000708d8e83a455811122b32b9cf": {
             "background_glosses": []
@@ -1153,6 +1426,33 @@
           },
           "9d6597af098c41daf70785f668fbf70744b322f4716e12d6cbdb31ffa713f1e9": {
             "background_glosses": []
+          },
+          "451e1b0245d01d5d9f8904da1670979e6fa0a78f65ef4b05e036201e13cc928a": {
+            "background_glosses": []
+          },
+          "97613d6b2405192d71ad5b073830d362dd46b978375971b57d0efe756411bac1": {
+            "background_glosses": []
+          },
+          "db24466eb2f26168f31c08c74ada90c938a7f7ef63523be55e8b49b2dffdc708": {
+            "background_glosses": []
+          },
+          "9611d12faeec1e46c235e5477a3a01ea396edc519fcaeda24aadc8b7d5916849": {
+            "background_glosses": []
+          },
+          "816cd762764d2e4f7f5bd6bf64db958ec5b23fdb79899c52b48f0739bc598ea5": {
+            "background_glosses": []
+          },
+          "e1054ffceb4acfcd6129d7e7f245b3aadeab741b31c4e585e1e235c1e617e6a2": {
+            "background_glosses": []
+          },
+          "11492670d30ed2a10a84312df27662406cc00d1673f92a7b9fd5d853dca77dd6": {
+            "background_glosses": [],
+            "option_notes": {
+              "碍事；妨碍": "录音播放的是「邪魔（じゃま）」，在本课中意为「碍事；妨碍」。",
+              "夜晚": "在日语里读作「夜（よる）」，不是录音播放的「じゃま」。",
+              "雨": "在日语里读作「雨（あめ）」，不是录音播放的「じゃま」。",
+              "公园": "在日语里读作「公園（こうえん）」，不是录音播放的「じゃま」。"
+            }
           }
         },
         "history": {
