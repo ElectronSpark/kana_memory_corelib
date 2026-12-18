@@ -1300,6 +1300,105 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "青い傘もいいですが、私は赤いのがいいです。",
+              "task": "句中「赤いの」的「の」起什么作用？",
+              "answer": "作准体助词代指前文已提到的“伞”（相当于“红色的那把”）",
+              "choices": [
+                "作准体助词代指前文已提到的“伞”（相当于“红色的那把”）",
+                "表示“红色”拥有某样东西的所属关系",
+                "表示把动作变成抽象概念的名词化主语",
+                "放在句末向听话人提出疑问"
+              ],
+              "feedback": "青い傘もいいですが、私は赤いのがいいです。\n蓝伞也不错，不过我想要红的那把。\n上下文已经知道在挑什么物品时，い形容词直接接准体助词「の」（「赤いの」「安いの」）即可代指“……的那个”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:76ca78d54642f95887e494620440c268",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "赤いの"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1381390:あおい:jmdict:1381390:sense:1",
+                  "word:jmdict:1383240:あかい:jmdict:1383240:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "option_notes": {
+                "作准体助词代指前文已提到的“伞”（相当于“红色的那把”）": "前文已出现「傘」，后半句用い形容词＋「の」（「赤いの」）直接代指“红伞”，避免重复说「赤い傘」。",
+                "表示“红色”拥有某样东西的所属关系": "「赤い」是形容词而非拥有者名词，这里不是A拥有B的所属。",
+                "表示把动作变成抽象概念的名词化主语": "这里指代具体有形的物品“红伞”，而非某个动作事件。",
+                "放在句末向听话人提出疑问": "「赤いの」位于「がいいです」之前作主语，不是句末终助词。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "こちらは友達の田中さんです。",
+              "task": "句中「友達の田中さん」的「の」表示什么关系？",
+              "answer": "同位语说明关系（前后指同一个人：“我的朋友田中先生”）",
+              "choices": [
+                "同位语说明关系（前后指同一个人：“我的朋友田中先生”）",
+                "物品归属关系（田中先生属于朋友的财产）",
+                "省略了后项中心名词的准体代指用法",
+                "标明动作发生的具体地点"
+              ],
+              "feedback": "こちらは友達の田中さんです。\n这位是我的朋友田中先生。\n中文直接并列说“朋友田中”，日语在身份称谓与姓名之间必须加「の」构成同位说明：「友達の田中さん」「兄の太郎」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:b2f6e2aae18aa6687043baa327f3f250",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 7,
+                    "quote": "の"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "social_greeting"
+              },
+              "option_notes": {
+                "同位语说明关系（前后指同一个人：“我的朋友田中先生”）": "「友達」和「田中さん」指同一位人物，前项「友達の」用来交代这位田中先生的身份关系。",
+                "物品归属关系（田中先生属于朋友的财产）": "若指“我朋友认识的那位田中”需另加语境；日常介绍句「こちらは友達の田中さんです」中两者同指一人。",
+                "省略了后项中心名词的准体代指用法": "「の」后面紧跟着明确的名词「田中さん」，并未省略中心词。",
+                "标明动作发生的具体地点": "「の」不标动作场所。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3263,6 +3362,252 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：この黒い鞄は誰のですか。\nB：それ、私（　）です。",
+              "task": "选择正确的助词形式补全“那是我的（包）”。",
+              "answer": "の",
+              "choices": [
+                "の",
+                "なの",
+                "もの",
+                "に"
+              ],
+              "feedback": "A：この黒い鞄は誰のですか。　B：それ、私のです。\nA：这个黑包是谁的？　B：那是我的。\n名词代指所属物时直接说名词＋「のです」（「私のです」「先生のです」），省去重复的「鞄」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:48af19abe73ca099659f4aea25ff5348",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_chat"
+              },
+              "option_notes": {
+                "の": "代词／名词「私」直接加准体助词「の」即可代指“我的包”（「私のです」）。",
+                "なの": "用于な形容词代指物品（如「静かなの」），名词「私」后不能接「なの」表所属代指。",
+                "もの": "不能无助词直接把「私」和「もの」拼成「私もの」（若用「もの」也必须说「私のものです」）。",
+                "に": "「私にです」语法不通，表“是我的”用「私のです」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "高い辞書はいりません。安い（　）を買います。",
+              "task": "选择正确的形式补全“买便宜的那本”。",
+              "answer": "の",
+              "choices": [
+                "の",
+                "なの",
+                "だの",
+                "に"
+              ],
+              "feedback": "高い辞書はいりません。安いのを買います。\n不需要贵的词典，我买便宜的那本。\n记住词类分工：い形容词直接接「の」（「安いの」「大きいの」），绝不加「な」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:a2a9f2cfbd950943c1bab93d143ca6c9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1318970:じしょ:jmdict:1318970:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "option_notes": {
+                "の": "「安い」是以「い」结尾的い形容词，后面直接接准体助词「の」代指前文的「辞書」。",
+                "なの": "只接在な形容词后面（如「静かなの」），い形容词不能说「安いなの」。",
+                "だの": "い形容词后不能接「だ」，「安いだの」在语法上不成立。",
+                "に": "「安いにを買います」不合语法，代指名词宾语必须用「安いのを」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "部屋を借りるときは、静か（　）が好きです。",
+              "task": "选择正确的形式补全“喜欢安静的（房间）”。",
+              "answer": "なの",
+              "choices": [
+                "なの",
+                "の",
+                "だの",
+                "にの"
+              ],
+              "feedback": "部屋を借りるときは、静かなのが好きです。\n租房子的时候，我喜欢安静的（房子）。\nな形容词修饰名词说「静かな部屋」，把「部屋」替换成准体助词「の」时，「な」必须保留下来变成「静かなの」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:96854408b66c5a48bb19b6605b8a48e4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1323560:かりる:jmdict:1323560:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_living"
+              },
+              "option_notes": {
+                "なの": "「静か」是な形容词，修饰或代指名词时必须先带词尾「な」，再加准体助词「の」构成「静かなの」。",
+                "の": "な形容词不能像名词那样直接接「の」，说成「静かの」是典型母语迁移错误。",
+                "だの": "准体助词「の」前要求连体修饰形「静かな」，不能用终止形「静かだ」。",
+                "にの": "「静かに」是修饰动词的副词形，后面不能接「の」。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "大きい箱は重いので、小さい（　）をください。",
+              "task": "填入一个假名，代指前文提到的“箱子”（“请给我小的那个”）。",
+              "answer": "の",
+              "choices": [],
+              "feedback": "大きい箱は重いので、小さいのをください。\n大箱子太沉了，请给我小的那个。\nい形容词＋「の」直接顶替前文出现过的具体物品名词：「小さいのをください」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9261c693141edf2ea89aa7ac9a404f08",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1585650:はこ:jmdict:1585650:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "accepted_answers": [
+                "の"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "古い鞄より、きれい（　）がほしいです。",
+              "task": "填入两个假名，使な形容词「きれい」正确代指“漂亮的那只包”。",
+              "answer": "なの",
+              "choices": [],
+              "feedback": "古い鞄より、きれいなのがほしいです。\n比起旧包，我想要漂亮的那只。\n特别小心「きれい」「有名」这两个长相像い形容词的な形容词：修饰名词说「きれいな鞄」，代指名词必须说「きれいなの」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:d6bcccf1c25f581d6fbc9c0ed37e93b7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:comparison:yori",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "accepted_answers": [
+                "なの"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -4255,6 +4600,55 @@
               },
               "hint": "这本书是学生的。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "こちらは ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "こちらは友達の田中さんです。",
+              "choices": [
+                "こちらは",
+                "友達",
+                "の",
+                "田中さんです。"
+              ],
+              "feedback": "こちらは友達の田中さんです。\n这位是我的朋友田中先生。\n身份名词「友達」＋同位说明「の」＋姓名「田中さんです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:19a9b84364d636d7a97a9c190a392fa5",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "こちらは ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "social_greeting"
+              },
+              "accepted_answers": [
+                "こちらは友達の田中さんです。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "这位是我的朋友田中先生。"
             }
           ],
           "targeted_correction": [
@@ -4586,6 +4980,108 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "classroom"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "昨日、店で安いの傘を買いました。",
+              "task": "改正句中受中文“便宜的伞”影响多加助词的错误，选出正确的句子。",
+              "answer": "昨日、店で安い傘を買いました。",
+              "choices": [
+                "昨日、店で安い傘を買いました。",
+                "昨日、店で安いな傘を買いました。",
+                "昨日、店で安いのな傘を買いました。",
+                "昨日、店で安いに傘を買いました。"
+              ],
+              "feedback": "昨日、店で安い傘を買いました。\n昨天在店里买了把便宜的伞。\n记住两条铁律对照：有真名词直接说「安い傘」（不加「の」）；省掉真名词才说「安いのを買う」（用「の」顶替「傘」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:aa98d911f0f9a894bc7882065d3511c5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "安いの傘"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "option_notes": {
+                "昨日、店で安い傘を買いました。": "后面已有真名词「傘」时，い形容词直接修饰名词说「安い傘」，绝不能多加「の」。",
+                "昨日、店で安いな傘を買いました。": "「安い」是い形容词，不能加「な」。",
+                "昨日、店で安いのな傘を買いました。": "「のな」在日语中不能用来连接い形容词与名词。",
+                "昨日、店で安いに傘を買いました。": "い形容词后不能加「に」修饰名词。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "この鞄は不便ですから、便利のがほしいです。",
+              "task": "找出句中标出部分的接续错误并改正，输入改正后的完整日语句子。",
+              "answer": "この鞄は不便ですから、便利なのがほしいです。",
+              "choices": [],
+              "feedback": "この鞄は不便ですから、便利なのがほしいです。\n这个包不方便，我想要方便的那只。\n「便利」「静か」「きれい」都是な形容词，代指前文物品时一律用「〜なの」（「便利なの」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:4fdf9edef681075323b13397dd44012f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "便利の"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_no:possession"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "accepted_answers": [
+                "この鞄は不便ですから、便利なのがほしいです。",
+                "この鞄は不便ですから、便利なのがほしいです",
+                "このかばんはふべんですから、べんりなのがほしいです。",
+                "このかばんはふべんですから、べんりなのがほしいです"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
               }
             }
           ],
@@ -6090,6 +6586,60 @@
           },
           "6ee2458e8bcc667caf3a206c02ec2c1c7aa6aacd2289fead84fbf462093e14b9": {
             "background_glosses": []
+          },
+          "cfdd4ef6fd57925acee59999f2f8a0385eafddb9790a5ec099b1c7b41a9303cd": {
+            "background_glosses": [],
+            "option_notes": {
+              "作准体助词代指前文已提到的“伞”（相当于“红色的那把”）": "前文已出现「傘」，后半句用い形容词＋「の」（「赤いの」）直接代指“红伞”，避免重复说「赤い傘」。",
+              "表示“红色”拥有某样东西的所属关系": "「赤い」是形容词而非拥有者名词，这里不是A拥有B的所属。",
+              "表示把动作变成抽象概念的名词化主语": "这里指代具体有形的物品“红伞”，而非某个动作事件。",
+              "放在句末向听话人提出疑问": "「赤いの」位于「がいいです」之前作主语，不是句末终助词。"
+            }
+          },
+          "95471dddf70d6486adae016f5c28707c02b6743c701e6fc2c34e263b90c29d65": {
+            "background_glosses": [],
+            "option_notes": {
+              "同位语说明关系（前后指同一个人：“我的朋友田中先生”）": "「友達」和「田中さん」指同一位人物，前项「友達の」用来交代这位田中先生的身份关系。",
+              "物品归属关系（田中先生属于朋友的财产）": "若指“我朋友认识的那位田中”需另加语境；日常介绍句「こちらは友達の田中さんです」中两者同指一人。",
+              "省略了后项中心名词的准体代指用法": "「の」后面紧跟着明确的名词「田中さん」，并未省略中心词。",
+              "标明动作发生的具体地点": "「の」不标动作场所。"
+            }
+          },
+          "7b7a0a961a5b50a28e68a1d7244043c0657c9af1642c53b9292a00d9f05f4a97": {
+            "background_glosses": [],
+            "option_notes": {
+              "の": "代词／名词「私」直接加准体助词「の」即可代指“我的包”（「私のです」）。",
+              "なの": "用于な形容词代指物品（如「静かなの」），名词「私」后不能接「なの」表所属代指。",
+              "もの": "不能无助词直接把「私」和「もの」拼成「私もの」（若用「もの」也必须说「私のものです」）。",
+              "に": "「私にです」语法不通，表“是我的”用「私のです」。"
+            }
+          },
+          "e60a2a826efa918afc241496d0cc064a69a233f5b5e0297223ff150a4668730f": {
+            "background_glosses": [],
+            "option_notes": {
+              "の": "「安い」是以「い」结尾的い形容词，后面直接接准体助词「の」代指前文的「辞書」。",
+              "なの": "只接在な形容词后面（如「静かなの」），い形容词不能说「安いなの」。",
+              "だの": "い形容词后不能接「だ」，「安いだの」在语法上不成立。",
+              "に": "「安いにを買います」不合语法，代指名词宾语必须用「安いのを」。"
+            }
+          },
+          "221f84389630f2357b2fc24225813852f8109845afba6a57577fd40f586135cf": {
+            "background_glosses": [],
+            "option_notes": {
+              "なの": "「静か」是な形容词，修饰或代指名词时必须先带词尾「な」，再加准体助词「の」构成「静かなの」。",
+              "の": "な形容词不能像名词那样直接接「の」，说成「静かの」是典型母语迁移错误。",
+              "だの": "准体助词「の」前要求连体修饰形「静かな」，不能用终止形「静かだ」。",
+              "にの": "「静かに」是修饰动词的副词形，后面不能接「の」。"
+            }
+          },
+          "e607e853afd38fa2ba19aa2e1f916133e584476efcf75fc82b0b01cb3f53303d": {
+            "background_glosses": [],
+            "option_notes": {
+              "昨日、店で安い傘を買いました。": "后面已有真名词「傘」时，い形容词直接修饰名词说「安い傘」，绝不能多加「の」。",
+              "昨日、店で安いな傘を買いました。": "「安い」是い形容词，不能加「な」。",
+              "昨日、店で安いのな傘を買いました。": "「のな」在日语中不能用来连接い形容词与名词。",
+              "昨日、店で安いに傘を買いました。": "い形容词后不能加「に」修饰名词。"
+            }
           }
         },
         "history": {

@@ -1164,6 +1164,63 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "A：先生、この雑誌の言葉がよくわかりません。（　）。\nB：ああ、それは「とてもすごい」と同じ意味ですよ。",
+              "task": "你在日语杂志上看到一个不懂的词，指着它请教老师含义。选出最恰当的问句。",
+              "answer": "これはどういう意味ですか",
+              "choices": [
+                "これはどういう意味ですか",
+                "もう一度お願いします",
+                "いくらですか",
+                "お元気ですか"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：先生、この雑誌の言葉がよくわかりません。これはどういう意味ですか。\nB：ああ、それは「とてもすごい」と同じ意味ですよ。\nA：老师，这本杂志上的这个词我不太懂，这是什么意思呢？ B：啊，那是和“非常厉害”相同的意思哦。\n遇到不懂的词句请教其含义时，用「これはどういう意味ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:dd03d4e594b0537d45bbc0d3b65a775c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:expression:ikura_desu_ka",
+                  "grammar:expression:mou_ichido_onegai_shimasu",
+                  "grammar:expression:ogenki_desu_ka",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_to:companionship",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:zh_ja:punctuation_and_orthography",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1264540:ことば:jmdict:1264540:sense:2",
+                  "word:jmdict:1299400:ざっし:jmdict:1299400:sense:1",
+                  "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1576250:いちど:jmdict:1576250:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1",
+                  "word:jmdict:2085080:ああ:jmdict:2085080:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
             }
           ]
         },
@@ -1287,6 +1344,15 @@
               "いいですね": "表示赞同夸奖“真不错呢”，与 B 接着解释词义的回答接不上。",
               "やった": "是开心欢呼“太好了、做到了”，不能用来问词的意思。",
               "お願いします": "单说「お願いします」意为“拜托了、请多关照”，无法引出 B 解释「新しい」的回答。"
+            }
+          },
+          "287cfebdbfde552ee3273e2a24d1d2609d4d067882b3b584441dac9918a9be68": {
+            "background_glosses": [],
+            "option_notes": {
+              "これはどういう意味ですか": "指着杂志上不理解的词语询问“这是什么意思？”，与老师解释「『とてもすごい』と同じ意味ですよ」完全对应。",
+              "もう一度お願いします": "意为“请再说一遍”，用于没听清对方刚才说的话时，不用于询问书刊文字的词义。",
+              "いくらですか": "意为“多少钱？”，用于购物询问价格，与请教词义无关。",
+              "お元気ですか": "意为“您近来好吗？”，用于久别问候，不能引出词义解释。"
             }
           }
         },

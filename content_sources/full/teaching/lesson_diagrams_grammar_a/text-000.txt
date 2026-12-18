@@ -240,7 +240,7 @@
         ],
         "spans": [
           {
-            "start": 0.22,
+            "start": 0.18,
             "end": 0.8,
             "text": "窓が開けてある"
           }
@@ -1293,7 +1293,7 @@
             "text_role": "study"
           }
         ],
-        "caption": "图示得去的读法；不能把所有条件形式都译成义务。"
+        "caption": "「行かなきゃ」在这里是“我得去”的意思。"
       },
       "grammar:conversation:ne": {
         "kind": "roles",
@@ -1443,7 +1443,7 @@
       },
       "grammar:copula:past": {
         "kind": "timeline",
-        "label": "过去身份与当前分开",
+        "label": "过去的用途与现在分开",
         "nodes": [
           {
             "at": 0.18,
@@ -1465,7 +1465,7 @@
           "过去",
           "现在"
         ],
-        "caption": "用ではありませんでした否定过去判断，不直接给名词加た。"
+        "caption": "「学校でした」说明过去是学校。否定时说「学校ではありませんでした」。"
       },
       "grammar:copula:polite": {
         "kind": "composition",
@@ -1584,7 +1584,25 @@
           }
         ],
         "relation": "deixis",
-        "caption": "图示空间典型；篇章与共有知识会影响指代。この等后面必须接名词。"
+        "caption": "图示空间典型；篇章与共有知识会影响指代。この等后面必须接名词。",
+        "illustration": {
+          "template": "places_deixis",
+          "fields": {
+            "object": "book",
+            "speaker": "我在说话",
+            "labels": [
+              "この本",
+              "その本",
+              "あの本"
+            ],
+            "hints": [
+              "我这边",
+              "你那边",
+              "离双方都远"
+            ]
+          },
+          "description": "说话者在前景，听者在中景。说话者旁边的书叫「この本」，听者旁边的书叫「その本」，远处的书叫「あの本」。"
+        }
       },
       "grammar:demonstrative:places": {
         "kind": "space",
@@ -1607,7 +1625,27 @@
           }
         ],
         "relation": "deixis",
-        "caption": "图示双方各有一侧的空间典型；语境、共同位置与共有知识也会影响指代。"
+        "caption": "图示双方各有一侧的空间典型；语境、共同位置与共有知识也会影响指代。",
+        "illustration": {
+          "template": "places_deixis",
+          "fields": {
+            "object": "place",
+            "speaker": "我在说话",
+            "labels": [
+              "ここ",
+              "そこ",
+              "あそこ"
+            ],
+            "hints": [
+              "我这边",
+              "你那边",
+              "离双方都远"
+            ],
+            "swap": true,
+            "swap_label": "交换说话者"
+          },
+          "description": "先由左边的人说话，靠说话者是ここ，靠听者是そこ，小屋在远离双方的あそこ。交换说话者后，新说话者一侧是ここ，小屋仍是あそこ。"
+        }
       },
       "grammar:demonstrative:pronouns": {
         "kind": "space",
@@ -1630,7 +1668,25 @@
           }
         ],
         "relation": "deixis",
-        "caption": "图示空间典型；篇章指代还取决于共有知识。これ等后面不直接接名词。"
+        "caption": "图示空间典型；篇章指代还取决于共有知识。これ等后面不直接接名词。",
+        "illustration": {
+          "template": "places_deixis",
+          "fields": {
+            "object": "book",
+            "speaker": "我在说话",
+            "labels": [
+              "これ",
+              "それ",
+              "あれ"
+            ],
+            "hints": [
+              "我这边",
+              "你那边",
+              "离双方都远"
+            ]
+          },
+          "description": "说话者在前景，听者在中景。指说话者旁边的书用「これ」，听者旁边的书用「それ」，远处的书用「あれ」。"
+        }
       },
       "grammar:desire:hoshii": {
         "kind": "roles",
@@ -2419,15 +2475,15 @@
         "label": "两种具体情况的鲜明落差",
         "nodes": [
           {
-            "text": "情况A",
-            "detail": "作为对照"
+            "text": "哥哥很安静",
+            "detail": "静かな兄"
           },
           {
-            "text": "情况B",
-            "detail": "与A落差明显"
+            "text": "弟弟很活泼",
+            "detail": "弟は活発だ"
           }
         ],
-        "caption": "常带评价；不同于同一对象两面的反面。"
+        "caption": "静かな兄に引き換え、弟は活発だ。用「に引き換え」突出两者的反差。"
       },
       "grammar:exam:ni_kakete": {
         "kind": "space",
@@ -2716,7 +2772,82 @@
           "活动开始",
           "后续未定"
         ],
-        "caption": "第二件事发生时，原活动仍在进行；之后也可能被打断。"
+        "caption": "第二件事发生时，原活动仍在进行；之后也可能被打断。",
+        "illustration": {
+          "template": "time-tracks",
+          "fields": {
+            "guides": [
+              {
+                "at": 0.52,
+                "text": [
+                  {
+                    "text": "最中",
+                    "ruby": "さいちゅう",
+                    "focus": true
+                  },
+                  {
+                    "text": "に",
+                    "particle": true
+                  }
+                ],
+                "focus": true
+              }
+            ],
+            "tracks": [
+              {
+                "tone": "green",
+                "span": [
+                  0.13,
+                  0.52
+                ],
+                "text": [],
+                "bounded": false,
+                "future": true,
+                "events": [
+                  {
+                    "at": 0.13,
+                    "label": "发言开始",
+                    "focus": false
+                  },
+                  {
+                    "at": 0.52,
+                    "label": "麦克风坏了",
+                    "focus": true
+                  }
+                ]
+              }
+            ],
+            "sentence": [
+              {
+                "text": "発表",
+                "ruby": "はっぴょう",
+                "omitted_subject": true,
+                "omitted_particle": "が"
+              },
+              "している",
+              {
+                "text": "最中",
+                "ruby": "さいちゅう",
+                "focus": true
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              "、マイク",
+              {
+                "text": "が",
+                "particle": true
+              },
+              {
+                "text": "壊れた",
+                "ruby": "こわれた"
+              },
+              "。"
+            ]
+          },
+          "description": "「発表している最中に、マイクが壊れた。」前半句省略了发言的人，后半句的主语是麦克风。麦克风坏掉时，发言正在进行。虚线表示此后发言是否继续还未知。"
+        }
       },
       "grammar:exam:shidai_immediate": {
         "kind": "timeline",
@@ -3347,19 +3478,19 @@
         "label": "选择偏向同一类",
         "nodes": [
           {
-            "text": "甜食",
-            "detail": "经常选"
+            "text": "蛋糕",
+            "detail": "早餐"
           },
           {
-            "text": "甜食",
-            "detail": "仍然选"
+            "text": "布丁",
+            "detail": "午后"
           },
           {
-            "text": "甜食",
-            "detail": "继续偏重"
+            "text": "巧克力",
+            "detail": "晚饭后"
           }
         ],
-        "caption": "「甘い物ばかり食べる」表示偏重，不一定是绝对只能吃甜食。"
+        "caption": "「甘い物ばかり食べる」形容净吃甜食。"
       },
       "grammar:focus:dake": {
         "kind": "space",

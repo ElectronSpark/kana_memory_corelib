@@ -4594,6 +4594,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：彼も学校にいますか。\nB：いいえ、彼は家にいます。ここには（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "来ません",
+              "choices": [
+                "来ません",
+                "来ます",
+                "来る",
+                "来ました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：彼も学校にいますか。\nB：いいえ、彼は家にいます。ここには来ません。\nA：他也在学校吗？B：不，他在家里，不来这儿。\n前文说明「いいえ、彼は家にいます」，礼貌否定“不来这里”用「来（き）ません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:1ae69bd6b7f5c3f3571651c997d350d0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 31,
+                    "end": 34,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:existence",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
             }
           ],
           "grammar_reorder": [
@@ -7480,6 +7523,15 @@
                 "meaning": "星期日"
               }
             ]
+          },
+          "b3ab83ebf11bdec1b2036d5504599d2644e9dc35d152f8b1729739c1a248a114": {
+            "background_glosses": [],
+            "option_notes": {
+              "来ません": "「来る」的礼貌非过去否定形（读「きません」），与前句“不，他在家”一致。",
+              "来ます": "礼貌肯定形（“会来”），与前句「いいえ」否定呼应矛盾。",
+              "来る": "词典形肯定（“会来”），既非礼貌体又与否定语境相反。",
+              "来ました": "礼貌过去肯定形（“已经来了”），与“他在家，不在学校”矛盾。"
+            }
           }
         },
         "history": {

@@ -335,6 +335,100 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "学生：ここは先生の家ですか。\n先生：はい、私のあたらしい家です。\n学生：先生、（　）。\n先生：ありがとう。",
+              "task": "老师搬进新家。用本课的礼貌说法道贺。",
+              "answer": "おめでとうございます",
+              "choices": [
+                "おめでとうございます",
+                "どういたしまして",
+                "おはようございます",
+                "違います"
+              ],
+              "feedback": "学生：ここは先生の家ですか。\n先生：はい、私のあたらしい家です。\n学生：先生、おめでとうございます。\n先生：ありがとう。\n学生：这里是老师您的家吗？ 老师：是的，是我的新家。 学生：老师，恭喜您。 老师：谢谢。\n向老师、长辈或上司祝贺喜事时，应使用礼貌庄重的「おめでとうございます」。",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:11ff2f3a19b0a643f725139ce2bc3a73",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 39,
+                    "end": 42,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:expression:chigaimasu",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002340:おはようございます:jmdict:1002340:sense:1",
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1001540:おめでとうございます:jmdict:1001540:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：このはるから、あそこの大学の学生になるんですか。\nB：はい、やっとごうかくしました！\nA：（　）。\nB：ありがとうございます。",
+              "task": "对方刚考上大学。用本课的礼貌说法道贺。",
+              "answer": "おめでとうございます",
+              "choices": [
+                "おめでとうございます",
+                "どういたしまして",
+                "いえいえ",
+                "こんばんは"
+              ],
+              "feedback": "A：このはるから、あそこの大学の学生になるんですか。\nB：はい、やっとごうかくしました！\nA：おめでとうございます。\nB：ありがとうございます。\nA：您从今年春天开始就要上那所大学了吗？ B：是的，终于考上了！ A：恭喜您！ B：非常感谢。\n礼貌地向他人表达祝贺时说「おめでとうございます」。",
+              "safe": false,
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:60966387d7f305780b48530f1da9dd04",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 47,
+                    "end": 50,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:expression:ieie",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1289480:こんばんは:jmdict:1289480:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1001540:おめでとうございます:jmdict:1001540:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_meaning": [
@@ -1128,6 +1222,24 @@
               "请多关照": "对应「よろしくお願いします」，用于自我介绍或委托，不是喜庆祝贺。",
               "多谢款待（礼貌）": "对应餐后致谢「ごちそうさまでした」，不是道贺用语。",
               "路上小心；慢走": "对应送人出门寒暄「いってらっしゃい」，不是祝贺语。"
+            }
+          },
+          "ea4ab1cca82c3bd99c696be855f4276668793064f3fe61700271ea2b15af9d92": {
+            "background_glosses": [],
+            "option_notes": {
+              "おめでとうございます": "得知老师有了新家，学生用礼貌体「おめでとうございます」向老师道贺，老师回应「ありがとう」。",
+              "どういたしまして": "意为“不客气”，用于回应他人的道谢，不能用于主动向老师道贺。",
+              "おはようございます": "意为“早上好”，是早晨见面问候，无法引出老师的道谢「ありがとう」。",
+              "違います": "意为“不对、不是”，与肯定确认的上下文矛盾。"
+            }
+          },
+          "85783226f9f6c0c59db76a1dbff409ca949e8ade408778c4009cf883829b1617": {
+            "background_glosses": [],
+            "option_notes": {
+              "おめでとうございます": "得知对方考入那所大学成为大学生，礼貌道贺说「おめでとうございます」，正对应对方的「ありがとうございます」。",
+              "どういたしまして": "意为“不客气”，只能在对方先道谢之后使用，顺序颠倒。",
+              "いえいえ": "意为“哪里哪里”，用于谦辞或回应道谢，不能引出对方的感谢。",
+              "こんばんは": "意为“晚上好”，是夜间打招呼用语，不会让对方回答「ありがとうございます」。"
             }
           }
         },

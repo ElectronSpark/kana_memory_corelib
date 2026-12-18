@@ -2249,6 +2249,55 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：今日は休みですね。図書館で本を（　）。\nB：ええ、私も行きます！",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "読みましょう",
+              "choices": [
+                "読みましょう",
+                "読みました",
+                "読みません",
+                "読む"
+              ],
+              "feedback": "A：今日は休みですね。図書館で本を読みましょう。\nB：ええ、私も行きます！\nA：今天休息呢。我们去图书馆看书吧。B：好呀，我也一起去！\nB 积极响应「ええ、私も行きます！」，说明 A 提出了共同行动的提议，用「〜ましょう」（読みましょう）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:6f24833f4329e41a8e986bf712b88da1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:invitation:mashou"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -4431,6 +4480,15 @@
               "読みました": "对应「ました／ませんでした：礼貌过去」（礼貌地叙述过去动作的发生或未发生），与本句语法或语境不符。",
               "読みません": "对应「ません：礼貌否定」（礼貌地否定动作），与本句语法或语境不符。",
               "読む": "来自「読む（よむ）」（意为「读；阅读」），不符合此处句意与语法要求。"
+            }
+          },
+          "051f34fe6f7987bd47603c7c2dc33a7aa24f9d92e82cfc092bf3a139bc099331": {
+            "background_glosses": [],
+            "option_notes": {
+              "読みましょう": "礼貌意志形表共同提议（“我们去图书馆看书吧”），与 B 的响应「ええ、私も行きます！」自然衔接。",
+              "読みました": "过去陈述（“我看了书”），与 B 回答“好呀，我也去！”时态与语用均不符。",
+              "読みません": "否定陈述（“不看书”），与 B 说“好呀，我也去！”矛盾。",
+              "読む": "词典形单句不能向同伴礼貌发起共同提议。"
             }
           }
         },

@@ -2032,6 +2032,92 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "この本は昨日、全部（　）。今日はほかの本を読みます。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "読んでしまいました",
+              "choices": [
+                "読んでしまいました",
+                "読んでみました",
+                "読んでいました",
+                "読み始めました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "この本は昨日、全部読んでしまいました。今日はほかの本を読みます。\n这本书昨天已经全部读完了。今天读别的书。\n「全部読んでしまいました」表示把整本书彻底读完，因此今天换读别的书。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:6de334e2b43c9a8fc56d2166ffdf0c28",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1203260:ほか:jmdict:1203260:sense:2",
+                  "word:jmdict:1307550:はじめる:jmdict:1307550:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "这本书已经读完了。"
+            },
+            {
+              "prompt": "A：昼ご飯はまだありますか。\nB：すみません、私が全部（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "食べてしまいました",
+              "choices": [
+                "食べてしまいました",
+                "食べてみました",
+                "食べていました",
+                "食べ始めました"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：昼ご飯はまだありますか。\nB：すみません、私が全部食べてしまいました。\nA：还有午饭吗？B：不好意思，被我全都吃光了。\n「全部食べてしまいました」既表达“全部吃光”的彻底完成，也自然带有让对方没得吃的抱歉语气。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:afc65050ac7c5ae72cff2c40861171da",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1307550:はじめる:jmdict:1307550:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1602340:ひるごはん:jmdict:1602340:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "午饭已经吃完了。"
             }
           ],
           "grammar_reorder": [
@@ -3660,6 +3746,24 @@
               "しまいました": "与遗憾、意外的用法分别学习，情绪由语境判断（句意：已经把这本书一直读到最后，全部读完了。）。",
               "みたいです": "对应「みたいだ：口语判断」（在口语中表达基于情况的判断），与本句语法或语境不符。",
               "いるはずです": "对应「はずだ：按依据应当」（依据已知事实推导预期结果），与本句语法或语境不符。"
+            }
+          },
+          "17c72da9351192f4bec464fd33d89747232665b26c1958b7578cc6bc69cb63f0": {
+            "background_glosses": [],
+            "option_notes": {
+              "読んでしまいました": "「〜てしまう」表示动作全部完成（“彻底读完了”），与「昨日、全部」及“今天换读别的书”严密衔接。",
+              "読んでみました": "「〜てみる」表示尝试读读看，不能与「全部」和“已读完换新书”表达彻底完结。",
+              "読んでいました": "「〜ていた」仅表示昨天某时正在读，不能说明已经全部读完。",
+              "読み始めました": "「〜始める」表示刚开始读，与「全部」及换读别的书矛盾。"
+            }
+          },
+          "9f3779a3e63672a28123bd3ab807d4717bc6a8f606c0f6f554f1909abd8581d0": {
+            "background_glosses": [],
+            "option_notes": {
+              "食べてしまいました": "「〜てしまう」兼表“全部吃光”的完成与抱歉语气，契合「すみません、私が全部…」。",
+              "食べてみました": "「〜てみる」表示尝一尝看，与「全部」及“吃光了向对方道歉”不符。",
+              "食べていました": "「〜ていた」表示当时正在吃，不能回答“现在还有没有剩”。",
+              "食べ始めました": "「〜始める」表示刚开始吃，如果刚开始吃就不会“全部没了”。"
             }
           }
         },

@@ -5178,6 +5178,48 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "友達はもう駅に（　）。今、あそこにいます。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "着きました",
+              "choices": [
+                "着きました",
+                "着きます",
+                "着きません",
+                "着く"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "友達はもう駅に着きました。今、あそこにいます。\n朋友已经到车站了，现在就在那边。\n「もう」（已经）配合后句「今、あそこにいます」（人已经在那儿了），说明到达动作已经完成，用过去礼貌形「着きました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:cea4a77dc880333ecd434c8ea960c1a6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1422970:つく:jmdict:1422970:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "sightseeing"
+              }
             }
           ],
           "grammar_reorder": [
@@ -8340,6 +8382,15 @@
               "喝了水，但没吃面包": "与原文信息不符：原句意为「今天早上妹妹吃了面包，但没喝水」，由句中「飲みませんでした」可知正确内容应为「吃了面包，但没喝水」。",
               "面包和水都吃喝了": "与原文信息不符：原句意为「今天早上妹妹吃了面包，但没喝水」，由句中「飲みませんでした」可知正确内容应为「吃了面包，但没喝水」。",
               "明天早上打算吃面包喝水": "表示主观打算或计划多用「〜つもりだ／〜ようと思う」，与原句句中「飲みませんでした」的含义不符（句意：今天早上妹妹吃了面包，但没喝水）。"
+            }
+          },
+          "359cd530581d00d9c63222805d72b4a7e5aa54cbf7ff73693cb3f2138de8bef1": {
+            "background_glosses": [],
+            "option_notes": {
+              "着きました": "礼貌过去肯定形（“已经到了”），与副词「もう」及后句“现在就在那边”严密呼应。",
+              "着きます": "礼貌非过去形（“将要到”），不能与表示已完成的「もう…今あそこにいます」搭配。",
+              "着きません": "礼貌非过去否定（“不到”），与“人已经在那边”矛盾。",
+              "着く": "词典形非过去，时态与礼貌语体均不合本句。"
             }
           }
         },

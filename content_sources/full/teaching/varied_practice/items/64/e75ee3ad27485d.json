@@ -2113,6 +2113,90 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：明日は日曜日ですね。映画を（　）。\nB：ええ、見ましょう！",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "見ませんか",
+              "choices": [
+                "見ませんか",
+                "見ましたか",
+                "見ますか",
+                "見ませんでした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：明日は日曜日ですね。映画を見ませんか。\nB：ええ、見ましょう！\nA：明天是星期天呢。一起看电影好吗？B：好呀，一起看吧！\nB 用共同意志「ええ、見ましょう！」回应，说明 A 发出的是礼貌邀约「〜ませんか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:11980e6d34dc28bfb46c32b2b7e7dfce",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "明天一起看电影好吗？"
+            },
+            {
+              "prompt": "A：あそこに店がありますね。一緒にお茶を（　）。\nB：いいですね。行きましょう！",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "飲みませんか",
+              "choices": [
+                "飲みませんか",
+                "飲みましたか",
+                "飲みますか",
+                "飲みませんでした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：あそこに店がありますね。一緒にお茶を飲みませんか。\nB：いいですね。行きましょう！\nA：那边有家店呢。一起去喝杯茶好吗？B：好主意，我们去吧！\n句中有「一緒に」且 B 回答「いいですね。行きましょう！」，明确锁定邀请句型「〜ませんか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b0b795283fc997964083ec26765d5e00",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:demonstrative:places",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_ni:existence",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "喝杯茶好吗？"
             }
           ],
           "grammar_reorder": [
@@ -3661,6 +3745,24 @@
           },
           "c16049473dda269c3371d4f48d2756aee735e27349f205557a2454ec9b769160": {
             "background_glosses": []
+          },
+          "7dd8c5d1e635558adc8288d19448623278faa38ebcf4b3691de883a2fe078854": {
+            "background_glosses": [],
+            "option_notes": {
+              "見ませんか": "礼貌否定疑问表邀请（“要不要一起看电影？”），与 B 的欣然应允「ええ、見ましょう！」成对呼应。",
+              "見ましたか": "过去疑问（“看了吗？”），既不能搭配未来时间「明日」，也不能用「見ましょう」回答。",
+              "見ますか": "一般疑问（“你明天看电影吗？”），若只是询问对方个人安排，B 不会直接用「ええ、見ましょう！」回应共同行动。",
+              "見ませんでした": "过去否定陈述句（“没看”），不能与「明日」及下文「見ましょう」搭配。"
+            }
+          },
+          "01709e0bd6ab49c9d22fddb515d77bd2a92b8e07588f1fd21768491f236645b0": {
+            "background_glosses": [],
+            "option_notes": {
+              "飲みませんか": "「一緒に〜ませんか」表示礼貌邀请对方同行，与 B 的赞同「いいですね。行きましょう！」严密呼应。",
+              "飲みましたか": "询问过去“喝了吗？”，与看到前面的店准备一起进去喝茶的语境不符。",
+              "飲みますか": "多用于询问习惯或点单意愿，搭配「一緒に」向同伴发出提议时自然说法是「飲みませんか」。",
+              "飲みませんでした": "过去否定陈述“没喝”，语义与下文完全不衔接。"
+            }
           }
         }
       }

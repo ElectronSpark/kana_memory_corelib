@@ -2319,6 +2319,49 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "先生：みなさん、まずこのノートに名前を（　）。\n学生：はい、わかりました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "書いてください",
+              "choices": [
+                "書いてください",
+                "書きました",
+                "書きません",
+                "書く"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生：みなさん、まずこのノートに名前を書いてください。\n学生：はい、わかりました。\n老师：大家请先在这个笔记本上写上名字。学生：好的，明白了。\n老师向学生发出指示且学生回答「はい、わかりました」，礼貌请求用て形＋「ください」（書いてください）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:65f12b6d8ed7b347b8552426e266987b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:wakarimashita",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1093450:ノート:jmdict:1093450:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
             }
           ],
           "grammar_transform": [
@@ -4938,6 +4981,15 @@
           },
           "1da75d05ab8762f4a37f54547b8ccf4de316bb6bba8a8ec23f94424acc0c2be4": {
             "background_glosses": []
+          },
+          "da693676ab48dd5ac124c4583a9aa1d481b408d7e6c6cde3ec84045b0f602910": {
+            "background_glosses": [],
+            "option_notes": {
+              "書いてください": "「書く」的て形「書いて」＋「ください」表示礼貌请求/指示，与学生的应答「はい、わかりました」对应。",
+              "書きました": "过去肯定陈述（“我已经写了”），不会引起学生回答“好的，明白了”。",
+              "書きません": "否定陈述（“不写”），不符合老师引导大家先写名字的语境。",
+              "書く": "词典形不能礼貌地向全体学生下达课堂指示。"
+            }
           }
         },
         "history": {

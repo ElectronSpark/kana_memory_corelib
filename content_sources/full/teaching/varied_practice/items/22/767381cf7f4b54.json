@@ -1278,6 +1278,111 @@
                 "reviewed": true,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "父は木で小さい机を作りました。",
+              "task": "句中「木で」的「で」表示什么用法？",
+              "answer": "标明成品中仍肉眼可见的物理制作材料",
+              "choices": [
+                "标明成品中仍肉眼可见的物理制作材料",
+                "标明做桌子所在的房间场所",
+                "标明经过化学发酵看不出原貌的原料",
+                "标明父子结伴行动的人数状态"
+              ],
+              "feedback": "父は木で小さい机を作りました。\n父亲用木头做了一张小桌子。\n用木头做桌椅、用纸折盒子等能直接看出原材质的物理加工，使用「材料＋で作る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:19eebf5a6700007c71b031f48a79032f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 4,
+                    "quote": "で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1534520:き:jmdict:1534520:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_craft"
+              },
+              "option_notes": {
+                "标明成品中仍肉眼可见的物理制作材料": "木头做成桌子后依然看得出木质，物理可见材料用「材料＋で作る」。",
+                "标明做桌子所在的房间场所": "「木」是木材而非场所。",
+                "标明经过化学发酵看不出原貌的原料": "发酵酿造等看不出原貌的化学原料用「から」（如「米からお酒を作る」）。",
+                "标明父子结伴行动的人数状态": "人数状态需接「一人で・二人で」等数量人群词。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "パンと牛乳を買いました。全部で五百円です。",
+              "task": "第二句「全部で五百円です」中的「で」表示什么？",
+              "answer": "汇总计价的范围与合计总量（“加起来一共……”）",
+              "choices": [
+                "汇总计价的范围与合计总量（“加起来一共……”）",
+                "标明付款使用的交通工具",
+                "标明买面包所在的商店地点",
+                "标明因为面包涨价这一客观原因"
+              ],
+              "feedback": "パンと牛乳を買いました。全部で五百円です。\n买了面包和牛奶，一共五百日元。\n购物结账或清点数量时，「全部で〜円です」「三つで千円です」的「で」用于框定合计总量。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ded4d41e14e2bfe763893dccb68b50a1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 15,
+                    "quote": "で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1231590:ぎゅうにゅう:jmdict:1231590:sense:1",
+                  "word:jmdict:1268060:ご:jmdict:1268060:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "option_notes": {
+                "汇总计价的范围与合计总量（“加起来一共……”）": "「全部で」后接金额或数量，固定表示把各项合算在一起的总数或总价。",
+                "标明付款使用的交通工具": "「全部」不是工具或交通方式。",
+                "标明买面包所在的商店地点": "「全部」不是空间场所。",
+                "标明因为面包涨价这一客观原因": "句中只是平实报出总价，并无因果关系。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3225,6 +3330,158 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "子供はきれいな紙（　）箱を作りました。",
+              "task": "选择正确的助词补全“用漂亮纸张做了盒子”。",
+              "answer": "で",
+              "choices": [
+                "で",
+                "に",
+                "を",
+                "へ"
+              ],
+              "feedback": "子供はきれいな紙で箱を作りました。\n孩子用漂亮的纸做了个盒子。\n纸做盒子属于物理成型、材质可见的制作，用「紙で作る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:df4848617b244b72a34d8d919152e99b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1",
+                  "word:jmdict:1585650:はこ:jmdict:1585650:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_craft"
+              },
+              "option_notes": {
+                "で": "纸折成或糊成盒子后仍看得出是纸做的，物理可见材料用「紙で作る」。",
+                "に": "标落点或变化结果，不标制作材料。",
+                "を": "后面的「箱を」已是制作出的成品宾语，材料不能再用「を」。",
+                "へ": "标移动方向，不能标制作材料。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この仕事は簡単ですから、一日（　）終わります。",
+              "task": "选择正确的助词补全“一天之内就能结束”。",
+              "answer": "で",
+              "choices": [
+                "で",
+                "に",
+                "を",
+                "ごろ"
+              ],
+              "feedback": "この仕事は簡単ですから、一日で終わります。\n这项工作很简单，一天就能结束。\n耗时总量或限定期限长短＋「で」（如「一日で終わる」「十分で着く」）表示在该时长范围内完成动作。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:ab457251f69a49aee3a609d148040890",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "work_office"
+              },
+              "option_notes": {
+                "で": "时间量＋「で」框定完成某事所需的总耗时或期限范围（“花一天就结束”）。",
+                "に": "接具体时刻点（如「五時に終わる」），「一日」（意为“一整天”）是时长总量，用「一日で終わる」。",
+                "を": "「終わります」在此为自动词，时长不用「を」。",
+                "ごろ": "只接具体时刻点（如「三時ごろ」），不能接「一日」这一时长。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "日曜日は姉と二人（　）買い物に行きました。",
+              "task": "填入一个假名助词，标明“两个人一起”这一行动人数状态。",
+              "answer": "で",
+              "choices": [],
+              "feedback": "日曜日は姉と二人で買い物に行きました。\n周日和姐姐两个人去买东西了。\n「一人で」「二人で」「みんなで」「家族で」都用「で」标明参与行动的人数与阵容状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:7adb34b862e4906a0b1cc37f1d1f762d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_to:companionship",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582670:ふたり:jmdict:1582670:sense:1",
+                  "word:jmdict:1589730:かいもの:jmdict:1589730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "accepted_answers": [
+                "で"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -4118,6 +4375,109 @@
               },
               "hint": "他用日语工作。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "全部で千円です。",
+              "choices": [
+                "全部",
+                "で",
+                "千円",
+                "です。"
+              ],
+              "feedback": "全部で千円です。\n一共一千日元。\n「全部で」标明合计范围，后接总金额「千円です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:07631b802256230bdfd4f44a620cf5d6",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1388740:せん:jmdict:1388740:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "accepted_answers": [
+                "全部で千円です。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "一共一千日元。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "家族 ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "家族みんなでご飯を食べます。",
+              "choices": [
+                "家族",
+                "みんなで",
+                "ご飯を",
+                "食べます。"
+              ],
+              "feedback": "家族みんなでご飯を食べます。\n全家人大家一起吃饭。\n「みんなで」用助词「で」标明全体共同行动的阵容状态。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:714efbf17be21a39c01be2f187a9b25c",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "家族 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "accepted_answers": [
+                "家族みんなでご飯を食べます。",
+                "家族ご飯をみんなで食べます。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "全家人大家一起吃饭。"
             }
           ],
           "targeted_correction": [
@@ -4650,6 +5010,56 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "bus_taxi"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "昨日は一人と映画を見ました。",
+              "task": "找出句中标出部分的助词错误并改正，输入改正后的完整日语句子。",
+              "answer": "昨日は一人で映画を見ました。",
+              "choices": [],
+              "feedback": "昨日は一人で映画を見ました。\n昨天一个人看了电影。\n有同伴说「友達と」，独自一人属于人数状态，必须说「一人で」，绝不能说「一人と」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:790a8496cc5c00c4e1dab36be30b0474",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "と"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:means"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "leisure_entertainment"
+              },
+              "accepted_answers": [
+                "昨日は一人で映画を見ました。",
+                "昨日は一人で映画を見ました",
+                "きのうはひとりでえいがをみました。",
+                "きのうはひとりでえいがをみました"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
               }
             }
           ],
@@ -5680,6 +6090,42 @@
               "到车站采用的交通手段": "坐公交去车站。",
               "巴士所在的位置": "与原文信息不符：原句意为「坐公交去车站」，由句中「バスで」可知正确内容应为「到车站采用的交通手段」。",
               "到达的目的地": "与原文信息不符：原句意为「坐公交去车站」，由句中「バスで」可知正确内容应为「到车站采用的交通手段」。"
+            }
+          },
+          "54d955d4e07365f3a27f54790aa6634a57c4b7438d6c26c587129fe8492e551a": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明成品中仍肉眼可见的物理制作材料": "木头做成桌子后依然看得出木质，物理可见材料用「材料＋で作る」。",
+              "标明做桌子所在的房间场所": "「木」是木材而非场所。",
+              "标明经过化学发酵看不出原貌的原料": "发酵酿造等看不出原貌的化学原料用「から」（如「米からお酒を作る」）。",
+              "标明父子结伴行动的人数状态": "人数状态需接「一人で・二人で」等数量人群词。"
+            }
+          },
+          "f6dce2da63ac8c0597788776e252d31f2649af0d240251158f481a995d9e907f": {
+            "background_glosses": [],
+            "option_notes": {
+              "汇总计价的范围与合计总量（“加起来一共……”）": "「全部で」后接金额或数量，固定表示把各项合算在一起的总数或总价。",
+              "标明付款使用的交通工具": "「全部」不是工具或交通方式。",
+              "标明买面包所在的商店地点": "「全部」不是空间场所。",
+              "标明因为面包涨价这一客观原因": "句中只是平实报出总价，并无因果关系。"
+            }
+          },
+          "d7e587611b1e8b99f4e2592e488bfcc4e484105e376c30da53eb47f33079b4da": {
+            "background_glosses": [],
+            "option_notes": {
+              "で": "纸折成或糊成盒子后仍看得出是纸做的，物理可见材料用「紙で作る」。",
+              "に": "标落点或变化结果，不标制作材料。",
+              "を": "后面的「箱を」已是制作出的成品宾语，材料不能再用「を」。",
+              "へ": "标移动方向，不能标制作材料。"
+            }
+          },
+          "57b703febae2af990a39a8b895055f36421aac721058b00e0f4f27676c174108": {
+            "background_glosses": [],
+            "option_notes": {
+              "で": "时间量＋「で」框定完成某事所需的总耗时或期限范围（“花一天就结束”）。",
+              "に": "接具体时刻点（如「五時に終わる」），「一日」（意为“一整天”）是时长总量，用「一日で終わる」。",
+              "を": "「終わります」在此为自动词，时长不用「を」。",
+              "ごろ": "只接具体时刻点（如「三時ごろ」），不能接「一日」这一时长。"
             }
           }
         },

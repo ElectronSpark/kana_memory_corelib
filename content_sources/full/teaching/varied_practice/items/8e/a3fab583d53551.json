@@ -1213,6 +1213,106 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "毎朝、この駅で電車に乗ります。",
+              "task": "句中「電車に乗ります」的「に」标明什么？",
+              "answer": "标明乘车动作登上、落位的交通工具落点",
+              "choices": [
+                "标明乘车动作登上、落位的交通工具落点",
+                "标明做动作所使用的工具手段",
+                "标明动作发生的外部舞台车站",
+                "标明下车脱离的起点车辆"
+              ],
+              "feedback": "毎朝、この駅で電車に乗ります。\n每天早上在这个车站坐上电车。\n注意区分：「電車に乗ります」聚焦“登上电车车厢”这一附着落点；「電車で行きます」聚焦“以电车为交通工具前往某处”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6f3564683ba3a896be32fd33257e071c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 10,
+                    "quote": "に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "标明乘车动作登上、落位的交通工具落点": "「乗る」是自动词，身体踏入车厢落位，所乘车辆用附着落点「に」标明。",
+                "标明做动作所使用的工具手段": "搭配「行く・来る」说交通方式时才用「電車で行きます」；搭配「乗ります」必须用「に」。",
+                "标明动作发生的外部舞台车站": "外部车站舞台已由前面的「この駅で」标出。",
+                "标明下车脱离的起点车辆": "下车脱离用「電車を降ります」，与「電車に乗ります」成对相反。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この白い紙に名前を書いてください。",
+              "task": "句中「紙に」的「に」起什么作用？",
+              "answer": "标明字迹写上去并留存的附着表面",
+              "choices": [
+                "标明字迹写上去并留存的附着表面",
+                "标明写字所握持的书写工具",
+                "标明人站在上面写字的活动房间",
+                "标明写字这一动作的直接宾语"
+              ],
+              "feedback": "この白い紙に名前を書いてください。\n请把名字写在这张白纸上。\n「紙に書く」「ノートに書く」中，字迹最终落到纸面上留存，因此用落点助词「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1deca7a22966611394200eae7f6be8fc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "option_notes": {
+                "标明字迹写上去并留存的附着表面": "把文字写到纸上、把照片贴到墙上，文字和照片最终附着在表面上，用「に」标落点。",
+                "标明写字所握持的书写工具": "书写工具（如钢笔）用「ペンで書く」，纸不是握在手里的笔。",
+                "标明人站在上面写字的活动房间": "活动房间（如在教室里写）才用「教室で書く」，纸张是字迹落上去的附着面。",
+                "标明写字这一动作的直接宾语": "直接写出的内容宾语已由「名前を」标出。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3238,6 +3338,250 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "どうぞ、そちらの椅子（　）座ってください。",
+              "task": "选择正确的助词补全“请坐到那边的椅子上”。",
+              "answer": "に",
+              "choices": [
+                "に",
+                "で",
+                "を",
+                "と"
+              ],
+              "feedback": "どうぞ、そちらの椅子に座ってください。\n请坐到那边的椅子上吧。\n「座る」看的是身体最终落座的位置，固定说「椅子に座る」，千万不要按中文“在椅子上坐”误选「で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:bce622fcd172faaf0fe78ace70ce23b5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1157070:いす:jmdict:1157070:sense:1",
+                  "word:jmdict:1291800:すわる:jmdict:1291800:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_visit"
+              },
+              "option_notes": {
+                "に": "「座る」表示身体落到座位上停住，椅子是入座的附着落点，必须用「椅子に座る」。",
+                "で": "中文常说“在椅子上坐”，受此影响容易误选「で」，但日语入座落点不用「で」。",
+                "を": "「座る」是自动词，椅子不是被处置的对象，不能说「椅子を座る」。",
+                "と": "标共同行动的同伴，不能标入座的椅子。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "旅行のときは駅の近くのホテル（　）泊まりました。",
+              "task": "选择正确的助词补全“住在了车站附近的酒店”。",
+              "answer": "に",
+              "choices": [
+                "に",
+                "を",
+                "へ",
+                "と"
+              ],
+              "feedback": "旅行のときは駅の近くのホテルに泊まりました。\n旅行时住在了车站附近的酒店。\n居住「住む」与留宿过夜「泊まる」都聚焦人停留落脚的位置，固定搭配「ホテルに泊まる」「日本に住む」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:21f9593d26dd77093e1116d33bafaa34",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "travel_stay"
+              },
+              "option_notes": {
+                "に": "「泊まる」（意为“留宿过夜”）与「住む」（意为“居住”）一样，落脚停留的处所用「に」标明。",
+                "を": "离开酒店退房出门才说「ホテルを出る」，留宿过夜不能用「を」。",
+                "へ": "标移动方向，不能标过夜停留的住宿落点。",
+                "と": "标同行伙伴，不能标住宿的酒店。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "部屋の壁（　）家族の写真を貼りました。",
+              "task": "选择正确的助词补全“把家人的照片贴在房间墙上”。",
+              "answer": "に",
+              "choices": [
+                "に",
+                "で",
+                "を",
+                "から"
+              ],
+              "feedback": "部屋の壁に家族の写真を貼りました。\n把家人的照片贴在了房间墙上。\n凡是“写到纸上、贴到墙上、放进包里”这类让物品落到某处留存的动作，落点一律用「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:89d76ba146f5bbca9a618a43d3aef8d6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1427900:はる:jmdict:1427900:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1509290:かべ:jmdict:1509290:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "option_notes": {
+                "に": "「貼る」（意为“张贴”）使照片附着并留在墙面上，墙面是附着落点，用「壁に貼る」。",
+                "で": "标人做动作所在的活动空间（如在房间里贴），墙面本身是照片贴上去的附着点，用「に」。",
+                "を": "被张贴的物品「写真を」已经用「を」标出，不能连用两个受事「を」。",
+                "から": "表揭下来的起点，贴上去要用落点「に」。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "雨の日はバス（　）乗って学校へ行きます。",
+              "task": "填入一个假名助词，补全“坐上公交车去学校”。",
+              "answer": "に",
+              "choices": [],
+              "feedback": "雨の日はバスに乗って学校へ行きます。\n下雨天坐公交车去学校。\n看清紧跟在括号后面的动词：接「行く」表交通手段用「バスで行く」，接「乗る」表登车落位必须用「バスに乗る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:6b488cb0ed5178b0a4cdb5e9bc1df8f0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:sequence:te",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "accepted_answers": [
+                "に"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "新しいノート（　）日本語を書きました。",
+              "task": "填入一个假名助词，表示“把日语写到新笔记本上”。",
+              "answer": "に",
+              "choices": [],
+              "feedback": "新しいノートに日本語を書きました。\n在新笔记本上写了日语。\n对比：「ペンで書く」（用笔写，工具用「で」）、「教室で書く」（在教室里写，场地用「で」）、「ノートに書く」（写到本子上，附着面用「に」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:0d69b5da1ed8448039d6af794f3d785f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1093450:ノート:jmdict:1093450:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "accepted_answers": [
+                "に"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -4114,6 +4458,56 @@
               },
               "hint": "车站里有朋友。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "この ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "この椅子に座ってください。",
+              "choices": [
+                "この",
+                "椅子",
+                "に",
+                "座ってください。"
+              ],
+              "feedback": "この椅子に座ってください。\n请坐在这把椅子上。\n「椅子」是入座动作的落点，固定用「この椅子に座ってください」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:348e24dec6ea7e3479c8f38f9422b17f",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "この ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1157070:いす:jmdict:1157070:sense:1",
+                  "word:jmdict:1291800:すわる:jmdict:1291800:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_visit"
+              },
+              "accepted_answers": [
+                "この椅子に座ってください。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "请坐在这把椅子上。"
             }
           ],
           "grammar_transform": [
@@ -4751,6 +5145,104 @@
                 "reviewed": true,
                 "opens_after_reviews": 6,
                 "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "私は毎日自転車を乗ります。",
+              "task": "改正句中受中文“骑自行车”影响产生的助词错误，选出正确的句子。",
+              "answer": "私は毎日自転車に乗ります。",
+              "choices": [
+                "私は毎日自転車に乗ります。",
+                "私は毎日自転車で乗ります。",
+                "私は毎日自転車へ乗ります。",
+                "私は毎日自転車と乗ります。"
+              ],
+              "feedback": "私は毎日自転車に乗ります。\n我每天骑自行车。\n中文说“坐电车、骑自行车”都像动宾结构，但日语统一用「電車に乗る」「自転車に乗る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:e75d121dc7330882714fb04855fcc09e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 8,
+                    "quote": "自転車を"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1318290:じてんしゃ:jmdict:1318290:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "私は毎日自転車に乗ります。": "无论是乘电车、坐公交还是骑自行车，搭配「乗ります」标明骑乘载体一律用「に」。",
+                "私は毎日自転車で乗ります。": "「自転車で」只能接「行きます」等移动动词，不能接「乗ります」。",
+                "私は毎日自転車へ乗ります。": "骑上自行车看的是身体落位附着点，不用方向助词「へ」。",
+                "私は毎日自転車と乗ります。": "「と」标共同行动的同伴，不能标骑乘的自行车。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "学生はみんな椅子で座りました。",
+              "task": "找出句中标出部分的助词错误并改正，输入改正后的完整日语句子。",
+              "answer": "学生はみんな椅子に座りました。",
+              "choices": [],
+              "feedback": "学生はみんな椅子に座りました。\n学生们全都坐到了椅子上。\n入座到椅子上固定说「椅子に座る」，避免按中文“在椅子上坐”直译成「椅子で座る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:188dc53ef6212569ba4cd9030d73b738",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 9,
+                    "quote": "で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157070:いす:jmdict:1157070:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1291800:すわる:jmdict:1291800:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_ni:existence"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "accepted_answers": [
+                "学生はみんな椅子に座りました。",
+                "学生はみんな椅子に座りました",
+                "がくせいはみんないすにすわりました。",
+                "がくせいはみんないすにすわりました"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
               }
             }
           ],
@@ -6249,6 +6741,60 @@
               "B说狗被带去院子了": "原句并未使用被动句式表达“被……”，句意为：A：狗在哪儿呢？B：在院子里。",
               "B说狗刚从院子跑出来": "此项误读为“刚做完某动作”，与原句句中「庭に」的实际时态和词义不符（句意：A：狗在哪儿呢？B：在院子里）。",
               "B表示院子里没有狗": "句中「庭に」表示「B说狗此刻待在院子里」（句意：A：狗在哪儿呢？B：在院子里），并非被带去、跑出来或不在院子里。"
+            }
+          },
+          "9658eacd096a12a538403a43d75a2b9284bd6c9561aaad2c8c2738ef5fa4d18f": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明乘车动作登上、落位的交通工具落点": "「乗る」是自动词，身体踏入车厢落位，所乘车辆用附着落点「に」标明。",
+              "标明做动作所使用的工具手段": "搭配「行く・来る」说交通方式时才用「電車で行きます」；搭配「乗ります」必须用「に」。",
+              "标明动作发生的外部舞台车站": "外部车站舞台已由前面的「この駅で」标出。",
+              "标明下车脱离的起点车辆": "下车脱离用「電車を降ります」，与「電車に乗ります」成对相反。"
+            }
+          },
+          "5035febadac1d2d9ea5c055e53496cb98ac246c399f4f30f90fe590355ec63ca": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明字迹写上去并留存的附着表面": "把文字写到纸上、把照片贴到墙上，文字和照片最终附着在表面上，用「に」标落点。",
+              "标明写字所握持的书写工具": "书写工具（如钢笔）用「ペンで書く」，纸不是握在手里的笔。",
+              "标明人站在上面写字的活动房间": "活动房间（如在教室里写）才用「教室で書く」，纸张是字迹落上去的附着面。",
+              "标明写字这一动作的直接宾语": "直接写出的内容宾语已由「名前を」标出。"
+            }
+          },
+          "8dd2e76373a47e089be23751e25971a920a998392b6ab0dc4fffeec111d68191": {
+            "background_glosses": [],
+            "option_notes": {
+              "に": "「座る」表示身体落到座位上停住，椅子是入座的附着落点，必须用「椅子に座る」。",
+              "で": "中文常说“在椅子上坐”，受此影响容易误选「で」，但日语入座落点不用「で」。",
+              "を": "「座る」是自动词，椅子不是被处置的对象，不能说「椅子を座る」。",
+              "と": "标共同行动的同伴，不能标入座的椅子。"
+            }
+          },
+          "98d95704322a49233ecfe0414c930615b98194f68858cb2718c2e120734f6a63": {
+            "background_glosses": [],
+            "option_notes": {
+              "に": "「泊まる」（意为“留宿过夜”）与「住む」（意为“居住”）一样，落脚停留的处所用「に」标明。",
+              "を": "离开酒店退房出门才说「ホテルを出る」，留宿过夜不能用「を」。",
+              "へ": "标移动方向，不能标过夜停留的住宿落点。",
+              "と": "标同行伙伴，不能标住宿的酒店。"
+            }
+          },
+          "eff6a716216c176c4a883e52fc5e8a4f19b42b68020d29e8434b2e83912d3b95": {
+            "background_glosses": [],
+            "option_notes": {
+              "に": "「貼る」（意为“张贴”）使照片附着并留在墙面上，墙面是附着落点，用「壁に貼る」。",
+              "で": "标人做动作所在的活动空间（如在房间里贴），墙面本身是照片贴上去的附着点，用「に」。",
+              "を": "被张贴的物品「写真を」已经用「を」标出，不能连用两个受事「を」。",
+              "から": "表揭下来的起点，贴上去要用落点「に」。"
+            }
+          },
+          "ac5938af4de0168127440d3af72795288d0c1da29666b8fb3c7640e835c125c1": {
+            "background_glosses": [],
+            "option_notes": {
+              "私は毎日自転車に乗ります。": "无论是乘电车、坐公交还是骑自行车，搭配「乗ります」标明骑乘载体一律用「に」。",
+              "私は毎日自転車で乗ります。": "「自転車で」只能接「行きます」等移动动词，不能接「乗ります」。",
+              "私は毎日自転車へ乗ります。": "骑上自行车看的是身体落位附着点，不用方向助词「へ」。",
+              "私は毎日自転車と乗ります。": "「と」标共同行动的同伴，不能标骑乘的自行车。"
             }
           }
         },

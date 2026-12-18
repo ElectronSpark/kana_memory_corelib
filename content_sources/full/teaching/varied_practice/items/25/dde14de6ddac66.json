@@ -1517,6 +1517,154 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "毎朝、公園を歩きます。",
+              "task": "句中「公園を」的「を」表示什么作用？",
+              "answer": "标明步行经过、穿过的空间场所",
+              "choices": [
+                "标明步行经过、穿过的空间场所",
+                "标明静态存在的位置",
+                "标明步行使用的工具手段",
+                "标明移动最终到达的终点"
+              ],
+              "feedback": "毎朝、公園を歩きます。\n每天早上在公园里散步走过。\n移动动词「歩きます」前接「場所＋を」，标明脚步经过、穿越的路线或空间；若说「公園で遊びます」则是把公园当作活动舞台。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:044ed0e7afe8d7874c1e967a7b88d897",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 6,
+                    "quote": "を"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "option_notes": {
+                "标明步行经过、穿过的空间场所": "「歩く・渡る・飛ぶ」等移动动词搭配场所＋「を」，表示沿着或穿过该空间移动。",
+                "标明静态存在的位置": "静态存在的位置（如“在公园里有人”）用「に」，不用「を」。",
+                "标明步行使用的工具手段": "交通工具或手段用「で」，这里的「公園」是走过的路线空间。",
+                "标明移动最终到达的终点": "到达终点或朝向用「に／へ」，如「公園へ行きます」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "父はいつも七時に家を出ます。",
+              "task": "句中「家を出ます」的「を」标明什么？",
+              "answer": "标明离开、脱离的起点处所",
+              "choices": [
+                "标明离开、脱离的起点处所",
+                "标明动作制造出来的物品",
+                "标明在家里面展开某种活动",
+                "标明回家到达的目的地"
+              ],
+              "feedback": "父はいつも七時に家を出ます。\n父亲总是在七点出门离开家。\n「出ます」表示脱离某个空间时，离开的处所用「を」标明，固定说「家を出ます」「部屋を出ます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:04b3fed3485a0ae25b194907a5747cae",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 10,
+                    "quote": "を"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1319210:なな:jmdict:1319210:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "option_notes": {
+                "标明离开、脱离的起点处所": "「出る・降りる・卒業する」等脱离类动词用「を」标出离开的原处所。",
+                "标明动作制造出来的物品": "「家」在这里不是被制造或处置的物品，而是出门离开的起点。",
+                "标明在家里面展开某种活动": "在家里做某项活动用「家で」，而「家を出ます」是从家里走出来离开。",
+                "标明回家到达的目的地": "回到家这一目的地用「家に帰ります」，「家を出ます」方向正好相反。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "次の駅で電車を降ります。",
+              "task": "句中「電車を降ります」为什么用「を」而不用「で」？",
+              "answer": "「電車」是下车脱离的载体起点，「で」已用来标下车所在的车站",
+              "choices": [
+                "「電車」是下车脱离的载体起点，「で」已用来标下车所在的车站",
+                "「電車」是被破坏的直接宾语，所以必须用「を」",
+                "「を」在这里表示乘坐电车这一交通手段",
+                "「を」在这里表示朝电车方向走去"
+              ],
+              "feedback": "次の駅で電車を降ります。\n在下一站下电车。\n日语里“在哪一站下车”用「駅で」，“从哪辆车下来”用「電車を降ります」；不要受中文影响把交通工具说成「電車で降ります」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:52fee1a661ed6fa0423efdd64f6f2724",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 7,
+                    "quote": "を"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1316380:つぎ:jmdict:1316380:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "「電車」是下车脱离的载体起点，「で」已用来标下车所在的车站": "「次の駅で」标下车动作发生的车站位置，「電車を」标离开的交通工具，分工清晰。",
+                "「電車」是被破坏的直接宾语，所以必须用「を」": "「降ります」是移动脱离动词，并不对电车施加处置或破坏。",
+                "「を」在这里表示乘坐电车这一交通手段": "表交通手段用「電車で行きます」；下电车必须说「電車を降ります」。",
+                "「を」在这里表示朝电车方向走去": "朝向某处用「へ」或「に」，上电车说「電車に乗ります」。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3966,6 +4114,253 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "あの古い橋（　）渡って、駅のほうへ行きました。",
+              "task": "选择正确的助词补全“过那座旧桥”。",
+              "answer": "を",
+              "choices": [
+                "を",
+                "で",
+                "に",
+                "と"
+              ],
+              "feedback": "あの古い橋を渡って、駅のほうへ行きました。\n过了那座旧桥，往车站方向去了。\n横穿大桥、过马路属于移动经过路线，固定搭配「橋を渡る」「道を渡る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:de980abb5b532a7f3ac2e774c62ee47e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:sequence:te",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1237410:はし:jmdict:1237410:sense:1",
+                  "word:jmdict:1444680:わたる:jmdict:1444680:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "を": "「渡る」是横穿移动动词，穿过的桥梁、马路或河流用「を」标明。",
+                "で": "表示活动舞台或工具手段，横穿通过某座桥不能说「橋で渡る」。",
+                "に": "标存在落点或目的地，不标横穿经过的路线。",
+                "と": "标共同行动的同伴，不能标经过的桥梁。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "白い鳥が青い空（　）飛んでいます。",
+              "task": "选择正确的助词补全“小鸟在蓝天飞翔”。",
+              "answer": "を",
+              "choices": [
+                "を",
+                "に",
+                "で",
+                "へ"
+              ],
+              "feedback": "白い鳥が青い空を飛んでいます。\n白鸟在蓝天中飞翔。\n中文常译作“在天上飞”，但「飛ぶ」是空间移动动词，飞过、穿行的天空用「空を飛ぶ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:fb9c5007f2d40384e45fd1b55f6250c6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1245290:そら:jmdict:1245290:sense:1",
+                  "word:jmdict:1381390:あおい:jmdict:1381390:sense:1",
+                  "word:jmdict:1429700:とぶ:jmdict:1429700:sense:1",
+                  "word:jmdict:1430250:とり:jmdict:1430250:sense:1",
+                  "word:jmdict:1474910:しろい:jmdict:1474910:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "nature_outdoors"
+              },
+              "option_notes": {
+                "を": "「飛ぶ」表示在空中穿行移动，飞越的空间「空」用「を」标明。",
+                "に": "标静态落点，不能标飞翔穿行的天空空间。",
+                "で": "中文说“在天空飞”，但日语穿行空间移动不用场所助词「で」，而用「空を飛ぶ」。",
+                "へ": "标朝向某个方向（如“飞向天空”），句意是在蓝天中飞翔穿行，用「を」最自然。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "図書館の前でバス（　）降りました。",
+              "task": "选择正确的助词补全“在图书馆前下了公交车”。",
+              "answer": "を",
+              "choices": [
+                "を",
+                "に",
+                "で",
+                "へ"
+              ],
+              "feedback": "図書館の前でバスを降りました。\n在图书馆前面下了公交车。\n记住成对搭配：上车落座用「バスに乗る」，下车脱离用「バスを降りる」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:238635aeef0f8691b7dae9b51ee7a720",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "を": "下车离开所乘的公交车，固定使用离开起点助词「を」构成「バスを降りる」。",
+                "に": "上车用「バスに乗る」，下车不能用「に」。",
+                "で": "「図書館の前で」已经用「で」标出下车地点，离开车辆本身不能说「バスで降りる」。",
+                "へ": "标移动朝向，不能标下车脱离的车辆。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "兄は来年、大学（　）卒業します。",
+              "task": "填入一个假名助词，表示“从大学毕业”。",
+              "answer": "を",
+              "choices": [],
+              "feedback": "兄は来年、大学を卒業します。\n哥哥明年大学毕业。\n「卒業する」与「家を出る」一样属于离开原所属处所的表达，日语固定说「大学を卒業する」，不要按中文“从……毕业”填成「から」或「で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:73a3b046195f6a53cf75b4a2d5262743",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1405890:そつぎょう:jmdict:1405890:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "accepted_answers": [
+                "を"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "夜は静かな道（　）歩いて家へ帰ります。",
+              "task": "填入一个假名助词，表示“沿着安静的道路步行”。",
+              "answer": "を",
+              "choices": [],
+              "feedback": "夜は静かな道を歩いて家へ帰ります。\n晚上沿着安静的路走回家。\n“走哪条路、穿过哪个公园”在日语里都是移动经过的空间，用「道を歩く」「公園を歩く」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:009f11725413b83e8a4897c141f8bdc7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_ni:destination",
+                  "grammar:sequence:te",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "accepted_answers": [
+                "を"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -5072,6 +5467,110 @@
               },
               "hint": "老师吃这个。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "この ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "この橋を渡ります。",
+              "choices": [
+                "この",
+                "橋",
+                "を",
+                "渡ります。"
+              ],
+              "feedback": "この橋を渡ります。\n过这座桥。\n连体词「この」紧接名词「橋」，横穿经过桥梁用「橋を渡ります」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:1fd465e1718383fb2106d7587d607c55",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "この ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:verb:masu",
+                  "word:jmdict:1237410:はし:jmdict:1237410:sense:1",
+                  "word:jmdict:1444680:わたる:jmdict:1444680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "accepted_answers": [
+                "この橋を渡ります。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "过这座桥。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "朝八時に家を出ます。",
+              "choices": [
+                "朝八時に",
+                "家",
+                "を",
+                "出ます。"
+              ],
+              "feedback": "朝八時に家を出ます。\n早上八点离开家出门。\n时间点用「朝八時に」，离开家这一处所起点用「家を出ます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:ebd4c1c612979a7b52daabba1b1d0ed5",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1583090:はち:jmdict:1583090:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "accepted_answers": [
+                "朝八時に家を出ます。",
+                "家を朝八時に出ます。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "早上八点出门离开家。"
             }
           ],
           "targeted_correction": [
@@ -5600,6 +6099,108 @@
                 "reviewed": true,
                 "opens_after_reviews": 2,
                 "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "駅の前で電車で降りました。",
+              "task": "句中第二个「で」受中文影响用错了，请选出自然正确的日语句子。",
+              "answer": "駅の前で電車を降りました。",
+              "choices": [
+                "駅の前で電車を降りました。",
+                "駅の前で電車に降りました。",
+                "駅の前で電車へ降りました。",
+                "駅の前で電車と降りました。"
+              ],
+              "feedback": "駅の前で電車を降りました。\n在车站前下了电车。\n下电车、下公交车都用「〜を降ります」，前一个「駅の前で」标下车所在的地点。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:ab50ff0786f88cf43c772cfe7d2553cf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "電車で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1589500:おりる:jmdict:1589500:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "駅の前で電車を降りました。": "下车脱离交通工具必须用离开起点助词「を」，「駅の前で」标下车地点。",
+                "駅の前で電車に降りました。": "上车才用「電車に乗りました」，下车不能接「に」。",
+                "駅の前で電車へ降りました。": "「へ」标移动朝向，不能标下车离开的电车。",
+                "駅の前で電車と降りました。": "「と」标结伴同行的人，不能标所下车辆。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "毎日この道に歩いて駅へ行きます。",
+              "task": "句中标出“沿着这条路步行经过”的助词「に」使用有误，请改正并输入完整的日语句子。",
+              "answer": "毎日この道を歩いて駅へ行きます。",
+              "choices": [],
+              "feedback": "毎日この道を歩いて駅へ行きます。\n每天沿着这条路走着去车站。\n沿着道路、桥梁等路线移动经过时，路径名词后用「を」（「この道を歩く」），不能用着落点助词「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:1750e1f53c5c06b9473c838945376c2a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 6,
+                    "quote": "道に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:sequence:te",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_o:object"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "accepted_answers": [
+                "毎日この道を歩いて駅へ行きます。",
+                "毎日この道を歩いて駅へ行きます",
+                "まいにちこのみちをあるいてえきへいきます。",
+                "まいにちこのみちをあるいてえきへいきます"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
               }
             }
           ],
@@ -7101,6 +7702,69 @@
               "を": "「窓」是他动词「閉めます」直接作用的对象，用「を」标明（句意：关窗户。）。",
               "で": "表动作发生的场所或使用的工具，不标被关上的窗户。",
               "に": "标时间点或目的地，不能标「閉めます」的直接宾语。"
+            }
+          },
+          "4da0decfaea259daabc3c33c5eb4c023d493db30420b050928efa26d98ed9f54": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明步行经过、穿过的空间场所": "「歩く・渡る・飛ぶ」等移动动词搭配场所＋「を」，表示沿着或穿过该空间移动。",
+              "标明静态存在的位置": "静态存在的位置（如“在公园里有人”）用「に」，不用「を」。",
+              "标明步行使用的工具手段": "交通工具或手段用「で」，这里的「公園」是走过的路线空间。",
+              "标明移动最终到达的终点": "到达终点或朝向用「に／へ」，如「公園へ行きます」。"
+            }
+          },
+          "db1a53ecc04556ef8630cddc28b32e0c9c00e5c398c7dba8700e569fd003effe": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明离开、脱离的起点处所": "「出る・降りる・卒業する」等脱离类动词用「を」标出离开的原处所。",
+              "标明动作制造出来的物品": "「家」在这里不是被制造或处置的物品，而是出门离开的起点。",
+              "标明在家里面展开某种活动": "在家里做某项活动用「家で」，而「家を出ます」是从家里走出来离开。",
+              "标明回家到达的目的地": "回到家这一目的地用「家に帰ります」，「家を出ます」方向正好相反。"
+            }
+          },
+          "b4c95ebba63b499e1fd35c89d4d9cfdf1a95d6ffa803f70053fecebd95dee65d": {
+            "background_glosses": [],
+            "option_notes": {
+              "「電車」是下车脱离的载体起点，「で」已用来标下车所在的车站": "「次の駅で」标下车动作发生的车站位置，「電車を」标离开的交通工具，分工清晰。",
+              "「電車」是被破坏的直接宾语，所以必须用「を」": "「降ります」是移动脱离动词，并不对电车施加处置或破坏。",
+              "「を」在这里表示乘坐电车这一交通手段": "表交通手段用「電車で行きます」；下电车必须说「電車を降ります」。",
+              "「を」在这里表示朝电车方向走去": "朝向某处用「へ」或「に」，上电车说「電車に乗ります」。"
+            }
+          },
+          "d263f9e813ab238bae01e282f1401de44c6d76c6e0448bdab30494832c52cdfc": {
+            "background_glosses": [],
+            "option_notes": {
+              "を": "「渡る」是横穿移动动词，穿过的桥梁、马路或河流用「を」标明。",
+              "で": "表示活动舞台或工具手段，横穿通过某座桥不能说「橋で渡る」。",
+              "に": "标存在落点或目的地，不标横穿经过的路线。",
+              "と": "标共同行动的同伴，不能标经过的桥梁。"
+            }
+          },
+          "5298168a930b5dd90b3d6c44fb5a3cb314468c82147aae1cee7559938a887cd3": {
+            "background_glosses": [],
+            "option_notes": {
+              "を": "「飛ぶ」表示在空中穿行移动，飞越的空间「空」用「を」标明。",
+              "に": "标静态落点，不能标飞翔穿行的天空空间。",
+              "で": "中文说“在天空飞”，但日语穿行空间移动不用场所助词「で」，而用「空を飛ぶ」。",
+              "へ": "标朝向某个方向（如“飞向天空”），句意是在蓝天中飞翔穿行，用「を」最自然。"
+            }
+          },
+          "f6a7955b2376d12e1096cf0671f9a174226cff73a00b174057bdf013d7e5d707": {
+            "background_glosses": [],
+            "option_notes": {
+              "を": "下车离开所乘的公交车，固定使用离开起点助词「を」构成「バスを降りる」。",
+              "に": "上车用「バスに乗る」，下车不能用「に」。",
+              "で": "「図書館の前で」已经用「で」标出下车地点，离开车辆本身不能说「バスで降りる」。",
+              "へ": "标移动朝向，不能标下车脱离的车辆。"
+            }
+          },
+          "c158c9f3d6de1b2e4c3ae8b0be14f3cc009f833c006abe20c98bd68ab9c06344": {
+            "background_glosses": [],
+            "option_notes": {
+              "駅の前で電車を降りました。": "下车脱离交通工具必须用离开起点助词「を」，「駅の前で」标下车地点。",
+              "駅の前で電車に降りました。": "上车才用「電車に乗りました」，下车不能接「に」。",
+              "駅の前で電車へ降りました。": "「へ」标移动朝向，不能标下车离开的电车。",
+              "駅の前で電車と降りました。": "「と」标结伴同行的人，不能标所下车辆。"
             }
           }
         },

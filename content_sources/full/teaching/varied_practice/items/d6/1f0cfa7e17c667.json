@@ -549,6 +549,115 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "リン：お母さん、昼ご飯もケーキも全部食べたよ。とてもおいしかった！（　）。\nお母さん：たくさん食べたね。お茶も飲む？",
+              "task": "填入表示“我吃好了（随便）”的本课单词。",
+              "answer": "ごちそうさま",
+              "choices": [
+                "ごちそうさま",
+                "いただきます",
+                "ただいま",
+                "おやすみ"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "リン：お母さん、昼ご飯もケーキも全部食べたよ。とてもおいしかった！ごちそうさま。　お母さん：たくさん食べたね。お茶も飲む？\n小琳：妈妈，午饭和蛋糕我都全部吃完啦。真好吃！我吃好了。　妈妈：吃了不少呢。还要喝茶吗？\n家人之间吃完饭后轻松表示“我吃好了、谢谢款待”，使用不加「でした」的「ごちそうさま」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:19ade7922f1dec4a54a517f2bd40428a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 33,
+                    "end": 36,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:expression:oyasumi",
+                  "grammar:particle_mo:additive",
+                  "grammar:verb:ta",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1",
+                  "word:jmdict:1602340:ひるごはん:jmdict:1602340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "母さん：ケン、これも食べる？\nケン：ありがとう、（　）！もう学校、行ってきます！",
+              "task": "用本课表示“我吃好了（随便）”的单词补全，用假名作答。",
+              "answer": "ごちそうさま",
+              "accepted_answers": [
+                "ごちそうさま",
+                "ご馳走様",
+                "ご馳走さま"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "母さん：ケン、これも食べる？　ケン：ありがとう、ごちそうさま！もう学校、行ってきます！\n妈妈：小健，这个也吃吗？　小健：谢谢，我吃好啦！我这就去上学，我出门了！\n在家吃完饭准备起身出门时，对妈妈用亲近随意的「ごちそうさま」表示“我吃好了”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:8a55ad1788c5f83d1663d72ed74b394a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_mo:additive",
+                  "grammar:verb:groups",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1",
+                  "word:jmdict:1609470:かあさん:jmdict:1609470:sense:1",
+                  "word:jmdict:2020140:いってきます:jmdict:2020140:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1270520:ごちそうさま:jmdict:1270520:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "vocab_meaning": [
@@ -1458,6 +1567,15 @@
               "早上好（随便）": "对应晨间口语问候「おはよう」，与餐后寒暄无关。",
               "恭喜（随便）": "对应口语祝贺「おめでとう」，不是餐后用语「ごちそうさま」。",
               "喂（打电话）": "对应电话应答词「もしもし」，不是餐桌寒暄。"
+            }
+          },
+          "98e0537e6b005aea2c6a1e63134b2d51e0674ecb9a4ec81e0454b4c67317572f": {
+            "background_glosses": [],
+            "option_notes": {
+              "ごちそうさま": "正确。在家把午饭和蛋糕全部吃完（全部食べたよ），对家人随口道谢用「ごちそうさま」。",
+              "いただきます": "用于开吃之前，与“已经全部吃完了”的餐后场景相反。",
+              "ただいま": "用于从外面回到家进门时，不符合吃完午饭的场景。",
+              "おやすみ": "用于夜晚睡前道晚安，不符合刚吃完午饭准备喝茶的场景。"
             }
           }
         },

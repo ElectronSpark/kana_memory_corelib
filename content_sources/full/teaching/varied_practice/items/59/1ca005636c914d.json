@@ -587,6 +587,354 @@
                 "scenario_id": "combined_pkg",
                 "opens_after_reviews": 2
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "週末は映画とか買い物とかに行きます。",
+              "task": "句中「映画とか買い物とか」表达什么意思？",
+              "answer": "用口语随口列举周末常去的部分代表性活动，暗示还有别的可能",
+              "choices": [
+                "用口语随口列举周末常去的部分代表性活动，暗示还有别的可能",
+                "严谨声明每个周末只做看电影和购物这两件事，绝不做第三件事",
+                "强调必须先看完电影之后才能去买东西的先后顺序",
+                "对周末居然还要去看电影和买东西表示强烈不满与震惊"
+              ],
+              "feedback": "週末は映画とか買い物とかに行きます。\n周末会去看电影啦、买东西啦之类的。\n「名詞＋とか＋名詞＋とか」是日常口语最常用的非穷尽举例方式，后接格助词「に」自然顺畅。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:cc3ad92989bad97634fdeb056eaec434",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 12,
+                    "quote": "映画とか買い物とか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1333520:しゅうまつ:jmdict:1333520:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1589730:かいもの:jmdict:1589730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "用口语随口列举周末常去的部分代表性活动，暗示还有别的可能": "「AとかBとか」用于非穷尽口语举例，表示“看电影啦、买东西啦之类的”。",
+                "严谨声明每个周末只做看电影和购物这两件事，绝不做第三件事": "全部穷尽列举用「と」，「とか」明确暗示所举只是其中一部分例子。",
+                "强调必须先看完电影之后才能去买东西的先后顺序": "「とか」并列例子不分先后次序，表先后用「〜てから」。",
+                "对周末居然还要去看电影和买东西表示强烈不满与震惊": "表意外震惊的是「なんて」，「とか」只是轻松日常举例。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "朝ご飯にはパンとか果物とかを食べます。",
+              "task": "句中「パンとか果物とか」与「パンと果物」有什么核心区别？",
+              "answer": "「とか」表示只举出面包和水果作代表例（还可能吃鸡蛋等），比「と」留有余地",
+              "choices": [
+                "「とか」表示只举出面包和水果作代表例（还可能吃鸡蛋等），比「と」留有余地",
+                "「とか」只能用于正式政府公文，日常聊天里只能说「パンと果物」",
+                "「とか」表示二选一（要么吃面包要么吃水果），绝不可能两样都吃",
+                "「とか」表示说话人其实非常讨厌面包和水果这两种食物"
+              ],
+              "feedback": "朝ご飯にはパンとか果物とかを食べます。\n早饭吃些面包啦、水果啦之类的。\n注意区分「と」（全部列完）、「か」（二选一）与「とか」（口语非穷尽举例“……啦……啦之类的”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:0a7ffb804837d7cfe58fe257fb744192",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 13,
+                    "quote": "パンとか果物とか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1193060:くだもの:jmdict:1193060:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "「とか」表示只举出面包和水果作代表例（还可能吃鸡蛋等），比「と」留有余地": "「と」把项目悉数列出，而「とか」随口举几个代表项，暗示此外还可能有别的东西。",
+                "「とか」只能用于正式政府公文，日常聊天里只能说「パンと果物」": "恰恰相反，「とか」口语色彩浓厚，正式公文多改用「〜や〜など」。",
+                "「とか」表示二选一（要么吃面包要么吃水果），绝不可能两样都吃": "表示二选一“或者”用的是「か」（パンか果物），不是「とか」。",
+                "「とか」表示说话人其实非常讨厌面包和水果这两种食物": "「とか」本身中性轻松，不含讨厌或贬低的感情色彩。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "少し時間があるから、お茶とか飲みませんか。",
+              "task": "句中只举了一个词「お茶とか」，这里的「とか」起什么作用？",
+              "answer": "单独接在一个例子后软化邀请语气（“喝点茶什么的”），不强求非喝茶不可",
+              "choices": [
+                "单独接在一个例子后软化邀请语气（“喝点茶什么的”），不强求非喝茶不可",
+                "表示店里只剩下茶这一种饮料，绝对没有水或咖啡",
+                "语法错误，因为「とか」和「や」一样必须同时列出两个以上名词才能成句",
+                "质问对方为什么有空却连一杯茶都不肯喝"
+              ],
+              "feedback": "少し時間があるから、お茶とか飲みませんか。\n稍微有点时间，要不要去喝点茶什么的？\n与必须成对出现的「や」不同，「とか」可以单独接在一个名词后，如「お茶とか」，用来柔化提议或回答。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3ca35b4c38fe986cc8b4485928f128c5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 14,
+                    "quote": "お茶とか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:masenka",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:kara",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "单独接在一个例子后软化邀请语气（“喝点茶什么的”），不强求非喝茶不可": "口语中「名詞＋とか」可以只接一个词，表示“茶之类的，喝点别的也行”，让邀约更轻松。",
+                "表示店里只剩下茶这一种饮料，绝对没有水或咖啡": "限定“只有茶”用「お茶だけ／お茶しか」，「お茶とか」恰恰不限定死。",
+                "语法错误，因为「とか」和「や」一样必须同时列出两个以上名词才能成句": "「や」确实不能单接一个词，不能说「お茶や飲みませんか」，但「とか」单接一词在口语中极常见！",
+                "质问对方为什么有空却连一杯茶都不肯喝": "「〜ませんか」是礼貌柔和的邀请，并非质问。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "休みの日は、家で掃除するとか洗濯するとかしています。",
+              "task": "句中「掃除するとか洗濯するとか」体现了「とか」在接续上的什么优势？",
+              "answer": "可直接接在动词普通形后面列举代表性动作（口语里与「〜たり〜たりする」相近）",
+              "choices": [
+                "可直接接在动词普通形后面列举代表性动作（口语里与「〜たり〜たりする」相近）",
+                "只能接在动词ます形后面，句中的「する」其实是错句",
+                "和助词「や」完全可互换，直接改成「掃除するや洗濯するや」也成立",
+                "表示“一边打扫卫生、一边同时洗衣服”的并行动作"
+              ],
+              "feedback": "休みの日は、家で掃除するとか洗濯するとかしています。\n休息日我在家打扫打扫卫生啦、洗洗衣服啦之类的。\n「や」只能接名词，而「とか」可以接动词普通形列举动作；若在正式书面语中，则多改写为「掃除したり洗濯したりしています」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f4bffb8e5cfff7836ab77ad3f909ff88",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 20,
+                    "quote": "掃除するとか洗濯するとか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:habit_iru",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1390980:せんたく:jmdict:1390980:sense:1",
+                  "word:jmdict:1399790:そうじ:jmdict:1399790:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "可直接接在动词普通形后面列举代表性动作（口语里与「〜たり〜たりする」相近）": "「とか」既能接名词，也能接动词普通形举出几项日常动作，口语十分常见。",
+                "只能接在动词ます形后面，句中的「する」其实是错句": "接动词时恰恰必须用普通形「掃除するとか」，说「掃除しますとか」反而不自然。",
+                "和助词「や」完全可互换，直接改成「掃除するや洗濯するや」也成立": "列举助词「や」只能接名词，绝不能直接接在动词普通形后面！",
+                "表示“一边打扫卫生、一边同时洗衣服”的并行动作": "表同一时间做两件事用「〜ながら」，「〜とか〜とか」只是列举休息日会做的几类家务。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "分からないときは、辞書で調べるとか先生に聞くとかしてください。",
+              "task": "句中「辞書で調べるとか先生に聞くとか」起什么交际作用？",
+              "answer": "给出几个可行的解决途径作为参考例子，让对方灵活采用",
+              "choices": [
+                "给出几个可行的解决途径作为参考例子，让对方灵活采用",
+                "严厉禁止对方在查完词典之前去向老师提问",
+                "抱怨既查了词典又问了老师却依然没能听懂",
+                "询问对方到底更喜欢查词典还是更喜欢问老师"
+              ],
+              "feedback": "分からないときは、辞書で調べるとか先生に聞くとかしてください。\n遇到不懂的时候，请查查词典啦、问问老师啦之类的。\n用「动词普通形＋とか〜とかしてください」提供具体可操作的参考做法，在日常指导与建议中非常地道。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d3e58df04a10063ff8f548cd80b63c87",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 24,
+                    "quote": "調べるとか先生に聞くとか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:particle_ni:recipient",
+                  "grammar:request:te_kudasai",
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1318970:じしょ:jmdict:1318970:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1429060:しらべる:jmdict:1429060:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "给出几个可行的解决途径作为参考例子，让对方灵活采用": "「V1とかV2とかしてください」列举两三个办法供对方参考，语气亲切实用。",
+                "严厉禁止对方在查完词典之前去向老师提问": "句末「〜てください」是温和建议，不含禁止或强制先后顺序。",
+                "抱怨既查了词典又问了老师却依然没能听懂": "全句是对遇到不懂之处时的应对建议，并非回忆过去的失败。",
+                "询问对方到底更喜欢查词典还是更喜欢问老师": "陈述祈使句尾「してください」不是选择疑问句。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "鞄の中に、財布とか切符とかが入っています。",
+              "task": "句中「財布とか切符とか」在这句话里表达什么？",
+              "answer": "随口举出包里装着的几样物品（包里很可能还有别的物品）",
+              "choices": [
+                "随口举出包里装着的几样物品（包里很可能还有别的物品）",
+                "确认包里一共只有钱包和车票两件东西，再无其他物品",
+                "惊讶地发现钱包和车票竟然全都从包里丢掉了",
+                "说明因为买了钱包，所以才顺便买了一张车票"
+              ],
+              "feedback": "鞄の中に、財布とか切符とかが入っています。\n包里面装着钱包啦、车票啦之类的东西。\n注意第二个「とか」后面直接接主格助词「が」（说成「切符とかが入っています」）完全合乎日语口语语法。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d4b6e2235fcbf52da083a7206aee467b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 13,
+                    "quote": "財布とか切符とか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:te_iru:result",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:kippu:ticket"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "随口举出包里装着的几样物品（包里很可能还有别的物品）": "「財布とか切符とか」举例说明包里的代表物品，同时暗示可能还有钥匙、本子等其他东西。",
+                "确认包里一共只有钱包和车票两件东西，再无其他物品": "若确认一共只有这两样，应说「財布と切符だけが入っています」，不能用「とか」。",
+                "惊讶地发现钱包和车票竟然全都从包里丢掉了": "「入っています」表示正装在里面，不是丢失。",
+                "说明因为买了钱包，所以才顺便买了一张车票": "「とか」用于并列举例，不表示因果关系。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "撰写正式学术报告或严谨商务书面文章时，若想列举动作“读读书、听听音乐等”，对比「本を読むとか音楽を聞くとかします」与「本を読んだり音楽を聞いたりします」，哪项判断最准确？",
+              "task": "请选择关于文体语域的正确说明。",
+              "answer": "「〜とか〜とかする」偏日常随意口语；正式书面写作列举动作更宜改用「〜たり〜たりする」或名词「〜や〜など」",
+              "choices": [
+                "「〜とか〜とかする」偏日常随意口语；正式书面写作列举动作更宜改用「〜たり〜たりする」或名词「〜や〜など」",
+                "「〜とか〜とかする」是最高级的正式书面敬语，朋友日常聊天反而绝不能用",
+                "「〜たり〜たりする」只能列举名词，列举动词时无论书面口语都只能用「とか」",
+                "两者在任何严肃公文、法律条文和闲聊中都毫无语体差别，可任意混用"
+              ],
+              "feedback": "口语聊天说「本（ほん）を読（よ）むとか音楽（おんがく）を聞（き）くとかします」非常自然；但在正式作文、报告书信中，列举动作更推荐用「本を読んだり音楽を聞いたりします」，列举名词更推荐用「AやBなど」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:029ab23a82d005c43fefbaf086f9d80b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 40,
+                    "end": 56,
+                    "quote": "本を読むとか音楽を聞くとかします"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:listing:tari",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "「〜とか〜とかする」偏日常随意口语；正式书面写作列举动作更宜改用「〜たり〜たりする」或名词「〜や〜など」": "「とか」口语感很强，日常对话极自然，但在严谨书面文章中应换用「〜たり〜たりする」（动作）或「〜や〜など」（名词）。",
+                "「〜とか〜とかする」是最高级的正式书面敬语，朋友日常聊天反而绝不能用": "完全颠倒了语域，「とか」恰恰最活跃于日常口语对话。",
+                "「〜たり〜たりする」只能列举名词，列举动词时无论书面口语都只能用「とか」": "「〜たり〜たりする」正是专门接动词た形来列举代表性动作的标准句型。",
+                "两者在任何严肃公文、法律条文和闲聊中都毫无语体差别，可任意混用": "日语写作注重口语词与书面词的区分，严肃文书中写「〜とかする」会显得口语化、不够端庄。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -919,6 +1267,655 @@
                 "scenario_id": "hobby_sports",
                 "opens_after_reviews": 2
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "旅行には服（　）靴とかを持って行きます。",
+              "task": "补全句子：去旅行会带上衣服啦、鞋子啦之类的东西。",
+              "answer": "とか",
+              "choices": [
+                "とか",
+                "ごろ",
+                "しか",
+                "まで"
+              ],
+              "feedback": "旅行には服とか靴とかを持って行きます。\n去旅行会带上衣服啦、鞋子啦之类的。\n后项已有「靴とか」，前项对应填「とか」组成「AとかBとか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:6991cfcbc11753fb0670461342927435",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "とか": "与后项「靴とか」成对呼应，构成「服とか靴とか」的口语非穷尽列举。",
+                "ごろ": "只接具体时刻名词。",
+                "しか": "必须呼应否定谓语，与句尾「持って行きます」冲突。",
+                "まで": "「服まで靴とか」结构混乱，不构成并列举例。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "今から駅の近くでお茶（　）飲みませんか。",
+              "task": "补全句子：现在要不要在车站附近喝点茶什么的？（只举出一个例子柔和邀约）",
+              "answer": "とか",
+              "choices": [
+                "とか",
+                "や",
+                "と",
+                "しか"
+              ],
+              "feedback": "今から駅の近くでお茶とか飲みませんか。\n现在要不要在车站附近喝点茶什么的？\n只举一个例子时能用「お茶とか」，但绝不能用「お茶や」（「や」后面必须跟第二个名词）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:afdd19905df827c63c8251ff7f270fda",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:masenka",
+                  "grammar:particle_de:location",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242160:ちかく:jmdict:1242160:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "とか": "可以单独接在一个名词后，如「お茶とか飲みませんか」，委婉举例不显得生硬。",
+                "や": "必须连接两个以上名词（AやB），绝不能单接一个词说「お茶や飲みませんか」！",
+                "と": "并列助词「と」同样不能单接一个饮品名词充当宾语。",
+                "しか": "虽能接否定，但「お茶しか飲みませんか」会变成质问“难道你只喝茶吗”，完全违背邀请原意。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "休みの日は、本を（　）音楽を聞くとかします。",
+              "task": "补全句子：休息日看看书啦、听听音乐啦之类的。",
+              "answer": "読むとか",
+              "choices": [
+                "読むとか",
+                "読みますとか",
+                "読むや",
+                "読んでや"
+              ],
+              "feedback": "休みの日は、本を読むとか音楽を聞くとかします。\n休息日会看看书啦、听听音乐啦之类的。\n用「とか」列举动词短句时，动词统一用普通形，说成「読むとか〜聞くとかする」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:1819051a0addb86c8ec093406b6b0ef9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "読むとか": "「とか」接动词列举代表动作时，前面用动词普通形「読むとか」，并与后文「聞くとか」呼应。",
+                "読みますとか": "句中并列动作一般不用礼貌形「読みますとか」，接普通形才自然。",
+                "読むや": "助词「や」只能接名词，不能接在动词「読む」后面。",
+                "読んでや": "て形后不能加「や」来列举动作。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "元気がないときは、友達と話す（　）外を歩くとかしてみてね。",
+              "task": "补全句子：没精神的时候，试着跟朋友聊聊天啦、到外面走走啦之类的吧。",
+              "answer": "とか",
+              "choices": [
+                "とか",
+                "や",
+                "と",
+                "ごろ"
+              ],
+              "feedback": "元気がないときは、友達と話すとか外を歩くとかしてみてね。\n没精神的时候，试着跟朋友聊聊天啦、去外面走走啦。\n看到空格前是动词普通形「話す」、后文又有「歩くとか」，只能选能接动词短句的「とか」，不能选「や」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:aa45ab108e68cef892850ccc968dfafa",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_miru",
+                  "grammar:conversation:ne",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "とか": "「話す」是动词普通形，接「とか」并与后半句「歩くとか」成对列举建议动作。",
+                "や": "只能接在名词后，不能直接接在动词「話す」后面。",
+                "と": "若填「話すと」会变成条件句“一和朋友说话就……”，无法与后文「歩くとか」并列。",
+                "ごろ": "只能接具体时间点名词。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この店では牛乳とか卵（　）をよく買います。",
+              "task": "补全句子：在这家店经常买牛奶啦、鸡蛋啦之类的东西。",
+              "answer": "とか",
+              "choices": [
+                "とか",
+                "や",
+                "しか",
+                "ごろ"
+              ],
+              "feedback": "この店では牛乳とか卵とかをよく買います。\n在这家店里经常买牛奶啦、鸡蛋啦之类的。\n「AとかBとか」中第二个「とか」可保留并直接后接助词「を／が／に」，而「や」绝不能放在最后一项后面。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:70ab20319ec00b76820d33c1d6358667",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1231590:ぎゅうにゅう:jmdict:1231590:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1549140:たまご:jmdict:1549140:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "とか": "前项用了「牛乳とか」，后项接「卵とかを」成对呼应，后接宾格助词「を」完全自然。",
+                "や": "不能放在最后一个列举项的末尾，不能说「AとかBやを買う」。",
+                "しか": "后必须接否定且不加「を」，与肯定句尾「よく買います」矛盾。",
+                "ごろ": "不能接在食物名词「卵」后面。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "土曜日は部屋を（　）、服を洗濯するとかします。",
+              "task": "补全句子：星期六打扫打扫房间啦、洗洗衣服啦之类的。",
+              "answer": "掃除するとか",
+              "choices": [
+                "掃除するとか",
+                "掃除しますとか",
+                "掃除するや",
+                "掃除するしか"
+              ],
+              "feedback": "土曜日は部屋を掃除するとか、服を洗濯するとかします。\n星期六会打扫打扫房间啦、洗洗衣服啦之类的。\nサ变动词接「とか」时要保留普通形「〜するとか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:ea0e92939cc3a4db88d5f690b07f9fc3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1390980:せんたく:jmdict:1390980:sense:1",
+                  "word:jmdict:1399790:そうじ:jmdict:1399790:sense:1",
+                  "word:jmdict:1445590:どようび:jmdict:1445590:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "掃除するとか": "サ变动词普通形「掃除する」后接「とか」，与后半「洗濯するとかします」工整呼应。",
+                "掃除しますとか": "「とか」前面列举动作时用普通形，不用礼貌形「掃除します」。",
+                "掃除するや": "「や」不能接在动词原形「掃除する」后面。",
+                "掃除するしか": "「しか」表排他限定且须接否定，不能与后半「洗濯するとかします」搭配。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：どんな映画が好き？\nB：楽しい映画（　）が好きだよ。",
+              "task": "补全句子：我喜欢欢乐的电影之类的哦（随口举一类例子柔和回答）。",
+              "answer": "とか",
+              "choices": [
+                "とか",
+                "や",
+                "しか",
+                "ごろ"
+              ],
+              "feedback": "A：どんな映画が好き？\nB：楽しい映画とかが好きだよ。\nA：你喜欢什么样的电影？\nB：喜欢欢乐的电影之类的哦。\n回答喜好提问时，用「名詞＋とか＋が好き」举出一类例子，是日本年轻人日常会话的高频表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:d708febd95cf50ae9e12161e94c0f541",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:plain:copula",
+                  "grammar:preference:ga",
+                  "word:jmdict:1009330:どんな:jmdict:1009330:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1207240:たのしい:jmdict:1207240:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "とか": "「楽しい映画とかが好きだよ」举出一类代表，语气随和自然，不把话说死。",
+                "や": "不能单独接在一个名词后面直接加「が」（不能说「映画やが好き」）。",
+                "しか": "后面不能接「が好きだよ」，且句尾是肯定形。",
+                "ごろ": "只能接时间点。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "友達と会って、写真を撮る（　）歌を歌うとかして遊びました。",
+              "task": "补全句子：和朋友见面，拍拍照啦、唱唱歌啦，玩得很开心。",
+              "answer": "とか",
+              "choices": [
+                "とか",
+                "や",
+                "しか",
+                "ごろ"
+              ],
+              "feedback": "友達と会って、写真を撮るとか歌を歌うとかして遊びました。\n和朋友见面，拍拍照啦、唱唱歌啦，玩了一番。\n「V1とかV2とかして〜」可以把「する」变成て形「して」继续连接后面的总括动作「遊びました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:bb1834849336d7dc03de0eaa187d8a32",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:sequence:te",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1193180:うた:jmdict:1193180:sense:1",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1298790:とる:jmdict:1298790:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1542160:あそぶ:jmdict:1542160:sense:1",
+                  "word:jmdict:1588120:うたう:jmdict:1588120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "とか": "动词普通形「撮る」后接「とか」，与后文「歌を歌うとかして」成对列举聚会活动。",
+                "や": "不能接在动词「撮る」后面。",
+                "しか": "不用于肯定并列举例。",
+                "ごろ": "只能接时间点名词。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "晩ご飯には肉（　）野菜とかを食べます。",
+              "task": "补全句子：晚饭吃些肉啦、蔬菜啦之类的（与后半「野菜とか」呼应）。",
+              "answer": "とか",
+              "choices": [],
+              "feedback": "晩ご飯には肉とか野菜とかを食べます。\n晚饭会吃些肉啦、蔬菜啦之类的。\n前后两项成对口语举例时统一用「AとかBとか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:3667e3a7569950e7fa84a3edeef32e97",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
+                  "word:jmdict:1601340:ばんごはん:jmdict:1601340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "とか"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "喉が渇いたね。冷たい水（　）飲まない？",
+              "task": "补全句子：口渴了呢，要不要喝点冰水什么的？（填本课的口语举例词）",
+              "answer": "とか",
+              "choices": [],
+              "feedback": "喉が渇いたね。冷たい水とか飲まない？\n口渴了呢，要不要喝点冰水什么的？\n只举出一个例子柔和提议时，口语常用「名詞＋とか」（「や」不能单独用于一个词后）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f0e2eac8a9493d4d3506cf3bca2c9791",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:expression:nodo_ga_kawaku",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:ta",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1556730:つめたい:jmdict:1556730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "とか",
+                "なんか"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "暇なときは、テレビを見る（　）本を読むとかしています。",
+              "task": "补全句子：有空的时候看看电视啦、读读书啦之类的（填连接动词普通形的口语举例词）。",
+              "answer": "とか",
+              "choices": [],
+              "feedback": "暇なときは、テレビを見るとか本を読むとかしています。\n空闲的时候，就在家看看电视啦、读读书啦之类的。\n连接动词普通形列举部分动作时用「とか」，不能用只能接名词的「や」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2a91908a9f68636955ed6fcd483e8696",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:aspect:habit_iru",
+                  "grammar:particle_o:object",
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "word:jmdict:1080510:テレビ:jmdict:1080510:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1577280:ひま:jmdict:1577280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "とか"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "風邪のときは、薬を飲むとか早く（　）したほうがいいよ。",
+              "task": "补全句子：感冒的时候，最好吃点药啦、早点睡觉啦（用动词「寝る」搭配「とか」填入）。",
+              "answer": "寝るとか",
+              "choices": [],
+              "feedback": "風邪のときは、薬を飲むとか早く寝るとかしたほうがいいよ。\n感冒的时候，最好吃点药啦、早点睡觉啦。\n动词普通形「寝る」＋「とか」与前半「薬を飲むとか」呼应，再接总括动词「したほうがいい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:ee44d502d7e13b06a086697699fbbd85",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:advice:hou_ga_ii",
+                  "grammar:conversation:yo",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:time:toki",
+                  "grammar:topic:wa",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1",
+                  "word:jmdict:1583720:かぜ:jmdict:1583720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "寝るとか",
+                "ねるとか"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：週末はどこへ行く？\nB：海（　）山とかに行きたいな。",
+              "task": "补全句子：想去海边啦、山上啦之类的地方（与后半「山とか」呼应）。",
+              "answer": "とか",
+              "choices": [],
+              "feedback": "A：週末はどこへ行く？\nB：海とか山とかに行きたいな。\nA：周末去哪儿？\nB：想去海边啦、山上啦之类的地方呢。\n「海とか山とかに」轻松举出几个想去的自然景点代表。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a8095f5a198595842cb52967e3dabdcf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:desire:tai",
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "word:jmdict:1201190:うみ:jmdict:1201190:sense:1",
+                  "word:jmdict:1302680:やま:jmdict:1302680:sense:1",
+                  "word:jmdict:1333520:しゅうまつ:jmdict:1333520:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "とか"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -963,6 +1960,374 @@
                   "grammar:listing:toka"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "週末は ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "週末は映画とか買い物とかに行きます。",
+              "choices": [
+                "週末は",
+                "映画とか",
+                "買い物とか",
+                "に",
+                "行きます。"
+              ],
+              "feedback": "週末は映画とか買い物とかに行きます。\n周末会去看电影啦、买东西啦之类的。\n并列举例项「映画とか買い物とか」整体后再接目的地助词「に」与动词「行きます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:56f5c0b2477c40eea941fd0ed60230be",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "週末は ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1333520:しゅうまつ:jmdict:1333520:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1589730:かいもの:jmdict:1589730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "週末は映画とか買い物とかに行きます。",
+                "週末は買い物とか映画とかに行きます。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "周末会去看电影啦、买东西啦之类的。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "休みの日は ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "休みの日は本を読むとか音楽を聞くとかします。",
+              "choices": [
+                "休みの日は",
+                "本を",
+                "読むとか",
+                "音楽を聞くとか",
+                "します。"
+              ],
+              "feedback": "休みの日は本を読むとか音楽を聞くとかします。\n休息日会看看书啦、听听音乐啦之类的。\n两个动词短句都用普通形加「とか」，最后用总括动词「します」收束。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:03a74ddd8133d0dcd0129c422f3812ea",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "休みの日は ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "休みの日は本を読むとか音楽を聞くとかします。",
+                "休みの日は音楽を聞くとか本を読むとかします。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "休息日会看看书啦、听听音乐啦之类的。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "少し ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "少し休んで、お茶とか飲みませんか。",
+              "choices": [
+                "少し",
+                "休んで、",
+                "お茶",
+                "とか",
+                "飲みませんか。"
+              ],
+              "feedback": "少し休んで、お茶とか飲みませんか。\n稍微休息一下，要不要喝点茶什么的？\n单独在一个名词后接「とか」（「お茶とか飲みませんか」），让提议听起来随和自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:0d304a13294262c9b4688288c809a859",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "少し ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:masenka",
+                  "grammar:sequence:te",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "少し休んで、お茶とか飲みませんか。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "稍微休息一下，喝点茶什么的吧？"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "机の上に ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "机の上に辞書とか新聞とかがあります。",
+              "choices": [
+                "机の上に",
+                "辞書とか",
+                "新聞とか",
+                "が",
+                "あります。"
+              ],
+              "feedback": "机の上に辞書とか新聞とかがあります。\n桌子上有词典啦、报纸啦之类的东西。\n「AとかBとか」列举存在的主体后，紧接助词「が」与存在动词「あります」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c45876f863d807f2587a140d4bd2f252",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "机の上に ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1318970:じしょ:jmdict:1318970:sense:1",
+                  "word:jmdict:1362360:しんぶん:jmdict:1362360:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "机の上に辞書とか新聞とかがあります。",
+                "机の上に新聞とか辞書とかがあります。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "桌子上有词典啦、报纸啦之类的东西。"
+            }
+          ],
+          "targeted_correction": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "休みの日は本を読みますとか、音楽を聞きますとかします。",
+              "task": "改正句中标出部分动词接「とか」时误用礼貌形的错误，选择自然正确的完整句子。",
+              "answer": "休みの日は本を読むとか、音楽を聞くとかします。",
+              "choices": [
+                "休みの日は本を読むとか、音楽を聞くとかします。",
+                "休みの日は本を読むや、音楽を聞くやします。",
+                "休みの日は本を読んでとか、音楽を聞いてとかします。",
+                "休みの日は本を読むとか、音楽を聞くたりします。"
+              ],
+              "feedback": "休みの日は本を読むとか、音楽を聞くとかします。\n休息日会看看书啦、听听音乐啦之类的。\n「动词普通形＋とか、动词普通形＋とか＋する」中，列举部分的动词用普通形，礼貌体只需体现在句末的「します」上。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:dfab44b3e373b6df461b15f7ed93e7f2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 23,
+                    "quote": "読みますとか、音楽を聞きますとか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "休みの日は本を読むとか、音楽を聞くとかします。": "用「とか」列举代表性动作并接「します」时，前面动词统一用普通形「読むとか、聞くとか」。",
+                "休みの日は本を読むや、音楽を聞くやします。": "助词「や」只能连接名词，不能接在动词普通形后面。",
+                "休みの日は本を読んでとか、音楽を聞いてとかします。": "接「〜します」总括动作时用辞书形「読むとか」，不用て形。",
+                "休みの日は本を読むとか、音楽を聞くたりします。": "前后句式混杂，且「たり」前必须接た形「聞いたり」而非「聞くたり」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "今から駅の近くでお茶や飲みませんか。",
+              "task": "只举出一个例子提议时不能单用「や」，请选择修改后自然正确的完整句子。",
+              "answer": "今から駅の近くでお茶とか飲みませんか。",
+              "choices": [
+                "今から駅の近くでお茶とか飲みませんか。",
+                "今から駅の近くでお茶と飲みませんか。",
+                "今から駅の近くでお茶たり飲みませんか。",
+                "今から駅の近くでお茶ごろ飲みませんか。"
+              ],
+              "feedback": "今から駅の近くでお茶とか飲みませんか。\n现在要不要在车站附近喝点茶什么的？\n「や」只能用于「AやB」连接两项以上名词；只举出一个例子时应改用「お茶とか」（或「お茶でも／お茶なんか」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:766ad6db7b9ec88bbe75266ba338637b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "お茶や"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:masenka",
+                  "grammar:particle_de:location",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242160:ちかく:jmdict:1242160:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "今から駅の近くでお茶とか飲みませんか。": "口语「とか」可以单独接在一个名词后表“茶之类的”，使邀约柔和自然。",
+                "今から駅の近くでお茶と飲みませんか。": "「お茶と」后面没有第二个名词，语法残缺不通。",
+                "今から駅の近くでお茶たり飲みませんか。": "「たり」不接名词直接充当宾语。",
+                "今から駅の近くでお茶ごろ飲みませんか。": "「ごろ」只能接时间点名词。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "休みの日は、公園を歩くや写真を撮るやします。",
+              "task": "改正句中标出部分把「や」误接在动词后面的错误，选择符合口语举例语法的完整句子。",
+              "answer": "休みの日は、公園を歩くとか写真を撮るとかします。",
+              "choices": [
+                "休みの日は、公園を歩くとか写真を撮るとかします。",
+                "休みの日は、公園を歩きますとか写真を撮りますとかします。",
+                "休みの日は、公園を歩くと写真を撮るとします。",
+                "休みの日は、公園を歩くごろ写真を撮るごろします。"
+              ],
+              "feedback": "休みの日は、公園を歩くとか写真を撮るとかします。\n休息日会去公园散散步啦、拍拍照啦之类的。\n牢记词类限制：「や」只能接名词；要接动词普通形来口语举例动作时，必须换用「とか」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:453429af4db334c2fa097afda7b0f659",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 18,
+                    "quote": "歩くや写真を撮るや"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1298790:とる:jmdict:1298790:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:listing:toka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "休みの日は、公園を歩くとか写真を撮るとかします。": "列举动词短句时不能用「や」，改用「动词普通形＋とか〜とかします」最地道。",
+                "休みの日は、公園を歩きますとか写真を撮りますとかします。": "「とか」前面的并列动词不应使用ます形。",
+                "休みの日は、公園を歩くと写真を撮るとします。": "「と」接在动词原形后表条件“一走就……”，无法构成动作举例。",
+                "休みの日は、公園を歩くごろ写真を撮るごろします。": "「ごろ」只接时间点名词，不能接动词。"
               }
             }
           ]
@@ -1057,6 +2422,168 @@
           },
           "c1c6d154a5d4ab8aed8fa9ade7ed31603406338ab771887c00f7384ffda3001b": {
             "background_glosses": []
+          },
+          "9a008a7efcad9f98187d3668ecb55ac795e8bb6f854ddd2b965ccd88d4a5e728": {
+            "background_glosses": [],
+            "option_notes": {
+              "用口语随口列举周末常去的部分代表性活动，暗示还有别的可能": "「AとかBとか」用于非穷尽口语举例，表示“看电影啦、买东西啦之类的”。",
+              "严谨声明每个周末只做看电影和购物这两件事，绝不做第三件事": "全部穷尽列举用「と」，「とか」明确暗示所举只是其中一部分例子。",
+              "强调必须先看完电影之后才能去买东西的先后顺序": "「とか」并列例子不分先后次序，表先后用「〜てから」。",
+              "对周末居然还要去看电影和买东西表示强烈不满与震惊": "表意外震惊的是「なんて」，「とか」只是轻松日常举例。"
+            }
+          },
+          "4bd8141fe4d40e8b0b5f4052894121cb1a407cf9251d4efccf59b1daf4d48763": {
+            "background_glosses": [],
+            "option_notes": {
+              "「とか」表示只举出面包和水果作代表例（还可能吃鸡蛋等），比「と」留有余地": "「と」把项目悉数列出，而「とか」随口举几个代表项，暗示此外还可能有别的东西。",
+              "「とか」只能用于正式政府公文，日常聊天里只能说「パンと果物」": "恰恰相反，「とか」口语色彩浓厚，正式公文多改用「〜や〜など」。",
+              "「とか」表示二选一（要么吃面包要么吃水果），绝不可能两样都吃": "表示二选一“或者”用的是「か」（パンか果物），不是「とか」。",
+              "「とか」表示说话人其实非常讨厌面包和水果这两种食物": "「とか」本身中性轻松，不含讨厌或贬低的感情色彩。"
+            }
+          },
+          "f008373975a27781c46176548e6b5d1f1c121fa05012125fac0be6c641da65e1": {
+            "background_glosses": [],
+            "option_notes": {
+              "单独接在一个例子后软化邀请语气（“喝点茶什么的”），不强求非喝茶不可": "口语中「名詞＋とか」可以只接一个词，表示“茶之类的，喝点别的也行”，让邀约更轻松。",
+              "表示店里只剩下茶这一种饮料，绝对没有水或咖啡": "限定“只有茶”用「お茶だけ／お茶しか」，「お茶とか」恰恰不限定死。",
+              "语法错误，因为「とか」和「や」一样必须同时列出两个以上名词才能成句": "「や」确实不能单接一个词，不能说「お茶や飲みませんか」，但「とか」单接一词在口语中极常见！",
+              "质问对方为什么有空却连一杯茶都不肯喝": "「〜ませんか」是礼貌柔和的邀请，并非质问。"
+            }
+          },
+          "bc479509ddf64348c6db956d1f9ef059bb8cef385c0f27cdc98cc7be9fde64e0": {
+            "background_glosses": [],
+            "option_notes": {
+              "可直接接在动词普通形后面列举代表性动作（口语里与「〜たり〜たりする」相近）": "「とか」既能接名词，也能接动词普通形举出几项日常动作，口语十分常见。",
+              "只能接在动词ます形后面，句中的「する」其实是错句": "接动词时恰恰必须用普通形「掃除するとか」，说「掃除しますとか」反而不自然。",
+              "和助词「や」完全可互换，直接改成「掃除するや洗濯するや」也成立": "列举助词「や」只能接名词，绝不能直接接在动词普通形后面！",
+              "表示“一边打扫卫生、一边同时洗衣服”的并行动作": "表同一时间做两件事用「〜ながら」，「〜とか〜とか」只是列举休息日会做的几类家务。"
+            }
+          },
+          "7ed270bcc053305340d738ed30ed59343d07f8badb84a4ce55f3c1a838633953": {
+            "background_glosses": [],
+            "option_notes": {
+              "给出几个可行的解决途径作为参考例子，让对方灵活采用": "「V1とかV2とかしてください」列举两三个办法供对方参考，语气亲切实用。",
+              "严厉禁止对方在查完词典之前去向老师提问": "句末「〜てください」是温和建议，不含禁止或强制先后顺序。",
+              "抱怨既查了词典又问了老师却依然没能听懂": "全句是对遇到不懂之处时的应对建议，并非回忆过去的失败。",
+              "询问对方到底更喜欢查词典还是更喜欢问老师": "陈述祈使句尾「してください」不是选择疑问句。"
+            }
+          },
+          "f3917f5a3af1ecab5c5152fee1e5528928c51f8003d93689206c11e8f48fc54a": {
+            "background_glosses": [],
+            "option_notes": {
+              "随口举出包里装着的几样物品（包里很可能还有别的物品）": "「財布とか切符とか」举例说明包里的代表物品，同时暗示可能还有钥匙、本子等其他东西。",
+              "确认包里一共只有钱包和车票两件东西，再无其他物品": "若确认一共只有这两样，应说「財布と切符だけが入っています」，不能用「とか」。",
+              "惊讶地发现钱包和车票竟然全都从包里丢掉了": "「入っています」表示正装在里面，不是丢失。",
+              "说明因为买了钱包，所以才顺便买了一张车票": "「とか」用于并列举例，不表示因果关系。"
+            }
+          },
+          "253884fa26ea0dcaa4af154dc675823ad0482313de2c9b22e475c2dc038d488c": {
+            "background_glosses": [],
+            "option_notes": {
+              "「〜とか〜とかする」偏日常随意口语；正式书面写作列举动作更宜改用「〜たり〜たりする」或名词「〜や〜など」": "「とか」口语感很强，日常对话极自然，但在严谨书面文章中应换用「〜たり〜たりする」（动作）或「〜や〜など」（名词）。",
+              "「〜とか〜とかする」是最高级的正式书面敬语，朋友日常聊天反而绝不能用": "完全颠倒了语域，「とか」恰恰最活跃于日常口语对话。",
+              "「〜たり〜たりする」只能列举名词，列举动词时无论书面口语都只能用「とか」": "「〜たり〜たりする」正是专门接动词た形来列举代表性动作的标准句型。",
+              "两者在任何严肃公文、法律条文和闲聊中都毫无语体差别，可任意混用": "日语写作注重口语词与书面词的区分，严肃文书中写「〜とかする」会显得口语化、不够端庄。"
+            }
+          },
+          "a57a23d15477a450945ba2559310d36604109c85bd1c484b564dfb7fff4af45e": {
+            "background_glosses": [],
+            "option_notes": {
+              "とか": "与后项「靴とか」成对呼应，构成「服とか靴とか」的口语非穷尽列举。",
+              "ごろ": "只接具体时刻名词。",
+              "しか": "必须呼应否定谓语，与句尾「持って行きます」冲突。",
+              "まで": "「服まで靴とか」结构混乱，不构成并列举例。"
+            }
+          },
+          "6a4c8f551dd53df28da278ce07fe45dbe9a16a61edbd169011ca379ed499bee0": {
+            "background_glosses": [],
+            "option_notes": {
+              "とか": "可以单独接在一个名词后，如「お茶とか飲みませんか」，委婉举例不显得生硬。",
+              "や": "必须连接两个以上名词（AやB），绝不能单接一个词说「お茶や飲みませんか」！",
+              "と": "并列助词「と」同样不能单接一个饮品名词充当宾语。",
+              "しか": "虽能接否定，但「お茶しか飲みませんか」会变成质问“难道你只喝茶吗”，完全违背邀请原意。"
+            }
+          },
+          "7f5d6ed334f31a5c91b9db3cb9cf9474cc75c666ce74012afef73463433b9f0a": {
+            "background_glosses": [],
+            "option_notes": {
+              "読むとか": "「とか」接动词列举代表动作时，前面用动词普通形「読むとか」，并与后文「聞くとか」呼应。",
+              "読みますとか": "句中并列动作一般不用礼貌形「読みますとか」，接普通形才自然。",
+              "読むや": "助词「や」只能接名词，不能接在动词「読む」后面。",
+              "読んでや": "て形后不能加「や」来列举动作。"
+            }
+          },
+          "a0e5cbe10f3e9d56749db69991a02b7a45831a4d08709b37dd79d6af0e00d811": {
+            "background_glosses": [],
+            "option_notes": {
+              "とか": "「話す」是动词普通形，接「とか」并与后半句「歩くとか」成对列举建议动作。",
+              "や": "只能接在名词后，不能直接接在动词「話す」后面。",
+              "と": "若填「話すと」会变成条件句“一和朋友说话就……”，无法与后文「歩くとか」并列。",
+              "ごろ": "只能接具体时间点名词。"
+            }
+          },
+          "799759f574035c56dff37d0d0e9c160b801bb2ab0c1c71d25daffc30dff4b8e2": {
+            "background_glosses": [],
+            "option_notes": {
+              "とか": "前项用了「牛乳とか」，后项接「卵とかを」成对呼应，后接宾格助词「を」完全自然。",
+              "や": "不能放在最后一个列举项的末尾，不能说「AとかBやを買う」。",
+              "しか": "后必须接否定且不加「を」，与肯定句尾「よく買います」矛盾。",
+              "ごろ": "不能接在食物名词「卵」后面。"
+            }
+          },
+          "db3c7fbd7f89e20238ea905ca50655f101f1bd0bc29b2c2fcf6e06e2d5997b7d": {
+            "background_glosses": [],
+            "option_notes": {
+              "掃除するとか": "サ变动词普通形「掃除する」后接「とか」，与后半「洗濯するとかします」工整呼应。",
+              "掃除しますとか": "「とか」前面列举动作时用普通形，不用礼貌形「掃除します」。",
+              "掃除するや": "「や」不能接在动词原形「掃除する」后面。",
+              "掃除するしか": "「しか」表排他限定且须接否定，不能与后半「洗濯するとかします」搭配。"
+            }
+          },
+          "99be2ce4793f94975aa55032ad90ed897bf9f59662168d1bb6be89d9250dbed8": {
+            "background_glosses": [],
+            "option_notes": {
+              "とか": "「楽しい映画とかが好きだよ」举出一类代表，语气随和自然，不把话说死。",
+              "や": "不能单独接在一个名词后面直接加「が」（不能说「映画やが好き」）。",
+              "しか": "后面不能接「が好きだよ」，且句尾是肯定形。",
+              "ごろ": "只能接时间点。"
+            }
+          },
+          "3550dfb2bf1280f6ae68680c4b44771b307b45602e29012fd4e4921c1409291e": {
+            "background_glosses": [],
+            "option_notes": {
+              "とか": "动词普通形「撮る」后接「とか」，与后文「歌を歌うとかして」成对列举聚会活动。",
+              "や": "不能接在动词「撮る」后面。",
+              "しか": "不用于肯定并列举例。",
+              "ごろ": "只能接时间点名词。"
+            }
+          },
+          "ae9f440ba1f074797219b95f2c90788e4aa42d332fe081034bde6b5891885702": {
+            "background_glosses": [],
+            "option_notes": {
+              "休みの日は本を読むとか、音楽を聞くとかします。": "用「とか」列举代表性动作并接「します」时，前面动词统一用普通形「読むとか、聞くとか」。",
+              "休みの日は本を読むや、音楽を聞くやします。": "助词「や」只能连接名词，不能接在动词普通形后面。",
+              "休みの日は本を読んでとか、音楽を聞いてとかします。": "接「〜します」总括动作时用辞书形「読むとか」，不用て形。",
+              "休みの日は本を読むとか、音楽を聞くたりします。": "前后句式混杂，且「たり」前必须接た形「聞いたり」而非「聞くたり」。"
+            }
+          },
+          "6592b4b0db973af57b9de6ae1a344801243043b97cbd86fd01b6af307fb46e15": {
+            "background_glosses": [],
+            "option_notes": {
+              "今から駅の近くでお茶とか飲みませんか。": "口语「とか」可以单独接在一个名词后表“茶之类的”，使邀约柔和自然。",
+              "今から駅の近くでお茶と飲みませんか。": "「お茶と」后面没有第二个名词，语法残缺不通。",
+              "今から駅の近くでお茶たり飲みませんか。": "「たり」不接名词直接充当宾语。",
+              "今から駅の近くでお茶ごろ飲みませんか。": "「ごろ」只能接时间点名词。"
+            }
+          },
+          "db83647ecd8912b594d793b3c65ad96a30188a2d4d70bf7db4fad9ad6b384b12": {
+            "background_glosses": [],
+            "option_notes": {
+              "休みの日は、公園を歩くとか写真を撮るとかします。": "列举动词短句时不能用「や」，改用「动词普通形＋とか〜とかします」最地道。",
+              "休みの日は、公園を歩きますとか写真を撮りますとかします。": "「とか」前面的并列动词不应使用ます形。",
+              "休みの日は、公園を歩くと写真を撮るとします。": "「と」接在动词原形后表条件“一走就……”，无法构成动作举例。",
+              "休みの日は、公園を歩くごろ写真を撮るごろします。": "「ごろ」只接时间点名词，不能接动词。"
+            }
           }
         },
         "history": {

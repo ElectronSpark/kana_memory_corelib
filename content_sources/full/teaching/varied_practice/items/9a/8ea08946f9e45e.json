@@ -1274,6 +1274,57 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "雨でしたから、昨日も今日も公園へ行きませんでした。",
+              "task": "句中「昨日も今日も……行きませんでした」表达什么意思？",
+              "answer": "两项并列全面否定：“昨天和今天都没去”（既不……也不……）",
+              "choices": [
+                "两项并列全面否定：“昨天和今天都没去”（既不……也不……）",
+                "部分否定：“昨天去了，但今天没去”",
+                "部分否定：“昨天没去，但今天去了”",
+                "两项并列肯定：“昨天和今天都去了公园”"
+              ],
+              "feedback": "雨でしたから、昨日も今日も公園へ行きませんでした。\n因为下雨，昨天和今天都没去公园。\n「AもBも」接肯定谓语表“既A又B（两个都……）”，接否定谓语表“既不A也不B（两个都不……）”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5b061a3fd5140bf827959f96c307ad4b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "昨日も今日も"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:reason:kara",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_mo:additive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "option_notes": {
+                "两项并列全面否定：“昨天和今天都没去”（既不……也不……）": "「AもBも＋否定谓语」表示列出的A、B两项无一例外都不成立。",
+                "部分否定：“昨天去了，但今天没去”": "若昨天去而今天没去，需用对比「昨日は行きましたが、今日は行きませんでした」。",
+                "部分否定：“昨天没去，但今天去了”": "句末「行きませんでした」同时统辖并列的「昨日も今日も」，两天都没去。",
+                "两项并列肯定：“昨天和今天都去了公园”": "句末谓语是过去否定「行きませんでした」，不是肯定。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3069,6 +3120,103 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "私は動物が好きです。犬（　）猫も好きです。",
+              "task": "选择正确的助词补全双项并列“狗和猫都喜欢”。",
+              "answer": "も",
+              "choices": [
+                "も",
+                "は",
+                "が",
+                "を"
+              ],
+              "feedback": "私は動物が好きです。犬も猫も好きです。\n我喜欢动物，狗和猫都喜欢。\n想强调两项全都符合同一性质时，用「AもBも」（取代原本的「が／を」）最地道紧凑。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:e70b446ab518f3d947767ce13e89852c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1467640:ねこ:jmdict:1467640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_mo:additive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_chat"
+              },
+              "option_notes": {
+                "も": "后项已有「猫も好きです」，前项配对用「犬も」构成「AもBも」双肯定并列（“狗和猫都喜欢”）。",
+                "は": "若说「犬は猫も好きです」会变成“狗连猫也喜欢”，主语错乱。",
+                "が": "「犬が猫も好きです」同样把「犬」变成了喜欢猫的主体，不表“我既喜欢狗又喜欢猫”。",
+                "を": "「好きです」的对象不用「を」，且双并列需要「AもBも」。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "来週は土曜日も日曜日（　）仕事がありません。",
+              "task": "填入一个假名助词，构成“周六和周日都没有工作”。",
+              "answer": "も",
+              "choices": [],
+              "feedback": "来週は土曜日も日曜日も仕事がありません。\n下周周六和周日都没有工作。\n「AもBも＋ありません／ません」整齐对称，两个位置都用「も」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:095d1239c50b991c258c7f34006b761d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1445590:どようび:jmdict:1445590:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_mo:additive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "work_office"
+              },
+              "accepted_answers": [
+                "も"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -4132,6 +4280,58 @@
               },
               "hint": "这也是朋友的伞。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "肉も魚もよく食べます。",
+              "choices": [
+                "肉も",
+                "魚も",
+                "よく",
+                "食べます。"
+              ],
+              "feedback": "肉も魚もよく食べます。\n肉和鱼都经常吃。\n「肉も魚も」用两个「も」直接替代宾语「を」，表示两样都爱吃、常吃。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c9a6e84e479be18daf0b5207c775bce2",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:verb:masu",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_mo:additive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "food_culture"
+              },
+              "accepted_answers": [
+                "肉も魚もよく食べます。",
+                "魚も肉もよく食べます。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "肉和鱼都经常吃。"
             }
           ],
           "grammar_transform": [
@@ -4467,6 +4667,56 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "self_intro"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "私は犬がも猫がも好きです。",
+              "task": "句中「も」与「が」的叠用不合日语语法，请选出正确的句子。",
+              "answer": "私は犬も猫も好きです。",
+              "choices": [
+                "私は犬も猫も好きです。",
+                "私は犬をも猫をも好きです。",
+                "私は犬もが猫もが好きです。",
+                "私は犬はも猫はも好きです。"
+              ],
+              "feedback": "私は犬も猫も好きです。\n我既喜欢狗又喜欢猫。\n「は・が・を」三个核心助词遇到「も」时一律让位消失，直接说「犬も猫も好きです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:7cf359d56764557808f2e7bf88fe9fd8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 8,
+                    "quote": "犬がも猫がも"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1467640:ねこ:jmdict:1467640:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_mo:additive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_chat"
+              },
+              "option_notes": {
+                "私は犬も猫も好きです。": "「も」遇到「は・が・を」时直接取而代之，绝不与它们叠用。",
+                "私は犬をも猫をも好きです。": "「好き」不用「を」，且「を」遇「も」也必须脱落。",
+                "私は犬もが猫もが好きです。": "「も」与「が」无论前后顺序都不能叠在一起。",
+                "私は犬はも猫はも好きです。": "「は」和「も」不能叠成「はも」。"
               }
             }
           ],
@@ -5562,6 +5812,33 @@
           },
           "1c5147fdac20047a77d989f663bdd93bfb90465f7649b3d30e48f2427aee0d0a": {
             "background_glosses": []
+          },
+          "ec51c96241e96339a5954b5c11bcced9b2ea6cae8d94522554211210f3cff8d7": {
+            "background_glosses": [],
+            "option_notes": {
+              "两项并列全面否定：“昨天和今天都没去”（既不……也不……）": "「AもBも＋否定谓语」表示列出的A、B两项无一例外都不成立。",
+              "部分否定：“昨天去了，但今天没去”": "若昨天去而今天没去，需用对比「昨日は行きましたが、今日は行きませんでした」。",
+              "部分否定：“昨天没去，但今天去了”": "句末「行きませんでした」同时统辖并列的「昨日も今日も」，两天都没去。",
+              "两项并列肯定：“昨天和今天都去了公园”": "句末谓语是过去否定「行きませんでした」，不是肯定。"
+            }
+          },
+          "f4ca1b32f032a019e096d49b6ed78a7be0a0039a97f2ab07f42bf6e320bffb4d": {
+            "background_glosses": [],
+            "option_notes": {
+              "も": "后项已有「猫も好きです」，前项配对用「犬も」构成「AもBも」双肯定并列（“狗和猫都喜欢”）。",
+              "は": "若说「犬は猫も好きです」会变成“狗连猫也喜欢”，主语错乱。",
+              "が": "「犬が猫も好きです」同样把「犬」变成了喜欢猫的主体，不表“我既喜欢狗又喜欢猫”。",
+              "を": "「好きです」的对象不用「を」，且双并列需要「AもBも」。"
+            }
+          },
+          "024669a967289ebfbb550ba79033a7298989f7428b55605251dd476722abdb56": {
+            "background_glosses": [],
+            "option_notes": {
+              "私は犬も猫も好きです。": "「も」遇到「は・が・を」时直接取而代之，绝不与它们叠用。",
+              "私は犬をも猫をも好きです。": "「好き」不用「を」，且「を」遇「も」也必须脱落。",
+              "私は犬もが猫もが好きです。": "「も」与「が」无论前后顺序都不能叠在一起。",
+              "私は犬はも猫はも好きです。": "「は」和「も」不能叠成「はも」。"
+            }
           }
         },
         "history": {

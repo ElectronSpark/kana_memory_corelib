@@ -713,6 +713,59 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "ケン：もう夜の十一時です。部屋の電気を消します。今から寝ます。\n母：うん、（　）、ケン。",
+              "task": "晚上十一点，儿子关掉房间电灯准备睡觉。妈妈随和地向他道晚安，选出最合适的一项。",
+              "answer": "おやすみ",
+              "choices": [
+                "おやすみ",
+                "おはよう",
+                "おかえり",
+                "いってらっしゃい"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "ケン：もう夜の十一時です。部屋の電気を消します。今から寝ます。\n母：うん、おやすみ、ケン。\n小健：已经晚上十一点了，我关掉房间的灯去睡觉了。 妈妈：嗯，晚安，小健。\n家人或好友之间在睡前道晚安，用随和亲近的「おやすみ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:503042fc4d2cb21a97a74544fee1250b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 37,
+                    "end": 40,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:denki_wo_tsukeru_kesu",
+                  "grammar:expression:okaeri",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1160790:いち:jmdict:1160790:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1350110:けす:jmdict:1350110:sense:2",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1612820:おはよう:jmdict:1612820:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1",
+                  "word:jmdict:2088750:いってらっしゃい:jmdict:2088750:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -935,6 +988,107 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "ケン：リン、こんばんは。その本はリンの本ですか。\nリン：はい、私の本です。ケン、ありがとう！（　）。",
+              "task": "补全句子：晚安（夜里聊完准备各自去睡时，对好朋友说的随意晚安）",
+              "answer": "おやすみ",
+              "accepted_answers": [
+                "おやすみ",
+                "おやすみー",
+                "おやすみね"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ケン：リン、こんばんは。その本はリンの本ですか。\nリン：はい、私の本です。ケン、ありがとう！おやすみ。\n小健：小琳，晚上好，那本书是你的吗？ 小琳：对，是我的书。小健，谢谢啦！晚安。\n夜里结束交谈准备睡觉时，对好朋友或家人用随意的「おやすみ」道晚安。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:c61b0232fea2ab44acdd3c99c657861d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 46,
+                    "end": 49,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1289480:こんばんは:jmdict:1289480:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:oyasumi"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
+            },
+            {
+              "prompt": "ユキ：ケン、こんばんは。学校の鍵はここです。\nケン：ありがとう、ユキ！（　）。また明日。",
+              "task": "补全句子：晚安（晚上睡前与朋友结束联系时的随意说法）",
+              "answer": "おやすみ",
+              "accepted_answers": [
+                "おやすみ",
+                "おやすみー",
+                "おやすみね"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ユキ：ケン、こんばんは。学校の鍵はここです。\nケン：ありがとう、ユキ！おやすみ。また明日。\n由纪：小健，晚上好，学校的钥匙在这儿。 小健：谢谢你，由纪！晚安，明天见。\n晚上睡前和同辈朋友说“晚安，明天见”时，搭配「おやすみ。また明日。」最自然。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:0bd8ccc520f07168d048e7cb31200695",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 35,
+                    "end": 38,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:expression:mata_ashita",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1289480:こんばんは:jmdict:1289480:sense:1",
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:oyasumi"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ]
         },
@@ -1053,6 +1207,15 @@
           },
           "1ba3bfeffe5c7fe4c9ba25a1764b42a8aa6fad7bf7b255b213bd1a64f65db854": {
             "background_glosses": []
+          },
+          "a2ac6bf2202ab67dc40a141dfc94d625ca73045b2da86d2543a9dd97c584fe29": {
+            "background_glosses": [],
+            "option_notes": {
+              "おやすみ": "深夜关灯准备入睡时，妈妈对孩子用亲切随意的「おやすみ」道晚安。",
+              "おはよう": "意为“早上好”，用于早晨起床见面时，与晚上十一点关灯睡觉相反。",
+              "おかえり": "意为“欢迎回来”，用于迎接刚进家门的人，不用于睡前道晚安。",
+              "いってらっしゃい": "意为“路上小心”，用于白天或外出时送人出门，不用于在家关灯入睡。"
+            }
           }
         },
         "history": {

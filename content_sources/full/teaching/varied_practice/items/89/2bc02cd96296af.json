@@ -1060,6 +1060,53 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：もう食べました。すみません、（　）。\nB：はい、二千五百円です。",
+              "task": "在餐馆吃完饭，你招呼店员买单结账。你是 A，选出最自然的说法。",
+              "answer": "お会計お願いします",
+              "choices": [
+                "お会計お願いします",
+                "いただきます",
+                "行ってきます",
+                "お帰りなさい"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：もう食べました。すみません、お会計お願いします。\nB：はい、二千五百円です。\nA：我已经吃好了。不好意思，麻烦结账。 B：好的，一共两千五百日元。\n在餐饮店用餐完毕请求买单时，对店员说「お会計お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:d32b7e7302cec6f4a318a3cc8549b5e6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:verb:polite_past",
+                  "pronunciation:number_alternation",
+                  "word:jmdict:1001740:おかえりなさい:jmdict:1001740:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1268060:ご:jmdict:1268060:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1388740:せん:jmdict:1388740:sense:1",
+                  "word:jmdict:1410800:いただきます:jmdict:1410800:sense:1",
+                  "word:jmdict:1461140:に:jmdict:1461140:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:2020140:いってきます:jmdict:2020140:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
             }
           ]
         },
@@ -1175,6 +1222,15 @@
           },
           "e4956cbed994e2fc6f8dc37d69fca6d32fb0122c9797df0c59902bc1886a76b6": {
             "background_glosses": []
+          },
+          "a7b60ad882426d7b056f06a17f0843efa41efd664530c9f5104eb23b5bc25d3d": {
+            "background_glosses": [],
+            "option_notes": {
+              "お会計お願いします": "已经用完餐（「もう食べました」），叫店员结账买单时说「お会計お願いします」，店员随即报出金额「二千五百円です」。",
+              "いただきます": "意为“我开动了”，用于开饭前，与「もう食べました」及报账单金额矛盾。",
+              "行ってきます": "意为“我出门了”，用于从家里或公司外出还会回来时，不能对餐馆收银店员说。",
+              "お帰りなさい": "意为“欢迎回来”，用于迎接归来的人，与餐厅结账无关。"
+            }
           }
         },
         "history": {

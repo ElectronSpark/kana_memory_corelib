@@ -611,6 +611,385 @@
                 "scenario_id": "clothes_shopping",
                 "opens_after_reviews": 2
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この町は静かだし、とても便利だし、大好きです。",
+              "task": "句中「静かだし、とても便利だし」体现了「し」的什么接续与语义特征？",
+              "answer": "な形容词在普通体中须加「だ」再接「し」，同向叠加小镇的多项优点",
+              "choices": [
+                "な形容词在普通体中须加「だ」再接「し」，同向叠加小镇的多项优点",
+                "「だ」可有可无，直接删掉说成「静かし、便利し」也是标准语法",
+                "表示转折对比，抱怨这个小镇虽然安静但生活其实很不方便",
+                "限定小镇一共只有安静和方便两个特点，绝没有其他优点"
+              ],
+              "feedback": "この町は静かだし、とても便利だし、大好きです。\n这个小镇既安静，又非常方便，我特别喜欢。\n接续铁律：い形容词和动词普通形直接加「し」，而な形容词与名词在普通体中必须先加「だ」说成「〜だし」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:4e2eec375f23696ca75f3b09cdc97683",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 16,
+                    "quote": "静かだし、とても便利だし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1413660:だいすき:jmdict:1413660:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "な形容词在普通体中须加「だ」再接「し」，同向叠加小镇的多项优点": "な形容词和名词接「し」时必须保留系词「だ」（「静かだし」「便利だし」），并列导出「大好きです」。",
+                "「だ」可有可无，直接删掉说成「静かし、便利し」也是标准语法": "漏掉「だ」写成「静かし」「便利し」是中文母语者最典型的接续错误！",
+                "表示转折对比，抱怨这个小镇虽然安静但生活其实很不方便": "前后都是正面评价且句末是「大好きです」，「し」要求同向叠加而非转折。",
+                "限定小镇一共只有安静和方便两个特点，绝没有其他优点": "「〜し、〜し」往往暗示“除此之外还有别的优点”，并非排他限定。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "A：今夜、一緒に映画を見に行きませんか。\nB：すみません、今日はちょっと時間もないし……。",
+              "task": "B 在句末用「時間もないし……」收尾而不把后半句说完，起什么交际作用？",
+              "answer": "举出一项理由留白收尾，暗示还有别的不便，从而委婉柔和地谢绝邀约",
+              "choices": [
+                "举出一项理由留白收尾，暗示还有别的不便，从而委婉柔和地谢绝邀约",
+                "欣然答应今晚一起去看电影，只是提醒对方电影时长可能很短",
+                "严厉指责对方不该在没有时间的时候提出看电影的请求",
+                "表示只要对方替自己买电影票，今天晚上就一定有时间去"
+              ],
+              "feedback": "A：今夜、一緒に映画を見に行きませんか。\nB：すみません、今日はちょっと時間もないし……。\nA：今晚要不要一起去看电影？\nB：不好意思，今天时间也不太够……（所以就不去了）。\n句末拖音的「〜し……」把拒绝对方的结论隐在言外，比生硬说「行けません」客气自然得多。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6f579dcecec6e8cf5064fe0367888c7a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 36,
+                    "end": 44,
+                    "quote": "時間もないし……"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:masenka",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_o:object",
+                  "grammar:purpose:ni_iku",
+                  "grammar:topic:wa",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1289520:こんや:jmdict:1289520:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "举出一项理由留白收尾，暗示还有别的不便，从而委婉柔和地谢绝邀约": "句末悬停的「〜し……」不直接把“所以我不去”说死，是日语委婉拒绝或犹豫推辞的经典手法。",
+                "欣然答应今晚一起去看电影，只是提醒对方电影时长可能很短": "前面先说了「すみません」加「ちょっと時間もないし……」，明确是委婉拒绝。",
+                "严厉指责对方不该在没有时间的时候提出看电影的请求": "「すみません、ちょっと〜し……」语气非常客气柔和，绝非指责。",
+                "表示只要对方替自己买电影票，今天晚上就一定有时间去": "句中完全没有谈及电影票或讨价还价的条件。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "あのホテルは値段も安いし、駅も近いし、とてもいいですよ。",
+              "task": "句中不说「値段が／は」「駅が／は」，而连用两个「も」（「値段も〜し、駅も〜し」），有什么效果？",
+              "answer": "用助词「も」替换「が／は」，突出“这一点好、那一点也好”的多重条件叠加感",
+              "choices": [
+                "用助词「も」替换「が／は」，突出“这一点好、那一点也好”的多重条件叠加感",
+                "表示那家酒店只有在既降价又搬到车站旁边的前提下才勉强能住",
+                "暗示周围其他所有酒店也都一模一样便宜、离车站一模一样近",
+                "表示否定，意思是价格既不便宜，离车站也一点都不近"
+              ],
+              "feedback": "あのホテルは値段も安いし、駅も近いし、とてもいいですよ。\n那家酒店价格又便宜，离车站又近，非常好哦。\n在「〜し、〜し」句型中，常把小句里的「が／は／を」换成「も」，强调多项同向理由一桩接一桩叠加。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:94f0ce0079dd2d7a57851864948a222b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 18,
+                    "quote": "値段も安いし、駅も近いし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "用助词「も」替换「が／は」，突出“这一点好、那一点也好”的多重条件叠加感": "「〜も〜し、〜も〜し」是「し」最地道的黄金搭档，用「も」层层累加同向优点或理由。",
+                "表示那家酒店只有在既降价又搬到车站旁边的前提下才勉强能住": "这不是假定条件句，而是陈述酒店现有的两大实打实优点。",
+                "暗示周围其他所有酒店也都一模一样便宜、离车站一模一样近": "这里的「も」对比叠加的是同一家酒店内部的“价格”和“位置”两方面，不是跟别的酒店比同。",
+                "表示否定，意思是价格既不便宜，离车站也一点都不近": "谓语「安い」「近い」「とてもいいですよ」全是肯定赞美。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この店は料理もおいしいですし、駅からも近いですし、よく利用します。",
+              "task": "句中用了「おいしいですし」「近いですし」，这种接续在什么场合最合适？",
+              "answer": "在礼貌客气的交谈中，「し」也可接在「です・ます」后面以保持全句郑重柔和的语体",
+              "choices": [
+                "在礼貌客气的交谈中，「し」也可接在「です・ます」后面以保持全句郑重柔和的语体",
+                "属于严重病句，因为日语规定「し」前面在任何场合都绝对不能出现「です」或「ます」",
+                "「ですし」只能用于对弟弟妹妹发火训话，对同事或长辈说话绝不能这样用",
+                "加上「です」以后，「し」就不再表示列举理由，而变成了假定条件“如果好吃的话”"
+              ],
+              "feedback": "この店は料理もおいしいですし、駅からも近いですし、よく利用します。\n这家店菜品又好吃，离车站又近，所以我经常光顾。\n普通体说「おいしいし、近いし」，在讲究礼貌的对话中则可以说成「おいしいですし、近いですし」，全句语体更显郑重。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f9838bfffd6cb041eb88af2ed2c4f2d9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 24,
+                    "quote": "おいしいですし、駅からも近いですし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1549660:りよう:jmdict:1549660:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "在礼貌客气的交谈中，「し」也可接在「です・ます」后面以保持全句郑重柔和的语体": "虽然日常最常用普通形＋「し」，但在对长辈、客户等礼貌会话中，「安いですし」「近いですし」非常得体常见。",
+                "属于严重病句，因为日语规定「し」前面在任何场合都绝对不能出现「です」或「ます」": "与许多必须接普通形的句尾不同，「し」完全允许接在礼貌体「です／ます」后面（「〜ですし／〜ますし」）。",
+                "「ですし」只能用于对弟弟妹妹发火训话，对同事或长辈说话绝不能这样用": "恰恰相反，「〜ですし」正是对同事、前辈、客人说话时礼貌周到的表达。",
+                "加上「です」以后，「し」就不再表示列举理由，而变成了假定条件“如果好吃的话”": "加「です」只提升礼貌度，完全不改变「し」并列叠加理由的语法意义。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "外は雪も降っているし、風も強いし、今日は出かけません。",
+              "task": "句中「降っているし、風も強いし」在这里起什么作用？",
+              "answer": "叠加多项不利的天气状况，作为今天不出门的充分依据",
+              "choices": [
+                "叠加多项不利的天气状况，作为今天不出门的充分依据",
+                "表达转折：虽然外面又下雪风又大，但今天还是要坚持出门",
+                "客观对比下雪天和刮风天哪一种更适合出门散步",
+                "表示下雪是刮大风的唯一直接原因"
+              ],
+              "feedback": "外は雪も降っているし、風も強いし、今日は出かけません。\n外面又在下雪，风又很大，今天就不出门了。\n「〜し、〜し」既能叠加多项优点，也能叠加多项困难或不利情况来解释某个决定。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:81942376e260ca1d19b372fcd7e62cc7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 16,
+                    "quote": "降っているし、風も強いし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_mo:additive",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1386500:ゆき:jmdict:1386500:sense:1",
+                  "word:jmdict:1499720:かぜ:jmdict:1499720:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1598550:でかける:jmdict:1598550:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "叠加多项不利的天气状况，作为今天不出门的充分依据": "把“正在下雪”和“风又很大”两个不利条件用「〜し、〜し」叠在一起，自然导出「今日は出かけません」。",
+                "表达转折：虽然外面又下雪风又大，但今天还是要坚持出门": "句末明明是「出かけません（不出门）」，是顺理成章的理由而非转折。",
+                "客观对比下雪天和刮风天哪一种更适合出门散步": "句中没有比较级，两件事是同时发生的不利天气。",
+                "表示下雪是刮大风的唯一直接原因": "两项是平行的天气现象，共同构成“不出门”的理由，不是说下雪导致了刮风。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "田中さんは優しいし、英語も話せるし、みんなが好きな先輩です。",
+              "task": "句中「優しいし、英語も話せるし」起什么作用？",
+              "answer": "把性格温柔与会说英语等多项长处并列举出，说明大家喜欢这位前辈的理由",
+              "choices": [
+                "把性格温柔与会说英语等多项长处并列举出，说明大家喜欢这位前辈的理由",
+                "抱怨田中前辈虽然人很温柔，但遗憾的是完全不会说英语",
+                "规定只有同时做到性格温柔和会说英语的人才有资格当学长",
+                "惊讶感叹平时很凶的田中前辈今天竟然开口说英语了"
+              ],
+              "feedback": "田中さんは優しいし、英語も話せるし、みんなが好きな先輩です。\n田中前辈人又温柔，又会说英语，是大家都喜欢的前辈。\n「〜し、〜し」可自由跨词类组合，无论前半用形容词、后半用动词，只要评价方向一致即可顺畅叠加。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:160be8ac105e337ab4ac2e4edf65d92a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 17,
+                    "quote": "優しいし、英語も話せるし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1174420:えいご:jmdict:1174420:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1388410:せんぱい:jmdict:1388410:sense:1",
+                  "word:jmdict:1539040:やさしい:jmdict:1539040:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "把性格温柔与会说英语等多项长处并列举出，说明大家喜欢这位前辈的理由": "い形容词「優しいし」与可能形动词「話せるし」同向并列，水到渠成地引出后面的总评价。",
+                "抱怨田中前辈虽然人很温柔，但遗憾的是完全不会说英语": "「話せる」是肯定可能形“会说”，不是不会说。",
+                "规定只有同时做到性格温柔和会说英语的人才有资格当学长": "全句是在夸赞田中前辈个人，并非制定资格规定。",
+                "惊讶感叹平时很凶的田中前辈今天竟然开口说英语了": "表意外“竟然”用的是「なんて」，「し」是平稳列举多项优点。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "对比「雨が降ったから、行きません」与「雨も降っているし、風も強いし、行きません」，关于「し」与「から／ので」的分工，下列哪项判断最准确？",
+              "task": "请选择最准确的语法辨析。",
+              "answer": "「から／ので」直接点明单一因果；「し」擅长叠加多项依据，或只举一例委婉暗示还有其他原因",
+              "choices": [
+                "「から／ので」直接点明单一因果；「し」擅长叠加多项依据，或只举一例委婉暗示还有其他原因",
+                "「し」只能连接过去时态，现在正在发生的原因一律只能用「から」或「ので」",
+                "「から」只能并列三个以上理由，只有一个原因时必须改用「し」",
+                "「し」专门用来表达“虽然下雨但还是要去”的逆接转折，与表原因的「ので」完全相反"
+              ],
+              "feedback": "「から」直截了当地点出某一个原因，「ので」客观礼貌地说明因果；而「し」常与「も」搭配叠加多条理由（「雨（あめ）も降（ふ）っているし、風（かぜ）も強（つよ）いし」），或只说半句「〜し……」含蓄暗示还有其他考量。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:0197346c24b046b0a7becdacd74c6a9d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 33,
+                    "quote": "雨も降っているし、風も強いし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:reason:kara",
+                  "grammar:reason:node",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masen",
+                  "grammar:verb:ta",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1499720:かぜ:jmdict:1499720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "「から／ので」直接点明单一因果；「し」擅长叠加多项依据，或只举一例委婉暗示还有其他原因": "把原因焦点直接归结于一事时用「から」（主观）或「ので」（客观礼貌）；列举多条理由或含蓄留白时用「し」。",
+                "「し」只能连接过去时态，现在正在发生的原因一律只能用「から」或「ので」": "「し」对时态毫无限制，现在形「降っているし」「強いし」与过去形「飲んだし」都能接。",
+                "「から」只能并列三个以上理由，只有一个原因时必须改用「し」": "正好说反：单一直接原因最常用「から／ので」，多项并列理由才最适合用「〜し、〜し」。",
+                "「し」专门用来表达“虽然下雨但还是要去”的逆接转折，与表原因的「ので」完全相反": "「し」绝不表转折逆接；表达“虽然……却……”要用「けれど／のに／ても」。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -949,6 +1328,679 @@
                 "scenario_id": "weather_seasons",
                 "opens_after_reviews": 2
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この鞄は軽い（　）、色もきれいだし、買いたいです。",
+              "task": "补全句子：这个包既轻便，颜色又漂亮，我想买。",
+              "answer": "し",
+              "choices": [
+                "し",
+                "だし",
+                "なし",
+                "のに"
+              ],
+              "feedback": "この鞄は軽いし、色もきれいだし、買いたいです。\n这个包既轻便，颜色又漂亮，我想买。\n注意同一句里的鲜明对比：前半「軽い」是い形容词，直接加「し」；后半「きれい」是な形容词，必须加「だし」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:1b5f8201dec62740ae6a3da10b82b525",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:desire:tai",
+                  "grammar:particle_mo:additive",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1",
+                  "word:jmdict:1357600:いろ:jmdict:1357600:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "し": "い形容词「軽い」直接加「し」，不能多加「だ」。",
+                "だし": "い形容词后面绝不能加「だ」，「軽いだし」是典型接续错误！",
+                "なし": "い形容词后不接「な」，不存在「軽いなし」。",
+                "のに": "表示出乎意料的逆接转折，不能用来同向叠加两个优点。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この近くは（　）、公園もあるし、とてもいい町です。",
+              "task": "补全句子：这一带既方便，又有公园，是个很好的街区。",
+              "answer": "便利だし",
+              "choices": [
+                "便利だし",
+                "便利し",
+                "便利なだし",
+                "便利でし"
+              ],
+              "feedback": "この近くは便利だし、公園もあるし、とてもいい町です。\n这一带既方便，又有公园，是个非常好的街区。\n「便利（べんり）」「静（しず）か」「きれい」「有名（ゆうめい）」都是な形容词，普通体接「し」一律用「〜だし」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:54d809c881a1e8253512ec13a1fea399",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_mo:additive",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1242160:ちかく:jmdict:1242160:sense:1",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "便利だし": "「便利」是な形容词，普通体接「し」必须先加「だ」，说成「便利だし」。",
+                "便利し": "漏掉了必需的「だ」，な形容词词干不能直接接「し」。",
+                "便利なだし": "「な」和「だ」重复叠用，语法错误。",
+                "便利でし": "「で」是中顿て形，后面不能再接助词「し」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "明日は（　）、家でゆっくり休みます。",
+              "task": "补全句子：反正明天也是星期天（暗示还有别的原因），就在家悠闲休息。",
+              "answer": "日曜日だし",
+              "choices": [
+                "日曜日だし",
+                "日曜日し",
+                "日曜日のし",
+                "日曜日なだし"
+              ],
+              "feedback": "明日は日曜日だし、家でゆっくり休みます。\n明天又是星期天，我就在家好好休息。\n名词接「し」在普通体中也必须加「だ」（如「日曜日だし」「雨だし」「学生だし」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:7c333c10b7032879e5a78fee95c3ac11",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1013050:ゆっくり:jmdict:1013050:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "日曜日だし": "名词「日曜日」在普通体中接「し」时，和な形容词一样必须加「だ」变成「日曜日だし」。",
+                "日曜日し": "名词后面不能省掉「だ」直接加「し」。",
+                "日曜日のし": "「し」不是体言名词，前面不能用「の」连接。",
+                "日曜日なだし": "名词后不加「な」，「なだし」本身也是错误形式。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この店は値段（　）安いし、味もいいし、いつも客が多いです。",
+              "task": "补全句子：这家店价格又便宜，味道又好，客人总是很多。",
+              "answer": "も",
+              "choices": [
+                "も",
+                "を",
+                "へ",
+                "で"
+              ],
+              "feedback": "この店は値段も安いし、味もいいし、いつも客が多いです。\n这家店价格又便宜，味道又好，客人总是很多。\n「Aも〜し、Bも〜し」用两个「も」代替原本的主格助词「が」，让多项优点的累加感更鲜明。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:c1621023d693048191c70449dada527a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1226630:きゃく:jmdict:1226630:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1526960:あじ:jmdict:1526960:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "も": "与后半句「味もいいし」成对构成「〜も〜し、〜も〜し」，凸显多重优点叠加。",
+                "を": "形容词「安い」不能带宾格助词「を」。",
+                "へ": "方向助词「へ」不能接「値段」。",
+                "で": "「値段で安い」不合语法。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：これから一緒に遊びに行きませんか。\nB：すみません、明日も朝が早い（　）……。",
+              "task": "补全句子：不好意思，明天早上还要早起……（用句尾留白委婉谢绝）。",
+              "answer": "し",
+              "choices": [
+                "し",
+                "だし",
+                "のに",
+                "まで"
+              ],
+              "feedback": "A：これから一緒に遊びに行きませんか。\nB：すみません、明日も朝が早いし……。\nA：接下来要不要一起去玩？\nB：不好意思，明天早上还得早起呢……\n委婉拒绝邀约时，说出一项理由加「〜し……」点到为止，对方立刻就能得体领会。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:c7114fefccc6dc7f5a36153a677e9eb8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 35,
+                    "end": 38,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:invitation:masenka",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:purpose:ni_iku",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1542160:あそぶ:jmdict:1542160:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "し": "い形容词「早い」直接加「し……」，在句尾轻轻收住，委婉表达不便前往。",
+                "だし": "「早い」是い形容词，不能加「だ」说成「早いだし」。",
+                "のに": "「早いのに……」会变成“明明明天要早起却……”，不符合推辞拒绝的逻辑。",
+                "まで": "「早いまで……」接续与语义均不成立。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "こちらの部屋は広いです（　）、とてもきれいですよ。",
+              "task": "补全句子：这间屋子既宽敞，又非常干净漂亮哦（保持礼貌郑重语体）。",
+              "answer": "し",
+              "choices": [
+                "し",
+                "だし",
+                "なし",
+                "のに"
+              ],
+              "feedback": "こちらの部屋は広いですし、とてもきれいですよ。\n这间房间既宽敞，又非常漂亮哦。\n在店员介绍或对长辈说话时，「〜ですし」「〜ますし」既能并列优点，又能维持温和有礼的语调。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:267f0701bd8b82d58ba77de6b537dc42",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "し": "礼貌体「広いです」后面可以直接接「し」构成「広いですし」，在接待或客气介绍时很常用。",
+                "だし": "前面已经有礼貌判定词「です」，绝不能再叠上普通体「だ」说成「ですだし」。",
+                "なし": "「です」后面不能接「なし」。",
+                "のに": "「広い」和「きれい」都是正面优点，不能用表逆接转折的「のに」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "まだ外は雨も（　）、もう少しここで待ちましょう。",
+              "task": "补全句子：外面还下着雨呢，我们再在这里等一会儿吧。",
+              "answer": "降っているし",
+              "choices": [
+                "降っているし",
+                "降っているだし",
+                "降ってし",
+                "降りし"
+              ],
+              "feedback": "まだ外は雨も降っているし、もう少しここで待ちましょう。\n外面雨还在下，我们再在这里等一会儿吧。\n动词「〜ている」形式以一段动词「いる」结尾，接「し」时直接说「降っているし」，切勿画蛇添足加「だ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:5dde72fbbd058b971a911acc64a0b432",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "降っているし": "持续体普通形「降っている」属于动词活用形，直接加「し」即可。",
+                "降っているだし": "动词普通形「降っている」后面不能加「だ」。",
+                "降ってし": "动词て形「降って」后面不能直接加并列助词「し」。",
+                "降りし": "现代口语中不用ます形词干「降り」直接加并列理由助词「し」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "宿題も全部（　）、これから映画を見ます。",
+              "task": "补全句子：作业也都全部做完了，接下来要看电影。",
+              "answer": "終わったし",
+              "choices": [
+                "終わったし",
+                "終わっただし",
+                "終わってし",
+                "終わりし"
+              ],
+              "feedback": "宿題も全部終わったし、これから映画を見ます。\n作业也都全部做完了，接下来看电影。\n动词过去普通形即た形直接加「し」，如「終わったし」「飲んだし」，后面不加「だ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:02c654e401f5664fccfccddfa3dae0cd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1337270:しゅくだい:jmdict:1337270:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "終わったし": "动词过去普通形「終わった」直接接「し」，说明已完成的前提理由。",
+                "終わっただし": "动词た形后绝不能再加「だ」。",
+                "終わってし": "て形「終わって」不能直接加「し」。",
+                "終わりし": "动词连用形「終わり」不能直接加现代理由并列助词「し」。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "この町は静か（　）、駅も近いし、とても便利です。",
+              "task": "补全句子：这个小镇既安静，离车站又近，非常方便（用普通体把な形容词「静か」接上「し」）。",
+              "answer": "だし",
+              "choices": [],
+              "feedback": "この町は静かだし、駅も近いし、とても便利です。\n这个小镇既安静，离车站又近，非常方便。\nな形容词词干后必须补上「だ」才能接「し」（即「静かだし」），漏写「だ」是最需要警惕的高频错点。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:453a0ff973acc7cc3490643b576bdc81",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "だし"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "明日は休み（　）、遅くまで起きても大丈夫です。",
+              "task": "补全句子：反正明天也是休息日，晚点睡也没关系（用普通体把名词「休み」接上「し」）。",
+              "answer": "だし",
+              "choices": [],
+              "feedback": "明日は休みだし、遅くまで起きても大丈夫です。\n反正明天也是休息日，熬夜晚点也没关系。\n「休み」在这里是名词，和な形容词一样，普通体接「し」时必须填「だし」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4c7c63be3aef43669152e60bbeaac123",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1421970:おそい:jmdict:1421970:sense:2",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "だし"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "このカメラは軽い（　）、写真もきれいだから、よく使います。",
+              "task": "补全句子：这台相机既轻便，照片又清晰漂亮，所以我经常用（把い形容词「軽い」接上「し」）。",
+              "answer": "し",
+              "choices": [],
+              "feedback": "このカメラは軽いし、写真もきれいだから、よく使います。\n这台相机既轻便，拍出来的照片又漂亮，所以我经常用。\nい形容词自带终止形词尾「〜い」，直接加「し」，千万不要受な形容词影响多加「だ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:5379004fd9d183549d6541e065d34c6a",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:plain:copula",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1038350:カメラ:jmdict:1038350:sense:1",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "し"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "今日はお金（　）あまりないし、買い物は今度にします。",
+              "task": "补全句子：今天钱也不太够（暗示还有别的原因），买东西就留到下次吧（填与「し」呼应的一字助词）。",
+              "answer": "も",
+              "choices": [],
+              "feedback": "今日はお金もあまりないし、買い物は今度にします。\n今天钱也不怎么够，买东西就下次再说吧。\n即使只说出一个「〜し」分句，把「が」换成「も」（「お金もあまりないし」）就能自然暗示“加上其他原因，还是算了吧”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c268adf6ae25cea11fbc7f96b791b6e1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:ni_shimasu",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1001820:おかね:jmdict:1001820:sense:1",
+                  "word:jmdict:1289370:こんど:jmdict:1289370:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2",
+                  "word:jmdict:1589730:かいもの:jmdict:1589730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "も"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：日曜日も仕事に行きますか。\nB：いいえ、疲れている（　）、日曜日は家でゆっくり休みます。",
+              "task": "补全句子：人也已经累了（暗示还有其他原因），周日就在家好好休息（把普通形「疲れている」接上「し」）。",
+              "answer": "し",
+              "choices": [],
+              "feedback": "A：日曜日も仕事に行きますか。\nB：いいえ、疲れているし、日曜日は家でゆっくり休みます。\nA：星期天也去上班吗？\nB：不，人也挺累的，星期天就在家好好休息。\n动词「〜ている」直接接「し」，柔和自然地给出休息的理由。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:ea60e8b41946999a7d81aff1165a2757",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1013050:ゆっくり:jmdict:1013050:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1",
+                  "word:jmdict:1483740:つかれる:jmdict:1483740:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "し"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -995,6 +2047,380 @@
                   "grammar:reason:shi"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "このホテルは ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "このホテルは静かだし、便利だし、とても好きです。",
+              "choices": [
+                "このホテルは",
+                "静かだし、",
+                "便利だし、",
+                "とても",
+                "好きです。"
+              ],
+              "feedback": "このホテルは静かだし、便利だし、とても好きです。\n这家酒店既安静又方便，我非常喜欢。\n两个な形容词分句都用「〜だし、」并列，再引出总评价「とても好きです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:36ce6ca105c8a65402d95a3f746328d5",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "このホテルは ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "このホテルは静かだし、便利だし、とても好きです。",
+                "このホテルは便利だし、静かだし、とても好きです。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "这家酒店既安静又方便，我非常喜欢。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "今日は ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "今日はあまり時間もないし……。",
+              "choices": [
+                "今日は",
+                "あまり",
+                "時間も",
+                "ない",
+                "し……。"
+              ],
+              "feedback": "今日はあまり時間もないし……。\n今天时间也不太够……\n用「時間もあまりないし……」在句尾留白，可委婉柔和地推辞或表达犹豫。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:133ed7f5efd2dec90121bfaca14f5b97",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "今日は ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "今日はあまり時間もないし……。",
+                "今日は時間もあまりないし……。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "今天时间也不怎么够……（委婉留白）"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "あの店は ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "あの店は値段も安いし、駅も近いです。",
+              "choices": [
+                "あの店は",
+                "値段も",
+                "安いし、",
+                "駅も",
+                "近いです。"
+              ],
+              "feedback": "あの店は値段も安いし、駅も近いです。\n那家店价格既便宜，离车站又近。\n「値段も安いし、駅も近いです」用两个「も」呼应「し」，自然叠加两项优点。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:b9898474362c0c8273f669fcb0a1ee05",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "あの店は ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "あの店は値段も安いし、駅も近いです。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "那家店价格既便宜，离车站又近。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "雨も ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "雨も降っているし、家で休みます。",
+              "choices": [
+                "雨も",
+                "降っている",
+                "し、",
+                "家で",
+                "休みます。"
+              ],
+              "feedback": "雨も降っているし、家で休みます。\n雨也在下，我就在家里休息。\n持续体普通形「降っている」直接接「し、」，导出留在家休息的决定。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:edf279cc5c0462dedd0082f5f5f90b2c",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "雨も ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masu",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "雨も降っているし、家で休みます。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "雨也在下，就在家里休息。"
+            }
+          ],
+          "targeted_correction": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この町は静かし、便利し、とても好きです。",
+              "task": "改正句中标出部分な形容词接「し」时漏掉「だ」的错误，选择语法正确的完整句子。",
+              "answer": "この町は静かだし、便利だし、とても好きです。",
+              "choices": [
+                "この町は静かだし、便利だし、とても好きです。",
+                "この町は静かなし、便利なし、とても好きです。",
+                "この町は静かでし、便利でし、とても好きです。",
+                "この町は静かのし、便利のし、とても好きです。"
+              ],
+              "feedback": "この町は静かだし、便利だし、とても好きです。\n这个小镇既安静又方便，我非常喜欢。\n中文直接说“既安静又方便”，但日语里な形容词词干不能裸接「し」，必须说成「静（しず）かだし、便利（べんり）だし」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:031b3f580b5629f7c18c7410b76f789a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "quote": "静かし、便利し"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1",
+                  "word:jmdict:1603990:まち:jmdict:1603990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "この町は静かだし、便利だし、とても好きです。": "な形容词「静か」「便利」在普通体中接「し」，必须加「だ」变成「静かだし、便利だし」。",
+                "この町は静かなし、便利なし、とても好きです。": "连体形词尾「な」只用于修饰名词，不能直接接助词「し」。",
+                "この町は静かでし、便利でし、とても好きです。": "中顿形「で」不能与并列理由助词「し」叠用。",
+                "この町は静かのし、便利のし、とても好きです。": "な形容词不加「の」，「し」前也不能接「の」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この鞄は軽いだし、値段も安いだし、買いたいです。",
+              "task": "改正句中标出部分い形容词接「し」时多加了「だ」的错误，选择语法正确的完整句子。",
+              "answer": "この鞄は軽いし、値段も安いし、買いたいです。",
+              "choices": [
+                "この鞄は軽いし、値段も安いし、買いたいです。",
+                "この鞄は軽くなし、値段も安くなし、買いたいです。",
+                "この鞄は軽くし、値段も安くし、買いたいです。",
+                "この鞄は軽いでし、値段も安いでし、買いたいです。"
+              ],
+              "feedback": "この鞄は軽いし、値段も安いし、買いたいです。\n这个包既轻便，价格又便宜，我想买。\nい形容词本身就能独立结句，直接接「し」（「軽いし」「安いし」）；若用礼貌体可说「軽いですし」，但绝不能说「軽いだし」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:48e432ff1af7206bed49df869d479be4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 16,
+                    "quote": "軽いだし、値段も安いだし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:desire:tai",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "この鞄は軽いし、値段も安いし、買いたいです。": "い形容词「軽い」「安い」直接加「し」，去掉多余的「だ」即完全正确。",
+                "この鞄は軽くなし、値段も安くなし、買いたいです。": "误用古语否定样式，失去了“既轻又便宜”的原意。",
+                "この鞄は軽くし、値段も安くし、買いたいです。": "「軽く」「安く」是副词连用形，接并列助词「し」须用原形「軽いし」「安いし」。",
+                "この鞄は軽いでし、値段も安いでし、買いたいです。": "い形容词后不接「でし」（礼貌体也只能说「軽いですし」）。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "明日は休みし、天気もいいし、海へ行きましょう。",
+              "task": "改正句中标出部分名词接「し」时漏掉「だ」的错误，选择语法正确的完整句子。",
+              "answer": "明日は休みだし、天気もいいし、海へ行きましょう。",
+              "choices": [
+                "明日は休みだし、天気もいいし、海へ行きましょう。",
+                "明日は休みのし、天気もいいし、海へ行きましょう。",
+                "明日は休みなだし、天気もいいし、海へ行きましょう。",
+                "明日は休みでし、天気もいいし、海へ行きましょう。"
+              ],
+              "feedback": "明日は休みだし、天気もいいし、海へ行きましょう。\n明天又是休息日，天气又好，我们去海边吧。\n名词与な形容词接「し」规则一致：普通体加「だし」（「休みだし」），礼貌体加「ですし」（「休みですし」），绝不能裸接「休みし」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:c0e6a398901cab0d3c7911aa3d9bb869",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "休みし"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1201190:うみ:jmdict:1201190:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1438690:てんき:jmdict:1438690:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:reason:shi"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "明日は休みだし、天気もいいし、海へ行きましょう。": "名词「休み」在普通体中接「し」必须加「だ」，说成「明日は休みだし」。",
+                "明日は休みのし、天気もいいし、海へ行きましょう。": "「し」不是体言名词，前面不能用助词「の」连接。",
+                "明日は休みなだし、天気もいいし、海へ行きましょう。": "名词后面不能加「な」，不存在「休みなだし」。",
+                "明日は休みでし、天気もいいし、海へ行きましょう。": "「で」不能直接接助词「し」（礼貌体可以说「休みですし」）。"
               }
             }
           ]
@@ -1089,6 +2515,168 @@
           },
           "f39d49c2480fdd659b9606e83884c3ce2187d46b2730852dcb7af8d65abc093b": {
             "background_glosses": []
+          },
+          "c880c52051715bf126b084146f266d09374d9c947b7b073b20bf7be4c0445b4d": {
+            "background_glosses": [],
+            "option_notes": {
+              "な形容词在普通体中须加「だ」再接「し」，同向叠加小镇的多项优点": "な形容词和名词接「し」时必须保留系词「だ」（「静かだし」「便利だし」），并列导出「大好きです」。",
+              "「だ」可有可无，直接删掉说成「静かし、便利し」也是标准语法": "漏掉「だ」写成「静かし」「便利し」是中文母语者最典型的接续错误！",
+              "表示转折对比，抱怨这个小镇虽然安静但生活其实很不方便": "前后都是正面评价且句末是「大好きです」，「し」要求同向叠加而非转折。",
+              "限定小镇一共只有安静和方便两个特点，绝没有其他优点": "「〜し、〜し」往往暗示“除此之外还有别的优点”，并非排他限定。"
+            }
+          },
+          "78a3c0fa8b39cde3673bf6604ed242ee116e2dd6415c67d18202811aaafe4301": {
+            "background_glosses": [],
+            "option_notes": {
+              "举出一项理由留白收尾，暗示还有别的不便，从而委婉柔和地谢绝邀约": "句末悬停的「〜し……」不直接把“所以我不去”说死，是日语委婉拒绝或犹豫推辞的经典手法。",
+              "欣然答应今晚一起去看电影，只是提醒对方电影时长可能很短": "前面先说了「すみません」加「ちょっと時間もないし……」，明确是委婉拒绝。",
+              "严厉指责对方不该在没有时间的时候提出看电影的请求": "「すみません、ちょっと〜し……」语气非常客气柔和，绝非指责。",
+              "表示只要对方替自己买电影票，今天晚上就一定有时间去": "句中完全没有谈及电影票或讨价还价的条件。"
+            }
+          },
+          "244c1a7910bf8e69880289818bc05c2ce03281540a4d6ff71a46c0342f1d9085": {
+            "background_glosses": [],
+            "option_notes": {
+              "用助词「も」替换「が／は」，突出“这一点好、那一点也好”的多重条件叠加感": "「〜も〜し、〜も〜し」是「し」最地道的黄金搭档，用「も」层层累加同向优点或理由。",
+              "表示那家酒店只有在既降价又搬到车站旁边的前提下才勉强能住": "这不是假定条件句，而是陈述酒店现有的两大实打实优点。",
+              "暗示周围其他所有酒店也都一模一样便宜、离车站一模一样近": "这里的「も」对比叠加的是同一家酒店内部的“价格”和“位置”两方面，不是跟别的酒店比同。",
+              "表示否定，意思是价格既不便宜，离车站也一点都不近": "谓语「安い」「近い」「とてもいいですよ」全是肯定赞美。"
+            }
+          },
+          "269e19fe0cd043ddca653cf3a0132034374c01e14226604b27a2bb3881694f39": {
+            "background_glosses": [],
+            "option_notes": {
+              "在礼貌客气的交谈中，「し」也可接在「です・ます」后面以保持全句郑重柔和的语体": "虽然日常最常用普通形＋「し」，但在对长辈、客户等礼貌会话中，「安いですし」「近いですし」非常得体常见。",
+              "属于严重病句，因为日语规定「し」前面在任何场合都绝对不能出现「です」或「ます」": "与许多必须接普通形的句尾不同，「し」完全允许接在礼貌体「です／ます」后面（「〜ですし／〜ますし」）。",
+              "「ですし」只能用于对弟弟妹妹发火训话，对同事或长辈说话绝不能这样用": "恰恰相反，「〜ですし」正是对同事、前辈、客人说话时礼貌周到的表达。",
+              "加上「です」以后，「し」就不再表示列举理由，而变成了假定条件“如果好吃的话”": "加「です」只提升礼貌度，完全不改变「し」并列叠加理由的语法意义。"
+            }
+          },
+          "58f5c15b718427de940d2feff41e8a0c15d50b346fce3da9885326cf97ad6433": {
+            "background_glosses": [],
+            "option_notes": {
+              "叠加多项不利的天气状况，作为今天不出门的充分依据": "把“正在下雪”和“风又很大”两个不利条件用「〜し、〜し」叠在一起，自然导出「今日は出かけません」。",
+              "表达转折：虽然外面又下雪风又大，但今天还是要坚持出门": "句末明明是「出かけません（不出门）」，是顺理成章的理由而非转折。",
+              "客观对比下雪天和刮风天哪一种更适合出门散步": "句中没有比较级，两件事是同时发生的不利天气。",
+              "表示下雪是刮大风的唯一直接原因": "两项是平行的天气现象，共同构成“不出门”的理由，不是说下雪导致了刮风。"
+            }
+          },
+          "26532050a091df902d7575db3db7cfc9bae751eb545371d3ffe830b800a12d77": {
+            "background_glosses": [],
+            "option_notes": {
+              "把性格温柔与会说英语等多项长处并列举出，说明大家喜欢这位前辈的理由": "い形容词「優しいし」与可能形动词「話せるし」同向并列，水到渠成地引出后面的总评价。",
+              "抱怨田中前辈虽然人很温柔，但遗憾的是完全不会说英语": "「話せる」是肯定可能形“会说”，不是不会说。",
+              "规定只有同时做到性格温柔和会说英语的人才有资格当学长": "全句是在夸赞田中前辈个人，并非制定资格规定。",
+              "惊讶感叹平时很凶的田中前辈今天竟然开口说英语了": "表意外“竟然”用的是「なんて」，「し」是平稳列举多项优点。"
+            }
+          },
+          "e0ee481cea85d6706124674ba80a8474984937d2b3f82110ac8fc9799ff75231": {
+            "background_glosses": [],
+            "option_notes": {
+              "「から／ので」直接点明单一因果；「し」擅长叠加多项依据，或只举一例委婉暗示还有其他原因": "把原因焦点直接归结于一事时用「から」（主观）或「ので」（客观礼貌）；列举多条理由或含蓄留白时用「し」。",
+              "「し」只能连接过去时态，现在正在发生的原因一律只能用「から」或「ので」": "「し」对时态毫无限制，现在形「降っているし」「強いし」与过去形「飲んだし」都能接。",
+              "「から」只能并列三个以上理由，只有一个原因时必须改用「し」": "正好说反：单一直接原因最常用「から／ので」，多项并列理由才最适合用「〜し、〜し」。",
+              "「し」专门用来表达“虽然下雨但还是要去”的逆接转折，与表原因的「ので」完全相反": "「し」绝不表转折逆接；表达“虽然……却……”要用「けれど／のに／ても」。"
+            }
+          },
+          "fd9db85f8efa452e8ef7b609e7749ad673bd0a751becfda48a2548a2960b516d": {
+            "background_glosses": [],
+            "option_notes": {
+              "し": "い形容词「軽い」直接加「し」，不能多加「だ」。",
+              "だし": "い形容词后面绝不能加「だ」，「軽いだし」是典型接续错误！",
+              "なし": "い形容词后不接「な」，不存在「軽いなし」。",
+              "のに": "表示出乎意料的逆接转折，不能用来同向叠加两个优点。"
+            }
+          },
+          "928489fd4e6a558e905c6521ca8ad9767a0aa12b3822675ee830e466a83c07fb": {
+            "background_glosses": [],
+            "option_notes": {
+              "便利だし": "「便利」是な形容词，普通体接「し」必须先加「だ」，说成「便利だし」。",
+              "便利し": "漏掉了必需的「だ」，な形容词词干不能直接接「し」。",
+              "便利なだし": "「な」和「だ」重复叠用，语法错误。",
+              "便利でし": "「で」是中顿て形，后面不能再接助词「し」。"
+            }
+          },
+          "9e52f6f4b2f5c105c4af36eb40c3b571c08faf7b9617009024f10082d49c793f": {
+            "background_glosses": [],
+            "option_notes": {
+              "日曜日だし": "名词「日曜日」在普通体中接「し」时，和な形容词一样必须加「だ」变成「日曜日だし」。",
+              "日曜日し": "名词后面不能省掉「だ」直接加「し」。",
+              "日曜日のし": "「し」不是体言名词，前面不能用「の」连接。",
+              "日曜日なだし": "名词后不加「な」，「なだし」本身也是错误形式。"
+            }
+          },
+          "c8583a040af25d7d7f02644993583c93134de50b202c44de104b4d56c62dfcfb": {
+            "background_glosses": [],
+            "option_notes": {
+              "も": "与后半句「味もいいし」成对构成「〜も〜し、〜も〜し」，凸显多重优点叠加。",
+              "を": "形容词「安い」不能带宾格助词「を」。",
+              "へ": "方向助词「へ」不能接「値段」。",
+              "で": "「値段で安い」不合语法。"
+            }
+          },
+          "ca55a6b574a4d582ce7cfcadf6ddf3c5ddea79192ebddeae40f9b927c7c210d4": {
+            "background_glosses": [],
+            "option_notes": {
+              "し": "い形容词「早い」直接加「し……」，在句尾轻轻收住，委婉表达不便前往。",
+              "だし": "「早い」是い形容词，不能加「だ」说成「早いだし」。",
+              "のに": "「早いのに……」会变成“明明明天要早起却……”，不符合推辞拒绝的逻辑。",
+              "まで": "「早いまで……」接续与语义均不成立。"
+            }
+          },
+          "581b93f67a3dbe539d78fd19b55642138525b34cb7f511f4b13abc7210ab29bd": {
+            "background_glosses": [],
+            "option_notes": {
+              "し": "礼貌体「広いです」后面可以直接接「し」构成「広いですし」，在接待或客气介绍时很常用。",
+              "だし": "前面已经有礼貌判定词「です」，绝不能再叠上普通体「だ」说成「ですだし」。",
+              "なし": "「です」后面不能接「なし」。",
+              "のに": "「広い」和「きれい」都是正面优点，不能用表逆接转折的「のに」。"
+            }
+          },
+          "0551dfb218d51b4515b98e97782b97e0fb31486bfe610e4de142c0cdf381b0a5": {
+            "background_glosses": [],
+            "option_notes": {
+              "降っているし": "持续体普通形「降っている」属于动词活用形，直接加「し」即可。",
+              "降っているだし": "动词普通形「降っている」后面不能加「だ」。",
+              "降ってし": "动词て形「降って」后面不能直接加并列助词「し」。",
+              "降りし": "现代口语中不用ます形词干「降り」直接加并列理由助词「し」。"
+            }
+          },
+          "e17afe1c5520628afe5ef716b29541141b40ee9ec5cce27fd6425b9b659e6fed": {
+            "background_glosses": [],
+            "option_notes": {
+              "終わったし": "动词过去普通形「終わった」直接接「し」，说明已完成的前提理由。",
+              "終わっただし": "动词た形后绝不能再加「だ」。",
+              "終わってし": "て形「終わって」不能直接加「し」。",
+              "終わりし": "动词连用形「終わり」不能直接加现代理由并列助词「し」。"
+            }
+          },
+          "522eee741ead9fb0362351ac1978690e065f0dd1012e9a52d312a3f06e7f2a14": {
+            "background_glosses": [],
+            "option_notes": {
+              "この町は静かだし、便利だし、とても好きです。": "な形容词「静か」「便利」在普通体中接「し」，必须加「だ」变成「静かだし、便利だし」。",
+              "この町は静かなし、便利なし、とても好きです。": "连体形词尾「な」只用于修饰名词，不能直接接助词「し」。",
+              "この町は静かでし、便利でし、とても好きです。": "中顿形「で」不能与并列理由助词「し」叠用。",
+              "この町は静かのし、便利のし、とても好きです。": "な形容词不加「の」，「し」前也不能接「の」。"
+            }
+          },
+          "67a982347ab1581103a8117a1bacd3360eddf3694688ffb96df580c72080f46c": {
+            "background_glosses": [],
+            "option_notes": {
+              "この鞄は軽いし、値段も安いし、買いたいです。": "い形容词「軽い」「安い」直接加「し」，去掉多余的「だ」即完全正确。",
+              "この鞄は軽くなし、値段も安くなし、買いたいです。": "误用古语否定样式，失去了“既轻又便宜”的原意。",
+              "この鞄は軽くし、値段も安くし、買いたいです。": "「軽く」「安く」是副词连用形，接并列助词「し」须用原形「軽いし」「安いし」。",
+              "この鞄は軽いでし、値段も安いでし、買いたいです。": "い形容词后不接「でし」（礼貌体也只能说「軽いですし」）。"
+            }
+          },
+          "3ba7b579a3bb0224534aa0e14f4b151a516dcfdede1ebf67e435034ccaf088b5": {
+            "background_glosses": [],
+            "option_notes": {
+              "明日は休みだし、天気もいいし、海へ行きましょう。": "名词「休み」在普通体中接「し」必须加「だ」，说成「明日は休みだし」。",
+              "明日は休みのし、天気もいいし、海へ行きましょう。": "「し」不是体言名词，前面不能用助词「の」连接。",
+              "明日は休みなだし、天気もいいし、海へ行きましょう。": "名词后面不能加「な」，不存在「休みなだし」。",
+              "明日は休みでし、天気もいいし、海へ行きましょう。": "「で」不能直接接助词「し」（礼貌体可以说「休みですし」）。"
+            }
           }
         },
         "history": {

@@ -1320,6 +1320,110 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "日本では米からお酒を作ります。",
+              "task": "句中「米から」的「から」表示什么？",
+              "answer": "标明经过发酵或化学变化、成品看不出原貌的制作原料",
+              "choices": [
+                "标明经过发酵或化学变化、成品看不出原貌的制作原料",
+                "标明成品中依然清晰可见原本材质的物理材料",
+                "标明酿酒工作每天开始的时间起点",
+                "标明把酒端上餐桌的空间移动起点"
+              ],
+              "feedback": "日本では米からお酒を作ります。\n在日本用大米酿酒。\n对比记忆：「木で机を作る」（物理加工看得见木头→用「で」）vs「米からお酒を作る」（发酵质变看不出米粒→用「から」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1eb57eb4e05c4b724ae181ff8073c08d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "から"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1329015:おさけ:jmdict:1329015:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "food_culture"
+              },
+              "option_notes": {
+                "标明经过发酵或化学变化、成品看不出原貌的制作原料": "大米酿成清酒后已变成液体、看不出米粒形态，这类化学变化原料在日语中用「原料＋から作る」。",
+                "标明成品中依然清晰可见原本材质的物理材料": "物理可见材料（如木头做桌子）用「で」，不用「から」。",
+                "标明酿酒工作每天开始的时间起点": "「米」是谷物原料，不是时刻名词。",
+                "标明把酒端上餐桌的空间移动起点": "「米」不是空间场所。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この歌は有名ですから、小さい子供まで知っています。",
+              "task": "句中「小さい子供まで」的「まで」表达什么语气？",
+              "answer": "举出极端例子表程度之广（“甚至连小孩子都知道”）",
+              "choices": [
+                "举出极端例子表程度之广（“甚至连小孩子都知道”）",
+                "标明唱歌持续到的最后截止钟点",
+                "标明步行走到孩子身边的空间终点",
+                "表示只有小孩子一个人知道、大人都不知道"
+              ],
+              "feedback": "この歌は有名ですから、小さい子供まで知っています。\n这首歌很有名，甚至连小孩子都知道。\n「まで」由“一直延伸到某终点”引申为副助词“甚至连……都”，直接接在名词后取代原本的主语「が」或宾语「を」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:e533265d41f5b2a01525c386ff7f23e3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 18,
+                    "quote": "まで"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:reason:kara",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1193180:うた:jmdict:1193180:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1541620:ゆうめい:jmdict:1541620:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "leisure_entertainment"
+              },
+              "option_notes": {
+                "举出极端例子表程度之广（“甚至连小孩子都知道”）": "副助词「まで」接在人物或事物名词后，表示范围一直波及最意想不到的极端对象，“连……都”。",
+                "标明唱歌持续到的最后截止钟点": "「小さい子供」是人物而非时间点。",
+                "标明步行走到孩子身边的空间终点": "谓语是认知状态「知っています」而非移动动词，不是空间终点。",
+                "表示只有小孩子一个人知道、大人都不知道": "表示“只有……才知道”需用「しか知りません」；「まで知っている」是大人知道、连小孩也知道。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3232,6 +3336,255 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "昨日、日本の友達（　）きれいな手紙をもらいました。",
+              "task": "选择正确的助词补全“从日本朋友那里收到了信”。",
+              "answer": "から",
+              "choices": [
+                "から",
+                "まで",
+                "で",
+                "を"
+              ],
+              "feedback": "昨日、日本の友達からきれいな手紙をもらいました。\n昨天从日本朋友那里收到了一封漂亮的信。\n从某人或某机构处获赠、借入、得知某事时，常用「〜から手紙をもらう」「〜から本を借りる」标明出处。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:11497b24712fb44e42e38c2928de2450",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1535910:もらう:jmdict:1535910:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
+                  "word:tegami:letter"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "social_communication"
+              },
+              "option_notes": {
+                "から": "搭配授受动词「もらう」，「人／机构＋から」清楚标明物品寄出或给予的来源出处。",
+                "まで": "表终点或“连……都”，不能标收到信件的来源方。",
+                "で": "标场所或手段，不能标赠送者来源。",
+                "を": "「手紙を」已是收到的物品宾语，来源人物不能用「を」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "工場では牛乳（　）おいしいチーズを作ります。",
+              "task": "选择正确的助词补全“用牛奶制作美味的奶酪”。",
+              "answer": "から",
+              "choices": [
+                "から",
+                "まで",
+                "に",
+                "と"
+              ],
+              "feedback": "工場では牛乳からおいしいチーズを作ります。\n工厂里用牛奶制作好吃的奶酪。\n牛奶变成奶酪经历了发酵化学变化，因此用原料起点助词「から」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:ff57f9856cd328b669da4eacb9193e65",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1077330:チーズ:jmdict:1077330:sense:1",
+                  "word:jmdict:1231590:ぎゅうにゅう:jmdict:1231590:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "food_culture"
+              },
+              "option_notes": {
+                "から": "液态牛奶发酵凝结成固态奶酪属于化学质变，成品看不出牛奶原貌，原料用「牛乳から作る」。",
+                "まで": "表终点，不标制作原料。",
+                "に": "标变化结果或落点，标原料出处要用「から」。",
+                "と": "表并列或共同参与者，不能单标原料。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "その話はとてもおもしろくて、まじめな先生（　）笑いました。",
+              "task": "选择正确的助词补全“甚至连一向严肃的老师都笑了”。",
+              "answer": "まで",
+              "choices": [
+                "まで",
+                "から",
+                "で",
+                "へ"
+              ],
+              "feedback": "その話はとてもおもしろくて、まじめな先生まで笑いました。\n那个故事太有趣了，甚至连严肃的老师都笑了。\n表示事态波及最出人意料的人物时，直接用人物名词＋「まで」＋动词（不加「が」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:244f030cfa0fe6c67a3e785f95ace8b8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1351360:わらう:jmdict:1351360:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "option_notes": {
+                "まで": "副助词「まで」直接接在「先生」后替代主语「が」，突出程度出人意料——“连老师都笑了”。",
+                "から": "「先生から笑いました」意为“从老师先开始笑”，不表达“连严肃的老师竟然也笑了”的极端程度。",
+                "で": "单数人物「先生で笑いました」不合语法。",
+                "へ": "「笑う」是自动词，「先生へ笑いました」不成立。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "このお酒はおいしい米（　）作ります。",
+              "task": "填入合适的格助词，标明酿造这种清酒所用的原料“大米”。",
+              "answer": "から",
+              "choices": [],
+              "feedback": "このお酒はおいしい米から作ります。\n这种酒是用好米酿造的。\n发酵酿造使原料形态发生显著转化时，最常用「から」突出原料出处（从所用制作材料角度填「で」也成立）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:557430f9bfe6bb27dac41c9f254a178f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1329015:おさけ:jmdict:1329015:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "food_culture"
+              },
+              "accepted_answers": [
+                "から",
+                "で"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "とても難しい問題で、学生だけでなく先生（　）間違えました。",
+              "task": "用表示范围终点的两个假名，强调“甚至连老师也……”。",
+              "answer": "まで",
+              "choices": [],
+              "feedback": "とても難しい問題で、学生だけでなく先生まで間違えました。\n是一道非常难的题，不仅学生，甚至连老师都弄错了。\n前半句「学生だけでなく」确立已发生事实范围后，用两假名副助词「まで」递进标出“甚至波及到老师这一极端对象”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2901c7a2ddbb0c2af9535c0d09b2e9f0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:focus:dake_denaku",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1215330:まちがえる:jmdict:1215330:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "accepted_answers": [
+                "まで"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -4225,6 +4578,58 @@
               },
               "hint": "老师从早上就在车站等。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "牛乳からチーズを作ります。",
+              "choices": [
+                "牛乳",
+                "から",
+                "チーズを",
+                "作ります。"
+              ],
+              "feedback": "牛乳からチーズを作ります。\n用牛奶制作奶酪。\n原料「牛乳」接「から」，成品「チーズを」作「作ります」的对象。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:698d94d8f457911f65ec829b55e03bb9",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1077330:チーズ:jmdict:1077330:sense:1",
+                  "word:jmdict:1231590:ぎゅうにゅう:jmdict:1231590:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "food_culture"
+              },
+              "accepted_answers": [
+                "牛乳からチーズを作ります。",
+                "チーズを牛乳から作ります。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "用牛奶制作奶酪。"
             }
           ],
           "grammar_transform": [
@@ -4544,6 +4949,107 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "asking_way"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "このニュースは子供がまで知っています。",
+              "task": "句中副助词「まで」前后的助词叠用有误，请选出正确的句子。",
+              "answer": "このニュースは子供まで知っています。",
+              "choices": [
+                "このニュースは子供まで知っています。",
+                "このニュースは子供をまで知っています。",
+                "このニュースは子供までに知っています。",
+                "このニュースは子供までがで知っています。"
+              ],
+              "feedback": "このニュースは子供まで知っています。\n这条新闻连小孩子都知道。\n副助词「まで」表示“连……都”时，直接贴在主语或宾语名词后面，不保留前面的「が／を」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:896034c36e70c31698dfda8462f787da",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 12,
+                    "quote": "子供がまで"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_chat"
+              },
+              "option_notes": {
+                "このニュースは子供まで知っています。": "副助词「まで」表“连……都”并充当主语成分时，直接接在名词后取代「が」。",
+                "このニュースは子供をまで知っています。": "「子供」是「知っています」的主体而非宾语，且「を」同样会被「まで」取代。",
+                "このニュースは子供までに知っています。": "「までに」是截止期限“在……之前”，不能接在人物「子供」后作主语。",
+                "このニュースは子供までがで知っています。": "「がで」助词杂糅不合语法。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "父は米にお酒を作りました。",
+              "task": "句中标明酿酒所用原料的助词「に」使用错误，请改正并输入完整的日语句子。",
+              "answer": "父は米からお酒を作りました。",
+              "choices": [],
+              "feedback": "父は米からお酒を作りました。\n父亲用大米酿了酒。\n标明酿酒原料时不能用「に」；突出经发酵转化而来的原料出处最常用「米からお酒を作る」（从所用材料角度改作「米でお酒を作りました」也正确）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:b60667394ae845e3aeb25b3b942339bc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "米に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1329015:おさけ:jmdict:1329015:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_kara_made:range"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "food_culture"
+              },
+              "accepted_answers": [
+                "父は米からお酒を作りました。",
+                "父は米からお酒を作りました",
+                "ちちはこめからおさけをつくりました。",
+                "ちちはこめからおさけをつくりました",
+                "父は米でお酒を作りました。",
+                "父は米でお酒を作りました",
+                "ちちはこめでおさけをつくりました。",
+                "ちちはこめでおさけをつくりました"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
               }
             }
           ],
@@ -7016,6 +7522,60 @@
           },
           "1702acbd6f3be08255721450f535478db0b98dbefed1d81d615988b8879a01d7": {
             "background_glosses": []
+          },
+          "3e4e478f249915c85f8e52039164e0a6cc82b0fd1e06b6d0def2e3d5f66bc284": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明经过发酵或化学变化、成品看不出原貌的制作原料": "大米酿成清酒后已变成液体、看不出米粒形态，这类化学变化原料在日语中用「原料＋から作る」。",
+              "标明成品中依然清晰可见原本材质的物理材料": "物理可见材料（如木头做桌子）用「で」，不用「から」。",
+              "标明酿酒工作每天开始的时间起点": "「米」是谷物原料，不是时刻名词。",
+              "标明把酒端上餐桌的空间移动起点": "「米」不是空间场所。"
+            }
+          },
+          "41073d784276f7a9a97fdb922833db1b95dcc4316a75ace5d8b2d3f5c4124caa": {
+            "background_glosses": [],
+            "option_notes": {
+              "举出极端例子表程度之广（“甚至连小孩子都知道”）": "副助词「まで」接在人物或事物名词后，表示范围一直波及最意想不到的极端对象，“连……都”。",
+              "标明唱歌持续到的最后截止钟点": "「小さい子供」是人物而非时间点。",
+              "标明步行走到孩子身边的空间终点": "谓语是认知状态「知っています」而非移动动词，不是空间终点。",
+              "表示只有小孩子一个人知道、大人都不知道": "表示“只有……才知道”需用「しか知りません」；「まで知っている」是大人知道、连小孩也知道。"
+            }
+          },
+          "50c0a694c86499fc2cd29c0cdb1da715522ba8a5af4e452b168fc74ef5ce63f8": {
+            "background_glosses": [],
+            "option_notes": {
+              "から": "搭配授受动词「もらう」，「人／机构＋から」清楚标明物品寄出或给予的来源出处。",
+              "まで": "表终点或“连……都”，不能标收到信件的来源方。",
+              "で": "标场所或手段，不能标赠送者来源。",
+              "を": "「手紙を」已是收到的物品宾语，来源人物不能用「を」。"
+            }
+          },
+          "133fa8ab06fe829ad917ef36c48b98dfcb5a9fdb08f9f2e7e3407e8cb6ba8baa": {
+            "background_glosses": [],
+            "option_notes": {
+              "から": "液态牛奶发酵凝结成固态奶酪属于化学质变，成品看不出牛奶原貌，原料用「牛乳から作る」。",
+              "まで": "表终点，不标制作原料。",
+              "に": "标变化结果或落点，标原料出处要用「から」。",
+              "と": "表并列或共同参与者，不能单标原料。"
+            }
+          },
+          "6193d566f0e9860a911967122a27b9909a85157ff8dc7bfd319c569fd9d67b82": {
+            "background_glosses": [],
+            "option_notes": {
+              "まで": "副助词「まで」直接接在「先生」后替代主语「が」，突出程度出人意料——“连老师都笑了”。",
+              "から": "「先生から笑いました」意为“从老师先开始笑”，不表达“连严肃的老师竟然也笑了”的极端程度。",
+              "で": "单数人物「先生で笑いました」不合语法。",
+              "へ": "「笑う」是自动词，「先生へ笑いました」不成立。"
+            }
+          },
+          "2360ef5e3ac8ccae92e616a85ef83bebde0ffb1a68419b185d159a0c1bc2ad4c": {
+            "background_glosses": [],
+            "option_notes": {
+              "このニュースは子供まで知っています。": "副助词「まで」表“连……都”并充当主语成分时，直接接在名词后取代「が」。",
+              "このニュースは子供をまで知っています。": "「子供」是「知っています」的主体而非宾语，且「を」同样会被「まで」取代。",
+              "このニュースは子供までに知っています。": "「までに」是截止期限“在……之前”，不能接在人物「子供」后作主语。",
+              "このニュースは子供までがで知っています。": "「がで」助词杂糅不合语法。"
+            }
           }
         },
         "history": {

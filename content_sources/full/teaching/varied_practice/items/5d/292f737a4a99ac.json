@@ -1074,6 +1074,57 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "昼休みですから、今教室には誰もいません。",
+              "task": "句中为什么说「教室には」而不直接把「に」删掉说「教室は」？",
+              "answer": "存在地点助词「に」承载“在教室里”的空间角色，提作对比话题时必须与「は」叠合保留为「には」",
+              "choices": [
+                "存在地点助词「に」承载“在教室里”的空间角色，提作对比话题时必须与「は」叠合保留为「には」",
+                "日语任何格助词遇到「は」都必须两个字叠在一起，包括「がは」「をは」",
+                "「には」表示“去教室的手段”，等价于「で」",
+                "「には」是名词复数词尾，表示有很多间教室"
+              ],
+              "feedback": "昼休みですから、今教室には誰もいません。\n因为是午休，现在教室里（倒是）一个人也没有。\n「教室にいます」加上对比话题「は」变成「教室にはいません」，既保留“在教室里”的位置关系，又暗示操场或食堂等别处有人。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:bdded8edbfc325c82e10315762ac690c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 13,
+                    "quote": "には"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:reason:kara",
+                  "grammar:usage:interrogative_negative",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:topic:wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "option_notes": {
+                "存在地点助词「に」承载“在教室里”的空间角色，提作对比话题时必须与「は」叠合保留为「には」": "格助词遇「は」分两类：「が／を」脱落变成「は」；「に・で・と・から・まで・へ」叠合保留为「には・では・とは・からは・までは」。",
+                "日语任何格助词遇到「は」都必须两个字叠在一起，包括「がは」「をは」": "「が」和「を」遇到「は」必须脱落，日语不说「がは」「をは」。",
+                "「には」表示“去教室的手段”，等价于「で」": "「います」是静态存在动词，「に」标存在位置而非手段。",
+                "「には」是名词复数词尾，表示有很多间教室": "「には」是格助词「に」＋话题对比助词「は」，不是复数词尾。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2944,6 +2995,158 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "駅までバスで行って、駅（　）歩いて行きます。",
+              "task": "选择正确的叠合助词补全“至于从车站起呢，就走着去”。",
+              "answer": "からは",
+              "choices": [
+                "からは",
+                "をは",
+                "がは",
+                "とは"
+              ],
+              "feedback": "駅までバスで行って、駅からは歩いて行きます。\n坐公交车到车站，从车站起就步行去。\n前半段「駅まで」与后半段「駅からは」对照，起点「から」保留在「は」前面。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:e444616fb51dc742ca9c060cff9c453a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:particle_kara_made:range",
+                  "grammar:sequence:te",
+                  "grammar:usage:contrast_wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:topic:wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "からは": "起点助词「から」加上对比话题「は」叠合为「からは」，与前半句“到车站为止坐公交”形成清晰路段对比。",
+                "をは": "宾语「を」遇「は」必须脱落，不能叠成「をは」，且此处需要起点义「から」。",
+                "がは": "主语「が」遇「は」必须脱落，日语不存在「がは」。",
+                "とは": "是同伴・引用「と」＋「は」，不能标明出发路段起点。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この店の料理はおいしいですし、そんなに高（　）ないです。",
+              "task": "选择正确的形式补全部分否定“并没有那么贵”。",
+              "answer": "くは",
+              "choices": [
+                "くは",
+                "いは",
+                "くが",
+                "には"
+              ],
+              "feedback": "この店の料理はおいしいですし、そんなに高くはないです。\n这家店的菜很好吃，而且也并不算那么贵。\n在「高くない」中间嵌入「は」构成「高くはない」（礼貌否定为「高くはありません」），是日语呼应否定、缓和断定语气的常用手法。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:6b56f170c50a1c99252e5d0b5101e2ab",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:topic:wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "food_culture"
+              },
+              "option_notes": {
+                "くは": "い形容词否定形「高くない」中间可插入对比助词「は」变成「高くはない」，委婉呼应否定（“倒也不算贵”）。",
+                "いは": "い形容词接否定「ない」必须先把词尾「い」变为连用形「く」，不能说「高いはない」。",
+                "くが": "形容词连用形与「ない」之间只能插副助词／系助词「は・も」，不能插主语格助词「が」。",
+                "には": "「高い」是い形容词而非な形容词或名词，不能变成「高にはない」。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "図書館では静かに本を読みますが、家（　）音楽を聞きながら読みます。",
+              "task": "填入动作场所助词与对比话题「は」叠合后的两个假名（“在家则是……”）。",
+              "answer": "では",
+              "choices": [],
+              "feedback": "図書館では静かに本を読みますが、家では音楽を聞きながら読みます。\n在图书馆里安静看书，在家里则是边听音乐边看。\n动作场所「で」与对比话题「は」叠合为「では」，前后两处场地对比鲜明。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8be4d1afd75d1ad693b52ea924526412",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:usage:contrast_wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:topic:wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "accepted_answers": [
+                "では"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -3652,6 +3855,56 @@
               },
               "hint": "老师是山田老师。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "この ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "この鞄は高くはありません。",
+              "choices": [
+                "この",
+                "鞄は",
+                "高く",
+                "はありません。"
+              ],
+              "feedback": "この鞄は高くはありません。\n这个包并不算贵。\n「高く＋は＋ありません」通过插入「は」表达委婉的部分否定。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:cdfed3641f25dc8b29997f799e30f558",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "この ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_negative",
+                  "grammar:demonstrative:determiners",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:topic:wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "accepted_answers": [
+                "この鞄は高くはありません。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "这个包并不算贵。"
             }
           ],
           "targeted_correction": [
@@ -3753,6 +4006,56 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "self_intro"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "その映画をは昨日もう見ました。",
+              "task": "句中宾语提作话题时的助词叠用有误，请选出正确的句子。",
+              "answer": "その映画は昨日もう見ました。",
+              "choices": [
+                "その映画は昨日もう見ました。",
+                "その映画がは昨日もう見ました。",
+                "その映画には昨日もう見ました。",
+                "その映画では昨日もう見ました。"
+              ],
+              "feedback": "その映画は昨日もう見ました。\n那部电影我昨天已经看过了。\n牢记吞并规则：「が」和「を」遇到「は」一律消失让位，直接说「その映画は見ました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:b460cf13bbf5f6e8a439b486bf1596e5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "映画をは"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:topic:wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "leisure_entertainment"
+              },
+              "option_notes": {
+                "その映画は昨日もう見ました。": "原本的宾语「その映画を」提作话题时，「を」被「は」直接吞并脱落，变成「その映画は」。",
+                "その映画がは昨日もう見ました。": "「が」遇「は」同样必须脱落，不存在「がは」。",
+                "その映画には昨日もう見ました。": "「見る」的直接对象不用「に」，加上「に」会改变语义。",
+                "その映画では昨日もう見ました。": "「映画では」意为“在那部电影里面……”，不能表示“那部电影我已经看过了”。"
               }
             }
           ],
@@ -4725,6 +5028,42 @@
               "B反问A想找哪一位老师": "此项误作“反问”，而句中「先生は」在本句中表达「B接过“老师”话题，说是林老师」（句意：A：那位是老师。B：老师是林老师）。",
               "B说林老师现在正在别的教室上课": "此项误作“去向”，而句中「先生は」在本句中表达「B接过“老师”话题，说是林老师」（句意：A：那位是老师。B：老师是林老师）。",
               "B表示这群人都归林老师管": "此项误作“管辖关系”，而句中「先生は」在本句中表达「B接过“老师”话题，说是林老师」（句意：A：那位是老师。B：老师是林老师）。"
+            }
+          },
+          "68ffe26d11eabf7f47807de953af964e335f0c74e54621b4d8ecf8f47432948f": {
+            "background_glosses": [],
+            "option_notes": {
+              "存在地点助词「に」承载“在教室里”的空间角色，提作对比话题时必须与「は」叠合保留为「には」": "格助词遇「は」分两类：「が／を」脱落变成「は」；「に・で・と・から・まで・へ」叠合保留为「には・では・とは・からは・までは」。",
+              "日语任何格助词遇到「は」都必须两个字叠在一起，包括「がは」「をは」": "「が」和「を」遇到「は」必须脱落，日语不说「がは」「をは」。",
+              "「には」表示“去教室的手段”，等价于「で」": "「います」是静态存在动词，「に」标存在位置而非手段。",
+              "「には」是名词复数词尾，表示有很多间教室": "「には」是格助词「に」＋话题对比助词「は」，不是复数词尾。"
+            }
+          },
+          "e3b0bb30f48d7b1623d362d05226135348bc8132e25950d0ee8b5b8bb6973798": {
+            "background_glosses": [],
+            "option_notes": {
+              "からは": "起点助词「から」加上对比话题「は」叠合为「からは」，与前半句“到车站为止坐公交”形成清晰路段对比。",
+              "をは": "宾语「を」遇「は」必须脱落，不能叠成「をは」，且此处需要起点义「から」。",
+              "がは": "主语「が」遇「は」必须脱落，日语不存在「がは」。",
+              "とは": "是同伴・引用「と」＋「は」，不能标明出发路段起点。"
+            }
+          },
+          "8523a14f011b59890ca260f222ac517cd42fa1bbe85a1a7504d10059985a54cf": {
+            "background_glosses": [],
+            "option_notes": {
+              "くは": "い形容词否定形「高くない」中间可插入对比助词「は」变成「高くはない」，委婉呼应否定（“倒也不算贵”）。",
+              "いは": "い形容词接否定「ない」必须先把词尾「い」变为连用形「く」，不能说「高いはない」。",
+              "くが": "形容词连用形与「ない」之间只能插副助词／系助词「は・も」，不能插主语格助词「が」。",
+              "には": "「高い」是い形容词而非な形容词或名词，不能变成「高にはない」。"
+            }
+          },
+          "0ad50bb9c0347f41aaa7d07a0880a622007d949b54e7b8f4d0d9bc97945bbc3a": {
+            "background_glosses": [],
+            "option_notes": {
+              "その映画は昨日もう見ました。": "原本的宾语「その映画を」提作话题时，「を」被「は」直接吞并脱落，变成「その映画は」。",
+              "その映画がは昨日もう見ました。": "「が」遇「は」同样必须脱落，不存在「がは」。",
+              "その映画には昨日もう見ました。": "「見る」的直接对象不用「に」，加上「に」会改变语义。",
+              "その映画では昨日もう見ました。": "「映画では」意为“在那部电影里面……”，不能表示“那部电影我已经看过了”。"
             }
           }
         },

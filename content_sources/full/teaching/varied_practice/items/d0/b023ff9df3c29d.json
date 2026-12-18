@@ -2187,6 +2187,52 @@
               },
               "hint": "玩吧（遊ぶ→普通体意志形）",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "明日は朝七時の電車に乗るから、夜は早く寝て六時に（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "起きよう",
+              "choices": [
+                "起きよう",
+                "起きた",
+                "起きない",
+                "起きて"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "明日は朝七時の電車に乗るから、夜は早く寝て六時に起きよう。\n明天要坐早上七点的电车，晚上早点睡、六点起床吧。\n说话人针对明天赶早班车给自己下定决心（“六点起吧”），一段动词「起きる」去「る」加「よう」构成意志形「起きよう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9bca7ef38ceb3a9ba309deca873de2bc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:reason:kara",
+                  "grammar:sequence:te",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1319210:なな:jmdict:1319210:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1585310:ろく:jmdict:1585310:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "明天早点起吧。"
             }
           ],
           "grammar_reorder": [
@@ -3570,6 +3616,15 @@
           },
           "89a357351689236ffbe1f316f6dfb7215484a49c3266379a098fe06fb5ac2277": {
             "background_glosses": []
+          },
+          "43cd256bfc3166d970e7f61d1ab7ecbf97fd9a6150ae0c4b553cab2e1ccf5942": {
+            "background_glosses": [],
+            "option_notes": {
+              "起きよう": "一段动词「起きる」的意志形，表达说话人自己下决心“明天六点起床吧”。",
+              "起きた": "过去形（“起床了”），不能表达对明天起床的打算。",
+              "起きない": "否定形（“不起床”），与“明天要赶早上七点的电车”完全相反。",
+              "起きて": "て形单放在句末在口语中是对他人发出的请求（“请你起床”），不用于自己决定明天早起。"
+            }
           }
         }
       }

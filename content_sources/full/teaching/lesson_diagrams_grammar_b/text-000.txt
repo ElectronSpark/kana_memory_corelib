@@ -95,7 +95,93 @@
             "text": "音楽を聞きながら",
             "lane": 1
           }
-        ]
+        ],
+        "illustration": {
+          "template": "time-tracks",
+          "fields": {
+            "guides": [
+              {
+                "at": 0.26,
+                "text": [],
+                "focus": false
+              },
+              {
+                "at": 0.79,
+                "text": [],
+                "focus": false
+              }
+            ],
+            "tracks": [
+              {
+                "tone": "green",
+                "span": [
+                  0.1,
+                  0.9
+                ],
+                "text": [
+                  {
+                    "text": "料理",
+                    "ruby": "りょうり"
+                  },
+                  "する（主动作）"
+                ],
+                "bounded": true,
+                "future": false,
+                "events": []
+              },
+              {
+                "tone": "blue",
+                "span": [
+                  0.26,
+                  0.79
+                ],
+                "text": [
+                  {
+                    "text": "音楽",
+                    "ruby": "おんがく"
+                  },
+                  {
+                    "text": "を",
+                    "particle": true
+                  },
+                  {
+                    "text": "聞く",
+                    "ruby": "きく"
+                  }
+                ],
+                "bounded": true,
+                "future": false,
+                "events": []
+              }
+            ],
+            "sentence": [
+              {
+                "text": "音楽",
+                "ruby": "おんがく",
+                "omitted_subject": true
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "聞き",
+                "ruby": "きき"
+              },
+              {
+                "text": "ながら",
+                "particle": true,
+                "focus": true
+              },
+              {
+                "text": "料理",
+                "ruby": "りょうり"
+              },
+              "する。"
+            ]
+          },
+          "description": "「音楽を聞きながら料理する。」同一个人一边听音乐一边做饭。上方较粗的时间带是主动作做饭，下方是听音乐，竖线标出两个动作重叠的时段。"
+        }
       },
       "grammar:parallel:tsutsu": {
         "kind": "timeline",
@@ -153,7 +239,110 @@
         "axis": [
           "早",
           "晚"
-        ]
+        ],
+        "illustration": {
+          "template": "time-tracks",
+          "fields": {
+            "guides": [
+              {
+                "at": 0.16,
+                "text": [
+                  {
+                    "text": "九時",
+                    "ruby": "くじ"
+                  },
+                  {
+                    "text": "から",
+                    "particle": true,
+                    "focus": true
+                  }
+                ],
+                "focus": false
+              },
+              {
+                "at": 0.84,
+                "text": [
+                  {
+                    "text": "五時",
+                    "ruby": "ごじ"
+                  },
+                  {
+                    "text": "まで",
+                    "particle": true,
+                    "focus": true
+                  }
+                ],
+                "focus": false
+              }
+            ],
+            "tracks": [
+              {
+                "tone": "green",
+                "span": [
+                  0.16,
+                  0.84
+                ],
+                "text": [
+                  {
+                    "text": "学校",
+                    "ruby": "がっこう"
+                  },
+                  {
+                    "text": "に",
+                    "particle": true
+                  },
+                  "いる"
+                ],
+                "bounded": true,
+                "future": false,
+                "events": []
+              }
+            ],
+            "sentence": [
+              {
+                "text": "九時",
+                "ruby": "くじ",
+                "omitted_subject": true
+              },
+              {
+                "text": "から",
+                "particle": true,
+                "focus": true
+              },
+              {
+                "text": "五時",
+                "ruby": "ごじ"
+              },
+              {
+                "text": "まで",
+                "particle": true,
+                "focus": true
+              },
+              {
+                "text": "学校",
+                "ruby": "がっこう"
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              "いる。"
+            ],
+            "clocks": [
+              {
+                "hour": 9,
+                "minute": 0,
+                "label": "上午"
+              },
+              {
+                "hour": 17,
+                "minute": 0,
+                "label": "下午"
+              }
+            ]
+          },
+          "description": "「九時から五時まで学校にいる。」左边的钟是上午九点，右边的钟是下午五点。持续箭头从九時から一直到五時まで，表示整个时段都在学校。五時までに则表示最迟到五点完成的期限。"
+        }
       },
       "grammar:particle_ni:time": {
         "kind": "timeline",
@@ -555,7 +744,72 @@
             "text": "靴を履いた状態",
             "lane": 0
           }
-        ]
+        ],
+        "illustration": {
+          "template": "time-tracks",
+          "fields": {
+            "guides": [],
+            "tracks": [
+              {
+                "tone": "blue",
+                "span": [
+                  0.14,
+                  0.81
+                ],
+                "text": [
+                  "穿着鞋的状态"
+                ],
+                "bounded": false,
+                "future": true,
+                "events": [
+                  {
+                    "at": 0.14,
+                    "label": "穿上鞋",
+                    "focus": false
+                  },
+                  {
+                    "at": 0.81,
+                    "label": "进入房间",
+                    "focus": true
+                  }
+                ]
+              }
+            ],
+            "sentence": [
+              {
+                "text": "靴",
+                "ruby": "くつ",
+                "omitted_subject": true
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "履いた",
+                "ruby": "はいた"
+              },
+              {
+                "text": "まま",
+                "focus": true
+              },
+              {
+                "text": "部屋",
+                "ruby": "へや"
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "入る",
+                "ruby": "はいる"
+              },
+              "。"
+            ]
+          },
+          "description": "「靴を履いたまま部屋に入る。」穿上鞋后保持穿着的状态，进房间的事件点仍落在这个状态的时间线上。"
+        }
       },
       "grammar:te_iru:progressive": {
         "kind": "timeline",
@@ -583,6 +837,60 @@
         "reference": {
           "at": 0.5,
           "text": "现在"
+        },
+        "illustration": {
+          "template": "time-aspect-contrast",
+          "fields": {
+            "focus": "process",
+            "observation": {
+              "at": 0.72,
+              "past": "过去",
+              "label": "现在",
+              "future": "之后"
+            },
+            "process": {
+              "at": 0.23,
+              "sentence": [
+                {
+                  "text": "本",
+                  "ruby": "ほん",
+                  "omitted_subject": true
+                },
+                {
+                  "text": "を",
+                  "particle": true
+                },
+                {
+                  "text": "読んでいる",
+                  "ruby": "よんでいる",
+                  "focus": true
+                }
+              ],
+              "start": "开始读",
+              "current": "正在读"
+            },
+            "result": {
+              "at": 0.28,
+              "sentence": [
+                {
+                  "text": "窓",
+                  "ruby": "まど"
+                },
+                {
+                  "text": "が",
+                  "particle": true
+                },
+                {
+                  "text": "開いている",
+                  "ruby": "あいている"
+                }
+              ],
+              "before": "关着",
+              "change": "打开的瞬间",
+              "current": "仍开着"
+            }
+          },
+          "description": "「本を読んでいる。」现在的观察线落在已经开始的读书过程中，线后的虚线表示结束时间未知。对照「窓が開いている」，同一观察线也可以判断窗口仍开着。"
         }
       },
       "grammar:te_iru:result": {
@@ -603,7 +911,7 @@
         "caption": "观察的是窗开着的状态，不是持续做『把窗打开』的动作。",
         "spans": [
           {
-            "start": 0.25,
+            "start": 0.2,
             "end": 0.85,
             "text": "开着的结果状态",
             "lane": 0
@@ -612,6 +920,60 @@
         "reference": {
           "at": 0.85,
           "text": "现在"
+        },
+        "illustration": {
+          "template": "time-aspect-contrast",
+          "fields": {
+            "focus": "result",
+            "observation": {
+              "at": 0.72,
+              "past": "过去",
+              "label": "现在",
+              "future": "之后"
+            },
+            "process": {
+              "at": 0.23,
+              "sentence": [
+                {
+                  "text": "本",
+                  "ruby": "ほん",
+                  "omitted_subject": true
+                },
+                {
+                  "text": "を",
+                  "particle": true
+                },
+                {
+                  "text": "読んでいる",
+                  "ruby": "よんでいる"
+                }
+              ],
+              "start": "开始读",
+              "current": "正在读"
+            },
+            "result": {
+              "at": 0.28,
+              "sentence": [
+                {
+                  "text": "窓",
+                  "ruby": "まど"
+                },
+                {
+                  "text": "が",
+                  "particle": true
+                },
+                {
+                  "text": "開いている",
+                  "ruby": "あいている",
+                  "focus": true
+                }
+              ],
+              "before": "关着",
+              "change": "打开的瞬间",
+              "current": "仍开着"
+            }
+          },
+          "description": "「窓が開いている。」蓝线从低处拐到高处的时刻就是窗户打开的时刻，也是开着状态的起点；现在的观察线穿过这段开着的状态。对照「本を読んでいる」，同一观察线也可以判断读书动作正在进行。"
         }
       },
       "grammar:time:aida_aidani": {
@@ -639,7 +1001,111 @@
             "text": "間：贯穿整段",
             "lane": 0
           }
-        ]
+        ],
+        "illustration": {
+          "template": "time-interval-points",
+          "fields": {
+            "bounds": [
+              "开始",
+              "结束"
+            ],
+            "continuous": {
+              "target": [
+                {
+                  "text": "間",
+                  "ruby": "あいだ",
+                  "focus": true
+                }
+              ],
+              "label": "贯穿整段",
+              "sentence": [
+                {
+                  "text": "休憩",
+                  "ruby": "きゅうけい",
+                  "omitted_subject": true
+                },
+                {
+                  "text": "の",
+                  "particle": true
+                },
+                {
+                  "text": "間",
+                  "ruby": "あいだ",
+                  "focus": true
+                },
+                "、",
+                {
+                  "text": "音楽",
+                  "ruby": "おんがく"
+                },
+                {
+                  "text": "を",
+                  "particle": true
+                },
+                {
+                  "text": "聞いていた",
+                  "ruby": "きいていた"
+                },
+                "。"
+              ]
+            },
+            "events": {
+              "target": [
+                {
+                  "text": "間",
+                  "ruby": "あいだ",
+                  "focus": true
+                },
+                {
+                  "text": "に",
+                  "particle": true,
+                  "focus": true
+                }
+              ],
+              "label": "期间发生，可有多次",
+              "points": [
+                0.23,
+                0.7
+              ],
+              "sentence": [
+                {
+                  "text": "休憩",
+                  "ruby": "きゅうけい",
+                  "omitted_subject": true
+                },
+                {
+                  "text": "の",
+                  "particle": true
+                },
+                {
+                  "text": "間",
+                  "ruby": "あいだ",
+                  "focus": true
+                },
+                {
+                  "text": "に",
+                  "particle": true,
+                  "focus": true
+                },
+                "、",
+                {
+                  "text": "電話",
+                  "ruby": "でんわ"
+                },
+                {
+                  "text": "を",
+                  "particle": true
+                },
+                {
+                  "text": "二回",
+                  "ruby": "にかい"
+                },
+                "かけた。"
+              ]
+            }
+          },
+          "description": "两行使用同一段休息时间。「休憩の間、音楽を聞いていた。」听音乐贯穿整段，用实线标出。「休憩の間に、電話を二回かけた。」两个打电话的时刻都位于段内，用两个点标出。"
+        }
       },
       "grammar:time:tabi_ni": {
         "kind": "timeline",
@@ -945,7 +1411,46 @@
           }
         ],
         "caption": "机の下に箱がある：の连接参照物与位置名词。",
-        "relation": "below"
+        "relation": "below",
+        "illustration": {
+          "template": "places_relative",
+          "fields": {
+            "setting": "below",
+            "location": "下",
+            "hint": "下面",
+            "object": "箱",
+            "object_hint": "箱子",
+            "sentence": [
+              {
+                "text": "机",
+                "ruby": "つくえ"
+              },
+              {
+                "text": "の",
+                "particle": true
+              },
+              {
+                "text": "下",
+                "ruby": "した",
+                "focus": true
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "箱",
+                "ruby": "はこ"
+              },
+              {
+                "text": "が",
+                "particle": true
+              },
+              "ある。"
+            ]
+          },
+          "description": "四条桌腿立在地面上，绿色括号标桌面下方的空间「下」，蓝色引线的圆点落在桌下的箱子上「箱」。机の下に箱がある。"
+        }
       },
       "grammar:particle_de:location": {
         "kind": "space",
@@ -964,7 +1469,44 @@
         ],
         "caption": "図書館で本を読む：で标记动作发生地。",
         "relation": "inside",
-        "action": "本を読む"
+        "action": "本を読む",
+        "illustration": {
+          "template": "places_enclosure",
+          "fields": {
+            "setting": "library",
+            "place": {
+              "text": "図書館",
+              "ruby": "としょかん"
+            },
+            "particle": "で",
+            "sentence": [
+              {
+                "text": "図書館",
+                "ruby": "としょかん",
+                "omitted_subject": true
+              },
+              {
+                "text": "で",
+                "particle": true,
+                "focus": true
+              },
+              {
+                "text": "本",
+                "ruby": "ほん"
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "読む",
+                "ruby": "よむ"
+              },
+              "。"
+            ]
+          },
+          "description": "读者在有书架的图书馆里拿着打开的书。図書館で本を読む。で标记读书这个动作发生的地点。"
+        }
       },
       "grammar:particle_ni:existence": {
         "kind": "space",
@@ -983,7 +1525,40 @@
         ],
         "caption": "教室に学生がいる：に标记存在位置。",
         "relation": "inside",
-        "action": "いる"
+        "action": "いる",
+        "illustration": {
+          "template": "places_enclosure",
+          "fields": {
+            "setting": "classroom",
+            "place": {
+              "text": "教室",
+              "ruby": "きょうしつ"
+            },
+            "subject": "学生",
+            "particle": "に",
+            "sentence": [
+              {
+                "text": "教室",
+                "ruby": "きょうしつ"
+              },
+              {
+                "text": "に",
+                "particle": true,
+                "focus": true
+              },
+              {
+                "text": "学生",
+                "ruby": "がくせい"
+              },
+              {
+                "text": "が",
+                "particle": true
+              },
+              "いる。"
+            ]
+          },
+          "description": "学生站在有课桌和黑板的教室里，定位点标学生的位置。教室に学生がいる。に标记学生在的地方。"
+        }
       },
       "grammar:setting:ni_oite": {
         "kind": "space",
@@ -1044,7 +1619,88 @@
             "text": "本をあげる"
           }
         ],
-        "focus": 0
+        "focus": 0,
+        "illustration": {
+          "template": "event-transfer",
+          "fields": {
+            "people": [
+              {
+                "name": [
+                  {
+                    "text": "私",
+                    "ruby": "わたし"
+                  }
+                ],
+                "appearance": "self",
+                "particle": "が",
+                "role": "主语",
+                "subject": true
+              },
+              {
+                "name": [
+                  {
+                    "text": "友達",
+                    "ruby": "ともだち"
+                  }
+                ],
+                "appearance": "friend",
+                "particle": "に",
+                "role": "收书的人",
+                "subject": false
+              }
+            ],
+            "object": {
+              "name": [
+                {
+                  "text": "本",
+                  "ruby": "ほん"
+                }
+              ],
+              "shape": "book",
+              "particle": "を",
+              "role": "传递的物品"
+            },
+            "verb": [
+              {
+                "text": "あげる",
+                "focus": true
+              }
+            ],
+            "direction": "书的去向",
+            "sentence": [
+              {
+                "text": "私",
+                "ruby": "わたし"
+              },
+              {
+                "text": "が",
+                "particle": true
+              },
+              {
+                "text": "友達",
+                "ruby": "ともだち"
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "本",
+                "ruby": "ほん"
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "あげる",
+                "focus": true
+              },
+              "。"
+            ]
+          },
+          "description": "「私が友達に本をあげる。」书沿箭头从我交给朋友。私が是给予者和主语，友達に是收书的人，本を是交出的书。"
+        }
       },
       "grammar:giving:kureru": {
         "kind": "roles",
@@ -1069,7 +1725,88 @@
             "text": "本をくれる"
           }
         ],
-        "focus": 0
+        "focus": 0,
+        "illustration": {
+          "template": "event-transfer",
+          "fields": {
+            "people": [
+              {
+                "name": [
+                  {
+                    "text": "友達",
+                    "ruby": "ともだち"
+                  }
+                ],
+                "appearance": "friend",
+                "particle": "が",
+                "role": "主语",
+                "subject": true
+              },
+              {
+                "name": [
+                  {
+                    "text": "私",
+                    "ruby": "わたし"
+                  }
+                ],
+                "appearance": "self",
+                "particle": "に",
+                "role": "收书的人",
+                "subject": false
+              }
+            ],
+            "object": {
+              "name": [
+                {
+                  "text": "本",
+                  "ruby": "ほん"
+                }
+              ],
+              "shape": "book",
+              "particle": "を",
+              "role": "传递的物品"
+            },
+            "verb": [
+              {
+                "text": "くれる",
+                "focus": true
+              }
+            ],
+            "direction": "书的去向",
+            "sentence": [
+              {
+                "text": "友達",
+                "ruby": "ともだち"
+              },
+              {
+                "text": "が",
+                "particle": true
+              },
+              {
+                "text": "私",
+                "ruby": "わたし"
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "本",
+                "ruby": "ほん"
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "くれる",
+                "focus": true
+              },
+              "。"
+            ]
+          },
+          "description": "「友達が私に本をくれる。」书沿箭头从朋友交给我。友達が是给予者和主语，私に是收书的人，本を跟着移动的书。"
+        }
       },
       "grammar:giving:morau": {
         "kind": "roles",
@@ -1094,7 +1831,88 @@
             "text": "本をもらう"
           }
         ],
-        "focus": 1
+        "focus": 1,
+        "illustration": {
+          "template": "event-transfer",
+          "fields": {
+            "people": [
+              {
+                "name": [
+                  {
+                    "text": "友達",
+                    "ruby": "ともだち"
+                  }
+                ],
+                "appearance": "friend",
+                "particle": "に",
+                "role": "给书的人",
+                "subject": false
+              },
+              {
+                "name": [
+                  {
+                    "text": "私",
+                    "ruby": "わたし"
+                  }
+                ],
+                "appearance": "self",
+                "particle": "が",
+                "role": "主语",
+                "subject": true
+              }
+            ],
+            "object": {
+              "name": [
+                {
+                  "text": "本",
+                  "ruby": "ほん"
+                }
+              ],
+              "shape": "book",
+              "particle": "を",
+              "role": "传递的物品"
+            },
+            "verb": [
+              {
+                "text": "もらう",
+                "focus": true
+              }
+            ],
+            "direction": "书的去向",
+            "sentence": [
+              {
+                "text": "私",
+                "ruby": "わたし"
+              },
+              {
+                "text": "が",
+                "particle": true
+              },
+              {
+                "text": "友達",
+                "ruby": "ともだち"
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "本",
+                "ruby": "ほん"
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "もらう",
+                "focus": true
+              },
+              "。"
+            ]
+          },
+          "description": "「私が友達に本をもらう。」书沿箭头从朋友交给我。私が是接受者和主语，友達に是给书的人，本を跟着移动的书。"
+        }
       },
       "grammar:humble:o_suru": {
         "kind": "roles",
@@ -1420,7 +2238,83 @@
             "text": "送给"
           }
         ],
-        "focus": 2
+        "focus": 2,
+        "illustration": {
+          "template": "event-transfer",
+          "fields": {
+            "people": [
+              {
+                "name": [
+                  {
+                    "text": "私",
+                    "ruby": "わたし"
+                  }
+                ],
+                "appearance": "self",
+                "particle": "",
+                "role": "寄件人",
+                "subject": false
+              },
+              {
+                "name": [
+                  {
+                    "text": "母",
+                    "ruby": "はは"
+                  }
+                ],
+                "appearance": "adult",
+                "particle": "に",
+                "role": "收件人",
+                "subject": false
+              }
+            ],
+            "object": {
+              "name": [
+                {
+                  "text": "写真",
+                  "ruby": "しゃしん"
+                }
+              ],
+              "shape": "photo",
+              "particle": "を",
+              "role": "寄出的物品"
+            },
+            "verb": [
+              {
+                "text": "送る",
+                "ruby": "おくる"
+              }
+            ],
+            "direction": "照片的去向",
+            "sentence": [
+              {
+                "text": "母",
+                "ruby": "はは",
+                "omitted_subject": true,
+                "omitted_particle": "は"
+              },
+              {
+                "text": "に",
+                "particle": true,
+                "focus": true
+              },
+              {
+                "text": "写真",
+                "ruby": "しゃしん"
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "送る",
+                "ruby": "おくる"
+              },
+              "。"
+            ]
+          },
+          "description": "「母に写真を送る。」一根箭头表示同一次寄送，终点的母に标记收件人，箭头上的写真を标记所寄的照片。"
+        }
       },
       "grammar:particle_o:object": {
         "kind": "roles",
@@ -1645,7 +2539,51 @@
             "text": "二個ずつ"
           }
         ],
-        "focus": 0
+        "focus": 0,
+        "illustration": {
+          "template": "event-groups",
+          "fields": {
+            "sentence": [
+              {
+                "text": "一人",
+                "ruby": "ひとり",
+                "omitted_subject": true
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "二個",
+                "ruby": "にこ"
+              },
+              {
+                "text": "ずつ",
+                "particle": true,
+                "focus": true
+              },
+              {
+                "text": "配ります",
+                "ruby": "くばります"
+              },
+              "。"
+            ],
+            "groups": [
+              "甲",
+              "乙",
+              "丙"
+            ],
+            "count": 2,
+            "quantity": [
+              {
+                "text": "二個",
+                "ruby": "にこ"
+              }
+            ],
+            "total": "每人两个，共六个"
+          },
+          "description": "「一人に二個ずつ配ります。」甲、乙、丙每人各有两个物品，三组一共六个。"
+        }
       },
       "grammar:question:ka": {
         "kind": "roles",
@@ -2021,7 +2959,56 @@
             "text": "ドアを開ける"
           }
         ],
-        "focus": 1
+        "focus": 1,
+        "illustration": {
+          "template": "event-change",
+          "fields": {
+            "shape": "door",
+            "actor": true,
+            "closed": "门关着",
+            "opened": "门开了",
+            "views": [
+              {
+                "sentence": [
+                  {
+                    "text": "ドア"
+                  },
+                  {
+                    "text": "が",
+                    "particle": true
+                  },
+                  {
+                    "text": "開く",
+                    "ruby": "あく",
+                    "focus": true
+                  },
+                  "。"
+                ],
+                "label": "自动词 · 门发生变化"
+              },
+              {
+                "sentence": [
+                  {
+                    "text": "ドア",
+                    "omitted_subject": true
+                  },
+                  {
+                    "text": "を",
+                    "particle": true
+                  },
+                  {
+                    "text": "開ける",
+                    "ruby": "あける",
+                    "focus": true
+                  },
+                  "。"
+                ],
+                "label": "他动词 · 人把门打开"
+              }
+            ]
+          },
+          "description": "同一扇门从关闭变为打开。从门的变化来描述是「ドアが開く。」从人所做的动作来描述是「ドアを開ける。」が标门为主语，を标门为动作对象。"
+        }
       },
       "grammar:usage:compound_au": {
         "kind": "roles",
@@ -2646,7 +3633,7 @@
           {
             "from": 0,
             "to": 2,
-            "text": "去る＋ます"
+            "text": "去掉る＋ます"
           },
           {
             "from": 0,
@@ -2685,7 +3672,7 @@
           {
             "from": 0,
             "to": 2,
-            "text": "去る＋よう"
+            "text": "去掉る＋よう"
           },
           {
             "from": 0,
@@ -2714,7 +3701,37 @@
             "to": 1,
             "text": "行く"
           }
-        ]
+        ],
+        "illustration": {
+          "template": "places_journey",
+          "fields": {
+            "focus": "destination",
+            "origin": "出发地",
+            "destination": {
+              "text": "駅",
+              "ruby": "えき"
+            },
+            "particle": "に",
+            "sentence": [
+              {
+                "text": "駅",
+                "ruby": "えき",
+                "omitted_subject": true
+              },
+              {
+                "text": "に",
+                "particle": true,
+                "focus": true
+              },
+              {
+                "text": "行く",
+                "ruby": "いく"
+              },
+              "。"
+            ]
+          },
+          "description": "行人从左边沿路向右走，终点是有站台、列车和轨道的车站。に标在目标「駅」旁。駅に行く。"
+        }
       },
       "grammar:purpose:beku": {
         "kind": "route",
@@ -3181,7 +4198,7 @@
             "text_role": "study"
           }
         ],
-        "caption": "整体意思是必须喝，不是禁止喝；正式变形看下方接续。"
+        "caption": "「飲まなければならない」表示必须喝。"
       },
       "grammar:reason:kara": {
         "kind": "flow",
@@ -3346,7 +4363,7 @@
             "text_role": "study"
           },
           {
-            "text": "去ます"
+            "text": "把ます换成ません"
           },
           {
             "text": "行きません",
@@ -3599,27 +4616,27 @@
         "label": "中日标点与书写习惯对照",
         "nodes": [
           {
-            "text": "はい、そうです。／学校・大学",
-            "detail": "词间不留空格；「、」是逗号，紧凑并列名词改用「・」",
+            "text": "はい、そうです。",
+            "detail": "句中停顿用「、」",
             "text_role": "study"
           },
           {
-            "text": "「おはよう」／『東京』の本",
-            "detail": "「」为引号且末尾常省「。」；『』对应中文书名号《》",
+            "text": "「おはよう」／『雪国』",
+            "detail": "对话用「」，书名常用『』",
             "text_role": "study"
           },
           {
-            "text": "学生ですか。／学生ですか？　私は学生です。",
-            "detail": "正式「か」多用「。」；口语「？」后不叠「。」且空全角格",
+            "text": "学生ですか。／学生ですか？",
+            "detail": "问句可用句号，问号后不再加句号",
             "text_role": "study"
           },
           {
-            "text": "学校〜駅／東京〜大阪",
-            "detail": "「〜」表示起止范围，不可混用片假名长音符「ー」",
+            "text": "東京〜大阪",
+            "detail": "「〜」表示范围",
             "text_role": "study"
           }
         ],
-        "caption": "助词前后不留空格，并列不用「、」，书名号不用《》。"
+        "caption": "日语词间通常不留空格。"
       },
       "grammar:zh_ja:kinship_address_and_uchi_soto": {
         "kind": "contrast",

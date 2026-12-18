@@ -1460,6 +1460,61 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：もう夜ですね。外は雨と風が強いですから、今から帰ります。\nB：うん、道が危ないから、（　）。",
+              "task": "夜里风雨很大，朋友准备动身回家。你是 B，选出最贴切的叮嘱用语。",
+              "answer": "気をつけて",
+              "choices": [
+                "気をつけて",
+                "おかえり",
+                "頑張って",
+                "やった"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：もう夜ですね。外は雨と風が強いですから、今から帰ります。\nB：うん、道が危ないから、気をつけて。\nA：已经天黑了呢，外面风雨很大，我现在回去了。 B：嗯，路上危险，小心点啊。\n送别出行的人，尤其是天黑或天气不好时，用「気をつけて」叮嘱对方“路上小心”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:e9bdd55ff8ebbb11bdab04d9edb16af5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 44,
+                    "end": 47,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:expression:ganbatte",
+                  "grammar:expression:okaeri",
+                  "grammar:expression:yatta",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1218380:あぶない:jmdict:1218380:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1499720:かぜ:jmdict:1499720:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "campus_life"
+              }
             }
           ]
         },
@@ -1613,6 +1668,15 @@
               "こちらこそ": "回应感谢或请多关照时的“彼此彼此”，不用于送人出门。",
               "違います": "意为“不对”，与送别语境无关。",
               "わかりました": "意为“明白了（接受指示）”，不用于叮嘱出门者注意安全。"
+            }
+          },
+          "b576c4c8b312012edcecf5bb979f33f26aa13e1658b9d0d75d736c6315af5dcb": {
+            "background_glosses": [],
+            "option_notes": {
+              "気をつけて": "夜深风雨大、路面危险，送别朋友回家时叮嘱对方“路上小心”用「気をつけて」。",
+              "おかえり": "意为“欢迎回来”，用于迎接刚到家的人，而朋友此刻正要出门回家。",
+              "頑張って": "意为“加油”，用于鼓励考试或比赛，风雨夜走路回家应叮嘱安全而非喊加油。",
+              "やった": "意为“太好啦！”，在朋友冒着风雨走危险夜路时欢呼完全不合情理。"
             }
           }
         },

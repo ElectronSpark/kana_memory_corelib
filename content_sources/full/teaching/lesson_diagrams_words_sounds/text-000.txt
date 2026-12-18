@@ -639,7 +639,41 @@
             "text_role": "study"
           }
         ],
-        "caption": "「道を歩く」的「を」可标经过处；不是动作的物品对象。"
+        "caption": "「道を歩く」的「を」可标经过处；不是动作的物品对象。",
+        "illustration": {
+          "template": "places_journey",
+          "fields": {
+            "focus": "path",
+            "origin": "起点",
+            "destination": {
+              "text": "駅",
+              "ruby": "えき"
+            },
+            "path": {
+              "text": "道",
+              "ruby": "みち"
+            },
+            "particle": "を",
+            "sentence": [
+              {
+                "text": "道",
+                "ruby": "みち",
+                "focus": true,
+                "omitted_subject": true
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "歩く",
+                "ruby": "あるく"
+              },
+              "。"
+            ]
+          },
+          "description": "行人从左走向有站台和列车的车站，橙色箭头沿着道路延伸。を通过引线标在经过的「道」旁。道を歩く。"
+        }
       },
       "word:jmdict:1485470:ひこうき:jmdict:1485470:sense:1": {
         "kind": "route",
@@ -1213,7 +1247,7 @@
         ],
         "spans": [
           {
-            "start": 0.1,
+            "start": 0.2,
             "end": 0.8,
             "text": "降雨时段"
           }
@@ -1240,7 +1274,38 @@
             "text": "山の上へ"
           }
         ],
-        "caption": "「山の上」是山上；图示空间方向，不表示固定登山路线。"
+        "caption": "「山の上」是山上；图示空间方向，不表示固定登山路线。",
+        "illustration": {
+          "template": "places_elevation",
+          "fields": {
+            "setting": "mountain",
+            "direction": "up",
+            "labels": [
+              "山脚",
+              "山上"
+            ],
+            "sentence": [
+              {
+                "text": "山",
+                "ruby": "やま",
+                "focus": true
+              },
+              {
+                "text": "の",
+                "particle": true
+              },
+              {
+                "text": "上",
+                "ruby": "うえ"
+              },
+              {
+                "text": "へ",
+                "particle": true
+              }
+            ]
+          },
+          "description": "山脚在左下方，箭头指向山顶附近。山の上へ，往山上。"
+        }
       },
       "word:jmdict:1201190:うみ:jmdict:1201190:sense:1": {
         "kind": "space",
@@ -1467,7 +1532,30 @@
           }
         ],
         "relation": "above",
-        "caption": "「テーブルの上」：桌面上；图中物品只是位置参照。"
+        "caption": "「テーブルの上」：桌面上；图中物品只是位置参照。",
+        "illustration": {
+          "template": "places_relative",
+          "fields": {
+            "setting": "above",
+            "location": "上",
+            "hint": "桌面上",
+            "sentence": [
+              {
+                "text": "テーブル",
+                "focus": true
+              },
+              {
+                "text": "の",
+                "particle": true
+              },
+              {
+                "text": "上",
+                "ruby": "うえ"
+              }
+            ]
+          },
+          "description": "桌面上放着台灯、书和笔筒。绿色括号标出物品所在的桌面区域。テーブルの上。"
+        }
       },
       "word:jmdict:1072590:スプーン:jmdict:1072590:sense:1": {
         "kind": "roles",
@@ -1588,7 +1676,31 @@
           }
         ],
         "relation": "below",
-        "caption": "「木の下」：树下；本课「木」读「き」。"
+        "caption": "「木の下」：树下；本课「木」读「き」。",
+        "illustration": {
+          "template": "places_relative",
+          "fields": {
+            "setting": "tree",
+            "location": "下",
+            "hint": "树下",
+            "sentence": [
+              {
+                "text": "木",
+                "ruby": "き",
+                "focus": true
+              },
+              {
+                "text": "の",
+                "particle": true
+              },
+              {
+                "text": "下",
+                "ruby": "した"
+              }
+            ]
+          },
+          "description": "箱子放在树冠下方，绿色括号标树下的空间。木の下。"
+        }
       },
       "word:jmdict:1437780:てつ:jmdict:1437780:sense:1": {
         "kind": "composition",
@@ -2443,7 +2555,34 @@
             "text": "エスカレーターで上がる"
           }
         ],
-        "caption": "这里是自动扶梯；乘客进入轿厢的电梯叫「エレベーター」。"
+        "caption": "这里是自动扶梯；乘客进入轿厢的电梯叫「エレベーター」。",
+        "illustration": {
+          "template": "places_elevation",
+          "fields": {
+            "setting": "escalator",
+            "direction": "up",
+            "labels": [
+              "较低楼层",
+              "较高楼层"
+            ],
+            "sentence": [
+              {
+                "text": "エスカレーター",
+                "focus": true,
+                "omitted_subject": true
+              },
+              {
+                "text": "で",
+                "particle": true
+              },
+              {
+                "text": "上がる",
+                "ruby": "あがる"
+              }
+            ]
+          },
+          "description": "自动扶梯从左边的低楼层斜向右边的高楼层，乘客站在阶梯上，箭头指向高处。エスカレーターで上がる。"
+        }
       },
       "word:jmdict:1036290:カーテン:jmdict:1036290:sense:1": {
         "kind": "contrast",
@@ -3322,7 +3461,7 @@
             "text_role": "study"
           },
           {
-            "text": "起首か不变が",
+            "text": "开头仍读か",
             "detail": "常抑制连浊"
           },
           {
@@ -4128,7 +4267,43 @@
             "detail": "所在的地点"
           }
         ],
-        "focus": 0
+        "focus": 0,
+        "illustration": {
+          "template": "places_enclosure",
+          "fields": {
+            "setting": "garden",
+            "place": {
+              "text": "庭",
+              "ruby": "にわ"
+            },
+            "subject": "木",
+            "particle": "に",
+            "sentence": [
+              {
+                "text": "庭",
+                "ruby": "にわ"
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "木",
+                "ruby": "き"
+              },
+              {
+                "text": "が",
+                "particle": true
+              },
+              {
+                "text": "ある",
+                "focus": true
+              },
+              "。"
+            ]
+          },
+          "description": "篱笆围住院子，树在院子里，定位点标树的位置。庭に木がある。"
+        }
       },
       "word:jmdict:1577980:いる:jmdict:1577980:sense:1": {
         "kind": "space",
@@ -4144,7 +4319,43 @@
             "detail": "所在的地点"
           }
         ],
-        "focus": 0
+        "focus": 0,
+        "illustration": {
+          "template": "places_enclosure",
+          "fields": {
+            "setting": "classroom",
+            "place": {
+              "text": "教室",
+              "ruby": "きょうしつ"
+            },
+            "subject": "先生",
+            "particle": "に",
+            "sentence": [
+              {
+                "text": "教室",
+                "ruby": "きょうしつ"
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "先生",
+                "ruby": "せんせい"
+              },
+              {
+                "text": "が",
+                "particle": true
+              },
+              {
+                "text": "いる",
+                "focus": true
+              },
+              "。"
+            ]
+          },
+          "description": "一位老师站在有课桌和黑板的教室里，定位点标他的位置。教室に先生がいる。"
+        }
       },
       "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1": {
         "kind": "scale",
@@ -4229,7 +4440,37 @@
           }
         ],
         "focus": 1,
-        "caption": "没有说明是谁把门打开。"
+        "caption": "没有说明是谁把门打开。",
+        "illustration": {
+          "template": "event-change",
+          "fields": {
+            "shape": "door",
+            "actor": false,
+            "closed": "门关着",
+            "opened": "门开了",
+            "views": [
+              {
+                "sentence": [
+                  {
+                    "text": "ドア"
+                  },
+                  {
+                    "text": "が",
+                    "particle": true
+                  },
+                  {
+                    "text": "開く",
+                    "ruby": "あく",
+                    "focus": true
+                  },
+                  "。"
+                ],
+                "label": "状态变化 · ドア是主语"
+              }
+            ]
+          },
+          "description": "「ドアが開く。」同一扇门从关着变为打开。ドアが是句子的主语，例句聚焦门的变化。"
+        }
       },
       "word:jmdict:1202450:あける:jmdict:1202450:sense:1": {
         "kind": "flow",
@@ -4247,7 +4488,39 @@
             "text": "窗开了"
           }
         ],
-        "focus": 1
+        "focus": 1,
+        "illustration": {
+          "template": "event-change",
+          "fields": {
+            "shape": "window",
+            "actor": true,
+            "closed": "窗关着",
+            "opened": "窗开了",
+            "views": [
+              {
+                "sentence": [
+                  {
+                    "text": "窓",
+                    "ruby": "まど",
+                    "omitted_subject": true
+                  },
+                  {
+                    "text": "を",
+                    "particle": true
+                  },
+                  {
+                    "text": "開ける",
+                    "ruby": "あける",
+                    "focus": true
+                  },
+                  "。"
+                ],
+                "label": "人为动作 · 窓是动作对象"
+              }
+            ]
+          },
+          "description": "「窓を開ける。」同一扇窗从关着到打开；箭头上的手表示有人把窗打开，窓を是动作对象。"
+        }
       },
       "word:jmdict:1436560:しまる:jmdict:1436560:sense:1": {
         "kind": "flow",
@@ -4464,7 +4737,95 @@
           }
         ],
         "focus": 0,
-        "caption": "借用后需要归还；本课不是收费出租。"
+        "caption": "借用后需要归还；本课不是收费出租。",
+        "illustration": {
+          "template": "event-transfer",
+          "fields": {
+            "people": [
+              {
+                "name": [
+                  {
+                    "text": "私",
+                    "ruby": "わたし"
+                  }
+                ],
+                "appearance": "self",
+                "particle": "",
+                "role": "借出的人",
+                "subject": true
+              },
+              {
+                "name": [
+                  {
+                    "text": "友達",
+                    "ruby": "ともだち"
+                  }
+                ],
+                "appearance": "friend",
+                "particle": "に",
+                "role": "借入的人",
+                "subject": false
+              }
+            ],
+            "object": {
+              "name": [
+                {
+                  "text": "本",
+                  "ruby": "ほん"
+                }
+              ],
+              "shape": "book",
+              "particle": "を",
+              "role": "借出的物品"
+            },
+            "verb": [
+              {
+                "text": "貸す",
+                "ruby": "かす",
+                "focus": true
+              }
+            ],
+            "direction": "书的去向",
+            "sentence": [
+              {
+                "text": "友達",
+                "ruby": "ともだち",
+                "omitted_subject": true,
+                "omitted_particle": "は"
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "本",
+                "ruby": "ほん"
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "貸す",
+                "ruby": "かす",
+                "focus": true
+              },
+              "。"
+            ],
+            "return_trip": {
+              "text": [
+                "あとで",
+                {
+                  "text": "返",
+                  "ruby": "かえ"
+                },
+                "す"
+              ],
+              "label": "以后归还"
+            }
+          },
+          "description": "「友達に本を貸す。」书沿箭头从我到朋友手里。友達に表示借入的人，本を跟着借出的书。「あとで返す」的反向虚线表示朋友以后要把书还给我。"
+        }
       },
       "word:jmdict:1323560:かりる:jmdict:1323560:sense:1": {
         "kind": "roles",
@@ -4487,7 +4848,95 @@
           }
         ],
         "focus": 1,
-        "caption": "借用后需要归还；本课不是收费租用。"
+        "caption": "借用后需要归还；本课不是收费租用。",
+        "illustration": {
+          "template": "event-transfer",
+          "fields": {
+            "people": [
+              {
+                "name": [
+                  {
+                    "text": "先生",
+                    "ruby": "せんせい"
+                  }
+                ],
+                "appearance": "adult",
+                "particle": "から",
+                "role": "借出的人",
+                "subject": false
+              },
+              {
+                "name": [
+                  {
+                    "text": "私",
+                    "ruby": "わたし"
+                  }
+                ],
+                "appearance": "self",
+                "particle": "",
+                "role": "借入的人",
+                "subject": true
+              }
+            ],
+            "object": {
+              "name": [
+                {
+                  "text": "辞書",
+                  "ruby": "じしょ"
+                }
+              ],
+              "shape": "dictionary",
+              "particle": "を",
+              "role": "借入的物品"
+            },
+            "verb": [
+              {
+                "text": "借りる",
+                "ruby": "かりる",
+                "focus": true
+              }
+            ],
+            "direction": "词典的去向",
+            "sentence": [
+              {
+                "text": "先生",
+                "ruby": "せんせい",
+                "omitted_subject": true,
+                "omitted_particle": "は"
+              },
+              {
+                "text": "から",
+                "particle": true
+              },
+              {
+                "text": "辞書",
+                "ruby": "じしょ"
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "借りる",
+                "ruby": "かりる",
+                "focus": true
+              },
+              "。"
+            ],
+            "return_trip": {
+              "text": [
+                "あとで",
+                {
+                  "text": "返",
+                  "ruby": "かえ"
+                },
+                "す"
+              ],
+              "label": "以后归还"
+            }
+          },
+          "description": "「先生から辞書を借りる。」词典沿箭头从老师到我。先生から表示借来的来源，辞書を随借来的词典。「あとで返す」的反向虚线表示我以后要把词典还给老师。"
+        }
       },
       "word:jmdict:1402730:おくる:jmdict:1402730:sense:1": {
         "kind": "roles",
@@ -4936,28 +5385,30 @@
         "label": "同一事物的不同状态",
         "nodes": [
           {
-            "text": "山的颜色",
-            "detail": "某个季节"
+            "text": "满山绿叶",
+            "detail": "夏天"
           },
           {
-            "text": "山的颜色",
-            "detail": "另一个季节"
+            "text": "满山红叶",
+            "detail": "秋天"
           }
         ],
-        "caption": "图示例句中的颜色变化，不规定变化速度或具体颜色。"
+        "caption": "山の色が変化する。季节变了，同一座山的颜色也变了。"
       },
       "word:jmdict:1483560:ひかく:jmdict:1483560:sense:1": {
         "kind": "contrast",
         "label": "放在一起比较",
         "nodes": [
           {
-            "text": "商品一"
+            "text": "铅笔一支",
+            "detail": "80 日元"
           },
           {
-            "text": "商品二"
+            "text": "圆珠笔一支",
+            "detail": "120 日元"
           }
         ],
-        "caption": "选同一标准比较，例如价格；不预先指定哪一个更好。"
+        "caption": "値段を比較する。这里比较的是价格。"
       },
       "word:jmdict:1307630:あね:jmdict:1307630:sense:1": {
         "kind": "scale",
@@ -7951,7 +8402,41 @@
             "text": "逆の道"
           }
         ],
-        "caption": "「逆の道」：与原来方向相反的路。"
+        "caption": "「逆の道」：与原来方向相反的路。",
+        "illustration": {
+          "template": "places_round_trip",
+          "fields": {
+            "places": [
+              "marker",
+              "marker"
+            ],
+            "labels": [
+              "出发点",
+              "目的地"
+            ],
+            "focus": "back",
+            "directions": [
+              "原来的方向",
+              "反向"
+            ],
+            "sentence": [
+              {
+                "text": "逆",
+                "ruby": "ぎゃく",
+                "focus": true
+              },
+              {
+                "text": "の",
+                "particle": true
+              },
+              {
+                "text": "道",
+                "ruby": "みち"
+              }
+            ]
+          },
+          "description": "原来的箭头从出发点指向目的地，下方高亮的箭头沿同样两个端点反向。逆の道。"
+        }
       },
       "word:jmdict:1295530:こまかい:jmdict:1295530:sense:2": {
         "kind": "contrast",
@@ -8332,26 +8817,65 @@
       },
       "word:jmdict:1601480:ひきあげる:jmdict:1601480:sense:1": {
         "kind": "route",
-        "label": "从水里拉到上面",
+        "label": "把水桶从井里提上来",
         "nodes": [
           {
-            "text": "川",
-            "detail": "来源：「川から」",
+            "text": "井戸",
+            "detail": "起点「井戸から」",
             "text_role": "study"
           },
           {
-            "text": "岸上",
-            "detail": "拉到的地方"
+            "text": "井口",
+            "detail": "提到井口上方"
           }
         ],
         "edges": [
           {
             "from": 0,
             "to": 1,
-            "text": "車を引き上げる"
+            "text": "バケツを引き上げる"
           }
         ],
-        "caption": "「川から車を引き上げる」：把车从河里拉上来。"
+        "caption": "「井戸から」说从哪里提，「バケツを」说提的是什么。",
+        "illustration": {
+          "template": "places_elevation",
+          "fields": {
+            "setting": "well",
+            "direction": "up",
+            "source": {
+              "text": "井戸",
+              "ruby": "いど"
+            },
+            "source_particle": "から",
+            "object": "バケツ",
+            "object_particle": "を",
+            "sentence": [
+              {
+                "text": "井戸",
+                "ruby": "いど",
+                "omitted_subject": true
+              },
+              {
+                "text": "から",
+                "particle": true,
+                "focus": true
+              },
+              "バケツ",
+              {
+                "text": "を",
+                "particle": true,
+                "focus": true
+              },
+              {
+                "text": "引き上げる",
+                "ruby": "ひきあげる",
+                "focus": true
+              },
+              "。"
+            ]
+          },
+          "description": "剖开的井壁围着井水，水下虚影和井口上方的实桶表示同一只桶在拉起前后的位置。拉绳悬着桶，箭头向上。「井戸から」的引线指井壁，「バケツを」的引线指实桶。井戸からバケツを引き上げる。"
+        }
       },
       "word:jmdict:1604800:むかう:jmdict:1604800:sense:2": {
         "kind": "route",
@@ -8400,7 +8924,41 @@
           }
         ],
         "focus": 1,
-        "caption": "经过的楼梯、坡道用「を」表示。"
+        "caption": "经过的楼梯、坡道用「を」表示。",
+        "illustration": {
+          "template": "places_elevation",
+          "fields": {
+            "setting": "mountain",
+            "direction": "up",
+            "slopes": [
+              {
+                "text": "上る",
+                "ruby": "のぼる"
+              },
+              {
+                "text": "下る",
+                "ruby": "くだる"
+              }
+            ],
+            "sentence": [
+              {
+                "text": "山",
+                "ruby": "やま",
+                "omitted_subject": true
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "上る",
+                "ruby": "のぼる",
+                "focus": true
+              }
+            ]
+          },
+          "description": "绿色实线箭头沿着山的左坡从山脚指向高处，右坡标出下行方向。山に上る。"
+        }
       },
       "word:jmdict:1485350:とびだす:jmdict:1485350:sense:1": {
         "kind": "route",
@@ -8495,7 +9053,45 @@
           }
         ],
         "focus": 0,
-        "caption": "「戻る」回到的是原处，不一定是家。"
+        "caption": "「戻る」回到的是原处，不一定是家。",
+        "illustration": {
+          "template": "places_round_trip",
+          "fields": {
+            "places": [
+              "office",
+              "marker"
+            ],
+            "labels": [
+              {
+                "text": "会社",
+                "ruby": "かいしゃ"
+              },
+              "外出的地方"
+            ],
+            "directions": [
+              "外出",
+              "回原处"
+            ],
+            "focus": "back",
+            "sentence": [
+              {
+                "text": "会社",
+                "ruby": "かいしゃ",
+                "omitted_subject": true
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "戻る",
+                "ruby": "もどる",
+                "focus": true
+              }
+            ]
+          },
+          "description": "从左边的公司出发到右边的地点。下方高亮的箭头从右边回到原来的公司。会社に戻る。"
+        }
       },
       "word:jmdict:1433030:とおる:jmdict:1433030:sense:1": {
         "kind": "route",
@@ -8728,7 +9324,41 @@
             "text": "山を下る"
           }
         ],
-        "caption": "「を」标出走过的山路；往上走用「上る」。"
+        "caption": "「を」标出走过的山路；往上走用「上る」。",
+        "illustration": {
+          "template": "places_elevation",
+          "fields": {
+            "setting": "mountain",
+            "direction": "down",
+            "slopes": [
+              {
+                "text": "上る",
+                "ruby": "のぼる"
+              },
+              {
+                "text": "下る",
+                "ruby": "くだる"
+              }
+            ],
+            "sentence": [
+              {
+                "text": "山",
+                "ruby": "やま",
+                "omitted_subject": true
+              },
+              {
+                "text": "を",
+                "particle": true
+              },
+              {
+                "text": "下る",
+                "ruby": "くだる",
+                "focus": true
+              }
+            ]
+          },
+          "description": "橙色实线箭头沿着山的右坡从高处指向右下方的山脚，左坡标出上行方向。山を下る。"
+        }
       },
       "word:jmdict:1169340:ひっこす:jmdict:1169340:sense:1": {
         "kind": "route",
@@ -8781,7 +9411,49 @@
             "text": "帰る"
           }
         ],
-        "caption": "「通う」包含去和回的反复，不是只去一次。"
+        "caption": "「通う」包含去和回的反复，不是只去一次。",
+        "illustration": {
+          "template": "places_round_trip",
+          "fields": {
+            "places": [
+              "house",
+              "school"
+            ],
+            "labels": [
+              {
+                "text": "家",
+                "ruby": "いえ"
+              },
+              {
+                "text": "学校",
+                "ruby": "がっこう"
+              }
+            ],
+            "directions": [
+              "去学校",
+              "回家"
+            ],
+            "focus": "both",
+            "repeat": true,
+            "sentence": [
+              {
+                "text": "学校",
+                "ruby": "がっこう",
+                "omitted_subject": true
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "通う",
+                "ruby": "かよう",
+                "focus": true
+              }
+            ]
+          },
+          "description": "左边是家，右边是学校。上方箭头指向学校，下方箭头指回家，小循环箭头表示来回反复。学校に通う。"
+        }
       },
       "word:jmdict:1451210:うごく:jmdict:1451210:sense:1": {
         "kind": "contrast",
@@ -10324,7 +10996,49 @@
         "relation": "beside",
         "action": "駅の隣に店があります",
         "focus": 0,
-        "caption": "「隣」是紧挨着的旁边，不是泛泛的附近。"
+        "caption": "「隣」是紧挨着的旁边，不是泛泛的附近。",
+        "illustration": {
+          "template": "places_neighborhood",
+          "fields": {
+            "focus": "adjacent",
+            "labels": [
+              "店",
+              "駅",
+              "病院"
+            ],
+            "adjacent": "隣",
+            "area": "近く",
+            "sentence": [
+              {
+                "text": "駅",
+                "ruby": "えき"
+              },
+              {
+                "text": "の",
+                "particle": true
+              },
+              {
+                "text": "隣",
+                "ruby": "となり",
+                "focus": true
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "店",
+                "ruby": "みせ"
+              },
+              {
+                "text": "が",
+                "particle": true
+              },
+              "あります。"
+            ]
+          },
+          "description": "「駅」牌下有站台、列车和轨道。车站左边紧挨着商店，括号把这两座建筑配对。医院在附近范围里。駅の隣に店があります。"
+        }
       },
       "word:jmdict:1171010:みぎ:jmdict:1171010:sense:1": {
         "kind": "scale",
@@ -10396,7 +11110,49 @@
         "relation": "near",
         "action": "駅の近くに病院があります",
         "focus": 0,
-        "caption": "「駅の近く」：车站附近，不一定紧挨着。"
+        "caption": "「駅の近く」：车站附近，不一定紧挨着。",
+        "illustration": {
+          "template": "places_neighborhood",
+          "fields": {
+            "focus": "area",
+            "labels": [
+              "店",
+              "駅",
+              "病院"
+            ],
+            "adjacent": "隣",
+            "area": "近く",
+            "sentence": [
+              {
+                "text": "駅",
+                "ruby": "えき"
+              },
+              {
+                "text": "の",
+                "particle": true
+              },
+              {
+                "text": "近く",
+                "ruby": "ちかく",
+                "focus": true
+              },
+              {
+                "text": "に",
+                "particle": true
+              },
+              {
+                "text": "病院",
+                "ruby": "びょういん"
+              },
+              {
+                "text": "が",
+                "particle": true
+              },
+              "あります。"
+            ]
+          },
+          "description": "「駅」牌下有站台、列车和轨道。车站左边紧挨着商店，右边隔着一栋楼是医院。色块把商店、车站和医院都圈在附近。駅の近くに病院があります。"
+        }
       },
       "word:jmdict:1332650:あき:jmdict:1332650:sense:1": {
         "kind": "flow",
@@ -10448,7 +11204,48 @@
         ],
         "relation": "deixis",
         "focus": 1,
-        "caption": "「私もそう思います」：我也那么想。"
+        "caption": "「私もそう思います」：我也那么想。",
+        "illustration": {
+          "template": "places_reference",
+          "fields": {
+            "kind": "response",
+            "source": "朋友的看法",
+            "reply": "我的回应",
+            "prompt": [
+              "この",
+              {
+                "text": "本",
+                "ruby": "ほん"
+              },
+              "、いいです",
+              {
+                "text": "ね",
+                "particle": true
+              },
+              "。"
+            ],
+            "sentence": [
+              {
+                "text": "私",
+                "ruby": "わたし"
+              },
+              {
+                "text": "も",
+                "particle": true
+              },
+              {
+                "text": "そう",
+                "focus": true
+              },
+              {
+                "text": "思います",
+                "ruby": "おもいます"
+              },
+              "。"
+            ]
+          },
+          "description": "朋友说「この本、いいですね。」我回答「私もそう思います。」そう回指朋友刚才的看法。"
+        }
       },
       "word:jmdict:1004310:こう:jmdict:1004310:sense:1": {
         "kind": "space",
@@ -10472,7 +11269,27 @@
         ],
         "relation": "deixis",
         "focus": 0,
-        "caption": "「こう書きます」：一边示范一边说“这样写”。"
+        "caption": "「こう書きます」：一边示范一边说“这样写”。",
+        "illustration": {
+          "template": "places_reference",
+          "fields": {
+            "kind": "writing",
+            "source": "正在示范的写法",
+            "sentence": [
+              {
+                "text": "こう",
+                "focus": true,
+                "omitted_subject": true
+              },
+              {
+                "text": "書きます",
+                "ruby": "かきます"
+              },
+              "。"
+            ]
+          },
+          "description": "笔在纸上示范写法。こう書きます。こう指正在示范的做法。"
+        }
       },
       "word:jmdict:2085080:ああ:jmdict:2085080:sense:1": {
         "kind": "space",
@@ -10496,11 +11313,28 @@
         ],
         "relation": "deixis",
         "focus": 2,
-        "caption": "「ああなりたい」：想变成那样。"
+        "caption": "「ああなりたい」：想变成那样。",
+        "illustration": {
+          "template": "places_reference",
+          "fields": {
+            "kind": "model",
+            "source": "两人都知道的榜样",
+            "sentence": [
+              {
+                "text": "ああ",
+                "focus": true,
+                "omitted_subject": true,
+                "omitted_particle": "は"
+              },
+              "なりたい。"
+            ]
+          },
+          "description": "两人的箭头同时指向两人熟知的榜样。ああなりたい。ああ指那位榜样的样子。"
+        }
       },
       "word:jmdict:1004880:こんな:jmdict:1004880:sense:1": {
         "kind": "space",
-        "label": "像这样的一类东西",
+        "label": "こんな服 · 我这边展示的这类衣服",
         "nodes": [
           {
             "text": "こんな服",
@@ -10520,11 +11354,43 @@
         ],
         "relation": "deixis",
         "focus": 0,
-        "caption": "「こんな服」指这一类，不是眼前这一件；后面直接接名词。"
+        "caption": "我拿身边的衣服给你看。「この服」指这件，「こんな服」说的是这一类。",
+        "illustration": {
+          "template": "places_types",
+          "fields": {
+            "labels": [
+              "こんな服",
+              "そんな服",
+              "あんな服"
+            ],
+            "hints": [
+              "我手边",
+              "你手边",
+              "离我俩都远"
+            ],
+            "people": [
+              "我",
+              "你"
+            ],
+            "focus": 0,
+            "hint": "同款上衣，换个位置来指",
+            "sentence": [
+              {
+                "text": "こんな",
+                "focus": true
+              },
+              {
+                "text": "服",
+                "ruby": "ふく"
+              }
+            ]
+          },
+          "description": "服装店里，我身边、你身边和远处的衣架上挂着同款上衣。我用手边的上衣作示范，「こんな服」指像这样的一类衣服。"
+        }
       },
       "word:jmdict:1007130:そんな:jmdict:1007130:sense:1": {
         "kind": "space",
-        "label": "像那样的一类东西",
+        "label": "そんな服 · 你那边的那类衣服",
         "nodes": [
           {
             "text": "こんな服",
@@ -10544,11 +11410,43 @@
         ],
         "relation": "deixis",
         "focus": 1,
-        "caption": "也指对方刚说过的那类事；口语里常带惊讶。"
+        "caption": "你说起你那边的衣服，我就能用「そんな服」接着说你描述的那一类。",
+        "illustration": {
+          "template": "places_types",
+          "fields": {
+            "labels": [
+              "こんな服",
+              "そんな服",
+              "あんな服"
+            ],
+            "hints": [
+              "我手边",
+              "你手边",
+              "离我俩都远"
+            ],
+            "people": [
+              "我",
+              "你"
+            ],
+            "focus": 1,
+            "hint": "同款上衣，换个位置来指",
+            "sentence": [
+              {
+                "text": "そんな",
+                "focus": true
+              },
+              {
+                "text": "服",
+                "ruby": "ふく"
+              }
+            ]
+          },
+          "description": "服装店里，我身边、你身边和远处的衣架上挂着同款上衣。我指着你身边的衣架说「そんな服」，指像你那边展示的那类衣服。"
+        }
       },
       "word:jmdict:1000590:あんな:jmdict:1000590:sense:1": {
         "kind": "space",
-        "label": "像那样的一类东西",
+        "label": "あんな服 · 远处那样的衣服",
         "nodes": [
           {
             "text": "こんな服",
@@ -10568,7 +11466,39 @@
         ],
         "relation": "deixis",
         "focus": 2,
-        "caption": "也指双方都知道的人和事，常带感叹或评价。"
+        "caption": "看远处那排衣服。用「あんな」说像那样的一类，也可以指双方记得的样子。",
+        "illustration": {
+          "template": "places_types",
+          "fields": {
+            "labels": [
+              "こんな服",
+              "そんな服",
+              "あんな服"
+            ],
+            "hints": [
+              "我手边",
+              "你手边",
+              "离我俩都远"
+            ],
+            "people": [
+              "我",
+              "你"
+            ],
+            "focus": 2,
+            "hint": "同款上衣，换个位置来指",
+            "sentence": [
+              {
+                "text": "あんな",
+                "focus": true
+              },
+              {
+                "text": "服",
+                "ruby": "ふく"
+              }
+            ]
+          },
+          "description": "服装店里，我身边、你身边和远处的衣架上挂着同款上衣。「あんな服」指像远处衣架上那样的一类衣服。"
+        }
       },
       "word:jmdict:1004500:こちら:jmdict:1004500:sense:1": {
         "kind": "space",
@@ -10592,7 +11522,41 @@
         ],
         "relation": "deixis",
         "focus": 0,
-        "caption": "「こちら」是「ここ」的礼貌说法：「教室はこちらです」。"
+        "caption": "「こちら」是「ここ」的礼貌说法：「教室はこちらです」。",
+        "illustration": {
+          "template": "places_deixis",
+          "fields": {
+            "object": "place",
+            "speaker": "我在说话",
+            "labels": [
+              "こちら",
+              "そちら",
+              "あちら"
+            ],
+            "hints": [
+              "我这边",
+              "你那边",
+              "离双方都远"
+            ],
+            "focus": 0,
+            "sentence": [
+              {
+                "text": "教室",
+                "ruby": "きょうしつ"
+              },
+              {
+                "text": "は",
+                "particle": true
+              },
+              {
+                "text": "こちら",
+                "focus": true
+              },
+              "です。"
+            ]
+          },
+          "description": "说话者在前景，听者在路的中段，小屋在远处。高亮说话者一侧的こちら。教室はこちらです。"
+        }
       },
       "word:jmdict:1006780:そちら:jmdict:1006780:sense:1": {
         "kind": "space",
@@ -10616,7 +11580,26 @@
         ],
         "relation": "deixis",
         "focus": 1,
-        "caption": "「そちら」是「そこ」的礼貌说法，打电话时也指对方。"
+        "caption": "「そちら」是「そこ」的礼貌说法，打电话时也指对方。",
+        "illustration": {
+          "template": "places_deixis",
+          "fields": {
+            "object": "place",
+            "speaker": "我在说话",
+            "labels": [
+              "こちら",
+              "そちら",
+              "あちら"
+            ],
+            "hints": [
+              "我这边",
+              "你那边",
+              "离双方都远"
+            ],
+            "focus": 1
+          },
+          "description": "说话者在前景，听者在路的中段，小屋在远处。高亮听者一侧的「そちら」。"
+        }
       },
       "word:jmdict:1483185:あちら:jmdict:1483185:sense:1": {
         "kind": "space",
@@ -10640,7 +11623,41 @@
         ],
         "relation": "deixis",
         "focus": 2,
-        "caption": "「あちら」是「あそこ」的礼貌说法：「駅はあちらです」。"
+        "caption": "「あちら」是「あそこ」的礼貌说法：「駅はあちらです」。",
+        "illustration": {
+          "template": "places_deixis",
+          "fields": {
+            "object": "place",
+            "speaker": "我在说话",
+            "labels": [
+              "こちら",
+              "そちら",
+              "あちら"
+            ],
+            "hints": [
+              "我这边",
+              "你那边",
+              "离双方都远"
+            ],
+            "focus": 2,
+            "sentence": [
+              {
+                "text": "駅",
+                "ruby": "えき"
+              },
+              {
+                "text": "は",
+                "particle": true
+              },
+              {
+                "text": "あちら",
+                "focus": true
+              },
+              "です。"
+            ]
+          },
+          "description": "说话者在前景，听者在路的中段，小屋在远处。高亮离两人都远的あちら。駅はあちらです。"
+        }
       },
       "word:jmdict:1579130:ことし:jmdict:1579130:sense:1": {
         "kind": "timeline",

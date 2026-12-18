@@ -591,6 +591,54 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "A：昨日、駅の店でこの新しい鞄を買いましたよ。\nB：（　）！",
+              "task": "朋友给你看他昨天新买的包。你是 B，选出称赞对方的自然表达。",
+              "answer": "いいですね",
+              "choices": [
+                "いいですね",
+                "いいですよ",
+                "わかりました",
+                "大丈夫ですか"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：昨日、駅の店でこの新しい鞄を買いましたよ。\nB：いいですね！\nA：我昨天在车站商店买了这个新包哦。 B：真不错呢！\n看到朋友展示新物品，用带共鸣语气的「いいですね」称赞“真好呀、不错呢”（注意区分表示许可的「いいですよ」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:ed342ded9f516031773260c325a1425d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:daijoubu_desu_ka",
+                  "grammar:expression:ii_desu_yo",
+                  "grammar:expression:wakarimashita",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clothes_shopping"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -806,6 +854,57 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "A：日曜日は、電車で公園へ行きませんか。\nB：（　）。行きましょう！",
+              "task": "补全句子：好啊（赞同对方的邀约提议，礼貌体）",
+              "answer": "いいですね",
+              "accepted_answers": [
+                "いいですね",
+                "はい、いいですね",
+                "ええ、いいですね"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：日曜日は、電車で公園へ行きませんか。\nB：いいですね。行きましょう！\nA：周日要不要坐电车去公园呀？ B：好啊，我们去吧！\n对方用「〜ませんか」发出共同行动的邀约，觉得主意很棒、欣然赞同时说「いいですね」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:2d258adfaf8543203d0a895b5d91920f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:invitation:masenka",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:ii_desu_ne"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "office_daily"
+              }
             }
           ],
           "grammar_reorder": [
@@ -988,6 +1087,15 @@
           },
           "5704b42bebbe011de16396e428cfd0531c11cbb0975de85837f926faf7dc7a06": {
             "background_glosses": []
+          },
+          "99c768df571d2f444e5b4cab2b44bb3a5dcdb095bde89bbdefdc5425db8aa650": {
+            "background_glosses": [],
+            "option_notes": {
+              "いいですね": "带终助词「ね」表达共鸣与赞美，看到朋友展示新买的包时夸赞“真不错呢！”。",
+              "いいですよ": "带「よ」表示批准或许可对方的请求（“可以啊、没问题”），不能用来夸奖别人已经买好的包。",
+              "わかりました": "意为“明白了、遵命”，用于听懂说明或接受指示，不用于称赞物品。",
+              "大丈夫ですか": "意为“您没事吧？”，用于关心受伤或身体不适的人，接在展示新包后面不合常理。"
+            }
           }
         },
         "history": {

@@ -378,6 +378,113 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：ここが私の家です。さあ、部屋に入りましょう。\nB：ありがとうございます。（　）。",
+              "task": "用假名补全句子：打扰了（受邀迈进别人家门、进入房间时）",
+              "answer": "おじゃまします",
+              "accepted_answers": [
+                "おじゃまします",
+                "お邪魔します"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ここが私の家です。さあ、部屋に入りましょう。\nB：ありがとうございます。おじゃまします。\nA：这里就是我家。来，我们进屋吧。 B：谢谢，打扰了。\n主人招呼进屋、自己迈进他人家门或房间时，礼貌地说「おじゃまします」（汉字写作「お邪魔します」）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:0837f6b276a7f42161ec48430db938a9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 38,
+                    "end": 41,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1005110:さあ:jmdict:1005110:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:ojama_shimasu"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "A：こちらが兄の家の入口です。さあ、一緒に中へ入りましょう。\nB：はい、（　）。",
+              "task": "用假名补全句子：打扰了（从门口走进朋友哥哥家里时）",
+              "answer": "おじゃまします",
+              "accepted_answers": [
+                "おじゃまします",
+                "お邪魔します"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：こちらが兄の家の入口です。さあ、一緒に中へ入りましょう。\nB：はい、おじゃまします。\nA：这边是我哥哥家的入口。来，一起进屋吧。 B：好，打扰了。\n踏入朋友或亲友家门往屋里走时，说「おじゃまします」表示“打扰了”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:f7fc9f26cf51903ad61e81d82efe09c0",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 36,
+                    "end": 39,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:invitation:mashou",
+                  "grammar:location:relative",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                  "word:jmdict:1005110:さあ:jmdict:1005110:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1582820:いりぐち:jmdict:1582820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:ojama_shimasu"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_meaning": [
@@ -1046,6 +1153,54 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：ケンさん、よく来ましたね。どうぞ、部屋に入ってください。\nB：ありがとうございます。（　）。",
+              "task": "去朋友家做客，主人开门请你进房间。你是小健，选出进门时最得体的一句。",
+              "answer": "お邪魔します",
+              "choices": [
+                "お邪魔します",
+                "お邪魔しました",
+                "お帰りなさい",
+                "いってらっしゃい"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：ケンさん、よく来ましたね。どうぞ、部屋に入ってください。\nB：ありがとうございます。お邪魔します。\nA：小健，欢迎你来呀，请进屋吧。 B：谢谢，打扰了。\n受邀迈入别人家或房间时说「お邪魔します」；注意与离开告辞时的过去形「お邪魔しました」区分。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:e8eb74068bff107a31b0481b304c5338",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 44,
+                    "end": 47,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:expression:ojama_shimashita",
+                  "grammar:particle_ni:destination",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1001740:おかえりなさい:jmdict:1001740:sense:1",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2",
+                  "word:jmdict:1323500:じゃま:jmdict:1323500:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:2088750:いってらっしゃい:jmdict:2088750:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ]
         },
@@ -1167,6 +1322,15 @@
           },
           "08cb90b0c1c58267931ea88d20ebbd5b8060bb89b37a8223bb352a23c6bf7726": {
             "background_glosses": []
+          },
+          "5299e159694c3f9672f66645158c420628ccb82be938a5dcfb2ab40a7ac44d9d": {
+            "background_glosses": [],
+            "option_notes": {
+              "お邪魔します": "主人说「どうぞ、部屋に入ってください」请你进屋，迈步进入他人房间时说现在形「お邪魔します」。",
+              "お邪魔しました": "过去形「お邪魔しました」只能在做客结束、准备离开别人家时使用，刚进门不能用过去形。",
+              "お帰りなさい": "意为“欢迎回来”，是家里人迎接自家人回家时说的话，做客进门不能说。",
+              "いってらっしゃい": "意为“路上小心、慢走”，用于目送别人出门，与受邀进屋相反。"
+            }
           }
         },
         "history": {

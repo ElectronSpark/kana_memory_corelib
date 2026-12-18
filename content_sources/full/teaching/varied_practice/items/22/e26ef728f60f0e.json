@@ -1013,6 +1013,60 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "A：すみません、明日は学校が休みですよね。\nB：はい、明日は日曜日ですから休みですよ。",
+              "task": "A在句末使用复合终助词「よね」（而不是单用「よ」或单用「ね」）表达什么交际意图？",
+              "answer": "A先提出自己记忆中的判断“明天放假”，再向知情的B核实求确认（“……对吧？”）",
+              "choices": [
+                "A先提出自己记忆中的判断“明天放假”，再向知情的B核实求确认（“……对吧？”）",
+                "B完全不知道明天放假，A在单方面通知提醒B",
+                "A和B正在一起看着窗外的风景发出当场感叹",
+                "A在严厉命令B明天不许去学校"
+              ],
+              "feedback": "A：すみません、明日は学校が休みですよね。　B：はい、明日は日曜日ですから休みですよ。\nA：请问，明天学校放假对吧？　B：是的，明天是周日所以放假哦。\n完美展示三分对比：A拿记忆求证用「よね」，B单向告知确定答复用「よ」，双方当场共感用「ね」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f280ec0b0dc15e1d92d3b8807d9691f0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 20,
+                    "quote": "よね"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:ne"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "option_notes": {
+                "A先提出自己记忆中的判断“明天放假”，再向知情的B核实求确认（“……对吧？”）": "「よ」亮出说话人自己的认知判断，「ね」向听话人征求核实与认同，合起来即“我记得明天放假，对吧？”。",
+                "B完全不知道明天放假，A在单方面通知提醒B": "单方面告知不知情的对方只用「よ」（如B回答里的「休みですよ」），不能加「ね」。",
+                "A和B正在一起看着窗外的风景发出当场感叹": "双方同步体验到的眼前感受（如「いい天気ですね」）直接单用「ね」。",
+                "A在严厉命令B明天不许去学校": "「休みですよね」是礼貌核实日程，毫无命令语气。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2736,6 +2790,104 @@
                 "opens_after_reviews": 6,
                 "scenario_id": "sightseeing"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "すみません、このバスは駅へ行きます（　）。",
+              "task": "上车前想按自己的印象向司机确认“这趟公交去车站对吧？”，应选哪个句末形式？",
+              "answer": "よね",
+              "choices": [
+                "よね",
+                "よ",
+                "ぞ",
+                "な"
+              ],
+              "feedback": "すみません、このバスは駅へ行きますよね。\n劳驾请问，这趟公交车是去车站的对吧？\n向更知情的人核实自己的记忆或判断时，千万不要单用「よ」（会变成教训对方），要用「よね」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:2c93af419eaefbba7ad04ec3afc64ef9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:ne"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "よね": "自己以为这趟车去车站，但需向最知情的司机求证确认，用「行きますよね」最自然得体。",
+                "よ": "单用「行きますよ」变成乘客反过来通知教育司机“这趟车去车站哦”，语境完全颠倒失礼！",
+                "ぞ": "是男性粗犷断言或自言自语，对司机提问使用严重失礼且不表求确认。",
+                "な": "「ます＋な」在口语中有时类似轻微命令或老派感叹，不是礼貌求证。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "あのう、あなたは田中さんの友達です（　）。",
+              "task": "说话人提出自己的推断并向对方求确认（“你是田中的朋友对吧？”），填入两个假名的复合终助词。",
+              "answer": "よね",
+              "choices": [],
+              "feedback": "あのう、あなたは田中さんの友達ですよね。\n请问，你是田中先生的朋友对吧？\n核实与对方本人相关的信息时，先以「よ」提出自己的印象，再以「ね」把确认权交给对方，语序固定为「よね」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b3dc36db0ae4db9d1f73fb8015800f76",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:ne"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "social_greeting"
+              },
+              "accepted_answers": [
+                "よね"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -3742,6 +3894,57 @@
               },
               "hint": "星期六学校放假吧。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "明日は休みですよね。",
+              "choices": [
+                "明日",
+                "は",
+                "休みです",
+                "よね。"
+              ],
+              "feedback": "明日は休みですよね。\n明天是休息日，对吧？\n句末接复合终助词「よね」，向对方核实自己记得的日程安排。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c9aebb74f194a4a77aef48047b652786",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:ne"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_chat"
+              },
+              "accepted_answers": [
+                "明日は休みですよね。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "明天是休息日，对吧？"
             }
           ],
           "grammar_transform": [
@@ -4080,6 +4283,57 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "すみません、これはあなたの傘ですよ。",
+              "task": "捡到伞的人并不百分之百确定，想向失主本人核实“请问这是您的伞对吧？”，请把句末终助词改得自然得体。",
+              "answer": "すみません、これはあなたの傘ですよね。",
+              "choices": [
+                "すみません、これはあなたの傘ですよね。",
+                "すみません、これはあなたの傘ですぞ。",
+                "すみません、これはあなたの傘ですねよ。",
+                "すみません、これはあなたの傘ですな。"
+              ],
+              "feedback": "すみません、これはあなたの傘ですよね。\n打扰一下，这是您的伞对吧？\n如果对方根本没发现伞掉了、你确定是他的伞并提醒他“您的伞在这儿哦”，才用「あなたの傘ですよ」；向对方求证“是您的伞对吧？”要用「傘ですよね」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:e0c05c0f10f6e35e8789dd1be4cd6dc3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "quote": "傘ですよ。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:ne"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "social_communication"
+              },
+              "option_notes": {
+                "すみません、これはあなたの傘ですよね。": "失主本人最清楚是不是自己的伞，说话人提出推测并请对方确认，用「傘ですよね」最恰当。",
+                "すみません、これはあなたの傘ですぞ。": "「ですぞ」生硬失礼，且不用于向对方核实求证。",
+                "すみません、これはあなたの傘ですねよ。": "日语没有「ねよ」这种排列，必须说「よね」。",
+                "すみません、これはあなたの傘ですな。": "「ですな」是老派感叹腔调，不用于日常礼貌询问确认。"
               }
             }
           ],
@@ -4776,6 +5030,33 @@
               "ですね": "（给对方看照片）A：这是我昨天去的山（句意：B：わあ、きれいな山ですね。）。",
               "ますね": "中的「ます」只能接在动词连用形后，不能接在名词「山」后。",
               "なね": "是错误接法，名词后面不能接「な」结句。"
+            }
+          },
+          "46b7e896858ec6dd4ab3c02e2377468ec2b1ea49de6a7fd4bb0633fe89ca987e": {
+            "background_glosses": [],
+            "option_notes": {
+              "A先提出自己记忆中的判断“明天放假”，再向知情的B核实求确认（“……对吧？”）": "「よ」亮出说话人自己的认知判断，「ね」向听话人征求核实与认同，合起来即“我记得明天放假，对吧？”。",
+              "B完全不知道明天放假，A在单方面通知提醒B": "单方面告知不知情的对方只用「よ」（如B回答里的「休みですよ」），不能加「ね」。",
+              "A和B正在一起看着窗外的风景发出当场感叹": "双方同步体验到的眼前感受（如「いい天気ですね」）直接单用「ね」。",
+              "A在严厉命令B明天不许去学校": "「休みですよね」是礼貌核实日程，毫无命令语气。"
+            }
+          },
+          "2ab6118ec2037e39ba9cfdcfc79a24ef14ec46ee9ea48ece50ff5caaa85648b6": {
+            "background_glosses": [],
+            "option_notes": {
+              "よね": "自己以为这趟车去车站，但需向最知情的司机求证确认，用「行きますよね」最自然得体。",
+              "よ": "单用「行きますよ」变成乘客反过来通知教育司机“这趟车去车站哦”，语境完全颠倒失礼！",
+              "ぞ": "是男性粗犷断言或自言自语，对司机提问使用严重失礼且不表求确认。",
+              "な": "「ます＋な」在口语中有时类似轻微命令或老派感叹，不是礼貌求证。"
+            }
+          },
+          "07a35328363933b2f7e9b3ea2bba1382e1e918542b915646f0426e43d12f1581": {
+            "background_glosses": [],
+            "option_notes": {
+              "すみません、これはあなたの傘ですよね。": "失主本人最清楚是不是自己的伞，说话人提出推测并请对方确认，用「傘ですよね」最恰当。",
+              "すみません、これはあなたの傘ですぞ。": "「ですぞ」生硬失礼，且不用于向对方核实求证。",
+              "すみません、これはあなたの傘ですねよ。": "日语没有「ねよ」这种排列，必须说「よね」。",
+              "すみません、これはあなたの傘ですな。": "「ですな」是老派感叹腔调，不用于日常礼貌询问确认。"
             }
           }
         },

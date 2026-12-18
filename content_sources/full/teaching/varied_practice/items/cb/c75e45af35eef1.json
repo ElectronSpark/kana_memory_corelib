@@ -303,6 +303,115 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "A：田中さん、おはようございます。これ、田中さんの傘です。（　）。\nB：おはようございます。いえいえ、どういたしまして。",
+              "task": "补全句子：昨天谢谢您了（第二天归还昨天借的伞并致谢）",
+              "answer": "昨日はありがとうございました",
+              "accepted_answers": [
+                "昨日はありがとうございました",
+                "昨日はどうもありがとうございました",
+                "きのうはどうもありがとうございました",
+                "きのうはありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：田中さん、おはようございます。これ、田中さんの傘です。昨日はありがとうございました。\nB：おはようございます。いえいえ、どういたしまして。\nA：田中先生，早上好。这是您的伞，昨天谢谢您了。 B：早上好，哪里哪里，不客气。\n第二天早上归还昨天借用的物品，对昨天已经结束的帮助致谢时说「昨日はありがとうございました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:6910a549afdeaf19f62cc6533ee0588f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 32,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:expression:ieie",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002340:おはようございます:jmdict:1002340:sense:1",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1009030:どういたしまして:jmdict:1009030:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:arigatou_gozaimashita"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "先生：ケンさんの鍵はあそこにありました。これです。\nケン：はい、私の鍵です！（　）。失礼します。",
+              "task": "补全句子：谢谢您了（帮忙找回物品已结束、告辞离开时用过去形道谢）",
+              "answer": "ありがとうございました",
+              "accepted_answers": [
+                "ありがとうございました",
+                "どうもありがとうございました",
+                "先生、ありがとうございました",
+                "先生、どうもありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生：ケンさんの鍵はあそこにありました。これです。\nケン：はい、私の鍵です！ありがとうございました。失礼します。\n老师：小健的钥匙刚才在那边，给。 小健：对，是我的钥匙！谢谢您了，那我告辞了。\n对方的帮助已经完成、自己准备告辞离开时，用过去形「ありがとうございました」致谢。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:bc6977a0f6a7f50111079f8462457a75",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 38,
+                    "end": 41,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:2276200:しつれいします:jmdict:2276200:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:arigatou_gozaimashita"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              }
             }
           ],
           "grammar_meaning": [
@@ -915,6 +1024,52 @@
                 "background_ids": [],
                 "reviewed": true,
                 "scenario_id": "lost_and_found"
+              }
+            },
+            {
+              "prompt": "先生：もう五時です。今日の日本語はここまでです。\n学生：先生、（　）。さようなら。",
+              "task": "补全句子：谢谢您了（一节课全部结束向老师道谢）",
+              "answer": "ありがとうございました",
+              "accepted_answers": [
+                "ありがとうございました",
+                "どうもありがとうございました",
+                "今日はありがとうございました",
+                "きょうはありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生：もう五時です。今日の日本語はここまでです。\n学生：先生、ありがとうございました。さようなら。\n老师：已经五点了，今天的日语课就到这里。 学生：老师，谢谢您了，再见。\n课程或辅导结束后向老师道谢并告别，用过去形「ありがとうございました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:3609fbb25eec2df65d52be5213a5b014",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 31,
+                    "end": 34,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1268060:ご:jmdict:1268060:sense:1",
+                  "word:jmdict:1291050:さようなら:jmdict:1291050:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
               }
             }
           ]

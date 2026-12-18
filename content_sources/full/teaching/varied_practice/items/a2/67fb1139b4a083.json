@@ -139,6 +139,164 @@
                 "scenario_id": "tc_formal_oniisan",
                 "opens_after_reviews": 2
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "父、もう晩ご飯を食べた？",
+              "task": "在家里当面问爸爸吃过晚饭没有，句中标出部分不符合家庭内部称呼规则。请选择修改正确的完整句子。",
+              "answer": "お父さん、もう晩ご飯を食べた？",
+              "choices": [
+                "お父さん、もう晩ご飯を食べた？",
+                "ご両親、もう晩ご飯を食べた？",
+                "私の父さん、もう晩ご飯を食べた？",
+                "兄、もう晩ご飯を食べた？"
+              ],
+              "feedback": "お父さん、もう晩ご飯を食べた？\n爸，已经吃过晚饭了吗？\n「父（ちち）」专用于向外人提及自家父亲；在家里当面喊爸爸必须用「お父さん」等称呼。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:1f5997edb0e4fca07e67eb2be49c03e2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 1,
+                    "quote": "父"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:ta",
+                  "word:jmdict:1002590:おとうさん:jmdict:1002590:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1601340:ばんごはん:jmdict:1601340:sense:1",
+                  "word:jmdict:1602710:りょうしん:jmdict:1602710:sense:1",
+                  "word:jmdict:1610490:とうさん:jmdict:1610490:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "お父さん、もう晩ご飯を食べた？": "在家里当面跟爸爸说话须用「お父さん」（或亲昵形「父さん」），绝不当面喊「父」。",
+                "ご両親、もう晩ご飯を食べた？": "「ご両親」只用于尊称别人的父母，不能在家里当面叫自己的爸爸。",
+                "私の父さん、もう晩ご飯を食べた？": "当面叫人时不能在前面加「私の」，说法生硬不自然。",
+                "兄、もう晩ご飯を食べた？": "在家里对哥哥同样不能当面直呼「兄」，且改变了称呼对象。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生、私の父さんは会社で働いています。",
+              "task": "向学校老师正式介绍自己的父亲时，标出部分混用了家庭亲昵称呼。请选择修改得体的完整句子。",
+              "answer": "先生、私の父は会社で働いています。",
+              "choices": [
+                "先生、私の父は会社で働いています。",
+                "先生、私のお父さんは会社で働いています。",
+                "先生、ご家族の父は会社で働いています。",
+                "先生、あなたの父は会社で働いています。"
+              ],
+              "feedback": "先生、私の父は会社で働いています。\n老师，我父亲在公司工作。\n「父さん」「お父さん」用于家庭内部或称呼他人父亲；向老师正式介绍自家父亲须改用「父（ちち）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:867880bcd60588957011c974f0a72638",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "quote": "私の父さん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:habit_iru",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002590:おとうさん:jmdict:1002590:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1610490:とうさん:jmdict:1610490:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "先生、私の父は会社で働いています。": "向老师等外人正式提及自家父亲（ウチ）时，应卸掉「さん」改用「私の父（ちち）」。",
+                "先生、私のお父さんは会社で働いています。": "正式向老师汇报时说「私のお父さん」仍带家庭内部敬称，不如「父」得体。",
+                "先生、ご家族の父は会社で働いています。": "「ご家族」指他人的家人，与「父」搭配自相矛盾。",
+                "先生、あなたの父は会社で働いています。": "既改变了人称，又错误地用「父」称呼别人的父亲，十分失礼。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "田中さんの母は学校の先生ですか。",
+              "task": "礼貌询问田中同学的母亲是不是老师时，标出部分误用了自谦词，非常失礼。请选择修改正确的完整句子。",
+              "answer": "田中さんのお母さんは学校の先生ですか。",
+              "choices": [
+                "田中さんのお母さんは学校の先生ですか。",
+                "田中さんの母さんは学校の先生ですか。",
+                "田中さんの姉は学校の先生ですか。",
+                "田中さんの家族は学校の先生ですか。"
+              ],
+              "feedback": "田中さんのお母さんは学校の先生ですか。\n田中同学的妈妈是学校老师吗？\n日常礼貌会话中，「母（はは）」用于向外人谦称或平实提及自己的母亲；当面礼貌询问对方的母亲时，应使用敬称「お母さん」，不说「田中さんの母」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:35ed0d4ebbe9e0c673327a021e905d4f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "田中さんの母"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1609470:かあさん:jmdict:1609470:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "田中さんのお母さんは学校の先生ですか。": "提及他人（ソト）的母亲必须加上完整敬称，说成「田中さんのお母さん」。",
+                "田中さんの母さんは学校の先生ですか。": "「母さん」省去了「お」，只用于家人内部亲昵呼唤，称别人母亲必须说「お母さん」。",
+                "田中さんの姉は学校の先生ですか。": "「姉」也是自谦词，指别人姐姐必须说「お姉さん」，且改变了亲属关系。",
+                "田中さんの家族は学校の先生ですか。": "提及别人家人也应加「ご」说「ご家族」，且语义不再特指母亲。"
+              }
             }
           ],
           "grammar_meaning": [
@@ -304,6 +462,390 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "gm_younger_name"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "お母さん、行ってきます。",
+              "task": "句中「お母さん」在这句话里属于哪种称呼用法？",
+              "answer": "出门时在家里当面称呼自己的母亲",
+              "choices": [
+                "出门时在家里当面称呼自己的母亲",
+                "向学校老师正式汇报自己母亲的工作",
+                "在家里当面呼唤自己妹妹的名字",
+                "在电话里向客户谦称自己的妻子"
+              ],
+              "feedback": "お母さん、行ってきます。\n妈，我出门了。\n在家里当面跟母亲说话必须用「お母さん」等称呼，绝不当面喊「母（はは）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c47ec7d0ddc495593059e5911e9aaf7a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "お母さん"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:2020140:いってきます:jmdict:2020140:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "出门时在家里当面称呼自己的母亲": "在家里当面对长辈打招呼时，必须用「お母さん」等敬称或亲昵称呼。",
+                "向学校老师正式汇报自己母亲的工作": "正式向外人提起自家母亲时，应卸掉敬称改用「母（はは）」。",
+                "在家里当面呼唤自己妹妹的名字": "对妹妹当面应直呼其名，「お母さん」专指母亲。",
+                "在电话里向客户谦称自己的妻子": "对外人提起自己的妻子一般用「妻（つま）」，不用「お母さん」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "お姉さん、ただいま。",
+              "task": "句中「お姉さん」在这句话里起什么作用？",
+              "answer": "回家时当面称呼自己的姐姐",
+              "choices": [
+                "回家时当面称呼自己的姐姐",
+                "向公司前辈正式介绍自己的姐姐",
+                "在家里当面叫自己的妹妹",
+                "向外人谦称自己的母亲"
+              ],
+              "feedback": "お姉さん、ただいま。\n姐，我回来了。\n在家里当面称呼哥哥姐姐要用「お兄さん」「お姉さん」，不能当面直呼「兄（あに）」「姉（あね）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:84b749f819604367e5764b69115170ca",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "お姉さん"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1001990:おねえさん:jmdict:1001990:sense:1",
+                  "word:jmdict:1538960:ただいま:jmdict:1538960:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "回家时当面称呼自己的姐姐": "在家庭内部对兄姐当面说话时，要用「お兄さん」「お姉さん」等称呼。",
+                "向公司前辈正式介绍自己的姐姐": "向外人正式介绍自家姐姐时，应卸掉敬称改用「姉（あね）」。",
+                "在家里当面叫自己的妹妹": "在家里对弟弟妹妹当面直接叫名字，不叫「お姉さん」也不叫「妹（いもうと）」。",
+                "向外人谦称自己的母亲": "对外人说自己的母亲用「母（はは）」，与「お姉さん」无关。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "花子、朝ご飯を食べるよ。",
+              "task": "姐姐在家里对妹妹花子说这句话，句首直呼「花子」体现了什么规则？",
+              "answer": "在家里对弟弟妹妹当面直接叫名字，不喊亲属词",
+              "choices": [
+                "在家里对弟弟妹妹当面直接叫名字，不喊亲属词",
+                "在家里对父母兄姐也可以一律直呼其名",
+                "向老师正式介绍妹妹时不能用「妹」，只能说名字",
+                "称呼别人家的妹妹时也必须省掉「さん」直呼其名"
+              ],
+              "feedback": "花子、朝ご飯を食べるよ。\n花子，要吃早饭咯。\n在家里对弟弟妹妹当面直接叫名字，绝不会像叫哥哥姐姐那样喊「弟（おとうと）」「妹（いもうと）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:1ddb774ea5287c192c1d24523b9ebddb",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "花子"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "在家里对弟弟妹妹当面直接叫名字，不喊亲属词": "日语家庭内部“上尊下名”：对弟妹当面直呼名字，绝不当面喊「弟」「妹」。",
+                "在家里对父母兄姐也可以一律直呼其名": "对父母兄姐等长辈必须用「お父さん」「お兄さん」等称呼，不能直呼其名。",
+                "向老师正式介绍妹妹时不能用「妹」，只能说名字": "向外人正式提起自家妹妹时恰恰要用「妹（いもうと）」。",
+                "称呼别人家的妹妹时也必须省掉「さん」直呼其名": "称呼或提起别人家的妹妹要用「妹さん」或「名字＋さん」，不能贸然直呼其名。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "もしもし、田中です。父は今うちにいません。",
+              "task": "句中用「父」而不用「お父さん」，原因是什么？",
+              "answer": "接外人电话时把自家父亲归为“内（ウチ）”，须卸掉敬称",
+              "choices": [
+                "接外人电话时把自家父亲归为“内（ウチ）”，须卸掉敬称",
+                "在电话里正在当面跟自己的父亲本人直接对话",
+                "礼貌询问打电话来的客人对方的父亲在不在家",
+                "表示说话人对自己的父亲非常生气、故意不客气"
+              ],
+              "feedback": "もしもし、田中です。父は今うちにいません。\n喂，我是田中。家父现在不在家。\n接听外人来电属于对外场合（ソト），提及自家人（ウチ）须改用「父（ちち）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:153d25f32b625688158e8e49d2db096d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 11,
+                    "quote": "父"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "接外人电话时把自家父亲归为“内（ウチ）”，须卸掉敬称": "面对外人（ソト）谈及自家人（ウチ）时，用不带敬称的「父（ちち）」才得体。",
+                "在电话里正在当面跟自己的父亲本人直接对话": "跟自己父亲本人通电话仍属当面称呼，必须叫「お父さん」，不能叫「父」。",
+                "礼貌询问打电话来的客人对方的父亲在不在家": "指代对方的父亲必须用敬称「お父さん」，不能用「父」。",
+                "表示说话人对自己的父亲非常生气、故意不客气": "「父」是日语正式对外提及自家父亲的标准中性谦称，毫无不敬之意。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "山田さんのご両親は京都に住んでいますか。",
+              "task": "句中「ご両親」在这句话里表达什么？",
+              "answer": "礼貌尊称对方或他人（ソト）的父母双亲",
+              "choices": [
+                "礼貌尊称对方或他人（ソト）的父母双亲",
+                "向山田先生正式介绍说话人自己的父母",
+                "在家里当面同时呼唤自己的爸爸和妈妈",
+                "特指山田先生家里的哥哥和姐姐两个人"
+              ],
+              "feedback": "山田さんのご両親は京都に住んでいますか。\n山田先生的父母住在京都吗？\n谈及自家的双亲用「両親（りょうしん）」，尊称他人家的双亲则加「ご」说成「ご両親（ごりょうしん）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:754de2a1ccfea77a141a155dd6cfd4f0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "ご両親"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1602710:りょうしん:jmdict:1602710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "礼貌尊称对方或他人（ソト）的父母双亲": "汉语音读词「両親（りょうしん）」前加接头词「ご」，专门用来礼貌称呼别人的父母。",
+                "向山田先生正式介绍说话人自己的父母": "对外提起自己的父母应去掉「ご」，直接说「両親（りょうしん）」。",
+                "在家里当面同时呼唤自己的爸爸和妈妈": "在家里当面叫父母说「お父さん、お母さん」，不喊「ご両親」。",
+                "特指山田先生家里的哥哥和姐姐两个人": "「ご両親」指父母双亲，不是兄姐。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "A：ご家族はお元気ですか。\nB：はい、家族はみんな元気です。",
+              "task": "对话中 A 说「ご家族」、B 回答「家族」，这一变化体现了什么？",
+              "answer": "问候别人家人加「ご」表敬，回答自家人去掉「ご」表内外有别",
+              "choices": [
+                "问候别人家人加「ご」表敬，回答自家人去掉「ご」表内外有别",
+                "B 为了节省时间随口省略了「ご」，在正式场合其实应该保留",
+                "「ご家族」指父母长辈，而「家族」只指弟弟妹妹等晚辈",
+                "只有提问句才能用「ご家族」，陈述句里一律不能加「ご」"
+              ],
+              "feedback": "A：ご家族はお元気ですか。\nB：はい、家族はみんな元気です。\nA：您家人都好吗？\nB：是的，我家人都很精神。\n日语依“内外（ウチ・ソト）”切换词形：称对方家人用「ご家族（ごかぞく）」，答自家人用「家族（かぞく）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:bb44d2fa88d1c449c33b5dde7a5bb862",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 5,
+                    "quote": "家族"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:ogenki_desu_ka",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "问候别人家人加「ご」表敬，回答自家人去掉「ご」表内外有别": "尊称对方家人（ソト）用「ご家族」，自称我方家人（ウチ）卸掉「ご」用「家族」。",
+                "B 为了节省时间随口省略了「ご」，在正式场合其实应该保留": "越是正式场合，说自家人越不能加「ご」，说成「私の家族」才合乎礼仪。",
+                "「ご家族」指父母长辈，而「家族」只指弟弟妹妹等晚辈": "两者词义都指全体家庭成员，差别纯粹在于“他人家”与“自己家”的内外视角。",
+                "只有提问句才能用「ご家族」，陈述句里一律不能加「ご」": "陈述句只要说的是别人家，例如「田中さんのご家族は優しいです」，同样要加「ご」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "店員：お兄さんも一緒に行きますか。\n私：いいえ、兄は会社に行きます。",
+              "task": "回答店员时，句中把店员说的「お兄さん」换成了「兄」，作用是什么？",
+              "answer": "面对店员等外人时，把自家哥哥按“内（ウチ）”处理而卸掉敬称",
+              "choices": [
+                "面对店员等外人时，把自家哥哥按“内（ウチ）”处理而卸掉敬称",
+                "纠正店员认错了人，说明那个人其实是弟弟而不是哥哥",
+                "在店里当面转过头去喊哥哥本人快点去公司上班",
+                "表示哥哥的年龄比店员小，所以必须改用平辈称呼"
+              ],
+              "feedback": "店員：お兄さんも一緒に行きますか。\n私：いいえ、兄は会社に行きます。\n店员：您哥哥也一起去吗？\n我：不，我哥哥去公司。\n外人问起你哥哥说「お兄さん」，你对外人答自家哥哥时要切换成「兄（あに）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:96d6107044a2eb190932c9ed5045157f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 5,
+                    "quote": "兄"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001830:おにいさん:jmdict:1001830:sense:1",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "面对店员等外人时，把自家哥哥按“内（ウチ）”处理而卸掉敬称": "店员是外人（ソト），礼貌称呼顾客的哥哥为「お兄さん」；顾客对外人提自家哥哥则切换为「兄」。",
+                "纠正店员认错了人，说明那个人其实是弟弟而不是哥哥": "「お兄さん」与「兄」指的都是同一个哥哥，只是内外立场不同。",
+                "在店里当面转过头去喊哥哥本人快点去公司上班": "如果转头跟哥哥本人说话，必须继续叫「お兄さん」，绝不能当面喊「兄」。",
+                "表示哥哥的年龄比店员小，所以必须改用平辈称呼": "内外称呼切换只看“是不是自家人对外人说”，与哥哥和店员谁年纪大无关。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "A：奥さんは病院の先生ですか。\nB：はい、妻は医者です。",
+              "task": "对话中 A 用「奥さん」、B 用「妻」，体现了配偶称呼的什么分工？",
+              "answer": "尊称别人的妻子用「奥さん」，对外人提起自己的妻子用「妻」",
+              "choices": [
+                "尊称别人的妻子用「奥さん」，对外人提起自己的妻子用「妻」",
+                "「奥さん」只能称呼医生的配偶，普通职业的配偶都叫「妻」",
+                "在家里当面喊自己妻子时最常用「妻，おはよう」",
+                "对外人介绍自己丈夫时也可以直接用「奥さん」"
+              ],
+              "feedback": "A：奥さんは病院の先生ですか。\nB：はい、妻は医者です。\nA：尊夫人是医院的医生吗？\nB：是的，我妻子是医生。\n提及他人妻子用敬称「奥（おく）さん」，向外人介绍自己妻子则用中性谦称「妻（つま）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:17452b99271b3610daceb0c3c130c73b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 22,
+                    "quote": "妻"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1",
+                  "word:jmdict:1179330:おくさん:jmdict:1179330:sense:1",
+                  "word:jmdict:1294330:つま:jmdict:1294330:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "尊称别人的妻子用「奥さん」，对外人提起自己的妻子用「妻」": "配偶称谓同样遵循内外有别：称他人夫人用「奥さん」，对外称自己妻子用「妻（つま）」。",
+                "「奥さん」只能称呼医生的配偶，普通职业的配偶都叫「妻」": "与职业无关，任何场合礼貌提及他人妻子都可用「奥さん」。",
+                "在家里当面喊自己妻子时最常用「妻，おはよう」": "「妻」是对外陈述用的亲属词，夫妻在家里当面一般叫名字或亲昵称呼，不喊「妻」。",
+                "对外人介绍自己丈夫时也可以直接用「奥さん」": "「奥さん」专指他人的妻子；对外提起自己的丈夫应用「夫（おっと）」。"
               }
             }
           ],
@@ -611,6 +1153,879 @@
                 "reviewed": true,
                 "scenario_id": "gc_call_younger_name"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "（　）、おやすみなさい。",
+              "task": "补全句子：晚上睡觉前，在家里当面跟自己的母亲道晚安。",
+              "answer": "お母さん",
+              "choices": [
+                "お母さん",
+                "母",
+                "妻",
+                "ご両親"
+              ],
+              "feedback": "お母さん、おやすみなさい。\n妈，晚安。\n家庭内部对长辈当面说话时，必须用「お母さん」等称呼，不能用对外谦称「母（はは）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:349d24f281992b3543146d20c591e3a3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1001780:おやすみなさい:jmdict:1001780:sense:1",
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:1294330:つま:jmdict:1294330:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1602710:りょうしん:jmdict:1602710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "お母さん": "在家里当面称呼自己的母亲，用「お母さん」自然又得体。",
+                "母": "日常家庭会话中，「母（はは）」用于向外人提及自家母亲，在家里当面道晚安一般叫「お母さん」。",
+                "妻": "「妻（つま）」是对外人提起自己妻子的词，既不指母亲也不能当面作呼语。",
+                "ご両親": "用于尊称别人的父母，不能在家里当面喊自家人。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "（　）、早く起きて。もう七時だよ。",
+              "task": "补全句子：早上在家里当面叫弟弟“健太”起床。",
+              "answer": "健太",
+              "choices": [
+                "健太",
+                "弟",
+                "弟さん",
+                "お兄さん"
+              ],
+              "feedback": "健太、早く起きて。もう七時だよ。\n健太，快起床，已经七点啦。\n日语家庭内部对弟弟妹妹当面一律直呼其名或昵称，绝不当面喊「弟（おとうと）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:bf0f9734802bc2e397772f60b8cbcfdf",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:plain:copula",
+                  "grammar:sequence:te",
+                  "word:jmdict:1001830:おにいさん:jmdict:1001830:sense:1",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1319210:なな:jmdict:1319210:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "健太": "在家里对弟弟妹妹当面直接叫名字「健太」，最符合日语家庭习惯。",
+                "弟": "日语绝不在家里当面喊弟弟「弟（おとうと）」，「弟」只用于对外人介绍时。",
+                "弟さん": "用来礼貌称呼别人家的弟弟，不能叫自家弟弟。",
+                "お兄さん": "是称呼哥哥的，不能用来叫弟弟。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生、私の（　）は銀行で働いています。",
+              "task": "补全句子：向学校老师正式介绍自己的姐姐在银行工作。",
+              "answer": "姉",
+              "choices": [
+                "姉",
+                "お姉さん",
+                "妹さん",
+                "ご家族"
+              ],
+              "feedback": "先生、私の姉は銀行で働いています。\n老师，我姐姐在银行工作。\n正式向老师、上司等外人提起自家姐姐（ウチ）时，应卸掉敬称用「姉（あね）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:03e9b2cf16419ff201af5cc45e34b02b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:habit_iru",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1001990:おねえさん:jmdict:1001990:sense:1",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1243490:ぎんこう:jmdict:1243490:sense:1",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "姉": "向老师等外人正式提起自家姐姐时，卸掉敬称用「姉（あね）」最得体。",
+                "お姉さん": "向老师正式介绍时说「私のお姉さん」显得孩子气、不分内外，应改用「姉」。",
+                "妹さん": "指别人家的妹妹，既不是姐姐也不能用于自家人。",
+                "ご家族": "用于尊称他人的家人，不能接在「私の」后面。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "田中さんの（　）はどちらの大学ですか。",
+              "task": "补全句子：礼貌询问田中同学的弟弟读哪所大学。",
+              "answer": "弟さん",
+              "choices": [
+                "弟さん",
+                "弟",
+                "兄",
+                "父"
+              ],
+              "feedback": "田中さんの弟さんはどちらの大学ですか。\n田中同学的弟弟是哪所大学的？\n提起他人（ソト）的弟弟妹妹时，要在词尾加上「さん」，说成「弟（おとうと）さん」「妹（いもうと）さん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:2a18851f5a75f1ec993c046552c490ec",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1189360:どちら:jmdict:1189360:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "弟さん": "提起别人家的弟弟时，在「弟（おとうと）」后加「さん」说成「弟さん」才礼貌。",
+                "弟": "不加「さん」直接说「田中さんの弟」显得失礼生硬，别人家的弟妹要加「さん」。",
+                "兄": "「兄（あに）」只用于自家人，指别人家哥哥须说「お兄さん」，且题意问的是弟弟。",
+                "父": "「父（ちち）」只用于自家父亲，不能接在「田中さんの」后面。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "山田さん、（　）はお元気ですか。",
+              "task": "补全句子：礼貌问候山田先生的父母身体可好。",
+              "answer": "ご両親",
+              "choices": [
+                "ご両親",
+                "両親",
+                "父と母",
+                "家族"
+              ],
+              "feedback": "山田さん、ご両親はお元気ですか。\n山田先生，您父母身体好吗？\n问候对方的双亲属于“外（ソト）”，要用带敬称前缀的「ご両親（ごりょうしん）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:c18c954035a5399ce6b943a6a284bc57",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:expression:ogenki_desu_ka",
+                  "grammar:listing:to_ya",
+                  "grammar:topic:wa",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1602710:りょうしん:jmdict:1602710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "ご両親": "问候对方（ソト）的双亲，加上敬语前缀说「ご両親（ごりょうしん）」最地道。",
+                "両親": "不带「ご」的「両親」通常用于对外提及自己的父母，直接问候对方父母不够礼貌。",
+                "父と母": "日常礼貌问候中，「父」「母」用于对外提及自己的父母，问候对方双亲应使用敬称「ご両親」。",
+                "家族": "指对方的家人必须加「ご」说「ご家族」，光说「家族」指自家人，且题意特指父母。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "受付の人：ご家族は何人ですか。\n私：（　）は四人です。",
+              "task": "补全句子：在前台向工作人员说明自己家里有四口人。",
+              "answer": "家族",
+              "choices": [
+                "家族",
+                "ご家族",
+                "ご両親",
+                "お父さん"
+              ],
+              "feedback": "受付の人：ご家族は何人ですか。\n私：家族は四人です。\n前台人员：请问您家里有几口人？\n我：我家有四口人。\n切忌顺着对方的提问照抄「ご家族」！说自家人（ウチ）时一定要去掉「ご」说「家族（かぞく）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:2232be2f17ea3a11d8d45f8a68224a73",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002590:おとうさん:jmdict:1002590:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1579470:よん:jmdict:1579470:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1588060:うけつけ:jmdict:1588060:sense:1",
+                  "word:jmdict:1602710:りょうしん:jmdict:1602710:sense:1",
+                  "word:jmdict:2149890:にん:jmdict:2149890:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "家族": "回答外人关于自家人的提问时，须去掉「ご」改用「家族（かぞく）」。",
+                "ご家族": "照搬对方的敬称说「私の／うちのご家族」是典型内外不分错误，自家人不能加「ご」。",
+                "ご両親": "既带敬称又只指父母两人，无法与后文“四口人”相符。",
+                "お父さん": "指父亲一人，与后文「四人です」语义矛盾。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "もしもし、佐藤ですが、そちらにうちの（　）はいますか。",
+              "task": "补全句子：打电话到朋友家，礼貌询问自己的妹妹是否在对方那里。",
+              "answer": "妹",
+              "choices": [
+                "妹",
+                "妹さん",
+                "お姉さん",
+                "ご家族"
+              ],
+              "feedback": "もしもし、佐藤ですが、そちらにうちの妹はいますか。\n喂，我是佐藤，请问我妹妹在您那边吗？\n「うちの」标明是自家人（ウチ），对外人提起自家妹妹用「妹（いもうと）」，不加「さん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:c14e424a9c4af7a64e54b2ef5335cb91",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1001990:おねえさん:jmdict:1001990:sense:1",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1006780:そちら:jmdict:1006780:sense:1",
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1524590:いもうと:jmdict:1524590:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "妹": "向外人提起自家的妹妹（ウチ），用不加「さん」的「妹（いもうと）」最自然得体。",
+                "妹さん": "用于称呼别人家的妹妹，不能接在「うちの」后面指自家妹妹。",
+                "お姉さん": "指姐姐，且对外正式提自家人一般也不用敬称。",
+                "ご家族": "用于尊称对方一家人，不能接在「うちの」后面。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生、私の（　）も同じ会社で働いています。",
+              "task": "补全句子：向老师正式介绍自己的丈夫也在同一家公司工作。",
+              "answer": "夫",
+              "choices": [
+                "夫",
+                "奥さん",
+                "ご両親",
+                "お母さん"
+              ],
+              "feedback": "先生、私の夫も同じ会社で働いています。\n老师，我丈夫也在同一家公司工作。\n向外人介绍自己的丈夫时，使用「夫（おっと）」干净得体、内外分明。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:e184dd8be5a46098a845d574d8d949b6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:habit_iru",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:1179330:おくさん:jmdict:1179330:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1496480:おっと:jmdict:1496480:sense:1",
+                  "word:jmdict:1602710:りょうしん:jmdict:1602710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "夫": "向外人正式提起自己的丈夫（ウチ），用中性词「夫（おっと）」最标准得体。",
+                "奥さん": "指别人的妻子，既不能指丈夫也不能用于自家人。",
+                "ご両親": "用于尊称他人的父母，不能接在「私の」后面。",
+                "お母さん": "向老师正式介绍家人时不说「私のお母さん」，且题意指丈夫而非母亲。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生、私の（　）は病院の医者です。",
+              "task": "补全句子：向老师正式介绍自己的父亲是医院的医生。",
+              "answer": "父",
+              "choices": [],
+              "feedback": "先生、私の父は病院の医者です。\n老师，我父亲是医院的医生。\n正式对外人提起自家父亲（ウチ）时，应卸掉敬称用「父（ちち）」，不说「私のお父さん」或「私の父さん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8ad480d91ca35dfcfd7b3a73b6220c70",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "父",
+                "ちち"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "（　）、この本を読んでもいい？",
+              "task": "补全句子：在家里当面用标准敬称问自己的姐姐能不能看这本书。",
+              "answer": "お姉さん",
+              "choices": [],
+              "feedback": "お姉さん、この本を読んでもいい？\n姐，这本书我可以看吗？\n在家里当面称呼姐姐必须用「お姉さん」（或亲昵形「お姉ちゃん」），绝不当面喊「姉（あね）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:da9781810a5a66b58f631088ac219b2e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:permission:te_mo_ii",
+                  "word:jmdict:1001990:おねえさん:jmdict:1001990:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "お姉さん",
+                "おねえさん",
+                "お姉ちゃん",
+                "おねえちゃん"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "田中さんの（　）は東京に住んでいますか。",
+              "task": "补全句子：礼貌询问田中同学的父母双亲是否住在东京（填表示“令尊令堂／对方双亲”的词）。",
+              "answer": "ご両親",
+              "choices": [],
+              "feedback": "田中さんのご両親は東京に住んでいますか。\n田中同学的父母住在东京吗？\n提及自家的双亲用「両親（りょうしん）」，礼貌询问他人双亲则须加「ご」写成「ご両親（ごりょうしん）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:cd1c6f8647770a64a220fd6b94887ca4",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1602710:りょうしん:jmdict:1602710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "ご両親",
+                "ごりょうしん"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生、私の（　）は今年から大学の学生です。",
+              "task": "补全句子：向老师正式介绍自己的弟弟今年起是大学生。",
+              "answer": "弟",
+              "choices": [],
+              "feedback": "先生、私の弟は今年から大学の学生です。\n老师，我弟弟从今年起是大学生。\n向外人提起自家弟弟用不带「さん」的「弟（おとうと）」；称呼他人弟弟才说「弟さん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:de5508ea8a8ee8ed7fefbdadbbf7134f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1579130:ことし:jmdict:1579130:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "弟",
+                "おとうと"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "山田さんの（　）は料理がとても上手ですね。",
+              "task": "补全句子：礼貌夸奖山田同学的妈妈做菜很拿手。",
+              "answer": "お母さん",
+              "choices": [],
+              "feedback": "山田さんのお母さんは料理がとても上手ですね。\n山田同学的妈妈做菜真拿手啊。\n礼貌会话中当面提及他人（ソト）的母亲时，应使用敬称「お母さん」，不说「山田さんの母」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9d2dfa6bbbc25eaa11ca9f7fca6c67e8",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1353320:じょうず:jmdict:1353320:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "お母さん",
+                "おかあさん"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "お父さん、 ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "お父さん、傘はどこにありますか。",
+              "choices": [
+                "お父さん、",
+                "傘",
+                "は",
+                "どこに",
+                "ありますか。"
+              ],
+              "feedback": "お父さん、傘はどこにありますか。\n爸，伞在哪里？\n在家里当面向父亲发问时，句首呼语用「お父さん」，不能喊「父（ちち）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:945d22cf9e0ca6d5ae98d80723218fbc",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "お父さん、 ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002590:おとうさん:jmdict:1002590:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "お父さん、傘はどこにありますか。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "爸，伞在哪里？"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "先生、私の両親は京都に住んでいます。",
+              "choices": [
+                "先生、",
+                "私の",
+                "両親",
+                "は",
+                "京都に",
+                "住んでいます。"
+              ],
+              "feedback": "先生、私の両親は京都に住んでいます。\n老师，我父母住在京都。\n向老师正式提起自己的双亲（ウチ）时，不加「ご」，直接说「私の両親（りょうしん）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:1489481fb58836ee1a2ca38bd349b1e5",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "先生、 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1602710:りょうしん:jmdict:1602710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "先生、私の両親は京都に住んでいます。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "老师，我父母住在京都。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "佐藤さんの ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "佐藤さんの弟さんも一緒に来ますか。",
+              "choices": [
+                "佐藤さんの",
+                "弟さん",
+                "も",
+                "一緒に",
+                "来ますか。"
+              ],
+              "feedback": "佐藤さんの弟さんも一緒に来ますか。\n佐藤先生的弟弟也一起来吗？\n礼貌提及他人家的弟弟时，要在「弟（おとうと）」后加「さん」说成「弟さん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:1cc69df75632b2806ad3911ab54d2148",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "佐藤さんの ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "佐藤さんの弟さんも一緒に来ますか。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "佐藤先生的弟弟也一起来吗？"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "山田さんの ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "山田さんのご家族は今どこにいますか。",
+              "choices": [
+                "山田さんの",
+                "ご家族",
+                "は",
+                "今どこに",
+                "いますか。"
+              ],
+              "feedback": "山田さんのご家族は今どこにいますか。\n山田同学的家人现在在哪里？\n询问对方或他人的家庭成员时，要用带敬称的「ご家族（ごかぞく）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:cef5309a04e6fceab71f4b13aa9378cc",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "山田さんの ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:kinship_address_and_uchi_soto"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "山田さんのご家族は今どこにいますか。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "山田同学的家人现在在哪里？"
             }
           ]
         },
@@ -683,6 +2098,177 @@
           },
           "2e63e02efd8d178ed0184baf427d72ff13ee866b962e7670c5d44ae7b9ddcac7": {
             "background_glosses": []
+          },
+          "c1d72a4e393f90cb7dddac427e7914414d1480e2c38ccc5ab01c2bda4ed60f7f": {
+            "background_glosses": [],
+            "option_notes": {
+              "出门时在家里当面称呼自己的母亲": "在家里当面对长辈打招呼时，必须用「お母さん」等敬称或亲昵称呼。",
+              "向学校老师正式汇报自己母亲的工作": "正式向外人提起自家母亲时，应卸掉敬称改用「母（はは）」。",
+              "在家里当面呼唤自己妹妹的名字": "对妹妹当面应直呼其名，「お母さん」专指母亲。",
+              "在电话里向客户谦称自己的妻子": "对外人提起自己的妻子一般用「妻（つま）」，不用「お母さん」。"
+            }
+          },
+          "7b7afae42f74298d4acd7d308e441dfed9e75012a849ced169b439b5e6248b39": {
+            "background_glosses": [],
+            "option_notes": {
+              "回家时当面称呼自己的姐姐": "在家庭内部对兄姐当面说话时，要用「お兄さん」「お姉さん」等称呼。",
+              "向公司前辈正式介绍自己的姐姐": "向外人正式介绍自家姐姐时，应卸掉敬称改用「姉（あね）」。",
+              "在家里当面叫自己的妹妹": "在家里对弟弟妹妹当面直接叫名字，不叫「お姉さん」也不叫「妹（いもうと）」。",
+              "向外人谦称自己的母亲": "对外人说自己的母亲用「母（はは）」，与「お姉さん」无关。"
+            }
+          },
+          "d181c8e2cb486569a9a13524d507a97b66abd15b1b54dd68ec46a114141b3fe9": {
+            "background_glosses": [],
+            "option_notes": {
+              "在家里对弟弟妹妹当面直接叫名字，不喊亲属词": "日语家庭内部“上尊下名”：对弟妹当面直呼名字，绝不当面喊「弟」「妹」。",
+              "在家里对父母兄姐也可以一律直呼其名": "对父母兄姐等长辈必须用「お父さん」「お兄さん」等称呼，不能直呼其名。",
+              "向老师正式介绍妹妹时不能用「妹」，只能说名字": "向外人正式提起自家妹妹时恰恰要用「妹（いもうと）」。",
+              "称呼别人家的妹妹时也必须省掉「さん」直呼其名": "称呼或提起别人家的妹妹要用「妹さん」或「名字＋さん」，不能贸然直呼其名。"
+            }
+          },
+          "90c091001cdedc2507e6cd12dde2a3833c9097c63f0b95f2f675fb3f9f8f3827": {
+            "background_glosses": [],
+            "option_notes": {
+              "接外人电话时把自家父亲归为“内（ウチ）”，须卸掉敬称": "面对外人（ソト）谈及自家人（ウチ）时，用不带敬称的「父（ちち）」才得体。",
+              "在电话里正在当面跟自己的父亲本人直接对话": "跟自己父亲本人通电话仍属当面称呼，必须叫「お父さん」，不能叫「父」。",
+              "礼貌询问打电话来的客人对方的父亲在不在家": "指代对方的父亲必须用敬称「お父さん」，不能用「父」。",
+              "表示说话人对自己的父亲非常生气、故意不客气": "「父」是日语正式对外提及自家父亲的标准中性谦称，毫无不敬之意。"
+            }
+          },
+          "e917c52ba6399c6b85ffe28bf9b58013d516026f109fbb863d7214b882ba779e": {
+            "background_glosses": [],
+            "option_notes": {
+              "礼貌尊称对方或他人（ソト）的父母双亲": "汉语音读词「両親（りょうしん）」前加接头词「ご」，专门用来礼貌称呼别人的父母。",
+              "向山田先生正式介绍说话人自己的父母": "对外提起自己的父母应去掉「ご」，直接说「両親（りょうしん）」。",
+              "在家里当面同时呼唤自己的爸爸和妈妈": "在家里当面叫父母说「お父さん、お母さん」，不喊「ご両親」。",
+              "特指山田先生家里的哥哥和姐姐两个人": "「ご両親」指父母双亲，不是兄姐。"
+            }
+          },
+          "10ba821fecddbd9b5e312b34e7088ca23c1cc850f612a4cec2b2d6a609e1b38c": {
+            "background_glosses": [],
+            "option_notes": {
+              "问候别人家人加「ご」表敬，回答自家人去掉「ご」表内外有别": "尊称对方家人（ソト）用「ご家族」，自称我方家人（ウチ）卸掉「ご」用「家族」。",
+              "B 为了节省时间随口省略了「ご」，在正式场合其实应该保留": "越是正式场合，说自家人越不能加「ご」，说成「私の家族」才合乎礼仪。",
+              "「ご家族」指父母长辈，而「家族」只指弟弟妹妹等晚辈": "两者词义都指全体家庭成员，差别纯粹在于“他人家”与“自己家”的内外视角。",
+              "只有提问句才能用「ご家族」，陈述句里一律不能加「ご」": "陈述句只要说的是别人家，例如「田中さんのご家族は優しいです」，同样要加「ご」。"
+            }
+          },
+          "d4d399f9bed7529cddde2b4fe282589dd82d822431e813837b3ed2ef85d53b35": {
+            "background_glosses": [],
+            "option_notes": {
+              "面对店员等外人时，把自家哥哥按“内（ウチ）”处理而卸掉敬称": "店员是外人（ソト），礼貌称呼顾客的哥哥为「お兄さん」；顾客对外人提自家哥哥则切换为「兄」。",
+              "纠正店员认错了人，说明那个人其实是弟弟而不是哥哥": "「お兄さん」与「兄」指的都是同一个哥哥，只是内外立场不同。",
+              "在店里当面转过头去喊哥哥本人快点去公司上班": "如果转头跟哥哥本人说话，必须继续叫「お兄さん」，绝不能当面喊「兄」。",
+              "表示哥哥的年龄比店员小，所以必须改用平辈称呼": "内外称呼切换只看“是不是自家人对外人说”，与哥哥和店员谁年纪大无关。"
+            }
+          },
+          "16fc9fef9d66b1167dacdc1f975ced0965925384ae51bad142b8e4fd7ae88f60": {
+            "background_glosses": [],
+            "option_notes": {
+              "尊称别人的妻子用「奥さん」，对外人提起自己的妻子用「妻」": "配偶称谓同样遵循内外有别：称他人夫人用「奥さん」，对外称自己妻子用「妻（つま）」。",
+              "「奥さん」只能称呼医生的配偶，普通职业的配偶都叫「妻」": "与职业无关，任何场合礼貌提及他人妻子都可用「奥さん」。",
+              "在家里当面喊自己妻子时最常用「妻，おはよう」": "「妻」是对外陈述用的亲属词，夫妻在家里当面一般叫名字或亲昵称呼，不喊「妻」。",
+              "对外人介绍自己丈夫时也可以直接用「奥さん」": "「奥さん」专指他人的妻子；对外提起自己的丈夫应用「夫（おっと）」。"
+            }
+          },
+          "47562211e9116b63f415746aeec92db86f0c89b1fcd00ea9a207ad7aea722c77": {
+            "background_glosses": [],
+            "option_notes": {
+              "お母さん": "在家里当面称呼自己的母亲，用「お母さん」自然又得体。",
+              "母": "日常家庭会话中，「母（はは）」用于向外人提及自家母亲，在家里当面道晚安一般叫「お母さん」。",
+              "妻": "「妻（つま）」是对外人提起自己妻子的词，既不指母亲也不能当面作呼语。",
+              "ご両親": "用于尊称别人的父母，不能在家里当面喊自家人。"
+            }
+          },
+          "0ec9a273019072733ae070dd61f5431e92c459675d1d01c478f580129726cdb4": {
+            "background_glosses": [],
+            "option_notes": {
+              "健太": "在家里对弟弟妹妹当面直接叫名字「健太」，最符合日语家庭习惯。",
+              "弟": "日语绝不在家里当面喊弟弟「弟（おとうと）」，「弟」只用于对外人介绍时。",
+              "弟さん": "用来礼貌称呼别人家的弟弟，不能叫自家弟弟。",
+              "お兄さん": "是称呼哥哥的，不能用来叫弟弟。"
+            }
+          },
+          "5e6ad25225d7636e0ef746b6e28810a40334b38532f1ee3ba48a3b69c4ba6dd4": {
+            "background_glosses": [],
+            "option_notes": {
+              "姉": "向老师等外人正式提起自家姐姐时，卸掉敬称用「姉（あね）」最得体。",
+              "お姉さん": "向老师正式介绍时说「私のお姉さん」显得孩子气、不分内外，应改用「姉」。",
+              "妹さん": "指别人家的妹妹，既不是姐姐也不能用于自家人。",
+              "ご家族": "用于尊称他人的家人，不能接在「私の」后面。"
+            }
+          },
+          "56483d030e2a846a053ceee75b02bcab2353b5e01cff4e0b63fd6e68b903fffc": {
+            "background_glosses": [],
+            "option_notes": {
+              "弟さん": "提起别人家的弟弟时，在「弟（おとうと）」后加「さん」说成「弟さん」才礼貌。",
+              "弟": "不加「さん」直接说「田中さんの弟」显得失礼生硬，别人家的弟妹要加「さん」。",
+              "兄": "「兄（あに）」只用于自家人，指别人家哥哥须说「お兄さん」，且题意问的是弟弟。",
+              "父": "「父（ちち）」只用于自家父亲，不能接在「田中さんの」后面。"
+            }
+          },
+          "51df2e7f7d92e96a74b2d0d9f3e78e20d46e464710d3f1699e78561becea5324": {
+            "background_glosses": [],
+            "option_notes": {
+              "ご両親": "问候对方（ソト）的双亲，加上敬语前缀说「ご両親（ごりょうしん）」最地道。",
+              "両親": "不带「ご」的「両親」通常用于对外提及自己的父母，直接问候对方父母不够礼貌。",
+              "父と母": "日常礼貌问候中，「父」「母」用于对外提及自己的父母，问候对方双亲应使用敬称「ご両親」。",
+              "家族": "指对方的家人必须加「ご」说「ご家族」，光说「家族」指自家人，且题意特指父母。"
+            }
+          },
+          "b9ec0866fe078c8a15c9abe7eb7bf388568d0d91f2e2d71ea1a802c9d6bd10c4": {
+            "background_glosses": [],
+            "option_notes": {
+              "家族": "回答外人关于自家人的提问时，须去掉「ご」改用「家族（かぞく）」。",
+              "ご家族": "照搬对方的敬称说「私の／うちのご家族」是典型内外不分错误，自家人不能加「ご」。",
+              "ご両親": "既带敬称又只指父母两人，无法与后文“四口人”相符。",
+              "お父さん": "指父亲一人，与后文「四人です」语义矛盾。"
+            }
+          },
+          "d8c62194df2563b1b5cae432129f437156177f87c2a9c0a6cce8476795da1abd": {
+            "background_glosses": [],
+            "option_notes": {
+              "妹": "向外人提起自家的妹妹（ウチ），用不加「さん」的「妹（いもうと）」最自然得体。",
+              "妹さん": "用于称呼别人家的妹妹，不能接在「うちの」后面指自家妹妹。",
+              "お姉さん": "指姐姐，且对外正式提自家人一般也不用敬称。",
+              "ご家族": "用于尊称对方一家人，不能接在「うちの」后面。"
+            }
+          },
+          "b3d3df073962ca995a77f8598536a429e52e1056f196ac72cadd6a7750049487": {
+            "background_glosses": [],
+            "option_notes": {
+              "夫": "向外人正式提起自己的丈夫（ウチ），用中性词「夫（おっと）」最标准得体。",
+              "奥さん": "指别人的妻子，既不能指丈夫也不能用于自家人。",
+              "ご両親": "用于尊称他人的父母，不能接在「私の」后面。",
+              "お母さん": "向老师正式介绍家人时不说「私のお母さん」，且题意指丈夫而非母亲。"
+            }
+          },
+          "322f65d31b66691efdb5421747e80f02983907b37f9492f8039af0879d5f2737": {
+            "background_glosses": [],
+            "option_notes": {
+              "お父さん、もう晩ご飯を食べた？": "在家里当面跟爸爸说话须用「お父さん」（或亲昵形「父さん」），绝不当面喊「父」。",
+              "ご両親、もう晩ご飯を食べた？": "「ご両親」只用于尊称别人的父母，不能在家里当面叫自己的爸爸。",
+              "私の父さん、もう晩ご飯を食べた？": "当面叫人时不能在前面加「私の」，说法生硬不自然。",
+              "兄、もう晩ご飯を食べた？": "在家里对哥哥同样不能当面直呼「兄」，且改变了称呼对象。"
+            }
+          },
+          "cb14d694d65c5471cb879d5ce45863db3b7c18273d423bc1497db4302c99fa46": {
+            "background_glosses": [],
+            "option_notes": {
+              "先生、私の父は会社で働いています。": "向老师等外人正式提及自家父亲（ウチ）时，应卸掉「さん」改用「私の父（ちち）」。",
+              "先生、私のお父さんは会社で働いています。": "正式向老师汇报时说「私のお父さん」仍带家庭内部敬称，不如「父」得体。",
+              "先生、ご家族の父は会社で働いています。": "「ご家族」指他人的家人，与「父」搭配自相矛盾。",
+              "先生、あなたの父は会社で働いています。": "既改变了人称，又错误地用「父」称呼别人的父亲，十分失礼。"
+            }
+          },
+          "68603f8a4130d43258b43d8c9f6822bfe2b261e72a4aad6e608e3a35f7aa7a0d": {
+            "background_glosses": [],
+            "option_notes": {
+              "田中さんのお母さんは学校の先生ですか。": "提及他人（ソト）的母亲必须加上完整敬称，说成「田中さんのお母さん」。",
+              "田中さんの母さんは学校の先生ですか。": "「母さん」省去了「お」，只用于家人内部亲昵呼唤，称别人母亲必须说「お母さん」。",
+              "田中さんの姉は学校の先生ですか。": "「姉」也是自谦词，指别人姐姐必须说「お姉さん」，且改变了亲属关系。",
+              "田中さんの家族は学校の先生ですか。": "提及别人家人也应加「ご」说「ご家族」，且语义不再特指母亲。"
+            }
           }
         }
       }

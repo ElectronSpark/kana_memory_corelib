@@ -849,6 +849,60 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "A：すみません、外は雨が降っていますね。その傘、少し使ってもいいですか。\nB：はい、（　）。どうぞ。",
+              "task": "同事向你借伞，你爽快同意借给他。选出最恰当的回应。",
+              "answer": "いいですよ",
+              "choices": [
+                "いいですよ",
+                "いいですね",
+                "大丈夫ですか",
+                "頑張って"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：すみません、外は雨が降っていますね。その傘、少し使ってもいいですか。\nB：はい、いいですよ。どうぞ。\nA：不好意思，外面在下雨呢，那把伞我可以稍微借用一下吗？ B：好呀，可以的，请用吧。\n答应他人的请求、给予许可时用「いいですよ」（注意不能说成表称赞共鸣的「いいですね」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:87f9880f84f368f34d2313ae7c6669a4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 42,
+                    "end": 45,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:daijoubu_desu_ka",
+                  "grammar:expression:ganbatte",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:particle_ga:subject",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:question:ka",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "office_daily"
+              }
             }
           ]
         },
@@ -947,6 +1001,15 @@
           },
           "5854f421dfd23e4fa73b892f7915b1bdac9c4171f2a332e9039a75c5d9a877bb": {
             "background_glosses": []
+          },
+          "45372d11fd31b36fa1aa5465fda158802f1b8a582ca5764f6e154e7aee79da9c": {
+            "background_glosses": [],
+            "option_notes": {
+              "いいですよ": "面对对方「使ってもいいですか」的借物请求，用带告知语气「よ」的「いいですよ」爽快给予许可。",
+              "いいですね": "带「ね」表示赞同共同提议或羡慕夸赞（“真不错呢”），不能用于批准别人借用自己的伞。",
+              "大丈夫ですか": "意为“您没事吧？”，是关切询问，与后面「はい、…どうぞ」的借伞许可不搭配。",
+              "頑張って": "意为“加油”，用于鼓励他人迎接挑战，不能用来答应借伞请求。"
+            }
           }
         },
         "history": {

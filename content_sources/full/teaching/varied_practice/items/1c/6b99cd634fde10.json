@@ -334,6 +334,490 @@
                 "scenario_id": "cloze_guillemet_to_double_hook",
                 "opens_after_reviews": 2
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "店で（　）を買いました。",
+              "task": "补全句子：在店里买了面包、鸡蛋和牛奶（选出使用日语中黑点「・」规范紧凑并列的一项）。",
+              "answer": "パン・卵・牛乳",
+              "choices": [
+                "パン・卵・牛乳",
+                "パン。卵。牛乳",
+                "パン〜卵〜牛乳",
+                "パンー卵ー牛乳"
+              ],
+              "feedback": "店でパン・卵・牛乳を買いました。\n在店里买了面包、鸡蛋和牛奶。\n日语将同类名词紧凑并列为一个词组时常用中黑点「・」（普通行文中用読点「、」或助词「と／や」分列也成立，但不能用句号「。」、范围符「〜」或长音符「ー」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:f0646da1979f54163ad14e3fe6b0512e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1231590:ぎゅうにゅう:jmdict:1231590:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1549140:たまご:jmdict:1549140:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "パン・卵・牛乳": "同类名词不加助词紧凑并列时，常用日语中黑点「・」清晰分组。",
+                "パン。卵。牛乳": "句点「。」用于整句结尾，不能插在句中并列的几个名词之间。",
+                "パン〜卵〜牛乳": "波浪号「〜」表示起止范围，不能用来并列三种商品。",
+                "パンー卵ー牛乳": "「ー」是片假名长音符号，不能夹在名词之间充当并列符号。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "こちらは（　）さんです。",
+              "task": "补全句子：这位是安娜·史密斯女士（注意片假名外国人名的分隔符）。",
+              "answer": "アンナ・スミス",
+              "choices": [
+                "アンナ・スミス",
+                "アンナ、スミス",
+                "アンナースミス",
+                "アンナ〜スミス"
+              ],
+              "feedback": "こちらはアンナ・スミスさんです。\n这位是安娜·史密斯女士。\n片假名外国人名的名与姓之间统一用中黑点「・」隔开。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:645bbb8f50b79ee9ed931e615b7b55af",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "アンナ・スミス": "片假名音译外国人名的名与姓之间，标准写法是用中黑点「・」分隔。",
+                "アンナ、スミス": "用逗号「、」会把名与姓切成两个停顿分句，不能作姓名分隔点。",
+                "アンナースミス": "用长音符「ー」会把「アンナ」和「スミス」连读成一个带长音的词。",
+                "アンナ〜スミス": "波浪号「〜」表示“从安娜到史密斯”的范围，不能分隔姓名。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "母は（　）と言いました。",
+              "task": "补全句子：母亲说了“早安”（注意日语第一层对话引号的规范符号）。",
+              "answer": "「おはよう」",
+              "choices": [
+                "「おはよう」",
+                "『おはよう』",
+                "“おはよう”",
+                "《おはよう》"
+              ],
+              "feedback": "母は「おはよう」と言いました。\n母亲说了声“早安”。\n日语第一层对话引用统一用单钩括号「　」，闭合的「」前不打「。」，书名或内层嵌套引用才用『　』。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:0d408aac105a2d85bde6fdce589589b7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:1612820:おはよう:jmdict:1612820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "「おはよう」": "日语直接引述人物对话时使用单钩括号「　」，且闭合的「」前不打「。」。",
+                "『おはよう』": "双钩括号『　』用于书名、电影名或引号内再嵌套的第二层引用，不作第一层普通对话引号。",
+                "“おはよう”": "弯双引号「“ ”」是中文与西文引号，日常标准日语对话引用用「　」。",
+                "《おはよう》": "「《 》」是中文书名号，日语既不用它标书名，也不用它引述对话。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "友達は「昨日（　）という映画を見ました」と言いました。",
+              "task": "补全句子：在对话引号「　」内部标出电影片名《海》。",
+              "answer": "『海』",
+              "choices": [
+                "『海』",
+                "「海」",
+                "《海》",
+                "“海”"
+              ],
+              "feedback": "友達は「昨日『海』という映画を見ました」と言いました。\n朋友说：“昨天看了《海》这部电影。”\n书名、电影名、歌曲名，以及「　」内再嵌套引号时，日语统一使用双钩括号『　』。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:1ba3a421d5d50ca7b1fe82f750e45aca",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "grammar:usage:relative_content",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1201190:うみ:jmdict:1201190:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "『海』": "日语标示电影名、书名、歌名，以及在「　」内部再套一层引号时，都用双钩括号『　』。",
+                "「海」": "外层已经是「　」，内层若再用「　」会导致引号层级混淆，且作品名本就该用『　』。",
+                "《海》": "「《 》」是中文书名号，现代日语规范书写改用『　』标示作品名。",
+                "“海”": "弯双引号「“ ”」不是日语标准作品名括号。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "朝は（　）を飲みます。",
+              "task": "补全句子：早上喝咖啡（选择片假名长音书写完全规范的一项）。",
+              "answer": "コーヒー",
+              "choices": [
+                "コーヒー",
+                "コーヒ〜",
+                "コうヒい",
+                "コ・ヒ・"
+              ],
+              "feedback": "朝はコーヒーを飲みます。\n早上喝咖啡。\n片假名词汇中的长音统一用长音符号「ー」（横排为横线，竖排为竖线），不能写成波浪号「〜」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:15d3308133ad3e9704678439d6e351a4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1049180:コーヒー:jmdict:1049180:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "コーヒー": "片假名外来语中的长音一律使用长音符号「ー」书写。",
+                "コーヒ〜": "「〜」是表示范围或拉长语调的波浪号，不能代替片假名规范长音符「ー」。",
+                "コうヒい": "片假名外来语不能混入平假名母音「う・い」来拼写长音。",
+                "コ・ヒ・": "中黑点「・」用于并列名词或分隔外国人名，不能表示长音。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "私の（　）は優しいです。",
+              "task": "补全句子：用符合日语正字法的平假名拼写“妈妈（おかあさん）”。",
+              "answer": "おかあさん",
+              "choices": [
+                "おかあさん",
+                "おかーさん",
+                "おか〜さん",
+                "おっかさん"
+              ],
+              "feedback": "私のおかあさんは優しいです。\n我妈妈很温柔。\n平假名长音必须用母音假名拼出，あ段加「あ」写成「おかあさん」，不能套用片假名的长音符「ー」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:57e3b9bea3d9474e92a34795122cbafd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1539040:やさしい:jmdict:1539040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "おかあさん": "平假名あ段长音须写出母音平假名「あ」，拼作「おかあさん」。",
+                "おかーさん": "「ー」原则上专用于片假名外来语，标准平假名词汇不写「おかーさん」。",
+                "おか〜さん": "波浪号「〜」不是平假名长音拼写方式。",
+                "おっかさん": "小「っ」是停顿一拍的促音，不是拉长元音的长音。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生、明日も学校へ（　）",
+              "task": "补全句子：向老师礼貌提问“明天也去学校吗”，注意正式疑问句与标点搭配。",
+              "answer": "行きますか。",
+              "choices": [
+                "行きますか。",
+                "行く？",
+                "行きます・",
+                "行きます〜"
+              ],
+              "feedback": "先生、明日も学校へ行きますか。\n老师，您明天也去学校吗？\n带「か」的礼貌疑问句在标准书面日语中直接以「。」收尾即可，无需强制改用「？」，更不能叠打「？。」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:64d6dc6d09ec158df0faaa09900afe8a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "行きますか。": "对老师提问须用礼貌体加疑问助词「か」，标准正式书面中直接以句点「。」收尾。",
+                "行く？": "是朋友间省掉「か」靠升调发问的随意口语写法，对老师使用不得体。",
+                "行きます・": "既缺少疑问助词「か」，又把并列用的中黑点「・」误放在了句末。",
+                "行きます〜": "波浪号「〜」表范围或口语拖音，不能构成对老师的正式礼貌疑问句。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：今から昼ご飯を食べるけど、一緒に（　）\nB：うん、行く！",
+              "task": "补全句子：朋友间省去助词「か」、靠句尾升调自然发问“去吗？”。",
+              "answer": "行く？",
+              "choices": [
+                "行く？",
+                "行きますか。",
+                "行く・",
+                "行くー"
+              ],
+              "feedback": "A：今から昼ご飯を食べるけど、一緒に行く？\nB：うん、行く！\nA：我现在要去吃午饭，一起去吗？\nB：嗯，去！\n朋友间普通体省掉「か」直接升调发问时，句末用全角「？」，且「？」后面不叠打「。」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:cccb0c03dc0502ce8906cd86650141c3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1602340:ひるごはん:jmdict:1602340:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "行く？": "与前半句普通体「食べるけど」和答句「うん、行く！」语体一致，用「？」标示口语升调疑问。",
+                "行きますか。": "前半句是朋友间随意的「食べるけど」，句尾突然跳回正式书面「行きますか。」语体割裂。",
+                "行く・": "中黑点「・」是词项并列或人名分隔符，不能放在句末表疑问。",
+                "行くー": "片假名长音符「ー」不能代替问号「？」标示疑问语气。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "郵便局で（　）を買いました。",
+              "task": "补全句子：在邮局买了邮票，请选择促音小假名书写正确的一项。",
+              "answer": "きって",
+              "choices": [
+                "きって",
+                "きて",
+                "きつて",
+                "きーて"
+              ],
+              "feedback": "郵便局できってを買いました。\n在邮局买了邮票。\n促音必须用小「っ」准确标出：「切手（きって）」是“邮票”，漏掉小「っ」写成「きて」就完全变成别的词了。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:7752f93ba8f3fe096b523174f2b125f8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1385070:きって:jmdict:1385070:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1542430:ゆうびんきょく:jmdict:1542430:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "きって": "「切手（きって）」指邮票，中间有一拍促音停顿，必须用小「っ」写作「きって」。",
+                "きて": "漏掉促音小「っ」变成「きて」，意思会变成「来て（きて）」或「着て（きて）」。",
+                "きつて": "促音必须缩小写成「っ」，写成普通大小的「つ」会多读出一个 tsu 音。",
+                "きーて": "促音是停顿一拍，不是拉长元音的长音，且平假名也不用「ー」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "毎朝、冷たい（　）を飲みます。",
+              "task": "补全句子：每天早上喝冰牛奶（选择拗音小假名与平假名长音都规范的一项）。",
+              "answer": "ぎゅうにゅう",
+              "choices": [
+                "ぎゅうにゅう",
+                "ぎゆうにゆう",
+                "ぎゅーにゅー",
+                "ぎゅうにゆ"
+              ],
+              "feedback": "毎朝、冷たいぎゅうにゅうを飲みます。\n每天早上喝冰牛奶。\n「牛乳（ぎゅうにゅう）」同时考查拗音小假名「ゅ」与平假名う段长音「う」，小「ゅ」绝不能写成大「ゆ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:524480a1c5fecf55801fedbf0fcbd75e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1231590:ぎゅうにゅう:jmdict:1231590:sense:1",
+                  "word:jmdict:1524700:まいあさ:jmdict:1524700:sense:1",
+                  "word:jmdict:1556730:つめたい:jmdict:1556730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "ぎゅうにゅう": "拗音「ぎゅ」「にゅ」须用小「ゅ」，后面各接平假名长音母音「う」，共四拍。",
+                "ぎゆうにゆう": "把小「ゅ」误写成大「ゆ」，会从四拍变成六拍（gi-yu-u-ni-yu-u），拼写错误。",
+                "ぎゅーにゅー": "平假名词汇的长音须写母音假名「う」，不能用片假名长音符号「ー」。",
+                "ぎゅうにゆ": "后半漏了长音「う」且把小「ゅ」写成了大「ゆ」，读音完全失真。"
+              }
             }
           ],
           "grammar_reorder": [
@@ -374,6 +858,163 @@
                 "reviewed": true,
                 "scenario_id": "reorder_book_title_double_hook"
               }
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "昨日、 ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "昨日、『海』という映画を見ました。",
+              "choices": [
+                "昨日、",
+                "『海』",
+                "という",
+                "映画を",
+                "見ました。"
+              ],
+              "feedback": "昨日、『海』という映画を見ました。\n昨天看了《海》这部电影。\n句内时间词后用読点「、」自然停顿，电影片名用双钩括号『　』标出，句末用「。」收尾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:a4453ae44b211a983d866ee7f4592068",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "昨日、 ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:usage:relative_content",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1201190:うみ:jmdict:1201190:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "昨日、『海』という映画を見ました。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "昨天看了《海》这部电影。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "兄は ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "兄は「もう帰る」と言いました。",
+              "choices": [
+                "兄は",
+                "「もう",
+                "帰る」",
+                "と",
+                "言いました。"
+              ],
+              "feedback": "兄は「もう帰る」と言いました。\n哥哥说了“已经要回去了”。\n引用原话用「　」括起且闭合引号「」前不打「。」，紧接引用助词「と」与谓语。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:6ee59241d8f2a6fb718ed7296d23bea3",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "兄は ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "兄は「もう帰る」と言いました。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "哥哥说了“已经要回去了”。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "店で ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "按自然语序排成一句话。",
+              "answer": "店でコーヒーとケーキを買いました。",
+              "choices": [
+                "店で",
+                "コーヒー",
+                "と",
+                "ケーキを",
+                "買いました。"
+              ],
+              "feedback": "店でコーヒーとケーキを買いました。\n在店里买了咖啡和蛋糕。\n片假名外来语长音用「ー」，词与助词「で」「と」「を」紧接前词，全句不留空格。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:86f351c490b95c9ddd920569e9b43fcf",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "店で ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:listing:to_ya",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1049180:コーヒー:jmdict:1049180:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "店でコーヒーとケーキを買いました。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "在店里买了咖啡和蛋糕。"
             }
           ],
           "grammar_meaning": [
@@ -528,6 +1169,691 @@
                 "reviewed": true,
                 "scenario_id": "punct_question_fullwidth_space"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "朝ご飯にパン・卵・野菜を食べました。",
+              "task": "句中「パン・卵・野菜」之间的中黑点「・」起什么作用？",
+              "answer": "不加助词紧凑并列同类名词，直观标示三者同属“早饭吃的食物”这一并列组",
+              "choices": [
+                "不加助词紧凑并列同类名词，直观标示三者同属“早饭吃的食物”这一并列组",
+                "表示一整句话已经彻底结束，功能等同于句末句点「。」",
+                "表示把前面的假名拉长一拍发音，功能等同于长音符号「ー」",
+                "表示从面包到蔬菜的时间或数量跨度区间，功能等同于波浪号「〜」"
+              ],
+              "feedback": "朝ご飯にパン・卵・野菜を食べました。\n早饭吃了面包、鸡蛋和蔬菜。\n中黑点「・」常用于不带助词时将同类名词紧凑并列为一组（普通句子中根据停顿与体例用読点「、」或助词「と／や」列举也同样自然成立）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:be5fdaa118b91db3cd71f658ab15390d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 11,
+                    "quote": "パン・卵・野菜"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
+                  "word:jmdict:1549140:たまご:jmdict:1549140:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "不加助词紧凑并列同类名词，直观标示三者同属“早饭吃的食物”这一并列组": "中黑点「・」常用于紧凑连接同层次并列名词，使词组边界清晰。",
+                "表示一整句话已经彻底结束，功能等同于句末句点「。」": "整句结束用句点「。」，中黑点「・」用于词组内部的紧凑并列或外来人名分隔。",
+                "表示把前面的假名拉长一拍发音，功能等同于长音符号「ー」": "片假名长音符号是横线「ー」，中黑点「・」不改变任何音拍长度。",
+                "表示从面包到蔬菜的时间或数量跨度区间，功能等同于波浪号「〜」": "表示起止区间的是波浪号「〜」，不是中黑点「・」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "新しい先生のアンナ・スミスさんです。",
+              "task": "句中「アンナ・スミス」中间的「・」起什么作用？",
+              "answer": "分隔片假名音译外来人名的名与姓，避免连成一串难以辨认",
+              "choices": [
+                "分隔片假名音译外来人名的名与姓，避免连成一串难以辨认",
+                "表示这里是两个人，一位叫安娜、另一位叫史密斯",
+                "把「アンナ」末尾的元音拉长一拍，读作长音",
+                "代替助词「の」表示“安娜所属的史密斯”"
+              ],
+              "feedback": "新しい先生のアンナ・スミスさんです。\n这位是新来的老师安娜·史密斯女士。\n中黑点「・」除了紧凑并列同类名词外，还常用于分隔片假名外国人名的名与姓。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:dda1cc00d5c824f5b9cabb743389fe22",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 13,
+                    "quote": "アンナ・スミス"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "分隔片假名音译外来人名的名与姓，避免连成一串难以辨认": "日语词间不留空格，音译欧美姓名时标准做法是用中黑点「・」隔开名与姓。",
+                "表示这里是两个人，一位叫安娜、另一位叫史密斯": "后接单数身份与「さん」，这里「アンナ・スミス」是一位外国老师的全名。",
+                "把「アンナ」末尾的元音拉长一拍，读作长音": "拉长片假名音拍用「ー」，中黑点「・」只是姓名分界符，不拉长读音。",
+                "代替助词「の」表示“安娜所属的史密斯”": "「・」在外国人名中只负责分隔名与姓，不代表领属助词「の」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "先生は「明日は『日本』という本を読みます」と言いました。",
+              "task": "句中单钩括号「　」里面又用了双钩括号『　』，符合什么标点规则？",
+              "answer": "外层对话引用用「　」，内层嵌套引用或标示书名用『　』",
+              "choices": [
+                "外层对话引用用「　」，内层嵌套引用或标示书名用『　』",
+                "日语规定凡是国家名称都必须用双钩括号『　』括起来",
+                "『　』和中文《　》可随意混写，外层其实也能直接换成“　”",
+                "双钩括号『　』表示这个词在朗读时必须跳过不读"
+              ],
+              "feedback": "先生は「明日は『日本』という本を読みます」と言いました。\n老师说：“明天要读《日本》这本书。”\n日语引用说话外层用「　」；当引号内再嵌套引号或标示书名、作品名时，通行编辑体例常改用双钩括号『　』区分层级。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:091f80dc708704d91e06ebbe085530d8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "『日本』"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "grammar:usage:relative_content",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "外层对话引用用「　」，内层嵌套引用或标示书名用『　』": "日语直接引语用「　」，引号内部再套引号或标出书名、电影名、歌名时用『　』。",
+                "日语规定凡是国家名称都必须用双钩括号『　』括起来": "普通国名直接写「日本」即可，这里加『　』是因为它是书名《日本》且在引号内。",
+                "『　』和中文《　》可随意混写，外层其实也能直接换成“　”": "规范日语排版不使用中文书名号《　》，对话引号也以「　」为标准。",
+                "双钩括号『　』表示这个词在朗读时必须跳过不读": "『　』是书面书名号或内层引号，句中『日本』要正常读出。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "兄は「もう帰るよ」と言いました。",
+              "task": "观察句中「もう帰るよ」的末尾，为什么「よ」和「」之间没有句号「。」？",
+              "answer": "日语标准书写中，单句引号闭合符号「」前面通常不加句号「。」",
+              "choices": [
+                "日语标准书写中，单句引号闭合符号「」前面通常不加句号「。」",
+                "因为哥哥的话还没有说完，省掉「。」是为了表示半途打断",
+                "只有带终助词「よ」的句子才省句号，若改成「帰ります」就必须加「。」",
+                "因为后面紧接着助词「と」，所以把「。」移到了全句最末尾的后面再打两个"
+              ],
+              "feedback": "兄は「もう帰るよ」と言いました。\n哥哥说：“我已经要回去啦。”\n日语引用说话用「　」，且闭合引号「」前通常不打句号「。」，整句结束时在最末尾打一个「。」即可。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:487bf11c578004335bbda46258887989",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 9,
+                    "quote": "「もう帰るよ」"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "日语标准书写中，单句引号闭合符号「」前面通常不加句号「。」": "与中文习惯不同，日本学校国语与出版规范中，引号末尾「」前通常不打「。」。",
+                "因为哥哥的话还没有说完，省掉「。」是为了表示半途打断": "「もう帰るよ」已经是完整的句子；若是话没说完，会用省略号「……」。",
+                "只有带终助词「よ」的句子才省句号，若改成「帰ります」就必须加「。」": "无论普通体还是「帰ります」，在「」闭合前一般都不打「。」。",
+                "因为后面紧接着助词「と」，所以把「。」移到了全句最末尾的后面再打两个": "全句末尾只需一个「。」收束整句，绝不会叠打两个句号。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "店でコーヒーとケーキを買いました。",
+              "task": "句中「コーヒー」和「ケーキ」里的横线「ー」代表什么书写规则？",
+              "answer": "片假名外来语专用的长音符号，表示把前一假名的元音拉长一拍",
+              "choices": [
+                "片假名外来语专用的长音符号，表示把前一假名的元音拉长一拍",
+                "表示起止范围的连接号，意思是“从咖啡到蛋糕都买了”",
+                "平假名和片假名通用的标准长音符，「おかあさん」也应写成「おかーさん」",
+                "外来语词根的分界线，读到这里时必须停顿半拍不发音"
+              ],
+              "feedback": "店でコーヒーとケーキを買いました。\n在店里买了咖啡和蛋糕。\n长音符号「ー」专用于片假名书写，表示将前一个假名的元音延长一拍；切勿与范围波浪号「〜」混淆。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2f528925b8fd1b8f7ab41316674e768d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "コーヒー"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:listing:to_ya",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1049180:コーヒー:jmdict:1049180:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "片假名外来语专用的长音符号，表示把前一假名的元音拉长一拍": "片假名词统一用长音符「ー」拉长前一音拍的元音，如「コーヒー」「ケーキ」。",
+                "表示起止范围的连接号，意思是“从咖啡到蛋糕都买了”": "表示起止范围的是波浪号「〜」，句中连接两件商品的是助词「と」。",
+                "平假名和片假名通用的标准长音符，「おかあさん」也应写成「おかーさん」": "标准平假名词汇不用「ー」表长音，而要写对应的母音假名（「おかあさん」「せんせい」）。",
+                "外来语词根的分界线，读到这里时必须停顿半拍不发音": "「ー」不是停顿符，停顿一拍用的是促音小「ッ」，而「ー」表示持续拉长元音一拍。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "おかあさんは学校のせんせいです。",
+              "task": "句中平假名「おかあさん」与「せんせい」的长音拼写体现了什么正字法规则？",
+              "answer": "平假名词汇的长音须写出母音假名，如あ・い・う等，不用片假名长音符「ー」",
+              "choices": [
+                "平假名词汇的长音须写出母音假名，如あ・い・う等，不用片假名长音符「ー」",
+                "平假名长音既可写母音假名，在正式考试中也完全可以写成「おかーさん・せんせー」",
+                "「おかあさん」里的「あ」和「せんせい」里的「い」都必须缩小写成小假名",
+                "为了区分长音，平假名母音假名前后应该留出半角空格"
+              ],
+              "feedback": "おかあさんは学校のせんせいです。\n妈妈是学校的老师。\n片假名长音用「ー」如「コーヒー」，平假名长音则必须写出母音假名，如「おかあさん」「せんせい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:fe235a56126958f557f0f1db99cfd257",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "おかあさん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1002650:おかあさん:jmdict:1002650:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "平假名词汇的长音须写出母音假名，如あ・い・う等，不用片假名长音符「ー」": "标准日语书写中，平假名按あ段加「あ」、え段多加「い」如「せんせい」来拼写长音，不用「ー」。",
+                "平假名长音既可写母音假名，在正式考试中也完全可以写成「おかーさん・せんせー」": "漫画拟声或随手涂鸦偶见「ー」，但正式书写与考试中「おかーさん・せんせー」均属错字。",
+                "「おかあさん」里的「あ」和「せんせい」里的「い」都必须缩小写成小假名": "表长音的母音假名一律用普通大小假名，不能写成小假名。",
+                "为了区分长音，平假名母音假名前后应该留出半角空格": "日语词内与词间都不留空格。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "A：明日も図書館へ行きますか。\nB：ええ。一緒に行く？",
+              "task": "对比 A 句末的「行きますか。」和 B 句末的「行く？」，符合哪条日语标点规律？",
+              "answer": "正式带「か」的礼貌疑问句末可用「。」收尾；省掉「か」靠升调发问的口语句须用「？」",
+              "choices": [
+                "正式带「か」的礼貌疑问句末可用「。」收尾；省掉「か」靠升调发问的口语句须用「？」",
+                "A 句漏打了问号，日语凡是疑问句无论带不带「か」都必须写成「？。」",
+                "B 句不规范，日语里完全不存在「？」这个符号，只能写成「行く。」",
+                "「。」表示肯定回答，「？」只允许放在片假名外来语后面"
+              ],
+              "feedback": "A：明日も図書館へ行きますか。\nB：ええ。一緒に行く？\nA：明天也去图书馆吗？\nB：嗯。一起去吗？\n带疑问助词「か」的正式句末用「。」很常见；省去「か」的口语升调问句则用「？」，且「？」后绝不再叠打「。」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:b0331e9a5b4550c7d27436326be7d8d7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 15,
+                    "quote": "行きますか。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "正式带「か」的礼貌疑问句末可用「。」收尾；省掉「か」靠升调发问的口语句须用「？」": "助词「か」本身已标明疑问，故正式书面常写「〜ますか。」；口语无「か」升调问句则靠「？」标示疑问。",
+                "A 句漏打了问号，日语凡是疑问句无论带不带「か」都必须写成「？。」": "「〜ますか。」完全规范，且日语绝不能把「？」和「。」叠打成「？。」！",
+                "B 句不规范，日语里完全不存在「？」这个符号，只能写成「行く。」": "口语省去「か」时若只写「行く。」会变成陈述句“我去”，必须用「？」表示升调提问。",
+                "「。」表示肯定回答，「？」只允许放在片假名外来语后面": "句号与问号的分工取决于句法与语体，与是否包含外来语无关。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "銀行は九時〜三時に開いています。",
+              "task": "句中「九時〜三時」之间的波浪号「〜」表示什么？",
+              "answer": "表示时间或空间的起止范围，相当于“从九点到三点”",
+              "choices": [
+                "表示时间或空间的起止范围，相当于“从九点到三点”",
+                "表示只取九点整和三点整这两个时间点，中间不营业",
+                "表示把「時（じ）」的元音拉长一拍，读作「じー」",
+                "表示说话人记不清具体时间，只是随便举个例子"
+              ],
+              "feedback": "銀行は九時〜三時に開いています。\n银行在九点到三点营业。\n波浪号「〜」在日语里专门用来标示时间或地点的起止范围，读时常对应「九時から三時まで」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d7e1f583809c04c4c2ed46d6d7f82711",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 8,
+                    "quote": "九時〜三時"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1243490:ぎんこう:jmdict:1243490:sense:1",
+                  "word:jmdict:1578150:きゅう:jmdict:1578150:sense:1",
+                  "word:jmdict:1579350:さん:jmdict:1579350:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "表示时间或空间的起止范围，相当于“从九点到三点”": "波浪号「〜」在日语时间、路线、页码中广泛表示「〜から〜まで」（从……到……）。",
+                "表示只取九点整和三点整这两个时间点，中间不营业": "并列两个孤立项目用「・」，「〜」代表连续的起止区间。",
+                "表示把「時（じ）」的元音拉长一拍，读作「じー」": "片假名长音符是直线「ー」，接在时刻之间的「〜」读作「から」。",
+                "表示说话人记不清具体时间，只是随便举个例子": "约略时间用「ごろ」，「九時〜三時」是明确的营业起止时段。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "辞書で「きって」と「しゃしん」を調べました。",
+              "task": "句中「きって」的小「っ」和「しゃしん」的小「ゃ」在书写上有什么关键要求？",
+              "answer": "促音「っ」与拗音「ゃ・ゅ・ょ」必须缩小书写，写成大假名会改变音拍和词义",
+              "choices": [
+                "促音「っ」与拗音「ゃ・ゅ・ょ」必须缩小书写，写成大假名会改变音拍和词义",
+                "小假名只是为了排版美观，手写或打字时写成大假名「きつて・しやしん」也完全正确",
+                "只有片假名才区分大小假名，平假名里大小写读音完全相同",
+                "凡是出现在引号「　」里面的第二个假名都一律要缩小一半书写"
+              ],
+              "feedback": "辞書で「きって」と「しゃしん」を調べました。\n用词典查了「切手（きって）」和「写真（しゃしん）」两个词。\n促音「っ」和拗音「ゃ・ゅ・ょ」必须写小：若把「きって」漏掉小假名写成「きて」，读音和词义都会变成别的词。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ccc5dbd4ccad8c0b07d609c9f7ea9593",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 15,
+                    "quote": "「きって」と「しゃしん」"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:listing:to_ya",
+                  "grammar:particle_de:means",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1318970:じしょ:jmdict:1318970:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1385070:きって:jmdict:1385070:sense:1",
+                  "word:jmdict:1429060:しらべる:jmdict:1429060:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "促音「っ」与拗音「ゃ・ゅ・ょ」必须缩小书写，写成大假名会改变音拍和词义": "日语正字法严格区分大小假名：促音「っ」占一拍停顿，拗音「しゃ」合为一拍，写大就变成别的音和词了。",
+                "小假名只是为了排版美观，手写或打字时写成大假名「きつて・しやしん」也完全正确": "写成大假名「きつて」「しやしん」会读成 kitsute、shiyashin，在现代日语中属于拼写错误。",
+                "只有片假名才区分大小假名，平假名里大小写读音完全相同": "平假名和片假名都严格区分大假名与小假名（っ・ゃ・ゅ・ょ／ッ・ャ・ュ・ョ）。",
+                "凡是出现在引号「　」里面的第二个假名都一律要缩小一半书写": "是否写小假名完全取决于促音、拗音等语音结构，与引号位置无关。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "写日语自我介绍时，如果有人按英文打字习惯写成「私は, 学生です.」，从日语标点与排版规范来看怎么样？",
+              "task": "请选择最准确的判断。",
+              "answer": "不规范：一般横排日语应使用全角読点「、」和句点「。」，且词间不加半角空格",
+              "choices": [
+                "不规范：一般横排日语应使用全角読点「、」和句点「。」，且词间不加半角空格",
+                "完全规范：横排日语必须一律改用英文半角逗号、半角空格和英文实心句点",
+                "只要把半角空格删掉就行，英文半角「,」和「.」才是日本学校最推荐的标准标点",
+                "句号改成「。」即可，但日语规定每个助词「は」后面都必须敲一个半角空格"
+              ],
+              "feedback": "私は、学生です。\n我是学生。\n写日语时须切回全角日语标点「、」（読点）和「。」（句点），并且不要在标点或助词后面按英文习惯敲半角空格。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:a8930044d9a92549cd37c8e654314bc6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 33,
+                    "quote": "「私は, 学生です.」"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "不规范：一般横排日语应使用全角読点「、」和句点「。」，且词间不加半角空格": "日常与教学标准日语横排写作使用全角「、」与「。」，词与助词间不插英文空格，应写「私は、学生です。」。",
+                "完全规范：横排日语必须一律改用英文半角逗号、半角空格和英文实心句点": "混入半角「, 」和「.」是典型的英文输入法未切换错误，不符合常规日语书写规范。",
+                "只要把半角空格删掉就行，英文半角「,」和「.」才是日本学校最推荐的标准标点": "日本学校国语教育与常规出版物均以全角「、」「。」为基本标点。",
+                "句号改成「。」即可，但日语规定每个助词「は」后面都必须敲一个半角空格": "日语靠汉字与假名交替自然断词，助词前后绝不加半角空格。"
+              }
+            }
+          ],
+          "targeted_correction": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "先生は「明日は「京都」という本を読みます」と言いました。",
+              "task": "按区分外层引语与内层书名（嵌套引号）的通行日语出版与教材编辑体例，选出括号层级清晰规范的句子。",
+              "answer": "先生は「明日は『京都』という本を読みます」と言いました。",
+              "choices": [
+                "先生は「明日は『京都』という本を読みます」と言いました。",
+                "先生は「明日は《京都》という本を読みます」と言いました。",
+                "先生は「明日は“京都”という本を読みます」と言いました。",
+                "先生は「明日は・京都・という本を読みます」と言いました。"
+              ],
+              "feedback": "先生は「明日は『京都』という本を読みます」と言いました。\n老师说：“明天要读《京都》这本书。”\n日语直接引语外层用单钩括号「　」；在引号内再嵌套引用或标示书名、作品名时，通行教材与出版编辑体例一般改用双钩括号『　』以清晰区分内外层级。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:a376addd52ddcc9b17471cf49880e139",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 11,
+                    "quote": "「京都」"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "grammar:usage:relative_content",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "先生は「明日は『京都』という本を読みます」と言いました。": "按区分内外层引用的通行编辑体例，外层对话用「　」，内层嵌套引用或标示书名改用双钩括号『　』。",
+                "先生は「明日は《京都》という本を読みます」と言いました。": "「《 》」是中文书名号，现代日语规范排版通常用『　』标示书名。",
+                "先生は「明日は“京都”という本を読みます」と言いました。": "弯双引号「“ ”」不是日语标准书名号或内层嵌套括号。",
+                "先生は「明日は・京都・という本を読みます」と言いました。": "中黑点「・」不能成对充当书名括号。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "店で本, ノート, 辞書を買いました。",
+              "task": "句中并列名词误混入了英文半角逗号与空格，请选出改用日语中黑点「・」规范紧凑并列的完整句子。",
+              "answer": "店で本・ノート・辞書を買いました。",
+              "choices": [
+                "店で本・ノート・辞書を買いました。",
+                "店で本〜ノート〜辞書を買いました。",
+                "店で本ーノートー辞書を買いました。",
+                "店で本。ノート。辞書を買いました。"
+              ],
+              "feedback": "店で本・ノート・辞書を買いました。\n在店里买了书、笔记本和词典。\n日语横排书写不混入英文半角「, 」；紧凑并列同类名词常用中黑点「・」（一般句子中用全角読点「、」并列也符合公用文规范）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:92862d833f2590fc0f21073659e336a2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 12,
+                    "quote": "本, ノート, 辞書"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1093450:ノート:jmdict:1093450:sense:1",
+                  "word:jmdict:1318970:じしょ:jmdict:1318970:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "店で本・ノート・辞書を買いました。": "去掉混入的英文半角逗号与空格，改用日语中黑点「・」紧凑并列同类物品。",
+                "店で本〜ノート〜辞書を買いました。": "波浪号「〜」表示从某起点到某终点的范围，不能并列三种文具书籍。",
+                "店で本ーノートー辞書を買いました。": "长音符「ー」只用于延长片假名元音，不能充当词项并列符号。",
+                "店で本。ノート。辞書を買いました。": "句点「。」表示整句结束，不能插在句中并列名词之间。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "学校のせんせーが来ました。",
+              "task": "句中标出的平假名词汇误用了片假名长音符号，请选择书写规范的完整句子。",
+              "answer": "学校のせんせいが来ました。",
+              "choices": [
+                "学校のせんせいが来ました。",
+                "学校のせんせえが来ました。",
+                "学校のせんせ〜が来ました。",
+                "学校のせーんせいが来ました。"
+              ],
+              "feedback": "学校のせんせいが来ました。\n学校的老师来了。\n平假名正字法不用「ー」表长音，「先生」的标准假名拼写是「せんせい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:ef67623e85fab4df9461260825ced672",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 7,
+                    "quote": "せんせー"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "学校のせんせいが来ました。": "汉字音读词「先生」的え段长音在平假名中标准拼法为「せんせい」，不用「ー」。",
+                "学校のせんせえが来ました。": "「先生」属于え段后接「い」构成长音的词，只有「おねえさん」等少数和语词才写「え」。",
+                "学校のせんせ〜が来ました。": "波浪号「〜」不是平假名标准长音写法。",
+                "学校のせーんせいが来ました。": "前半依然错误混入了长音符「ー」，且「せ」本就不是长音。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "昨日、《雪》という映画を見ました。",
+              "task": "句中标出部分误用了中文书名号，请选择符合日语作品名标点规范的完整句子。",
+              "answer": "昨日、『雪』という映画を見ました。",
+              "choices": [
+                "昨日、『雪』という映画を見ました。",
+                "昨日、“雪”という映画を見ました。",
+                "昨日、・雪・という映画を見ました。",
+                "昨日、〜雪〜という映画を見ました。"
+              ],
+              "feedback": "昨日、『雪』という映画を見ました。\n昨天看了《雪》这部电影。\n日语不使用中文书名号《　》，凡标示书名、电影名、报刊名或歌名一律改用双钩括号『　』。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:ca73275bc63a1c6ec3d41740b9ac3e61",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "《雪》"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:usage:relative_content",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1386500:ゆき:jmdict:1386500:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:punctuation_and_orthography"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "昨日、『雪』という映画を見ました。": "日语标示电影名、书名、歌曲名时标准使用双钩括号『　』。",
+                "昨日、“雪”という映画を見ました。": "弯双引号「“ ”」是中文与英文引号，不是日语标准作品名符号。",
+                "昨日、・雪・という映画を見ました。": "中黑点「・」用于词项间隔，不能成对当作括号包住片名。",
+                "昨日、〜雪〜という映画を見ました。": "波浪号「〜」表示起止范围，不能用作书名号或片名号。"
+              }
             }
           ]
         },
@@ -573,6 +1899,222 @@
           },
           "aa57abbbd058cb0d1259f252078f16bae1efdf68d91f31e67289cb643481983e": {
             "background_glosses": []
+          },
+          "4a2c09e95981d46ba304fd18cf16b8a6e2bc18f3de83f9eaa3faec671b931b1f": {
+            "background_glosses": [],
+            "option_notes": {
+              "不加助词紧凑并列同类名词，直观标示三者同属“早饭吃的食物”这一并列组": "中黑点「・」常用于紧凑连接同层次并列名词，使词组边界清晰。",
+              "表示一整句话已经彻底结束，功能等同于句末句点「。」": "整句结束用句点「。」，中黑点「・」用于词组内部的紧凑并列或外来人名分隔。",
+              "表示把前面的假名拉长一拍发音，功能等同于长音符号「ー」": "片假名长音符号是横线「ー」，中黑点「・」不改变任何音拍长度。",
+              "表示从面包到蔬菜的时间或数量跨度区间，功能等同于波浪号「〜」": "表示起止区间的是波浪号「〜」，不是中黑点「・」。"
+            }
+          },
+          "b03cb544d7aa79508411f416ad86f6cf1b276efaef50278bf7e21be3842ae397": {
+            "background_glosses": [],
+            "option_notes": {
+              "分隔片假名音译外来人名的名与姓，避免连成一串难以辨认": "日语词间不留空格，音译欧美姓名时标准做法是用中黑点「・」隔开名与姓。",
+              "表示这里是两个人，一位叫安娜、另一位叫史密斯": "后接单数身份与「さん」，这里「アンナ・スミス」是一位外国老师的全名。",
+              "把「アンナ」末尾的元音拉长一拍，读作长音": "拉长片假名音拍用「ー」，中黑点「・」只是姓名分界符，不拉长读音。",
+              "代替助词「の」表示“安娜所属的史密斯”": "「・」在外国人名中只负责分隔名与姓，不代表领属助词「の」。"
+            }
+          },
+          "12d58f758566e3b03acf973dbcf89e45fd4010d54fdd6a9efbe04a1e36b3329b": {
+            "background_glosses": [],
+            "option_notes": {
+              "外层对话引用用「　」，内层嵌套引用或标示书名用『　』": "日语直接引语用「　」，引号内部再套引号或标出书名、电影名、歌名时用『　』。",
+              "日语规定凡是国家名称都必须用双钩括号『　』括起来": "普通国名直接写「日本」即可，这里加『　』是因为它是书名《日本》且在引号内。",
+              "『　』和中文《　》可随意混写，外层其实也能直接换成“　”": "规范日语排版不使用中文书名号《　》，对话引号也以「　」为标准。",
+              "双钩括号『　』表示这个词在朗读时必须跳过不读": "『　』是书面书名号或内层引号，句中『日本』要正常读出。"
+            }
+          },
+          "3fa345945348c4c7df0c76c165ad04af7418e9b58491fd2d3a034b1db87b09b8": {
+            "background_glosses": [],
+            "option_notes": {
+              "日语标准书写中，单句引号闭合符号「」前面通常不加句号「。」": "与中文习惯不同，日本学校国语与出版规范中，引号末尾「」前通常不打「。」。",
+              "因为哥哥的话还没有说完，省掉「。」是为了表示半途打断": "「もう帰るよ」已经是完整的句子；若是话没说完，会用省略号「……」。",
+              "只有带终助词「よ」的句子才省句号，若改成「帰ります」就必须加「。」": "无论普通体还是「帰ります」，在「」闭合前一般都不打「。」。",
+              "因为后面紧接着助词「と」，所以把「。」移到了全句最末尾的后面再打两个": "全句末尾只需一个「。」收束整句，绝不会叠打两个句号。"
+            }
+          },
+          "5fa2300cc5196cf37803834b989751409f02f318dcc15b8251bacc3569614abb": {
+            "background_glosses": [],
+            "option_notes": {
+              "片假名外来语专用的长音符号，表示把前一假名的元音拉长一拍": "片假名词统一用长音符「ー」拉长前一音拍的元音，如「コーヒー」「ケーキ」。",
+              "表示起止范围的连接号，意思是“从咖啡到蛋糕都买了”": "表示起止范围的是波浪号「〜」，句中连接两件商品的是助词「と」。",
+              "平假名和片假名通用的标准长音符，「おかあさん」也应写成「おかーさん」": "标准平假名词汇不用「ー」表长音，而要写对应的母音假名（「おかあさん」「せんせい」）。",
+              "外来语词根的分界线，读到这里时必须停顿半拍不发音": "「ー」不是停顿符，停顿一拍用的是促音小「ッ」，而「ー」表示持续拉长元音一拍。"
+            }
+          },
+          "51fafe96ad275ee1e55cfb61d880030284b625d4481ed122b055a5579d396cc2": {
+            "background_glosses": [],
+            "option_notes": {
+              "平假名词汇的长音须写出母音假名，如あ・い・う等，不用片假名长音符「ー」": "标准日语书写中，平假名按あ段加「あ」、え段多加「い」如「せんせい」来拼写长音，不用「ー」。",
+              "平假名长音既可写母音假名，在正式考试中也完全可以写成「おかーさん・せんせー」": "漫画拟声或随手涂鸦偶见「ー」，但正式书写与考试中「おかーさん・せんせー」均属错字。",
+              "「おかあさん」里的「あ」和「せんせい」里的「い」都必须缩小写成小假名": "表长音的母音假名一律用普通大小假名，不能写成小假名。",
+              "为了区分长音，平假名母音假名前后应该留出半角空格": "日语词内与词间都不留空格。"
+            }
+          },
+          "b39ee017f7e67cf1549a2cae04039cea09edbce8c5fa9041d40389c5b75bd5a5": {
+            "background_glosses": [],
+            "option_notes": {
+              "正式带「か」的礼貌疑问句末可用「。」收尾；省掉「か」靠升调发问的口语句须用「？」": "助词「か」本身已标明疑问，故正式书面常写「〜ますか。」；口语无「か」升调问句则靠「？」标示疑问。",
+              "A 句漏打了问号，日语凡是疑问句无论带不带「か」都必须写成「？。」": "「〜ますか。」完全规范，且日语绝不能把「？」和「。」叠打成「？。」！",
+              "B 句不规范，日语里完全不存在「？」这个符号，只能写成「行く。」": "口语省去「か」时若只写「行く。」会变成陈述句“我去”，必须用「？」表示升调提问。",
+              "「。」表示肯定回答，「？」只允许放在片假名外来语后面": "句号与问号的分工取决于句法与语体，与是否包含外来语无关。"
+            }
+          },
+          "5ba9802b97d8337d4ddcaf1f9729eda8da5408eeb3bb36f67c823a95f0ef6309": {
+            "background_glosses": [],
+            "option_notes": {
+              "表示时间或空间的起止范围，相当于“从九点到三点”": "波浪号「〜」在日语时间、路线、页码中广泛表示「〜から〜まで」（从……到……）。",
+              "表示只取九点整和三点整这两个时间点，中间不营业": "并列两个孤立项目用「・」，「〜」代表连续的起止区间。",
+              "表示把「時（じ）」的元音拉长一拍，读作「じー」": "片假名长音符是直线「ー」，接在时刻之间的「〜」读作「から」。",
+              "表示说话人记不清具体时间，只是随便举个例子": "约略时间用「ごろ」，「九時〜三時」是明确的营业起止时段。"
+            }
+          },
+          "ff630ae6732626f0649b8bce607f61722027d2192b5fb7fca98da619a3d7768e": {
+            "background_glosses": [],
+            "option_notes": {
+              "促音「っ」与拗音「ゃ・ゅ・ょ」必须缩小书写，写成大假名会改变音拍和词义": "日语正字法严格区分大小假名：促音「っ」占一拍停顿，拗音「しゃ」合为一拍，写大就变成别的音和词了。",
+              "小假名只是为了排版美观，手写或打字时写成大假名「きつて・しやしん」也完全正确": "写成大假名「きつて」「しやしん」会读成 kitsute、shiyashin，在现代日语中属于拼写错误。",
+              "只有片假名才区分大小假名，平假名里大小写读音完全相同": "平假名和片假名都严格区分大假名与小假名（っ・ゃ・ゅ・ょ／ッ・ャ・ュ・ョ）。",
+              "凡是出现在引号「　」里面的第二个假名都一律要缩小一半书写": "是否写小假名完全取决于促音、拗音等语音结构，与引号位置无关。"
+            }
+          },
+          "7a75ba109ee98fca9e83fd88aad3981ab77e20036728f6d596201bd78b4532cc": {
+            "background_glosses": [],
+            "option_notes": {
+              "不规范：一般横排日语应使用全角読点「、」和句点「。」，且词间不加半角空格": "日常与教学标准日语横排写作使用全角「、」与「。」，词与助词间不插英文空格，应写「私は、学生です。」。",
+              "完全规范：横排日语必须一律改用英文半角逗号、半角空格和英文实心句点": "混入半角「, 」和「.」是典型的英文输入法未切换错误，不符合常规日语书写规范。",
+              "只要把半角空格删掉就行，英文半角「,」和「.」才是日本学校最推荐的标准标点": "日本学校国语教育与常规出版物均以全角「、」「。」为基本标点。",
+              "句号改成「。」即可，但日语规定每个助词「は」后面都必须敲一个半角空格": "日语靠汉字与假名交替自然断词，助词前后绝不加半角空格。"
+            }
+          },
+          "b1d8d6ac2f6e30a0ecc1c31a581d9472fb33009b2de1b7a241b0c6cf9221d7e4": {
+            "background_glosses": [],
+            "option_notes": {
+              "パン・卵・牛乳": "同类名词不加助词紧凑并列时，常用日语中黑点「・」清晰分组。",
+              "パン。卵。牛乳": "句点「。」用于整句结尾，不能插在句中并列的几个名词之间。",
+              "パン〜卵〜牛乳": "波浪号「〜」表示起止范围，不能用来并列三种商品。",
+              "パンー卵ー牛乳": "「ー」是片假名长音符号，不能夹在名词之间充当并列符号。"
+            }
+          },
+          "9340d5cc48fcd4519a3dc63ff0a37b2e68c7991ccd6e9b64264bb12635c8b131": {
+            "background_glosses": [],
+            "option_notes": {
+              "アンナ・スミス": "片假名音译外国人名的名与姓之间，标准写法是用中黑点「・」分隔。",
+              "アンナ、スミス": "用逗号「、」会把名与姓切成两个停顿分句，不能作姓名分隔点。",
+              "アンナースミス": "用长音符「ー」会把「アンナ」和「スミス」连读成一个带长音的词。",
+              "アンナ〜スミス": "波浪号「〜」表示“从安娜到史密斯”的范围，不能分隔姓名。"
+            }
+          },
+          "dc190a8f6c10e04460a278d79cdd14fa9287ae05a50be99c5dcbc571f54f0e9d": {
+            "background_glosses": [],
+            "option_notes": {
+              "「おはよう」": "日语直接引述人物对话时使用单钩括号「　」，且闭合的「」前不打「。」。",
+              "『おはよう』": "双钩括号『　』用于书名、电影名或引号内再嵌套的第二层引用，不作第一层普通对话引号。",
+              "“おはよう”": "弯双引号「“ ”」是中文与西文引号，日常标准日语对话引用用「　」。",
+              "《おはよう》": "「《 》」是中文书名号，日语既不用它标书名，也不用它引述对话。"
+            }
+          },
+          "8752dc8febdd84b6f37c3054ac963463d338e9376efc4b0d11953bfebec1bd11": {
+            "background_glosses": [],
+            "option_notes": {
+              "『海』": "日语标示电影名、书名、歌名，以及在「　」内部再套一层引号时，都用双钩括号『　』。",
+              "「海」": "外层已经是「　」，内层若再用「　」会导致引号层级混淆，且作品名本就该用『　』。",
+              "《海》": "「《 》」是中文书名号，现代日语规范书写改用『　』标示作品名。",
+              "“海”": "弯双引号「“ ”」不是日语标准作品名括号。"
+            }
+          },
+          "45c9c2d03634dad2a87150f62500bd20d11869871b3825fc53a44232b011e849": {
+            "background_glosses": [],
+            "option_notes": {
+              "コーヒー": "片假名外来语中的长音一律使用长音符号「ー」书写。",
+              "コーヒ〜": "「〜」是表示范围或拉长语调的波浪号，不能代替片假名规范长音符「ー」。",
+              "コうヒい": "片假名外来语不能混入平假名母音「う・い」来拼写长音。",
+              "コ・ヒ・": "中黑点「・」用于并列名词或分隔外国人名，不能表示长音。"
+            }
+          },
+          "2904fd3c9f66e2a24090bae72af649713cb843782759988f9fa12e581d292460": {
+            "background_glosses": [],
+            "option_notes": {
+              "おかあさん": "平假名あ段长音须写出母音平假名「あ」，拼作「おかあさん」。",
+              "おかーさん": "「ー」原则上专用于片假名外来语，标准平假名词汇不写「おかーさん」。",
+              "おか〜さん": "波浪号「〜」不是平假名长音拼写方式。",
+              "おっかさん": "小「っ」是停顿一拍的促音，不是拉长元音的长音。"
+            }
+          },
+          "b67ec782e97e7d6a46af90ef8c68d14329d0056a3bc1a53f53b7c597fabdb8a6": {
+            "background_glosses": [],
+            "option_notes": {
+              "行きますか。": "对老师提问须用礼貌体加疑问助词「か」，标准正式书面中直接以句点「。」收尾。",
+              "行く？": "是朋友间省掉「か」靠升调发问的随意口语写法，对老师使用不得体。",
+              "行きます・": "既缺少疑问助词「か」，又把并列用的中黑点「・」误放在了句末。",
+              "行きます〜": "波浪号「〜」表范围或口语拖音，不能构成对老师的正式礼貌疑问句。"
+            }
+          },
+          "c4a6b67457f8fd0375abd146ea22fb288ec9b25c57eb2fe9a4fb6fd59da0ea83": {
+            "background_glosses": [],
+            "option_notes": {
+              "行く？": "与前半句普通体「食べるけど」和答句「うん、行く！」语体一致，用「？」标示口语升调疑问。",
+              "行きますか。": "前半句是朋友间随意的「食べるけど」，句尾突然跳回正式书面「行きますか。」语体割裂。",
+              "行く・": "中黑点「・」是词项并列或人名分隔符，不能放在句末表疑问。",
+              "行くー": "片假名长音符「ー」不能代替问号「？」标示疑问语气。"
+            }
+          },
+          "b74b605b2783159a6fd9db36cf10415cb5417190bdc7ebc027eb0d7d82cab06b": {
+            "background_glosses": [],
+            "option_notes": {
+              "きって": "「切手（きって）」指邮票，中间有一拍促音停顿，必须用小「っ」写作「きって」。",
+              "きて": "漏掉促音小「っ」变成「きて」，意思会变成「来て（きて）」或「着て（きて）」。",
+              "きつて": "促音必须缩小写成「っ」，写成普通大小的「つ」会多读出一个 tsu 音。",
+              "きーて": "促音是停顿一拍，不是拉长元音的长音，且平假名也不用「ー」。"
+            }
+          },
+          "1f1956d1beac502485778a4f3c88865a8b4ad4c56c46f742a2e781216933b5f2": {
+            "background_glosses": [],
+            "option_notes": {
+              "ぎゅうにゅう": "拗音「ぎゅ」「にゅ」须用小「ゅ」，后面各接平假名长音母音「う」，共四拍。",
+              "ぎゆうにゆう": "把小「ゅ」误写成大「ゆ」，会从四拍变成六拍（gi-yu-u-ni-yu-u），拼写错误。",
+              "ぎゅーにゅー": "平假名词汇的长音须写母音假名「う」，不能用片假名长音符号「ー」。",
+              "ぎゅうにゆ": "后半漏了长音「う」且把小「ゅ」写成了大「ゆ」，读音完全失真。"
+            }
+          },
+          "3deae2956fc332f50a0b4d09fa36c56beb854a9408d58bc680b18f530e0662ee": {
+            "background_glosses": [],
+            "option_notes": {
+              "先生は「明日は『京都』という本を読みます」と言いました。": "按区分内外层引用的通行编辑体例，外层对话用「　」，内层嵌套引用或标示书名改用双钩括号『　』。",
+              "先生は「明日は《京都》という本を読みます」と言いました。": "「《 》」是中文书名号，现代日语规范排版通常用『　』标示书名。",
+              "先生は「明日は“京都”という本を読みます」と言いました。": "弯双引号「“ ”」不是日语标准书名号或内层嵌套括号。",
+              "先生は「明日は・京都・という本を読みます」と言いました。": "中黑点「・」不能成对充当书名括号。"
+            }
+          },
+          "8fbe3e80c35155ece1074bce1f57306b67911b9b2c534b43708a2b931a3c1efb": {
+            "background_glosses": [],
+            "option_notes": {
+              "店で本・ノート・辞書を買いました。": "去掉混入的英文半角逗号与空格，改用日语中黑点「・」紧凑并列同类物品。",
+              "店で本〜ノート〜辞書を買いました。": "波浪号「〜」表示从某起点到某终点的范围，不能并列三种文具书籍。",
+              "店で本ーノートー辞書を買いました。": "长音符「ー」只用于延长片假名元音，不能充当词项并列符号。",
+              "店で本。ノート。辞書を買いました。": "句点「。」表示整句结束，不能插在句中并列名词之间。"
+            }
+          },
+          "5a3a7385f665884d7dfb2deef7a0f2cd7ff073aff4a73b741879e4400969f9bb": {
+            "background_glosses": [],
+            "option_notes": {
+              "学校のせんせいが来ました。": "汉字音读词「先生」的え段长音在平假名中标准拼法为「せんせい」，不用「ー」。",
+              "学校のせんせえが来ました。": "「先生」属于え段后接「い」构成长音的词，只有「おねえさん」等少数和语词才写「え」。",
+              "学校のせんせ〜が来ました。": "波浪号「〜」不是平假名标准长音写法。",
+              "学校のせーんせいが来ました。": "前半依然错误混入了长音符「ー」，且「せ」本就不是长音。"
+            }
+          },
+          "bb371808046f8a8ce8e970a665fba02a0e0a6b8f8aa14a9d01d075d604f2f563": {
+            "background_glosses": [],
+            "option_notes": {
+              "昨日、『雪』という映画を見ました。": "日语标示电影名、书名、歌曲名时标准使用双钩括号『　』。",
+              "昨日、“雪”という映画を見ました。": "弯双引号「“ ”」是中文与英文引号，不是日语标准作品名符号。",
+              "昨日、・雪・という映画を見ました。": "中黑点「・」用于词项间隔，不能成对当作括号包住片名。",
+              "昨日、〜雪〜という映画を見ました。": "波浪号「〜」表示起止范围，不能用作书名号或片名号。"
+            }
           }
         }
       }

@@ -685,6 +685,155 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "asking_way"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "昨日は歩けないくらい疲れました。",
+              "task": "句中「歩けないくらい」的「くらい」表示什么？",
+              "answer": "用“走不动路”这一夸张情形比拟疲劳程度之深",
+              "choices": [
+                "用“走不动路”这一夸张情形比拟疲劳程度之深",
+                "表示昨天散步持续的大约时间长度",
+                "表示昨天傍晚停下脚步的大约钟点",
+                "表示走路这件事最起码还能轻松做到"
+              ],
+              "feedback": "昨日は歩けないくらい疲れました。\n昨天累得简直走不动路了。\n动词或形容词普通形＋「くらい／ぐらい」常用来以具体情形夸张描绘程度之深，相当于中文“……得简直要……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f1ee8a579ed2390fbd6ea0807a096ca0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "くらい"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1483740:つかれる:jmdict:1483740:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "health_daily"
+              },
+              "option_notes": {
+                "用“走不动路”这一夸张情形比拟疲劳程度之深": "小句「歩けない」＋「くらい」修饰「疲れました」，意为“累到了走不动路的程度”。",
+                "表示昨天散步持续的大约时间长度": "前面接的是否定可能形「歩けない」，不是时间段数量词。",
+                "表示昨天傍晚停下脚步的大约钟点": "表示具体钟点左右用「ごろ」，且前接钟点名词。",
+                "表示走路这件事最起码还能轻松做到": "后项是「疲れました」（意为“累坏了”），不是自述最低能力。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "漢字は難しいですが、自分の名前くらい書けます。",
+              "task": "句中「自分の名前くらい」的「くらい」表达什么语感？",
+              "answer": "举出最低限度的轻微门槛（“自己的名字起码还是会写的”）",
+              "choices": [
+                "举出最低限度的轻微门槛（“自己的名字起码还是会写的”）",
+                "估算名字里包含的大约汉字字数",
+                "标明写名字花掉的大约钟点时刻",
+                "抱怨别人的名字太难写以至于想哭"
+              ],
+              "feedback": "漢字は難しいですが、自分の名前くらい書けます。\n汉字虽然难，但自己的名字起码还是会写的。\n名词＋「くらい／ぐらい」直接替代宾语「を」，表示“这点小事／起码这一项……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:8cdfbb7b9be53060307cf7b840abbfa1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "くらい"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "option_notes": {
+                "举出最低限度的轻微门槛（“自己的名字起码还是会写的”）": "前面铺垫“汉字很难”，后半句用「自分の名前くらい」退一步表明最基础、起码的这一项能做到。",
+                "估算名字里包含的大约汉字字数": "「名前」并非数量词，这里不是约数。",
+                "标明写名字花掉的大约钟点时刻": "具体时刻用「ごろ」，「名前」不是时间。",
+                "抱怨别人的名字太难写以至于想哭": "句意是肯定自己起码会写自己的名字，并非抱怨他人。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "遅れるときは、電話ぐらいしてよ。",
+              "task": "句中「電話ぐらいしてよ」表达说话人怎样的语气？",
+              "answer": "认为打电话只是举手之劳，催促或轻微抱怨对方“起码打个电话呀”",
+              "choices": [
+                "认为打电话只是举手之劳，催促或轻微抱怨对方“起码打个电话呀”",
+                "询问对方大约在几点钟打过电话",
+                "夸奖对方打电话的时间长度刚刚好",
+                "禁止对方在迟到的时候打电话"
+              ],
+              "feedback": "遅れるときは、電話ぐらいしてよ。\n要迟到的时候，起码打个电话呀。\n「くらい／ぐらい」用于请求句时，常表达“哪怕做点最起码的事也好”的轻微不满或督促。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:bbae2d075830051c95f1fb37fffa33d0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "ぐらい"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:topic:wa",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "social_communication"
+              },
+              "option_notes": {
+                "认为打电话只是举手之劳，催促或轻微抱怨对方“起码打个电话呀”": "名词＋「ぐらい／くらい」＋「してよ」把该动作视为最低限度的礼貌或义务，带轻微责备与催促。",
+                "询问对方大约在几点钟打过电话": "句末是请求语气「してよ」，不是疑问句，也不含时刻「ごろ」。",
+                "夸奖对方打电话的时间长度刚刚好": "对方并未提前打电话，说话人是在催促。",
+                "禁止对方在迟到的时候打电话": "「してよ」是要求对方去做，而非禁止。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1391,6 +1540,257 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "プレゼントをもらって、泣きたい（　）うれしいです。",
+              "task": "选择正确的词补全“高兴得想哭”。",
+              "answer": "ぐらい",
+              "choices": [
+                "ぐらい",
+                "ごろ",
+                "までに",
+                "しか"
+              ],
+              "feedback": "プレゼントをもらって、泣きたいぐらいうれしいです。\n收到礼物，开心得简直想哭。\n表程度比拟只能用「くらい／ぐらい」，绝不能混用时间点助词「ごろ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:7ea4d53768d73617e51487a3afd1220c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:desire:tai",
+                  "grammar:sequence:te",
+                  "word:jmdict:1116840:プレゼント:jmdict:1116840:sense:1",
+                  "word:jmdict:1219510:うれしい:jmdict:1219510:sense:1",
+                  "word:jmdict:1229840:なく:jmdict:1229840:sense:1",
+                  "word:jmdict:1535910:もらう:jmdict:1535910:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "social_communication"
+              },
+              "option_notes": {
+                "ぐらい": "「泣きたい＋ぐらい／くらい」用“想哭”比拟开心的程度极深。",
+                "ごろ": "只能接具体时间点名词，绝不能接在「泣きたい」后面表程度。",
+                "までに": "表截止期限，不能接形容词愿望形表程度。",
+                "しか": "必须与否定谓语呼应表“只……”，后项「うれしいです」是肯定。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "昨日は図書館で三時間（　）勉強しました。",
+              "task": "选择正确的助词补全“学习了大约三个小时”。",
+              "answer": "くらい",
+              "choices": [
+                "くらい",
+                "ごろ",
+                "へ",
+                "を"
+              ],
+              "feedback": "昨日は図書館で三時間くらい勉強しました。\n昨天在图书馆学了大约三小时。\n牢记：「三時ごろ」（三点左右，时刻点）vs「三時間くらい」（约三小时，时间段）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:a7d47c18d31b148209ac1e109cdb7483",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1579350:さん:jmdict:1579350:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "option_notes": {
+                "くらい": "「三時間」是持续时长，表示大约多长时间必须用「くらい／ぐらい」。",
+                "ごろ": "只接钟点时刻（如「三時ごろ」），接在时长「三時間」后面是典型错误！",
+                "へ": "标移动方向，不能接时长。",
+                "を": "持续时长在日语里作副词性成分，不用「を」表“大约”。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "私は毎晩十一時（　）寝ます。",
+              "task": "选择表示“十一点左右”的时间点助词。",
+              "answer": "ごろ",
+              "choices": [
+                "ごろ",
+                "しか",
+                "だけを",
+                "で"
+              ],
+              "feedback": "私は毎晩十一時ごろ寝ます。\n我每天晚上十一点左右睡觉。\n接在「七時・十一時」等具体钟点后表大致时刻，最地道的选择是「ごろ」（也可说「十一時ごろに」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:1965423e8a89fa3636774ce0f9b75a3a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1160790:いち:jmdict:1160790:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "option_notes": {
+                "ごろ": "「十一時」是具体钟点时刻，后接「ごろ」表示“大约在十一点左右”。",
+                "しか": "必须呼应否定，后项「寝ます」是肯定句。",
+                "だけを": "「寝ます」是自动词，时刻后不能接宾语助词「を」。",
+                "で": "具体入睡时刻不用「で」表“左右”。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "家から学校まで歩いて二十分（　）かかります。",
+              "task": "填入表示“大约二十分钟”的三个假名副助词。",
+              "answer": "くらい",
+              "choices": [],
+              "feedback": "家から学校まで歩いて二十分くらいかかります。\n从家走到学校大约要花二十分钟。\n时长＋「くらい／ぐらい」＋「かかります」是表达路途耗时的核心句式。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4abcce7f3226d0a26fcfcdf5b4ee3d62",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:sequence:te",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1207590:かかる:jmdict:1207590:sense:1",
+                  "word:jmdict:1461140:に:jmdict:1461140:sense:1",
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "accepted_answers": [
+                "くらい",
+                "ぐらい"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "明日の朝は六時（　）起きます。",
+              "task": "填两个假名，表示“六点左右”。",
+              "answer": "ごろ",
+              "choices": [],
+              "feedback": "明日の朝は六時ごろ起きます。\n明天早上六点左右起床。\n钟点时刻＋「ごろ」（后可省「に」）专门表达“在几点左右”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:332a31c8b564bba801c42ed21d2baecf",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_routine"
+              },
+              "accepted_answers": [
+                "ごろ",
+                "ごろに"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -1989,6 +2389,109 @@
               },
               "hint": "坐出租车到车站大约二十分钟。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "今日は ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "今日は歩けないくらい疲れました。",
+              "choices": [
+                "今日は",
+                "歩けない",
+                "くらい",
+                "疲れました。"
+              ],
+              "feedback": "今日は歩けないくらい疲れました。\n今天累得走不动路了。\n「歩けない」接「くらい」构成程度状语修饰谓语「疲れました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:b1150360aa63f9be1e9de0e5815aeadd",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "今日は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1483740:つかれる:jmdict:1483740:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "health_daily"
+              },
+              "accepted_answers": [
+                "今日は歩けないくらい疲れました。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "今天累得走不动路了。"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "自分の ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "自分の名前くらい書けます。",
+              "choices": [
+                "自分の",
+                "名前",
+                "くらい",
+                "書けます。"
+              ],
+              "feedback": "自分の名前くらい書けます。\n自己的名字起码还是会写的。\n「自分の名前」接「くらい」表最低门槛，后接可能形谓语「書けます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:8cbce9f609111355f643b96e69e9631f",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 12,
+                    "quote": "自分の ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "accepted_answers": [
+                "自分の名前くらい書けます。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "自己的名字起码还是会写的。"
             }
           ],
           "grammar_transform": [
@@ -2157,6 +2660,108 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "bus_taxi"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "泣きたいごろ映画がおもしろかったです。",
+              "task": "句中表示程度比拟的助词用错了，请选出自然正确的句子。",
+              "answer": "泣きたいぐらい映画がおもしろかったです。",
+              "choices": [
+                "泣きたいぐらい映画がおもしろかったです。",
+                "泣きたいごろに映画がおもしろかったです。",
+                "泣きたいまでに映画がおもしろかったです。",
+                "泣きたいへ映画がおもしろかったです。"
+              ],
+              "feedback": "泣きたいぐらい映画がおもしろかったです。\n电影好看得简直让人想哭。\n程度比拟一律使用「くらい／ぐらい」，「ごろ」绝对没有表程度的功能。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:62d83985a4f407c8a96544f236a36840",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 6,
+                    "quote": "泣きたいごろ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:desire:tai",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1229840:なく:jmdict:1229840:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "leisure_entertainment"
+              },
+              "option_notes": {
+                "泣きたいぐらい映画がおもしろかったです。": "形容程度之深必须用「くらい／ぐらい」，不能用时刻助词「ごろ」。",
+                "泣きたいごろに映画がおもしろかったです。": "「ごろ（に）」只能接具体时间点名词，不能接「泣きたい」。",
+                "泣きたいまでに映画がおもしろかったです。": "「までに」表截止期限，不能表程度比拟。",
+                "泣きたいへ映画がおもしろかったです。": "方向助词「へ」不能接在形容词「泣きたい」后。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "毎日二時間ごろ日本語を勉強します。",
+              "task": "找出句中标出部分的助词错误并改正，输入改正后的完整日语句子。",
+              "answer": "毎日二時間くらい日本語を勉強します。",
+              "choices": [],
+              "feedback": "毎日二時間くらい日本語を勉強します。\n每天学大约两小时日语。\n时间段（二時間、三日、十分）后面表约数必须用「くらい／ぐらい」，不能用「ごろ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:4d9ecd8537c56dff8add5e085539cf04",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "ごろ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1461140:に:jmdict:1461140:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:quantity:kurai_goro"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "accepted_answers": [
+                "毎日二時間くらい日本語を勉強します。",
+                "毎日二時間くらい日本語を勉強します",
+                "毎日二時間ぐらい日本語を勉強します。",
+                "毎日二時間ぐらい日本語を勉強します",
+                "まいにちにじかんくらいにほんごをべんきょうします。",
+                "まいにちにじかんくらいにほんごをべんきょうします",
+                "まいにちにじかんぐらいにほんごをべんきょうします。",
+                "まいにちにじかんぐらいにほんごをべんきょうします"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
               }
             }
           ],
@@ -2652,6 +3257,69 @@
               "くらい": "「三時ごろ」是“三点左右”，「三時間くらい」是“大约三小时”（句意：到车站大约走十分钟。）。",
               "ごろ": "接在具体钟点或时期后表示“……左右（大致时刻）”，不能接时长或用于此处。",
               "こそ": "对应「こそ：正是」（突出正是这个对象或时机），与本句语法或语境不符。"
+            }
+          },
+          "059935c1016020c4fa8486b677a343151247d651dc531c947727eec06226be8b": {
+            "background_glosses": [],
+            "option_notes": {
+              "用“走不动路”这一夸张情形比拟疲劳程度之深": "小句「歩けない」＋「くらい」修饰「疲れました」，意为“累到了走不动路的程度”。",
+              "表示昨天散步持续的大约时间长度": "前面接的是否定可能形「歩けない」，不是时间段数量词。",
+              "表示昨天傍晚停下脚步的大约钟点": "表示具体钟点左右用「ごろ」，且前接钟点名词。",
+              "表示走路这件事最起码还能轻松做到": "后项是「疲れました」（意为“累坏了”），不是自述最低能力。"
+            }
+          },
+          "534f81834cb7328388f919b4e5952f5243f2f4c88624bf8fe00d1a9021ab5e54": {
+            "background_glosses": [],
+            "option_notes": {
+              "举出最低限度的轻微门槛（“自己的名字起码还是会写的”）": "前面铺垫“汉字很难”，后半句用「自分の名前くらい」退一步表明最基础、起码的这一项能做到。",
+              "估算名字里包含的大约汉字字数": "「名前」并非数量词，这里不是约数。",
+              "标明写名字花掉的大约钟点时刻": "具体时刻用「ごろ」，「名前」不是时间。",
+              "抱怨别人的名字太难写以至于想哭": "句意是肯定自己起码会写自己的名字，并非抱怨他人。"
+            }
+          },
+          "ceba46f64f067e9fa8734f64c2b331f4b7d6dbb913aa4e231e16badf2703e1db": {
+            "background_glosses": [],
+            "option_notes": {
+              "认为打电话只是举手之劳，催促或轻微抱怨对方“起码打个电话呀”": "名词＋「ぐらい／くらい」＋「してよ」把该动作视为最低限度的礼貌或义务，带轻微责备与催促。",
+              "询问对方大约在几点钟打过电话": "句末是请求语气「してよ」，不是疑问句，也不含时刻「ごろ」。",
+              "夸奖对方打电话的时间长度刚刚好": "对方并未提前打电话，说话人是在催促。",
+              "禁止对方在迟到的时候打电话": "「してよ」是要求对方去做，而非禁止。"
+            }
+          },
+          "9235eef20af5e8e7596d6c7ae89eeb7ac0042e23ca00f1ba0bf854262928d794": {
+            "background_glosses": [],
+            "option_notes": {
+              "ぐらい": "「泣きたい＋ぐらい／くらい」用“想哭”比拟开心的程度极深。",
+              "ごろ": "只能接具体时间点名词，绝不能接在「泣きたい」后面表程度。",
+              "までに": "表截止期限，不能接形容词愿望形表程度。",
+              "しか": "必须与否定谓语呼应表“只……”，后项「うれしいです」是肯定。"
+            }
+          },
+          "631c425714ffdc552af73b578db0e61f17cee98e0d1ffd2ef254b96467d85f03": {
+            "background_glosses": [],
+            "option_notes": {
+              "くらい": "「三時間」是持续时长，表示大约多长时间必须用「くらい／ぐらい」。",
+              "ごろ": "只接钟点时刻（如「三時ごろ」），接在时长「三時間」后面是典型错误！",
+              "へ": "标移动方向，不能接时长。",
+              "を": "持续时长在日语里作副词性成分，不用「を」表“大约”。"
+            }
+          },
+          "00f58e73271cd61f41d981b049280b0c80907ba08c9697600aaed98f6105a450": {
+            "background_glosses": [],
+            "option_notes": {
+              "ごろ": "「十一時」是具体钟点时刻，后接「ごろ」表示“大约在十一点左右”。",
+              "しか": "必须呼应否定，后项「寝ます」是肯定句。",
+              "だけを": "「寝ます」是自动词，时刻后不能接宾语助词「を」。",
+              "で": "具体入睡时刻不用「で」表“左右”。"
+            }
+          },
+          "dd78c395ddb6dfc2b6632f422c821695d9afe22ed5f4fa24e2885c24b8dee7e1": {
+            "background_glosses": [],
+            "option_notes": {
+              "泣きたいぐらい映画がおもしろかったです。": "形容程度之深必须用「くらい／ぐらい」，不能用时刻助词「ごろ」。",
+              "泣きたいごろに映画がおもしろかったです。": "「ごろ（に）」只能接具体时间点名词，不能接「泣きたい」。",
+              "泣きたいまでに映画がおもしろかったです。": "「までに」表截止期限，不能表程度比拟。",
+              "泣きたいへ映画がおもしろかったです。": "方向助词「へ」不能接在形容词「泣きたい」后。"
             }
           }
         },

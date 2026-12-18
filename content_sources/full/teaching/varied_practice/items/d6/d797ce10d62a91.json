@@ -1118,6 +1118,162 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "home_rent_move"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "家から駅へ行くのに十分かかります。",
+              "task": "句中「駅へ行くのに」的「のに」表示什么作用？",
+              "answer": "标明达成该动作所需的耗时基准（“去车站这件事要花十分钟”）",
+              "choices": [
+                "标明达成该动作所需的耗时基准（“去车站这件事要花十分钟”）",
+                "表示出乎预期的意外转折（“明明去了车站却花了十分钟”）",
+                "表示假设让步条件（“就算去车站也要十分钟”）",
+                "表示主观埋怨对方不该去车站"
+              ],
+              "feedback": "家から駅へ行くのに十分かかります。\n从家去车站要花十分钟。\n区分两种「のに」：前接动词辞书形、后接「かかる・必要だ・使う・便利だ」时，是用途或耗费基准的「の＋に」，没有转折含义！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5ad4a529ca736728c46360ed7d6fccf0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 9,
+                    "quote": "のに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1207590:かかる:jmdict:1207590:sense:1",
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "标明达成该动作所需的耗时基准（“去车站这件事要花十分钟”）": "动词辞书形「行く」＋形式名词「の」＋基准助词「に」，搭配「かかります」标明做某事所需的时间或金钱。",
+                "表示出乎预期的意外转折（“明明去了车站却花了十分钟”）": "表“明明已经去了却……”前项会用过去式「行ったのに」，且后项不会单纯平述正常路程耗时。",
+                "表示假设让步条件（“就算去车站也要十分钟”）": "假设让步用「行っても」，不是「行くのに」。",
+                "表示主观埋怨对方不该去车站": "此句是客观交代路程所需时间，毫无责怪语气。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この小さい鞄は買い物に行くのにとても便利です。",
+              "task": "句中「買い物に行くのに」的「のに」属于哪种用法？",
+              "answer": "标明评价方便与否的用途目的（“用来去买东西非常方便”）",
+              "choices": [
+                "标明评价方便与否的用途目的（“用来去买东西非常方便”）",
+                "表示事与愿违的遗憾转折（“明明去买东西却很方便”）",
+                "表示原因理由（“因为去买东西了所以很方便”）",
+                "表示动作发生的先后顺序"
+              ],
+              "feedback": "この小さい鞄は買い物に行くのにとても便利です。\n这只小包用来去买东西非常方便。\n若前项直接是名词，直接说「この鞄は旅行に便利です」；若前项是动词短语，必须用动词辞书形＋「のに便利です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:bdcbdac9509c0fb58ac1ad24621d8332",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 15,
+                    "quote": "のに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1589730:かいもの:jmdict:1589730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "option_notes": {
+                "标明评价方便与否的用途目的（“用来去买东西非常方便”）": "动词辞书形＋「のに便利です／のにいいです」固定用来评价某物品对于做某件事是否好用、合适。",
+                "表示事与愿违的遗憾转折（“明明去买东西却很方便”）": "中文“明明去买东西却很方便”逻辑不通；后接评价词「便利です」必为用途基准用法。",
+                "表示原因理由（“因为去买东西了所以很方便”）": "因果理由用「から／ので」，「のに」不表因果。",
+                "表示动作发生的先后顺序": "先后顺序用「てから」，不用「のに」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "薬を飲んだのに、まだ元気になりません。",
+              "task": "对比用途句，这句「薬を飲んだのに」为什么一定是“明明……却……”的意外转折？",
+              "answer": "前接过去形「飲んだ」，且后项「まだ元気になりません」与吃药的预期结果相反",
+              "choices": [
+                "前接过去形「飲んだ」，且后项「まだ元気になりません」与吃药的预期结果相反",
+                "因为所有带「のに」的日语句子都只能翻译成用途目的",
+                "因为「薬」是名词，后面只要出现「のに」就表示吃药所需要的费用",
+                "因为后项是礼貌体否定形，所以表示向医生提出请求"
+              ],
+              "feedback": "薬を飲んだのに、まだ元気になりません。\n明明吃了药，身体却还没好起来。\n先看前后逻辑再看接续：后项「まだ元気になりません」与前项“吃药”的预期结果相反，且前接过去形「飲んだ」，因此是意外转折「のに」（用途・耗费「のに」前接动词辞书形，说明做该事的用途或所需代价）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:df00fc5fb332d5efb8da476f118ddb32",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 7,
+                    "quote": "のに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:change:naru",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masen",
+                  "grammar:verb:ta",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "health_medical"
+              },
+              "option_notes": {
+                "前接过去形「飲んだ」，且后项「まだ元気になりません」与吃药的预期结果相反": "用途「のに」前项是动词辞书形名词化且后项说明用途或所需花费；本句前接过去形「飲んだ」，且后项与“吃药后好转”的预期相反，属于意外转折「のに」。",
+                "因为所有带「のに」的日语句子都只能翻译成用途目的": "「のに」有意外转折与用途基准两大功能，此处是典型意外转折。",
+                "因为「薬」是名词，后面只要出现「のに」就表示吃药所需要的费用": "句中「のに」接在动词「飲んだ」后，且后项不是「かかります」。",
+                "因为后项是礼貌体否定形，所以表示向医生提出请求": "转折「のに」后项陈述事与愿违的事实，不能用于请求。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2215,6 +2371,260 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この大きい鍋は日本料理を作る（　）使います。",
+              "task": "选择正确的形式补全“用来做日本菜”。",
+              "answer": "のに",
+              "choices": [
+                "のに",
+                "なのに",
+                "に",
+                "でのに"
+              ],
+              "feedback": "この大きい鍋は日本料理を作るのに使います。\n这口大锅用来做日本菜。\n动词作「使います」的用途对象时，必须通过「の」名词化：「料理を作るのに使います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:9c52d72648631e54b51a919cee2df681",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_living"
+              },
+              "option_notes": {
+                "のに": "动词辞书形「作る」必须先加形式名词「の」名词化，再接用途助词「に」构成「作るのに使います」。",
+                "なのに": "只接在名词或な形容词后表意外转折，动词辞书形后不能接「なのに」。",
+                "に": "格助词「に」不能直接接在动词辞书形「作る」后面，中间缺少名词化「の」。",
+                "でのに": "日语中没有动词后接「でのに」的接续方式。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "新しい自転車を買う（　）二万円必要です。",
+              "task": "选择正确的词补全“买新自行车需要两万日元”。",
+              "answer": "のに",
+              "choices": [
+                "のに",
+                "なのに",
+                "からに",
+                "でも"
+              ],
+              "feedback": "新しい自転車を買うのに二万円必要です。\n买一辆新自行车需要两万日元。\n搭配「必要です」「かかります」说做某事需要多少钱或多少时间，固定用动词辞书形＋「のに」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:7498dff712dc523f77b625300dbe1a53",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1318290:じてんしゃ:jmdict:1318290:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1461140:に:jmdict:1461140:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1487660:ひつよう:jmdict:1487660:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "option_notes": {
+                "のに": "动词辞书形＋「のに」后接金额或时间与「必要です／かかります」，标明达成某事所需的费用基准。",
+                "なのに": "动词「買う」后面不能接「なのに」，且句意不是转折。",
+                "からに": "不是表示用途或费用基准的语法形式。",
+                "でも": "「買うでも」接续不成立，且不表所需费用基准。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "今日は日曜日で休み（　）、父は朝から仕事をしています。",
+              "task": "选择正确的形式补全“明明是休息日，父亲却从早上起就在工作”。",
+              "answer": "なのに",
+              "choices": [
+                "なのに",
+                "のに",
+                "だのに",
+                "でのに"
+              ],
+              "feedback": "今日は日曜日で休みなのに、父は朝から仕事をしています。\n今天明明是周日休息，父亲却从早上开始就在工作。\n牢记名词与な形容词接意外转折的变形：「雨なのに」「休みなのに」「静かなのに」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:14436c01da36d0beb9d9cb1062ea7100",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:topic:wa",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "work_office"
+              },
+              "option_notes": {
+                "なのに": "「休み」是名词，现在肯定形接意外转折「のに」时，必须用名词＋「なのに」。",
+                "のに": "名词现在肯定不能直接接「のに」（说「休みの日に」不同，转折不能说「休みのに」）。",
+                "だのに": "现代标准日语中不用「だ＋のに」，必须将「だ」变为连体形「な」构成「なのに」。",
+                "でのに": "不合接续规范。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "この辞書は日本語を勉強する（　）とてもいいです。",
+              "task": "填入两个假名，表示“用来学习日语非常好”。",
+              "answer": "のに",
+              "choices": [],
+              "feedback": "この辞書は日本語を勉強するのにとてもいいです。\n这本词典用来学日语非常好。\n动词辞书形＋「のにいい／のに便利だ／のに役に立つ」专门评价某物在特定用途上的表现。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:40961519a820754a0e89087c714c851c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1318970:じしょ:jmdict:1318970:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "campus_study"
+              },
+              "accepted_answers": [
+                "のに"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "この部屋は静か（　）、あまり高くないです。",
+              "task": "填入三个假名，使な形容词「静か」构成意外转折“明明很安静，却不太贵”。",
+              "answer": "なのに",
+              "choices": [],
+              "feedback": "この部屋は静かなのに、あまり高くないです。\n这间房明明很安静，却不太贵。\n意外转折也可用于正面惊喜；な形容词现在肯定一律用「〜なのに」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b9c374dd7bd68fb2786a5c39d23c5889",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_negative",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "home_living"
+              },
+              "accepted_answers": [
+                "なのに"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -2761,6 +3171,59 @@
               },
               "hint": "明明反复练过，正式演出却错了。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "駅へ行くのに十分かかります。",
+              "choices": [
+                "駅へ",
+                "行く",
+                "のに",
+                "十分かかります。"
+              ],
+              "feedback": "駅へ行くのに十分かかります。\n去车站要花十分钟。\n动词辞书形「行く」＋基准「のに」＋耗时谓语「十分かかります」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:e34151cc8fc4ef48b73673e845e26c11",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1207590:かかる:jmdict:1207590:sense:1",
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "accepted_answers": [
+                "駅へ行くのに十分かかります。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "去车站要花十分钟。"
             }
           ],
           "grammar_transform": [
@@ -3154,6 +3617,57 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "学校へ行ったのに三十分かかります。",
+              "task": "想表达日常路程“去学校要花三十分钟”，找出标出部分的词形错误并改正，输入完整句子。",
+              "answer": "学校へ行くのに三十分かかります。",
+              "choices": [],
+              "feedback": "学校へ行くのに三十分かかります。\n去学校要花三十分钟。\n表耗时与用途的「のに」本质是动词辞书形＋「の＋に」，动词永远保持辞书形「行くのに」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:7e12bfd824d27293acde6a8b704e73a6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "行った"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1207590:かかる:jmdict:1207590:sense:1",
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579350:さん:jmdict:1579350:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:contrast:noni"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "accepted_answers": [
+                "学校へ行くのに三十分かかります。",
+                "学校へ行くのに三十分かかります",
+                "がっこうへいくのにさんじゅっぷんかかります。",
+                "がっこうへいくのにさんじゅっぷんかかります"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
               }
             }
           ],
@@ -3802,6 +4316,60 @@
               "のに": "用于已知事实的转折（句意：明明睡了很多，还是困。）。",
               "ために": "对应「ために：目的」（说明主动行动所追求的目的），与本句语法或语境不符。",
               "まえに": "来自「前（まえ）」（意为「前面」），不符合此处句意与语法要求。"
+            }
+          },
+          "50c3f5e4ba0e144cfd0890cb83929b111a74937101e2627226b1f8924e7a0b8a": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明达成该动作所需的耗时基准（“去车站这件事要花十分钟”）": "动词辞书形「行く」＋形式名词「の」＋基准助词「に」，搭配「かかります」标明做某事所需的时间或金钱。",
+              "表示出乎预期的意外转折（“明明去了车站却花了十分钟”）": "表“明明已经去了却……”前项会用过去式「行ったのに」，且后项不会单纯平述正常路程耗时。",
+              "表示假设让步条件（“就算去车站也要十分钟”）": "假设让步用「行っても」，不是「行くのに」。",
+              "表示主观埋怨对方不该去车站": "此句是客观交代路程所需时间，毫无责怪语气。"
+            }
+          },
+          "bdff0c74644ae3a78c2ae3ff9207dd3bddeefa63b6e0bb65a2a1301af36dbf47": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明评价方便与否的用途目的（“用来去买东西非常方便”）": "动词辞书形＋「のに便利です／のにいいです」固定用来评价某物品对于做某件事是否好用、合适。",
+              "表示事与愿违的遗憾转折（“明明去买东西却很方便”）": "中文“明明去买东西却很方便”逻辑不通；后接评价词「便利です」必为用途基准用法。",
+              "表示原因理由（“因为去买东西了所以很方便”）": "因果理由用「から／ので」，「のに」不表因果。",
+              "表示动作发生的先后顺序": "先后顺序用「てから」，不用「のに」。"
+            }
+          },
+          "b12f3ddaf4ac3cb20126f0335f025cfac846afe61f89f6de6562ca5bcf8423a5": {
+            "background_glosses": [],
+            "option_notes": {
+              "前接过去形「飲んだ」，且后项「まだ元気になりません」与吃药的预期结果相反": "用途「のに」前项是动词辞书形名词化且后项说明用途或所需花费；本句前接过去形「飲んだ」，且后项与“吃药后好转”的预期相反，属于意外转折「のに」。",
+              "因为所有带「のに」的日语句子都只能翻译成用途目的": "「のに」有意外转折与用途基准两大功能，此处是典型意外转折。",
+              "因为「薬」是名词，后面只要出现「のに」就表示吃药所需要的费用": "句中「のに」接在动词「飲んだ」后，且后项不是「かかります」。",
+              "因为后项是礼貌体否定形，所以表示向医生提出请求": "转折「のに」后项陈述事与愿违的事实，不能用于请求。"
+            }
+          },
+          "07aa1a572902d722c2ff98194e27286e66c823146ca968502be6bf400728f973": {
+            "background_glosses": [],
+            "option_notes": {
+              "のに": "动词辞书形「作る」必须先加形式名词「の」名词化，再接用途助词「に」构成「作るのに使います」。",
+              "なのに": "只接在名词或な形容词后表意外转折，动词辞书形后不能接「なのに」。",
+              "に": "格助词「に」不能直接接在动词辞书形「作る」后面，中间缺少名词化「の」。",
+              "でのに": "日语中没有动词后接「でのに」的接续方式。"
+            }
+          },
+          "46da33810bba009d864dce12de9bae62d2cd411f6cce96bcffb24a6d57cd3f04": {
+            "background_glosses": [],
+            "option_notes": {
+              "のに": "动词辞书形＋「のに」后接金额或时间与「必要です／かかります」，标明达成某事所需的费用基准。",
+              "なのに": "动词「買う」后面不能接「なのに」，且句意不是转折。",
+              "からに": "不是表示用途或费用基准的语法形式。",
+              "でも": "「買うでも」接续不成立，且不表所需费用基准。"
+            }
+          },
+          "beb814e337941b9eb5c922309497adce62d8bca55d7697b05336050dc54452f0": {
+            "background_glosses": [],
+            "option_notes": {
+              "なのに": "「休み」是名词，现在肯定形接意外转折「のに」时，必须用名词＋「なのに」。",
+              "のに": "名词现在肯定不能直接接「のに」（说「休みの日に」不同，转折不能说「休みのに」）。",
+              "だのに": "现代标准日语中不用「だ＋のに」，必须将「だ」变为连体形「な」构成「なのに」。",
+              "でのに": "不合接续规范。"
             }
           }
         }

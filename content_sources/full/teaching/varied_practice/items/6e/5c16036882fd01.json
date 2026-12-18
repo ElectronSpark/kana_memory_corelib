@@ -1438,6 +1438,111 @@
                 "医生问他肚子还疼不疼": "是病人主动说明「もうお腹は痛くありません」，医生随后给出不必再吃药的答复。",
                 "医生说这药可以不再吃了": "肚子不疼了，所以医生说可以不吃：「飲まなくてもいい」，不是禁止。"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "（店の入口で）店員：どうぞ入ってください。ここでは靴を脱がなくてもかまいませんよ。",
+              "task": "店员说「ここでは靴を脱がなくてもかまいませんよ」是什么意思？",
+              "answer": "说明这里没有脱鞋的义务，直接穿着鞋进去也没关系",
+              "choices": [
+                "说明这里没有脱鞋的义务，直接穿着鞋进去也没关系",
+                "严厉禁止客人在店门口把鞋脱掉",
+                "要求客人进店前必须先把鞋脱在门口",
+                "提醒客人最好不要穿新鞋进店"
+              ],
+              "feedback": "「靴（くつ）を脱（ぬ）がなくてもかまいませんよ」由五段动词「脱ぐ」的ない形「脱がない」去「い」改「くてもかまいません」构成，在服务接待等礼貌场合常用来代替「〜なくてもいいです」，温和地告知客人“不用脱鞋也没关系哦”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:00d4ddea6d612b9c02e86efe74311047",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 39,
+                    "quote": "脱がなくてもかまいません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:places",
+                  "grammar:request:te_kudasai",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1279680:かまう:jmdict:1279680:sense:3",
+                  "word:jmdict:1416400:ぬぐ:jmdict:1416400:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1582820:いりぐち:jmdict:1582820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "说明这里没有脱鞋的义务，直接穿着鞋进去也没关系": "正确：「〜なくてもかまいません」与「〜なくてもいいです」意思相同而语气略更郑重，表示“不……也无妨、没关系”。",
+                "严厉禁止客人在店门口把鞋脱掉": "注意区分免除义务与禁止：店员只是消除客人的顾虑“不用脱鞋也行”，并不是禁止脱鞋（「脱いではいけません」）。",
+                "要求客人进店前必须先把鞋脱在门口": "要求必须脱鞋是「靴を脱がなければなりません」，与句意正好相反。",
+                "提醒客人最好不要穿新鞋进店": "句中没有建议句型「ないほうがいい」，也没有提到新鞋。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "A：お借りした辞書、今日返さなければなりませんか。\nB：いいえ、今日でなくても大丈夫ですよ。来週返してください。",
+              "task": "B回答「今日でなくても大丈夫ですよ」表达什么语法结构与含义？",
+              "answer": "名词接「でなくても大丈夫です」，表示“不是今天也没关系”，免除了今天必须归还的限定",
+              "choices": [
+                "名词接「でなくても大丈夫です」，表示“不是今天也没关系”，免除了今天必须归还的限定",
+                "规定今天绝对不许还词典，今天还就拒收",
+                "催促A必须在今天天黑之前把词典送回来",
+                "表示词典送给A了，以后永远不用还了"
+              ],
+              "feedback": "「今日（きょう）でなくても大丈夫（だいじょうぶ）ですよ」展示了名词接本课句型的方法：名词／な形容词词干＋「でなくてもいいです／でなくても大丈夫です」（如「今日でなくても大丈夫」「静かでなくてもいい」），用来缓和要求，说明“不是这一天／不具备这一条件也没问题”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d0a8f369ff0e8f7bdb141ce7e5065dbd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 32,
+                    "end": 44,
+                    "quote": "今日でなくても大丈夫です"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:humble:o_suru",
+                  "grammar:obligation:nakereba",
+                  "grammar:request:te_kudasai",
+                  "word:jmdict:1318970:じしょ:jmdict:1318970:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "名词接「でなくても大丈夫です」，表示“不是今天也没关系”，免除了今天必须归还的限定": "正确：名词与な形容词接「なくてもいい／なくても大丈夫」时，先接「で」（口语或作「じゃ」）成「今日でなくても大丈夫です」，意为“不一定非得今天也行”。",
+                "规定今天绝对不许还词典，今天还就拒收": "「今日でなくても大丈夫」只是放宽期限“不必非在今天”，并不是禁止今天归还。",
+                "催促A必须在今天天黑之前把词典送回来": "B明确说了「いいえ……来週返してください」（不用，下周还就可以）。",
+                "表示词典送给A了，以后永远不用还了": "后句「来週返してください」说明下周还是要还的。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3207,6 +3312,266 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "travel_hotel"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "毎日使う鞄ですから、値段は（　）いいです。軽くて便利な物が欲しいです。",
+              "task": "选出い形容词「高い」接续正确的一项填入（　），表示“价钱不贵也可以”。",
+              "answer": "高くなくても",
+              "choices": [
+                "高くなくても",
+                "高くないでも",
+                "高いでなくても",
+                "高くては"
+              ],
+              "feedback": "「値段（ねだん）は高（たか）くなくてもいいです」：い形容词表示“不……也可以”时，把词尾「い」变为「くなくてもいいです」（高い→高くない→高くなくてもいいです）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:650b7052785b79b00afda5e73c9d081e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i_negative",
+                  "grammar:copula:polite",
+                  "grammar:desire:hoshii",
+                  "grammar:reason:kara",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1512610:べんり:jmdict:1512610:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1547330:ほしい:jmdict:1547330:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "高くなくても": "正确：い形容词「高い」先变否定「高くない」，再把词尾「い」改为「くても」，构成「高くなくてもいいです」（不贵也可以）。",
+                "高くないでも": "错误：否定词尾「ない」接「ても」必须按い形容词规则变为「なくても」，不能直接加「でも」。",
+                "高いでなくても": "错误：い形容词不能像名词那样加「でなくても」。",
+                "高くては": "错误：「高くては」后面一般接否定评价（如「高くては買えません」“太贵的话买不起”），与后文搭配「いいです」及“只要轻便就好”不符。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "駅から近い部屋なら、周りはあまり（　）いいです。",
+              "task": "选出な形容词「静か」接续正确的一项填入（　），表示“周围不那么安静也可以”。",
+              "answer": "静かでなくても",
+              "choices": [
+                "静かでなくても",
+                "静かなくても",
+                "静かくなくても",
+                "静かではなくては"
+              ],
+              "feedback": "「周りはあまり静（しず）かでなくてもいいです」：な形容词与名词一样，用「詞幹＋でなくてもいいです」（或「ではなくてもいいです／じゃなくてもいいです」）表示“不具备该性质也没关系”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:66b54b2808c792d0f598970871a68e16",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na_negative_past",
+                  "grammar:conditional:nara",
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "静かでなくても": "正确：な形容词「静か」先变否定「静かではない／静かでない」，再去「い」改「くても」成为「静かでなくてもいいです」（口语也可说「静かじゃなくてもいいです」）。",
+                "静かなくても": "错误：な形容词词干「静か」不能漏掉「で」直接接「なくても」。",
+                "静かくなくても": "错误：「静か」是な形容词而非い形容词，不能变成「静かく」。",
+                "静かではなくては": "错误：「〜ではなくてはいけない／ならない」表示“必须安静”，与前面「あまり」（不太……也行）相矛盾。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：明日の午後の会議には、私も参加しなければなりませんか。\nB：いいえ、他の仕事で忙しいでしょうから、（　）。",
+              "task": "面对A询问“我必须参加吗？”，选出B最合乎逻辑的否定回答填入（　）。",
+              "answer": "参加しなくてもいいですよ",
+              "choices": [
+                "参加しなくてもいいですよ",
+                "参加してはいけませんよ",
+                "参加しなければなりませんよ",
+                "参加しないといけませんよ"
+              ],
+              "feedback": "问答对仗铁律：当别人问「〜なければなりませんか」（我必须……吗？），肯定回答用「はい、〜なければなりません」（是的，必须……），而否定回答“不，不必……”必须用「いいえ、〜なくてもいいです」，绝不能误答成表示禁止的「〜てはいけません」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:d22ee670a40ca90d8cbe7c0e821eb5c4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 51,
+                    "end": 54,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:inference:darou",
+                  "grammar:obligation:nakereba",
+                  "grammar:reason:kara",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1268990:ごご:jmdict:1268990:sense:1",
+                  "word:jmdict:1302090:さんか:jmdict:1302090:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1519290:いそがしい:jmdict:1519290:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "参加しなくてもいいですよ": "正确：否定“必须做（〜なければなりませんか）”时，逻辑对应的是免除义务“不必做（いいえ、〜なくてもいいです）”。",
+                "参加してはいけませんよ": "高频逻辑陷阱：受英语 mustn't 或字面“否定”干扰，若答「参加してはいけません」就变成了“禁止你参加会议！”，与体谅对方工作忙的语境完全不符。",
+                "参加しなければなりませんよ": "这是肯定要求“必须参加”，与句首「いいえ」及“你忙别的工作吧”矛盾。",
+                "参加しないといけませんよ": "同样表示“不参加不行（必须参加）”，与「いいえ」矛盾。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "この部屋はそのまま入れますから、入口で靴を（　）いいですよ。",
+              "task": "用动词「脱ぐ（ぬぐ）」接「なくても」的形式填入（　），表示“不脱鞋也可以”。",
+              "answer": "脱がなくても",
+              "choices": [],
+              "feedback": "この部屋はそのまま入（はい）れますから、入口（いりぐち）で靴（くつ）を脱（ぬ）がなくてもいいですよ。\n这个房间可以直接进去，所以在入口处不脱鞋也可以哦。\n五段动词「脱ぐ」变ない形「脱がない」，去「い」加「くても」构成「脱がなくても」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:57a051cfb00a4d07a4840553a25dc98c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:reason:kara",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1416400:ぬぐ:jmdict:1416400:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1582820:いりぐち:jmdict:1582820:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "脱がなくても",
+                "ぬがなくても"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "一人で住む部屋ですから、そんなに（　）大丈夫です。",
+              "task": "用い形容词「広い（ひろい）」接「なくても」的形式填入（　），表示“没那么宽敞也没关系”。",
+              "answer": "広くなくても",
+              "choices": [],
+              "feedback": "一人で住（す）む部屋（へや）ですから、そんなに広（ひろ）くなくても大丈夫（だいじょうぶ）です。\n因为是一个人住的房间，没那么宽敞也没关系。\nい形容词「広い」去「い」加「くなくても」，后面既可接「いいです」，也可接「大丈夫です／かまいません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f6cee20b6337829446766c3c4418dfd6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_negative",
+                  "grammar:copula:polite",
+                  "grammar:reason:kara",
+                  "grammar:relative:verb_noun",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "広くなくても",
+                "ひろくなくても"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -3973,6 +4338,60 @@
               },
               "hint": "明天不用一大早来公司。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "那本词典我今天不用，所以不是今天归还也没关系哦。",
+              "task": "按自然语序排成一句话。",
+              "answer": "その辞書は今日使いませんから、返すのは今日でなくても大丈夫ですよ。",
+              "choices": [
+                "その辞書は今日使いませんから、",
+                "返すのは",
+                "今日でなくても",
+                "大丈夫ですよ。"
+              ],
+              "feedback": "その辞書（じしょ）は今日（きょう）使（つか）いませんから、返（かえ）すのは今日でなくても大丈夫（だいじょうぶ）ですよ。\n那本词典我今天不用，所以不是今天归还也没关系哦。\n名词「今日」后接「でなくても大丈夫ですよ」，柔和地免除对方当天必须归还的负担。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:b6584f24069c84715c29e7b87620cd57",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 22,
+                    "quote": "不是今天归还也没关系"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:nominalization:koto_no",
+                  "grammar:reason:kara",
+                  "grammar:verb:masen",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1318970:じしょ:jmdict:1318970:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1512130:かえす:jmdict:1512130:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "その辞書は今日使いませんから、返すのは今日でなくても大丈夫ですよ。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_transform": [
@@ -4444,6 +4863,64 @@
                 "reviewed": true,
                 "scenario_id": "shop_counter"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めてはいけませんよ。",
+              "task": "B想宽慰A“不用现在马上决定”，但标出部分误用成了禁止句型，选出正确的改法。",
+              "answer": "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなくてもいいですよ。",
+              "choices": [
+                "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなくてもいいですよ。",
+                "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなくてはいいですよ。",
+                "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めるなくてもいいですよ。",
+                "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなければなりませんよ。"
+              ],
+              "feedback": "正确对话：B：いいえ、来週（らいしゅう）まで時間（じかん）がありますから、今（いま）すぐ決（き）めなくてもいいですよ。\n「決めてはいけません」是严令禁止“不许现在决定！”，而B的意思是“离下周还有时间，不必现在马上定下来（现在定也可以，晚点定也可以）”，因此必须改为表示没有义务的「決めなくてもいいですよ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:2e55335bc27e94ba0471f4a12c444b0d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 48,
+                    "end": 61,
+                    "quote": "今すぐ決めてはいけませんよ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:embedded_question:ka_douka",
+                  "grammar:obligation:nakereba",
+                  "grammar:particle_kara_made:range",
+                  "grammar:prohibition:te_wa",
+                  "grammar:reason:kara",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1302090:さんか:jmdict:1302090:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:permission:nakutemo"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなくてもいいですよ。": "正确：否定「決めなければなりませんか」（必须马上决定吗）应使用免除义务的「決めなくてもいいですよ」（不马上决定也可以哦）。",
+                "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなくてはいいですよ。": "错误：助词搭配错误，「なくてもいい」必须用「も」，不能用「は」（「なくては」后面只能接「いけない／ならない」）。",
+                "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めるなくてもいいですよ。": "错误：一段动词「決める」接「なくても」必须去掉「る」，作「決めなくても」。",
+                "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなければなりませんよ。": "错误：与「いいえ」及“到下周前还有时间”的宽慰语境自相矛盾。"
+              }
             }
           ],
           "controlled_sentence_production": [
@@ -4903,6 +5380,60 @@
           },
           "3a261ffeacc4b4754c7061665b43f73a1921e3733f0ad7f0acfff70e2686727f": {
             "background_glosses": []
+          },
+          "8cce195700b9334aaa26ecfa4ffcd9a3081656e5d7b4e89dcbba3aab9edbd687": {
+            "background_glosses": [],
+            "option_notes": {
+              "说明这里没有脱鞋的义务，直接穿着鞋进去也没关系": "正确：「〜なくてもかまいません」与「〜なくてもいいです」意思相同而语气略更郑重，表示“不……也无妨、没关系”。",
+              "严厉禁止客人在店门口把鞋脱掉": "注意区分免除义务与禁止：店员只是消除客人的顾虑“不用脱鞋也行”，并不是禁止脱鞋（「脱いではいけません」）。",
+              "要求客人进店前必须先把鞋脱在门口": "要求必须脱鞋是「靴を脱がなければなりません」，与句意正好相反。",
+              "提醒客人最好不要穿新鞋进店": "句中没有建议句型「ないほうがいい」，也没有提到新鞋。"
+            }
+          },
+          "bbf29cccb1b96217b8d3af636485c3be51e69a9ba807e3e1d59e19eed5cdb361": {
+            "background_glosses": [],
+            "option_notes": {
+              "名词接「でなくても大丈夫です」，表示“不是今天也没关系”，免除了今天必须归还的限定": "正确：名词与な形容词接「なくてもいい／なくても大丈夫」时，先接「で」（口语或作「じゃ」）成「今日でなくても大丈夫です」，意为“不一定非得今天也行”。",
+              "规定今天绝对不许还词典，今天还就拒收": "「今日でなくても大丈夫」只是放宽期限“不必非在今天”，并不是禁止今天归还。",
+              "催促A必须在今天天黑之前把词典送回来": "B明确说了「いいえ……来週返してください」（不用，下周还就可以）。",
+              "表示词典送给A了，以后永远不用还了": "后句「来週返してください」说明下周还是要还的。"
+            }
+          },
+          "bc37333e6f623f005bc82667bd81ff8034bd1f20b9413f14018cf1519f33836e": {
+            "background_glosses": [],
+            "option_notes": {
+              "高くなくても": "正确：い形容词「高い」先变否定「高くない」，再把词尾「い」改为「くても」，构成「高くなくてもいいです」（不贵也可以）。",
+              "高くないでも": "错误：否定词尾「ない」接「ても」必须按い形容词规则变为「なくても」，不能直接加「でも」。",
+              "高いでなくても": "错误：い形容词不能像名词那样加「でなくても」。",
+              "高くては": "错误：「高くては」后面一般接否定评价（如「高くては買えません」“太贵的话买不起”），与后文搭配「いいです」及“只要轻便就好”不符。"
+            }
+          },
+          "7f2eb92049157c9055806f25a8df4e96002be59f4610558446729329ab15756f": {
+            "background_glosses": [],
+            "option_notes": {
+              "静かでなくても": "正确：な形容词「静か」先变否定「静かではない／静かでない」，再去「い」改「くても」成为「静かでなくてもいいです」（口语也可说「静かじゃなくてもいいです」）。",
+              "静かなくても": "错误：な形容词词干「静か」不能漏掉「で」直接接「なくても」。",
+              "静かくなくても": "错误：「静か」是な形容词而非い形容词，不能变成「静かく」。",
+              "静かではなくては": "错误：「〜ではなくてはいけない／ならない」表示“必须安静”，与前面「あまり」（不太……也行）相矛盾。"
+            }
+          },
+          "9fe93e2b474631fc9b0f979d497ed90f3eee02a6ec3dec67c9430518045ebf6e": {
+            "background_glosses": [],
+            "option_notes": {
+              "参加しなくてもいいですよ": "正确：否定“必须做（〜なければなりませんか）”时，逻辑对应的是免除义务“不必做（いいえ、〜なくてもいいです）”。",
+              "参加してはいけませんよ": "高频逻辑陷阱：受英语 mustn't 或字面“否定”干扰，若答「参加してはいけません」就变成了“禁止你参加会议！”，与体谅对方工作忙的语境完全不符。",
+              "参加しなければなりませんよ": "这是肯定要求“必须参加”，与句首「いいえ」及“你忙别的工作吧”矛盾。",
+              "参加しないといけませんよ": "同样表示“不参加不行（必须参加）”，与「いいえ」矛盾。"
+            }
+          },
+          "4cff2b6ff72d3c91f8718e0f67347f26ccd6df868af20d5272f4a9e1e7bc1cf1": {
+            "background_glosses": [],
+            "option_notes": {
+              "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなくてもいいですよ。": "正确：否定「決めなければなりませんか」（必须马上决定吗）应使用免除义务的「決めなくてもいいですよ」（不马上决定也可以哦）。",
+              "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなくてはいいですよ。": "错误：助词搭配错误，「なくてもいい」必须用「も」，不能用「は」（「なくては」后面只能接「いけない／ならない」）。",
+              "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めるなくてもいいですよ。": "错误：一段动词「決める」接「なくても」必须去掉「る」，作「決めなくても」。",
+              "A：参加するかどうか、今すぐ決めなければなりませんか。\nB：いいえ、来週まで時間がありますから、今すぐ決めなければなりませんよ。": "错误：与「いいえ」及“到下周前还有时间”的宽慰语境自相矛盾。"
+            }
           }
         },
         "history": {

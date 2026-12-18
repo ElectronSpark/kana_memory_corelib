@@ -632,6 +632,107 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "日本で一番高い山を知っていますか。",
+              "task": "句中「日本で」的「で」起什么作用？",
+              "answer": "划定比较“最高”时所考察的范围（“在日本范围内”）",
+              "choices": [
+                "划定比较“最高”时所考察的范围（“在日本范围内”）",
+                "标明使用日本制造的工具手段",
+                "标明导致某事发生的天气原因",
+                "标明说话人即将前往的目的地"
+              ],
+              "feedback": "日本で一番高い山を知っていますか。\n你知道日本最高的山吗？\n在最高级句型「〜で一番……」中，「で」负责框定比较的圈子，如「日本で一番」「この中で一番」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:68034f48b42c89f6db6bf77bb8a8f160",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 3,
+                    "quote": "で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:comparison:ichiban",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1302680:やま:jmdict:1302680:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "geography_culture"
+              },
+              "option_notes": {
+                "划定比较“最高”时所考察的范围（“在日本范围内”）": "搭配「一番」（意为“最”）时，场所或集合名词后接「で」用来划定评测比较的界限范围。",
+                "标明使用日本制造的工具手段": "「日本」是国家范围，不是工具手段。",
+                "标明导致某事发生的天气原因": "句中询问哪座山最高，没有因果关系。",
+                "标明说话人即将前往的目的地": "目的地用「日本へ／日本に」，不用「日本で」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "今朝は雨で電車が遅れました。",
+              "task": "句中「雨で」的「で」表示什么？",
+              "answer": "标明造成电车晚点的客观自然原因（“因为下雨”）",
+              "choices": [
+                "标明造成电车晚点的客观自然原因（“因为下雨”）",
+                "标明电车行驶所在的场所位置",
+                "标明电车运行所依赖的动力工具",
+                "标明比较哪趟电车更慢的范围"
+              ],
+              "feedback": "今朝は雨で電車が遅れました。\n今天早上因为下雨，电车晚点了。\n天气、疾病、事故等名词直接加「で」（如「雨で遅れる」「病気で休む」），可简洁地道地交代客观原因。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:78849c8bfa4c06e4c4b811ad33f6ac4d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 5,
+                    "quote": "で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "option_notes": {
+                "标明造成电车晚点的客观自然原因（“因为下雨”）": "「雨・雪・風邪・病気・事故」等名词后接「で」，表示引发后项结果的客观原因。",
+                "标明电车行驶所在的场所位置": "「雨」是天气现象而非空间地点。",
+                "标明电车运行所依赖的动力工具": "雨水不是操作工具或交通手段。",
+                "标明比较哪趟电车更慢的范围": "句中没有比较结构，「雨で」说明晚点事由。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -2151,6 +2252,201 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "果物の中（　）何が一番好きですか。",
+              "task": "选择正确的助词补全“在水果当中最喜欢什么”。",
+              "answer": "で",
+              "choices": [
+                "で",
+                "に",
+                "を",
+                "へ"
+              ],
+              "feedback": "果物の中で何が一番好きですか。\n在水果当中你最喜欢什么？\n不要被中文“在……里面”误导选成「に」：只要后面是在某个集合里选出“最……的一项”，一律用「〜の中で一番……」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:9580961c49d4aff8d6fe012bfbf34904",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:comparison:ichiban",
+                  "grammar:copula:polite",
+                  "grammar:location:relative",
+                  "grammar:particle_no:possession",
+                  "grammar:preference:ga",
+                  "grammar:question:ka",
+                  "word:jmdict:1193060:くだもの:jmdict:1193060:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "daily_chat"
+              },
+              "option_notes": {
+                "で": "「〜の中で」用于划定挑选与比较的集合范围（“在水果这一范围里”）。",
+                "に": "中文说“在水果里”，但后面不是存在动词「ある／いる」，而是挑选最高级「一番好き」，必须用范围助词「で」。",
+                "を": "「好き」不用「を」框定范围。",
+                "へ": "标移动方向，不能标选择范围。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "弟は昨日、病気（　）学校を休みました。",
+              "task": "选择正确的助词补全“因为生病向学校请假休息了”。",
+              "answer": "で",
+              "choices": [
+                "で",
+                "を",
+                "へ",
+                "と"
+              ],
+              "feedback": "弟は昨日、病気で学校を休みました。\n弟弟昨天因病没去上学。\n「病気で学校を休む」「風邪で仕事を休む」是极高频固定搭配：原因用「で」，请假缺席的学校或工作用「を」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:5a8131aeeaf85fc9bf19aae09d21e4b4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1490230:びょうき:jmdict:1490230:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "health_medical"
+              },
+              "option_notes": {
+                "で": "疾病、感冒、事故等客观状况名词＋「で」表示原因（“因病请假”）。",
+                "を": "后面的「学校を」已是「休みました」的宾语，原因名词不能用「を」。",
+                "へ": "标移动方向，不能表生病原因。",
+                "と": "标同伴或比较对象，不能表原因。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "大雪（　）バスが来ませんでした。",
+              "task": "填入一个假名助词，表示“因为大雪公交车没来”。",
+              "answer": "で",
+              "choices": [],
+              "feedback": "大雪でバスが来ませんでした。\n因为大雪，公交车没来。\n「雨で」「雪で」「事故で」都用「で」直接点出造成交通受阻的客观原因。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:300601bb1f60e4812d27fa31b7cb15d1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1386500:ゆき:jmdict:1386500:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "commute_transport"
+              },
+              "accepted_answers": [
+                "で"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "一年の季節の中（　）春が一番好きです。",
+              "task": "填入一个假名助词，划定“在一年四季当中”这一比较范围。",
+              "answer": "で",
+              "choices": [],
+              "feedback": "一年の季節の中で春が一番好きです。\n在一年四季当中我最喜欢春天。\n凡是「〜の中で一番……」（在……之中最……），范围助词一律填「で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:35f634a3fc693d01e2cbb174da988b92",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:comparison:ichiban",
+                  "grammar:copula:polite",
+                  "grammar:location:relative",
+                  "grammar:particle_no:possession",
+                  "grammar:preference:ga",
+                  "word:jmdict:1160790:いち:jmdict:1160790:sense:1",
+                  "word:jmdict:1222840:きせつ:jmdict:1222840:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1341000:はる:jmdict:1341000:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "nature_outdoors"
+              },
+              "accepted_answers": [
+                "で"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
             }
           ],
           "grammar_reorder": [
@@ -3200,6 +3496,61 @@
               },
               "hint": "弟弟在家里睡觉。",
               "hint_policy": "fold_always"
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "これは ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "これは日本で一番高い山です。",
+              "choices": [
+                "これは",
+                "日本で",
+                "一番",
+                "高い",
+                "山です。"
+              ],
+              "feedback": "これは日本で一番高い山です。\n这是日本最高的山。\n「日本で」划定比较范围，「一番高い」修饰「山です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:aef1e09e1adc76212ba259a5dbfcb029",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "これは ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:comparison:ichiban",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1302680:やま:jmdict:1302680:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "geography_culture"
+              },
+              "accepted_answers": [
+                "これは日本で一番高い山です。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "hint": "这是日本最高的山。"
             }
           ],
           "grammar_transform": [
@@ -4050,6 +4401,56 @@
                   "grammar:particle_de:location"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "昨日は風邪に仕事を休みました。",
+              "task": "句中标原因的助词用错了，请选出自然正确的日语句子。",
+              "answer": "昨日は風邪で仕事を休みました。",
+              "choices": [
+                "昨日は風邪で仕事を休みました。",
+                "昨日は風邪を仕事を休みました。",
+                "昨日は風邪へ仕事を休みました。",
+                "昨日は風邪と仕事を休みました。"
+              ],
+              "feedback": "昨日は風邪で仕事を休みました。\n昨天因为感冒请假没去上班。\n名词表客观原因用「風邪で」「病気で」「雨で」，不用「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:1ba3e67457650d840894252fed989b30",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "風邪に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1583720:かぜ:jmdict:1583720:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "health_medical"
+              },
+              "option_notes": {
+                "昨日は風邪で仕事を休みました。": "感冒、生病等客观身体状况导致请假，固定用原因助词「で」（「風邪で休む」）。",
+                "昨日は風邪を仕事を休みました。": "句中「仕事を」已是「休みました」的宾语，不能叠出两个「を」。",
+                "昨日は風邪へ仕事を休みました。": "「へ」标移动方向，不能标生病原因。",
+                "昨日は風邪と仕事を休みました。": "「と」表并列或同伴，不能标请假的原因。"
               }
             }
           ],
@@ -5142,6 +5543,51 @@
           },
           "f8d09a562988c945d4c5470f67a557d0947524df6751ae3432518db565844903": {
             "background_glosses": []
+          },
+          "f7d84e5862958b9ab78f39105ee16520135a6ace1cfc1be03e7f8aac4a68b846": {
+            "background_glosses": [],
+            "option_notes": {
+              "划定比较“最高”时所考察的范围（“在日本范围内”）": "搭配「一番」（意为“最”）时，场所或集合名词后接「で」用来划定评测比较的界限范围。",
+              "标明使用日本制造的工具手段": "「日本」是国家范围，不是工具手段。",
+              "标明导致某事发生的天气原因": "句中询问哪座山最高，没有因果关系。",
+              "标明说话人即将前往的目的地": "目的地用「日本へ／日本に」，不用「日本で」。"
+            }
+          },
+          "cadea05ad3e8bc768090fe08e294b56adfd7b15570794e2a7df625c85b8c5813": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明造成电车晚点的客观自然原因（“因为下雨”）": "「雨・雪・風邪・病気・事故」等名词后接「で」，表示引发后项结果的客观原因。",
+              "标明电车行驶所在的场所位置": "「雨」是天气现象而非空间地点。",
+              "标明电车运行所依赖的动力工具": "雨水不是操作工具或交通手段。",
+              "标明比较哪趟电车更慢的范围": "句中没有比较结构，「雨で」说明晚点事由。"
+            }
+          },
+          "b98a1e3e3995a4f23b15f84780d6032843179fe2ee7f4a19a36dc11862c0cb81": {
+            "background_glosses": [],
+            "option_notes": {
+              "で": "「〜の中で」用于划定挑选与比较的集合范围（“在水果这一范围里”）。",
+              "に": "中文说“在水果里”，但后面不是存在动词「ある／いる」，而是挑选最高级「一番好き」，必须用范围助词「で」。",
+              "を": "「好き」不用「を」框定范围。",
+              "へ": "标移动方向，不能标选择范围。"
+            }
+          },
+          "172907b9663db670cb4ae268986719b2e9ab6fff4e8048934162969ddd083442": {
+            "background_glosses": [],
+            "option_notes": {
+              "で": "疾病、感冒、事故等客观状况名词＋「で」表示原因（“因病请假”）。",
+              "を": "后面的「学校を」已是「休みました」的宾语，原因名词不能用「を」。",
+              "へ": "标移动方向，不能表生病原因。",
+              "と": "标同伴或比较对象，不能表原因。"
+            }
+          },
+          "02af719309126703f6ee38cfa088a8b845fd41b18dc38291874e60e97112179e": {
+            "background_glosses": [],
+            "option_notes": {
+              "昨日は風邪で仕事を休みました。": "感冒、生病等客观身体状况导致请假，固定用原因助词「で」（「風邪で休む」）。",
+              "昨日は風邪を仕事を休みました。": "句中「仕事を」已是「休みました」的宾语，不能叠出两个「を」。",
+              "昨日は風邪へ仕事を休みました。": "「へ」标移动方向，不能标生病原因。",
+              "昨日は風邪と仕事を休みました。": "「と」表并列或同伴，不能标请假的原因。"
+            }
           }
         },
         "history": {
