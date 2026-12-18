@@ -2890,6 +2890,50 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：これは本です。\nB：（　）本は先生のですか。\nA：はい、そうです。",
+              "task": "修饰名词「本」，指 A 手上的书。",
+              "answer": "その",
+              "choices": [
+                "その",
+                "それ",
+                "これ",
+                "あれ"
+              ],
+              "feedback": "A：これは本です。\nB：その本は先生のですか。\nA：はい、そうです。\nA：这是一本书。B：你手上那本书是老师的吗？A：是的。\n书在听者 A 手里，B 在名词「本」前用「その」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:6648a332f284c286285fe2483b85d0d7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:2837492:そうです:jmdict:2837492:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:determiners"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -5372,6 +5416,15 @@
               "あの": "これ可单独作名词成分，这组形式不可在不接名词时直接当“这个”（句意：远处那个人是学生。）。",
               "あれ": "对应「これ・それ・あれ：指物」（按说话者与听者的位置指示物品），与本句语法或语境不符。",
               "あそこ": "对应「ここ・そこ・あそこ：指地点」（指示地点），与本句语法或语境不符。"
+            }
+          },
+          "2a08737f5865b2c23464a65387bb8b07b8a9a4302f2a9c082bc88487d2dcb600": {
+            "background_glosses": [],
+            "option_notes": {
+              "その": "指对方手上的书，后接名词「本」，用「その本」。",
+              "それ": "「それ」单独指代物品，不能直接修饰「本」。",
+              "これ": "「これ」单独指代物品，不能直接修饰「本」。",
+              "あれ": "「あれ」单独指代物品，不能直接修饰「本」。"
             }
           }
         },

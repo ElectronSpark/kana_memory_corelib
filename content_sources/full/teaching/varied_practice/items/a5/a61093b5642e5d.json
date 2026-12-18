@@ -1373,6 +1373,47 @@
               "readings": {
                 "もしもし": "もしもし"
               }
+            },
+            {
+              "prompt": "もしもし？もしもし？",
+              "task": "电话里对方连续问了两遍，语调升高。最可能发生了什么？",
+              "answer": "对方听不到你的声音",
+              "choices": [
+                "对方听不到你的声音",
+                "对方要挂电话了",
+                "对方在叫服务员",
+                "对方在道歉"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "もしもし？もしもし？\n喂？喂？\nもしもし 上扬着重复，是在确认对方还在不在、听不听得到。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:9433c9a3d7758bf2888f46a014b8121a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "もしもし"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012550:もしもし:jmdict:1012550:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "phone_call"
+              }
             }
           ],
           "vocab_audio_meaning": [
@@ -1622,6 +1663,15 @@
               "ただいま": "用于本人回到家进门时，不用于打电话询问对方在不在家。",
               "いただきます": "用于用餐开始前的寒暄，与打电话场景无关。",
               "さようなら": "用于分别或结束交谈时的道别，不用于电话刚接通开口时。"
+            }
+          },
+          "8a8ec637b65c81a118a25561e1c02256eaa6596e503865f608fa339f26c5e3f6": {
+            "background_glosses": [],
+            "option_notes": {
+              "对方听不到你的声音": "电话里升调连问两声「もしもし？」，是在确认线路是否畅通、对方能否听到声音。",
+              "对方要挂电话了": "准备挂电话通常会说「失礼します」或「じゃあね」，不会用升调反复叫「もしもし？」。",
+              "对方在叫服务员": "在店里呼叫服务员一般说「すみません」，「もしもし」只用在打电话时。",
+              "对方在道歉": "表达道歉应说「すみません」或「ごめんなさい」，「もしもし」没有致歉之意。"
             }
           }
         }

@@ -2538,6 +2538,40 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：明日、何をしますか。\nB：図書館へ本を（　）。",
+              "task": "用假名补全句子。",
+              "answer": "よみにいきます",
+              "accepted_answers": [
+                "よみにいきます",
+                "読みに行きます",
+                "読みにいきます",
+                "よみに行きます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：明日、何をしますか。　B：図書館へ本を読みに行きます。\nA：明天做什么？　B：去图书馆看书。\n「読みます」去掉「ます」＋「に行きます」，说明去图书馆是为了看书。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:4c3b08176ceed8e1ed9835a4568e4373",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "library_reading"
+              },
+              "hint": "A：明天做什么？　B：去图书馆看书。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_reorder": [
@@ -5525,6 +5559,9 @@
             "background_glosses": []
           },
           "c8e8a5edfe52239bbb99788299169004553dedd40e79f70657af2d986a44fa53": {
+            "background_glosses": []
+          },
+          "e7322ecf8cc6073a177ca6c5c3e2a4d53c5a77dd98eb17b5aa5235939cdae7bc": {
             "background_glosses": []
           }
         },
