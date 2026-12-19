@@ -5258,6 +5258,378 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "A：来ましたか。\nB：はい、来（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ました",
+              "choices": [
+                "ました",
+                "ませんでした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：来ましたか。\nB：はい、来ました。\nA：来了吗？　B：是的。\n「はい」回应的是过去的提问，用「ました」作肯定回答。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:618da9c1c512daf318e89835d749d687",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "grammar:verb:masen"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "hint": "A：来了吗？　B：是的。"
+            },
+            {
+              "prompt": "A：来ましたか。\nB：いいえ、来（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ませんでした",
+              "choices": [
+                "ました",
+                "ませんでした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：来ましたか。\nB：いいえ、来ませんでした。\nA：来了吗？　B：没有。\n「いいえ」回应的是过去的提问，用「ませんでした」作否定回答。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:8f41a91b502e7b2b00320aa88ffeb7ed",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "grammar:verb:masen"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "hint": "A：来了吗？　B：没有。"
+            },
+            {
+              "prompt": "A：見ましたか。\nB：はい、見（　）。",
+              "task": "用假名补全句子。",
+              "answer": "ました",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：見ましたか。\nB：はい、見ました。\nA：看了吗？　B：是的。\n「はい」回应的是过去的提问，用「ました」作肯定回答。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "polite_ending_completion",
+                "context_id": "context:deccc8f5bcfa5568eb5b4ce57a10363c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "grammar:verb:masen"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "ました"
+              ],
+              "hint": "A：看了吗？　B：是的。"
+            },
+            {
+              "prompt": "A：見ましたか。\nB：いいえ、見（　）。",
+              "task": "用假名补全句子。",
+              "answer": "ませんでした",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：見ましたか。\nB：いいえ、見ませんでした。\nA：看了吗？　B：没有。\n「いいえ」回应的是过去的提问，用「ませんでした」作否定回答。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "polite_ending_completion",
+                "context_id": "context:b200fe01c7eaf0974b3319ae5c55d3a6",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "grammar:verb:masen"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "ませんでした"
+              ],
+              "hint": "A：看了吗？　B：没有。"
+            },
+            {
+              "prompt": "A：昨日、家で食べましたか。\nB：はい、食べ（　）。",
+              "task": "用假名补全句子。",
+              "answer": "ました",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：昨日、家で食べましたか。\nB：はい、食べました。\nA：昨天在家吃饭了吗？　B：是的。\n「はい」回应的是过去的提问，用「ました」作肯定回答。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "polite_ending_completion",
+                "context_id": "context:0d2ebbf5bd150ddb5c49ccca34d57e46",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "grammar:verb:masen",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "grammar:particle_de:location"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "ました"
+              ],
+              "hint": "A：昨天在家吃饭了吗？　B：是的。"
+            },
+            {
+              "prompt": "A：昨日、家で食べましたか。\nB：いいえ、食べ（　）。",
+              "task": "用假名补全句子。",
+              "answer": "ませんでした",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：昨日、家で食べましたか。\nB：いいえ、食べませんでした。\nA：昨天在家吃饭了吗？　B：没有。\n「いいえ」回应的是过去的提问，用「ませんでした」作否定回答。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "polite_ending_completion",
+                "context_id": "context:6abe90dc1605ba597f5f80271a32a37d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "grammar:verb:masen",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "grammar:particle_de:location"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "ませんでした"
+              ],
+              "hint": "A：昨天在家吃饭了吗？　B：没有。"
+            },
+            {
+              "prompt": "A：昨日、名前を書きましたか。\nB：はい、書き（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ました",
+              "choices": [
+                "ました",
+                "ませんでした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：昨日、名前を書きましたか。\nB：はい、書きました。\nA：昨天写名字了吗？　B：是的。\n「はい」回应的是过去的提问，用「ました」作肯定回答。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:706f152a6d638d0cf8204962ddf41100",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "grammar:verb:masen",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "hint": "A：昨天写名字了吗？　B：是的。"
+            },
+            {
+              "prompt": "A：昨日、名前を書きましたか。\nB：いいえ、書き（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ませんでした",
+              "choices": [
+                "ました",
+                "ませんでした"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：昨日、名前を書きましたか。\nB：いいえ、書きませんでした。\nA：昨天写名字了吗？　B：没有。\n「いいえ」回应的是过去的提问，用「ませんでした」作否定回答。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:9d825bebabb8ffedd7f4abcd7a8ecd45",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "grammar:verb:masen",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "hint": "A：昨天写名字了吗？　B：没有。"
             }
           ],
           "grammar_reorder": [
