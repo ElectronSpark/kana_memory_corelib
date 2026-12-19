@@ -5630,6 +5630,131 @@
                 "reviewed": true
               },
               "hint": "A：昨天写名字了吗？　B：没有。"
+            },
+            {
+              "prompt": "A：見ましたか。\nB：はい、見（　）。",
+              "task": "用假名补全句子。",
+              "answer": "ました",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：見ましたか。\nB：はい、見ました。\nA：看了吗？　B：是的。\n「はい」回应的是过去的提问，用「ました」作肯定回答。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "polite_ending_completion",
+                "context_id": "context:deccc8f5bcfa5568eb5b4ce57a10363c",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:question:ka",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "grammar:verb:masen"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "ました"
+              ],
+              "hint": "A：看了吗？　B：是的。"
+            },
+            {
+              "prompt": "已完成 ✓　礼貌体\n昨日、家で食べ（　）。",
+              "task": "用假名补全句子。",
+              "answer": "ました",
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日、家で食べました。\n昨天在家吃了。「昨日」说的是已经完成的事，礼貌过去肯定用「ました」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "polite_ending_completion",
+                "context_id": "context:8af94efaf9e9a416ea2241fe84f82e7d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:verb:groups",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "ました"
+              ],
+              "hint": "昨天在家吃了。"
+            },
+            {
+              "prompt": "ケン ✗　リン ✓\nケンは買いませんでした。リンは買い（　）。",
+              "task": "用假名补全句子。",
+              "answer": "ました",
+              "accepted_answers": [
+                "ました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "ケン ✗　リン ✓\nケンは買いませんでした。リンは買いました。\n小健没买，小琳买了。前一句说的是肯，后一句换成小琳，礼貌过去肯定用「ました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:6309b0dcab73f26ca15d69bde0fa6e10",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              },
+              "hint": "小健没买，小琳买了。"
             }
           ],
           "grammar_reorder": [
@@ -8804,6 +8929,9 @@
             }
           },
           "a1e3908d5b64e8a2b3d2008e6455d145a728b93b1644aa426b9c9942daa7f3fe": {
+            "background_glosses": []
+          },
+          "764ea46e95a4675cfdda6085732ffe556af5db9d8a23b38bf5fdc29bc772878e": {
             "background_glosses": []
           }
         },

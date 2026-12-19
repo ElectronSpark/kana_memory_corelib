@@ -3217,6 +3217,161 @@
                 "reading_safe": false,
                 "accent_safe": false
               }
+            },
+            {
+              "prompt": "A：私は昨日、駅まで歩きました。\nB：私（　）歩きました。",
+              "task": "用假名补全句子。",
+              "answer": "も",
+              "accepted_answers": [
+                "も"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：私は昨日、駅まで歩きました。\nB：私も歩きました。\nA：我昨天走到了车站。B：我也走了。\n「は」也能引出话题。这里要明确表达两人情况相同，所以用「も」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:e55963de95d0345e24f61cd3b93ec15d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              },
+              "hint": "突出两人相同的情况"
+            },
+            {
+              "prompt": "私は先生ではありません。友達（　）先生ではありません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "も",
+              "choices": [
+                "も",
+                "は",
+                "が",
+                "を"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "私は先生ではありません。友達も先生ではありません。\n我不是老师，朋友也不是老师。\n「は」也能引出话题。这里要明确表达两人情况相同，所以用「も」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:3f7c0576a14339b147dc0515070a5ee0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:topic:wa",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              },
+              "hint": "突出两人相同的情况"
+            },
+            {
+              "prompt": "A：私は大学で日本語を読みます。\nB：私（　）大学で読みます。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "も",
+              "choices": [
+                "も",
+                "は",
+                "が",
+                "と"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：私は大学で日本語を読みます。\nB：私も大学で読みます。\nA：我在大学读日语。B：我也在大学读。\n「は」也能引出话题。这里要明确表达两人情况相同，所以用「も」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:0f38971d8d61265cb3cf5f11bb38d9ce",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              },
+              "hint": "突出两人相同的情况"
+            },
+            {
+              "prompt": "田中さんは大学まで歩きました。山田さん（　）大学まで歩きました。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "も",
+              "choices": [
+                "も",
+                "は",
+                "を",
+                "で"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "田中さんは大学まで歩きました。山田さんも大学まで歩きました。\n田中走到了大学，山田也走到了大学。\n「は」也能引出话题。这里要明确表达两人情况相同，所以用「も」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:ee0488a269c33519ab0b4924283d07c8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "self_intro"
+              },
+              "hint": "突出两人相同的情况"
             }
           ],
           "grammar_reorder": [
@@ -5838,6 +5993,36 @@
               "私は犬をも猫をも好きです。": "「好き」不用「を」，且「を」遇「も」也必须脱落。",
               "私は犬もが猫もが好きです。": "「も」与「が」无论前后顺序都不能叠在一起。",
               "私は犬はも猫はも好きです。": "「は」和「も」不能叠成「はも」。"
+            }
+          },
+          "bd199190364096796bc2041ff031d484db24bc59cb72f965aae94fb4ef4093a0": {
+            "background_glosses": []
+          },
+          "2dade315af86032ae840f862c632d740e372a1c7d406747b6aa713e6701b4f5e": {
+            "background_glosses": [],
+            "option_notes": {
+              "も": "朋友和我情况相同，都不是老师，用「も」表示“也”（句意：我不是老师，朋友也不是老师。）。",
+              "は": "两句情况相同时用「は」会像在对比不同情况，缺少“也”的含义。",
+              "が": "带有排他焦点（“朋友才不是老师”）。",
+              "を": "标动作宾语，不能在名词判断句中标主语。"
+            }
+          },
+          "4eae62291c7850e92956bf2c4b047d3b095f95c17241f5dd77a7175cf1f1961f": {
+            "background_glosses": [],
+            "option_notes": {
+              "も": "A：我在大学读日语（句意：B：私も大学で読みます。）。",
+              "は": "B的情况与A相同，用「も」替代「は」自然表达“我也……”。",
+              "が": "强调排他主语（“是我去读”）。",
+              "と": "表示“和……一起”，填成「私と」会让句子缺少主语。"
+            }
+          },
+          "7d3bf0f18d902fe8b09011656b457eb96e8da487412eee1086758aa39238c4bb": {
+            "background_glosses": [],
+            "option_notes": {
+              "も": "山田和田中做了同样的事，用「も」替代「は」表示“山田也……”（句意：田中走到了大学，山田也走到了大学。）。",
+              "は": "山田和田中做了同样的事，用「も」替代「は」表示“山田也……”。",
+              "を": "标宾语或经过的路线，「で」标场所或方式，都不能标单人主语「山田さん」。",
+              "で": "「を」标宾语或经过的路线，「で」标场所或方式，都不能标单人主语「山田さん」。"
             }
           }
         },
