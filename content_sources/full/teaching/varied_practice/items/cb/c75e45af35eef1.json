@@ -1071,6 +1071,43 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "先生：はい、ここまでです。\n学生：先生、（　）。",
+              "task": "补全句子：谢谢您了（刚下课，礼貌过去）",
+              "answer": "ありがとうございました",
+              "accepted_answers": [
+                "ありがとうございました",
+                "どうもありがとうございました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "先生：はい、ここまでです。\n学生：先生、ありがとうございました。\n老师：好，今天就到这里。学生：老师，谢谢您了。\n「ここまでです」标志课程结束，对刚结束的课道谢用「ありがとうございました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a64d562c88f81e64417c39b9a8b4de2d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_kara_made:range",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
+              }
             }
           ]
         },
@@ -1167,6 +1204,9 @@
             "background_glosses": []
           },
           "94bfd73d9068a8aed61edee99b09dd96c9ec3852fb8d3d4039d3e6e1c4749dcb": {
+            "background_glosses": []
+          },
+          "faac08ec0704469ec88899959f01aa02c872964c7c3d40b16ac2b405b7f8ed28": {
             "background_glosses": []
           }
         },
