@@ -1107,6 +1107,250 @@
                 "reviewed": true,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "A：ご飯、おいしかったですね。すみません、（　）。\nB：はい、三千円です。",
+              "task": "补全对话：在店里吃完饭准备离开，招呼店员“麻烦结账”。",
+              "answer": "お会計お願いします",
+              "input_mode": "choice",
+              "feedback": "A：ご飯、おいしかったですね。すみません、お会計お願いします。\nB：はい、三千円です。\n在餐厅吃完饭请店员买单结账时说「お会計お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:382894aafc680284",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:kore_wa_dou_iu_imi_desu_ka",
+                  "grammar:expression:yukkuri_onegai_shimasu",
+                  "grammar:quantity:counters",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1388740:せん:jmdict:1388740:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1579350:さん:jmdict:1579350:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お会計お願いします",
+                "いらっしゃいませ",
+                "ゆっくりお願いします",
+                "これはどういう意味ですか"
+              ],
+              "option_notes": {
+                "お会計お願いします": "用完餐叫店员买单，店员随即报出总价「三千円です」，正对应「お会計お願いします」。",
+                "いらっしゃいませ": "是店员对顾客说的“欢迎光临”，顾客不能这么说。",
+                "ゆっくりお願いします": "是请求对方说话慢一点，与买单报账无关。",
+                "これはどういう意味ですか": "是请教词义“这是什么意思？”，不会得到“3000日元”的回答。"
+              }
+            },
+            {
+              "prompt": "A：もう時間ですね。店を出ますか。\nB：はい。すみません、（　）。",
+              "task": "补全对话：看时间差不多准备离店前，转头对店员说“麻烦结账”。",
+              "answer": "お会計お願いします",
+              "input_mode": "choice",
+              "feedback": "A：もう時間ですね。店を出ますか。\nB：はい。すみません、お会計お願いします。\n准备离店前招呼服务员结账时用「お会計お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a3304fcca8ca2205",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:expression:daijoubu_desu_ka",
+                  "grammar:expression:hontou_desu_ka",
+                  "grammar:expression:omatase_shimashita",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 32,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お会計お願いします",
+                "大丈夫ですか",
+                "本当ですか",
+                "お待たせしました"
+              ],
+              "option_notes": {
+                "お会計お願いします": "准备离开餐厅或咖啡店前，向店员说「すみません、お会計お願いします」请求结账。",
+                "大丈夫ですか": "是关心别人“没事吧？”，不用于叫店员买单。",
+                "本当ですか": "是惊讶反问“真的吗？”，与离店买单无关。",
+                "お待たせしました": "是店员或让别人久等的一方说的“让您久等了”。"
+              }
+            },
+            {
+              "prompt": "A：あの、すみません、（　）。\nB：はい、八百円です。",
+              "task": "补全对话：向店员提出结账请求，店员回答一共八百日元。",
+              "answer": "お会計お願いします",
+              "input_mode": "choice",
+              "feedback": "A：あの、すみません、お会計お願いします。\nB：はい、八百円です。\n在店里请求结账时，常用「すみません、お会計お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:ca36c135226fbc37",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:jaane",
+                  "grammar:expression:mou_ichido_onegai_shimasu",
+                  "grammar:expression:sumimasen_yoku_wakarimasen",
+                  "grammar:quantity:counters",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:1583090:はち:jmdict:1583090:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お会計お願いします",
+                "もう一度お願いします",
+                "すみません、よくわかりません",
+                "じゃあね"
+              ],
+              "option_notes": {
+                "お会計お願いします": "用「あの、すみません」礼貌搭话后说「お会計お願いします」，店员随即报出账单金额「八百円です」。",
+                "もう一度お願いします": "用于没听清请再说一遍，一般不以搭话词「あの、すみません」开启新请求来引出账单。",
+                "すみません、よくわかりません": "表示“我不太明白”，不会让店员直接回答“好的，800日元”。",
+                "じゃあね": "是朋友间的道别“拜拜”。"
+              }
+            },
+            {
+              "prompt": "A：もう帰りますか。\nB：ええ。すみません、（　）。",
+              "task": "补全对话：在店里准备离开时叫住店员，礼貌地说“麻烦结账”。",
+              "answer": "お会計お願いします",
+              "input_mode": "choice",
+              "feedback": "A：もう帰りますか。\nB：ええ。すみません、お会計お願いします。\nA：要回去了吗？ B：嗯。劳驾，麻烦结账。——在餐厅吃好准备离开时对店员说「すみません、お会計お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:071b9aee5e512cc6",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:expression:fukuro_irimasu_ka",
+                  "grammar:expression:mou_ichido_onegai_shimasu",
+                  "grammar:expression:yukkuri_onegai_shimasu",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お会計お願いします",
+                "袋いりますか",
+                "もう一度お願いします",
+                "ゆっくりお願いします"
+              ],
+              "option_notes": {
+                "お会計お願いします": "用完餐准备离开时对店员说「すみません、お会計お願いします」（劳驾，麻烦结账）。",
+                "袋いりますか": "意为“需要袋子吗？”，是便利店店员问顾客的话，不是顾客结账时说的话。",
+                "もう一度お願いします": "意为“请再说一遍”，用于没听清对方说话时，不用于主动叫店员买单。",
+                "ゆっくりお願いします": "意为“请说慢一点”，与用餐结束买单离开的场景无关。"
+              }
+            },
+            {
+              "prompt": "A：この水も買いますね。すみません、（　）。\nB：はい、千五百円です。",
+              "task": "补全对话：选好要一并购买的水后向店员提出结账，店员随后报出金额一千五百日元。",
+              "answer": "お会計お願いします",
+              "input_mode": "choice",
+              "feedback": "A：この水も買いますね。すみません、お会計お願いします。\nB：はい、千五百円です。\nA：这瓶水我也一起买哦。劳驾，麻烦结账。 B：好的，一千五百日元。——买单时说「お会計お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:bce8f37f6acc3365",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:chotto_matte_kudasai",
+                  "grammar:expression:hontou_desu_ka",
+                  "grammar:expression:sumimasen_yoku_wakarimasen",
+                  "grammar:particle_mo:additive",
+                  "grammar:quantity:counters",
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1268060:ご:jmdict:1268060:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1388740:せん:jmdict:1388740:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お会計お願いします",
+                "ちょっと待ってください",
+                "すみません、よくわかりません",
+                "本当ですか"
+              ],
+              "option_notes": {
+                "お会計お願いします": "向店员请求买单「お会計お願いします」，与店员紧接着报出总价「千五百円です」完全对应。",
+                "ちょっと待ってください": "意为“请稍等一下”，不会引起店员直接报出账单金额「はい、千五百円です」。",
+                "すみません、よくわかりません": "表示“我不太明白”，不符合选好商品请求买单的场景。",
+                "本当ですか": "表示惊讶反问“真的吗？”，不能用作向店员发起买单的请求。"
+              }
             }
           ]
         },

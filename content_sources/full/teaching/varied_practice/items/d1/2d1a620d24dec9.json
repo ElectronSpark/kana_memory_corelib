@@ -896,6 +896,49 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：あの人は先生ではありません。友達です。\nB：そうですか。",
+              "task": "听对方说明那个人不是老师而是朋友后。B 的「そうですか」是什么意思？",
+              "answer": "是吗；这样啊（听到新消息时）",
+              "input_mode": "choice",
+              "feedback": "A：あの人は先生ではありません。友達です。\nB：そうですか。\nA：那个人不是老师，是朋友。B：是吗，这样啊。\n得知新情况或听完对方纠正后，B 用「そうですか」平静承接信息。",
+              "safe": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "meaning_choice",
+                "context_id": "context:bridge_v1:74861075baaf7f09",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 29,
+                    "quote": "そうですか"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "是吗；这样啊（听到新消息时）",
+                "好啊；太棒了（赞同对方提议时）",
+                "请稍等一下（自己还没准备好时）",
+                "请说慢一点（跟不上对方语速时）"
+              ],
+              "option_notes": {
+                "是吗；这样啊（听到新消息时）": "听完对方的解释或新信息后，B 用句尾下降语调的「そうですか」表示“原来是这样啊”。",
+                "好啊；太棒了（赞同对方提议时）": "赞同提议或称赞时用「いいですね」，不是承接信息的「そうですか」。",
+                "请稍等一下（自己还没准备好时）": "请求稍等时用「ちょっと待ってください」，与「そうですか」不同。",
+                "请说慢一点（跟不上对方语速时）": "请对方放慢语速时用「ゆっくりお願いします」，与「そうですか」不同。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -1324,6 +1367,107 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "classroom"
+              }
+            },
+            {
+              "prompt": "A：先生は今、学校にいませんよ。\nB：（　）。また明日来ますね。",
+              "task": "补全对话：得知老师现在不在学校这一新情况后，自然承接“是吗、这样啊”。",
+              "answer": "そうですか",
+              "input_mode": "choice",
+              "feedback": "A：先生は今、学校にいませんよ。\nB：そうですか。また明日来ますね。\n收到新消息并表示理解时，用下降语调说「そうですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:f93c2b9be8be79f8",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:existence:aru_iru",
+                  "grammar:expression:ikura_desu_ka",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:oyasumi",
+                  "grammar:particle_ni:existence",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1524930:また:jmdict:1524930:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "そうですか",
+                "いらっしゃいませ",
+                "いくらですか",
+                "おやすみ"
+              ],
+              "option_notes": {
+                "そうですか": "听对方告知老师不在学校的新消息后，用「そうですか」承接并决定明天再来。",
+                "いらっしゃいませ": "是商店店员迎接顾客时的招呼语。",
+                "いくらですか": "是询问价格“多少钱？”，与找老师无关。",
+                "おやすみ": "是夜晚睡前说的“晚安”。"
+              }
+            },
+            {
+              "prompt": "A：あの人は先生の友達ですよ。\nB：ああ、（　）。",
+              "task": "补全对话：听完对方介绍那个人的身份后，恍然回应“啊，这样啊”。",
+              "answer": "そうですか",
+              "input_mode": "choice",
+              "feedback": "A：あの人は先生の友達ですよ。\nB：ああ、そうですか。\n听对方说明新信息后，用「ああ、そうですか」自然回应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:b60018cefc654920",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:jaane",
+                  "grammar:expression:omatase_shimashita",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:2085080:ああ:jmdict:2085080:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "そうですか",
+                "お待たせしました",
+                "いらっしゃいませ",
+                "じゃあね"
+              ],
+              "option_notes": {
+                "そうですか": "得知自己原本不清楚的情况后，接在「ああ」后面说「そうですか」（“原来是这样啊”）。",
+                "お待たせしました": "是让别人等待后说的“让您久等了”。",
+                "いらっしゃいませ": "是店员迎客用语“欢迎光临”。",
+                "じゃあね": "是朋友分别时的“拜拜”，不能接在感叹词「ああ」后面承接新信息。"
               }
             }
           ]

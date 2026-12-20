@@ -443,6 +443,118 @@
                 "reviewed": true,
                 "scenario_id": "l1c_u226_w"
               }
+            },
+            {
+              "prompt": "（　）途中で駅までの道が分からなくなったら、すぐ私に電話をかけてくださいね。",
+              "task": "文脈で選ぶ",
+              "answer": "もし",
+              "input_mode": "choice",
+              "feedback": "もし途中で駅までの道が分からなくなったら、すぐ私に電話をかけてくださいね。\n「もし〜たら」表示“如果/万一……的话”，引出假定条件。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:e320b7582b3a1a5e",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:change:naru",
+                  "grammar:conditional:tara",
+                  "grammar:conversation:ne",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1006380:ずっと:jmdict:1006380:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1012800:やっと:jmdict:1012800:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1207610:かける:jmdict:1207610:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1443840:でんわ:jmdict:1443840:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1",
+                  "word:jmdict:1582200:とちゅう:jmdict:1582200:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "もし",
+                "もう",
+                "やっと",
+                "ずっと"
+              ],
+              "option_notes": {
+                "もし": "表示“如果、假如”，与后面的假定条件「分からなくなったら」呼应，符合语境。",
+                "もう": "表示“已经”或“再”，不能引出尚未发生的万一迷路的假设。",
+                "やっと": "表示“好不容易才”，用于期待的事情终于实现，不用于假设迷路。",
+                "ずっと": "表示“一直”，描述持续状态或程度差距，不引导条件假设。"
+              }
+            },
+            {
+              "prompt": "A：明日の試合、雨でもやりますか。 B：（　）強い雨が降れば、来週に変わります。",
+              "task": "文脈で選ぶ",
+              "answer": "もし",
+              "input_mode": "choice",
+              "feedback": "A：明日の試合、雨でもやりますか。 B：もし強い雨が降れば、来週に変わります。\n与条件形「降れば」呼应，表示“假如/如果下大雨的话”用「もし」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:fca17c1be6e6f972",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conditional:ba",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1003430:きっと:jmdict:1003430:sense:1",
+                  "word:jmdict:1006380:ずっと:jmdict:1006380:sense:1",
+                  "word:jmdict:1012980:やる:jmdict:1012980:sense:1",
+                  "word:jmdict:1171900:あめ:jmdict:1171900:sense:1",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1282790:ふる:jmdict:1282790:sense:1",
+                  "word:jmdict:1312420:しあい:jmdict:1312420:sense:1",
+                  "word:jmdict:1374530:ぜひ:jmdict:1374530:sense:1",
+                  "word:jmdict:1510790:かわる:jmdict:1510790:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "きっと",
+                "ずっと",
+                "もし",
+                "ぜひ"
+              ],
+              "option_notes": {
+                "きっと": "表示“一定”，多搭配推测句尾，不用于「降れば」这种假定条件从句开头。",
+                "ずっと": "表示“一直、始终”，不能引导“假如明天下大雨”的条件。",
+                "もし": "表示“如果、假如”，与条件形「降れば」搭配，清楚提出假设前提。",
+                "ぜひ": "表示“务必、一定”，用于表达强烈愿望或请求，不引导假设条件。"
+              }
             }
           ],
           "vocab_meaning": [

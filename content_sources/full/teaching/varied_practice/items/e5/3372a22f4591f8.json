@@ -1255,6 +1255,51 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "今日は時間がない。映画を見ない。",
+              "task": "句中「見ない」表达什么意思？",
+              "answer": "今天不看电影（一段动词普通体否定）",
+              "input_mode": "choice",
+              "feedback": "今日は時間がない。映画を見ない。\n今天没时间，不看电影。\n一段动词「見る」去掉「る」接「ない」构成普通体非过去否定「見ない」。",
+              "safe": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "meaning_choice",
+                "context_id": "context:bridge_v1:6d36d19ff4d71be1",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "見ない"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "今天不看电影（一段动词普通体否定）",
+                "昨天没看电影（普通体过去否定）",
+                "今天要看电影（普通体非过去肯定）",
+                "刚才看了电影（普通体过去肯定）"
+              ],
+              "option_notes": {
+                "今天不看电影（一段动词普通体否定）": "一段动词「見る」去掉「る」接「ない」构成「見ない」，配合「今日は時間がない」表达今天不看电影。",
+                "昨天没看电影（普通体过去否定）": "普通体过去否定应为「見なかった」，不是非过去否定「見ない」。",
+                "今天要看电影（普通体非过去肯定）": "非过去肯定应为「見る」，而句中加了否定词尾「ない」。",
+                "刚才看了电影（普通体过去肯定）": "过去肯定应为「見た」，与「見ない」的时态和肯否都相反。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3227,6 +3272,48 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "sightseeing"
+              }
+            },
+            {
+              "prompt": "夜はご飯を多く（　）。",
+              "task": "补全句子：晚上米饭不吃很多（用一段动词「食べる」的普通体否定形）。",
+              "answer": "食べない",
+              "input_mode": "choice",
+              "feedback": "夜はご飯を多く食べない。\n晚上米饭不吃太多。\n一段动词变普通体否定形非常简单：直接去掉词尾「る」加「ない」（食べる→食べない）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:2263cf0ed3015470",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "食べない",
+                "食べるない",
+                "食べらない",
+                "食べいない"
+              ],
+              "option_notes": {
+                "食べない": "一段动词「食べる」直接去掉词尾「る」加上「ない」，构成「食べない」。",
+                "食べるない": "不能保留词典形词尾「る」直接加「ない」。",
+                "食べらない": "一段动词不能按五段动词方式把「る」改成「ら」。",
+                "食べいない": "去掉「る」后直接加「ない」，中间不能多加「い」。"
               }
             }
           ],

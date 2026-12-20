@@ -712,6 +712,194 @@
                 "reviewed": true,
                 "scenario_id": "daily_life"
               }
+            },
+            {
+              "prompt": "A：すみません、あなたの親は今うちにいますか。\nB：いいえ、さっきスーパーへ（　）から、今うちには私一人だけですよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "出かけました",
+              "input_mode": "choice",
+              "feedback": "A：すみません、あなたの親は今うちにいますか。\nB：いいえ、さっきスーパーへ出かけましたから、今うちには私一人だけですよ。\nA：请问你的父母现在在家吗？\nB：不在，刚才出门去超市了，现在家里只有我一个人哦。\n一段自动词「出かける」表示外出、出门，去向用助词「へ／に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:1b921abb9c104533",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:focus:dake",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1206050:おぼえる:jmdict:1206050:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1365040:おや:jmdict:1365040:sense:1",
+                  "word:jmdict:1429060:しらべる:jmdict:1429060:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 38,
+                    "end": 41,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "出かけました",
+                "食べました",
+                "調べました",
+                "覚えました"
+              ],
+              "option_notes": {
+                "出かけました": "父母不在家，因为刚才“出门”去超市了（「スーパーへ出かけました」）。",
+                "食べました": "「食べる」不能接方向助词「スーパーへ」。",
+                "調べました": "「調べる」接宾语用「を」，不能说「スーパーへ調べました」。",
+                "覚えました": "“记住了”不能接「スーパーへ」解释父母为何不在家。"
+              }
+            },
+            {
+              "prompt": "冬の寒い日は外へ（　）のが嫌ですから、うちで映画を見たり料理を作ったりします。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "出かける",
+              "input_mode": "choice",
+              "feedback": "冬の寒い日は外へ出かけるのが嫌ですから、うちで映画を見たり料理を作ったりします。\n冬天寒冷的日子我讨厌出门，所以会在家里看看电影、做做菜。\n「外へ出かける」表示“外出、到外面去”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:d23dd9f4ae4dea88",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:listing:tari",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:preference:ga",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1206050:おぼえる:jmdict:1206050:sense:1",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1429060:しらべる:jmdict:1429060:sense:1",
+                  "word:jmdict:1446070:ふゆ:jmdict:1446070:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1587610:いや:jmdict:1587610:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "出かける",
+                "調べる",
+                "覚える",
+                "決める"
+              ],
+              "option_notes": {
+                "出かける": "寒冷冬日不想“外出、出门”（外へ出かけるのが嫌），所以待在家里看电影或做菜。",
+                "調べる": "及物动词“调查”不接方向助词「外へ」。",
+                "覚える": "“记住”不接「外へ」。",
+                "決める": "“决定”不接「外へ」，且与宅家看电影做饭的对立关系不合。"
+              }
+            },
+            {
+              "prompt": "A：今日は休みの日ですが、ずっと家にいますか。\nB：いいえ、朝の洗濯が終わったら、友達と駅の近くへ（　）予定です。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "出かける",
+              "input_mode": "choice",
+              "feedback": "A：今日は休みの日ですが、ずっと家にいますか。\nB：いいえ、朝の洗濯が終わったら、友達と駅の近くへ出かける予定です。\nA：今天是休息日，你会一直待在家里吗？\nB：不，早上的衣服洗完后，我打算和朋友出门去车站附近。\n同行人用「と」、目的地用「へ／に」，构成「友達と〜へ出かける」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:876e3f0ac1544859",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conditional:tara",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_to:companionship",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1006380:ずっと:jmdict:1006380:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1195970:すぎる:jmdict:1195970:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1242160:ちかく:jmdict:1242160:sense:1",
+                  "word:jmdict:1344380:たすかる:jmdict:1344380:sense:1",
+                  "word:jmdict:1378520:いきる:jmdict:1378520:sense:1",
+                  "word:jmdict:1390980:せんたく:jmdict:1390980:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1543240:よてい:jmdict:1543240:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 49,
+                    "end": 52,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "出かける",
+                "助かる",
+                "生きる",
+                "過ぎる"
+              ],
+              "option_notes": {
+                "出かける": "否定整天待在家里，洗完早上的衣服后打算和朋友“出门”去车站附近。",
+                "助かる": "“获救”不接移动目的地「駅の近くへ」，也不合假日休闲安排。",
+                "生きる": "“生存”不接「駅の近くへ」表假日出门计划。",
+                "過ぎる": "经过某地用「を過ぎる」，不说「駅の近くへ過ぎる予定です」。"
+              }
             }
           ],
           "vocab_meaning": [

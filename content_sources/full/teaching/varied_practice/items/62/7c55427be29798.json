@@ -918,6 +918,266 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "私も山田さんも、今年の四月にこの学校に入りました。入った月が（　）ですね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "同じ",
+              "input_mode": "choice",
+              "feedback": "私も山田さんも、今年の四月にこの学校に入りました。入った月が同じですね。\n我和山田都是今年四月进这所学校的，入学的月份一样呢。——作谓语表示“相同、一样”时说「〜が／は同じです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:ddd7dbd834736e76",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1579130:ことし:jmdict:1579130:sense:1",
+                  "word:jmdict:1579470:よん:jmdict:1579470:sense:1",
+                  "word:jmdict:2871532:がつ:jmdict:2871532:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 33,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "別",
+                "同じ",
+                "大変",
+                "好き"
+              ],
+              "option_notes": {
+                "同じ": "两人都是今年四月进这所学校的，所以入学的月份“相同”（「入った月が同じですね」）。",
+                "別": "意为“不同、另外的”，与前句两人都在今年四月入学直接矛盾。",
+                "大変": "“入学的月份很辛苦/不得了”不符合前句比较两人同月入学的语境。",
+                "好き": "「入った月が好きですね」无法总结前句“我和山田都是今年四月入学”的共同点。"
+              }
+            },
+            {
+              "prompt": "A：私は昨日の夜、駅の前の店で食べました。\nB：えっ、私も昨日の夜、あの店で食べましたよ！（　）店でしたね。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "同じ",
+              "input_mode": "choice",
+              "feedback": "A：私は昨日の夜、駅の前の店で食べました。\nB：えっ、私も昨日の夜、あの店で食べましたよ！同じ店でしたね。\nA：我昨天晚上在车站前的店里吃的饭。 B：诶，我昨晚也在那家店吃的哦！是同一家店呢。——注意「同じ」直接接名词（「同じ店」），中间不加「な」或「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:4df9f2453fbd3af9",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:past",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 45,
+                    "end": 48,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "早い",
+                "多い",
+                "同じ",
+                "難しい"
+              ],
+              "option_notes": {
+                "早い": "「早い店」不能表达两人昨晚巧合去了同一家店。",
+                "同じ": "直接修饰名词不加「な」，「同じ店でしたね」惊喜感叹“原来是同一家店啊！”。",
+                "多い": "单指那一家店不能说「多い店でしたね」。",
+                "難しい": "「難しい店」不符合两人在同一家店吃过晚饭的巧合语境。"
+              }
+            },
+            {
+              "prompt": "A：私の名前は「けん」です。\nB：えっ、うちの子供の名前も「けん」ですよ！名前が（　）ですね。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "同じ",
+              "input_mode": "choice",
+              "feedback": "A：私の名前は「けん」です。\nB：えっ、うちの子供の名前も「けん」ですよ！名前が同じですね。\nA：我的名字叫“健”。 B：诶，我们家孩子的名字也叫“健”哦！名字一模一样呢。——比较两个对象完全相同时用「同じです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:9aa9560d3c8bd6be",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 40,
+                    "end": 43,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "別",
+                "大変",
+                "結構",
+                "同じ"
+              ],
+              "option_notes": {
+                "別": "两人都叫「けん」，说名字“不同”与事实相反。",
+                "大変": "发现同名时不会说“名字很糟糕/很辛苦”。",
+                "同じ": "两人的名字都叫「けん」，因此感叹“名字一样呢！”（「名前が同じですね」）。",
+                "結構": "「名前が結構ですね」不用于表达两人重名相同。"
+              }
+            },
+            {
+              "prompt": "A：私は八時の電車で行きます。\nB：えっ、私も八時の電車ですよ。（　）ですね！",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "同じ",
+              "input_mode": "choice",
+              "feedback": "A：私は八時の電車で行きます。\nB：えっ、私も八時の電車ですよ。同じですね！\nA：我坐八点的电车去。 B：诶，我也是八点的电车哦，一样呢！——发现双方情况相同时说「同じですね」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:f8201b7060dcb26a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:means",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1583090:はち:jmdict:1583090:sense:1",
+                  "word:jmdict:1596930:たしか:jmdict:1596930:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 32,
+                    "end": 35,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "同じ",
+                "大変",
+                "確か",
+                "結構"
+              ],
+              "option_notes": {
+                "同じ": "两人都是坐八点的电车去，发现彼此完全一致时高兴地说「同じ（おなじ）ですね！」（一样呢！）。",
+                "大変": "意为“辛苦、糟糕”，发现对方和自己乘同一班车时不会感叹「大変ですね！」。",
+                "確か": "表示“确实、可靠”，不符合惊喜发现两人乘同一班车的语境。",
+                "結構": "表示“不用了、可以了”，不能用于感叹两人乘坐的班次相同。"
+              }
+            },
+            {
+              "prompt": "私も友達も（　）学校に入りました。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "同じ",
+              "input_mode": "choice",
+              "feedback": "私も友達も同じ学校に入りました。\n我和朋友进了同一所学校。——注意「同じ」直接接名词（如「同じ学校」「同じ人」），中间不加「な」或「の」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:2d8d8ed8e5e05bfc",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1386840:ぜったい:jmdict:1386840:sense:1",
+                  "word:jmdict:1407980:たぶん:jmdict:1407980:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "同じ",
+                "本当",
+                "絶対",
+                "多分"
+              ],
+              "option_notes": {
+                "同じ": "「同じ（おなじ）」修饰名词时直接接名词（不加「な」或「の」），「同じ学校」意为“同一所学校”。",
+                "本当": "名词「本当」不能不加「の」直接修饰名词「学校」。",
+                "絶対": "副词「絶対」不能直接修饰名词构成「絶対学校」。",
+                "多分": "副词「多分」不能直接放在名词「学校」前作定语。"
+              }
             }
           ],
           "vocab_meaning": [

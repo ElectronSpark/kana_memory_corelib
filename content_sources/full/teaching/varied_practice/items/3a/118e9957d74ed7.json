@@ -632,6 +632,63 @@
                 "reviewed": true,
                 "scenario_id": "l2a_u256_w"
               }
+            },
+            {
+              "prompt": "A：昨日見た新しい映画はどうでしたか。\nB：話も音楽も本当に（　）映画でしたよ。ぜひ見てください。",
+              "task": "文脈で選ぶ",
+              "answer": "素晴らしい",
+              "input_mode": "choice",
+              "feedback": "A：昨日見た新しい映画はどうでしたか。\nB：話も音楽も本当に素晴らしい映画でしたよ。ぜひ見てください。\nA：昨天看的新电影怎么样？ B：故事和音乐都真是非常精彩的电影哦，请一定要去看看。——由衷赞叹作品、表现等出色精彩时用「素晴らしい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:0a487a2ed8c477ad",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:copula:past",
+                  "grammar:particle_mo:additive",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1151260:わるい:jmdict:1151260:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1183720:おんがく:jmdict:1183720:sense:1",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1374530:ぜひ:jmdict:1374530:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 33,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "悪い",
+                "痛い",
+                "寒い",
+                "素晴らしい"
+              ],
+              "option_notes": {
+                "悪い": "表示“糟糕的、不好的”，与后句热情推荐对方「ぜひ見てください（请一定要看）」矛盾。",
+                "痛い": "表示身体“疼痛的”，不能用来赞美电影的故事和音乐。",
+                "寒い": "表示天气或环境“寒冷的”，不能评价电影作品。",
+                "素晴らしい": "表示“精彩的、极好的”，高度称赞故事与音乐并推荐对方观看，语境自然贴切。"
+              }
             }
           ],
           "vocab_meaning": [

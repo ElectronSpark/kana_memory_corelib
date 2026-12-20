@@ -1120,6 +1120,257 @@
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "A：明日の朝は、何時の電車に乗ればいいですか。\nB：まだ分からないから、今から電車の時間を（　）みますね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "調べて",
+              "input_mode": "choice",
+              "feedback": "A：明日の朝は、何時の電車に乗ればいいですか。\nB：まだ分からないから、今から電車の時間を調べてみますね。\nA：明天早上坐几点的电车好呢？\nB：还不知道，我现在查一下电车时间吧。\n「時間を調べる」表示“查时间、查时刻”，接「てみる」表“查查看”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a9a53db6a39e3a11",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:aspect:te_miru",
+                  "grammar:conditional:ba",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 45,
+                    "end": 48,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "調べて",
+                "食べて",
+                "着て",
+                "寝て"
+              ],
+              "option_notes": {
+                "調べて": "还不知道该坐几点的车，所以现在先“查一查”电车时刻（「電車の時間を調べてみます」）。",
+                "食べて": "“吃时间”搭配荒谬。",
+                "着て": "“穿时间”语法语义均不成立。",
+                "寝て": "「寝る」是自动词，不能接宾语「電車の時間を」。"
+              }
+            },
+            {
+              "prompt": "知らない日本語の言葉があった場合は、忘れずにすぐ意味を（　）覚えます。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "調べて",
+              "input_mode": "choice",
+              "feedback": "知らない日本語の言葉があった場合は、忘れずにすぐ意味を調べて覚えます。\n遇到不认识的日语词语时，我都会不忘马上查清意思并记住。\n「意味を調べる」是学习场景高频搭配，意为“查意思”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:455124e8fd09dd73",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:negative:zu_ni",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:ta",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1206050:おぼえる:jmdict:1206050:sense:1",
+                  "word:jmdict:1264540:ことば:jmdict:1264540:sense:2",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1355810:ばあい:jmdict:1355810:sense:1",
+                  "word:jmdict:1384830:きる:jmdict:1384830:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1473950:うる:jmdict:1473950:sense:1",
+                  "word:jmdict:1519210:わすれる:jmdict:1519210:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "調べて",
+                "切って",
+                "乗って",
+                "売って"
+              ],
+              "option_notes": {
+                "調べて": "遇到不认识的日语词，趁没忘马上“查出”词义（「意味を調べて」）并记住。",
+                "切って": "“切掉意思”搭配不通。",
+                "乗って": "「乗る」不能接宾语「意味を」。",
+                "売って": "“卖掉意思”不合语言学习常理。"
+              }
+            },
+            {
+              "prompt": "A：友達が言っていた新しい店の場所は、もう知っていますか。\nB：いいえ、今から場所を（　）から出かけます。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "調べて",
+              "input_mode": "choice",
+              "feedback": "A：友達が言っていた新しい店の場所は、もう知っていますか。\nB：いいえ、今から場所を調べてから出かけます。\nA：朋友提起的那家新店的位置，你已经知道了吗？\nB：不，我现在把位置查好之后再出门。\n「場所を調べる」表示“查询地点/位置”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:764b74041dd300da",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te_kara",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:progressive",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:1598550:でかける:jmdict:1598550:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 42,
+                    "end": 45,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "調べて",
+                "食べて",
+                "寝て",
+                "着て"
+              ],
+              "option_notes": {
+                "調べて": "因为还不知道新店在哪儿，所以现在先把具体位置“查好”再出门（「場所を調べてから出かけます」）。",
+                "食べて": "“把地点吃掉再出门”荒谬不通。",
+                "寝て": "不能接宾语「場所を」。",
+                "着て": "“把地点穿上”搭配错误。"
+              }
+            },
+            {
+              "prompt": "A：明日行く店の場所はもう分かりますか。\nB：いいえ、まだ分からないので、今から場所と電車の時間を（　）必要があります。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "調べる",
+              "input_mode": "choice",
+              "feedback": "A：明日行く店の場所はもう分かりますか。\nB：いいえ、まだ分からないので、今から場所と電車の時間を調べる必要があります。\nA：明天要去的店的位置已经知道了吗？\nB：不，还不知道，所以现在需要查一下地点和电车时间。\n「調べる」表示查阅、查询未知的信息（如路线、时间、词义等）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:4160ab3f3f068220",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:reason:node",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1487660:ひつよう:jmdict:1487660:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 49,
+                    "end": 52,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "調べる",
+                "食べる",
+                "寝る",
+                "歩く"
+              ],
+              "option_notes": {
+                "調べる": "因为还不知道店的位置，所以现在需要“查询”地点和电车时间。",
+                "食べる": "“吃”不能以「場所と電車の時間」为宾语。",
+                "寝る": "自动词“睡觉”不能带宾语「場所と電車の時間を」。",
+                "歩く": "“步行”不能支配「電車の時間を」，也不符合尚不清楚地点时的准备动作。"
+              }
             }
           ],
           "vocab_meaning": [

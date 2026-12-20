@@ -3059,6 +3059,95 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "スーパーへ（　）、パンと肉を買いました。",
+              "task": "补全句子：去了超市，然后买了面包和肉（用て形连接先后动作）。",
+              "answer": "行って",
+              "input_mode": "choice",
+              "feedback": "スーパーへ行って、パンと肉を買いました。\n去了超市，买了面包和肉。\n按发生顺序连接两个动作时，前一个动词用て形（「行く」的て形为「行って」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:da9dff647956dec5",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:listing:to_ya",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:iku_exception",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "行って",
+                "行いて",
+                "行く",
+                "行った"
+              ],
+              "option_notes": {
+                "行って": "用「行く」的特殊て形「行って」连接前后相继发生的两个动作（先去超市，再买东西）。",
+                "行いて": "「行く」是て形例外动词，不能按一般く结尾变成「行いて」。",
+                "行く": "词典形「行く」不能直接加逗号在句中连接后一动作分句。",
+                "行った": "过去形「行った」直接断句，不能在句中充当先后动作连接形。"
+              }
+            },
+            {
+              "prompt": "家に（　）、すぐ食事を作りました。",
+              "task": "补全句子：回到家后，马上做了饭（用て形连接先后动作）。",
+              "answer": "帰って",
+              "input_mode": "choice",
+              "feedback": "家に帰って、すぐ食事を作りました。\n回到家，马上做了饭。\n用「家に帰って、〜」把先后相继完成的两个动作连接成一句。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:a08cc5c037a63cd8",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1358490:しょくじ:jmdict:1358490:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "帰って",
+                "帰りて",
+                "帰る",
+                "帰った"
+              ],
+              "option_notes": {
+                "帰って": "五段动词「帰る」的て形是「帰って」，自然连接“先回家”与“接着做饭”两个连续动作。",
+                "帰りて": "「帰る」是五段动词而非一段动词，て形发生促音变「帰って」。",
+                "帰る": "词典形不能直接充当句中动作连接形式。",
+                "帰った": "た形不能直接加逗号连接后一连续动作。"
+              }
             }
           ],
           "grammar_reorder": [

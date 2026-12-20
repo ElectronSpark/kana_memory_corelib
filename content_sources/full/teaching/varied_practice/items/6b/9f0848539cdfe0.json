@@ -243,6 +243,54 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：その地図はどうですか。\nB：旅行にとても役に立ちますよ。",
+              "task": "B 说的「役に立ちます」在这里表达什么？",
+              "answer": "说明那张地图对旅行很有帮助",
+              "input_mode": "choice",
+              "feedback": "A：その地図はどうですか。\nB：旅行にとても役に立ちますよ。\nA：那张地图怎么样？\nB：对旅行非常有帮助哦。\n「〜に役に立つ」表示对某事物或某场合有用、有帮助。",
+              "safe": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "meaning_choice",
+                "context_id": "context:bridge_v1:ee518d04f28a3184",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:recipient",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1421290:ちず:jmdict:1421290:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:1597040:たつ:jmdict:1597040:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 28,
+                    "quote": "役に立ちます"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "说明那张地图对旅行很有帮助",
+                "说明地图上的字小得看不清",
+                "告诉对方旅行后再把地图还回去",
+                "询问那张地图能不能在车站买到"
+              ],
+              "option_notes": {
+                "说明那张地图对旅行很有帮助": "B 评价那张地图时用「旅行にとても役に立ちますよ」，肯定它对旅行非常有用、派得上用场。",
+                "说明地图上的字小得看不清": "句中没有提及字迹大小，而是正面评价地图在旅行中很有用。",
+                "告诉对方旅行后再把地图还回去": "对话完全没有涉及借还地图，只是评价地图对旅行的实用价值。",
+                "询问那张地图能不能在车站买到": "B 的话以陈述提醒助词「よ」结尾，是给出正面评价而非提问购买地点。"
+              }
             }
           ],
           "grammar_cloze": [

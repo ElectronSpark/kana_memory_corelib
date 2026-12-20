@@ -743,6 +743,167 @@
                 "reviewed": true,
                 "scenario_id": "home"
               }
+            },
+            {
+              "prompt": "A：今日の夜、私の（　）に来ませんか。おいしいご飯を作りますよ。\nB：いいですね！行きます。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "うち",
+              "input_mode": "choice",
+              "feedback": "A：今日の夜、私のうちに来ませんか。おいしいご飯を作りますよ。\nB：いいですね！行きます。\nA：今天晚上来我家好吗？我做美味的饭菜哦。 B：好呀！我去。——口语中邀请别人来自己家常用「私のうちに来る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a147d3114b3d8008",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "水",
+                "名前",
+                "うち",
+                "話"
+              ],
+              "option_notes": {
+                "うち": "邀请朋友今晚来“我家”做客并亲自下厨做饭，搭配「私のうちに来る」最自然。",
+                "水": "“水”不是地点名词，不能接「に来ませんか」。",
+                "名前": "“名字”不是场所，不能邀请别人“来到我的名字”。",
+                "話": "“谈话”不是居住场所，不能在里面下厨做饭。"
+              }
+            },
+            {
+              "prompt": "A：（　）の子供は、今年の四月に学校に入りました。\nB：そうですか。いいですね！",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "うち",
+              "input_mode": "choice",
+              "feedback": "A：うちの子供は、今年の四月に学校に入りました。\nB：そうですか。いいですね！\nA：我们家孩子今年四月入学了。 B：是吗，真好呀！——对外人提起自己的家人时，常用「うちの＋家人」（我们家……）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:4a599a67c3aac9c8",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:expression:sou_desu_ka",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1579130:ことし:jmdict:1579130:sense:1",
+                  "word:jmdict:1579470:よん:jmdict:1579470:sense:1",
+                  "word:jmdict:2871532:がつ:jmdict:2871532:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "駅",
+                "水",
+                "電車",
+                "うち"
+              ],
+              "option_notes": {
+                "駅": "「駅の子供」（车站的孩子）不符合日语日常指称自家孩子的说法。",
+                "うち": "「うちの子供」意为“我们家孩子”，是对外人谈及自家人时的地道谦称说法。",
+                "水": "「水の子供」语义不通。",
+                "電車": "「電車の子供」不能指代今年四月入学就读的自家孩子。"
+              }
+            },
+            {
+              "prompt": "もう夜の十時です。店には入りません。今から（　）に帰ります。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "うち",
+              "input_mode": "choice",
+              "feedback": "もう夜の十時です。店には入りません。今からうちに帰ります。\n已经晚上十点了，不进商店了，现在就回家。——“回家”最自然的日常说法是「うちに帰る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:fe0c96c5c3f51805",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "うち",
+                "映画",
+                "水",
+                "名前"
+              ],
+              "option_notes": {
+                "映画": "“电影”不是归宿地点，不能说「映画に帰ります」。",
+                "水": "“水”不能搭配「に帰ります」。",
+                "うち": "已经晚上十点了，不进商店，直接“回家”（「うちに帰ります」）。",
+                "名前": "“名字”不是地点，不能接「に帰ります」。"
+              }
             }
           ],
           "vocab_audio_meaning": [

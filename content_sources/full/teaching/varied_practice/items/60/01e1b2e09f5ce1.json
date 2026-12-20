@@ -1151,6 +1151,256 @@
                 "reviewed": true,
                 "scenario_id": "travel"
               }
+            },
+            {
+              "prompt": "あそこは本当に（　）学校ですね。うちの子供もあの学校が本当に好きです。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "良い",
+              "input_mode": "choice",
+              "feedback": "あそこは本当に良い学校ですね。うちの子供もあの学校が本当に好きです。\n那儿真是一所好学校呢，我们家孩子也非常喜欢那所学校。——「良い（よい）」表示品质优良，可直接修饰名词（「良い学校」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:dc8715e607307f16",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:preference:ga",
+                  "grammar:topic:wa",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "多い",
+                "良い",
+                "早い",
+                "おいしい"
+              ],
+              "option_notes": {
+                "良い": "「良い学校」（好学校），所以自家孩子也非常喜欢那所学校。",
+                "多い": "单指那一所学校不能说「多い学校ですね」。",
+                "早い": "「早い学校」语义不自然，不能解释孩子为什么喜欢学校。",
+                "おいしい": "形容食物味道，不能修饰「学校」。"
+              }
+            },
+            {
+              "prompt": "朝から水を全然飲みませんでしたね。それは（　）ですよ。今少し水を飲みますか。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "良くない",
+              "input_mode": "choice",
+              "feedback": "朝から水を全然飲みませんでしたね。それは良くないですよ。今少し水を飲みますか。\n从早上起一点儿水都没喝呢，那样可不好哦，现在喝一点水吗？——表示“不好”时必须用「良い」的词干变「良くない（よくない）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:a3c7956136c9b256",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_negative",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "多くない",
+                "早くない",
+                "良くない",
+                "おいしくない"
+              ],
+              "option_notes": {
+                "多くない": "指代“从早上一口水都没喝”这件事，不能说“那件事不多”。",
+                "良くない": "一整天滴水未进对身体不好，劝告对方“那样可不好哦”（否定形必须用词干「良（よ）」变「良くない」）。",
+                "早くない": "“那不早哦”不能劝人赶紧喝水。",
+                "おいしくない": "“那不好喝哦”逻辑矛盾，不可能一边说不好喝一边劝对方喝。"
+              }
+            },
+            {
+              "prompt": "A：昨日買った物、どうでしたか。\nB：本当に（　）ですよ！今日もよく使いました。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "良かった",
+              "input_mode": "choice",
+              "feedback": "A：昨日買った物、どうでしたか。\nB：本当に良かったですよ！今日もよく使いました。\nA：昨天买的东西怎么样？ B：真的很好哦！今天也用了好几次。——过去式用「良かった（よかった）」，不能说「いかった」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:886f5c596cbd2ea4",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:yo",
+                  "grammar:copula:past",
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:question:ka",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "多かった",
+                "早かった",
+                "なかった",
+                "良かった"
+              ],
+              "option_notes": {
+                "多かった": "后句说「今日もよく使いました」（今天也经常用它），强调的是东西好用满意，不是数量多。",
+                "早かった": "评价买来的日用物品好不好用，不说“很早”。",
+                "良かった": "过去式同样以「良（よ）」为词干变「良かったです」，表示买到的东西“非常好”，今天也爱不释手地用。",
+                "なかった": "若东西“没有了”，今天就不可能还经常使用。"
+              }
+            },
+            {
+              "prompt": "これは（　）仕事ですね。",
+              "task": "选出最合乎语境的一项（夸赞眼前这是一份“好”工作）。",
+              "answer": "良い",
+              "input_mode": "choice",
+              "feedback": "これは良い仕事ですね。\n这是份好工作呢。——「良い（よい）」表示性质优良，可作定语或谓语，活用形式也均以「よ-」为基础。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:9c8710e2f50873df",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1158880:ちがう:jmdict:1158880:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "良い",
+                "違う",
+                "出る",
+                "待つ"
+              ],
+              "option_notes": {
+                "良い": "「良い（よい）」意为“好、良好”，较「いい」略偏书面或郑重，「良い仕事ですね」自然评价“这是份好工作呢”。",
+                "違う": "意为“不同、不对”，若指另一份工作应说「違う仕事」，但在感叹正面评价的语境下「良い仕事ですね」最合意。",
+                "出る": "意为“出去、离开”，「これは出る仕事ですね」语意生硬不通。",
+                "待つ": "意为“等待”，不构成自然评价某份工作的「これは待つ仕事ですね」。"
+              }
+            },
+            {
+              "prompt": "A：最近の仕事はどうですか。\nB：ええ、（　）です。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "良い",
+              "input_mode": "choice",
+              "feedback": "A：最近の仕事はどうですか。\nB：ええ、良いです。\nA：最近的工作怎么样？ B：嗯，挺好的。——评价情况良好时可以说「良いです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:9e1c088ccd715124",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1293780:さいきん:jmdict:1293780:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "良い",
+                "いつ",
+                "どこ",
+                "いくら"
+              ],
+              "option_notes": {
+                "良い": "正面回答「最近の仕事はどうですか」（最近的工作怎么样？），用「ええ、良いです」表示状况良好。",
+                "いつ": "时间疑问词不能搭配肯定应答「ええ、」回答近况如何。",
+                "どこ": "地点疑问词不能用来评价最近工作状况好不好。",
+                "いくら": "价格疑问词不能回答工作近况。"
+              }
             }
           ],
           "vocab_meaning": [

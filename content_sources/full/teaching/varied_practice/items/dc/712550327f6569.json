@@ -654,6 +654,61 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "このバスに乗る値段は子供が百円ですが、（　）は二百円かかります。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "大人",
+              "input_mode": "choice",
+              "feedback": "このバスに乗る値段は子供が百円ですが、大人は二百円かかります。\n坐这趟公共汽车的票价是儿童一百日元，大人则需要二百日元。\n「大人」指成年人，在车票、门票等收费标准中常与「子供」成对出现。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:411a8d55cdd9b6fd",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:quantity:counters",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1098390:バス:jmdict:1098390:sense:1",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1207590:かかる:jmdict:1207590:sense:1",
+                  "word:jmdict:1222840:きせつ:jmdict:1222840:sense:1",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1461140:に:jmdict:1461140:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:1500100:ふろ:jmdict:1500100:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大人",
+                "靴",
+                "風呂",
+                "季節"
+              ],
+              "option_notes": {
+                "大人": "与前半句「子供が百円」（儿童一百日元）相对，说明“大人（成人）”票价为二百日元。",
+                "靴": "“鞋子”不是与儿童并列买票乘车的乘客类别。",
+                "風呂": "“浴缸、洗澡”与公交车的成人儿童票价区分无关。",
+                "季節": "“季节”不能作为乘车购票的人群与「子供」对举。"
+              }
             }
           ],
           "vocab_recall": [

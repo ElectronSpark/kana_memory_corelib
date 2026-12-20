@@ -813,6 +813,70 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：新しいカメラと去年のカメラは、よく似ていますね。\nB：ええ、形は同じみたいですが、技術には大きな（　）がありますよ。",
+              "task": "文脈で選ぶ",
+              "answer": "違い",
+              "input_mode": "choice",
+              "feedback": "A：新しいカメラと去年のカメラは、よく似ていますね。\nB：ええ、形は同じみたいですが、技術には大きな違いがありますよ。\nA：新款相机和去年的相机很像呢。 B：是啊，外形好像一样，但在技术上有很大的差别哦。——比较事物之间存在的差异、不同点时用名词「違い」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:1f3064d5db386cee",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:evidence:mitai",
+                  "grammar:existence:aru_iru",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1038350:カメラ:jmdict:1038350:sense:1",
+                  "word:jmdict:1221250:かえり:jmdict:1221250:sense:1",
+                  "word:jmdict:1225130:ぎじゅつ:jmdict:1225130:sense:1",
+                  "word:jmdict:1228040:きゅうじつ:jmdict:1228040:sense:1",
+                  "word:jmdict:1231690:きょねん:jmdict:1231690:sense:1",
+                  "word:jmdict:1242350:きんじょ:jmdict:1242350:sense:1",
+                  "word:jmdict:1250220:かたち:jmdict:1250220:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1314600:にる:jmdict:1314600:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1412890:おおきな:jmdict:1412890:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 50,
+                    "end": 53,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "休日",
+                "近所",
+                "帰り",
+                "違い"
+              ],
+              "option_notes": {
+                "休日": "表示“休息日”，相机的技术里不会有“很大的休息日”。",
+                "近所": "表示“住家附近”，不能描述新旧两款相机在技术上的差异。",
+                "帰り": "表示“回程”，与比较两款相机的外形相似而内在技术不同无关。",
+                "違い": "表示两者之间的“差别、不同”，与前文「よく似ています」「形は同じみたいです」形成转折，指出内在技术有很大不同。"
+              }
             }
           ],
           "vocab_recall": [

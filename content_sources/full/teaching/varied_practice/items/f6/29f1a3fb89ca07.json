@@ -820,6 +820,121 @@
                 "reviewed": true,
                 "scenario_id": "student_lost_notebook"
               }
+            },
+            {
+              "prompt": "家の鍵をどこかで（　）しまって、ドアを開けて中に入ることができません。",
+              "task": "文脈で選ぶ",
+              "answer": "なくして",
+              "input_mode": "choice",
+              "feedback": "家の鍵をどこかでなくしてしまって、ドアを開けて中に入ることができません。\n把钥匙在某处“弄丢”以致进不了家门，用「なくしてしまって」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:204129cfb09fe1e8",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:ability:koto_ga_dekiru",
+                  "grammar:aspect:te_shimau_regret",
+                  "grammar:demonstrative:places",
+                  "grammar:location:relative",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:masen",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1202450:あける:jmdict:1202450:sense:1",
+                  "word:jmdict:1205780:たしかめる:jmdict:1205780:sense:1",
+                  "word:jmdict:1259900:みなおす:jmdict:1259900:sense:1",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1284480:あわせる:jmdict:1284480:sense:1",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "なくして",
+                "見直して",
+                "確かめて",
+                "合わせて"
+              ],
+              "option_notes": {
+                "なくして": "弄丢了，把家门钥匙在某处弄丢了，导致打不开门进不去屋，因果完全成立。",
+                "見直して": "重新检查了钥匙并不会导致无法开门进屋。",
+                "確かめて": "确认了钥匙在不在，若钥匙还在就能开门，不会因此进不去。",
+                "合わせて": "把钥匙对准，并不会造成“无法开门进屋”的遗憾结果。"
+              }
+            },
+            {
+              "prompt": "途中で切符を（　）電車から出られませんから、財布の中にちゃんと入れました。",
+              "task": "文脈で選ぶ",
+              "answer": "なくしたら",
+              "input_mode": "choice",
+              "feedback": "途中で切符をなくしたら電車から出られませんから、財布の中にちゃんと入れました。\n防止半路“弄丢”车票而出不了站，假定条件形为「なくしたら」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:abd0130c017fdad9",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:conditional:tara",
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:verb:masen",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1007720:ちゃんと:jmdict:1007720:sense:2",
+                  "word:jmdict:1205780:たしかめる:jmdict:1205780:sense:1",
+                  "word:jmdict:1259900:みなおす:jmdict:1259900:sense:1",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1582200:とちゅう:jmdict:1582200:sense:1",
+                  "word:kippu:ticket"
+                ],
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "見直したら",
+                "確かめたら",
+                "なくしたら",
+                "買ったら"
+              ],
+              "option_notes": {
+                "見直したら": "如果重新看一遍车票，并不会导致出不了车站。",
+                "確かめたら": "如果核实确认车票，是安全做法，不会导致无法出站。",
+                "なくしたら": "如果弄丢了，半路要是把车票弄丢就没法出站，所以妥善放进钱包里，逻辑严密。",
+                "買ったら": "如果买了车票就能正常乘车出站，与“出不了站”矛盾。"
+              }
             }
           ],
           "vocab_recall": [
@@ -935,6 +1050,151 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "recall_nakusu_base"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听短句，选择所学单词在句中的意思。",
+              "task": "先播放，再选择。",
+              "answer": "弄丢；丢失",
+              "input_mode": "choice",
+              "feedback": "昨日、電車の中で大事な鍵をなくしました。\n昨天在电车里把重要的钥匙弄丢了。\n五段他动词「なくす」表示把随身物品弄丢（注意与「直す（なおす）」区分读音）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_audio_meaning",
+                "context_id": "context:bridge_v1:909c3d28625d134c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:location:relative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1260490:かぎ:jmdict:1260490:sense:1",
+                  "word:jmdict:1413940:だいじ:jmdict:1413940:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "听短句，选择所学单词在句中的意思。"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "弄丢；丢失",
+                "找到；发现",
+                "借出；借给",
+                "修理；修好"
+              ],
+              "audio_text": "昨日、電車の中で大事な鍵をなくしました。",
+              "requires_audio": true,
+              "option_notes": {
+                "弄丢；丢失": "录音中的「大事な鍵をなくしました」意为“把重要的钥匙弄丢了”。",
+                "找到；发现": "“找到”在日语中是「見つける（みつける）」，与「なくす」相反。",
+                "借出；借给": "“借给”在日语中是「貸す（かす）」，不是「なくす」。",
+                "修理；修好": "“修好、治好”在日语中读作「直す／治す（なおす）」，注意与「なくす」辨音。"
+              }
+            },
+            {
+              "prompt": "听短句，选择所学单词在句中的意思。",
+              "task": "先播放，再选择。",
+              "answer": "弄丢；丢失",
+              "input_mode": "choice",
+              "feedback": "この切符はなくさないで、財布に入れてください。\n这张车票别弄丢了，请放进钱包里。\n「〜をなくさないで」意为“不要把……弄丢”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_audio_meaning",
+                "context_id": "context:bridge_v1:1f479d47261bb2e3",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1296970:さいふ:jmdict:1296970:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:kippu:ticket"
+                ],
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "听短句，选择所学单词在句中的意思。"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "弄丢；丢失",
+                "购买；买下",
+                "归还；退回",
+                "哭泣；流泪"
+              ],
+              "audio_text": "この切符はなくさないで、財布に入れてください。",
+              "requires_audio": true,
+              "option_notes": {
+                "弄丢；丢失": "录音中的「なくさないで」是五段他动词「なくす」的否定接续，意为“别弄丢”。",
+                "购买；买下": "“购买”在日语中是「買う（かう）」，不是「なくす」。",
+                "归还；退回": "“归还”在日语中是「返す（かえす）」，不是「なくす」。",
+                "哭泣；流泪": "“哭泣”是不及物动词「泣く（なく）」，而「切符をなくす」带宾语「を」，意为“把车票弄丢”。"
+              }
+            },
+            {
+              "prompt": "听短句，选择所学单词在句中的意思。",
+              "task": "先播放，再选择。",
+              "answer": "弄丢；丢失",
+              "input_mode": "choice",
+              "feedback": "駅の近くで黒い傘をなくして、困っています。\n在车站附近把黑伞弄丢了，正发愁呢。\n「なくす」的て形为「なくして」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_audio_meaning",
+                "context_id": "context:bridge_v1:741acbd3b9891c7c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:reason:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_iru:progressive",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242160:ちかく:jmdict:1242160:sense:1",
+                  "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
+                  "word:jmdict:1289590:こまる:jmdict:1289590:sense:1",
+                  "word:jmdict:1301940:かさ:jmdict:1301940:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "听短句，选择所学单词在句中的意思。"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "弄丢；丢失",
+                "撑开；打开",
+                "挑选；选择",
+                "借来；借用"
+              ],
+              "audio_text": "駅の近くで黒い傘をなくして、困っています。",
+              "requires_audio": true,
+              "option_notes": {
+                "弄丢；丢失": "录音中的「黒い傘をなくして、困っています」意为“把黑伞弄丢了，正在发愁”。",
+                "撑开；打开": "“撑伞”在日语中说「傘をさす」，不是「なくす」。",
+                "挑选；选择": "“挑选”在日语中读作「選ぶ（えらぶ）」，不是「なくす」。",
+                "借来；借用": "“借来”在日语中读作「借りる（かりる）」，不是「なくす」。"
               }
             }
           ]

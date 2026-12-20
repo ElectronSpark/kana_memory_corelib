@@ -714,6 +714,53 @@
                 "reviewed": true
               }
             }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听短句，选择所学单词在句中的意思。",
+              "task": "先播放，再选择。",
+              "answer": "儿子（对外人说自己的儿子）",
+              "input_mode": "choice",
+              "feedback": "私の息子は今年、大学に入りました。\n我儿子今年上大学了。\n向外人谈到自己的儿子时使用「息子（むすこ）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_audio_meaning",
+                "context_id": "context:bridge_v1:64c1a108c64e5780",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1579130:ことし:jmdict:1579130:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "听短句，选择所学单词在句中的意思。"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "儿子（对外人说自己的儿子）",
+                "父母；双亲",
+                "朋友",
+                "老师"
+              ],
+              "audio_text": "私の息子は今年、大学に入りました。",
+              "requires_audio": true,
+              "option_notes": {
+                "儿子（对外人说自己的儿子）": "录音中的「私の息子（むすこ）」是向外人提起自己儿子的谦称，表示“我儿子”。",
+                "父母；双亲": "“父母；双亲”在日语里是「親（おや）」或「両親」，不是「息子（むすこ）」。",
+                "朋友": "“朋友”在日语里是「友達（ともだち）」，不是「息子」。",
+                "老师": "“老师”在日语里是「先生（せんせい）」，不是「息子」。"
+              }
+            }
           ]
         },
         "contexts": {

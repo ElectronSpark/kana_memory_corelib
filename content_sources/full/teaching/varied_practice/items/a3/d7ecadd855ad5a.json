@@ -403,6 +403,106 @@
                 "reviewed": true,
                 "scenario_id": "formal_speech"
               }
+            },
+            {
+              "prompt": "来月、東京へ引っ越します。この会社で本当に（　）。",
+              "task": "补全句子：下个月就要搬去东京离开这家公司了，向大家道谢告别“一直以来真的承蒙关照了”。",
+              "answer": "お世話になりました",
+              "input_mode": "choice",
+              "feedback": "来月、東京へ引っ越します。この会社で本当にお世話になりました。\n下个月我要搬去东京了，在这家公司里真的承蒙大家关照了。\n告别离开、感谢过往照顾时使用过去式「お世話になりました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:18c4d3ac6903a4b0",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:odaiji_ni",
+                  "grammar:expression:osewa_ni_narimasu",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1169340:ひっこす:jmdict:1169340:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1374300:せわ:jmdict:1374300:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1547900:らいげつ:jmdict:1547900:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お世話になりました",
+                "お世話になります",
+                "いらっしゃいませ",
+                "お大事に"
+              ],
+              "option_notes": {
+                "お世話になりました": "离职、毕业、退房或搬走告别时，回顾过去受到的照顾必须用过去式「お世話になりました」。",
+                "お世話になります": "非过去式用于刚开始共事或刚入住时（“今后承蒙关照”），离别总结时不能用非过去式。",
+                "いらっしゃいませ": "是商店店员迎客语“欢迎光临”。",
+                "お大事に": "是对病人说的“请多保重”。"
+              }
+            },
+            {
+              "prompt": "A：もうホテルを出ますね。気をつけてください。\nB：ありがとうございます。本当に（　）。",
+              "task": "补全对话：住完酒店退房离开时，向前台工作人员致谢“这段时间承蒙关照了”。",
+              "answer": "お世話になりました",
+              "input_mode": "choice",
+              "feedback": "A：もうホテルを出ますね。気をつけてください。\nB：ありがとうございます。本当にお世話になりました。\n退房或结束寄宿离开时，用过去式「お世話になりました」表达诚挚谢意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:ebe0de019610eb2a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:expression:fukuro_irimasu_ka",
+                  "grammar:expression:okaikei_onegai_shimasu",
+                  "grammar:expression:osewa_ni_narimasu",
+                  "grammar:particle_o:object",
+                  "grammar:request:te_kudasai",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1374300:せわ:jmdict:1374300:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1",
+                  "word:jmdict:1591990:きをつける:jmdict:1591990:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 40,
+                    "end": 43,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お世話になりました",
+                "お世話になります",
+                "お会計お願いします",
+                "袋いりますか"
+              ],
+              "option_notes": {
+                "お世話になりました": "结束住宿准备离开酒店时，感谢入住期间受到的照料用过去式「お世話になりました」。",
+                "お世話になります": "是刚办理入住时说的“接下来承蒙关照”，退房离开时应改用过去式。",
+                "お会計お願いします": "A 已经在送别「もうホテルを出ますね」，此时是临别寒暄道谢而非刚开始买单。",
+                "袋いりますか": "是店员问顾客是否需要购物袋。"
+              }
             }
           ]
         },

@@ -358,6 +358,115 @@
                 "reviewed": true,
                 "scenario_id": "shopping"
               }
+            },
+            {
+              "prompt": "A：明日のパーティーで使う果物は（　）買えばいいですか。 B：八つ買ってください。",
+              "task": "文脈で選ぶ",
+              "answer": "いくつ",
+              "input_mode": "choice",
+              "feedback": "A：明日のパーティーで使う果物はいくつ買えばいいですか。 B：八つ買ってください。\n回答是和语数词「八つ（八个）」，提问数量“买几个”用「いくつ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:c34452ed729e8160",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conditional:ba",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:topic:wa",
+                  "word:jmdict:1100760:パーティー:jmdict:1100760:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1193060:くだもの:jmdict:1193060:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1583095:やっつ:jmdict:1583095:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "いくつ",
+                "いくら",
+                "いつ",
+                "どこ"
+              ],
+              "option_notes": {
+                "いくつ": "询问物品数量“几个”，与B回答的和语数词「八つ（八个）」精准对应。",
+                "いくら": "询问价钱“多少钱”，B回答的是“买八个”而非金额。",
+                "いつ": "询问时间“什么时候”，句首已说明是明天的聚会，且回答是数量。",
+                "どこ": "询问地点“在哪里”，后接动词「買えば」无助词不通，且回答并非地点。"
+              }
+            },
+            {
+              "prompt": "A：この袋の中に小さいパンは（　）入っていますか。 B：全部で六つ入っていますよ。",
+              "task": "文脈で選ぶ",
+              "answer": "いくつ",
+              "input_mode": "choice",
+              "feedback": "A：この袋の中に小さいパンはいくつ入っていますか。 B：全部で六つ入っていますよ。\n询问袋子里有“几个”小面包，与回答「六つ」呼应用「いくつ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:22d43b6477a6cb9f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:location:relative",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1411070:ふくろ:jmdict:1411070:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1585315:むっつ:jmdict:1585315:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "だれ",
+                "どこ",
+                "いくつ",
+                "いつ"
+              ],
+              "option_notes": {
+                "だれ": "询问人“谁”，不能用来问袋子里装的面包数量。",
+                "どこ": "询问地点“哪里”，与回答「全部で六つ（一共六个）」不符。",
+                "いくつ": "询问个数“几个”，与B的回答「全部で六つ」完全一致。",
+                "いつ": "询问时间“何时”，装在袋子里的面包个数不是时间。"
+              }
             }
           ],
           "vocab_meaning": [

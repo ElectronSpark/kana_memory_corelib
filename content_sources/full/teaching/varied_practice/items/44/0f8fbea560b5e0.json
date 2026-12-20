@@ -890,6 +890,176 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "A：あそこにいるあの（　）は誰ですか。\nB：山田さんの子供ですよ。今年の四月に学校に入りました。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "子",
+              "input_mode": "choice",
+              "feedback": "A：あそこにいるあの子は誰ですか。\nB：山田さんの子供ですよ。今年の四月に学校に入りました。\nA：在那边的那个孩子是谁？ B：是山田家的孩子哦，今年四月刚上学。——「子（こ）」常接在「この・その・あの」后指代具体某个孩子。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:459fcac7f0210bef",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1579130:ことし:jmdict:1579130:sense:1",
+                  "word:jmdict:1579470:よん:jmdict:1579470:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2871532:がつ:jmdict:2871532:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "子",
+                "物",
+                "店",
+                "水"
+              ],
+              "option_notes": {
+                "子": "前有存在动词「いる」和指示词「あの」，且问「誰ですか」、答「山田さんの子供」，指那个孩子（「あの子」）。",
+                "物": "物品存在用「ある」不用「いる」，也不能用「誰ですか」询问。",
+                "店": "商店用「ある」且非人物。",
+                "水": "水是无生命物，不与「いる」「誰ですか」搭配。"
+              }
+            },
+            {
+              "prompt": "この（　）はすごいですね。今年学校に入りました。でも、もう難しい日本語がよく分かりますよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "子",
+              "input_mode": "choice",
+              "feedback": "この子はすごいですね。今年学校に入りました。でも、もう難しい日本語がよく分かりますよ。\n这孩子真厉害呀！今年刚上学，不过已经很懂难的日语了哦。——当面夸奖眼前的孩子时常用「この子」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:e81dafc33ae5ec6b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1008460:でも:jmdict:1008460:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1579130:ことし:jmdict:1579130:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "駅",
+                "子",
+                "時間",
+                "話"
+              ],
+              "option_notes": {
+                "駅": "“车站”不会入学也不会懂日语。",
+                "子": "「この子」（这孩子）今年刚入学就已经很懂难的日语了，令人夸赞。",
+                "時間": "“时间”不能做“入学、听懂日语”的主语。",
+                "話": "“谈话”不能入学学日语。"
+              }
+            },
+            {
+              "prompt": "山田さんの子供は、自分で朝のご飯を食べます。本当にいい（　）ですね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "子",
+              "input_mode": "choice",
+              "feedback": "山田さんの子供は、自分で朝のご飯を食べます。本当にいい子ですね。\n山田家的孩子自己吃早饭，真是个好孩子呢。——夸奖小孩懂事乖巧常说「いい子」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:7c573ba85577f364",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:means",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "店",
+                "物",
+                "子",
+                "駅"
+              ],
+              "option_notes": {
+                "店": "前句主语是「山田さんの子供」，后句不会评价成“真是好店”。",
+                "物": "指无生命的物品，不能用来称赞孩子懂事。",
+                "子": "夸奖小孩乖巧懂事时常用固定搭配「いい子」（好孩子）。",
+                "駅": "“车站”不能指代前句的孩子。"
+              }
             }
           ],
           "vocab_recall": [

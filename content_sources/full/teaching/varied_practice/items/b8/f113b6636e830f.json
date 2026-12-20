@@ -668,6 +668,107 @@
                 "reviewed": true,
                 "scenario_id": "workplace"
               }
+            },
+            {
+              "prompt": "A：駅まで案内してくれて、本当にありがとうございます。\nB：いいえ、（　）。",
+              "task": "补全对话：对方郑重感谢你一路带路到车站，你谦逊得体地回应“哪里哪里，您太客气了”。",
+              "answer": "とんでもないです",
+              "input_mode": "choice",
+              "feedback": "A：駅まで案内してくれて、本当にありがとうございます。\nB：いいえ、とんでもないです。\n面对郑重致谢或称赞时，用「とんでもないです」礼貌谦逊地回应“哪里哪里，太客气了”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a8d17eb2983c4105",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:benefactive:te_kureru",
+                  "grammar:expression:moushiwake_gozaimasen",
+                  "grammar:expression:okaikei_onegai_shimasu",
+                  "grammar:expression:tasukete",
+                  "grammar:particle_kara_made:range",
+                  "grammar:sequence:te",
+                  "word:jmdict:1154860:あんない:jmdict:1154860:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1344410:たすける:jmdict:1344410:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 34,
+                    "end": 37,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "とんでもないです",
+                "申し訳ございません",
+                "お会計お願いします",
+                "助けてください"
+              ],
+              "option_notes": {
+                "とんでもないです": "受到别人郑重道谢或夸奖时，用「（いいえ、）とんでもないです」谦虚表示“哪里哪里，不值一提”。",
+                "申し訳ございません": "是犯错或添麻烦时的正式致歉“非常抱歉”，不用于回应道谢。",
+                "お会計お願いします": "是在店里请求买单结账的说法。",
+                "助けてください": "是遇到困难请求帮助“请帮帮我”。"
+              }
+            },
+            {
+              "prompt": "A：いつも仕事を手伝ってくれて、ありがとうございます。\nB：（　）。私も勉強になりますよ。",
+              "task": "补全对话：同事感谢你平时经常帮忙工作，你谦虚回应“哪里哪里，我自己也学到很多”。",
+              "answer": "とんでもないです",
+              "input_mode": "choice",
+              "feedback": "A：いつも仕事を手伝ってくれて、ありがとうございます。\nB：とんでもないです。私も勉強になりますよ。\n职场或礼貌交往中回应他人感谢与称赞时，常用「とんでもないです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:65443546e799386d",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:benefactive:te_kureru",
+                  "grammar:conversation:yo",
+                  "grammar:expression:betsubetsu_de",
+                  "grammar:expression:mou_ichido_onegai_shimasu",
+                  "grammar:expression:odaiji_ni",
+                  "grammar:expression:onegai_shimasu",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:verb:masu",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1328190:てつだう:jmdict:1328190:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1512670:べんきょう:jmdict:1512670:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1",
+                  "word:jmdict:1603290:べつべつ:jmdict:1603290:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 33,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "とんでもないです",
+                "お大事に",
+                "別々でお願いします",
+                "もう一度お願いします"
+              ],
+              "option_notes": {
+                "とんでもないです": "面对同事诚挚的感谢，用「とんでもないです」谦逊表示“哪里哪里，别这么客气”。",
+                "お大事に": "是慰问生病或受伤者的“请多保重”。",
+                "別々でお願いします": "是在收银台请求分开结账的说法。",
+                "もう一度お願いします": "是没听清时请求“请再说一遍”，与紧接着谦虚说“我自己也有收获”矛盾。"
+              }
             }
           ]
         },

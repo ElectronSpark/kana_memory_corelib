@@ -602,6 +602,109 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "出かける前に、入口で新しい（　）。",
+              "task": "补全句子：出门前在玄关入口穿上新鞋（注意日语“穿鞋”的固定动词）。",
+              "answer": "靴を履きます",
+              "input_mode": "choice",
+              "feedback": "出かける前に、入口で新しい靴を履きます。\n出门前在入口处穿上新鞋。\n日语“穿鞋”必须用下半身及足部穿戴动词「履く（はく）」，不能像中文统称“穿”那样混用「着る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:f13741b61ddb9b3f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:mae",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1582820:いりぐち:jmdict:1582820:sense:1",
+                  "word:jmdict:1598550:でかける:jmdict:1598550:sense:1",
+                  "word:jmdict:1607260:はく:jmdict:1607260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "靴を履きます",
+                "靴を着ます",
+                "靴をします",
+                "靴を飲みます"
+              ],
+              "option_notes": {
+                "靴を履きます": "日语按穿戴部位区分动词：穿在脚上或下半身的鞋、袜、裤裙一律用「履く（はく）」。",
+                "靴を着ます": "「着る」只用于上半身或全身衣服（上衣、外套等），不能用于穿鞋。",
+                "靴をします": "「する」用于领带、口罩、手表等小饰品配件，不用于穿鞋。",
+                "靴を飲みます": "「飲む」是饮用动词，与鞋子无关。"
+              }
+            },
+            {
+              "prompt": "A：今日はたくさん歩きますね。\nB：ええ、楽な（　）よ。",
+              "task": "补全对话：因为今天要走很多路，回答“嗯，我穿了舒服轻便的鞋哦”。",
+              "answer": "靴を履きました",
+              "input_mode": "choice",
+              "feedback": "A：今日はたくさん歩きますね。\nB：ええ、楽な靴を履きましたよ。\n穿鞋固定用「靴を履く」，过去穿好了说「靴を履きました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:f6a304c7ac9047a1",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1207230:らく:jmdict:1207230:sense:1",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1607260:はく:jmdict:1607260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "靴を履きました",
+                "靴を着ました",
+                "靴をしました",
+                "靴に入りました"
+              ],
+              "option_notes": {
+                "靴を履きました": "表达穿好一双舒适的鞋子出门，用固定搭配「楽な靴を履きました」。",
+                "靴を着ました": "误把穿上衣的动词「着る」用于鞋子。",
+                "靴をしました": "误把佩戴饰品的「する」用于鞋子。",
+                "靴に入りました": "日语穿鞋不说“进入鞋里”，固定用他动词结构「靴を履く」。"
+              }
             }
           ]
         },

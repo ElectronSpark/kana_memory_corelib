@@ -813,6 +813,102 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "A：あの大きい店の名前は何ですか。\nB：（　）。",
+              "task": "补全对话：对方打听那家大店的名字，你自己也不清楚，抱歉地回答“对不起，我不太清楚”。",
+              "answer": "すみません、よくわかりません",
+              "input_mode": "choice",
+              "feedback": "A：あの大きい店の名前は何ですか。\nB：すみません、よくわかりません。\n自己不知道答案或搞不清楚情况时，礼貌回答「すみません、よくわかりません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:93489c8b4c444d92",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:omatase_shimashita",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "すみません、よくわかりません",
+                "いらっしゃいませ",
+                "お待たせしました",
+                "いいですね"
+              ],
+              "option_notes": {
+                "すみません、よくわかりません": "被问到自己不知道的信息时，礼貌致歉并说明「すみません、よくわかりません」。",
+                "いらっしゃいませ": "是店员迎客用语，不能用来回答别人的提问。",
+                "お待たせしました": "表示“让您久等了”，答非所问。",
+                "いいですね": "表示“好啊、不错呢”，不能回答“名字叫什么”。"
+              }
+            },
+            {
+              "prompt": "A：田中先生はいつ学校へ来ますか。\nB：（　）。",
+              "task": "补全对话：别人问田中老师什么时候来学校，你也不了解安排，礼貌表示“对不起，我不太清楚”。",
+              "answer": "すみません、よくわかりません",
+              "input_mode": "choice",
+              "feedback": "A：田中先生はいつ学校へ来ますか。\nB：すみません、よくわかりません。\n无法回答对方询问的信息时，礼貌说「すみません、よくわかりません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:2cffc2fb3d56e137",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:expression:ikura_desu_ka",
+                  "grammar:expression:jaane",
+                  "grammar:expression:oyasumi",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "すみません、よくわかりません",
+                "いくらですか",
+                "じゃあね",
+                "おやすみ"
+              ],
+              "option_notes": {
+                "すみません、よくわかりません": "不清楚田中老师的行程安排时，用「すみません、よくわかりません」得体作答。",
+                "いくらですか": "是询问商品价格“多少钱？”，答非所问。",
+                "じゃあね": "是朋友告别时的“拜拜”，不能回答时间提问。",
+                "おやすみ": "是夜晚睡前道“晚安”。"
+              }
             }
           ]
         },

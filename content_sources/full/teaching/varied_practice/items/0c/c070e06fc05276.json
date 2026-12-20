@@ -1909,6 +1909,233 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：先生は学校にいますか。\nB：いいえ、今は家にいます（　）。",
+              "task": "补全句子：向还不知道情况的对方告知“老师现在在家里呢”。",
+              "answer": "よ",
+              "input_mode": "choice",
+              "feedback": "A：先生は学校にいますか。\nB：いいえ、今は家にいますよ。\nA：老师在学校吗？B：不，现在在家里哦。\n向听者提供对方尚不知道的新信息时，句尾加「よ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:238fab1f5a3a82a2",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "よ",
+                "か",
+                "ね",
+                "を"
+              ],
+              "option_notes": {
+                "よ": "对方不知道老师在家，B 用句末终助词「よ」主动告知、提醒对方新信息。",
+                "か": "疑问终助词会把陈述句变成疑问句，不符合 B 明确回答的语境。",
+                "ね": "确认共鸣的终助词用于双方共知的信息，而 A 此时并不知道老师在家。",
+                "を": "宾格助词「を」不能放在句尾谓语「います」后面作终助词。"
+              }
+            },
+            {
+              "prompt": "ほら、もう電車が来ます（　）。",
+              "task": "补全句子：提醒还没注意到的同伴“瞧，电车已经要来了哦”。",
+              "answer": "よ",
+              "input_mode": "choice",
+              "feedback": "ほら、もう電車が来ますよ。\n瞧，电车已经要来啦。\n开头用「ほら」引起对方注意，句末用「よ」提醒听者留意眼前的情况。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:d57e53e1c085fb37",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masu",
+                  "word:jmdict:1011710:ほら:jmdict:1011710:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "よ",
+                "か",
+                "も",
+                "で"
+              ],
+              "option_notes": {
+                "よ": "配合唤起注意的「ほら」，句尾用「よ」提醒对方电车马上进站了。",
+                "か": "这里是在提醒同伴而不是向同伴提问，不能用疑问「か」。",
+                "も": "助词「も」不能接在变位动词「来ます」句尾充当提醒语气。",
+                "で": "格助词「で」不能直接接在「来ます」后结句。"
+              }
+            },
+            {
+              "prompt": "A：あの店の水は高いですか。\nB：いいえ、全然高くないです（　）。",
+              "task": "补全句子：打消对方的顾虑，告诉对方“一点也不贵哦”。",
+              "answer": "よ",
+              "input_mode": "choice",
+              "feedback": "A：あの店の水は高いですか。\nB：いいえ、全然高くないですよ。\nA：那家店的水贵吗？B：不，一点也不贵哦。\n告诉对方不知道的事实以打消顾虑时，句尾自然接「よ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:b737275594be0ed2",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 32,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "よ",
+                "か",
+                "ね",
+                "に"
+              ],
+              "option_notes": {
+                "よ": "纠正或消除对方的担心、向对方传达“其实一点也不贵”这一新信息时用「よ」。",
+                "か": "B 是在给出肯定答复而非反问，不能加「か」。",
+                "ね": "A 原本不清楚价格高低，双方尚未形成共同体验，不宜用确认共鸣的「ね」。",
+                "に": "格助词「に」不能放在句末「です」后面。"
+              }
+            },
+            {
+              "prompt": "A：あの人もあなたの友達ですか。\nB：ええ、私の友達です（　）。",
+              "task": "在句尾填入恰当的终助词，向尚不知情的对方肯定告知“是我的朋友哦”：",
+              "answer": "よ",
+              "input_mode": "choice",
+              "feedback": "A：あの人もあなたの友達ですか。\nB：ええ、私の友達ですよ。\nA：那个人也是你的朋友吗？ B：嗯，是我的朋友哦。——向对方明确告知其尚不确定的信息时，句尾用终助词「よ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:ca2bd995061e17aa",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 31,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "よ",
+                "か",
+                "を",
+                "で"
+              ],
+              "option_notes": {
+                "よ": "句尾终助词「よ」用于把听话人尚不确定的事实明确告知给对方（“是我的朋友哦”）。",
+                "か": "终助词「か」构成疑问句，与前面肯定回答的「ええ、」相矛盾。",
+                "を": "格助词「を」标明宾语，不能接在礼貌判断词「です」后面作终助词。",
+                "で": "格助词「で」标明地点或工具，不能接在「私の友達です」句尾。"
+              }
+            },
+            {
+              "prompt": "A：友達はどこにいますか。\nB：駅の前にいます（　）。",
+              "task": "在句尾填入恰当的终助词，明确告知正在找人的对方“就在车站前面哦”：",
+              "answer": "よ",
+              "input_mode": "choice",
+              "feedback": "A：友達はどこにいますか。\nB：駅の前にいますよ。\nA：朋友在哪里？ B：在车站前面哦。——告知听话人不知道的位置信息时，句尾加「よ」语气自然亲切。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:6c9b7c85d393fa82",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "よ",
+                "か",
+                "も",
+                "の"
+              ],
+              "option_notes": {
+                "よ": "对方不知道朋友在哪里，B 用句尾「よ」把这一新信息明确告诉并提醒对方。",
+                "か": "B 是在回答位置而非反问，加「か」会变成疑问句「在车站前面吗？」。",
+                "も": "助词「も」接在名词或部分格助词后表“也”，不能接在「います」句尾。",
+                "の": "礼貌体「います」后面不能直接加「の。」作陈述句尾提示。"
+              }
             }
           ],
           "grammar_reorder": [

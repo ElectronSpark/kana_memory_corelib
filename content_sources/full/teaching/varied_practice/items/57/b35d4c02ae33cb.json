@@ -1131,6 +1131,238 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：時間は七時…\nB：すみません、（　）。",
+              "task": "补全对话：刚才周围太吵没听清对方报的时间，礼貌请求“请再说一遍”。",
+              "answer": "もう一度お願いします",
+              "input_mode": "choice",
+              "feedback": "A：時間は七時…\nB：すみません、もう一度お願いします。\n没听清对方的话时，先说「すみません」再接「もう一度お願いします」，礼貌得体。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:37de2f6b9145e540",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:expression:omatase_shimashita",
+                  "grammar:expression:wakarimashita",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1319210:なな:jmdict:1319210:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "もう一度お願いします",
+                "わかりました",
+                "いいですね",
+                "お待たせしました"
+              ],
+              "option_notes": {
+                "もう一度お願いします": "没听清对方刚才说的话、请对方重说一次时用「もう一度お願いします」。",
+                "わかりました": "表示已经听清并明白了，与对方话没听全、先说「すみません」的语境不符。",
+                "いいですね": "表示赞同或称赞，不能用于没听清时的追问。",
+                "お待たせしました": "表示“让您久等了”，与请求重复无关。"
+              }
+            },
+            {
+              "prompt": "A：私の名前は…です。\nB：あ、すみません、（　）。",
+              "task": "补全对话：没听清对方的名字，礼貌地请对方“请再说一遍”。",
+              "answer": "もう一度お願いします",
+              "input_mode": "choice",
+              "feedback": "A：私の名前は…です。\nB：あ、すみません、もう一度お願いします。\n没听清对方说的名字或信息时，礼貌请求「もう一度お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:92e93bb9b377110c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:jaane",
+                  "grammar:expression:okaikei_onegai_shimasu",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "もう一度お願いします",
+                "いらっしゃいませ",
+                "お会計お願いします",
+                "じゃあね"
+              ],
+              "option_notes": {
+                "もう一度お願いします": "没听清对方自报的名字时，用「もう一度お願いします」请对方再报一次。",
+                "いらっしゃいませ": "是店员迎客语“欢迎光临”。",
+                "お会計お願いします": "是请求结账买单。",
+                "じゃあね": "是朋友道别“拜拜”。"
+              }
+            },
+            {
+              "prompt": "A：すみません、（　）。\nB：はい。「駅の前の店」ですよ。",
+              "task": "补全对话：请对方把刚才提到的地点再重复说一遍。",
+              "answer": "もう一度お願いします",
+              "input_mode": "choice",
+              "feedback": "A：すみません、もう一度お願いします。\nB：はい。「駅の前の店」ですよ。\n请对方再说一遍刚才的话时使用「もう一度お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:d86a88ab081a507d",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:expression:fukuro_irimasu_ka",
+                  "grammar:expression:otsukaresama_desu",
+                  "grammar:expression:oyasumi",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "もう一度お願いします",
+                "おやすみ",
+                "袋いりますか",
+                "お疲れ様です"
+              ],
+              "option_notes": {
+                "もう一度お願いします": "B 接着把地点「駅の前の店」重新清晰说了一遍，说明 A 请求的是「もう一度お願いします」。",
+                "おやすみ": "是睡前道晚安，不会引出对方重报地点。",
+                "袋いりますか": "是询问是否需要塑料袋。",
+                "お疲れ様です": "是打招呼“辛苦了”，不是请求重复。"
+              }
+            },
+            {
+              "prompt": "A：明日は朝から夜まで学校にいます。\nB：すみません、よくわかりません。（　）。",
+              "task": "补全对话：没听清对方刚才说的明日安排，礼貌请求对方“请再说一遍”。",
+              "answer": "もう一度お願いします",
+              "input_mode": "choice",
+              "feedback": "A：明日は朝から夜まで学校にいます。\nB：すみません、よくわかりません。もう一度お願いします。\nA：明天从早到晚我在学校。 B：对不起，我没太听明白，请再说一遍。——没听清时常用「もう一度お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a0b057fd12ff36ac",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:expression:sou_desu_ka",
+                  "grammar:expression:sumimasen_yoku_wakarimasen",
+                  "grammar:expression:wakarimashita",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:existence",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 36,
+                    "end": 39,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "もう一度お願いします",
+                "わかりました",
+                "いいですね",
+                "そうですか"
+              ],
+              "option_notes": {
+                "もう一度お願いします": "承接前句「すみません、よくわかりません」（没太听清），礼貌请对方再重复一遍。",
+                "わかりました": "意为“我明白了”，与前一句刚说的「よくわかりません」直接矛盾。",
+                "いいですね": "表示称赞或赞同“真好啊”，在没听懂对方话语时使用不合逻辑。",
+                "そうですか": "表示已经听懂并接受信息的“这样啊”，与「よくわかりません」矛盾。"
+              }
+            },
+            {
+              "prompt": "A：この店の名前は……です。\nB：すみません、（　）。",
+              "task": "补全对话：店名关键部分没听清楚，礼貌请对方“再说一遍”。",
+              "answer": "もう一度お願いします",
+              "input_mode": "choice",
+              "feedback": "A：この店の名前は……です。\nB：すみません、もう一度お願いします。\nA：这家店的名字是……。 B：不好意思，请再说一遍。——漏听关键信息时说「すみません、もう一度お願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:50e6c9015836d34b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:wakarimashita",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "もう一度お願いします",
+                "わかりました",
+                "ありがとう",
+                "はい"
+              ],
+              "option_notes": {
+                "もう一度お願いします": "句子中间有省略号表示店名没听清，在「すみません、」后接「もう一度お願いします」请对方重说一次。",
+                "わかりました": "关键店名都没听清，不能搭配「すみません、わかりました」。",
+                "ありがとう": "还没听清店名，此处是需要对方重复而非说完道谢结束对话。",
+                "はい": "「すみません、はい。」不构成自然的日语交际回应。"
+              }
             }
           ]
         },

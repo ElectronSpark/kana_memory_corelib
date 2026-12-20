@@ -1298,6 +1298,92 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "すみません、これは（　）ですか。",
+              "task": "选出最合乎语境的一项（指着不认识的东西询问“这是什么？”）。",
+              "answer": "何",
+              "input_mode": "choice",
+              "feedback": "すみません、これは何ですか。\n劳驾，请问这是什么？——在「です」前询问事物内容时，「何」读作「なん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:74b2c02e13ea154c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "何",
+                "いいえ",
+                "すみません",
+                "大丈夫"
+              ],
+              "option_notes": {
+                "何": "指着眼前的物品礼貌询问“这是什么？”说「これは何（なん）ですか」。",
+                "いいえ": "否定应答词不能放在「これは…ですか」中充当疑问焦点。",
+                "すみません": "致歉搭话词不能接「ですか」作句子表语。",
+                "大丈夫": "指着某物首次询问其名称或类别时说「これは何ですか」，不说「これは大丈夫ですか」。"
+              }
+            },
+            {
+              "prompt": "A：すみません、それは（　）ですか。\nB：これは名前です。",
+              "task": "选出最合乎对话语境的一项（指着对方手边表格上的一栏询问“那一项是什么？”）。",
+              "answer": "何",
+              "input_mode": "choice",
+              "feedback": "A：すみません、それは何ですか。\nB：これは名前です。\nA：劳驾，那一项是什么？ B：这一项是名字。——指着表格或卡片上的栏目询问内容时用「それは何（なん）ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:b9453e4714080b72",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "何",
+                "誰",
+                "どこ",
+                "いいえ"
+              ],
+              "option_notes": {
+                "何": "指着表格上的一栏询问是什么内容（「それは何（なん）ですか」），与答句「これは名前です」（这一栏是名字）对应。",
+                "誰": "用于询问人物身份（“是谁？”），与说明表格栏目的答句「これは名前です」不匹配。",
+                "どこ": "用于询问地点（“在哪里？”），答句没有回答场所。",
+                "いいえ": "否定应答词不能放在「それは…ですか」中提问。"
+              }
             }
           ],
           "vocab_meaning": [

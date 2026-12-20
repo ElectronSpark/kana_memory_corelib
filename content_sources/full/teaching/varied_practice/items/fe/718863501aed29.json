@@ -1062,6 +1062,178 @@
                 "reviewed": true,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "A：今日は仕事が多いですね。誰がこの仕事をしますか。\nB：大丈夫です。その仕事は私が自分で（　）よ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "やります",
+              "input_mode": "choice",
+              "feedback": "A：今日は仕事が多いですね。誰がこの仕事をしますか。\nB：大丈夫です。その仕事は私が自分でやりますよ。\nA：今天工作真多啊，谁来做这份工作呢？ B：没问题，那份工作由我自己来做哦。——口语里常用「仕事をやる」代替「仕事をする」表示动手做某事。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:60e779bee63101c9",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 45,
+                    "end": 48,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "やります",
+                "帰ります",
+                "入ります",
+                "来ます"
+              ],
+              "option_notes": {
+                "やります": "接过「この仕事をしますか」，主动承担“那份工作由我自己来做”。",
+                "帰ります": "意为“回去、回家”，不能以「その仕事は」为对象承担任务。",
+                "入ります": "意为“进入”，与「その仕事は私が自分で…」搭配语义不通。",
+                "来ます": "意为“来”，不能表达动手完成那份工作。"
+              }
+            },
+            {
+              "prompt": "A：明日は学校がありませんね。うちで何を（　）か。\nB：まだよく分かりませんね。面白い映画を見ますか。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "やります",
+              "input_mode": "choice",
+              "feedback": "A：明日は学校がありませんね。うちで何をやりますか。\nB：まだよく分かりませんね。面白い映画を見ますか。\nA：明天不用上学呢，在家里干点什么？ B：还不太清楚呢，要看有趣的电影吗？——朋友间询问打算做什么事常用「何をやりますか／何をやる？」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:315f77391a271d0b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "入ります",
+                "やります",
+                "帰ります",
+                "出ます"
+              ],
+              "option_notes": {
+                "入ります": "「何を」作宾语不能搭配自动词「入ります」。",
+                "やります": "「うちで何をやりますか」即口语的“在家里干点什么呢？”，与B提议看电影自然呼应。",
+                "帰ります": "自动词“回家”，不能带宾语「何を」。",
+                "出ます": "「うちで何を出ますか」语法与语义均不成立。"
+              }
+            },
+            {
+              "prompt": "A：あの難しい仕事はもう（　）か。\nB：ええ、昨日の夜、うちで自分でしましたよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "やりました",
+              "input_mode": "choice",
+              "feedback": "A：あの難しい仕事はもうやりましたか。\nB：ええ、昨日の夜、うちで自分でしましたよ。\nA：那项难做的工作已经做了吗？ B：嗯，昨天晚上在家里自己做了哦。——过去已经做完某项任务可用「もうやりましたか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:b5e15de18ae1afdd",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_de:means",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "行きました",
+                "来ました",
+                "やりました",
+                "帰りました"
+              ],
+              "option_notes": {
+                "行きました": "移动动词“去了”，不能承接「あの難しい仕事はもう…」询问工作是否做完。",
+                "来ました": "移动动词“来了”，不能表示完成工作。",
+                "やりました": "询问“那项难做的工作已经做了吗？”，与B回答“昨晚在家自己做完了”一致。",
+                "帰りました": "意为“回去了”，主语不能是「あの難しい仕事」。"
+              }
             }
           ],
           "vocab_audio_meaning": [

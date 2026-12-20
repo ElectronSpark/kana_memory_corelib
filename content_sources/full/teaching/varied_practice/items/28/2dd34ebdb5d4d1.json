@@ -532,6 +532,61 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：すみません、声が少し小さくてあまりよく分かりませんでした。\nB：すみません、次は（　）大きい声で言いますね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "もっと",
+              "input_mode": "choice",
+              "feedback": "A：すみません、声が少し小さくてあまりよく分かりませんでした。\nB：すみません、次はもっと大きい声で言いますね。\nA：不好意思，声音稍微有点小，我没太听明白。\nB：抱歉，下次我会用更大的声音说。\n副词「もっと」表示在现有程度或数量上进一步增加，意为“更、更加”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:8131659d20c51fc1",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:sequence:te",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1316380:つぎ:jmdict:1316380:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1380440:こえ:jmdict:1380440:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1556370:たとえば:jmdict:1556370:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 42,
+                    "end": 45,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "もっと",
+                "あまり",
+                "全然",
+                "例えば"
+              ],
+              "option_notes": {
+                "もっと": "针对刚才声音偏小没听清的情况，表示下一次会用“更大”的声音说。",
+                "あまり": "常接否定表达，不能修饰肯定句中的「大きい声で言います」。",
+                "全然": "在此不能修饰肯定形容词「大きい」来表示程度递进的“更加”。",
+                "例えば": "用于举例说明，不能修饰形容词表示音量加大。"
+              }
             }
           ],
           "vocab_meaning": [

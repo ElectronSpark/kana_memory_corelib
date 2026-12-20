@@ -250,6 +250,247 @@
                 "reviewed": true,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "一回に百円入れます。十回で（　）円になります。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "千",
+              "input_mode": "choice",
+              "feedback": "一回に百円入れます。十回で千円になります。\n一次放进一百日元，十次就变成一千日元。——“一千”在日语里通常直接说「千（せん）」，如「千円」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:647d8aed915df9b0",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:time",
+                  "grammar:quantity:counters",
+                  "grammar:verb:masu",
+                  "word:jmdict:1160790:いち:jmdict:1160790:sense:1",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1199330:かい:jmdict:1199330:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1584460:まん:jmdict:1584460:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "百",
+                "万",
+                "十",
+                "千"
+              ],
+              "option_notes": {
+                "千": "每次放入一百日元，十次合计正好是一千日元（100 × 10 = 1000），一千单说「千円」。",
+                "百": "十次每次一百日元不会还是“一百日元”。",
+                "万": "一万日元需要一百次，十次一百日元是一千而非一万。",
+                "十": "十日元比单次放入的一百日元还少，数量关系不成立。"
+              }
+            },
+            {
+              "prompt": "A：五百円の物を四回買いました。いくらでしたか。\nB：二（　）円でした。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "千",
+              "input_mode": "choice",
+              "feedback": "A：五百円の物を四回買いました。いくらでしたか。\nB：二千円でした。\nA：五百日元的东西买了四次，一共多少钱？ B：两千日元。——「二千円（にせんえん）」表示“两千日元”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:6a4e3c55830df24d",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:past",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1199330:かい:jmdict:1199330:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1268060:ご:jmdict:1268060:sense:1",
+                  "word:jmdict:1461140:に:jmdict:1461140:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1579470:よん:jmdict:1579470:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1584460:まん:jmdict:1584460:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 31,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "千",
+                "百",
+                "万",
+                "十"
+              ],
+              "option_notes": {
+                "百": "「二百円」（两百日元）还不到买一次五百日元商品的价格。",
+                "千": "五百日元的东西买了四次，总额正好是两千日元（「二千円」，500 × 4 = 2000）。",
+                "万": "「二万円」（两万日元）是五百日元的四十倍，与买了四次不符。",
+                "十": "「二十円」（二十日元）数额远小于五百日元乘四。"
+              }
+            },
+            {
+              "prompt": "A：九百円の物を十回買いました。いくらになりましたか。\nB：九（　）円になりましたね。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "千",
+              "input_mode": "choice",
+              "feedback": "A：九百円の物を十回買いました。いくらになりましたか。\nB：九千円になりましたね。\nA：九百日元的东西买了十次，变成多少钱了？ B：变成九千日元了呢。——百位数乘十进到千位，用数词「千（せん）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:18ed5e7a33bb744c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1199330:かい:jmdict:1199330:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1578150:きゅう:jmdict:1578150:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1584460:まん:jmdict:1584460:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 31,
+                    "end": 34,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "万",
+                "千",
+                "十",
+                "百"
+              ],
+              "option_notes": {
+                "万": "「九万円」是九万日元，比九百日元乘十多出十倍。",
+                "十": "「九十円」只有九十日元，数量级错误。",
+                "千": "九百日元买十次正好是九千日元（「九千円」，900 × 10 = 9000）。",
+                "百": "「九百円」只是一次的价钱，不是十次的总和。"
+              }
+            },
+            {
+              "prompt": "一、十、百、（　）、万。",
+              "task": "按十进制位数从小到大的顺序，选出括号中缺失的一项。",
+              "answer": "千",
+              "input_mode": "choice",
+              "feedback": "一、十、百、千、万。\n一、十、百、千、万。——「千（せん）」是位于「百（ひゃく）」与「万（まん）」之间的十进制位数“千”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:c263b81c4f9abca8",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "word:jmdict:1160790:いち:jmdict:1160790:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1584460:まん:jmdict:1584460:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "千",
+                "時",
+                "分",
+                "日"
+              ],
+              "option_notes": {
+                "千": "按十进制位数从小到大依次为「一、十、百、千（せん）、万」，百位与万位之间正是「千」。",
+                "時": "表示钟点的时间单位，不属于「一、十、百、…、万」的十进制数目位数序列。",
+                "分": "读作「ふん」，表示分钟的时间单位，不能填入十进制位数「百」与「万」之间。",
+                "日": "表示日期或日子，不属于十进制数目位数。"
+              }
+            },
+            {
+              "prompt": "A：すみません、これは百ですか。\nB：いいえ、違います。（　）です。",
+              "task": "选出最合乎对话语境的一项（核对数字时，指出这不是“百”而是高一位的“千”）。",
+              "answer": "千",
+              "input_mode": "choice",
+              "feedback": "A：すみません、これは百ですか。\nB：いいえ、違います。千です。\nA：劳驾，这个数字是一百吗？ B：不，不对，是一千。——单独表示数目“一千”时直接说「千（せん）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a52f7ab3031e44fd",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1158880:ちがう:jmdict:1158880:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1",
+                  "word:jmdict:2084840:ねん:jmdict:2084840:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 31,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "千",
+                "時",
+                "年",
+                "人"
+              ],
+              "option_notes": {
+                "千": "核对数字位数时指出“不是百（100），而是千（1000）”，单独作名词谓语说「千（せん）です」。",
+                "時": "钟点词「時」不能不带数字单独作谓语说「時です」。",
+                "年": "年份单位「年」不能不带数字或修饰语单独说「年です」来纠正数字「百」。",
+                "人": "在核对数字「これは百ですか」的语境下，纠正位数应填「千」而非「人」。"
+              }
             }
           ],
           "vocab_meaning": [

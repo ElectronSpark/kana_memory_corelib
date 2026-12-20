@@ -2836,6 +2836,264 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：今日、一緒に映画を見ませんか。\nB：すみません、今日は九時から六時まで（　）があります。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "仕事",
+              "input_mode": "choice",
+              "feedback": "A：今日、一緒に映画を見ませんか。\nB：すみません、今日は九時から六時まで仕事があります。\nA：今天一起看电影好吗？ B：不好意思，今天从九点到六点都有工作。——表示有工作安排或班次时说「仕事がある」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:683cd439ec0b40f5",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1578150:きゅう:jmdict:1578150:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1585310:ろく:jmdict:1585310:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 37,
+                    "end": 40,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "水",
+                "仕事",
+                "名前",
+                "駅"
+              ],
+              "option_notes": {
+                "仕事": "从早上九点到下午六点有“工作”要忙，所以婉拒看电影，事理清晰。",
+                "水": "“从九点到六点有水”不构成没空看电影的日程安排。",
+                "名前": "“名字”不是按钟点进行的日程事务。",
+                "駅": "“车站”是固定地点，不能说“今天九点到六点有车站”。"
+              }
+            },
+            {
+              "prompt": "今日は大変な（　）が多かったです。今からうちに帰ります。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "仕事",
+              "input_mode": "choice",
+              "feedback": "今日は大変な仕事が多かったです。今からうちに帰ります。\n今天繁重的工作真多，现在要回家了。——形容任务繁重、事情多常用「大変な仕事が多い」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:79c932dfc6dead7d",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "電車",
+                "水",
+                "仕事",
+                "駅"
+              ],
+              "option_notes": {
+                "電車": "说“今天辛苦的电车很多，现在回家”语意不合常理。",
+                "仕事": "「大変な仕事が多かったです」（今天繁重棘手的工作很多），忙完准备回家。",
+                "水": "「大変な水」搭配不当。",
+                "駅": "「大変な駅が多かったです」不符合日常工作完回家的语境。"
+              }
+            },
+            {
+              "prompt": "山田さんは駅の前の店で（　）をします。朝の八時に店に入ります。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "仕事",
+              "input_mode": "choice",
+              "feedback": "山田さんは駅の前の店で仕事をします。朝の八時に店に入ります。\n山田在车站前的店里工作，早上八点进店上班。——固定动宾搭配「仕事をする」表示“工作、干活”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:984efa538fa3c699",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583090:はち:jmdict:1583090:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "名前",
+                "ご飯",
+                "映画",
+                "仕事"
+              ],
+              "option_notes": {
+                "名前": "没有「名前をします」的说法。",
+                "ご飯": "吃饭说「ご飯を食べます」、做饭说「ご飯を作ります」，不说「ご飯をします」。",
+                "仕事": "「店で仕事をします」（在店里工作），与后句早上八点进店上班自然衔接。",
+                "映画": "看电影说「映画を見ます」，不说「店で映画をします」。"
+              }
+            },
+            {
+              "prompt": "今日は朝から夜まで（　）をします。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "仕事",
+              "input_mode": "choice",
+              "feedback": "今日は朝から夜まで仕事をします。\n今天从早到晚工作。——「仕事（しごと）をする」是表示“工作、干活”的基本搭配。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:92ff32d1ce40a9aa",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "仕事",
+                "駅",
+                "水",
+                "名前"
+              ],
+              "option_notes": {
+                "仕事": "「朝から夜まで仕事をします」意为“今天从早到晚工作”，时间跨度与动作搭配自然。",
+                "駅": "场所名词“车站”不能作「をします」的宾语。",
+                "水": "名词“水”搭配「飲みます」，不能说「水をします」。",
+                "名前": "名词“名字”搭配「言います」，不说从早到晚「名前をします」。"
+              }
+            },
+            {
+              "prompt": "A：今から家に帰りますか。\nB：いいえ、まだ（　）があります。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "仕事",
+              "input_mode": "choice",
+              "feedback": "A：今から家に帰りますか。\nB：いいえ、まだ仕事があります。\nA：现在回家吗？ B：不，还有工作呢。——「仕事があります」常用来说明手头有工作任务在身。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:09330d306a3f305b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "仕事",
+                "明日",
+                "昨日",
+                "いつ"
+              ],
+              "option_notes": {
+                "仕事": "解释现在还不能回家的原因：「まだ仕事があります」（手头还有工作）。",
+                "明日": "时间词“明天”不能说「まだ明日があります」来解释此刻不下班回家。",
+                "昨日": "过去时间词“昨天”更不能说「まだ昨日があります」。",
+                "いつ": "疑问词“什么时候”不能接「があります」作陈述原因。"
+              }
             }
           ],
           "vocab_orthography": [

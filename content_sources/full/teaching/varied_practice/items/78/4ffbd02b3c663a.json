@@ -3478,6 +3478,48 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "ここにあなたの名前を（　）。",
+              "task": "补全句子：在这里写上你的名字吧（用く结尾五段动词「書く」的て形）。",
+              "answer": "書いて",
+              "input_mode": "choice",
+              "feedback": "ここにあなたの名前を書いて。\n在这里写一下你的名字。\n以清音「く」结尾的五段动词「書く」变て形时，词尾「く」变为「いて」（書いて）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:1a8888d2011bc5bf",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "書いて",
+                "書いで",
+                "書って",
+                "書きて"
+              ],
+              "option_notes": {
+                "書いて": "く结尾五段动词（除「行く」外）把词尾「く」变成清音「いて」，即「書いて」。",
+                "書いで": "「〜いで」是浊音ぐ结尾五段动词的て形，「書く」词尾是清音「く」，不能浊化。",
+                "書って": "只有例外动词「行く」才变「行って」，一般く结尾动词如「書く」变「書いて」。",
+                "書きて": "く结尾五段动词必须发生イ音便为「書いて」，不能保留「き」。"
+              }
             }
           ],
           "grammar_reorder": [

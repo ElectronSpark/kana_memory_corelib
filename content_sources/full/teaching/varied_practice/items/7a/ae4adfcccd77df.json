@@ -740,6 +740,70 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "l2a_u250_w"
               }
+            },
+            {
+              "prompt": "仕事がある日は帰りが遅いですが、会社がない（　）は家族と川へ行って遊ぶのが好きです。",
+              "task": "文脈で選ぶ",
+              "answer": "休日",
+              "input_mode": "choice",
+              "feedback": "仕事がある日は帰りが遅いですが、会社がない休日は家族と川へ行って遊ぶのが好きです。\n有工作的日子回家很晚，但不用去公司的休息日喜欢和家人一起去河边玩。——不用上班或上学的放假休息日称为「休日」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:790c9255f2bb12fb",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_to:companionship",
+                  "grammar:preference:ga",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te",
+                  "grammar:te_form:iku_exception",
+                  "grammar:topic:wa",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1221250:かえり:jmdict:1221250:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1312820:しりょう:jmdict:1312820:sense:1",
+                  "word:jmdict:1330290:じゅぎょう:jmdict:1330290:sense:1",
+                  "word:jmdict:1390020:かわ:jmdict:1390020:sense:1",
+                  "word:jmdict:1421970:おそい:jmdict:1421970:sense:2",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1542160:あそぶ:jmdict:1542160:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "会議",
+                "授業",
+                "資料",
+                "休日"
+              ],
+              "option_notes": {
+                "会議": "“会议”是工作事项，与定语「会社がない（不用去公司上班）」矛盾。",
+                "授業": "“上课”是学校课程，不能指代不用去公司上班、全家去河边游玩的日子。",
+                "資料": "“资料”是文件材料，不能作时间话题与「仕事がある日」对比。",
+                "休日": "表示“休息日、假日”，与前半句「仕事がある日（有工作的日子）」直接对照，指不用去公司的放假日子。"
+              }
             }
           ],
           "vocab_reading": [

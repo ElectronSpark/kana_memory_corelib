@@ -530,6 +530,170 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "A：田中さんは今日も朝の七時に来ましたよ。\nB：（　）、田中さんは朝が早いですね！",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "やっぱり",
+              "input_mode": "choice",
+              "feedback": "A：田中さんは今日も朝の七時に来ましたよ。\nB：やっぱり、田中さんは朝が早いですね！\nA：田中今天也是早上七点来的哦。 B：果然田中早上真早啊！——事实与自己原本的预料一致时用「やっぱり」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:40850aa75188f3b7",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1319210:なな:jmdict:1319210:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "まだ",
+                "やっぱり",
+                "全然",
+                "少し"
+              ],
+              "option_notes": {
+                "やっぱり": "看到今天又是七点就到，印证了自己一贯的印象：“果然田中早上来得真早啊”。",
+                "まだ": "意为“仍然、尚未”，不能表达“正如所料”的感叹确认。",
+                "全然": "需搭配否定谓语，不能修饰肯定句「朝が早いですね」。",
+                "少し": "七点就到而且加了感叹号赞叹，不是“稍微有点早”，也无印证预想之意。"
+              }
+            },
+            {
+              "prompt": "店の前まで来ました。でも、少し考えて、（　）別の店に行きます。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "やっぱり",
+              "input_mode": "choice",
+              "feedback": "店の前まで来ました。でも、少し考えて、やっぱり別の店に行きます。\n都已经走到店门口了，不过稍微想了想，还是去别的店吧。——犹豫、权衡之后得出最终决定（“还是……”）时也常用「やっぱり」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:c2ad9633f89951e6",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1008460:でも:jmdict:1008460:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "まだ",
+                "全然",
+                "やっぱり",
+                "いくら"
+              ],
+              "option_notes": {
+                "まだ": "「まだ別の店に行きます」搭配不自然，不能表达犹豫之后改变主意。",
+                "やっぱり": "走到店门口又想了想，最终决定“想来想去还是去别的店吧”。",
+                "全然": "不能修饰肯定句「別の店に行きます」。",
+                "いくら": "疑问词“多少钱”，不能修饰「別の店に行きます」。"
+              }
+            },
+            {
+              "prompt": "あの店は今日も人が多いですね。私も昨日あそこで食べました。（　）、おいしかったです！",
+              "task": "选出最合乎语境的一项。",
+              "answer": "やっぱり",
+              "input_mode": "choice",
+              "feedback": "あの店は今日も人が多いですね。私も昨日あそこで食べました。やっぱり、おいしかったです！\n那家店今天人也好多呢。我昨天也在那儿吃了，果然很好吃！——亲身验证与大家口碑相符时用「やっぱり」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:83dabba62d983976",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 32,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "全然",
+                "まだ",
+                "いくら",
+                "やっぱり"
+              ],
+              "option_notes": {
+                "全然": "必须搭配否定，不能修饰肯定的「おいしかったです」。",
+                "まだ": "意为“尚、还”，不能修饰过去一次就餐体验「昨日食べました…おいしかったです」。",
+                "やっぱり": "店里人气旺，自己昨天去吃过确实名不虚传：“果然很好吃！”。",
+                "いくら": "询问价格的疑问词，放在感叹句「おいしかったです！」前不成立。"
+              }
             }
           ],
           "vocab_meaning": [

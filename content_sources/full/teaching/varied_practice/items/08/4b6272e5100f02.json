@@ -634,6 +634,258 @@
                 "reviewed": true,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "A：水をもう少し飲みますか。\nB：いいえ、もう（　）です。ありがとう。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "結構",
+              "input_mode": "choice",
+              "feedback": "A：水をもう少し飲みますか。\nB：いいえ、もう結構です。ありがとう。\nA：再喝一点水吗？ B：不了，已经够了，谢谢。——回应劝饮劝食时，「いいえ、（もう）結構です」是礼貌得体的婉拒说法。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:3774e4580681e0e2",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大変",
+                "好き",
+                "同じ",
+                "結構"
+              ],
+              "option_notes": {
+                "結構": "前有「いいえ、もう」，用「もう結構です」礼貌婉拒添水（“不用了，已经够了”）。",
+                "大変": "「もう大変です」（已经糟透了/太辛苦了）不用于礼貌谢绝别人递水。",
+                "好き": "「いいえ、もう好きです」语义矛盾。",
+                "同じ": "「もう同じです」与谢绝添水的对话无关。"
+              }
+            },
+            {
+              "prompt": "A：明日は朝の九時でもいいですか。少し早いですか。\nB：はい、九時で（　）ですよ。九時に行きます。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "結構",
+              "input_mode": "choice",
+              "feedback": "A：明日は朝の九時でもいいですか。少し早いですか。\nB：はい、九時で結構ですよ。九時に行きます。\nA：明天定在早上九点可以吗？会不会有点早？ B：可以，九点就行哦，我九点去。——肯定句中「〜で結構です」表示“……就可以”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:1c585a641a398547",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:means",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1578150:きゅう:jmdict:1578150:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 34,
+                    "end": 37,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "結構",
+                "大変",
+                "別",
+                "難しい"
+              ],
+              "option_notes": {
+                "大変": "前有肯定应答「はい」并表示九点准时去，若填“很辛苦/很糟糕”则前后冲突。",
+                "結構": "肯定应答中「九時で結構です」表示“九点就可以、没问题”。",
+                "別": "「九時で別です」语法与语义均不成立。",
+                "難しい": "「九時で難しいです」表示九点有困难，与「はい…九時に行きます」矛盾。"
+              }
+            },
+            {
+              "prompt": "A：別の物も見ますか。\nB：いいえ、これを買います。別の物は（　）です。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "結構",
+              "input_mode": "choice",
+              "feedback": "A：別の物も見ますか。\nB：いいえ、これを買います。別の物は結構です。\nA：还要看看别的东西吗？ B：不用了，我买这个，别的就不用了。——购物时表示“不需要其他了”可用「〜は結構です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:fc4550d59b974734",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 33,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "好き",
+                "結構",
+                "同じ",
+                "多い"
+              ],
+              "option_notes": {
+                "好き": "若说“喜欢别的东西”，就不会拒绝查看并只买眼前这一件。",
+                "同じ": "没看过的“别的东西”无法断言“是一样的”，且不构成婉拒。",
+                "結構": "已经决定买这件，因此礼貌谢绝再看其他商品：“别的不用看了”。",
+                "多い": "这里不是评价商品数量多，而是回应店员要不要再看别的。"
+              }
+            },
+            {
+              "prompt": "A：水も飲みますか。\nB：いいえ、水はもう（　）です。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "結構",
+              "input_mode": "choice",
+              "feedback": "A：水も飲みますか。\nB：いいえ、水はもう結構です。\nA：水也要喝吗？ B：不了，水不用了。——客气婉拒他人的招待或提议时常说「もう結構です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:b4d92fd85c163388",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "結構",
+                "本当",
+                "おいしい",
+                "何"
+              ],
+              "option_notes": {
+                "結構": "礼貌婉拒对方添水或劝饮时说「いいえ、水はもう結構です」（不了，水已经够了／不用了）。",
+                "本当": "「水はもう本当です」语法与词义均不通。",
+                "おいしい": "前面已用「いいえ」婉拒，说「いいえ、水はもうおいしいです」逻辑矛盾。",
+                "何": "疑问词「何」不能用于陈述句婉拒对方。"
+              }
+            },
+            {
+              "prompt": "A：明日は十時で大丈夫ですか。\nB：はい、十時で（　）です。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "結構",
+              "input_mode": "choice",
+              "feedback": "A：明日は十時で大丈夫ですか。\nB：はい、十時で結構です。\nA：明天十点没问题吗？ B：好的，十点就可以。——「〜で結構です」礼貌地表示许可或同意“那样就可以”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a5b81c74b34e8eac",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_de:means",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1158880:ちがう:jmdict:1158880:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "結構",
+                "違う",
+                "いつ",
+                "まだ"
+              ],
+              "option_notes": {
+                "結構": "表示“可以了、没问题”时，「十時で結構です」礼貌得体地确认十点就行。",
+                "違う": "动词「違う」不能直接接礼貌判断词「です」，且与肯定词「はい」矛盾。",
+                "いつ": "疑问词不能用于肯定确认时间的答句。",
+                "まだ": "「はい、十時でまだです」语意不通。"
+              }
             }
           ],
           "vocab_meaning": [

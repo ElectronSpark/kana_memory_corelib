@@ -1578,6 +1578,120 @@
                 "reviewed": true,
                 "scenario_id": "u201_w_r2"
               }
+            },
+            {
+              "prompt": "食べたい料理を選ぶために、店員が持ってきた（　）を開いて料理の名前と値段を見ました。",
+              "task": "文脈で選ぶ",
+              "answer": "メニュー",
+              "input_mode": "choice",
+              "feedback": "食べたい料理を選ぶために、店員が持ってきたメニューを開いて料理の名前と値段を見ました。\n点菜时查看菜名和价格的“菜单”是「メニュー」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:0a5701397328890b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:aspect:te_kuru",
+                  "grammar:desire:tai",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:purpose:tame",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1019450:アルバム:jmdict:1019450:sense:1",
+                  "word:jmdict:1077720:チケット:jmdict:1077720:sense:1",
+                  "word:jmdict:1093450:ノート:jmdict:1093450:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1",
+                  "word:jmdict:1588730:えらぶ:jmdict:1588730:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "アルバム",
+                "メニュー",
+                "チケット",
+                "ノート"
+              ],
+              "option_notes": {
+                "アルバム": "相册，用于存放纪念照片，不是店员递来供顾客看菜名和价格点菜的册子。",
+                "メニュー": "菜单，由店员拿来，翻开查看菜品名称和价格以挑选想吃的菜，完全贴切。",
+                "チケット": "门票、车票，单张票券不用「開いて」，也不列有多道菜名和价格供点餐。",
+                "ノート": "笔记本，学习或记录用的空白本子，不是餐厅点菜用的菜单。"
+              }
+            },
+            {
+              "prompt": "A：ご注文はもう決まりましたか。 B：すみません、もう少し（　）を見てから料理を決めます。",
+              "task": "文脈で選ぶ",
+              "answer": "メニュー",
+              "input_mode": "choice",
+              "feedback": "A：ご注文はもう決まりましたか。 B：すみません、もう少しメニューを見てから料理を決めます。\n店员询问点餐时，表示“再看一会儿菜单再决定菜品”用「メニューを見る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:d176324837454056",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:sequence:te_kara",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1036290:カーテン:jmdict:1036290:sense:1",
+                  "word:jmdict:1038350:カメラ:jmdict:1038350:sense:1",
+                  "word:jmdict:1072590:スプーン:jmdict:1072590:sense:1",
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1426650:ちゅうもん:jmdict:1426650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1591420:きまる:jmdict:1591420:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 32,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "カメラ",
+                "カーテン",
+                "スプーン",
+                "メニュー"
+              ],
+              "option_notes": {
+                "カメラ": "照相机，点餐还没决定时不会说“再看会儿相机再定菜”。",
+                "カーテン": "窗帘，看窗帘无法决定点什么菜。",
+                "スプーン": "勺子，盯着勺子看并不能帮助决定点哪道菜。",
+                "メニュー": "菜单，店员询问点单是否决定时，回答“再看一会儿菜单再定菜”，非常地道。"
+              }
             }
           ],
           "reading_comprehension": [

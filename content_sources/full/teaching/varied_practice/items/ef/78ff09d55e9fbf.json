@@ -3354,6 +3354,95 @@
                 "reviewed": true,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "A：あなたはこれ、（　）？\nB：はい、私も！",
+              "task": "选出最合乎对话语境的一项（询问对方做不做这件事）。",
+              "answer": "する",
+              "input_mode": "choice",
+              "feedback": "A：あなたはこれ、する？\nB：はい、私も！\nA：你做这个吗？ B：嗯，我也做！——表示“做、进行”某件事用不规则动词「する」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:d1061799a7d97471",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "grammar:verb:groups",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "する",
+                "帰る",
+                "行く",
+                "来る"
+              ],
+              "option_notes": {
+                "する": "指着某项活动或任务问对方“你做不做这个？”（「あなたはこれ、する？」），对方爽快答应“嗯，我也做！”。",
+                "帰る": "不及物移动动词“回去”，不能带活动对象「これ」询问“你回不回去这个？”。",
+                "行く": "移动动词“去”，「これ、行く？」不如表示实施某事的「これ、する？」贴合。",
+                "来る": "移动动词“来”，不能搭配指代手头事项的「これ」表达实施动作。"
+              }
+            },
+            {
+              "prompt": "A：これも（　）？\nB：はい、それも私です。",
+              "task": "选出最合乎对话语境的一项（确认手头这项事务是否也要做）。",
+              "answer": "する",
+              "input_mode": "choice",
+              "feedback": "A：これもする？\nB：はい、それも私です。\nA：这件事也要做吗？ B：嗯，那件也是我做。——讨论承担、实施某项事务时常用「する」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:fa9b93702b5dafc1",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_mo:additive",
+                  "grammar:verb:groups",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "する",
+                "飲む",
+                "食べる",
+                "帰る"
+              ],
+              "option_notes": {
+                "する": "B 回答「はい、それも私です」（嗯，那件事也是我负责做），说明 A 问的是“这件事也要做吗？”（「これもする？」）。",
+                "飲む": "意为“喝”，B 若回答谁喝不会泛指分工说「それも私です」对应手头事务。",
+                "食べる": "意为“吃”，不如泛指承担并执行任务的「する」契合任务分工语境。",
+                "帰る": "意为“回家”，不能说「これも帰る？」（这个也回家吗？）。"
+              }
             }
           ],
           "vocab_recall": [

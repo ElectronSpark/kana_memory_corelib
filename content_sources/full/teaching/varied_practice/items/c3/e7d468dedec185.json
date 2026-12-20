@@ -3259,6 +3259,92 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "昨日、駅の前で先生を（　）。",
+              "task": "补全句子：昨天在车站前看到了老师（用一段动词「見る」的普通体过去形）。",
+              "answer": "見た",
+              "input_mode": "choice",
+              "feedback": "昨日、駅の前で先生を見た。\n昨天在车站前看见了老师。\n一段动词「見る」去掉「る」加「た」，构成普通体过去形「見た」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:17d80e94393dfa91",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:ichidan_irregular",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "見た",
+                "見った",
+                "見いた",
+                "見んだ"
+              ],
+              "option_notes": {
+                "見た": "一段动词「見る」变た形与て形规则一致，去掉词尾「る」直接加「た」即为「見た」。",
+                "見った": "一段动词「見る」不发生促音变，不能加「っ」。",
+                "見いた": "一段动词不发生イ音便，不能多加「い」。",
+                "見んだ": "一段动词不发生拨音便，不能变成「見んだ」。"
+              }
+            },
+            {
+              "prompt": "朝、家で水を（　）。",
+              "task": "补全句子：早上在家里喝了水（用む结尾五段动词「飲む」的普通体过去形）。",
+              "answer": "飲んだ",
+              "input_mode": "choice",
+              "feedback": "朝、家で水を飲んだ。\n早上在家里喝了水。\nむ结尾五段动词「飲む」发生拨音便且词尾浊化，普通体过去形为「飲んだ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:e46528d2fe013086",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:godan_mu",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "飲んだ",
+                "飲いた",
+                "飲った",
+                "飲みた"
+              ],
+              "option_notes": {
+                "飲んだ": "む结尾五段动词「飲む」的て形是「飲んで」，把「で」换成「だ」即得た形「飲んだ」。",
+                "飲いた": "「〜いた」是く结尾动词的变化，不适用于む结尾动词。",
+                "飲った": "「〜った」是う・つ・る结尾五段动词的变化，不适用于む结尾动词。",
+                "飲みた": "五段动词「飲む」变た形必须发生拨音便并浊化为「飲んだ」，不能用「飲み＋た」。"
+              }
             }
           ],
           "grammar_reorder": [

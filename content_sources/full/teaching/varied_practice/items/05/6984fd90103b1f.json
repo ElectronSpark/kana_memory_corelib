@@ -815,6 +815,44 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：すみません、ありがとうございます。\nB：いえいえ。",
+              "task": "帮忙捡起掉落的物品并听到对方道谢后。B 的「いえいえ」是什么意思？",
+              "answer": "哪里哪里，不用客气",
+              "input_mode": "choice",
+              "feedback": "A：すみません、ありがとうございます。\nB：いえいえ。\nA：不好意思，太感谢您了。B：哪里哪里，不用客气。\n受到感谢或夸奖时，B 用「いえいえ」谦虚摆手回应，表示“哪里哪里、不用客气”。",
+              "safe": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "meaning_choice",
+                "context_id": "context:bridge_v1:53cd5d104b54564d",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1541040:ありがとうございます:jmdict:1541040:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 26,
+                    "quote": "いえいえ"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "哪里哪里，不用客气",
+                "是的，您说得完全正确",
+                "请稍等，我马上找给您",
+                "那我就先走一步了"
+              ],
+              "option_notes": {
+                "哪里哪里，不用客气": "受到对方道谢时，用「いえいえ」摆手谦虚回应，表示“哪里哪里、不用客气”。",
+                "是的，您说得完全正确": "赞同对方观点通常用「はい、そうです」，不是谦虚回谢的「いえいえ」。",
+                "请稍等，我马上找给您": "请求稍等要用「ちょっと待ってください」，与「いえいえ」无关。",
+                "那我就先走一步了": "先行离开告别要用「お先に失礼します」，不是回应感谢的「いえいえ」。"
+              }
             }
           ],
           "grammar_cloze": [

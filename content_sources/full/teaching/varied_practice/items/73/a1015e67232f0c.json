@@ -828,6 +828,185 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：明日の映画は、皆で一緒に行くんですか。\nB：いいえ、別の人は仕事があるから、私と友達の（　）だけで行きます。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "二人",
+              "input_mode": "choice",
+              "feedback": "A：明日の映画は、皆で一緒に行くんですか。\nB：いいえ、別の人は仕事があるから、私と友達の二人だけで行きます。\nA：明天的电影是大家一起去吗？\nB：不，其他人有工作，所以只去我和朋友两个人。\n「二人」采用训读特殊读法「ふたり」，不读「ににん」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:4d8d3b2899f41f7c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:explanation:n_da",
+                  "grammar:focus:dake",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 45,
+                    "end": 48,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "二人",
+                "一人",
+                "皆",
+                "誰"
+              ],
+              "option_notes": {
+                "二人": "明确点出只有“我和朋友”（1+1），人数正是“两个人”（私と友達の二人だけ）。",
+                "一人": "“一个人”与前面的并列「私と友達」人数冲突。",
+                "皆": "已用「いいえ」否定了大家一起去，别人都有工作去不了。",
+                "誰": "疑问词不能接在「私と友達の」之后。"
+              }
+            },
+            {
+              "prompt": "新しいテレビがとても大きかったので一人では無理で、友達と（　）で部屋に入れました。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "二人",
+              "input_mode": "choice",
+              "feedback": "新しいテレビがとても大きかったので一人では無理で、友達と二人で部屋に入れました。\n因为新电视太大，一个人搬不动，所以和朋友两个人一起搬进了房间。\n「二人で」用助词「で」表示动作参与人数范围，即“两个人一起”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:b95e21578837c5d6",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:adjective:na",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_to:companionship",
+                  "grammar:reason:node",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1080510:テレビ:jmdict:1080510:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1401000:あいて:jmdict:1401000:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1530970:むり:jmdict:1530970:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 31,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "二人",
+                "一人",
+                "誰",
+                "相手"
+              ],
+              "option_notes": {
+                "二人": "一个人搬不动，于是加上朋友，“两个人一起”（友達と二人で）搬进了房间。",
+                "一人": "前面刚说「一人では無理で」（一个人搬不动），后面又有「友達と」，不能再填「一人」。",
+                "誰": "疑问词「友達と誰で」在肯定过去陈述句中不成立。",
+                "相手": "不说「友達と相手で部屋に入れました」。"
+              }
+            },
+            {
+              "prompt": "A：今、あそこの部屋には誰がいますか。\nB：先生と彼の（　）がいて、仕事の話をしていますよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "二人",
+              "input_mode": "choice",
+              "feedback": "A：今、あそこの部屋には誰がいますか。\nB：先生と彼の二人がいて、仕事の話をしていますよ。\nA：现在那边的房间里有谁在？\nB：老师和他两个人在里面，正在聊工作呢。\n具体点出甲和乙两人后常接「AとBの二人」加以汇总。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:5d0111e5c1b6e24f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "二人",
+                "一人",
+                "皆",
+                "誰"
+              ],
+              "option_notes": {
+                "二人": "明确列举了“老师和他”（1+1），合计正是“两个人”（先生と彼の二人がいて）。",
+                "一人": "「先生と彼」是两位，不能接「一人」。",
+                "皆": "「先生と彼の皆」搭配不自然（只有两个人时用「二人」）。",
+                "誰": "回答具体有谁在里面时，不用疑问词「先生と彼の誰がいて」。"
+              }
             }
           ],
           "vocab_reading": [

@@ -486,6 +486,181 @@
                 "reviewed": true,
                 "scenario_id": "work_meeting"
               }
+            },
+            {
+              "prompt": "今日は担当の先生が病気で休みなので、その（　）に別の先生が日本語を教えてくれました。",
+              "task": "文脈で選ぶ",
+              "answer": "代わり",
+              "input_mode": "choice",
+              "feedback": "今日は担当の先生が病気で休みなので、その代わりに別の先生が日本語を教えてくれました。\n负责的老师因病休假，另一位老师“代替”他来上课用「代わりに」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:b4f5f5104a0d3391",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:benefactive:te_kureru",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:reason:node",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1236900:おしえる:jmdict:1236900:sense:1",
+                  "word:jmdict:1269410:うしろ:jmdict:1269410:sense:1",
+                  "word:jmdict:1277140:むこう:jmdict:1277140:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1418160:たんとう:jmdict:1418160:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1490230:びょうき:jmdict:1490230:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1555830:となり:jmdict:1555830:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "代わり",
+                "後ろ",
+                "隣",
+                "向こう"
+              ],
+              "option_notes": {
+                "代わり": "代替，「その代わりに」表示代替因病请假的负责老师，由另一位老师来授课，完全正确。",
+                "後ろ": "后面，老师请假没来，不是站在那位老师“后面”教日语。",
+                "隣": "旁边，生病休假不在场的老师旁边无法站另一位老师代课。",
+                "向こう": "对面、远处，不能表达“代替请假的老师来上课”。"
+              }
+            },
+            {
+              "prompt": "料理に使いたいバターが冷蔵庫になかったので、バターの（　）にチーズを入れて作りました。",
+              "task": "文脈で選ぶ",
+              "answer": "代わり",
+              "input_mode": "choice",
+              "feedback": "料理に使いたいバターが冷蔵庫になかったので、バターの代わりにチーズを入れて作りました。\n没有黄油时放奶酪来“代替”黄油，说「バターの代わりに」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:80da754c68bc2a79",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:desire:tai",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:reason:node",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1077330:チーズ:jmdict:1077330:sense:1",
+                  "word:jmdict:1098620:バター:jmdict:1098620:sense:1",
+                  "word:jmdict:1293810:さいご:jmdict:1293810:sense:1",
+                  "word:jmdict:1293990:さいしょ:jmdict:1293990:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1557110:れいぞうこ:jmdict:1557110:sense:1",
+                  "word:jmdict:1582200:とちゅう:jmdict:1582200:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "途中",
+                "最初",
+                "代わり",
+                "最後"
+              ],
+              "option_notes": {
+                "途中": "中途，既然冰箱里根本没有黄油，就不存在“在黄油的中途放奶酪”。",
+                "最初": "最初、刚开始，不能说「バターの最初にチーズを入れて」。",
+                "代わり": "代替，家里没有黄油，于是用奶酪“代替”黄油放进菜里制作，语义清晰自然。",
+                "最後": "最后，没有黄油时用奶酪做替代品，不是“黄油的最后”。"
+              }
+            },
+            {
+              "prompt": "彼が別の仕事で来られないので、彼の（　）に私が午前の会議に出て資料を説明しました。",
+              "task": "文脈で選ぶ",
+              "answer": "代わり",
+              "input_mode": "choice",
+              "feedback": "彼が別の仕事で来られないので、彼の代わりに私が午前の会議に出て資料を説明しました。\n因为他有别的工作来不了，由我代替他出席了上午的会议并讲解了资料。——顶替某人或用某物替代另一物时用「〜の代わりに」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:51e1b5a462bf3da0",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:reason:node",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1221250:かえり:jmdict:1221250:sense:1",
+                  "word:jmdict:1269060:ごぜん:jmdict:1269060:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1312820:しりょう:jmdict:1312820:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1386460:せつめい:jmdict:1386460:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1582200:とちゅう:jmdict:1582200:sense:1",
+                  "word:jmdict:1604290:まわり:jmdict:1604290:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 20,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "途中",
+                "周り",
+                "代わり",
+                "帰り"
+              ],
+              "option_notes": {
+                "途中": "表示“半路上”，不能说「彼の途中に（在他的半路上）」表示替别人参会。",
+                "周り": "表示空间上的“周围”，与顶替无法到场的同事开会无关。",
+                "代わり": "「彼の代わりに」表示“代替他”，因他有别的工作来不了，由我代替他出席上午的会议并讲解资料。",
+                "帰り": "表示“回程”，不能接在人称「彼の」后表示替代出席。"
+              }
             }
           ],
           "vocab_recall": [

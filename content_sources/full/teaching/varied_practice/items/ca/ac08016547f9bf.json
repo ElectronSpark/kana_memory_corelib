@@ -2206,6 +2206,50 @@
                 "reviewed": true,
                 "scenario_id": "messages_online"
               }
+            },
+            {
+              "prompt": "仕事が（　）、すぐ家に帰ります。",
+              "task": "补全句子：工作结束后，马上回家（用「終わる」的たら条件形）。",
+              "answer": "終わったら",
+              "input_mode": "choice",
+              "feedback": "仕事が終わったら、すぐ家に帰ります。\n工作一结束就马上回家。\n「〜たら」由动词た形加「ら」构成（終わる→終わった→終わったら），表示前项实现之后实施后项。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:bffb1853b530ef4c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:masu",
+                  "grammar:verb:ta",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "終わったら",
+                "終わるたら",
+                "終わりたら",
+                "終わてたら"
+              ],
+              "option_notes": {
+                "終わったら": "五段动词「終わる」的た形是「終わった」，后面加「ら」构成「終わったら」，表前项完成后紧接着做后项。",
+                "終わるたら": "不能在动词词典形「終わる」后直接加「たら」。",
+                "終わりたら": "不能在ます形词干「終わり」后直接加「たら」。",
+                "終わてたら": "促音变错误，「終わる」的た形需带促音「った」。"
+              }
             }
           ],
           "grammar_reorder": [

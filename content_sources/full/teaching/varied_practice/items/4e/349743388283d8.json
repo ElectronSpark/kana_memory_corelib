@@ -680,6 +680,262 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "A：明日は朝の十時に行きますか。十時でも大丈夫ですか。\nB：ええ、十時で（　）ですよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "いい",
+              "input_mode": "choice",
+              "feedback": "A：明日は朝の十時に行きますか。十時でも大丈夫ですか。\nB：ええ、十時でいいですよ。\nA：明天早上十点去吗？十点也没问题吗？ B：嗯，十点就可以哦。——表示许可、同意某个条件或时间时常说「〜でいいです（よ）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:207919325f097a10",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:means",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 36,
+                    "end": 39,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "いい",
+                "多い",
+                "おいしい",
+                "ない"
+              ],
+              "option_notes": {
+                "いい": "同意对方提议的时间，“十点就可以哦”（「十時でいいですよ」）。",
+                "多い": "时刻“十点”不能评价为“很多”。",
+                "おいしい": "形容食物美味，不能评价约定的钟点。",
+                "ない": "前有肯定回答「ええ」，说「十時でないですよ」既不自然也与赞同矛盾。"
+              }
+            },
+            {
+              "prompt": "山田さんはよく私に日本語を教えます。本当に（　）人ですね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "いい",
+              "input_mode": "choice",
+              "feedback": "山田さんはよく私に日本語を教えます。本当にいい人ですね。\n山田经常教我日语，真是个好人呢。——口语里夸赞人品好、热心友善最常用「いい人」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:9217949a3b0319f8",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1236900:おしえる:jmdict:1236900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "多い",
+                "いい",
+                "早い",
+                "おいしい"
+              ],
+              "option_notes": {
+                "多い": "修饰单个人不能说「多い人」。",
+                "いい": "山田经常热心教我日语，称赞他是“真是个好人啊”（「いい人」）。",
+                "早い": "经常热心教别人日语体现的是为人友善好心，不是“早的人”。",
+                "おいしい": "形容食物可口，不能修饰「人」。"
+              }
+            },
+            {
+              "prompt": "A：昨日、駅の前の店に行きましたか。\nB：ええ、行きました。あそこで本当に（　）物を買いましたよ！今日も使います。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "いい",
+              "input_mode": "choice",
+              "feedback": "A：昨日、駅の前の店に行きましたか。\nB：ええ、行きました。あそこで本当にいい物を買いましたよ！今日も使います。\nA：昨天你去车站前的店了吗？ B：嗯，去了，在那儿买到了非常好的东西哦！今天也会用。——夸赞买到的商品实用称心时常说「いい物」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:57e7d848fd5ccbcd",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 37,
+                    "end": 40,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "早い",
+                "ない",
+                "いい",
+                "多い"
+              ],
+              "option_notes": {
+                "早い": "「早い物」搭配不自然，无法表达买到称心如意好商品的喜悦。",
+                "ない": "「ない物を買いました」（买了不存在的东西）自相矛盾。",
+                "いい": "买到了品质称心的“好东西”（「いい物」），所以今天也要拿来用。",
+                "多い": "日语不说「本当に多い物を買いました」来指称一件今天接着用的满意好物。"
+              }
+            },
+            {
+              "prompt": "A：あの店はどうですか。\nB：はい、（　）店です。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "いい",
+              "input_mode": "choice",
+              "feedback": "A：あの店はどうですか。\nB：はい、いい店です。\nA：那家店怎么样？ B：嗯，是一家不错的店。——「いい」可直接放在名词前表示“好的、不错的”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:d3e8ffa909817833",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "いい",
+                "いつ",
+                "どう",
+                "まだ"
+              ],
+              "option_notes": {
+                "いい": "修饰名词「店」，「いい店です」（是一家好店）正面回应 A 的询问「あの店はどうですか」。",
+                "いつ": "疑问词“什么时候”不能直接修饰名词「店」。",
+                "どう": "疑问词“怎么样”不能直接放在名词「店」前作定语。",
+                "まだ": "副词“还没”不能直接修饰名词构成「まだ店です」。"
+              }
+            },
+            {
+              "prompt": "A：この家はどうですか。\nB：はい、（　）家です。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "いい",
+              "input_mode": "choice",
+              "feedback": "A：この家はどうですか。\nB：はい、いい家です。\nA：这栋房子怎么样？ B：嗯，是栋好房子。——口语常用「いい＋名词」表达正面肯定评价。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:190a3ed5d1d2cb91",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "いい",
+                "いくら",
+                "いいえ",
+                "どこ"
+              ],
+              "option_notes": {
+                "いい": "回应「この家はどうですか」，用「はい、いい家です」（嗯，是栋好房子）直接给出正面评价。",
+                "いくら": "疑问词“多少钱”不能直接修饰名词「家」。",
+                "いいえ": "应答词「いいえ」不能直接修饰名词「家」，且与「はい」冲突。",
+                "どこ": "疑问代词「どこ」不能不加「の」直接修饰「家」，且与陈述句尾「です。」矛盾。"
+              }
             }
           ],
           "vocab_meaning": [

@@ -100,6 +100,10 @@ def materialize_resources(app_repo: Path, resources_dir: Path, work_dir: Path) -
         shutil.copytree(REPO_ROOT / "media", resources_dir / "media")
         shutil.copytree(REPO_ROOT / "glyph_origins", resources_dir / "glyph_origins")
         shutil.copytree(REPO_ROOT / "source_bundles", resources_dir / "source_bundles")
+        bridge = REPO_ROOT / "content_sources/bridge/v1"
+        if bridge.exists():
+            from compile_bridge import rebuild
+            t_info = rebuild(bridge, teaching_json, resources_dir, ledger=REPO_ROOT / "tools/bridge_id_history.json")
         return t_info
     finally:
         shutil.rmtree(teaching_json, ignore_errors=True)

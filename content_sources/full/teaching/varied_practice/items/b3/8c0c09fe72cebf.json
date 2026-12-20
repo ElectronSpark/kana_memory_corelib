@@ -1228,6 +1228,263 @@
                 "reading_safe": false,
                 "accent_safe": false
               }
+            },
+            {
+              "prompt": "A：明日は学校がありませんよ。\nB：えっ、それは（　）ですか。先生から聞きましたか。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "本当",
+              "input_mode": "choice",
+              "feedback": "A：明日は学校がありませんよ。\nB：えっ、それは本当ですか。先生から聞きましたか。\nA：明天没有课哦。 B：诶，那是真的吗？是从老师那儿听说的吗？——核实某件事是否属实时常问「それは本当ですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:794a646ccda3234e",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "別",
+                "本当",
+                "結構",
+                "好き"
+              ],
+              "option_notes": {
+                "本当": "听到意外好消息“明天没课”，惊讶核实真假：“诶，那是真的吗？”（「それは本当ですか」）。",
+                "別": "“那是另外的吗”不符合追问消息来源（「先生から聞きましたか」）的核实语境。",
+                "結構": "「結構ですか」询问“可以吗/不要紧吗”，不用于求证传闻真伪。",
+                "好き": "「それは好きですか」与核实明天是否停课无关。"
+              }
+            },
+            {
+              "prompt": "A：あの子が自分でご飯を作りましたよ。\nB：すごいですね！それは（　）の話ですか。\nA：ええ、私がうちで見ましたよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "本当",
+              "input_mode": "choice",
+              "feedback": "A：あの子が自分でご飯を作りましたよ。\nB：すごいですね！それは本当の話ですか。\nA：ええ、私がうちで見ましたよ。\nA：那孩子自己做饭了哦。 B：真厉害呀！那是真事吗？ A：嗯，我在家亲眼看到的哦。——修饰名词时用「本当の＋名词」（如「本当の話」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:6cf708661494a257",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_de:location",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1307770:こ:jmdict:1307770:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1374550:すごい:jmdict:1374550:sense:2",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 32,
+                    "end": 35,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "別",
+                "自分",
+                "本当",
+                "今"
+              ],
+              "option_notes": {
+                "別": "A紧接着证实“是啊，我在家里亲眼看到的”，可见B问的是“真事吗”而非“别的事吗”。",
+                "本当": "「本当の話」（真实的事），与A回答亲眼所见完美呼应。",
+                "自分": "「自分の話」（自己的事）与谈论那个孩子做饭不相符。",
+                "今": "「今の話」不如核实真假的「本当の話」能引出“嗯，我亲眼看见了”的证实回答。"
+              }
+            },
+            {
+              "prompt": "A：田中先生が今年でこの学校を出ますか。\nB：はい、（　）ですよ。昨日、田中先生から聞きました。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "本当",
+              "input_mode": "choice",
+              "feedback": "A：田中先生が今年でこの学校を出ますか。\nB：はい、本当ですよ。昨日、田中先生から聞きました。\nA：田中老师今年要离开这所学校了吗？ B：是的，是真的哦，昨天我从田中老师那儿听说了。——肯定某消息千真万确时说「はい、本当ですよ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:14f20df49815389a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1254760:けっこう:jmdict:1254760:sense:3",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1579130:ことし:jmdict:1579130:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "別",
+                "結構",
+                "好き",
+                "本当"
+              ],
+              "option_notes": {
+                "別": "B用「はい」肯定并补充“昨天从田中老师本人那儿听说的”，因此不是“两码事”。",
+                "結構": "「はい、結構ですよ」（好的，可以了）不能用来证实传闻属实。",
+                "本当": "肯定证实对方的求证：“是的，是真的哦，我昨天听田中老师亲口说的”。",
+                "好き": "「はい、好きですよ」与核实老师今年是否离校无关。"
+              }
+            },
+            {
+              "prompt": "A：それは（　）ですか。\nB：ええ、そうです。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "本当",
+              "input_mode": "choice",
+              "feedback": "A：それは本当ですか。\nB：ええ、そうです。\nA：那是真的吗？ B：嗯，是那样的。——核实消息真假时常用名词「本当（ほんとう）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:e29b797c50a75f48",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:2137720:そう:jmdict:2137720:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "本当",
+                "おいしい",
+                "いくら",
+                "いつ"
+              ],
+              "option_notes": {
+                "本当": "确认某件事是否属实时问「それは本当ですか」（那是真的吗？），与答句「ええ、そうです」（嗯，是的）严密呼应。",
+                "おいしい": "若问「それはおいしいですか」（那个好吃吗？），答句应评价味道而非用确认事实真伪的「ええ、そうです」。",
+                "いくら": "若问「それはいくらですか」（那个多少钱？），不能回答「ええ、そうです」。",
+                "いつ": "若问「それはいつですか」（那是什么时候？），不能用「ええ、そうです」作答。"
+              }
+            },
+            {
+              "prompt": "それは（　）ではありません。違います。",
+              "task": "选出最合乎语境的一项（澄清某件事“并不是真的”）。",
+              "answer": "本当",
+              "input_mode": "choice",
+              "feedback": "それは本当ではありません。違います。\n那不是真的，不是那回事。——否定某说法的真实性时说「本当ではありません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:49975966252e82b3",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1158880:ちがう:jmdict:1158880:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "本当",
+                "名前",
+                "時間",
+                "水"
+              ],
+              "option_notes": {
+                "本当": "后句紧接「違います」（不对、不是事实），前句说「それは本当ではありません」（那不是真的），语意完全一致。",
+                "名前": "无上下文单说“那不是名字。不对”不如澄清传言真伪的「本当ではありません」自然贴切。",
+                "時間": "“那不是时间。不对”语义生硬，不符合日常澄清事实的表达。",
+                "水": "后句用概括判断对错的「違います」，前句填表“真实、真事”的「本当」最合乎逻辑。"
+              }
             }
           ],
           "vocab_reading": [

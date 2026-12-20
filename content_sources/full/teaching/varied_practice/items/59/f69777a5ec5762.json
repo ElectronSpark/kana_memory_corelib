@@ -362,6 +362,69 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：（　）送ってくれた旅行の写真、家族皆で見ましたよ。とてもきれいでした。\nB：そうですか。また今度旅行へ行きましょうね。",
+              "task": "文脈で選ぶ",
+              "answer": "先日",
+              "input_mode": "choice",
+              "feedback": "A：先日送ってくれた旅行の写真、家族皆で見ましたよ。とてもきれいでした。\nB：そうですか。また今度旅行へ行きましょうね。\nA：前几天你发给我的旅行照片，我们全家人一起看了哦，非常漂亮。 B：是吗，下次我们再去旅行吧。——礼貌提及“前几天、不久前”发生的事用「先日」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:c22dae381c113942",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:benefactive:te_kureru",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:past",
+                  "grammar:expression:sou_desu_ka",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:relative:verb_noun",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1289370:こんど:jmdict:1289370:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1402730:おくる:jmdict:1402730:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1524930:また:jmdict:1524930:sense:1",
+                  "word:jmdict:1548220:らいねん:jmdict:1548220:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "明日",
+                "先日",
+                "来年",
+                "毎日"
+              ],
+              "option_notes": {
+                "明日": "表示“明天”，不能修饰已经寄来并看过的过去动作「送ってくれた」。",
+                "先日": "表示“前几天、日前”，与过去收到对方寄来的旅行照片并表达感谢完美契合。",
+                "来年": "表示“明年”，属于未来时间，与过去时态冲突。",
+                "毎日": "表示“每天”，不用于指代前几天某次寄来旅行照片这一具体往事。"
+              }
             }
           ],
           "vocab_meaning": [

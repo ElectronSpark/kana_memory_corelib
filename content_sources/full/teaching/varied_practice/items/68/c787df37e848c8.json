@@ -419,6 +419,232 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：昨日の映画はとても長かったですが、全部見ましたか。\nB：ええ、（　）まで見ましたよ。とても面白かったです。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "最後",
+              "input_mode": "choice",
+              "feedback": "A：昨日の映画はとても長かったですが、全部見ましたか。\nB：ええ、最後まで見ましたよ。とても面白かったです。\nA：昨天的电影非常长，你全部看完了吗？\nB：嗯，我一直看到最后了哦，非常有趣。\n「最後まで」表示“直到最后、从头到尾”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:afd537ac782c151a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:contrast:kedo",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1289370:こんど:jmdict:1289370:sense:1",
+                  "word:jmdict:1293780:さいきん:jmdict:1293780:sense:1",
+                  "word:jmdict:1293990:さいしょ:jmdict:1293990:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 33,
+                    "end": 36,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "最後",
+                "最初",
+                "最近",
+                "今度"
+              ],
+              "option_notes": {
+                "最後": "回答“全部看完了吗”，肯定的「ええ」加「最後まで見ました」表示“一直看到了最后”。",
+                "最初": "「最初まで」搭配不自然，且不能回应把长电影“全部看完”。",
+                "最近": "“最近”指近来这段日子，不指一部电影的结尾。",
+                "今度": "“下次/这次”不能接「まで見ました」表示看完电影结尾。"
+              }
+            },
+            {
+              "prompt": "うちでは食事の最初に肉や魚を食べて、（　）に甘い物を少しだけ食べます。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "最後",
+              "input_mode": "choice",
+              "feedback": "うちでは食事の最初に肉や魚を食べて、最後に甘い物を少しだけ食べます。\n在我们家，吃饭最开始先吃肉和鱼，最后只吃一点点甜食。\n「最後に」表示顺序上的“最后”，与「最初に」相对。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:d915fe30624c136b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:focus:dake",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1293990:さいしょ:jmdict:1293990:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1358490:しょくじ:jmdict:1358490:sense:1",
+                  "word:jmdict:1382370:むかし:jmdict:1382370:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "最後",
+                "最初",
+                "さっき",
+                "昔"
+              ],
+              "option_notes": {
+                "最後": "与前半句「最初に」（最开始）相呼应，用餐收尾时即「最後に」（在最后）吃一点甜食。",
+                "最初": "前半句已说「最初に」吃肉和鱼，后半句再说「最初に」前后冲突。",
+                "さっき": "“刚才”指说话前不久的过去，不能接「に」描述家庭一贯的用餐顺序。",
+                "昔": "“从前”指遥远的过去年代，与一顿饭里的先后顺序无关。"
+              }
+            },
+            {
+              "prompt": "A：あっ、この店の安いパン、もうこれだけですね。\nB：本当だ。これが今日の（　）のパンみたいだから、すぐ買いますね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "最後",
+              "input_mode": "choice",
+              "feedback": "A：あっ、この店の安いパン、もうこれだけですね。\nB：本当だ。これが今日の最後のパンみたいだから、すぐ買いますね。\nA：啊，这家店的便宜面包只剩这点了呢。\nB：真的耶。看来这是今天的最后一个面包了，我马上买下来吧。\n「最後の＋名词」表示“最后的……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:bf4431118fde2dee",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:evidence:mitai",
+                  "grammar:focus:dake",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:reason:kara",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1289370:こんど:jmdict:1289370:sense:1",
+                  "word:jmdict:1293780:さいきん:jmdict:1293780:sense:1",
+                  "word:jmdict:1293990:さいしょ:jmdict:1293990:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "target_spans": [
+                  {
+                    "start": 37,
+                    "end": 40,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "最後",
+                "最初",
+                "今度",
+                "最近"
+              ],
+              "option_notes": {
+                "最後": "看到架子上“只剩这一个了”，推断这是今天剩下的“最后一个”面包。",
+                "最初": "“最初的面包”指刚开门时的第一个，不符合只剩眼前这一点点的情形。",
+                "今度": "“下次的面包”不能指眼前仅剩的这一份。",
+                "最近": "“最近的面包”搭配不当。"
+              }
+            },
+            {
+              "prompt": "最初は長い映画だと思いましたが、話が面白くて（　）まで楽しく見られました。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "最後",
+              "input_mode": "choice",
+              "feedback": "最初は長い映画だと思いましたが、話が面白くて最後まで楽しく見られました。\n起初我还以为是部很长的电影，但故事很有意思，一直开心地看到了最后。\n「最後まで」表示“直到最后”，常与「最初」形成前后呼应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:5b0023f78b293645",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:plain:copula",
+                  "grammar:quotation:to",
+                  "grammar:sequence:te",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1207240:たのしい:jmdict:1207240:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1293990:さいしょ:jmdict:1293990:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1",
+                  "word:jmdict:1589350:おもう:jmdict:1589350:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "最後",
+                "最初",
+                "値段",
+                "場所"
+              ],
+              "option_notes": {
+                "最後": "与句首「最初は」（起初）呼应，表示故事有趣，“一直开心地看到了最后”。",
+                "最初": "“最初”不能接在「〜まで見られました」中表达把整部电影看完。",
+                "値段": "“价格”与观看电影的起止过程无关，不能说「値段まで見られました」。",
+                "場所": "“地点”不是电影播放的时间终点，无法搭配「〜まで楽しく見られました」。"
+              }
             }
           ],
           "vocab_meaning": [

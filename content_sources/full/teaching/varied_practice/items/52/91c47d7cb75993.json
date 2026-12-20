@@ -852,6 +852,66 @@
                 "reviewed": true,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "A：その大きな物は、どうやったら動きますか。\nB：自分のほうへ力を入れて（　）と、すぐ動きますよ。",
+              "task": "文脈で選ぶ",
+              "answer": "引く",
+              "input_mode": "choice",
+              "feedback": "A：その大きな物は、どうやったら動きますか。\nB：自分のほうへ力を入れて引くと、すぐ動きますよ。\nA：那个大东西要怎样才会动呢？ B：使劲往自己这边一拉，马上就会动了哦。——朝自己一侧用力拉拽物体时用「引く」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:3feafc6edbf35c98",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conditional:tara",
+                  "grammar:conditional:to",
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1012980:やる:jmdict:1012980:sense:1",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1350600:やく:jmdict:1350600:sense:1",
+                  "word:jmdict:1384830:きる:jmdict:1384830:sense:1",
+                  "word:jmdict:1412890:おおきな:jmdict:1412890:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1451210:うごく:jmdict:1451210:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1473950:うる:jmdict:1473950:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1516930:ほう:jmdict:1516930:sense:1",
+                  "word:jmdict:1554820:ちから:jmdict:1554820:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 36,
+                    "end": 39,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "引く",
+                "切る",
+                "焼く",
+                "売る"
+              ],
+              "option_notes": {
+                "引く": "表示“拉、拽”，朝自己这一侧用力往回拉才能让大物件移动起来，符合语境。",
+                "切る": "表示“切、剪”，与朝自己方向用力使大物件移动无关。",
+                "焼く": "表示“烤、烧”，不能搭配「自分のほうへ」让物体移动。",
+                "売る": "表示“出售”，与用力移动眼前的重物语义不通。"
+              }
             }
           ],
           "vocab_recall": [

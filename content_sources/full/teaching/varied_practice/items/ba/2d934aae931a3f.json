@@ -610,6 +610,109 @@
                 "reviewed": true,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "A：お会計はご一緒ですか。\nB：すみません、今日は（　）。",
+              "task": "补全对话：收银员询问是否一起买单，你礼貌表示“请分开结账”。",
+              "answer": "別々でお願いします",
+              "input_mode": "choice",
+              "feedback": "A：お会計はご一緒ですか。\nB：すみません、今日は別々でお願いします。\n结账时想各自付款、AA制买单，对店员说「別々でお願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:b147c30f3710d8cb",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:odaiji_ni",
+                  "grammar:expression:omatase_shimashita",
+                  "grammar:expression:onegai_shimasu",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1198430:かいけい:jmdict:1198430:sense:2",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1413940:だいじ:jmdict:1413940:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1603290:べつべつ:jmdict:1603290:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "別々でお願いします",
+                "お待たせしました",
+                "いらっしゃいませ",
+                "お大事に"
+              ],
+              "option_notes": {
+                "別々でお願いします": "店员询问是否合在一起结账（「ご一緒ですか」）时，要各自付钱就回答「別々でお願いします」。",
+                "お待たせしました": "表示“让您久等了”，不能用来回答结账方式。",
+                "いらっしゃいませ": "是店员迎客语“欢迎光临”。",
+                "お大事に": "是对生病或受伤的人说的“请多保重”。"
+              }
+            },
+            {
+              "prompt": "A：パンとコーヒーですね。お会計はご一緒ですか。\nB：いいえ、私と友達は（　）。",
+              "task": "补全对话：告诉店员自己和朋友分开各自付钱。",
+              "answer": "別々でお願いします",
+              "input_mode": "choice",
+              "feedback": "A：パンとコーヒーですね。お会計はご一緒ですか。\nB：いいえ、私と友達は別々でお願いします。\n与同伴各自买单时礼貌对店员说「別々でお願いします」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:cd2a63760c869140",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:expression:okagesama_de",
+                  "grammar:expression:onegai_shimasu",
+                  "grammar:expression:osaki_ni_shitsurei_shimasu",
+                  "grammar:expression:tondemonai",
+                  "grammar:listing:to_ya",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1049180:コーヒー:jmdict:1049180:sense:1",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1198430:かいけい:jmdict:1198430:sense:2",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1320230:しつれい:jmdict:1320230:sense:1",
+                  "word:jmdict:1387210:さき:jmdict:1387210:sense:3",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1603290:べつべつ:jmdict:1603290:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 36,
+                    "end": 39,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "別々でお願いします",
+                "おかげさまで",
+                "とんでもないです",
+                "お先に失礼します"
+              ],
+              "option_notes": {
+                "別々でお願いします": "否定合单（「いいえ」）后，用「別々でお願いします」请收银员把两人的账单分开算。",
+                "おかげさまで": "表示“托您的福”，与收银台分单结账无关。",
+                "とんでもないです": "用于谦虚回应别人的夸奖或重谢（“哪里哪里”），不能用来要求分单。",
+                "お先に失礼します": "是比同事或老师先离开时的告别语“我先走了”。"
+              }
             }
           ]
         },

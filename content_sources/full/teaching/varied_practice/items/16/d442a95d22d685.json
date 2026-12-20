@@ -596,6 +596,103 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：その車は高い車ですか。\nB：いいえ、（　）の車ですよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "普通",
+              "input_mode": "choice",
+              "feedback": "A：その車は高い車ですか。\nB：いいえ、普通の車ですよ。\nA：那辆车是很贵的车吗？ B：不，是普通的车哦。——「普通（ふつう）」修饰名词时加「の」，作「普通の＋名词」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:82518ddf66736a74",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1244470:にがて:jmdict:1244470:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1323080:くるま:jmdict:1323080:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1587610:いや:jmdict:1587610:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "普通",
+                "一緒",
+                "苦手",
+                "嫌"
+              ],
+              "option_notes": {
+                "普通": "否定“是昂贵的车吗？”之后，用「普通の車ですよ」（只是普通的车哦）说明只是一般常见的车。",
+                "一緒": "「一緒の車」指“同一辆车”，不能用来否定“是不是豪车／贵车”的价格档次提问。",
+                "苦手": "な形容词「苦手」修饰名词用「苦手な」，不说「苦手の車」，且词义与价格高低无关。",
+                "嫌": "な形容词「嫌」修饰名词用「嫌な」，不说「嫌の車」。"
+              }
+            },
+            {
+              "prompt": "この問題は難しくないです。（　）の問題ですよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "普通",
+              "input_mode": "choice",
+              "feedback": "この問題は難しくないです。普通の問題ですよ。\n这道题并不难，就是道普通的题哦。——「普通（ふつう）の〜」表示寻常、一般水准。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:15bfb5870d464638",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:adjective:na",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1",
+                  "word:jmdict:1596930:たしか:jmdict:1596930:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "普通",
+                "大変",
+                "確か",
+                "好き"
+              ],
+              "option_notes": {
+                "普通": "承接前句“这道题并不难”，用「普通の問題ですよ」说明它只是一道普通难度的常规题目。",
+                "大変": "な形容词「大変」修饰名词用「大変な」，且“并不难”不会紧接说“棘手困难的题”。",
+                "確か": "な形容词「確か」修饰名词用「確かな」，不接「の」。",
+                "好き": "な形容词「好き」修饰名词用「好きな」，不能接「の」构成「好きの問題」。"
+              }
             }
           ],
           "vocab_recall": [

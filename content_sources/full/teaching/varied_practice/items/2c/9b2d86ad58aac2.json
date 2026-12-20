@@ -297,6 +297,63 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：この店のパンとケーキ、どちらを買いますか。\nB：（　）おいしいですから、今日はパンもケーキも買いますよ。",
+              "task": "文脈で選ぶ",
+              "answer": "両方",
+              "input_mode": "choice",
+              "feedback": "A：この店のパンとケーキ、どちらを買いますか。\nB：両方おいしいですから、今日はパンもケーキも買いますよ。\nA：这家店的面包和蛋糕，你买哪一个？ B：两个都很好吃，所以今天面包和蛋糕我都买哦。——指提到的两样事物“两个都、双方”时用「両方」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:40424f1d69a8bcc8",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1189360:どちら:jmdict:1189360:sense:1",
+                  "word:jmdict:1226960:ぎゃく:jmdict:1226960:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1582200:とちゅう:jmdict:1582200:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "一人",
+                "両方",
+                "途中",
+                "逆"
+              ],
+              "option_notes": {
+                "一人": "表示“一个人”，不能指代面包和蛋糕这两种食物都好吃。",
+                "両方": "表示两者“双方、两个都”，与后句「パンもケーキも買います（面包和蛋糕都买）」完全呼应。",
+                "途中": "表示“半路上”，不能说明两种点心都好吃。",
+                "逆": "表示“相反”，与把两样东西都买下来的语境不符。"
+              }
             }
           ],
           "vocab_meaning": [

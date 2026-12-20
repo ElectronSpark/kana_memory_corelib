@@ -270,6 +270,66 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：あれは風によって回るんですか。\nB：いいえ、風では回りませんよ。人が手で力を入れて（　）と、よく回るんです。",
+              "task": "文脈で選ぶ",
+              "answer": "回す",
+              "input_mode": "choice",
+              "feedback": "A：あれは風によって回るんですか。\nB：いいえ、風では回りませんよ。人が手で力を入れて回すと、よく回るんです。\nA：那个是靠风吹转动的吗？ B：不，靠风是不会转的哦，要人用手使劲去转动它，才会转得很好。——「回る」是物体自身转动，人为施力使物体转动则用他动词「回す」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:0643457caa1fb82f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:cause:ni_yotte",
+                  "grammar:conditional:to",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1327190:て:jmdict:1327190:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1499720:かぜ:jmdict:1499720:sense:1",
+                  "word:jmdict:1554820:ちから:jmdict:1554820:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1604300:まわる:jmdict:1604300:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 43,
+                    "end": 46,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "食べる",
+                "住む",
+                "回す",
+                "寝る"
+              ],
+              "option_notes": {
+                "食べる": "表示“吃”，吃掉某物不可能使它转动起来。",
+                "住む": "表示“居住”，无法搭配「手で力を入れて（用手使劲）」让装置转动。",
+                "回す": "他动词“转动、使……旋转”，与句中的自动词「回る（旋转）」对应，人用手使劲转动它才会转起来。",
+                "寝る": "表示“睡觉”，与手动使物体旋转无关。"
+              }
             }
           ],
           "vocab_meaning": [

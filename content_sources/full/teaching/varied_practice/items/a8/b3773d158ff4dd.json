@@ -682,6 +682,250 @@
                 "reviewed": true,
                 "scenario_id": "friends_chat"
               }
+            },
+            {
+              "prompt": "A：出口はあっちかな。 B：いいえ、あっちは入口だよ。出口は僕が立っている（　）だよ。",
+              "task": "文脈で選ぶ",
+              "answer": "こっち",
+              "input_mode": "choice",
+              "feedback": "A：出口はあっちかな。 B：いいえ、あっちは入口だよ。出口は僕が立っているこっちだよ。\n口语中指代说话人自己所在的这一边用「こっち」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:25c0b6918477fe74",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:particle_na_kana",
+                  "grammar:conversation:yo",
+                  "grammar:particle_ga:subject",
+                  "grammar:plain:copula",
+                  "grammar:relative:verb_noun",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1269410:うしろ:jmdict:1269410:sense:1",
+                  "word:jmdict:1277140:むこう:jmdict:1277140:sense:1",
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1",
+                  "word:jmdict:1483185:あっち:jmdict:1483185:sense:1",
+                  "word:jmdict:1521400:ぼく:jmdict:1521400:sense:1",
+                  "word:jmdict:1582820:いりぐち:jmdict:1582820:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1597040:たつ:jmdict:1597040:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 37,
+                    "end": 40,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "あっち",
+                "こっち",
+                "向こう",
+                "後ろ"
+              ],
+              "option_notes": {
+                "あっち": "指离说话人和听话人都远的“那边”，与“我站着的这边”矛盾。",
+                "こっち": "口语中指说话人所在的“我这边”，与「僕が立っている」完全呼应。",
+                "向こう": "指对面或远处，不能指说话人自己正站着的位置。",
+                "後ろ": "表示“后面”，句中是在对比「あっち」与说话人所在的“这边”。"
+              }
+            },
+            {
+              "prompt": "その椅子は壊れているから、私の隣にある（　）の椅子に座ってよ。",
+              "task": "文脈で選ぶ",
+              "answer": "こっち",
+              "input_mode": "choice",
+              "feedback": "その椅子は壊れているから、私の隣にあるこっちの椅子に座ってよ。\n对方那边的椅子坏了，招呼对方坐到“我旁边的这边这张椅子”用「こっち」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:af2f3092546d15fd",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:kara",
+                  "grammar:relative:verb_noun",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1157070:いす:jmdict:1157070:sense:1",
+                  "word:jmdict:1199900:こわれる:jmdict:1199900:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1277140:むこう:jmdict:1277140:sense:1",
+                  "word:jmdict:1291800:すわる:jmdict:1291800:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1483185:あっち:jmdict:1483185:sense:1",
+                  "word:jmdict:1555830:となり:jmdict:1555830:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "こっち",
+                "あっち",
+                "向こう",
+                "外"
+              ],
+              "option_notes": {
+                "こっち": "指说话人身旁的“这边”，与「私の隣にある」一致，符合口语语境。",
+                "あっち": "指远离双方的“那边”，不能修饰紧挨着说话人的椅子。",
+                "向こう": "指远处或对面，与“在我旁边”冲突。",
+                "外": "指室外“外面”，不能用来指代说话人身旁的这张椅子。"
+              }
+            }
+          ],
+          "vocab_audio_meaning": [
+            {
+              "prompt": "听短句，选择所学单词在句中的意思。",
+              "task": "先播放，再选择。",
+              "answer": "这边；这里；我这边（口语）",
+              "input_mode": "choice",
+              "feedback": "あっちの椅子ではなくて、こっちの椅子に座ってください。\n不要坐那边的椅子，请坐这边的椅子。\n「こっち」是近称方向代词「こちら」的口语形，指说话人所在的“这边”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_audio_meaning",
+                "context_id": "context:bridge_v1:6919773ac3c17bb2",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:godan_uru_tsu",
+                  "word:jmdict:1157070:いす:jmdict:1157070:sense:1",
+                  "word:jmdict:1291800:すわる:jmdict:1291800:sense:1",
+                  "word:jmdict:1483185:あっち:jmdict:1483185:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "听短句，选择所学单词在句中的意思。"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "这边；这里；我这边（口语）",
+                "那边；远处那边（口语）",
+                "哪边；哪一个（口语）",
+                "刚才；不久前"
+              ],
+              "audio_text": "あっちの椅子ではなくて、こっちの椅子に座ってください。",
+              "requires_audio": true,
+              "option_notes": {
+                "这边；这里；我这边（口语）": "录音前半否定远称「あっち」，后半用近称「こっちの椅子」指说话人身边的“这边的椅子”。",
+                "那边；远处那边（口语）": "“那边”是句首被否定的「あっち」，不是后半要求入座的「こっち」。",
+                "哪边；哪一个（口语）": "疑问词“哪边”在口语里是「どっち」，不是「こっち」。",
+                "刚才；不久前": "时间词“刚才”是「さっき」，不是方向词「こっち」。"
+              }
+            },
+            {
+              "prompt": "听短句，选择所学单词在句中的意思。",
+              "task": "先播放，再选择。",
+              "answer": "这边；这里；我这边（口语）",
+              "input_mode": "choice",
+              "feedback": "出口は私がいるこっちですよ。\n出口在我所在的这边哦。\n招呼别人朝自己所在的位置过来时，口语常说「こっちですよ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_audio_meaning",
+                "context_id": "context:bridge_v1:538c87c7c1104000",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1338850:でぐち:jmdict:1338850:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "听短句，选择所学单词在句中的意思。"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "这边；这里；我这边（口语）",
+                "对面；对岸",
+                "楼下；下面",
+                "明天；次日"
+              ],
+              "audio_text": "出口は私がいるこっちですよ。",
+              "requires_audio": true,
+              "option_notes": {
+                "这边；这里；我这边（口语）": "录音中的「私がいるこっち」明确指“我所在的这边”。",
+                "对面；对岸": "“对面”在日语中是「向こう（むこう）」，不是近称「こっち」。",
+                "楼下；下面": "“下面”在日语中是「下（した）」，不是「こっち」。",
+                "明天；次日": "“明天”在日语中是「明日（あした）」，不是「こっち」。"
+              }
+            },
+            {
+              "prompt": "听短句，选择所学单词在句中的意思。",
+              "task": "先播放，再选择。",
+              "answer": "这边；这里；我这边（口语）",
+              "input_mode": "choice",
+              "feedback": "こっちの部屋のほうが広くて明るいです。\n这边的房间更宽敞明亮。\n「こっち／そっち／あっち／どっち」分别是「こちら／そちら／あちら／どちら」的口语形。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_audio_meaning",
+                "context_id": "context:bridge_v1:0822f87e08483037",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i",
+                  "grammar:comparison:hou",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1532350:あかるい:jmdict:1532350:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "听短句，选择所学单词在句中的意思。"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "这边；这里；我这边（口语）",
+                "后面；背后",
+                "中间；中央",
+                "外面；户外"
+              ],
+              "audio_text": "こっちの部屋のほうが広くて明るいです。",
+              "requires_audio": true,
+              "option_notes": {
+                "这边；这里；我这边（口语）": "录音中的「こっちの部屋」指说话人身旁的“这边的房间”。",
+                "后面；背后": "“后面”在日语中读作「後ろ（うしろ）」，不是「こっち」。",
+                "中间；中央": "“里面／中间”常用「中（なか）」或「真ん中」，不是「こっち」。",
+                "外面；户外": "“外面”在日语中读作「外（そと）」，不是「こっち」。"
+              }
             }
           ]
         },

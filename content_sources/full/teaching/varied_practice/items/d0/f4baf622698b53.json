@@ -937,6 +937,156 @@
                 "reviewed": true,
                 "scenario_id": "party_gifts"
               }
+            },
+            {
+              "prompt": "ここには人が多くいます。（　）あの学校の先生ですよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "皆",
+              "input_mode": "choice",
+              "feedback": "ここには人が多くいます。皆あの学校の先生ですよ。\n这里有很多人，大家都是那所学校的老师哦。——「皆（みな）」概括指代在场或提到的所有人。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:2d6aef7e0a7cbea9",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "皆",
+                "私",
+                "あなた",
+                "誰"
+              ],
+              "option_notes": {
+                "皆": "前句说这里有很多人，后句概括指出“大家全都是那所学校的老师”。",
+                "私": "单数第一人称“我”，不能概括前句提到的在场众人。",
+                "あなた": "单数第二人称“你”，与前句描述在场许多人的复数语境不符。",
+                "誰": "疑问词“谁”，不能直接用于肯定判断句「…先生ですよ」。"
+              }
+            },
+            {
+              "prompt": "A：今日来た友達は、何を食べましたか。\nB：（　）同じご飯を食べましたよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "皆",
+              "input_mode": "choice",
+              "feedback": "A：今日来た友達は、何を食べましたか。\nB：皆同じご飯を食べましたよ。\nA：今天来的朋友们吃了什么？ B：大家都吃了同样的饭哦。——「皆同じ〜」表示所有人全都一样。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:1a134565021b3c2e",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "私",
+                "皆",
+                "誰",
+                "何"
+              ],
+              "option_notes": {
+                "私": "A问的是今天来的朋友们吃了什么，且后接「同じご飯」（同样的饭），单说“我”无法构成多人相同。",
+                "皆": "表示今天来的朋友们“全都”吃了同一种饭，与「同じ」形成自然搭配。",
+                "誰": "疑问词“谁”，不能在肯定陈述句中无助词作主语。",
+                "何": "疑问词“什么”，与后文「同じご飯」重复且不成句。"
+              }
+            },
+            {
+              "prompt": "もう九時ですね。田中さんも山田さんも来ました。（　）来ましたね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "皆",
+              "input_mode": "choice",
+              "feedback": "もう九時ですね。田中さんも山田さんも来ました。皆来ましたね。\n已经九点了呢。田中和山田都来了，大家都到了呢。——列举成员到场后用「皆来ました」总括“所有人都到了”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:dad2af42e070f4de",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:quantity:counters",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1",
+                  "word:jmdict:1578150:きゅう:jmdict:1578150:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "誰",
+                "何",
+                "皆",
+                "あなた"
+              ],
+              "option_notes": {
+                "誰": "疑问词不能直接构成确认陈述句「…来ましたね」。",
+                "何": "指物疑问词“什么”，不能指代田中和山田等人。",
+                "皆": "田中和山田都到了，由此总结确认“大家都到齐了呢”。",
+                "あなた": "前文列举的是田中和山田都来了，此处应总括所有人而非单指听话人“你”。"
+              }
             }
           ],
           "vocab_meaning": [

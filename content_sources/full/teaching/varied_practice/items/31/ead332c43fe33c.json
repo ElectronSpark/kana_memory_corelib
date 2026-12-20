@@ -2706,6 +2706,120 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "daily_life"
               }
+            },
+            {
+              "prompt": "会議で五人に同じ書類を渡すので、機械で書類の（　）を五枚取りました。",
+              "task": "文脈で選ぶ",
+              "answer": "コピー",
+              "input_mode": "choice",
+              "feedback": "会議で五人に同じ書類を渡すので、機械で書類のコピーを五枚取りました。\n为了在会上给五个人发相同的文件，用机器印五张“复印件”说「コピーを取る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:8ad6e9feee283c4b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:reason:node",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1019450:アルバム:jmdict:1019450:sense:1",
+                  "word:jmdict:1125110:ポスター:jmdict:1125110:sense:1",
+                  "word:jmdict:1133790:メニュー:jmdict:1133790:sense:1",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1220810:きかい:jmdict:1220810:sense:1",
+                  "word:jmdict:1268060:ご:jmdict:1268060:sense:1",
+                  "word:jmdict:1326980:とる:jmdict:1326980:sense:1",
+                  "word:jmdict:1344200:しょるい:jmdict:1344200:sense:1",
+                  "word:jmdict:1444610:わたす:jmdict:1444610:sense:3",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1524610:まい:jmdict:1524610:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:2149890:にん:jmdict:2149890:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "コピー",
+                "メニュー",
+                "ポスター",
+                "アルバム"
+              ],
+              "option_notes": {
+                "コピー": "复印件，「コピーを取る」是固定搭配，指用机器复印出五份相同文件。",
+                "メニュー": "菜单，开会分发相同办公文件不是用机器印菜单。",
+                "ポスター": "海报，墙面宣传画，不符合给五个人分发相同会议文件的语境。",
+                "アルバム": "相册或专辑，不能说「書類のアルバムを五枚取りました」。"
+              }
+            },
+            {
+              "prompt": "大切な書類をなくすと大変ですから、もう一枚（　）を作って家に置きました。",
+              "task": "文脈で選ぶ",
+              "answer": "コピー",
+              "input_mode": "choice",
+              "feedback": "大切な書類をなくすと大変ですから、もう一枚コピーを作って家に置きました。\n以防重要文件丢失而另外制作一张“复印件”备份，说「コピーを作る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:dcb0f9d70a0f6c96",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conditional:to",
+                  "grammar:copula:polite",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "grammar:quantity:counters",
+                  "grammar:reason:kara",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1019450:アルバム:jmdict:1019450:sense:1",
+                  "word:jmdict:1077720:チケット:jmdict:1077720:sense:1",
+                  "word:jmdict:1125110:ポスター:jmdict:1125110:sense:1",
+                  "word:jmdict:1160790:いち:jmdict:1160790:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1344200:しょるい:jmdict:1344200:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1421850:おく:jmdict:1421850:sense:1",
+                  "word:jmdict:1524610:まい:jmdict:1524610:sense:1",
+                  "word:jmdict:1529530:なくす:jmdict:1529530:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "チケット",
+                "アルバム",
+                "コピー",
+                "ポスター"
+              ],
+              "option_notes": {
+                "チケット": "门票、车票，不能作为防止重要文件丢失而多印一张的备份。",
+                "アルバム": "相册，以「冊」而非「枚」计数，也不是文件的复印备份。",
+                "コピー": "复印件，怕重要文件弄丢而多制作一张复印件留在家中，完全合理。",
+                "ポスター": "宣传海报，不是重要文件的备份件。"
+              }
             }
           ],
           "reading_comprehension": [

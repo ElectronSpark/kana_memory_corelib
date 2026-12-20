@@ -1455,6 +1455,83 @@
                 "reviewed": true,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "prompt": "A：誰を呼びますか。\nB：先生を呼んで！",
+              "task": "（呼ぶ＝叫、招呼）对话中 B 句尾的て形动词在这里表达什么意思？",
+              "answer": "随口请对方去把老师叫来（ぶ结尾动词变んで）",
+              "input_mode": "choice",
+              "feedback": "A：誰を呼びますか。\nB：先生を呼んで！\nA：要叫谁？B：叫一下老师！\n「呼ぶ」是ぶ结尾五段动词，て形变为「呼んで」，单用句尾可表达随口请求。",
+              "safe": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "meaning_choice",
+                "context_id": "context:bridge_v1:fca69d52a0810504",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1266440:よぶ:jmdict:1266440:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "呼んで"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "随口请对方去把老师叫来（ぶ结尾动词变んで）",
+                "用普通体否定表示不用去叫老师",
+                "用过去式说明刚才已经叫过老师了",
+                "向对方提问要不要去叫老师"
+              ],
+              "option_notes": {
+                "随口请对方去把老师叫来（ぶ结尾动词变んで）": "五段动词「呼ぶ」把词尾「ぶ」变为て形「呼んで」放在句尾，在熟人对话中表随口请求“叫一下老师”。",
+                "用普通体否定表示不用去叫老师": "普通体否定应为「呼ばない」，不是肯定て形「呼んで」。",
+                "用过去式说明刚才已经叫过老师了": "普通体过去式是「呼んだ」，而「呼んで！」是当场请求对方去叫。",
+                "向对方提问要不要去叫老师": "A 才是提问句，B 用感叹号说「先生を呼んで！」是直接给出请求而非反问。"
+              }
+            },
+            {
+              "prompt": "「あそぶ」 → 「あそんで」",
+              "task": "五段动词词典形「あそぶ（玩）」变成て形「あそんで」时，体现了什么音便规则？",
+              "answer": "词尾「ぶ」发生拨音便并浊化为「んで」",
+              "input_mode": "choice",
+              "feedback": "「あそぶ」 → 「あそんで」\n以「ぶ・ぬ」结尾的五段动词变て形时发生拨音便，词尾统一变为浊音「んで」（如「あそぶ → あそんで」）。",
+              "safe": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "meaning_choice",
+                "context_id": "context:bridge_v1:047630411b68b2b4",
+                "scaffold": "recognition",
+                "background_ids": [],
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 13,
+                    "quote": "あそんで"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "词尾「ぶ」发生拨音便并浊化为「んで」",
+                "词尾「ぶ」发生促音便变为「って」",
+                "词尾「ぶ」发生イ音便变为「いて」",
+                "直接去掉词尾「ぶ」加上清音「て」"
+              ],
+              "option_notes": {
+                "词尾「ぶ」发生拨音便并浊化为「んで」": "以「ぶ・ぬ」结尾的五段动词变て形时统一发生拨音便，词尾变为带浊音的「んで」（あそぶ → あそんで）。",
+                "词尾「ぶ」发生促音便变为「って」": "促音便「〜って」用于「う・つ・る」结尾的五段动词，不用于「ぶ」结尾动词。",
+                "词尾「ぶ」发生イ音便变为「いて」": "イ音便「〜いて」用于「く」结尾的五段动词（除「行く」外），不用于「ぶ」结尾动词。",
+                "直接去掉词尾「ぶ」加上清音「て」": "直接去「る」加「て」是一段动词的变化规则，五段动词「あそぶ」必须发生拨音便并浊化为「んで」。"
+              }
             }
           ],
           "grammar_cloze": [
@@ -3229,6 +3306,252 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "あそこに先生がいますよ。先生を（　）！",
+              "task": "补全句子：老师在那边哦，快去叫一下老师（呼ぶ＝叫、招呼，用ぶ结尾五段动词て形）。",
+              "answer": "呼んで",
+              "input_mode": "choice",
+              "feedback": "あそこに先生がいますよ。先生を呼んで！\n老师在那边哦，去叫一下老师！\n以「ぶ・ぬ」结尾的五段动词（如「呼ぶ」）变て形时统一变为「〜んで」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:b5a0c5d8abb8f9f2",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1266440:よぶ:jmdict:1266440:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "呼んで",
+                "呼いて",
+                "呼って",
+                "呼びて"
+              ],
+              "option_notes": {
+                "呼んで": "ぶ结尾五段动词发生拨音便，把「ぶ」改成浊音「んで」。",
+                "呼いて": "「〜いて」是く结尾五段动词的て形，不适用于ぶ结尾动词。",
+                "呼って": "「〜って」是う・つ・る结尾五段动词的て形，不适用于ぶ结尾动词。",
+                "呼びて": "ぶ结尾五段动词必须音便为「んで」，不能直接用连用形加清音「て」。"
+              }
+            },
+            {
+              "prompt": "A：子供はどこですか。\nB：家の前ですよ。もうご飯の時間です。子供を（　）！",
+              "task": "补全对话：已经到吃饭时间了，快把家门前的孩子叫回来（呼ぶ＝叫、招呼，用ぶ结尾五段动词て形）。",
+              "answer": "呼んで",
+              "input_mode": "choice",
+              "feedback": "A：子供はどこですか。\nB：家の前ですよ。もうご飯の時間です。子供を呼んで！\n五段动词「呼ぶ」词尾是「ぶ」，て形要把「ぶ」变成带浊点的「んで」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:217e0748e9ca9a20",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1266440:よぶ:jmdict:1266440:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 34,
+                    "end": 37,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "呼んで",
+                "呼ぶて",
+                "呼って",
+                "呼んでて"
+              ],
+              "option_notes": {
+                "呼んで": "五段动词「呼ぶ」把词尾「ぶ」变成「んで」，句尾用て形随口请对方去叫孩子。",
+                "呼ぶて": "词典形「呼ぶ」后面不能直接加「て」。",
+                "呼って": "ぶ结尾动词发生拨音便「んで」，而不是促音便「って」。",
+                "呼んでて": "多加了一个「て」，标准て形只需把「ぶ」改为「んで」。"
+              }
+            },
+            {
+              "prompt": "A：友達が店の前にいますよ。\nB：えっ、本当？ちょっと友達を（　）！",
+              "task": "补全对话：听说朋友就在店门前，随口让对方叫一下朋友（呼ぶ＝叫、招呼，用て形）。",
+              "answer": "呼んで",
+              "input_mode": "choice",
+              "feedback": "A：友達が店の前にいますよ。\nB：えっ、本当？ちょっと友達を呼んで！\nぶ结尾五段动词「呼ぶ」变て形时，不仅变成拨音「ん」，后面的「て」也要浊化为「で」（呼んで）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:7121b71686494566",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1266440:よぶ:jmdict:1266440:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 33,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "呼んで",
+                "呼んて",
+                "呼いて",
+                "呼って"
+              ],
+              "option_notes": {
+                "呼んで": "拨音「ん」后面必须接浊音「で」，构成正确的て形「呼んで」。",
+                "呼んて": "忽略了浊化规则，「ぶ→んで」的「で」必须带浊点。",
+                "呼いて": "误用了く结尾动词的이音便形式。",
+                "呼って": "误用了う・つ・る结尾动词的促音便形式。"
+              }
+            },
+            {
+              "prompt": "「あそぶ」 → （　）",
+              "task": "把五段动词词典形「あそぶ（玩）」按拨音便规则变成て形：",
+              "answer": "あそんで",
+              "input_mode": "choice",
+              "feedback": "「あそぶ」 → あそんで\n以「ぶ・ぬ」结尾的五段动词变て形时统一发生拨音便，「あそぶ」变为「あそんで」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:1452fcc074dd40cb",
+                "scaffold": "recognition",
+                "background_ids": [],
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "あそんで",
+                "あそびて",
+                "あそって",
+                "あそいて"
+              ],
+              "option_notes": {
+                "あそんで": "以「ぶ」结尾的五段动词发生拨音便，词尾「ぶ」变为浊音「んで」，即「あそんで」。",
+                "あそびて": "五段动词「あそぶ」变て形时必须发生拨音便，不能按ます形词干直接接「て」。",
+                "あそって": "促音便「〜って」用于「う・つ・る」结尾的五段动词，不用于「ぶ」结尾动词。",
+                "あそいて": "イ音便「〜いて」用于「く」结尾的五段动词，不用于「ぶ」结尾动词。"
+              }
+            },
+            {
+              "prompt": "「よぶ」 → （　）",
+              "task": "把五段动词词典形「よぶ（叫人）」按拨音便规则变成て形：",
+              "answer": "よんで",
+              "input_mode": "choice",
+              "feedback": "「よぶ」 → よんで\n五段动词「よぶ」词尾为「ぶ」，按拨音便规则变て形为「よんで」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:c3b9fbf807d020f2",
+                "scaffold": "recognition",
+                "background_ids": [],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "よんで",
+                "よびて",
+                "よって",
+                "よいて"
+              ],
+              "option_notes": {
+                "よんで": "「よぶ」是以「ぶ」结尾的五段动词，词尾「ぶ」发生拨音便并浊化为「んで」，即「よんで」。",
+                "よびて": "不能把ます形词干「よび」直接加「て」，五段「ぶ」词尾必须变为「んで」。",
+                "よって": "促音便「〜って」用于「う・つ・る」结尾的五段动词，不是「よぶ」的て形。",
+                "よいて": "「ぶ」结尾五段动词不发生イ音便，不能变成「よいて」。"
+              }
+            },
+            {
+              "prompt": "「しぬ」 → （　）",
+              "task": "把五段动词词典形「しぬ（死）」按拨音便规则变成て形：",
+              "answer": "しんで",
+              "input_mode": "choice",
+              "feedback": "「しぬ」 → しんで\n「ぶ・ぬ」结尾五段动词变て形一律变为浊音「んで」，故「しぬ」变为「しんで」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:de1cc2689e340e09",
+                "scaffold": "recognition",
+                "background_ids": [],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "しんで",
+                "しにて",
+                "しって",
+                "しいて"
+              ],
+              "option_notes": {
+                "しんで": "五段动词「しぬ」以「ぬ」结尾，变て形时同样发生拨音便并浊化为「しんで」。",
+                "しにて": "五段动词「しぬ」不能保留「に」直接接「て」，须发生拨音便为「しんで」。",
+                "しって": "促音便「〜って」不适用于「ぶ・ぬ」结尾的五段动词。",
+                "しいて": "イ音便「〜いて」只用于「く」结尾五段动词，不适用于「しぬ」。"
               }
             }
           ],

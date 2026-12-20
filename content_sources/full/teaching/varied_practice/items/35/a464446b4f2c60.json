@@ -923,6 +923,283 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：あそこにある小さい言葉が読めますか。\nB：すみません、私は目が（　）から、よく見えないんです。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "悪い",
+              "input_mode": "choice",
+              "feedback": "A：あそこにある小さい言葉が読めますか。\nB：すみません、私は目が悪いから、よく見えないんです。\nA：你能读出那边的那行小字吗？\nB：不好意思，我视力不好，看不太清楚。\n「目が悪い」表示眼睛/视力不好。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:96c1dc4a34708a90",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1259140:みえる:jmdict:1259140:sense:1",
+                  "word:jmdict:1264540:ことば:jmdict:1264540:sense:2",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1324300:わかい:jmdict:1324300:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1604890:め:jmdict:1604890:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:yasui:inexpensive"
+                ],
+                "target_spans": [
+                  {
+                    "start": 33,
+                    "end": 36,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "悪い",
+                "若い",
+                "甘い",
+                "安い"
+              ],
+              "option_notes": {
+                "悪い": "「目が悪い」是固定表达，意为“视力不好”，与后句“看不清楚”因果一致。",
+                "若い": "“年轻”不直接修饰眼睛，也无法作为看不清小字的理由。",
+                "甘い": "“甜的”描述味觉，不能描述视力。",
+                "安い": "“便宜”描述价格，不能修饰眼睛或视力状况。"
+              }
+            },
+            {
+              "prompt": "毎日夜に甘い物をたくさん食べるのは、体に（　）と思います。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "悪い",
+              "input_mode": "choice",
+              "feedback": "毎日夜に甘い物をたくさん食べるのは、体に悪いと思います。\n我觉得每天晚上吃很多甜食对身体不好。\n「体に悪い」是常用搭配，表示“对身体不好、有害健康”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:c523448561ba8c29",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1324300:わかい:jmdict:1324300:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1409140:からだ:jmdict:1409140:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1589350:おもう:jmdict:1589350:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "悪い",
+                "近い",
+                "若い",
+                "早い"
+              ],
+              "option_notes": {
+                "悪い": "「体に悪い」表示“对身体不好”，符合每天夜里大量吃甜食的常理。",
+                "近い": "“近”表示空间或关系距离，不能评价饮食习惯对身体的利弊。",
+                "若い": "“年轻”描述人的年龄，不能构成「体に若い」。",
+                "早い": "“早”描述时间，不能评价夜里吃甜食对身体的影响。"
+              }
+            },
+            {
+              "prompt": "A：今日初めて作った魚の料理だけど、味はどう？\nB：全然（　）よ。とてもおいしいから、もっと食べたいな。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "悪くない",
+              "input_mode": "choice",
+              "feedback": "A：今日初めて作った魚の料理だけど、味はどう？\nB：全然悪くないよ。とてもおいしいから、もっと食べたいな。\nA：这是我今天第一次做的鱼料理，味道怎么样？\nB：一点也不差哦。非常好吃，我还想再多吃点呢。\nい形容词「悪い」的否定形为「悪くない」（不好→不差、还不错）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:b50283710b88ca64",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:contrast:kedo",
+                  "grammar:conversation:particle_na_kana",
+                  "grammar:conversation:yo",
+                  "grammar:desire:tai",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:reason:kara",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1012620:もっと:jmdict:1012620:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1324300:わかい:jmdict:1324300:sense:1",
+                  "word:jmdict:1342550:はじめて:jmdict:1342550:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1526960:あじ:jmdict:1526960:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 31,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "悪くない",
+                "近くない",
+                "若くない",
+                "早くない"
+              ],
+              "option_notes": {
+                "悪くない": "「全然悪くない」意为“一点也不差”，与后句“很好吃、还想多吃点”完美呼应。",
+                "近くない": "“不近”指距离远，不能评价菜肴的味道。",
+                "若くない": "“不年轻”形容年龄，不能评价刚做好的鱼料理。",
+                "早くない": "“不早”指时间，与询问菜的味道好不好无关。"
+              }
+            },
+            {
+              "prompt": "私は少し目が（　）ので、あそこの名前が分かりません。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "悪い",
+              "input_mode": "choice",
+              "feedback": "私は少し目が悪いので、あそこの名前が分かりません。\n我视力有点不好，所以看不清那边的名字。——「目が悪い」是日语中表示“视力差、眼神不好”的常用说法。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:e0eda3019c3dc181",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:node",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1207240:たのしい:jmdict:1207240:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1",
+                  "word:jmdict:1604890:め:jmdict:1604890:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "悪い",
+                "おいしい",
+                "楽しい",
+                "面白い"
+              ],
+              "option_notes": {
+                "悪い": "固定表达「目が悪い（めがわるい）」意为“视力不好、眼神不好”，解释为什么看不清远处的名字。",
+                "おいしい": "形容食物美味，不能形容眼睛「目」。",
+                "楽しい": "不能说「目が楽しい」，更不能作为看不清远处字迹的原因。",
+                "面白い": "「目が面白い」不表示视力不佳，无法解释看不清远处名字。"
+              }
+            },
+            {
+              "prompt": "A：あっ、これは私のパンですよ！\nB：すみません！私が（　）です。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "悪かった",
+              "input_mode": "choice",
+              "feedback": "A：あっ、これは私のパンですよ！\nB：すみません！私が悪かったです。\nA：啊，这是我的面包哦！ B：对不起！是我不好。——承认过错道歉时常说「私が悪かったです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a312cf4ea15afd6f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1207240:たのしい:jmdict:1207240:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "悪かった",
+                "おいしかった",
+                "楽しかった",
+                "早かった"
+              ],
+              "option_notes": {
+                "悪かった": "拿错别人的面包后诚恳赔礼，「私が悪かったです」（是我不好／是我的错）是地道自然的道歉表达。",
+                "おいしかった": "「私がおいしかったです」（我很好吃）主谓荒谬且不符合道歉语境。",
+                "楽しかった": "做错事向对方道歉时不会说“我很开心”。",
+                "早かった": "“我很早”不能表达拿错别人东西时承认自己有错的歉意。"
+              }
             }
           ],
           "vocab_meaning": [

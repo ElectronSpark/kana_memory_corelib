@@ -949,6 +949,268 @@
                 "reviewed": true,
                 "scenario_id": "store_shopping"
               }
+            },
+            {
+              "prompt": "A：すみません、ここにある大きい（　）は誰のですか。\nB：それは山田さんのですよ。朝の八時に置きました。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "物",
+              "input_mode": "choice",
+              "feedback": "A：すみません、ここにある大きい物は誰のですか。\nB：それは山田さんのですよ。朝の八時に置きました。\nA：劳驾，放在这里的这个大东西是谁的？ B：那是山田的哦，早上八点放这儿的。——泛指具体物品、物件时用「物（もの）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:1fa2a2ee3a304e1f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1421850:おく:jmdict:1421850:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1583090:はち:jmdict:1583090:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "人",
+                "時間",
+                "朝",
+                "物"
+              ],
+              "option_notes": {
+                "物": "与无生命存在动词「ある」、形容词「大きい」及后句动作「置きました」（放下了）完全契合。",
+                "人": "人的存在用「いる」不用「ある」，也不能说“是谁的所有物”或“早上八点放置”。",
+                "時間": "“时间”没有体积大小，也不能被“放在这里”。",
+                "朝": "“早晨”不能放在某处，更不能归山田所有。"
+              }
+            },
+            {
+              "prompt": "駅の前の店には、いい（　）が多いです。今日もあそこで買います。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "物",
+              "input_mode": "choice",
+              "feedback": "駅の前の店には、いい物が多いです。今日もあそこで買います。\n车站前的那家店里好东西很多，今天也在那儿买。——商店里售卖的各类商品常泛称为「店の物」「いい物」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:9d4c9310d396b162",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "物",
+                "朝",
+                "夜",
+                "時間"
+              ],
+              "option_notes": {
+                "朝": "商店里售卖、供顾客购买的不可能是“好的早晨”。",
+                "物": "店里好东西（好商品）很多（「いい物が多い」），所以今天也去那儿买。",
+                "夜": "“夜晚”不是商店出售的商品。",
+                "時間": "商店里摆着许多可购买的对象是商品“东西”，不是“时间”。"
+              }
+            },
+            {
+              "prompt": "A：この店では何を買いましたか。\nB：うちで使う（　）を少し買いました。水は買いませんでした。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "物",
+              "input_mode": "choice",
+              "feedback": "A：この店では何を買いましたか。\nB：うちで使う物を少し買いました。水は買いませんでした。\nA：你在这家店买了什么？ B：买了一点家里用的东西，水没有买。——不具体指明品名、统称日常用品时说「使う物」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:1332fb14d1f209d9",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:groups",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "人",
+                "物",
+                "駅",
+                "夜"
+              ],
+              "option_notes": {
+                "人": "“人”不是在商店购买的日常用品。",
+                "駅": "“车站”无法在店里购买并在家使用。",
+                "物": "「うちで使う物」意为“家里用的东西（日用品）”，与购买动作完全吻合。",
+                "夜": "“夜晚”不是物品，不能购买或使用。"
+              }
+            },
+            {
+              "prompt": "A：すみません、これは誰の（　）ですか。\nB：あっ、私のですよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "物",
+              "input_mode": "choice",
+              "feedback": "A：すみません、これは誰の物ですか。\nB：あっ、私のですよ。\nA：劳驾，这是谁的东西？ B：啊，是我的哦。——「誰の物（もの）」常用于询问具体物品的归属。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:4beca9d86dd98872",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1",
+                  "word:jmdict:2084840:ねん:jmdict:2084840:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "物",
+                "人",
+                "時",
+                "年"
+              ],
+              "option_notes": {
+                "物": "指着某件物品询问归属时说「これは誰の物（もの）ですか」（这是谁的东西？），与「私のですよ」呼应。",
+                "人": "近指物品代词「これ」指物不指人，不能问「これは誰の人ですか」。",
+                "時": "钟点词「時」不能单独受「誰の」修饰指代眼前的物品。",
+                "年": "年份单位「年」不能用来指代手边认领的具体物品。"
+              }
+            },
+            {
+              "prompt": "あの店には子供の（　）もありますよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "物",
+              "input_mode": "choice",
+              "feedback": "あの店には子供の物もありますよ。\n那家店里也有小孩的东西哦。——「〜の物（もの）」是泛指某类物品或某人用品的常用表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:0c47c6d05c837e2b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "物",
+                "駅",
+                "名前",
+                "時間"
+              ],
+              "option_notes": {
+                "物": "「子供の物（もの）」指“小孩用的东西、儿童用品”，说店里也有小孩的东西非常自然。",
+                "駅": "场所“车站”不能说在一家商店里「子供の駅もあります」。",
+                "名前": "介绍商店售卖的商品种类时说「子供の物もあります」，不说「子供の名前もあります」。",
+                "時間": "在介绍店铺商品时说「子供の時間もあります」不表示店里陈列售卖的物品。"
+              }
             }
           ],
           "vocab_meaning": [

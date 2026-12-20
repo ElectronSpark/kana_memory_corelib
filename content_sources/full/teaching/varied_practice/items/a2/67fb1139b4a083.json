@@ -1809,6 +1809,59 @@
                 "reading_safe": false,
                 "accent_safe": false
               }
+            },
+            {
+              "prompt": "母は弟を起こしています。\n母：「（　）、早く起きて。もう七時だよ。」",
+              "task": "弟弟的名字叫健太（けんた）。选出妈妈在家里当面叫弟弟起床时自然的称呼。",
+              "answer": "健太",
+              "input_mode": "choice",
+              "feedback": "母は弟を起こしています。\n母：「健太、早く起きて。もう七時だよ。」\n日语家庭里长辈或兄姐当面叫弟妹时一律直呼其名，不能像中文那样当面喊“弟弟”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:716da3d6cab50485",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:plain:copula",
+                  "grammar:quantity:counters",
+                  "grammar:sequence:te",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1001830:おにいさん:jmdict:1001830:sense:1",
+                  "word:jmdict:1005340:さん:jmdict:1005340:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1223640:おきる:jmdict:1223640:sense:1",
+                  "word:jmdict:1223660:おこす:jmdict:1223660:sense:2",
+                  "word:jmdict:1319210:なな:jmdict:1319210:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "健太",
+                "弟",
+                "弟さん",
+                "お兄さん"
+              ],
+              "option_notes": {
+                "健太": "日语家庭内部对弟弟妹妹或晚辈当面直接叫名字，不叫亲属头衔。",
+                "弟": "只用于向外人介绍自家弟弟，绝不在家里当面喊弟弟为「弟（おとうと）」。",
+                "弟さん": "用于礼貌称呼别人家的弟弟，不能用来叫自家人。",
+                "お兄さん": "是称呼哥哥的说法，不能用来叫弟弟起床。"
+              }
             }
           ],
           "grammar_reorder": [

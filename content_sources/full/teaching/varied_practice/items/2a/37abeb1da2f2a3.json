@@ -418,6 +418,107 @@
                 "reviewed": true,
                 "scenario_id": "travel_hotel"
               }
+            },
+            {
+              "prompt": "来月からこの会社で働きます。（　）。",
+              "task": "补全句子：下个月起就要在这家公司工作了，向新同事问候“今后承蒙关照”。",
+              "answer": "お世話になります",
+              "input_mode": "choice",
+              "feedback": "来月からこの会社で働きます。お世話になります。\n下个月起我将在这家公司工作，今后承蒙关照。\n新入职、新合作或借住开始时用非过去式「お世話になります」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:b471a6a52d6e9471",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:odaiji_ni",
+                  "grammar:expression:osaki_ni_shitsurei_shimasu",
+                  "grammar:expression:osewa_ni_narimashita",
+                  "grammar:particle_de:location",
+                  "grammar:particle_kara_made:range",
+                  "grammar:verb:masu",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1320230:しつれい:jmdict:1320230:sense:1",
+                  "word:jmdict:1374300:せわ:jmdict:1374300:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1387210:さき:jmdict:1387210:sense:3",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1547900:らいげつ:jmdict:1547900:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お世話になります",
+                "お世話になりました",
+                "お先に失礼します",
+                "お大事に"
+              ],
+              "option_notes": {
+                "お世話になります": "即将入职、开始新合作或刚住进某处时，面向未来请求并感谢关照用非过去式「お世話になります」。",
+                "お世話になりました": "过去式用于离职或结束合作告别时，刚要入职不能说过去式。",
+                "お先に失礼します": "是下班时比同事先离开说的“我先走了”。",
+                "お大事に": "是慰问病人的“请多保重”。"
+              }
+            },
+            {
+              "prompt": "A：今日からこのホテルにいます。（　）。\nB：はい、よろしくお願いします。",
+              "task": "补全对话：第一天办理入住时，礼貌对旅馆人员说“接下来承蒙关照了”。",
+              "answer": "お世話になります",
+              "input_mode": "choice",
+              "feedback": "A：今日からこのホテルにいます。お世話になります。\nB：はい、よろしくお願いします。\n入住旅馆或到朋友家借住开始时，礼貌寒暄说「お世話になります」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:627408b0eebb4810",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:expression:omatase_shimashita",
+                  "grammar:expression:onegai_shimasu",
+                  "grammar:expression:osewa_ni_narimashita",
+                  "grammar:expression:tondemonai",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:existence",
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1224890:よろしく:jmdict:1224890:sense:2",
+                  "word:jmdict:1374300:せわ:jmdict:1374300:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お世話になります",
+                "お世話になりました",
+                "お待たせしました",
+                "とんでもないです"
+              ],
+              "option_notes": {
+                "お世話になります": "从今天开始入住（「今日から〜」），向旅馆人员打招呼说「お世話になります」，与对方回礼「よろしくお願いします」呼应。",
+                "お世話になりました": "是退房离开时才用的过去式，刚入住第一天不能用。",
+                "お待たせしました": "是“让您久等了”，不用于办理入住寒暄。",
+                "とんでもないです": "是谦虚回谢“哪里哪里”，不用于开启入住问候。"
+              }
             }
           ]
         },

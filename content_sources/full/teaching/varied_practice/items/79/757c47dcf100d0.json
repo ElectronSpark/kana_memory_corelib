@@ -1729,6 +1729,117 @@
                 "reviewed": true,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "prompt": "今日は風が冷たいので、短い（　）を履かないで暖かい服にしました。",
+              "task": "文脈で選ぶ",
+              "answer": "スカート",
+              "input_mode": "choice",
+              "feedback": "今日は風が冷たいので、短いスカートを履かないで暖かい服にしました。\n日语中穿裙子等下装用动词「履く」，天冷不穿短裙即「短いスカートを履かない」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:627fe591f533993b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:negative:zu_ni",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:reason:node",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_godan",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1074270:セーター:jmdict:1074270:sense:1",
+                  "word:jmdict:1092820:ネクタイ:jmdict:1092820:sense:1",
+                  "word:jmdict:1129210:マフラー:jmdict:1129210:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1418620:みじかい:jmdict:1418620:sense:1",
+                  "word:jmdict:1499720:かぜ:jmdict:1499720:sense:1",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
+                  "word:jmdict:1556730:つめたい:jmdict:1556730:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1586420:あたたかい:jmdict:1586420:sense:1",
+                  "word:jmdict:1607260:はく:jmdict:1607260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "セーター",
+                "スカート",
+                "マフラー",
+                "ネクタイ"
+              ],
+              "option_notes": {
+                "セーター": "毛衣是上装，搭配动词「着る」而非穿下装的「履く」，且毛衣本就是保暖衣物。",
+                "スカート": "裙子是下装，搭配动词「履く」；天冷风凉时不穿短裙改穿暖和衣服，完全契合。",
+                "マフラー": "围巾，戴在脖子上，不能搭配「履く」。",
+                "ネクタイ": "领带，系在领口，不能搭配「履く」，也与天冷不穿短下装无关。"
+              }
+            },
+            {
+              "prompt": "姉は上に白いセーターを着て、下にはきれいな青い（　）を履いて出かけました。",
+              "task": "文脈で選ぶ",
+              "answer": "スカート",
+              "input_mode": "choice",
+              "feedback": "姉は上に白いセーターを着て、下にはきれいな青いスカートを履いて出かけました。\n上半身穿毛衣用「着て」，下半身穿裙子用「スカートを履いて」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:8e9a1d7f68ab6f30",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:location:relative",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1074270:セーター:jmdict:1074270:sense:1",
+                  "word:jmdict:1092820:ネクタイ:jmdict:1092820:sense:1",
+                  "word:jmdict:1120070:ベルト:jmdict:1120070:sense:1",
+                  "word:jmdict:1129210:マフラー:jmdict:1129210:sense:1",
+                  "word:jmdict:1307630:あね:jmdict:1307630:sense:1",
+                  "word:jmdict:1381390:あおい:jmdict:1381390:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
+                  "word:jmdict:1598550:でかける:jmdict:1598550:sense:1",
+                  "word:jmdict:1607260:はく:jmdict:1607260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "マフラー",
+                "ネクタイ",
+                "ベルト",
+                "スカート"
+              ],
+              "option_notes": {
+                "マフラー": "围巾戴在颈部，不是穿在下半身（下には〜を履いて）的衣物。",
+                "ネクタイ": "领带系在胸前领口，不能穿在下半身，也不用「履いて」。",
+                "ベルト": "腰带系在腰间，不用「履いて（穿下装/鞋袜）」。",
+                "スカート": "裙子，与上半身穿白毛衣相对，下半身穿蓝色裙子用「履いて」，完全正确。"
+              }
             }
           ],
           "reading_comprehension": [

@@ -3309,6 +3309,129 @@
                 "reviewed": true,
                 "scenario_id": "asking_way"
               }
+            },
+            {
+              "prompt": "今日、（　）映画を見ます。",
+              "task": "补全句子：今天看喜欢的电影（用な形容词「好き」修饰名词）。",
+              "answer": "好きな",
+              "input_mode": "choice",
+              "feedback": "今日、好きな映画を見ます。\n今天要看喜欢的电影。\nな形容词修饰名词时用「词干＋な＋名词」，因此填「好きな」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:efd2907f8333ab51",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "好きな",
+                "好き",
+                "好きの",
+                "好きだ"
+              ],
+              "option_notes": {
+                "好きな": "な形容词「好き」修饰后面的名词「映画」时，必须在中间加「な」。",
+                "好き": "直接把词干放在名词前缺少连接词尾「な」。",
+                "好きの": "な形容词修饰名词用「な」，不能按名词方式加「の」。",
+                "好きだ": "普通体终止形「好きだ」不能直接修饰后面的名词。"
+              }
+            },
+            {
+              "prompt": "この仕事は少し（　）。",
+              "task": "补全句子：这份工作有点辛苦（用な形容词「大変」作礼貌肯定谓语）。",
+              "answer": "大変です",
+              "input_mode": "choice",
+              "feedback": "この仕事は少し大変です。\n这份工作有点辛苦。\nな形容词作礼貌谓语时去掉「な」，直接说「大変です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:b2b5a8e7da5770c6",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大変です",
+                "大変なです",
+                "大変だです",
+                "大変いです"
+              ],
+              "option_notes": {
+                "大変です": "な形容词在句尾作礼貌肯定谓语时，用词干直接接「です」，不加「な」。",
+                "大変なです": "「な」只用于修饰后面的名词，接「です」时不能保留「な」。",
+                "大変だです": "普通体「だ」与礼貌体「です」不能叠用。",
+                "大変いです": "「大変」是な形容词而非い形容词，不能加「い」。"
+              }
+            },
+            {
+              "prompt": "それは（　）話ですか。",
+              "task": "补全句子：那是确凿可靠的消息/话吗（用な形容词「確か」修饰名词）。",
+              "answer": "確かな",
+              "input_mode": "choice",
+              "feedback": "それは確かな話ですか。\n那是可靠的消息吗？\n「確か」是な形容词，修饰名词「話」时用「確かな話」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:36b85f59fc97e2bb",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1596930:たしか:jmdict:1596930:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "確かな",
+                "確か",
+                "確かの",
+                "確かだ"
+              ],
+              "option_notes": {
+                "確かな": "な形容词「確か」修饰名词「話」时加「な」，构成「確かな話」。",
+                "確か": "缺少修饰名词必需的「な」。",
+                "確かの": "な形容词连体修饰用「な」而不用「の」。",
+                "確かだ": "「だ」用于句尾结句，不能直接接名词「話」。"
+              }
             }
           ],
           "grammar_reorder": [

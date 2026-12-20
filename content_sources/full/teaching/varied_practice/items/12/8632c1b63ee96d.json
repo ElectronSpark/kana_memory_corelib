@@ -407,6 +407,123 @@
                 "reviewed": true,
                 "scenario_id": "service"
               }
+            },
+            {
+              "prompt": "店の人が予約した客を案内するとき、「二人でお待ちの中村（　）、こちらへどうぞ」と言いました。",
+              "task": "文脈で選ぶ",
+              "answer": "様",
+              "input_mode": "choice",
+              "feedback": "店の人が予約した客を案内するとき、「二人でお待ちの中村様、こちらへどうぞ」と言いました。\n服务行业店员礼貌称呼顾客为“中村先生/女士”时，姓氏后接「様（さま）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:1adb2f9ed3344ace",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:quotation:to",
+                  "grammar:relative:verb_noun",
+                  "grammar:time:toki",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                  "word:jmdict:1007660:ちゃん:jmdict:1007660:sense:1",
+                  "word:jmdict:1154860:あんない:jmdict:1154860:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1189130:どうぞ:jmdict:1189130:sense:2",
+                  "word:jmdict:1226630:きゃく:jmdict:1226630:sense:1",
+                  "word:jmdict:1247250:きみ:jmdict:1247250:sense:1",
+                  "word:jmdict:1247260:くん:jmdict:1247260:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1416220:たち:jmdict:1416220:sense:1",
+                  "word:jmdict:1543750:よやく:jmdict:1543750:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1582670:ふたり:jmdict:1582670:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "様",
+                "君",
+                "ちゃん",
+                "たち"
+              ],
+              "option_notes": {
+                "様": "接在姓名后比「さん」更尊敬的敬称“……先生/女士”，店员礼貌称呼顾客必用「様」。",
+                "君": "用于平辈或对年轻男性的亲近称呼，店员用来称呼预约顾客显得失礼。",
+                "ちゃん": "用于小孩或亲密关系的昵称后缀，不能用于服务行业礼貌引导顾客。",
+                "たち": "表示复数“……们”，店员点名引导顾客不会直呼「中村たち」。"
+              }
+            },
+            {
+              "prompt": "会社から大切なお客様に送る手紙には、名前の後ろに「さん」ではなく「（　）」と書きます。",
+              "task": "文脈で選ぶ",
+              "answer": "様",
+              "input_mode": "choice",
+              "feedback": "会社から大切なお客様に送る手紙には、名前の後ろに「さん」ではなく「様」と書きます。\n寄给客户的正式信件中，收件人姓名后不用「さん」而用更尊敬的「様」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:96a642403792e18f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:quotation:to",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001770:おきゃくさま:jmdict:1001770:sense:1",
+                  "word:jmdict:1007660:ちゃん:jmdict:1007660:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1247250:きみ:jmdict:1247250:sense:1",
+                  "word:jmdict:1247260:くん:jmdict:1247260:sense:1",
+                  "word:jmdict:1269410:うしろ:jmdict:1269410:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1402730:おくる:jmdict:1402730:sense:1",
+                  "word:jmdict:1414340:たいせつ:jmdict:1414340:sense:1",
+                  "word:jmdict:1416220:たち:jmdict:1416220:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1579350:さん:jmdict:1579350:sense:1",
+                  "word:tegami:letter"
+                ],
+                "target_spans": [
+                  {
+                    "start": 33,
+                    "end": 36,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "ちゃん",
+                "たち",
+                "君",
+                "様"
+              ],
+              "option_notes": {
+                "ちゃん": "亲昵称呼，绝不会在公司寄给重要客户的信件上代替「さん」使用。",
+                "たち": "复数词尾，不是书信收件人姓名后比「さん」更郑重的敬称。",
+                "君": "用于同辈或晚辈，商务信函寄给客户不能写「君」。",
+                "様": "正式书信及商务场合寄给客户时，在收件人姓名后写「様」以示更高敬意。"
+              }
             }
           ],
           "vocab_meaning": [

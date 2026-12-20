@@ -716,6 +716,63 @@
                 "reviewed": true,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "さっき小さい車に乗ったら、頭を（　）しまって、今もとても痛いです。",
+              "task": "文脈で選ぶ",
+              "answer": "打って",
+              "input_mode": "choice",
+              "feedback": "さっき小さい車に乗ったら、頭を打ってしまって、今もとても痛いです。\n刚才坐进小汽车时不小心撞到了头，现在还很疼。——身体部位撞击到某处用「頭／手／足を打つ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:31b0017ed8497e2a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:aspect:te_shimau_regret",
+                  "grammar:conditional:tara",
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1323080:くるま:jmdict:1323080:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1582310:あたま:jmdict:1582310:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "打って",
+                "飲んで",
+                "読んで",
+                "着て"
+              ],
+              "option_notes": {
+                "打って": "「頭を打つ」表示“撞到头”，上小车时不小心撞了头所以现在还很疼，符合语境。",
+                "飲んで": "表示“喝”，不能与「頭を」搭配。",
+                "読んで": "表示“阅读”，不能说“读了头所以很疼”。",
+                "着て": "表示“穿（上衣）”，无法搭配身体部位「頭を」。"
+              }
             }
           ],
           "vocab_meaning": [

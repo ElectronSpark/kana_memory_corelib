@@ -2882,6 +2882,97 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "今日は休みな（　）、会社へ行きません。",
+              "task": "补全句子：因为今天休息，所以不去公司（注意名词「休み」后已给出「な」）。",
+              "answer": "ので",
+              "input_mode": "choice",
+              "feedback": "今日は休みなので、会社へ行きません。\n因为今天是休息日，所以不去公司。\n名词和な形容词接「ので」解释原因时，必须用「名词／な形容词词干＋なので」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:4c62c3f748663397",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:comparison:yori",
+                  "grammar:contrast:kedo",
+                  "grammar:particle_ni:destination",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "ので",
+                "から",
+                "けど",
+                "より"
+              ],
+              "option_notes": {
+                "ので": "名词或な形容词普通体接「ので」时要把「だ」变成「な」，构成「休みなので」平缓说明原因。",
+                "から": "原因助词「から」前面应接「休みだから」，不能接在「休みな」后面。",
+                "けど": "转折助词「けど」前面应接「休みだけど」，不能接在「休みな」后面，且语义并非转折。",
+                "より": "比较助词「より」不能接在「休みな」后表原因。"
+              }
+            },
+            {
+              "prompt": "時間がなかった（　）、電車に乗りました。",
+              "task": "补全句子：因为当时没有时间了，所以坐了电车（以客观平缓语气解释原因）。",
+              "answer": "ので",
+              "input_mode": "choice",
+              "feedback": "時間がなかったので、電車に乗りました。\n因为没有时间了，所以坐了电车。\n动词、い形容词普通体（含「なかった」）后可直接接「ので」平缓说明原因。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:56512307cbc03a6f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:comparison:yori",
+                  "grammar:contrast:kedo",
+                  "grammar:listing:toka",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "ので",
+                "けど",
+                "とか",
+                "より"
+              ],
+              "option_notes": {
+                "ので": "接在普通体过去否定「なかった」后，客观平缓地解释改乘电车的原因。",
+                "けど": "表转折“虽然没时间，但是……”，与后项赶时间坐电车的顺承因果不合。",
+                "とか": "表口语举例，不能在这里连接因果分句。",
+                "より": "表比较基准，不能用于此处解释原因。"
+              }
             }
           ],
           "grammar_reorder": [

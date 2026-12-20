@@ -766,6 +766,105 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "A：もう夜十時だよ。また明日ね、（　）。\nB：うん、また明日！",
+              "task": "补全对话：晚上十点准备睡觉了，对家人或好友随口说“晚安”。",
+              "answer": "おやすみ",
+              "input_mode": "choice",
+              "feedback": "A：もう夜十時だよ。また明日ね、おやすみ。\nB：うん、また明日！\n家人或熟识朋友之间晚上睡前轻松道晚安时说「おやすみ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:4eaa1b57a962050f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:expression:ikura_desu_ka",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:omatase_shimashita",
+                  "grammar:plain:copula",
+                  "grammar:quantity:counters",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1524930:また:jmdict:1524930:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "おやすみ",
+                "いらっしゃいませ",
+                "お待たせしました",
+                "いくらですか"
+              ],
+              "option_notes": {
+                "おやすみ": "夜晚睡前对家人或好朋友随口道晚安用「おやすみ」，与「もう夜十時だよ」及道别语境契合。",
+                "いらっしゃいませ": "是商店店员迎客语“欢迎光临”。",
+                "お待たせしました": "是“让您久等了”，不用于睡前道晚安。",
+                "いくらですか": "是问价语“多少钱？”。"
+              }
+            },
+            {
+              "prompt": "A：明日も朝早いよ。もう（　）！\nB：うん、また明日の朝ね！",
+              "task": "补全对话：提醒家人明天一早还要早起，赶紧互道“晚安！”。",
+              "answer": "おやすみ",
+              "input_mode": "choice",
+              "feedback": "A：明日も朝早いよ。もうおやすみ！\nB：うん、また明日の朝ね！\n夜晚催家人早点睡或睡前道别时，亲近关系间直接说「おやすみ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:07e68928402290ed",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:expression:fukuro_irimasu_ka",
+                  "grammar:expression:mou_ichido_onegai_shimasu",
+                  "grammar:expression:okaikei_onegai_shimasu",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1404975:はやい:jmdict:1404975:sense:2",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1524930:また:jmdict:1524930:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "おやすみ",
+                "お会計お願いします",
+                "袋いりますか",
+                "もう一度お願いします"
+              ],
+              "option_notes": {
+                "おやすみ": "因为明天早上要早起，睡前跟家人道「おやすみ」（“晚安”），与 B 回应“嗯，明早见！”自然衔接。",
+                "お会計お願いします": "是在店里请求结账买单。",
+                "袋いりますか": "是店员询问是否要塑料袋。",
+                "もう一度お願いします": "是没听清时请求对方再说一遍。"
+              }
             }
           ],
           "controlled_sentence_production": [

@@ -626,6 +626,119 @@
                 "reviewed": true,
                 "scenario_id": "bus_taxi"
               }
+            },
+            {
+              "prompt": "A：すみません、外が暑かったので水を少しもらってもいいですか。\nB：ええ、（　）たくさん飲んでくださいね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "どうぞ",
+              "input_mode": "choice",
+              "feedback": "A：すみません、外が暑かったので水を少しもらってもいいですか。\nB：ええ、どうぞたくさん飲んでくださいね。\nA：不好意思，外面太热了，我可以要一点水喝吗？\nB：好呀，请尽管多喝点吧。\n「どうぞ」常用于招待、礼让或准许对方使用某物，意为“请、请便”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:c8d6f4c6e3bdc46e",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:question:ka",
+                  "grammar:reason:node",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1343460:あつい:jmdict:1343460:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1535910:もらう:jmdict:1535910:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 37,
+                    "end": 40,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "どうぞ",
+                "あまり",
+                "まだ",
+                "全然"
+              ],
+              "option_notes": {
+                "どうぞ": "客气地请对方随意享用饮水，「どうぞたくさん飲んでください」意为“请尽管多喝点”。",
+                "あまり": "需接否定表达，不能修饰劝请句「飲んでください」。",
+                "まだ": "意为“还、尚未”，不符合刚递水答应对方请求时的礼貌招待语境。",
+                "全然": "不能用于礼貌劝请客人喝水。"
+              }
+            },
+            {
+              "prompt": "外はとても暑いでしょうから、（　）こちらの涼しい部屋へ入ってください。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "どうぞ",
+              "input_mode": "choice",
+              "feedback": "外はとても暑いでしょうから、どうぞこちらの涼しい部屋へ入ってください。\n外面应该很热吧，请进这边凉快的房间里来吧。\n引导客人入内、入座或享用物品时，常在「〜てください」前加上「どうぞ」以示礼貌热忱。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:c18ebc4fa69aca66",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:inference:darou",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:kara",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:topic:wa",
+                  "word:jmdict:1004500:こちら:jmdict:1004500:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1343460:あつい:jmdict:1343460:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1554370:すずしい:jmdict:1554370:sense:1",
+                  "word:jmdict:1556370:たとえば:jmdict:1556370:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "どうぞ",
+                "あまり",
+                "全然",
+                "例えば"
+              ],
+              "option_notes": {
+                "どうぞ": "配合「〜てください」礼貌地引导客人进入凉爽的房间，“请进这边凉快的屋里吧”。",
+                "あまり": "需搭配否定谓语，不能与请求句「入ってください」连用。",
+                "全然": "不能修饰礼貌劝请句「部屋へ入ってください」。",
+                "例えば": "表示“例如”，不符合招呼来客进屋避暑的语境。"
+              }
             }
           ],
           "vocab_recall": [

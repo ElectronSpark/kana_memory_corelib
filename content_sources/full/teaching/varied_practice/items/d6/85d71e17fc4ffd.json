@@ -483,6 +483,57 @@
               },
               "hint": "不，已经不在意了（用「〜ている」否定）。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "テストの失敗をずっと（　）います。",
+              "task": "补全句子：一直把考试失误放在心上（用本课表达）。",
+              "answer": "気にして",
+              "input_mode": "choice",
+              "feedback": "テストの失敗をずっと気にしています。\n一直把考试失误放在心上。\n「気にする」变为て形「気にして」接「います」，表达持续挂心、介意某事。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:d55d9c409f9af5fc",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masu",
+                  "word:jmdict:1006380:ずっと:jmdict:1006380:sense:1",
+                  "word:jmdict:1079760:テスト:jmdict:1079760:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1221520:き:jmdict:1221520:sense:1",
+                  "word:jmdict:1260720:げんき:jmdict:1260720:sense:1",
+                  "word:jmdict:1320140:しっぱい:jmdict:1320140:sense:1",
+                  "word:jmdict:1530970:むり:jmdict:1530970:sense:1",
+                  "word:jmdict:1591990:きをつける:jmdict:1591990:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "気にして",
+                "気をつけて",
+                "無理して",
+                "元気にして"
+              ],
+              "accepted_answers": [
+                "気にして",
+                "きにして"
+              ],
+              "option_notes": {
+                "気にして": "接上后面的「います」构成「気にしています」，正表示一直把失误放在心上、很介意。",
+                "気をつけて": "表示小心注意安全或身体，对象用助词「に」，不与「失敗を」搭配。",
+                "無理して": "表示勉强硬撑，不能接宾语「失敗を」。",
+                "元気にして": "表示过得精神健康，与“介意考试失误”语义相反且不接「失敗を」。"
+              }
             }
           ],
           "grammar_reorder": [

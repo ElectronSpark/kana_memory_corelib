@@ -311,6 +311,246 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：スーパーまで歩いて行きますか。\nB：今日は水や肉をたくさん買うから、車で行くと（　）ですよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "楽",
+              "input_mode": "choice",
+              "feedback": "A：スーパーまで歩いて行きますか。\nB：今日は水や肉をたくさん買うから、車で行くと楽ですよ。\nA：要走路去超市吗？\nB：今天要买很多水和肉，开车去会很轻松哦。\nな形容词「楽」（らく）表示省力、轻松、舒服。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:f5dcc70c831defde",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conditional:to",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_de:means",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1226960:ぎゃく:jmdict:1226960:sense:1",
+                  "word:jmdict:1323080:くるま:jmdict:1323080:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1587610:いや:jmdict:1587610:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 41,
+                    "end": 44,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "楽",
+                "逆",
+                "別",
+                "嫌"
+              ],
+              "option_notes": {
+                "楽": "要买很多水和肉等重物时，开车去会很“轻松、省力”。",
+                "逆": "“相反”不表示开车搬运重物带来的便利与轻松。",
+                "別": "“别的、另外”放在「車で行くと別ですよ」中语义不通。",
+                "嫌": "“讨厌”与前句特意说明要买很多东西、建议开车的逻辑矛盾。"
+              }
+            },
+            {
+              "prompt": "新しい家が会社のすぐ近くになって、毎日の生活がとても（　）になりました。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "楽",
+              "input_mode": "choice",
+              "feedback": "新しい家が会社のすぐ近くになって、毎日の生活がとても楽になりました。\n新家离公司特别近，每天的生活变得轻松多了。\n「生活が楽になる」表示生活变得轻松、舒适。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:5a22e4444ef4f624",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1226960:ぎゃく:jmdict:1226960:sense:1",
+                  "word:jmdict:1242160:ちかく:jmdict:1242160:sense:1",
+                  "word:jmdict:1244470:にがて:jmdict:1244470:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1378860:せいかつ:jmdict:1378860:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1530970:むり:jmdict:1530970:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "楽",
+                "無理",
+                "苦手",
+                "逆"
+              ],
+              "option_notes": {
+                "楽": "新家搬到公司紧邻处，省去奔波，每天的生活变得非常“轻松”。",
+                "無理": "“勉强、做不到”是消极词，不合住到公司附近带来的便利变化。",
+                "苦手": "“不擅长”用于描述能力短板，不能说「生活が苦手になりました」。",
+                "逆": "“相反”无法概括搬到公司附近后日常起居变省心的感受。"
+              }
+            },
+            {
+              "prompt": "A：さっきは体が痛いと言っていましたが、もう大丈夫ですか。\nB：はい、水を飲んで少し寝たら、体がとても（　）になりました。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "楽",
+              "input_mode": "choice",
+              "feedback": "A：さっきは体が痛いと言っていましたが、もう大丈夫ですか。\nB：はい、水を飲んで少し寝たら、体がとても楽になりました。\nA：你刚才说身上疼，现在没事了吗？\nB：嗯，喝了水稍微睡了一觉后，身体舒服多了。\n「体が楽になる」表示身体感到舒服、轻松。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:85c3733fb175e0e6",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:conditional:tara",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:quotation:to",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1409140:からだ:jmdict:1409140:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1487660:ひつよう:jmdict:1487660:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 51,
+                    "end": 54,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "楽",
+                "簡単",
+                "必要",
+                "大変"
+              ],
+              "option_notes": {
+                "楽": "「体が楽になる」是固定搭配，表示疼痛或不适缓解后“身体舒服多了”。",
+                "簡単": "“简单”形容题目或做法容易，不能形容身体恢复舒服。",
+                "必要": "“必要”不能表达休息后疼痛减轻的状态。",
+                "大変": "“糟糕、难受”与前文回答「はい」（没事了）矛盾。"
+              }
+            },
+            {
+              "prompt": "大きい物を持って駅まで歩くのは大変なので、車で行きました。本当に（　）でした。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "楽",
+              "input_mode": "choice",
+              "feedback": "大きい物を持って駅まで歩くのは大変なので、車で行きました。本当に楽でした。\n拿着大件物品走到车站太辛苦了，所以我坐车去了，真的很轻松。\nな形容词「楽」表示身体或精神上轻松、不费力。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:2fe2d843ca8a1b7a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:copula:past",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_de:means",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_o:object",
+                  "grammar:reason:node",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1244470:にがて:jmdict:1244470:sense:1",
+                  "word:jmdict:1315720:もつ:jmdict:1315720:sense:1",
+                  "word:jmdict:1323080:くるま:jmdict:1323080:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1530970:むり:jmdict:1530970:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1587610:いや:jmdict:1587610:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 32,
+                    "end": 35,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "楽",
+                "苦手",
+                "無理",
+                "嫌"
+              ],
+              "option_notes": {
+                "楽": "因为拿着大件东西走路太辛苦而改坐汽车前往，结果自然是“非常轻松省力”。",
+                "苦手": "表示“不擅长”，不能用来评价改坐汽车后省力舒适的感受。",
+                "無理": "表示“办不到、勉强”，与已经顺利坐车前往的事实矛盾。",
+                "嫌": "表示“讨厌”，不符合为避开步行劳累而坐车后感到省心的语境。"
+              }
             }
           ],
           "vocab_meaning": [

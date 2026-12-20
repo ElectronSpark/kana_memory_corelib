@@ -1751,6 +1751,121 @@
                 "reviewed": true,
                 "scenario_id": "daily_life"
               }
+            },
+            {
+              "prompt": "今日は海が冷たくて危険だったので、近くの広い（　）に行って千メートル泳ぎました。",
+              "task": "文脈で選ぶ",
+              "answer": "プール",
+              "input_mode": "choice",
+              "feedback": "今日は海が冷たくて危険だったので、近くの広いプールに行って千メートル泳ぎました。\n海里危险时改去游一千米的专门场所是「プール」（游泳池）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:ff7c725cdfdbfa5c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na_negative_past",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:reason:node",
+                  "grammar:sequence:te",
+                  "grammar:te_form:iku_exception",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1132570:メートル:jmdict:1132570:sense:1",
+                  "word:jmdict:1145310:レストラン:jmdict:1145310:sense:1",
+                  "word:jmdict:1174340:およぐ:jmdict:1174340:sense:1",
+                  "word:jmdict:1201190:うみ:jmdict:1201190:sense:1",
+                  "word:jmdict:1218560:きけん:jmdict:1218560:sense:1",
+                  "word:jmdict:1242160:ちかく:jmdict:1242160:sense:1",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1388740:せん:jmdict:1388740:sense:1",
+                  "word:jmdict:1556730:つめたい:jmdict:1556730:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "ホテル",
+                "プール",
+                "レストラン",
+                "スーパー"
+              ],
+              "option_notes": {
+                "ホテル": "酒店是住宿场所，不能直接说“因为海里危险就去酒店游了一千米”。",
+                "プール": "游泳池，海水太冷有危险时改去附近的宽敞泳池游一千米，最贴合语境。",
+                "レストラン": "西餐厅是用餐的地方，不能在里面游泳。",
+                "スーパー": "超市是买东西的场所，不能用来游泳。"
+              }
+            },
+            {
+              "prompt": "この（　）は水が少し深いので、小さい子供は一人で入って泳いではいけません。",
+              "task": "文脈で選ぶ",
+              "answer": "プール",
+              "input_mode": "choice",
+              "feedback": "このプールは水が少し深いので、小さい子供は一人で入って泳いではいけません。\n有水深且供人下水游泳的设施是「プール」（游泳池）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:be9f960c2718b04d",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:prohibition:te_wa",
+                  "grammar:reason:node",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:topic:wa",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1145310:レストラン:jmdict:1145310:sense:1",
+                  "word:jmdict:1174340:およぐ:jmdict:1174340:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1362640:ふかい:jmdict:1362640:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "ホテル",
+                "レストラン",
+                "スーパー",
+                "プール"
+              ],
+              "option_notes": {
+                "ホテル": "酒店建筑不会描述为“水有点深，小孩子不能独自进去游泳”。",
+                "レストラン": "餐厅里没有深水供人进去游泳。",
+                "スーパー": "超市是购物场所，不存在水深禁止小孩独自下水游泳的情况。",
+                "プール": "游泳池，因池水较深而禁止小孩独自下水游泳，语境唯一对应。"
+              }
             }
           ],
           "reading_comprehension": [

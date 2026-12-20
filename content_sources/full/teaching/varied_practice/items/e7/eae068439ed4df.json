@@ -978,6 +978,253 @@
                 "reviewed": true,
                 "scenario_id": "asking_way"
               }
+            },
+            {
+              "prompt": "A：すみません、この（　）に水やパンを売っている店はありますか。\nB：ええ、駅のすぐ前に大きなスーパーがありますよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "近く",
+              "input_mode": "choice",
+              "feedback": "A：すみません、この近くに水やパンを売っている店はありますか。\nB：ええ、駅のすぐ前に大きなスーパーがありますよ。\nA：劳驾，这附近有卖水和面包的店吗？\nB：有，车站正前方就有一家大超市哦。\n名词「近く」接在指示词后构成「この近く」（这附近）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:c2b4613b172319d7",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1215230:あいだ:jmdict:1215230:sense:1",
+                  "word:jmdict:1293810:さいご:jmdict:1293810:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1382370:むかし:jmdict:1382370:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1412890:おおきな:jmdict:1412890:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1473950:うる:jmdict:1473950:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "近く",
+                "間",
+                "昔",
+                "最後"
+              ],
+              "option_notes": {
+                "近く": "「この近くに〜はありますか」是问路高频句，意为“这附近有……吗？”。",
+                "間": "「この間に」多偏指时间段“前阵子”，不能用于向路人打听周边商店。",
+                "昔": "「この昔に」搭配不成立。",
+                "最後": "“最后”不表示当前所在地的周边范围。"
+              }
+            },
+            {
+              "prompt": "会社のすぐ（　）に家があるから、毎日電車に乗らずに歩いて五分で仕事へ行けます。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "近く",
+              "input_mode": "choice",
+              "feedback": "会社のすぐ近くに家があるから、毎日電車に乗らずに歩いて五分で仕事へ行けます。\n因为家就在公司附近，每天不用坐电车，走五分钟就能去上班。\n「〜の近く」（……的附近）前常加「すぐ」强调“就在紧挨着的附近”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:94b90b637645e9a5",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:existence:aru_iru",
+                  "grammar:negative:zu_ni",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:reason:kara",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1215230:あいだ:jmdict:1215230:sense:1",
+                  "word:jmdict:1268060:ご:jmdict:1268060:sense:1",
+                  "word:jmdict:1293810:さいご:jmdict:1293810:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1382370:むかし:jmdict:1382370:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1502840:ふん:jmdict:1502840:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "近く",
+                "間",
+                "昔",
+                "最後"
+              ],
+              "option_notes": {
+                "近く": "「会社のすぐ近くに」意为“就在公司紧邻的附近”，所以不用坐电车、走五分钟就能上班。",
+                "間": "「会社のすぐ間に」缺少第二个参照地点，语法与语义均不成立。",
+                "昔": "“从前”是时间名词，不能表示房屋的位置。",
+                "最後": "“最后”不能接「すぐ〜に家がある」表示离公司五分钟路程。"
+              }
+            },
+            {
+              "prompt": "A：今日、仕事であなたの大学の（　）まで来たんだけど、少し会える？\nB：本当？今から休みだから、すぐ外へ行くよ！",
+              "task": "选出最合乎语境的一项。",
+              "answer": "近く",
+              "input_mode": "choice",
+              "feedback": "A：今日、仕事であなたの大学の近くまで来たんだけど、少し会える？\nB：本当？今から休みだから、すぐ外へ行くよ！\nA：我今天因为工作来到你们大学附近了，能见一小会儿吗？\nB：真的吗？我现在正好开始休息，马上到外面去！\n「〜の近くまで来る」表示“来到……附近”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:4b7b6a234c83c528",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:contrast:kedo",
+                  "grammar:conversation:yo",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_de:means",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:reason:kara",
+                  "grammar:verb:ta",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1215230:あいだ:jmdict:1215230:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1293990:さいしょ:jmdict:1293990:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1382370:むかし:jmdict:1382370:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "近く",
+                "間",
+                "最初",
+                "昔"
+              ],
+              "option_notes": {
+                "近く": "因工作来到对方“大学附近”，顺便问能不能见一面，日常交际非常自然。",
+                "間": "单独一个名词「大学の間まで来た」不能指来到大学周边。",
+                "最初": "“最初”表示顺序或时间起点，不能作移动终点「〜まで来た」。",
+                "昔": "“从前”不能接在「大学の」后作空间到达点。"
+              }
+            },
+            {
+              "prompt": "会社の（　）に安いパンの店があるから、よく歩いてその店へ行きます。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "近く",
+              "input_mode": "choice",
+              "feedback": "会社の近くに安いパンの店があるから、よく歩いてその店へ行きます。\n因为公司附近有一家便宜的面包店，所以我经常走路去那家店。\n名词「近く」表示“附近”，常以「Nの近くに」的形式说明某地点周边的事物。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:1eef205a9fb8d1bc",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:kara",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:verb:masu",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:yasui:inexpensive"
+                ],
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "近く",
+                "意味",
+                "名前",
+                "時間"
+              ],
+              "option_notes": {
+                "近く": "「会社の近くに」表示“在公司附近”，与后半句“经常步行去那家店”完全吻合。",
+                "意味": "“意思、含义”不是空间位置，不能说“在公司的意思里有店”。",
+                "名前": "“名字”不能表示店铺所在的地理位置。",
+                "時間": "“时间”不是地点名词，无法搭配存在句「〜に店がある」及步行前往的语境。"
+              }
             }
           ],
           "vocab_recall": [

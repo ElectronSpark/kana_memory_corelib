@@ -672,6 +672,108 @@
                 "reviewed": true,
                 "scenario_id": "train_station"
               }
+            },
+            {
+              "prompt": "電車は人が多いですから、いつも（　）。",
+              "task": "补全句子：因为电车上人很多，所以总是戴口罩（注意日语“戴口罩”的固定动词）。",
+              "answer": "マスクをします",
+              "input_mode": "choice",
+              "feedback": "電車は人が多いですから、いつもマスクをします。\n因为电车上人多，所以总是戴口罩。\n日语表达“戴口罩”固定用「マスクをする」（摘下口罩则用「マスクを外す」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:8a8d242bbb8cc6a3",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1407460:おおい:jmdict:1407460:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1607260:はく:jmdict:1607260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "マスクをします",
+                "マスクを着ます",
+                "マスクを履きます",
+                "マスクに入ります"
+              ],
+              "option_notes": {
+                "マスクをします": "口罩属于随身佩戴的小配件，日语固定用「マスクをする／します」表示戴口罩。",
+                "マスクを着ます": "「着る」用于穿衣服，不能用于戴口罩。",
+                "マスクを履きます": "「履く」用于穿鞋袜裤裙，不能用于戴口罩。",
+                "マスクに入ります": "语义和搭配均不成立。"
+              }
+            },
+            {
+              "prompt": "A：風邪ですか。\nB：はい、病院へ行く前に（　）。",
+              "task": "补全对话：去医院看感冒之前，先戴上口罩。",
+              "answer": "マスクをします",
+              "input_mode": "choice",
+              "feedback": "A：風邪ですか。\nB：はい、病院へ行く前にマスクをします。\n戴口罩在日语中一律用「マスクをする」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:762a8134dd870270",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:sequence:mae",
+                  "grammar:verb:masu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1390930:あらう:jmdict:1390930:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1583720:かぜ:jmdict:1583720:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "マスクをします",
+                "マスクを着ます",
+                "マスクを洗います",
+                "マスクを飲みます"
+              ],
+              "option_notes": {
+                "マスクをします": "因感冒去医院前把口罩戴好，用固定搭配「マスクをします」。",
+                "マスクを着ます": "口罩不用穿衣动词「着る」。",
+                "マスクを洗います": "去医院前需要的是戴上口罩防护，而不是“洗口罩”。",
+                "マスクを飲みます": "「飲む」是饮用或服药动词，不能搭配口罩。"
+              }
             }
           ]
         },

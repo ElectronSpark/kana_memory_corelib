@@ -1128,6 +1128,239 @@
                 "reviewed": true,
                 "scenario_id": "late_case_call"
               }
+            },
+            {
+              "prompt": "A：明日、仕事で行けない（　）は、どうすればいいですか。\nB：すぐ私に言ってください。予定は別の日にできますから。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "場合",
+              "input_mode": "choice",
+              "feedback": "A：明日、仕事で行けない場合は、どうすればいいですか。\nB：すぐ私に言ってください。予定は別の日にできますから。\nA：明天万一因为工作去不了的话，该怎么办好呢？\nB：请马上告诉我，安排可以改到别的一天。\n「〜場合は」表示假设某种情况发生时（“如果……的话、在……情况下”），注意勿与表示地点的「場所」混淆。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:e55f78f331c6e36a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:i",
+                  "grammar:conditional:ba",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:relative:verb_noun",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1536010:もんだい:jmdict:1536010:sense:1",
+                  "word:jmdict:1543240:よてい:jmdict:1543240:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "場合",
+                "場所",
+                "時間",
+                "問題"
+              ],
+              "option_notes": {
+                "場合": "「行けない場合は」表示假设出现“去不了的情况时”，该如何应对。",
+                "場所": "“地方、地点”（假朋友辨析：日语「場所」指空间地点，不表假设情况）。",
+                "時間": "“去不了的时间”不如「場合は」自然表达应急条件“万一去不了的话”。",
+                "問題": "「行けない問題は、どうすればいいですか」不用于日常事先确认万一缺席怎么办。"
+              }
+            },
+            {
+              "prompt": "日本語の言葉の意味が分からない（　）は、すぐ先生に聞いてください。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "場合",
+              "input_mode": "choice",
+              "feedback": "日本語の言葉の意味が分からない場合は、すぐ先生に聞いてください。\n如果有不明白日语词义的情况，请马上问老师。\n动词普通体后接「場合は」常用于说明规则或应对办法。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:45bdb4073245ad14",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:relative:verb_noun",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1215810:かんけい:jmdict:1215810:sense:1",
+                  "word:jmdict:1264540:ことば:jmdict:1264540:sense:2",
+                  "word:jmdict:1316300:じだい:jmdict:1316300:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1591110:きく:jmdict:1591110:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "場合",
+                "場所",
+                "時代",
+                "関係"
+              ],
+              "option_notes": {
+                "場合": "「意味が分からない場合は」表示“遇到不懂词义的情况时”，请马上问老师。",
+                "場所": "“不懂词义的地点”语义不通。",
+                "時代": "“时代”指历史时期，不能表示日常学习中遇到不懂词义的时候。",
+                "関係": "“关系”在此不能引导条件说明。"
+              }
+            },
+            {
+              "prompt": "A：スーパーで水もたくさん買いますか。\nB：ええ、たくさん買う（　）は歩いて帰るのが大変だから、車で行きます。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "場合",
+              "input_mode": "choice",
+              "feedback": "A：スーパーで水もたくさん買いますか。\nB：ええ、たくさん買う場合は歩いて帰るのが大変だから、車で行きます。\nA：在超市也要买很多水吗？\nB：嗯，如果要买很多的话，走着回去太费劲了，所以开车去。\n「〜場合は」可根据具体情境灵活译为“……的时候、如果……的话”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:0956fa3948339921",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_de:location",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:plain:copula",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1323080:くるま:jmdict:1323080:sense:1",
+                  "word:jmdict:1329000:しゅみ:jmdict:1329000:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 31,
+                    "end": 34,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "場合",
+                "場所",
+                "趣味",
+                "意味"
+              ],
+              "option_notes": {
+                "場合": "「たくさん買う場合は」意为“要买很多东西的时候”，走路拿回家太吃力所以开车去。",
+                "場所": "“买很多的地点”无法与“走路回去太累所以开车去”构成条件逻辑。",
+                "趣味": "“爱好”与购物量大时选择开车毫无关系。",
+                "意味": "“意思”不能接在「たくさん買う」后表假设情形。"
+              }
+            },
+            {
+              "prompt": "仕事の予定が変わった（　）は、会社の皆に言ってください。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "場合",
+              "input_mode": "choice",
+              "feedback": "仕事の予定が変わった場合は、会社の皆に言ってください。\n如果工作的预定安排有变，请告诉公司的各位。\n「Vた／Vる＋場合は」用于假设某种情况发生并说明届时应采取的行动。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:b8dda7fa859c93af",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:relative:verb_noun",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1510790:かわる:jmdict:1510790:sense:1",
+                  "word:jmdict:1543240:よてい:jmdict:1543240:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "場合",
+                "写真",
+                "家族",
+                "電車"
+              ],
+              "option_notes": {
+                "場合": "「予定が変わった場合は」表示“如果遇到日程变动的情况”，引出应对措施。",
+                "写真": "“照片”接在「予定が変わった」后语义不通，也不符合通知公司全员的语境。",
+                "家族": "“家人”不能受「仕事の予定が変わった」修饰来充当条件主题。",
+                "電車": "“电车”无法表示假设条件“……的时候／情况下”。"
+              }
             }
           ],
           "vocab_reading": [

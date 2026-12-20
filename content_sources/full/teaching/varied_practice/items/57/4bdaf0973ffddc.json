@@ -2711,6 +2711,87 @@
               "accepted_answers": [
                 "あり"
               ]
+            },
+            {
+              "prompt": "A：それは（　）？\nB：あ、これ！",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "ある",
+              "input_mode": "choice",
+              "feedback": "A：それはある？\nB：あ、これ！\nA：那个有吗？ B：啊，就是这个！——表示无生命物品“有、存在”用动词「ある」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:e86a9b5671e89b1c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:topic:wa",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "ある",
+                "帰る",
+                "行く",
+                "来る"
+              ],
+              "option_notes": {
+                "ある": "询问朋友手头“有那样东西吗？”（「それはある？」），与对方找出物品回应「あ、これ！」严密呼应。",
+                "帰る": "意为“回家、回去”，指人的移动，不能以物品「それ」为主体且与「あ、これ！」不符。",
+                "行く": "意为“去”，不能用于询问手头有没有某件物品。",
+                "来る": "意为“来”，与确认物品在不在手头的问答语境不合。"
+              }
+            },
+            {
+              "prompt": "A：それもそこ？\nB：あ、それも（　）！",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "ある",
+              "input_mode": "choice",
+              "feedback": "A：それもそこ？\nB：あ、それもある！\nA：那件也在那里吗？ B：啊，那件也有！——朋友间清点物品确认存在时使用「ある」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:5ae9863cb0a3a7bb",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_mo:additive",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "ある",
+                "飲む",
+                "食べる",
+                "読む"
+              ],
+              "option_notes": {
+                "ある": "确认对方手边那件物品也在、也有时，用表示物体存在的「ある」。",
+                "飲む": "他动词“喝”，与前句确认物品在不在那里的提问「それもそこ？」无关。",
+                "食べる": "他动词“吃”，不能承接位置确认句来回答物品存在。",
+                "読む": "他动词“读”，不表示物品存在于此。"
+              }
             }
           ],
           "vocab_recall": [

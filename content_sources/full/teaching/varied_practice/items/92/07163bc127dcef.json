@@ -298,6 +298,187 @@
                 "reviewed": true,
                 "scenario_id": "rescue_mountain"
               }
+            },
+            {
+              "prompt": "A：夜、外にいた猫は大丈夫でしたか。\nB：はい、すぐ家に入れて水を飲ませたら、（　）よ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "助かりました",
+              "input_mode": "choice",
+              "feedback": "A：夜、外にいた猫は大丈夫でしたか。\nB：はい、すぐ家に入れて水を飲ませたら、助かりましたよ。\nA：夜里待在外面的那只猫没事吧？\nB：嗯，马上抱进家里喂了水之后得救了哦。\n五段自动词「助かる」表示人或动物脱离危险而“获救、得救”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:9d66ba50bd31bf58",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:causative:form",
+                  "grammar:conditional:tara",
+                  "grammar:conversation:yo",
+                  "grammar:copula:past",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1307500:はじまる:jmdict:1307500:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1467640:ねこ:jmdict:1467640:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1",
+                  "word:jmdict:1591420:きまる:jmdict:1591420:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 39,
+                    "end": 42,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "助かりました",
+                "始まりました",
+                "決まりました",
+                "終わりました"
+              ],
+              "option_notes": {
+                "助かりました": "夜里在外的猫咪被抱进屋喂水后“得救了”。",
+                "始まりました": "“开始了”不能以获救的猫为主语回应是否平安。",
+                "決まりました": "“定下来了”不能表达处于危险中的猫脱离险境。",
+                "終わりました": "若说“结束了”与前面肯定的「はい」（没事了）相悖。"
+              }
+            },
+            {
+              "prompt": "映画の最後は本当に怖かったですが、子供も犬も皆（　）から良かったです。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "助かった",
+              "input_mode": "choice",
+              "feedback": "映画の最後は本当に怖かったですが、子供も犬も皆助かったから良かったです。\n电影的最后真的很吓人，不过孩子和狗全都得救了，真是太好了。\n获救的主体用助词「が」（此处由「も」覆盖），「皆助かった」即“大家都得救了”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:43c2d3de6eac8a65",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1293810:さいご:jmdict:1293810:sense:1",
+                  "word:jmdict:1307500:はじまる:jmdict:1307500:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1510790:かわる:jmdict:1510790:sense:1",
+                  "word:jmdict:1591420:きまる:jmdict:1591420:sense:1",
+                  "word:jmdict:1593480:こわい:jmdict:1593480:sense:1",
+                  "word:jmdict:1605820:よい:jmdict:1605820:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "助かった",
+                "始まった",
+                "決まった",
+                "変わった"
+              ],
+              "option_notes": {
+                "助かった": "电影结局虽然惊险可怕，但孩子和狗全都“获救了”，所以令人欣慰（「良かったです」）。",
+                "始まった": "「映画の最後」是结尾，且「子供も犬も皆始まった」语法不通。",
+                "決まった": "“孩子和狗都定下来了”不符合惊险电影转危为安的结局。",
+                "変わった": "“孩子和狗都变了”无法与前面的惊险恐怖形成“太好了”的获救转折。"
+              }
+            },
+            {
+              "prompt": "A：水に入って出られなかった犬は、大丈夫ですか。\nB：人がすぐ水から出したので、（　）そうですよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "助かった",
+              "input_mode": "choice",
+              "feedback": "A：水に入って出られなかった犬は、大丈夫ですか。\nB：人がすぐ水から出したので、助かったそうですよ。\nA：掉进水里出不来的那只狗没事吗？\nB：因为有人马上把它从水里救了出来，听说得救了哦。\n「助かったそうです」是传闻表达，意为“听说获救了”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:832b7b5dcdcfb9a0",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:adjective:na",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:evidence:sou_hearsay",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:reason:node",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:topic:wa",
+                  "grammar:verb:nakatta",
+                  "grammar:verb:ta",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1307500:はじまる:jmdict:1307500:sense:1",
+                  "word:jmdict:1338180:だす:jmdict:1338180:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1",
+                  "word:jmdict:1591420:きまる:jmdict:1591420:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 40,
+                    "end": 43,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "助かった",
+                "始まった",
+                "決まった",
+                "終わった"
+              ],
+              "option_notes": {
+                "助かった": "落水出不来的狗被人及时救出水面，因此听说“得救了”。",
+                "始まった": "“开始了”不能描述落水被救出的狗的结果。",
+                "決まった": "“定下来了”不用于生命获救。",
+                "終わった": "“结束了”不能表示被及时从水中救出而脱离危险。"
+              }
             }
           ],
           "vocab_meaning": [

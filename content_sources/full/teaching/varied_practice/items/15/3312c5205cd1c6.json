@@ -1826,6 +1826,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "先生は子供に日本語を（　）。",
+              "task": "补全句子：老师让孩子们开口说了日语（用「話す」的使役形礼貌过去式）。",
+              "answer": "話させました",
+              "input_mode": "choice",
+              "feedback": "先生は子供に日本語を話させました。\n老师让孩子们说了日语。\n五段动词「話す」变使役形为「話させる」，礼貌过去式「話させました」表示促使动作主体「子供」说话。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:423ad465d058a57c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "話させました",
+                "話せました",
+                "話されました",
+                "話しました"
+              ],
+              "option_notes": {
+                "話させました": "五段动词「話す」把词尾「す」变为あ段「さ」再接「せる」，礼貌过去形「話させました」表示“让……说”。",
+                "話せました": "这是可能形「話せる」的过去式（“能说了”），不是让别人开口说的使役形。",
+                "話されました": "这是受身/尊敬形式，不搭配「先生は子供に日本語を〜」的使役结构。",
+                "話しました": "这是老师自己说日语的一般过去式，没有表达“让孩子说”的使役义。"
+              }
             }
           ],
           "grammar_reorder": [

@@ -416,6 +416,98 @@
                 "reviewed": true,
                 "scenario_id": "trouble_apology"
               }
+            },
+            {
+              "prompt": "お客様、お待たせして大変（　）。",
+              "task": "补全句子：在接待场合让客人久等了，郑重向客人致歉“非常抱歉”。",
+              "answer": "申し訳ございません",
+              "input_mode": "choice",
+              "feedback": "お客様、お待たせして大変申し訳ございません。\n客人，让您久等了，实在非常抱歉。\n对客户、上司或在正式服务场合郑重致歉时使用「申し訳ございません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:db820608c1b23b16",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:expression:jaane",
+                  "grammar:expression:omatase_shimashita",
+                  "grammar:expression:oyasumi",
+                  "grammar:expression:tondemonai",
+                  "grammar:sequence:te",
+                  "word:jmdict:1001770:おきゃくさま:jmdict:1001770:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "申し訳ございません",
+                "おやすみ",
+                "じゃあね",
+                "とんでもないです"
+              ],
+              "option_notes": {
+                "申し訳ございません": "面对客人（「お客様」）或正式工作场合发生延误时，用「大変申し訳ございません」郑重致歉。",
+                "おやすみ": "是家人朋友间的随意道晚安，完全不合正式接待语境。",
+                "じゃあね": "是朋友之间的随意道别“拜拜”。",
+                "とんでもないです": "用于谦虚回应感谢或夸奖（“哪里哪里”），不是致歉用语。"
+              }
+            },
+            {
+              "prompt": "A：まだ資料が来ませんよ。\nB：連絡が遅れて、本当に（　）。",
+              "task": "补全对话：工作上联络迟了导致资料未及时送达，郑重道歉“真的非常抱歉”。",
+              "answer": "申し訳ございません",
+              "input_mode": "choice",
+              "feedback": "A：まだ資料が来ませんよ。\nB：連絡が遅れて、本当に申し訳ございません。\n公务与正式场合为迟到、延误或差错道歉时使用「申し訳ございません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:cc732d2326327a86",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:expression:odaiji_ni",
+                  "grammar:expression:okagesama_de",
+                  "grammar:particle_ga:subject",
+                  "grammar:sequence:te",
+                  "grammar:verb:masen",
+                  "word:jmdict:1312820:しりょう:jmdict:1312820:sense:1",
+                  "word:jmdict:1413940:だいじ:jmdict:1413940:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1559900:れんらく:jmdict:1559900:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "申し訳ございません",
+                "おかげさまで",
+                "お大事に",
+                "いいですね"
+              ],
+              "option_notes": {
+                "申し訳ございません": "工作中联络滞后给对方添了麻烦，配合「本当に」郑重致歉说「申し訳ございません」。",
+                "おかげさまで": "表示“托您的福”，用于汇报好消息，不能用于工作失误致歉。",
+                "お大事に": "是对病人说的“请多保重”。",
+                "いいですね": "表示称赞或赞同，在对方催问资料时使用严重失礼。"
+              }
             }
           ]
         },

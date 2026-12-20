@@ -817,6 +817,69 @@
                 "reviewed": true,
                 "scenario_id": "clothes_shopping"
               }
+            },
+            {
+              "prompt": "A：この新しい携帯は、全部同じですか。\nB：いいえ、仕事でよく使う物とか子供が使う簡単な物とか、いろいろな（　）がありますよ。",
+              "task": "文脈で選ぶ",
+              "answer": "タイプ",
+              "input_mode": "choice",
+              "feedback": "A：この新しい携帯は、全部同じですか。\nB：いいえ、仕事でよく使う物とか子供が使う簡単な物とか、いろいろなタイプがありますよ。\nA：这款新手机全都一样吗？ B：不，有工作常使用的款式、孩子用的简易款式等，有各种各样的类型哦。——按用途、特点划分的款式或类型用「タイプ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:d5172cfa4d5d731c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:listing:toka",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1222840:きせつ:jmdict:1222840:sense:1",
+                  "word:jmdict:1250680:けいたい:jmdict:1250680:sense:2",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1550140:りゆう:jmdict:1550140:sense:1",
+                  "word:jmdict:1582200:とちゅう:jmdict:1582200:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1587850:いろいろ:jmdict:1587850:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 53,
+                    "end": 56,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "季節",
+                "途中",
+                "理由",
+                "タイプ"
+              ],
+              "option_notes": {
+                "季節": "表示“季节”，手机没有“各种各样的季节”这一分类。",
+                "途中": "表示“途中、半路上”，不能用来概括不同用途的手机款式种类。",
+                "理由": "表示“理由”，前文列举的是办公款、儿童简易款等具体机型类别而非理由。",
+                "タイプ": "表示“类型、款式种类”，承接办公用、儿童用等不同机型种类，语义严密。"
+              }
             }
           ],
           "vocab_audio_meaning": [

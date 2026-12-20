@@ -712,6 +712,264 @@
                 "reading_safe": false,
                 "accent_safe": false
               }
+            },
+            {
+              "prompt": "A：この店のご飯、本当においしかったです！明日も（　）来ますね。\nB：ありがとう！明日も朝からいますよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "また",
+              "input_mode": "choice",
+              "feedback": "A：この店のご飯、本当においしかったです！明日もまた来ますね。\nB：ありがとう！明日も朝からいますよ。\nA：这家店的饭真的太好吃了！我明天还会再来哦。 B：谢谢！明天我也是从早上起就在店里哦。——表示将来再次光顾或再做某事用「また＋动词」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:836d0681660f1604",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 24,
+                    "end": 27,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "また",
+                "まだ",
+                "全然",
+                "いくら"
+              ],
+              "option_notes": {
+                "また": "吃完觉得非常满意，约定将来再次光临：“明天也会再来哦”（「明日もまた来ますね」）。",
+                "まだ": "意为“尚未、仍然”，不能与「明日も…来ますね」搭配表达“明天再来一次”。",
+                "全然": "需接否定，不能修饰肯定的「来ますね」。",
+                "いくら": "疑问词“多少钱”，放入此处不成立。"
+              }
+            },
+            {
+              "prompt": "昨日あの映画を見ました。本当に面白かったです。今日も（　）見ますよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "また",
+              "input_mode": "choice",
+              "feedback": "昨日あの映画を見ました。本当に面白かったです。今日もまた見ますよ。\n昨天看了那部电影，真的很有意思，今天还要再看一遍哦。——同一动作重复发生第二次及以上时用「また」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:d781f31a330e0368",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "まだ",
+                "また",
+                "全然",
+                "どう"
+              ],
+              "option_notes": {
+                "まだ": "昨天已经看完过一遍，今天是要“再看一遍”，应填「また」而非持续未完的「まだ」。",
+                "また": "昨天看过了，因为很有趣，今天“又、再”看一次（「今日もまた見ます」）。",
+                "全然": "不能修饰肯定句「見ますよ」。",
+                "どう": "疑问副词“怎么”，不能用于感叹陈述句「今日も…見ますよ」。"
+              }
+            },
+            {
+              "prompt": "もう夜の十時ですね。今からうちに帰ります。この話は明日（　）しますね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "また",
+              "input_mode": "choice",
+              "feedback": "もう夜の十時ですね。今からうちに帰ります。この話は明日またしますね。\n已经晚上十点了呢，我现在要回家了，这件事明天再聊吧。——暂时告一段落、约定下次继续时常说「明日また〜します」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:51fe36c46e0b6a8a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1579840:じゅう:jmdict:1579840:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "全然",
+                "まだ",
+                "また",
+                "いくら"
+              ],
+              "option_notes": {
+                "全然": "不能搭配肯定式「しますね」。",
+                "まだ": "现在要先回家结束谈话，留到明天“下次再聊”，不是“还在聊”。",
+                "また": "太晚要先回家，约定“这个话题明天再聊吧”（「明日またしますね」）。",
+                "いくら": "询问价格的词，与改天再谈无关。"
+              }
+            },
+            {
+              "prompt": "今日はもう帰ります。（　）明日、学校に来ます。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "また",
+              "input_mode": "choice",
+              "feedback": "今日はもう帰ります。また明日、学校に来ます。\n今天我已经要回去了，明天再来学校。——「また」表示相同动作再次发生或告别时约定“下次再……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:339b36ef9f70ca0d",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "また",
+                "まだ",
+                "もう",
+                "ちょっと"
+              ],
+              "option_notes": {
+                "また": "告别时说“今天先回去了，明天再来学校”，用「また」表示“再、下次再”（「また明日」）。",
+                "まだ": "意为“尚未、仍然”，不能说「まだ明日、学校に来ます」。",
+                "もう": "意为“已经”，与未来时间「明日、学校に来ます」冲突。",
+                "ちょっと": "意为“稍微、一点儿”，不能放在「明日」前面表达“明天再来”。"
+              }
+            },
+            {
+              "prompt": "昨日もこの店に来ました。今日も（　）来ました。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "また",
+              "input_mode": "choice",
+              "feedback": "昨日もこの店に来ました。今日もまた来ました。\n昨天也来了这家店，今天又来了。——动作重复发生（“又、再”）时用副词「また」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:1feb697efcdea535",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "また",
+                "まだ",
+                "いつ",
+                "いいえ"
+              ],
+              "option_notes": {
+                "また": "前句说“昨天也来了这家店”，后句说“今天又来了”，表示重复再次发生用「また」。",
+                "まだ": "表示“还没”，不能修饰肯定过去式「今日も…来ました」（今天又来了）。",
+                "いつ": "疑问词“什么时候”不能用于肯定陈述句「今日も…来ました。」。",
+                "いいえ": "否定应答词不能放在句中修饰「来ました」。"
+              }
             }
           ],
           "vocab_meaning": [

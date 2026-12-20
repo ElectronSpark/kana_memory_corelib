@@ -1234,6 +1234,104 @@
                 "reviewed": true,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "A：あ、田中先生、（　）。今日も仕事ですか。\nB：ええ、今から学校へ行きます。",
+              "task": "补全对话：在办公楼走廊遇到同事或老师，礼貌打招呼“辛苦了”。",
+              "answer": "お疲れ様です",
+              "input_mode": "choice",
+              "feedback": "A：あ、田中先生、お疲れ様です。今日も仕事ですか。\nB：ええ、今から学校へ行きます。\n职场或校园里碰面时常用「お疲れ様です」向同事、老师礼貌问候致意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:707d99b7f25f733f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:expression:fukuro_irimasu_ka",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:okaikei_onegai_shimasu",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お疲れ様です",
+                "いらっしゃいませ",
+                "お会計お願いします",
+                "袋いりますか"
+              ],
+              "option_notes": {
+                "お疲れ様です": "工作或学校活动场合遇见同事、前辈或老师时，礼貌打招呼说「お疲れ様です」（“辛苦了”）。",
+                "いらっしゃいませ": "是商店店员迎接顾客进店的招呼，不用于同事之间。",
+                "お会計お願いします": "是在店里请求买单结账。",
+                "袋いりますか": "是收银员问顾客是否需要购物袋。"
+              }
+            },
+            {
+              "prompt": "A：皆、今日の仕事はここまでです。\nB：（　）！",
+              "task": "补全对话：大家一起忙完今天的工作收工时，互相致意说“辛苦了！”。",
+              "answer": "お疲れ様です",
+              "input_mode": "choice",
+              "feedback": "A：皆、今日の仕事はここまでです。\nB：お疲れ様です！\n集体工作或练习告一段落时，常用「お疲れ様です」互相慰劳致意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:5e5dda58d71b3720",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:expression:ikura_desu_ka",
+                  "grammar:expression:kore_wa_dou_iu_imi_desu_ka",
+                  "grammar:expression:mou_ichido_onegai_shimasu",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "お疲れ様です",
+                "いくらですか",
+                "もう一度お願いします",
+                "これはどういう意味ですか"
+              ],
+              "option_notes": {
+                "お疲れ様です": "工作或集体活动告一段落时，成员之间用「お疲れ様です」向彼此致意“辛苦了”。",
+                "いくらですか": "是询问价钱“多少钱？”，不合收工场景。",
+                "もう一度お願いします": "是请求再说一遍，不用于收工致意。",
+                "これはどういう意味ですか": "是请教词义“这是什么意思？”。"
+              }
             }
           ]
         },

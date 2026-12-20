@@ -609,6 +609,103 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "夜、寝る前にちゃんと（　）。",
+              "task": "补全句子：晚上睡觉前好好刷牙（注意日语“刷牙”的固定动词搭配）。",
+              "answer": "歯を磨きます",
+              "input_mode": "choice",
+              "feedback": "夜、寝る前にちゃんと歯を磨きます。\n晚上睡觉前好好刷牙。\n日语“刷牙”固定搭配动词「磨く（みがく）」，不说「歯を洗う」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:97dbc08fc14f6ca1",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:mae",
+                  "grammar:verb:masu",
+                  "word:jmdict:1007720:ちゃんと:jmdict:1007720:sense:2",
+                  "word:jmdict:1313000:は:jmdict:1313000:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1390930:あらう:jmdict:1390930:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1523940:みがく:jmdict:1523940:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1607260:はく:jmdict:1607260:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "歯を磨きます",
+                "歯を洗います",
+                "歯を着ます",
+                "歯を履きます"
+              ],
+              "option_notes": {
+                "歯を磨きます": "日语表达“刷牙”固定用动词「磨く（みがく）」，构成「歯を磨きます」。",
+                "歯を洗います": "受其他语言习惯影响容易误用「洗う」，日语自然口语中刷牙不说「歯を洗う」。",
+                "歯を着ます": "「着る」用于穿上半身衣物，不能搭配牙齿。",
+                "歯を履きます": "「履く」用于穿鞋袜或下装，不能搭配牙齿。"
+              }
+            },
+            {
+              "prompt": "A：朝ご飯を食べましたね。もう（　）か。\nB：はい、さっき磨きました。",
+              "task": "补全对话：吃完早饭后，询问对方“已经刷过牙了吗？”。",
+              "answer": "歯を磨きました",
+              "input_mode": "choice",
+              "feedback": "A：朝ご飯を食べましたね。もう歯を磨きましたか。\nB：はい、さっき磨きました。\n询问或叙述刷牙一律使用固定搭配「歯を磨く」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:68bc366ba3e76aa1",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1313000:は:jmdict:1313000:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1390930:あらう:jmdict:1390930:sense:1",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1523940:みがく:jmdict:1523940:sense:1",
+                  "word:jmdict:1586330:あさごはん:jmdict:1586330:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "歯を磨きました",
+                "歯を洗いました",
+                "歯を飲みました",
+                "歯を入れました"
+              ],
+              "option_notes": {
+                "歯を磨きました": "与答句「さっき磨きました」呼应，用固定搭配「歯を磨きましたか」询问是否刷完牙了。",
+                "歯を洗いました": "刷牙固定用「磨く」而非「洗う」。",
+                "歯を飲みました": "「飲む」表示喝水或服药，不能搭配「歯」。",
+                "歯を入れました": "「入れる」表示放入，不表达日常刷牙清洁。"
+              }
             }
           ]
         },

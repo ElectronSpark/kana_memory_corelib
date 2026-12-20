@@ -2318,6 +2318,53 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：この部屋に（　）ですか。\nB：はい、いいですよ。",
+              "task": "补全对话：礼貌询问对方“可以进这个房间吗？”。",
+              "answer": "入ってもいい",
+              "input_mode": "choice",
+              "feedback": "A：この部屋に入ってもいいですか。\nB：はい、いいですよ。\n询问行动许可时用「动词て形＋もいいですか」（入る→入ってもいいですか）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:2a3c92e723aae6cf",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:prohibition:te_wa",
+                  "grammar:question:ka",
+                  "grammar:te_form:godan_uru_tsu",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "入ってもいい",
+                "入るもいい",
+                "入りもいい",
+                "入ってはいい"
+              ],
+              "option_notes": {
+                "入ってもいい": "五段动词「入る」先变て形「入って」，再接「もいいですか」礼貌请求进入许可。",
+                "入るもいい": "不能在动词词典形「入る」后面直接接「もいい」。",
+                "入りもいい": "不能用ます形词干「入り」直接接「もいい」。",
+                "入ってはいい": "表许可固定用「〜てもいい」，「〜ては」通常接「いけない」表禁止。"
+              }
             }
           ],
           "grammar_transform": [

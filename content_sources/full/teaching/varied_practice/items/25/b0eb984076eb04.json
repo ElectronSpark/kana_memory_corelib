@@ -354,6 +354,186 @@
                 "reviewed": true,
                 "scenario_id": "family_home"
               }
+            },
+            {
+              "prompt": "A：この写真の若い人は、あなたの息子ですか。\nB：ええ、そうです。目や顔が私によく（　）いるでしょう。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "似て",
+              "input_mode": "choice",
+              "feedback": "A：この写真の若い人は、あなたの息子ですか。\nB：ええ、そうです。目や顔が私によく似ているでしょう。\nA：这张照片里的年轻人是你的儿子吗？\nB：嗯，是的。眼睛和脸都很像我吧。\n「AはBに似ている」表示 A 和 B 相像，相像的对象用助词「に」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:3d25e9cd80a49267",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:inference:darou",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1217730:かお:jmdict:1217730:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1321900:しゃしん:jmdict:1321900:sense:1",
+                  "word:jmdict:1324300:わかい:jmdict:1324300:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1404390:むすこ:jmdict:1404390:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1604890:め:jmdict:1604890:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:2137720:そう:jmdict:2137720:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 41,
+                    "end": 44,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "似て",
+                "見て",
+                "出て",
+                "寝て"
+              ],
+              "option_notes": {
+                "似て": "「私によく似ている」表示“长得很像我”，符合看照片谈论父子/母子五官相像的语境。",
+                "見て": "「見る」看某物用助词「を」，且主语「目や顔が私によく見ている」不通。",
+                "出て": "「私によく出ている」不能形容眼睛和脸长得像父母。",
+                "寝て": "“睡着”与五官像不像毫无关系。"
+              }
+            },
+            {
+              "prompt": "この言葉とあの言葉は意味がとても（　）いるから、使う場合はよく考えてください。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "似て",
+              "input_mode": "choice",
+              "feedback": "この言葉とあの言葉は意味がとても似ているから、使う場合はよく考えてください。\n这个词和那个词的意思非常相似，所以使用的时候请仔细考虑。\n描述两个事物性质相似时常说「AとBは〜が似ている」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:b9a0df6801a7fe24",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:listing:to_ya",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:kara",
+                  "grammar:relative:verb_noun",
+                  "grammar:request:te_kudasai",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:result",
+                  "grammar:topic:wa",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1264540:ことば:jmdict:1264540:sense:2",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1355810:ばあい:jmdict:1355810:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "似て",
+                "着て",
+                "見て",
+                "寝て"
+              ],
+              "option_notes": {
+                "似て": "两个词的“意思非常相似”（意味がとても似ている），所以使用时需要仔细分辨。",
+                "着て": "“穿着（衣服）”不能以「意味が」为主语。",
+                "見て": "“看着”不能描述两个词的词义相近。",
+                "寝て": "“睡着”不能与「意味が」搭配。"
+              }
+            },
+            {
+              "prompt": "A：さっき外で話していた人の声、先生の声に（　）いませんでしたか。\nB：私もそう思いました！ちょっと外を見てみますね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "似て",
+              "input_mode": "choice",
+              "feedback": "A：さっき外で話していた人の声、先生の声に似ていませんでしたか。\nB：私もそう思いました！ちょっと外を見てみますね。\nA：刚才在外面说话的那个人的声音，是不是很像老师的声音？\nB：我也这么觉得！我出去看一眼吧。\n礼貌否定过去疑问「〜に似ていませんでしたか」常用于向对方确认“刚才是不是很像……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:f9140533af89dfdf",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:aspect:te_miru",
+                  "grammar:conversation:ne",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:progressive",
+                  "grammar:te_iru:result",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1380440:こえ:jmdict:1380440:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1589350:おもう:jmdict:1589350:sense:1",
+                  "word:jmdict:2137720:そう:jmdict:2137720:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "似て",
+                "出て",
+                "寝て",
+                "見て"
+              ],
+              "option_notes": {
+                "似て": "「先生の声に似ていませんでしたか」意为“是不是很像老师的声音？”，引发对方出去看一眼。",
+                "出て": "「先生の声に出て」语法与语义均不通。",
+                "寝て": "“睡觉”不能接「先生の声に」。",
+                "見て": "“看”不能接「先生の声に」表示嗓音相像。"
+              }
             }
           ],
           "vocab_meaning": [

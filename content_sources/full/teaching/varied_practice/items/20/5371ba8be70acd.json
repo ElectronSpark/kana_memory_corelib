@@ -814,6 +814,232 @@
                 "reading_safe": false,
                 "accent_safe": false
               }
+            },
+            {
+              "prompt": "A：あの、すみません。私は田中です。（　）の名前は何ですか。\nB：私は山田です。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "あなた",
+              "input_mode": "choice",
+              "feedback": "A：あの、すみません。私は田中です。あなたの名前は何ですか。\nB：私は山田です。\nA：那个……劳驾，我是田中，请问你叫什么名字？ B：我是山田。——还不知道对方姓名时，可用「あなた」称呼对方。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:8f1ad3a9bca68128",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "私",
+                "皆",
+                "あなた",
+                "何"
+              ],
+              "option_notes": {
+                "あなた": "初次见面还不知道对方姓名时，礼貌询问“你的名字是什么？”。",
+                "私": "A刚说完“我是田中”，不可能接着问“我的名字是什么”。",
+                "皆": "B只回答了「私は山田です」（我是山田），可见面对的是单人而非众人。",
+                "何": "「何の名前」意为某物的名称，不用于向面前的人请教姓名。"
+              }
+            },
+            {
+              "prompt": "A：私は今から駅に行きます。（　）も一緒に行きますか。\nB：ええ、私も行きます！",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "あなた",
+              "input_mode": "choice",
+              "feedback": "A：私は今から駅に行きます。あなたも一緒に行きますか。\nB：ええ、私も行きます！\nA：我现在去车站，你也一起去吗？ B：嗯，我也去！——与「私」相对、直接询问听话人意向时用「あなた」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:16815081f2080fe6",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "私",
+                "誰",
+                "何",
+                "あなた"
+              ],
+              "option_notes": {
+                "私": "前句刚说了「私は…行きます」，不会再用「私も一緒に行きますか」反问自己。",
+                "あなた": "先说明“我现在去车站”，再问面前的对方“你也一起去吗？”，与B回答“我也去”对应。",
+                "誰": "疑问词「誰」后接「も」通常搭配否定（谁也不…），不能构成邀约面前的听话人同行。",
+                "何": "指物疑问词，不能指代一同前往车站的同伴。"
+              }
+            },
+            {
+              "prompt": "A：すみません、そこにある物は私のではありません。（　）の物ですか。\nB：あっ、はい！私の物です。ありがとう。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "あなた",
+              "input_mode": "choice",
+              "feedback": "A：すみません、そこにある物は私のではありません。あなたの物ですか。\nB：あっ、はい！私の物です。ありがとう。\nA：劳驾，那儿放着的东西不是我的，是你的东西吗？ B：啊，是的！是我的东西，谢谢。——向不认识的失主确认归属时用「あなたの物」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:36d2b3ddac08724c",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1202150:みな:jmdict:1202150:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1586820:ありがとう:jmdict:1586820:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "あなた",
+                "私",
+                "皆",
+                "何"
+              ],
+              "option_notes": {
+                "私": "前句刚否定“不是我的”，不会紧接着又问对方“是我的东西吗”。",
+                "皆": "B回答「私の物です」（是我的东西），说明是向面前这一位失主核实。",
+                "あなた": "排除了自己之后询问面前的陌生人“是你的东西吗？”，正好引出B认领并道谢。",
+                "何": "「何の物」不自然，此处是在确认物品归属谁所有。"
+              }
+            },
+            {
+              "prompt": "A：誰ですか。\nB：（　）です。",
+              "task": "选出最合乎对话语境的一项（当面揭晓被选中的人正是对方：“是谁呀？”“就是你！”）。",
+              "answer": "あなた",
+              "input_mode": "choice",
+              "feedback": "A：誰ですか。\nB：あなたです。\nA：被选中的是谁？ B：就是你。——当面揭晓对象正是听话人本人时说「あなたです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:50d31ce2912818b1",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "あなた",
+                "いくら",
+                "いいえ",
+                "誰"
+              ],
+              "option_notes": {
+                "あなた": "第二人称代词“你”，「あなたです」（是你）正面回答对方的提问「誰ですか」。",
+                "いくら": "询问金额的疑问词（“多少钱”），不能回答关于人的提问「誰ですか」。",
+                "いいえ": "否定应答词，不能放在「です」前作指人的谓语。",
+                "誰": "疑问词“谁”不能直接用肯定陈述句「誰です。」来回答提问。"
+              }
+            },
+            {
+              "prompt": "A：すみません、（　）ですか。\nB：いいえ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "あなた",
+              "input_mode": "choice",
+              "feedback": "A：すみません、あなたですか。\nB：いいえ。\nA：劳驾，是您吗？ B：不是。——核对是不是对方本人时可用「あなたですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:f8e188f518085084",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "あなた",
+                "いくら",
+                "いいえ",
+                "すみません"
+              ],
+              "option_notes": {
+                "あなた": "礼貌向对方确认“是您（你）吗？”说「あなたですか」，与 B 的否定回答「いいえ。」自然对应。",
+                "いくら": "若询问「いくらですか」（多少钱？），对方应报出价格，不会只答一句「いいえ。」。",
+                "いいえ": "应答词「いいえ」后面不能接「ですか」构成疑问句。",
+                "すみません": "搭话语「すみません」不能接「ですか」构成名词疑问句。"
+              }
             }
           ],
           "vocab_meaning": [

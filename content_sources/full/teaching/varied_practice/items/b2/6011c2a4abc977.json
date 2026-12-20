@@ -847,6 +847,241 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：あなたはよく食事で魚の料理を食べていますね。\nB：ええ、魚が（　）ですから、毎日食べていますよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "大好き",
+              "input_mode": "choice",
+              "feedback": "A：あなたはよく食事で魚の料理を食べていますね。\nB：ええ、魚が大好きですから、毎日食べていますよ。\nA：你吃饭经常吃鱼菜呢。\nB：是啊，因为我非常喜欢鱼，所以每天都在吃哦。\nな形容词「大好き」表示喜爱程度很深，喜欢的对象用助词「が」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:bf1c2382441c5b94",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:preference:ga",
+                  "grammar:reason:kara",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1244470:にがて:jmdict:1244470:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1358490:しょくじ:jmdict:1358490:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1530970:むり:jmdict:1530970:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 32,
+                    "end": 35,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大好き",
+                "苦手",
+                "無理",
+                "大変"
+              ],
+              "option_notes": {
+                "大好き": "正因为“非常喜欢”吃鱼（「魚が大好き」），所以每天都在吃。",
+                "苦手": "若“不擅长吃/怕吃鱼”，就不会肯定回答并每天都吃了。",
+                "無理": "“吃不消、做不到”与每天主动吃鱼完全相反。",
+                "大変": "「魚が大変ですから」不能解释为什么每天爱吃鱼。"
+              }
+            },
+            {
+              "prompt": "今日は息子の大事な日ですから、息子が（　）な肉の料理をたくさん作りました。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "大好き",
+              "input_mode": "choice",
+              "feedback": "今日は息子の大事な日ですから、息子が大好きな肉の料理をたくさん作りました。\n今天是对儿子很重要的日子，所以我做了很多儿子最爱吃的肉菜。\n「大好き」修饰名词时加「な」，如「大好きな料理」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:3713a77c8d3fa661",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:copula:polite",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:preference:ga",
+                  "grammar:reason:kara",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1244470:にがて:jmdict:1244470:sense:1",
+                  "word:jmdict:1404390:むすこ:jmdict:1404390:sense:1",
+                  "word:jmdict:1413940:だいじ:jmdict:1413940:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1530970:むり:jmdict:1530970:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1587610:いや:jmdict:1587610:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大好き",
+                "苦手",
+                "嫌",
+                "無理"
+              ],
+              "option_notes": {
+                "大好き": "在儿子重要的日子里，特意做了很多儿子“最喜欢的”肉菜（「大好きな肉の料理」）。",
+                "苦手": "纪念重要日子时，父母不会专门做一大桌儿子“讨厌/不爱吃的”菜。",
+                "嫌": "同样不会在儿子的好日子里特意做很多儿子“讨厌的”菜。",
+                "無理": "「息子が無理な肉の料理」不符合庆祝做菜的语境。"
+              }
+            },
+            {
+              "prompt": "A：あなたの家の犬は、外を歩くのが本当に好きなんですね。\nB：はい、外へ出かけるのが（　）で、「行くよ」と言うとすぐ来るんです。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "大好き",
+              "input_mode": "choice",
+              "feedback": "A：あなたの家の犬は、外を歩くのが本当に好きなんですね。\nB：はい、外へ出かけるのが大好きで、「行くよ」と言うとすぐ来るんです。\nA：你家的狗真的很喜欢在外面散步呢。\nB：是啊，它超级喜欢出门，一说“走喽”就马上跑过来。\n动作名词化「动词辞书形＋の」后接「が大好き」表示“非常喜欢做某事”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:45fb938766e4291b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:conditional:to",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:explanation:n_da",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:preference:ga",
+                  "grammar:quotation:to",
+                  "grammar:topic:wa",
+                  "word:jmdict:1010080:はい:jmdict:1010080:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1244470:にがて:jmdict:1244470:sense:1",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1587040:いう:jmdict:1587040:sense:1",
+                  "word:jmdict:1587610:いや:jmdict:1587610:sense:1",
+                  "word:jmdict:1598550:でかける:jmdict:1598550:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 42,
+                    "end": 45,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大好き",
+                "苦手",
+                "嫌",
+                "簡単"
+              ],
+              "option_notes": {
+                "大好き": "一听到“要走喽”就立刻跑过来，进一步强调它“非常喜欢”出门。",
+                "苦手": "“不擅长、怕”与听到出门就兴冲冲跑过来的表现相反。",
+                "嫌": "若“讨厌”出门，听到「行くよ」就不会马上跑过来了。",
+                "簡単": "“简单”不描述狗对出门散步的喜爱之情。"
+              }
+            },
+            {
+              "prompt": "うちの子は甘い料理が（　）なので、休みの日によく一緒に作っています。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "大好き",
+              "input_mode": "choice",
+              "feedback": "うちの子は甘い料理が大好きなので、休みの日によく一緒に作っています。\n我家的孩子非常喜欢甜口的菜，所以休息日我们经常一起做。\nな形容词「大好き」表示喜爱程度很深，喜欢的对象用助词「が」标示。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:81e0e3028bb72314",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:preference:ga",
+                  "grammar:reason:node",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1244470:にがて:jmdict:1244470:sense:1",
+                  "word:jmdict:1307770:こ:jmdict:1307770:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1530970:むり:jmdict:1530970:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1587610:いや:jmdict:1587610:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大好き",
+                "苦手",
+                "嫌",
+                "無理"
+              ],
+              "option_notes": {
+                "大好き": "正因为孩子“非常喜欢”甜味的菜肴，休息日才会经常一起动手做。",
+                "苦手": "“不擅长、怕吃”与后半句“休息日经常一起做”的行为相矛盾。",
+                "嫌": "“讨厌”同样与后半句经常一起制作甜口菜肴的因果关系相反。",
+                "無理": "“勉强、受不了”不能作为经常一起做这道菜的正面原因。"
+              }
             }
           ],
           "vocab_meaning": [

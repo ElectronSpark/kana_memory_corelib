@@ -732,6 +732,242 @@
                 "reviewed": true,
                 "scenario_id": "classroom"
               }
+            },
+            {
+              "prompt": "A：昨日見た映画は（　）でしたか。\nB：本当に面白かったですよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "どう",
+              "input_mode": "choice",
+              "feedback": "A：昨日見た映画はどうでしたか。\nB：本当に面白かったですよ。\nA：昨天看的电影怎么样？ B：真的很有意思哦。——「〜はどうでしたか」用于询问过去经历或事物的感想、状况。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:b0d3b3af052fa2ab",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:conversation:yo",
+                  "grammar:copula:past",
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "どう",
+                "いつ",
+                "誰",
+                "いくら"
+              ],
+              "option_notes": {
+                "どう": "询问对方对昨天所看电影的感想与评价，与回答「本当に面白かったですよ」呼应。",
+                "いつ": "询问时间（“什么时候”），而A已经知道是“昨天看的电影”，且B回答的是感受。",
+                "誰": "询问人物（“是谁”），与电影好看与否的回答不匹配。",
+                "いくら": "询问价钱（“多少钱”），与B评价“很有趣”不对应。"
+              }
+            },
+            {
+              "prompt": "A：すみません、この日本語は（　）読みますか。\nB：これはこう読みますよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "どう",
+              "input_mode": "choice",
+              "feedback": "A：すみません、この日本語はどう読みますか。\nB：これはこう読みますよ。\nA：劳驾，这个日语词怎么读？ B：这个像这样读哦。——「どう＋动词」用于询问做某事的方法或方式。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:beabe923a27ee3fc",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1004310:こう:jmdict:1004310:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "いつ",
+                "どう",
+                "いくら",
+                "誰"
+              ],
+              "option_notes": {
+                "いつ": "询问何时阅读，与B示范读法「こう読みますよ」（这样读）答非所问。",
+                "どう": "放在动词「読みます」前询问方式（“怎么读”），正好由「こう読みます」作答。",
+                "いくら": "询问金额，不能询问文字的读法。",
+                "誰": "名词代词“谁”，不能直接无助词修饰「読みます」表示方式。"
+              }
+            },
+            {
+              "prompt": "A：今日の夜は仕事があります。明日の夜は（　）ですか。\nB：明日の夜は大丈夫ですよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "どう",
+              "input_mode": "choice",
+              "feedback": "A：今日の夜は仕事があります。明日の夜はどうですか。\nB：明日の夜は大丈夫ですよ。\nA：今天晚上有工作，明天晚上怎么样？ B：明天晚上没问题哦。——提议时间或方案并询问对方是否合适时常用「〜はどうですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:99545a7b6e896cd5",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1004310:こう:jmdict:1004310:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1414150:だいじょうぶ:jmdict:1414150:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:2085080:ああ:jmdict:2085080:sense:1",
+                  "word:jmdict:2137720:そう:jmdict:2137720:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "そう",
+                "こう",
+                "どう",
+                "ああ"
+              ],
+              "option_notes": {
+                "そう": "陈述指代词“那样”，构成「そうですか」（是吗），不能用来主动征求对方明天晚上是否方便。",
+                "こう": "意为“这样”，不能在句末「〜はこうですか」中向对方提议改期。",
+                "どう": "「明日の夜はどうですか」用于提出替代时间并征求对方意见（“明天晚上怎么样？”）。",
+                "ああ": "指代远处情况的副词，不能构成征询意见的问句。"
+              }
+            },
+            {
+              "prompt": "A：ここは（　）ですか。\nB：いいですね！",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "どう",
+              "input_mode": "choice",
+              "feedback": "A：ここはどうですか。\nB：いいですね！\nA：这里怎么样？ B：真不错呢！——征求对方对某处或某方案的印象与看法时用「どうですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:f751b32f53811390",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:places",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "どう",
+                "誰",
+                "いくら",
+                "どこ"
+              ],
+              "option_notes": {
+                "どう": "B 用称赞赞同的「いいですね！」作答，说明 A 是在征求意见“这里怎么样？”（「ここはどうですか」）。",
+                "誰": "意为“谁”，不能询问地点「ここは」，也不会引出「いいですね！」的回答。",
+                "いくら": "询问价格“多少钱”，B 不会只用一句「いいですね！」回答金额问题。",
+                "どこ": "「ここはどこですか」是问“这里是哪里？”，答句应报出地名而非「いいですね！」。"
+              }
+            },
+            {
+              "prompt": "A：この名前は（　）ですか。\nB：いいですね。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "どう",
+              "input_mode": "choice",
+              "feedback": "A：この名前はどうですか。\nB：いいですね。\nA：这个名字怎么样？ B：挺好的呢。——询问对方意见或感受时常用「〜はどうですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:0bf847de0d1615a8",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "どう",
+                "誰",
+                "どこ",
+                "いつ"
+              ],
+              "option_notes": {
+                "どう": "给对方看拟好的名字并征求意见“这个名字怎么样？”，与答句「いいですね」完全契合。",
+                "誰": "询问人物“是谁”，不能引出评价好坏的答句「いいですね」。",
+                "どこ": "询问场所“在哪里”，与评价名字好不好的答句无关。",
+                "いつ": "询问时间“什么时候”，不能用「いいですね」作答。"
+              }
             }
           ],
           "vocab_meaning": [

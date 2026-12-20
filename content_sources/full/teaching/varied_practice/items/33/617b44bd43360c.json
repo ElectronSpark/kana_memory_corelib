@@ -3728,6 +3728,52 @@
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
               }
+            },
+            {
+              "prompt": "外は寒い（　）、部屋に入りました。",
+              "task": "补全句子：因为外面很冷，所以进了房间。",
+              "answer": "から",
+              "input_mode": "choice",
+              "feedback": "外は寒いから、部屋に入りました。\n因为外面很冷，所以进了房间。\n用「原因句＋から、结果句」明确说明后项行动的原因或理由。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:23923e311dc1892a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:comparison:yori",
+                  "grammar:contrast:kedo",
+                  "grammar:listing:toka",
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "から",
+                "けど",
+                "とか",
+                "より"
+              ],
+              "option_notes": {
+                "から": "接在原因分句「外は寒い」后面，直接说明进入房间的理由（“因为外面冷”）。",
+                "けど": "表示转折“虽然外面冷，但是……”，与后项顺理成章进屋避寒相反。",
+                "とか": "用于列举例子，不能连接因果分句。",
+                "より": "用于比较基准，接在名词后而非此处的因果句连接位。"
+              }
             }
           ],
           "grammar_reorder": [

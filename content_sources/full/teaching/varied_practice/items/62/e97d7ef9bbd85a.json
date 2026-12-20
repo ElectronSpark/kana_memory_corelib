@@ -409,6 +409,156 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：えっ、私の水がありません。\nB：（　）、そこにありますよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "ほら",
+              "input_mode": "choice",
+              "feedback": "A：えっ、私の水がありません。\nB：ほら、そこにありますよ。\nA：诶？我的水不见了。 B：瞧，就在那儿呢。——「ほら」用于唤起对方注意眼前能看到的事物。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:94590e4bbb050820",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "あの",
+                "えっ",
+                "いいえ",
+                "ほら"
+              ],
+              "option_notes": {
+                "ほら": "提醒正在找水的朋友往眼前那儿看：“瞧，就在那儿呢”。",
+                "あの": "欲言又止或客气搭话的叹词，不用于干脆地指给朋友看眼前的物品。",
+                "えっ": "表示自己也很吃惊，与紧接着笃定指出“就在那儿呢”的语气不合。",
+                "いいえ": "一般用于否定是/非问句或回应感谢，不如唤起视觉注意的「ほら」贴切自然。"
+              }
+            },
+            {
+              "prompt": "A：電車はまだ来ませんね。\nB：（　）、あそこに電車が来ましたよ！",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "ほら",
+              "input_mode": "choice",
+              "feedback": "A：電車はまだ来ませんね。\nB：ほら、あそこに電車が来ましたよ！\nA：电车还没来呢。 B：看，电车来那边了！——发现目标出现、招呼同伴一起看时常用「ほら、〜よ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:1c18a2f9ce4943a2",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "ほら",
+                "あの",
+                "いいえ",
+                "うん"
+              ],
+              "option_notes": {
+                "あの": "犹豫搭话的叹词，不符合看见电车进站时立刻提醒同伴往远处看的语境。",
+                "ほら": "叫身旁同伴朝远处看刚刚驶来的电车（“快看，电车到那边了！”）。",
+                "いいえ": "生硬的礼貌否定词，不带招呼对方看远处动向的提示感。",
+                "うん": "表示赞同前句“还没来呢”，与后半句“电车已经到那边了”直接矛盾。"
+              }
+            },
+            {
+              "prompt": "A：田中先生はどこにいますか。\nB：（　）、今、学校から出ましたよ。あそこにいます。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "ほら",
+              "input_mode": "choice",
+              "feedback": "A：田中先生はどこにいますか。\nB：ほら、今、学校から出ましたよ。あそこにいます。\nA：田中老师在哪里？ B：瞧，刚从学校出来呢，就在那边。——指着视线可及的人物提醒对方注意时用「ほら」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:9ba35290fa457018",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:existence",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "えっ",
+                "ほら",
+                "いいえ",
+                "あの"
+              ],
+              "option_notes": {
+                "えっ": "表示惊讶或没听清，不用于指点正在走出校门的老师给对方看。",
+                "いいえ": "用于否定是非疑问句，不能回答特殊疑问句「どこにいますか」。",
+                "ほら": "引导对方看向正好走出校门的田中老师（“瞧，刚从学校出来呢”）。",
+                "あの": "犹豫开口的叹词，与当场指明老师位置的爽快提醒语境不符。"
+              }
             }
           ],
           "vocab_meaning": [

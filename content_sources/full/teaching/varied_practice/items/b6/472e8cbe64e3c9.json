@@ -1100,6 +1100,50 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "この映画は本当におもしろそうですね。",
+              "task": "句中「おもしろそうですね」在这里表达什么意思？",
+              "answer": "根据眼前看到的信息，直观感觉这部电影好像很有趣（尚未观看）",
+              "input_mode": "choice",
+              "feedback": "この映画は本当におもしろそうですね。\n这部电影看起来真的很有趣呢。\nい形容词去掉「い」接「そうだ」（おもしろそうだ）表示样态推测，即根据眼前看到的海报、预告或介绍直观觉得“看起来很有趣”。",
+              "safe": true,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "meaning_choice",
+                "context_id": "context:bridge_v1:421131b7cc836b5b",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "この映画は本当におもしろそうですね。"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "根据眼前看到的信息，直观感觉这部电影好像很有趣（尚未观看）",
+                "听别人转述说这部电影非常有趣（传闻）",
+                "已经看完这部电影，确认内容非常有趣",
+                "希望这部电影能拍得更有趣一些"
+              ],
+              "option_notes": {
+                "根据眼前看到的信息，直观感觉这部电影好像很有趣（尚未观看）": "い形容词「おもしろい」去掉词尾「い」接「そうだ」，表示从外观或迹象做出的样态直觉判断。",
+                "听别人转述说这部电影非常有趣（传闻）": "表示传闻时保留词尾「い」，写作「おもしろいそうですね」，与去「い」的样态形不同。",
+                "已经看完这部电影，确认内容非常有趣": "已经看完确认事实时直接说「おもしろかったです」或「おもしろいですね」，不用样态「〜そうだ」。",
+                "希望这部电影能拍得更有趣一些": "样态「〜そうだ」是对眼前迹象的推测，不表示说话人的愿望或请求。"
+              }
             }
           ],
           "grammar_cloze": [

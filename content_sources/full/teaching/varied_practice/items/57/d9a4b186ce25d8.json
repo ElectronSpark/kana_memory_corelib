@@ -957,6 +957,182 @@
                 "reviewed": true,
                 "scenario_id": "home"
               }
+            },
+            {
+              "prompt": "A：すみません、少し声が小さいから、よく分かりませんでした。\nB：あっ、すみません。もっと（　）声で話しますね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "大きな",
+              "input_mode": "choice",
+              "feedback": "A：すみません、少し声が小さいから、よく分かりませんでした。\nB：あっ、すみません。もっと大きな声で話しますね。\nA：不好意思，声音有点小，我没太听明白。\nB：啊，对不起。我用更大一点的声音说吧。\n连体词「大きな」只能放在名词前作定语，「大きな声」即“大声”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:99a6d37ac0983e87",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:particle_de:means",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:kara",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012620:もっと:jmdict:1012620:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1348910:すくない:jmdict:1348910:sense:1",
+                  "word:jmdict:1380440:こえ:jmdict:1380440:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1",
+                  "word:jmdict:2394370:あっ:jmdict:2394370:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "target_spans": [
+                  {
+                    "start": 45,
+                    "end": 48,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大きな",
+                "小さい",
+                "少ない",
+                "安い"
+              ],
+              "option_notes": {
+                "大きな": "对方反映“声音小没听清”，自然道歉并改用更“大的”声音（「大きな声」）说。",
+                "小さい": "若再用“更小的声音”，对方就更听不清了。",
+                "少ない": "“少”用于数量，日语不说「少ない声」或反义的「多い声」表音量大小。",
+                "安い": "“便宜”描述价格，不能修饰嗓音。"
+              }
+            },
+            {
+              "prompt": "友達の家へ行ったら、外にとても（　）犬がいたので最初は少し怖かったです。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "大きな",
+              "input_mode": "choice",
+              "feedback": "友達の家へ行ったら、外にとても大きな犬がいたので最初は少し怖かったです。\n去了朋友家，发现外面有一只很大的狗，所以一开始有点害怕。\n「大きな犬」表示大狗；注意「大きな」不能单独放在句末作谓语。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:fb0b805e28d250c9",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:adjective:na",
+                  "grammar:conditional:tara",
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:node",
+                  "grammar:te_form:iku_exception",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1203250:そと:jmdict:1203250:sense:1",
+                  "word:jmdict:1207230:らく:jmdict:1207230:sense:1",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1258330:いぬ:jmdict:1258330:sense:1",
+                  "word:jmdict:1293990:さいしょ:jmdict:1293990:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1348910:すくない:jmdict:1348910:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1593480:こわい:jmdict:1593480:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大きな",
+                "少ない",
+                "簡単な",
+                "楽な"
+              ],
+              "option_notes": {
+                "大きな": "院外有一只体型非常“大的”狗（「大きな犬」），所以一开始觉得有点害怕。",
+                "少ない": "“少的”形容数量多少，且一只狗不会因“少”而让人害怕。",
+                "簡単な": "“简单的狗”搭配不当。",
+                "楽な": "“轻松的狗”语义不通。"
+              }
+            },
+            {
+              "prompt": "A：大学を出たら、どんな仕事をしたいですか。\nB：私には世界で働く（　）夢があるんです。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "大きな",
+              "input_mode": "choice",
+              "feedback": "A：大学を出たら、どんな仕事をしたいですか。\nB：私には世界で働く大きな夢があるんです。\nA：大学毕业后你想做什么样的工作？\nB：我有一个在世界各地工作的远大梦想。\n「大きな」除修饰具体物体外，也常修饰抽象名词，如「大きな夢」「大きな問題」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:235247e17b80c225",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conditional:tara",
+                  "grammar:copula:polite",
+                  "grammar:desire:tai",
+                  "grammar:existence:aru_iru",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "word:jmdict:1009330:どんな:jmdict:1009330:sense:1",
+                  "word:jmdict:1151260:わるい:jmdict:1151260:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1373860:せかい:jmdict:1373860:sense:1",
+                  "word:jmdict:1413240:だいがく:jmdict:1413240:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1451150:はたらく:jmdict:1451150:sense:1",
+                  "word:jmdict:1529410:ゆめ:jmdict:1529410:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 33,
+                    "end": 36,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大きな",
+                "悪い",
+                "寒い",
+                "痛い"
+              ],
+              "option_notes": {
+                "大きな": "「大きな夢」是经典搭配，指“远大的梦想”（毕业后在世界舞台工作）。",
+                "悪い": "毕业后希望在世界舞台工作的抱负不是“坏梦”。",
+                "寒い": "“寒冷的”形容气温，不能修饰人生梦想。",
+                "痛い": "“疼痛的”形容痛感，不能修饰梦想。"
+              }
             }
           ],
           "vocab_reading": [

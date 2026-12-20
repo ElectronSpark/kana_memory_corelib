@@ -658,6 +658,246 @@
                 "reviewed": true,
                 "scenario_id": "cooking_home"
               }
+            },
+            {
+              "prompt": "A：この大きいパン、小さい子供には食べるのが大変そうですね。\nB：本当ですね。私が（　）小さいパンにしてから出しますね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "切って",
+              "input_mode": "choice",
+              "feedback": "A：この大きいパン、小さい子供には食べるのが大変そうですね。\nB：本当ですね。私が切って小さいパンにしてから出しますね。\nA：这个大面包，小孩子吃起来好像很费劲呢。\nB：真的呢。我把它切成小块面包再端出来吧。\n注意区分同音词：五段动词「切る」（切）的て形是促音「切って」，一段动词「着る」（穿）的て形是「着て」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:6b99b7ae90771f15",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:evidence:sou_appearance",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:sequence:te",
+                  "grammar:sequence:te_kara",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1338180:だす:jmdict:1338180:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 41,
+                    "end": 44,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "切って",
+                "飲んで",
+                "読んで",
+                "着て"
+              ],
+              "option_notes": {
+                "切って": "大面包小孩不好吃，所以先把它“切开”分成小块再端出来（「切って小さいパンにして」）。",
+                "飲んで": "面包是固体食物，不能“喝掉”再变成小面包端给孩子。",
+                "読んで": "“读”不能作用于面包。",
+                "着て": "同音词「着る」是“穿衣服”，て形为「着て」，不能用于切面包。"
+              }
+            },
+            {
+              "prompt": "スーパーで買った魚がとても大きかったので、（　）から料理に使いました。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "切って",
+              "input_mode": "choice",
+              "feedback": "スーパーで買った魚がとても大きかったので、切ってから料理に使いました。\n因为在超市买的鱼非常大，所以切开之后才用来做菜。\n「切ってから」表示“切了之后（再做下一步）”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:448b203e031dec38",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i_past",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:recipient",
+                  "grammar:reason:node",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te_kara",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1355120:のる:jmdict:1355120:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "切って",
+                "着て",
+                "読んで",
+                "乗って"
+              ],
+              "option_notes": {
+                "切って": "买来的鱼太大了，所以先“切好”（切ってから）再用来做菜。",
+                "着て": "“穿上”只能用于衣物，不能处理做菜用的大鱼。",
+                "読んで": "“读完”不能用于处理食材。",
+                "乗って": "“乘坐”不能接大鱼作做菜前的准备步骤。"
+              }
+            },
+            {
+              "prompt": "A：えっ、手が痛そうですね。どうしたんですか。\nB：さっき家で料理を作っていたら、少し手を（　）しまったんです。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "切って",
+              "input_mode": "choice",
+              "feedback": "A：えっ、手が痛そうですね。どうしたんですか。\nB：さっき家で料理を作っていたら、少し手を切ってしまったんです。\nA：诶，你的手看起来好疼啊，怎么了？\nB：刚才在家里做菜的时候，不小心把手指/手划破了一点。\n做菜时不慎切伤手用「手を切ってしまう」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:d7e4ef67f6c5d76d",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:aspect:te_shimau_regret",
+                  "grammar:conditional:tara",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:evidence:sou_appearance",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:ta",
+                  "word:jmdict:1005180:さっき:jmdict:1005180:sense:1",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1327190:て:jmdict:1327190:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1423000:きる:jmdict:1423000:sense:1",
+                  "word:jmdict:1432680:いたい:jmdict:1432680:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 45,
+                    "end": 48,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "切って",
+                "着て",
+                "読んで",
+                "買って"
+              ],
+              "option_notes": {
+                "切って": "在家做菜时不小心“切到、划伤”了手（「手を切ってしまった」），导致手看起来很疼。",
+                "着て": "「手を着てしまった」搭配不成立。",
+                "読んで": "“读了手”语义不通。",
+                "買って": "“买了手”荒谬不通。"
+              }
+            },
+            {
+              "prompt": "この肉は大きくて子供が食べるのは大変なので、小さく（　）ください。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "切って",
+              "input_mode": "choice",
+              "feedback": "この肉は大きくて子供が食べるのは大変なので、小さく切ってください。\n这块肉太大了，孩子吃起来费劲，请切小一点。\n他动词「切る」表示把食材、纸张等切开或剪开，「小さく切る」意为“切小”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:2cdf56d975705817",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:demonstrative:determiners",
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_ga:subject",
+                  "grammar:reason:node",
+                  "grammar:request:te_kudasai",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:topic:wa",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1347750:ちいさい:jmdict:1347750:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "切って",
+                "寝て",
+                "歩いて",
+                "帰って"
+              ],
+              "option_notes": {
+                "切って": "因为肉太大块、孩子不好咬，「小さく切ってください」表示“请切小一点”。",
+                "寝て": "“睡觉”与把大块肉处理成小块毫无关系。",
+                "歩いて": "“走路”不能支配前面的话题「この肉は」，也不合小さく的修饰语境。",
+                "帰って": "“回去”无法解决肉块太大孩子难吃的问题。"
+              }
             }
           ],
           "vocab_meaning": [

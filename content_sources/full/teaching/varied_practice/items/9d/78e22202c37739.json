@@ -1268,6 +1268,162 @@
                 "reviewed": true,
                 "scenario_id": "invitation_plans"
               }
+            },
+            {
+              "prompt": "A：駅の前の店に入りましたね。あそこで（　）を買いましたか。\nB：朝のご飯を買いましたよ。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "何",
+              "input_mode": "choice",
+              "feedback": "A：駅の前の店に入りましたね。あそこで何を買いましたか。\nB：朝のご飯を買いましたよ。\nA：你进了车站前的那家店呢，在那儿买了什么？ B：买了早饭哦。——「何」在助词「を」前读「なに」（「何を買いますか」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:f598fda50a59cf68",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1392580:まえ:jmdict:1392580:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "誰",
+                "何",
+                "いつ",
+                "どこ"
+              ],
+              "option_notes": {
+                "何": "在宾格助词「を」前读「なに」，「何を買いましたか」询问购买的物品，与B回答“买了早饭”对应。",
+                "誰": "询问人物（“谁”），不能对应B回答的「朝のご飯」。",
+                "いつ": "询问时间，不能加「を」作「買いました」的宾语。",
+                "どこ": "询问地点，前文已明言「あそこで」，且不能对应「朝のご飯を買いました」。"
+              }
+            },
+            {
+              "prompt": "A：この店のご飯で、（　）が好きですか。\nB：私はこの五百円のご飯が好きです。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "何",
+              "input_mode": "choice",
+              "feedback": "A：この店のご飯で、何が好きですか。\nB：私はこの五百円のご飯が好きです。\nA：这家店的饭菜里，你喜欢什么？ B：我喜欢这份五百日元的饭。——在助词「が」前，「何」读作「なに」（「何が好きですか」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a46bddc87cca2c9f",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:means",
+                  "grammar:particle_no:possession",
+                  "grammar:preference:ga",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1268060:ご:jmdict:1268060:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1488000:ひゃく:jmdict:1488000:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "誰",
+                "いつ",
+                "何",
+                "どこ"
+              ],
+              "option_notes": {
+                "誰": "限定范围是「この店のご飯で」（在这家店的饭菜之中），不能用指人的「誰」。",
+                "何": "在助词「が」前读「なに」，「何が好きですか」询问喜欢哪一种饭菜。",
+                "いつ": "时间疑问词，不在「この店のご飯で」的菜品范围内选择。",
+                "どこ": "地点疑问词，与回答“喜欢这份五百日元的饭”不符。"
+              }
+            },
+            {
+              "prompt": "今日の朝は時間がありませんでした。朝から（　）も食べませんでした。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "何",
+              "input_mode": "choice",
+              "feedback": "今日の朝は時間がありませんでした。朝から何も食べませんでした。\n今天早上没有时间，从早上起什么也没吃。——「何（なに）も＋否定」表示“什么也不／什么也没……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:50583a7a569b5b9d",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:places",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "いつ",
+                "どこ",
+                "誰",
+                "何"
+              ],
+              "option_notes": {
+                "いつ": "「いつも＋否定」表示“总是（不）”，而前句只说“今天早上没时间”，描述的是今早这一顿“什么也没吃”。",
+                "どこ": "「どこも食べませんでした」（哪里也没吃）语义不通。",
+                "何": "「何（なに）も＋否定」表示全面否定所吃的食物：“从早上起什么也没吃”。",
+                "誰": "「誰も食べませんでした」意为“谁也没吃”，主语变成别人，不符合前句讲自己今早没时间吃东西的语脉。"
+              }
             }
           ],
           "vocab_recall": [

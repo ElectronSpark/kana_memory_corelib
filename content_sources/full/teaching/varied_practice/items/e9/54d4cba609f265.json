@@ -1125,6 +1125,66 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "A：会議で使う部屋の準備は、もう全部終わりました。\nB：（　）、じゃあ全員を呼んで今から会議を始めましょう。",
+              "task": "文脈で選ぶ",
+              "answer": "よし",
+              "input_mode": "choice",
+              "feedback": "A：会議で使う部屋の準備は、もう全部終わりました。\nB：よし、じゃあ全員を呼んで今から会議を始めましょう。\nA：开会要用的房间已经全部准备好了。 B：好！那把所有人叫过来，现在开始开会吧。——确认情况妥当并下定决心马上付诸行动时常说感叹词「よし」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:42d31a4c7f6d5014",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:location",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_bu_nu",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1005900:じゃあ:jmdict:1005900:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1266440:よぶ:jmdict:1266440:sense:1",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1307550:はじめる:jmdict:1307550:sense:1",
+                  "word:jmdict:1341670:じゅんび:jmdict:1341670:sense:1",
+                  "word:jmdict:1394840:ぜんいん:jmdict:1394840:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 31,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "いいえ",
+                "すみません",
+                "よし",
+                "えっ"
+              ],
+              "option_notes": {
+                "いいえ": "表示否定“不、不是”，与肯定准备完毕并宣布开始开会的后句矛盾。",
+                "すみません": "表示道歉或劳驾，听到准备就绪的汇报时不需要先道歉再宣布开会。",
+                "よし": "表示“好、行”，确认准备全部就绪后干脆利落地拍板鼓劲、宣布马上召集大家开会，语气非常地道。",
+                "えっ": "表示意外或没听清的惊讶“诶？”，与顺理成章接着召集开会的沉稳指令不符。"
+              }
             }
           ],
           "vocab_recall": [

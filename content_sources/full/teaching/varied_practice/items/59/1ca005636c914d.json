@@ -1916,6 +1916,172 @@
                 "reading_safe": false,
                 "accent_safe": false
               }
+            },
+            {
+              "prompt": "スーパーでパン（　）肉を買いました。",
+              "task": "补全句子：在超市随口列举买了面包啦、肉啦之类的东西（用本课口语举例助词）。",
+              "answer": "とか",
+              "input_mode": "text",
+              "feedback": "スーパーでパンとか肉を買いました。\n在超市买了面包啦、肉啦之类的。\n口语中列举代表性例子时常用「AとかB（とか）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:47c2e39947554cbb",
+                "scaffold": "retrieval",
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "とか"
+              ],
+              "known_wrong": [
+                {
+                  "answer": "や",
+                  "feedback": "「や」虽然也能列举名词，但本题要求使用本课所学的口语举例助词「とか」。"
+                }
+              ]
+            },
+            {
+              "prompt": "A：休みの日は何をしますか。\nB：映画を見る（　）します。",
+              "task": "补全句子：休息日会做看电影之类的活动（用本课可直接接在动词普通体后的口语举例助词）。",
+              "answer": "とか",
+              "input_mode": "text",
+              "feedback": "A：休みの日は何をしますか。\nB：映画を見るとかします。\nA：休息日一般做什么？B：会看看电影之类的。\n「とか」可以直接接在动词词典形后举出代表性动作（如「映画を見るとかする」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:59af1c5bcff02f06",
+                "scaffold": "retrieval",
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1577100:なに:jmdict:1577100:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "とか"
+              ]
+            },
+            {
+              "prompt": "休みの日は家で映画を見る（　）します。",
+              "task": "补全句子：休息日会在家做看电影之类的事（用本课可直接接动词普通体的口语举例助词）。",
+              "answer": "とか",
+              "input_mode": "choice",
+              "feedback": "休みの日は家で映画を見るとかします。\n休息日会在家看看电影之类的。\n「とか」不仅能接名词，还能直接接动词普通体举出代表性活动。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:4a7e88b0c8a9021e",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:listing:to_ya",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1227500:やすみ:jmdict:1227500:sense:2",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "とか",
+                "や",
+                "を",
+                "に"
+              ],
+              "option_notes": {
+                "とか": "口语举例助词「とか」可以直接接在动词词典形「見る」后，构成「映画を見るとかする」（看看电影之类的）。",
+                "や": "并列助词「や」只能连接名词，不能直接接在动词「見る」后面。",
+                "を": "宾格助词「を」不能直接接在动词「見る」后。",
+                "に": "格助词「に」不能直接接在词典形「見る」后表动作举例。"
+              }
+            },
+            {
+              "prompt": "スーパーで肉（　）魚を買いました。",
+              "task": "补全句子：在超市买了肉啦、鱼啦之类的食材（口语随口举例）。",
+              "answer": "とか",
+              "input_mode": "choice",
+              "feedback": "スーパーで肉とか魚を買いました。\n在超市买了肉啦、鱼啦之类的。\n口语中随口列举代表性例子时常用「名词A＋とか＋名词B（＋とか）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:7775034fcdc8dd72",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "とか",
+                "を",
+                "で",
+                "へ"
+              ],
+              "option_notes": {
+                "とか": "连接「肉」和「魚」构成「肉とか魚」，在日常口语中随口列举购买的食材例子。",
+                "を": "若填「を」会导致一个谓语「買いました」出现两个不并列的宾格。",
+                "で": "表示地点或手段的「で」不能用来并列「肉」和「魚」。",
+                "へ": "表示移动方向的「へ」不能连接两项购买的物品。"
+              }
             }
           ],
           "grammar_reorder": [

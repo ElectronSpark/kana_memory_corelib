@@ -3058,6 +3058,129 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "この仕事は（　）です。",
+              "task": "补全句子：这份工作不难（難しい＝难）。",
+              "answer": "難しくない",
+              "input_mode": "choice",
+              "feedback": "この仕事は難しくないです。\n这份工作不难。\nい形容词「難しい」作否定时，要把词尾「い」改成「くない」，礼貌体为「難しくないです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:f6031a849c2276e1",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "難しくない",
+                "難しいない",
+                "難しくません",
+                "難しじゃない"
+              ],
+              "option_notes": {
+                "難しくない": "い形容词词尾「い」变成「くない」，再加「です」构成礼貌否定「難しくないです」。",
+                "難しいない": "不能保留词尾「い」直接加「ない」，必须先把「い」变为「く」。",
+                "難しくません": "い形容词否定不能在「く」后直接接动词否定词尾「ません」。",
+                "難しじゃない": "い形容词不能去掉「い」接名词否定的「じゃない」。"
+              }
+            },
+            {
+              "prompt": "その映画は全然（　）です。",
+              "task": "补全句子：那部电影一点也不有趣（面白い＝有趣）。",
+              "answer": "面白くない",
+              "input_mode": "choice",
+              "feedback": "その映画は全然面白くないです。\n那部电影一点也不好看。\n「面白い」把词尾「い」变为「くない」，再接「です」构成礼貌否定。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:f930ffb840f43d72",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "面白くない",
+                "面白いない",
+                "面白じゃない",
+                "面白くません"
+              ],
+              "option_notes": {
+                "面白くない": "把「面白い」词尾的「い」改为「くない」，与「全然」呼应表示“完全没意思”。",
+                "面白いない": "原形「面白い」后面不能直接加「ない」。",
+                "面白じゃない": "い形容词不用名词/な形容词的否定形式「じゃない」。",
+                "面白くません": "「く」后应接「ないです」或「ありません」，不能接「ません」。"
+              }
+            },
+            {
+              "prompt": "A：その店は大きいですか。\nB：いいえ、（　）です。",
+              "task": "补全回答：不，不大（否定「大きい」）。",
+              "answer": "大きくない",
+              "input_mode": "choice",
+              "feedback": "A：その店は大きいですか。\nB：いいえ、大きくないです。\nA：那家店大吗？B：不，不大。\n「大きい」变为「大きくない」，接「です」礼貌否定店的大小。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:2e2fdd62c83f19eb",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "大きくない",
+                "大きいない",
+                "大きじゃない",
+                "大きくません"
+              ],
+              "option_notes": {
+                "大きくない": "い形容词「大きい」把词尾「い」变成「くない」，正确表达“不大”。",
+                "大きいない": "没有把词尾「い」改为「く」，接续错误。",
+                "大きじゃない": "把い形容词误按な形容词/名词方式否定了。",
+                "大きくません": "形容词连用形「く」不能接动词否定「ません」。"
+              }
             }
           ],
           "grammar_reorder": [

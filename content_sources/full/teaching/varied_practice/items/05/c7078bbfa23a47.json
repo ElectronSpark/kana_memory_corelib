@@ -422,6 +422,255 @@
                 "reviewed": true,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "prompt": "A：料理ができましたから、もう出してもいいですか。\nB：ちょっと待ってください。先に少し食べて、（　）を見てみますね。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "味",
+              "input_mode": "choice",
+              "feedback": "A：料理ができましたから、もう出してもいいですか。\nB：ちょっと待ってください。先に少し食べて、味を見てみますね。\nA：菜做好了，现在可以端出去了吗？\nB：请稍等一下。我先吃一点，尝尝味道吧。\n「味を見る」（尝味道）是烹饪场景的高频固定搭配。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:e916be29031f8962",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:aspect:te_miru",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:expression:chotto_matte_kudasai",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_ku_gu_su",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1217730:かお:jmdict:1217730:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1338180:だす:jmdict:1338180:sense:1",
+                  "word:jmdict:1340450:できる:jmdict:1340450:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1380440:こえ:jmdict:1380440:sense:1",
+                  "word:jmdict:1387210:さき:jmdict:1387210:sense:3",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1604890:め:jmdict:1604890:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 48,
+                    "end": 51,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "味",
+                "声",
+                "顔",
+                "目"
+              ],
+              "option_notes": {
+                "味": "上菜前“先尝一口看看味道”，「味を見る」是尝味道的地道固定搭配。",
+                "声": "尝一口菜无法检查“声音”。",
+                "顔": "先吃一点试菜看的不是“脸”。",
+                "目": "试吃一口检查的是食物“味道”而非“眼睛”。"
+              }
+            },
+            {
+              "prompt": "あの店のパンは値段が安いし、甘い（　）がとてもおいしいから毎日買っています。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "味",
+              "input_mode": "choice",
+              "feedback": "あの店のパンは値段が安いし、甘い味がとてもおいしいから毎日買っています。\n那家店的面包既便宜，甜甜的味道又非常好吃，所以我每天都买。\n形容食物具体的甜味、美味可用「甘い味」（甜味）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:c78e5df908c2d051",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:reason:kara",
+                  "grammar:reason:shi",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1380440:こえ:jmdict:1380440:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1531710:なまえ:jmdict:1531710:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:jmdict:1600900:はなし:jmdict:1600900:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "味",
+                "声",
+                "話",
+                "名前"
+              ],
+              "option_notes": {
+                "味": "面包的“甜味”（甘い味）非常好吃，与价格便宜并列说明每天去买的原因。",
+                "声": "面包不会发出“甜美的嗓音”让人觉得好吃。",
+                "話": "“故事、谈话”不能说「おいしい」。",
+                "名前": "“名字很好吃”搭配荒谬。"
+              }
+            },
+            {
+              "prompt": "A：この魚の料理、どうですか。おいしいですか。\nB：ええ、昔うちで親がよく作っていた料理と同じ（　）がして、とてもおいしいです。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "味",
+              "input_mode": "choice",
+              "feedback": "A：この魚の料理、どうですか。おいしいですか。\nB：ええ、昔うちで親がよく作っていた料理と同じ味がして、とてもおいしいです。\nA：这道鱼菜怎么样？好吃吗？\nB：嗯，有以前家里父母常做的菜一样的味道，非常好吃。\n「〜の味がする／同じ味がする」表示“吃起来有……的味道”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:fcf3695ae8c02b3a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_to:companionship",
+                  "grammar:question:ka",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:ta",
+                  "word:jmdict:1001140:ええ:jmdict:1001140:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1217730:かお:jmdict:1217730:sense:1",
+                  "word:jmdict:1365040:おや:jmdict:1365040:sense:1",
+                  "word:jmdict:1380440:こえ:jmdict:1380440:sense:1",
+                  "word:jmdict:1382370:むかし:jmdict:1382370:sense:1",
+                  "word:jmdict:1451750:おなじ:jmdict:1451750:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1529410:ゆめ:jmdict:1529410:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "target_spans": [
+                  {
+                    "start": 47,
+                    "end": 50,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "味",
+                "声",
+                "顔",
+                "夢"
+              ],
+              "option_notes": {
+                "味": "「同じ味がする」是地道句型，意为“有相同的味道”，夸这道鱼菜和父母以前做的味道一模一样。",
+                "声": "「声がする」指听到说话声，不能评价鱼料理好不好吃。",
+                "顔": "不说「同じ顔がして、とてもおいしい」。",
+                "夢": "“有一样的梦”不能用来赞美眼前的鱼菜可口。"
+              }
+            },
+            {
+              "prompt": "A：今日初めてこの料理を作ってみたんですが、どうですか。\nB：少し甘い（　）がして、本当においしいですよ。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "味",
+              "input_mode": "choice",
+              "feedback": "A：今日初めてこの料理を作ってみたんですが、どうですか。\nB：少し甘い味がして、本当においしいですよ。\nA：今天我第一次试着做了这道菜，怎么样？\nB：带点甜味，真的很好吃哦。\n「〜味がする」是描述食物尝起来有某种味道的常用表达。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a59ee599a9c88695",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:aspect:te_miru",
+                  "grammar:contrast:kedo",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:sequence:te",
+                  "grammar:te_form:godan_uru_tsu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:verb:ta",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1342550:はじめて:jmdict:1342550:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1355850:ばしょ:jmdict:1355850:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 35,
+                    "end": 38,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "味",
+                "値段",
+                "場所",
+                "時間"
+              ],
+              "option_notes": {
+                "味": "「少し甘い味がする」表示“带有一点甜味”，与评价菜肴很好吃完全契合。",
+                "値段": "“价格”不能受「甘い」修饰，也不能搭配感官表达「〜がする」。",
+                "場所": "“地点”与品尝自制菜肴的味道无关。",
+                "時間": "“时间”不能搭配「甘い〜がして、おいしい」。"
+              }
             }
           ],
           "vocab_recall": [

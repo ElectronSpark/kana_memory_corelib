@@ -2362,6 +2362,91 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "prompt": "この部屋で少し（　）。",
+              "task": "补全句子：请在这个房间稍微等一下（用「待つ」礼貌请求对方）。",
+              "answer": "待ってください",
+              "input_mode": "choice",
+              "feedback": "この部屋で少し待ってください。\n请在这个房间里稍等一下。\n请求对方做某动作时用「动词て形＋ください」（待つ→待ってください）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:e48ad6f5b8b33729",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:te_form:godan_uru_tsu",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "待ってください",
+                "待つください",
+                "待ちください",
+                "待てください"
+              ],
+              "option_notes": {
+                "待ってください": "つ结尾五段动词「待つ」变て形为促音「待って」，再接「ください」构成礼貌请求。",
+                "待つください": "不能在动词词典形「待つ」后直接加「ください」。",
+                "待ちください": "缺少前缀「お」（「お待ちください」是敬语形式），不能单独说「待ちください」。",
+                "待てください": "漏掉了「つ→って」必需的促音「っ」。"
+              }
+            },
+            {
+              "prompt": "この言葉の意味を私に（　）。",
+              "task": "补全句子：请把这个词的意思教给我（用「教える」礼貌请求对方）。",
+              "answer": "教えてください",
+              "input_mode": "choice",
+              "feedback": "この言葉の意味を私に教えてください。\n请告诉我这个词的意思。\n一段动词「教える」变て形为「教えて」，加「ください」礼貌请教对方。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:e763a39dd691a37e",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:te_form:ichidan_irregular",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1236900:おしえる:jmdict:1236900:sense:1",
+                  "word:jmdict:1264540:ことば:jmdict:1264540:sense:2",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "教えてください",
+                "教えるください",
+                "教えってください",
+                "教えください"
+              ],
+              "option_notes": {
+                "教えてください": "一段动词「教える」去掉词尾「る」加「て」，再接「ください」构成「教えてください」。",
+                "教えるください": "不能保留词典形词尾「る」直接加「ください」。",
+                "教えってください": "一段动词变て形不发生促音变，不能加「っ」。",
+                "教えください": "缺少连接必需的「て」。"
+              }
             }
           ],
           "grammar_transform": [

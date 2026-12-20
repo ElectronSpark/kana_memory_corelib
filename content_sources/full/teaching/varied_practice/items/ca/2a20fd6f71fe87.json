@@ -528,6 +528,67 @@
                 "reviewed": true,
                 "scenario_id": "meeting_work"
               }
+            },
+            {
+              "prompt": "私が生まれてからずっと住んでいる（　）国の文化について、別の国から来た友人に紹介しました。",
+              "task": "文脈で選ぶ",
+              "answer": "我が",
+              "input_mode": "choice",
+              "feedback": "私が生まれてからずっと住んでいる我が国の文化について、別の国から来た友人に紹介しました。\n我向来自其他国家的朋友介绍了我自出生以来一直居住的我国的文化。——直接修饰名词表示“我的、我们的”（如「我が国」「我がチーム」）时用连体词「我が」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:e7b0f5ab72cd7703",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "grammar:relative:verb_noun",
+                  "grammar:sequence:te_kara",
+                  "grammar:te_form:godan_mu",
+                  "grammar:te_form:ichidan_irregular",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:ni_tsuite",
+                  "grammar:verb:polite_past",
+                  "grammar:verb:ta",
+                  "word:jmdict:1006380:ずっと:jmdict:1006380:sense:1",
+                  "word:jmdict:1008920:どういう:jmdict:1008920:sense:1",
+                  "word:jmdict:1009330:どんな:jmdict:1009330:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1351430:しょうかい:jmdict:1351430:sense:1",
+                  "word:jmdict:1378690:うまれる:jmdict:1378690:sense:1",
+                  "word:jmdict:1505120:ぶんか:jmdict:1505120:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1540150:ゆうじん:jmdict:1540150:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1592250:くに:jmdict:1592250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "どんな",
+                "どういう",
+                "我が",
+                "いくら"
+              ],
+              "option_notes": {
+                "どんな": "疑问连体词“什么样的”，不能在肯定陈述句中指代自己出生并一直居住的祖国。",
+                "どういう": "疑问连体词“怎样的”，用于发问或未知性质，不能指代确定的自己国家。",
+                "我が": "连体词“我的、我们的”，「我が国」意为“我国”，与前文“我自出生起一直居住的”以及后文“从别国来的朋友”对照鲜明。",
+                "いくら": "疑问词“多少钱”，不能修饰名词「国」。"
+              }
             }
           ],
           "vocab_meaning": [
