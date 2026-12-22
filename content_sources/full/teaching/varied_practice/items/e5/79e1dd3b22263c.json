@@ -465,7 +465,7 @@
                   "grammar:particle_o:object",
                   "grammar:sequence:mae",
                   "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
                   "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
                   "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
@@ -1000,6 +1000,46 @@
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "grammar:norm:beki"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "高い物を買う前に、よく考えるべきです。",
+              "task": "说话人的建议是什么？",
+              "answer": "买贵东西之前应该好好想想",
+              "choices": [
+                "买贵东西之前应该好好想想",
+                "买贵东西之前不必多想",
+                "说话人已经买了贵东西",
+                "贵的东西一定不能买"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "「よく考えるべきです」：べきだ提出应当的做法——买之前要好好考虑。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:23cf3c681d0831bba80ead5d1ff026f0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "quote": "考えるべきです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:sequence:mae",
+                  "word:jmdict:1281020:かんがえる:jmdict:1281020:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
                 ],
                 "reviewed": true
               }
@@ -3276,7 +3316,15 @@
             }
           },
           "8d6992e26c6b148f14f6dd90f630fc1fbf8bc458af6bc57b922bb58aa6922d08": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "买贵东西之前应该好好想想": "「よく考えるべきです」：べきだ提出应当的做法——买之前要好好考虑。",
               "买贵东西之前不必多想": "表示“不必、没必要”通常用「〜なくてもいい／必要はない」，与句中「考えるべきです」在此表达的「买贵东西之前应该好好想想」不同。",
@@ -3507,6 +3555,15 @@
               "べきではありません": "是评价与建议，不等于所有客观义务（句意：不应该使用伤害别人的话。）。",
               "べきです": "接续或词形不符合「べきだ：应当」（依据规范或判断提出应当的行为），此处正确形式为「べきではありません」。",
               "ことになりました": "对应「ました／ませんでした：礼貌过去」（礼貌地叙述过去动作的发生或未发生），与本句语法或语境不符。"
+            }
+          },
+          "5a57a3693888d42f90e2e5bf5220fc396a57174b7c52b674efec009d9750bc9c": {
+            "background_glosses": [],
+            "option_notes": {
+              "买贵东西之前应该好好想想": "「よく考えるべきです」：べきだ提出应当的做法——买之前要好好考虑。",
+              "买贵东西之前不必多想": "表示“不必、没必要”通常用「〜なくてもいい／必要はない」，与句中「考えるべきです」在此表达的「买贵东西之前应该好好想想」不同。",
+              "说话人已经买了贵东西": "与原文信息不符：原句意为「依据规范或判断提出应当的行为」，由句中「考えるべきです」可知正确内容应为「买贵东西之前应该好好想想」。",
+              "贵的东西一定不能买": "与原文信息不符：原句意为「依据规范或判断提出应当的行为」，由句中「考えるべきです」可知正确内容应为「买贵东西之前应该好好想想」。"
             }
           }
         }

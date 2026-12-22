@@ -3555,6 +3555,52 @@
               },
               "hint": "田中叫我下周前把资料做好。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "田中さん ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "田中さんは私に来週までに資料を作るように言いました。",
+              "accepted_answers": [
+                "田中さんは私に来週までに資料を作るように言いました。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "田中さん",
+                "は",
+                "私",
+                "に",
+                "来週",
+                "まで",
+                "に",
+                "資料",
+                "を",
+                "作る",
+                "よう",
+                "に",
+                "言いました。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "田中さんは私に来週までに資料を作るように言いました。\n田中叫我下周前把资料做好。\n截止时间「来週までに」紧贴从句「資料を作るように」，标明做资料的期限而非主句「言いました」的时间。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:0508dae31ccbbf263555d1300bfef5af",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 40,
+                    "quote": "田中さん ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "reorder_make_doc"
+              },
+              "hint": "田中叫我下周前把资料做好。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -5298,6 +5344,10 @@
           },
           "80f101e8dc148d9e17970dcbfb6bb789b83e0918906bc120a3759cdcfe5ad4fd": {
             "background_glosses": []
+          },
+          "context:0508dae31ccbbf263555d1300bfef5af": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         },
         "history": {

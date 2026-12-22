@@ -496,6 +496,67 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "l2a_u243_g"
               }
+            },
+            {
+              "prompt": "A：あの映画は全然面白くないですよ。でも、昨日も見ました。明日も見ます！\nB：えっ、（　）？",
+              "task": "选出填入（　）最合乎对话语境的一项。",
+              "answer": "どういうことですか",
+              "input_mode": "choice",
+              "choices": [
+                "どういうことですか",
+                "いくらですか",
+                "いつですか",
+                "わかりました"
+              ],
+              "option_notes": {
+                "どういうことですか": "A 一边说电影“一点儿也没意思”，一边又说“昨天也看了、明天还要看”，前后明显反常；B 用「どういうことですか」追问“这是怎么回事／什么意思”。",
+                "いくらですか": "「いくらですか」用于询问价格，而 A 谈论的是看没意思的电影，并未涉及买卖与价钱。",
+                "いつですか": "「いつですか」询问时间，但 A 已经明确说了「昨日も見ました。明日も見ます！」，无需再问“什么时候”。",
+                "わかりました": "「わかりました」是接受告知或指示的陈述回应，既不接疑问号，也不合听到反常矛盾说法时的困惑反应。"
+              },
+              "feedback": "A：あの映画は全然面白くないですよ。でも、昨日も見ました。明日も見ます！\nB：えっ、どういうことですか？\nA：那部电影一点儿也没意思哦。不过我昨天也看了，明天还要看！B：咦，这是怎么回事呀？\n听到对方前后矛盾、令人费解的话时，用「どういうことですか」追问原因或背后的意思。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:71988a4c4c398fc112d38dffe2616e54",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 42,
+                    "end": 45,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i_negative",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:ikura_desu_ka",
+                  "grammar:expression:wakarimashita",
+                  "grammar:particle_mo:additive",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1008460:でも:jmdict:1008460:sense:1",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1188760:いつ:jmdict:1188760:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1533580:おもしろい:jmdict:1533580:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:expression:dou_iu_koto"
+                ],
+                "reviewed": true
+              }
             }
           ]
         },
@@ -541,6 +602,10 @@
           },
           "20f844a452a6e322d2451f26115826461e38d8ab00f0b2f15087b72c5fdf6e03": {
             "background_glosses": []
+          },
+          "context:71988a4c4c398fc112d38dffe2616e54": {
+            "task_family": "contextual_completion",
+            "scaffold": "recognition"
           }
         }
       }

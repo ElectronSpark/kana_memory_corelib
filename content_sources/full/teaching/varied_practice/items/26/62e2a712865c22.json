@@ -3368,6 +3368,35 @@
               },
               "hint": "昨天给妹妹买了书。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "昨日、妹（　）本を買いました。",
+              "task": "用假名补全句子：昨天给妹妹买了书。",
+              "answer": "に",
+              "accepted_answers": [
+                "に"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日、妹に本を買いました。\n昨天给妹妹买了书。\n为谁买，用「人＋に」；说成「妹と」就成了“和妹妹一起买”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:5e23e685c278ea67773468e2f98819a7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "grammar_reorder": [
@@ -6069,6 +6098,10 @@
               "和那位职员一起查询": "句中「受付の人に」表示「向前台的人询问号码」（句意：A：这个号码没问题吗？B：是的，我问了前台的人），并非对方主动开口、一起查询或在窗口听广播。",
               "在接待窗口听广播": "句中「受付の人に」表示「向前台的人询问号码」（句意：A：这个号码没问题吗？B：是的，我问了前台的人），并非对方主动开口、一起查询或在窗口听广播。"
             }
+          },
+          "context:5e23e685c278ea67773468e2f98819a7": {
+            "task_family": "contextual_completion",
+            "scaffold": "retrieval"
           }
         },
         "history": {

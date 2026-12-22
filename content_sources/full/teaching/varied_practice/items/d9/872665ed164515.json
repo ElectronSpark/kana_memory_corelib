@@ -3484,6 +3484,54 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "新しい ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "新しい会社を作るに際して、家族とよく相談しました。",
+              "accepted_answers": [
+                "新しい会社を作るに際して、家族とよく相談しました。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "新しい",
+                "会社を",
+                "作るに際して、",
+                "家族と",
+                "よく",
+                "相談しました。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "新しい会社を作るに際して、家族とよく相談しました。\n在创办新公司之际，和家人认真商量过。\n表示“充分、认真商量”时「よく」紧贴动词「相談しました」（前置作「よく家族と…」易偏向频率“经常”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:007968e7f38b9ac213d505d0d20ebee3",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 18,
+                    "quote": "新しい ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1192150:かぞく:jmdict:1192150:sense:1",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "reviewed": true
+              },
+              "hint": "在创办新公司之际，和家人认真商量过。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -5928,6 +5976,10 @@
               "利用します": "在活用词形、时态或肯否上与本句要求不符；按「に際して：在重要事项之际」此处应填「利用する」。",
               "利用しての": "接续或词形不符合「に際して：在重要事项之际」（在重要场合作正式说明或致意），此处正确形式为「利用する」。"
             }
+          },
+          "context:007968e7f38b9ac213d505d0d20ebee3": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         }
       }

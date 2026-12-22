@@ -316,6 +316,50 @@
                   "grammar:particle_mo:additive",
                   "grammar:particle_no:possession",
                   "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1566210:いずれ:jmdict:1566210:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この店の本は、（　）の本も高いです。",
+              "task": "补全句子：这家店的书无论哪一本都很贵。",
+              "answer": "いずれ",
+              "choices": [
+                "いずれ",
+                "いつも",
+                "どこか",
+                "なかなか"
+              ],
+              "feedback": "この店の本は、いずれの本も高いです。\n这家店的书，哪一本都很贵。\n「いずれの＋名词＋も」表示范围内的“无论哪一个……都”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9df4ba77edfd8a67d0cec621ec1ed628",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
                   "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
                   "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
@@ -609,7 +653,7 @@
                 "哪个都（いずれも）",
                 "我（郑重第一人称自称）",
                 "你（随便第二人称）",
-                "仅仅；一点点（微度连体词）"
+                "仅仅；一点点"
               ],
               "feedback": "哪本书都很贵。\n代词。「いずれも」表示“哪个都、全都”，「いずれの＋名词＋も」表示“无论哪个…都”，是书面、郑重的说法；副词“早晚、总有一天”是另一义项。",
               "safe": true,
@@ -634,7 +678,7 @@
                   "grammar:copula:polite",
                   "grammar:particle_mo:additive",
                   "grammar:particle_no:possession",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
                 ],
                 "coverage_scope": "focused",
@@ -673,6 +717,49 @@
                   }
                 ],
                 "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1566210:いずれ:jmdict:1566210:sense:2"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "いずれの本も高いです。",
+              "task": "「いずれ」在本课中的意思是？",
+              "answer": "哪个都（いずれも）",
+              "choices": [
+                "哪个都（いずれも）",
+                "我（郑重第一人称自称）",
+                "你（随便第二人称）",
+                "仅仅；一点点（微度连体词）"
+              ],
+              "feedback": "哪本书都很贵。\n代词。「いずれも」表示“哪个都、全都”，「いずれの＋名词＋も」表示“无论哪个…都”，是书面、郑重的说法；副词“早晚、总有一天”是另一义项。",
+              "safe": true,
+              "readings": {
+                "いずれ": "いずれ"
+              },
+              "input_mode": "choice",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:8b9aa54bc90f8313ea42d44aa6590571",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "いずれ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1566210:いずれ:jmdict:1566210:sense:2"
@@ -799,7 +886,15 @@
             }
           },
           "94a15058f2ac4e1bd9e2b4d73f9c2b1b1b8ba82fd885b0febd4850ff1fbd47f6": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 13,
+                "end": 15,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "いずれ": "正确：「いずれの＋名词＋も」是书面郑重表达，表示“无论哪一本（书）都……”。",
               "いつも": "是时间频率副词“总是”，不能接「の本も」修饰具体书籍个体。",
@@ -844,7 +939,15 @@
             }
           },
           "8964aebb9e5942a4a45b3f8343cbc7c62d995c9bd864e6acf4b56cff3eaeadb7": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 6,
+                "end": 8,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "哪个都（いずれも）": "正是较正式的书面代词「いずれ（何れ）」，相当于口语「どれ／どちら」，接助词「も」构成「いずれも」即表“哪一个都…、全都…”（「いずれも正しい＝哪一个都正确」；作副词还可表“迟早”）。",
               "我（郑重第一人称自称）": "对应正式自称代词「わたくし（私）」，指说话人自己，不是泛指多个选项中任一或全部的「いずれ（も）」。",
@@ -859,6 +962,24 @@
               "哪位（专问人物的敬语疑问词）": "疑问代词「どなた」专门礼貌发问某人是谁；「いずれ」在现代主要指事物选项或方向中的“哪一个”，接「も」表统括“全都”。",
               "我们（第一人称复数）": "对应复数人称代词「私たち」，指我方人员而非指代各备选项的「いずれ」。",
               "自己；本人": "对应反身代词「自分（じぶん）」，不是选项代词「いずれ」。"
+            }
+          },
+          "0faf06bd63b643cc83e8c20f2fc1c4fe6ec591af527dec3a9757962ffb2afc91": {
+            "background_glosses": [],
+            "option_notes": {
+              "いずれ": "正确：「いずれの＋名词＋も」是书面郑重表达，表示“无论哪一本（书）都……”。",
+              "いつも": "是时间频率副词“总是”，不能接「の本も」修饰具体书籍个体。",
+              "どこか": "指“某处”，与「この店の本」指代不符。",
+              "なかなか": "是程度副词，不能接「の本」作定语指代“哪一本书”。"
+            }
+          },
+          "92276fecd30886de41cd89028873325f250b17fbb9d5442aa3f7756305a4a270": {
+            "background_glosses": [],
+            "option_notes": {
+              "哪个都（いずれも）": "正是较正式的书面代词「いずれ（何れ）」，相当于口语「どれ／どちら」，接助词「も」构成「いずれも」即表“哪一个都…、全都…”（「いずれも正しい＝哪一个都正确」；作副词还可表“迟早”）。",
+              "我（郑重第一人称自称）": "对应正式自称代词「わたくし（私）」，指说话人自己，不是泛指多个选项中任一或全部的「いずれ（も）」。",
+              "你（随便第二人称）": "对应口语随便称呼对方的「あんた／君」，无论人称还是正式书面语体都与「いずれ」完全不同。",
+              "仅仅；一点点": "连体词「ほんの」表数量微乎其微，不是涵盖各选项“哪个都…”的「いずれも」。"
             }
           }
         }

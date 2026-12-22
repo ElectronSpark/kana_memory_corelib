@@ -860,7 +860,7 @@
                   "grammar:particle_no:possession",
                   "grammar:topic:wa",
                   "grammar:verb:masu",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
                 ],
@@ -943,7 +943,7 @@
                   "grammar:verb:masu",
                   "grammar:verb:polite_past",
                   "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
                   "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
@@ -1108,6 +1108,93 @@
                 "reviewed": true,
                 "opens_after_reviews": 2,
                 "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "この店の料理は高すぎます。",
+              "task": "句中「高すぎます」在这句话里表达什么？",
+              "answer": "菜价贵得超出预算",
+              "choices": [
+                "菜价贵得超出预算",
+                "这家店的菜很便宜",
+                "菜价稍微有点贵",
+                "这家店非常有名"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "この店の料理は高すぎます。\n这家店的菜太贵了。\n「高い」→「高すぎます」，表示贵得超过能接受的程度。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:999680a703d907673b6834c0fbff4b15",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 12,
+                    "quote": "高すぎます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "黒い靴は高すぎます。白い靴は安いです。私は白い靴を買いました。",
+              "task": "为什么没买黑色的鞋？",
+              "answer": "太贵了",
+              "choices": [
+                "太贵了",
+                "太便宜了",
+                "太大了",
+                "颜色不好"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "黒い靴は高すぎます。白い靴は安いです。私は白い靴を買いました。\n黑鞋太贵，白鞋便宜。我买了白鞋。\n「高すぎます」：贵得超过能接受的程度。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:931eb4d12b07fce063becd4310f1523b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 31,
+                    "quote": "黒い靴は高すぎます。白い靴は安いです。私は白い靴を買いました。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "clothes_shopping"
               }
             }
           ],
@@ -3215,7 +3302,7 @@
                   "grammar:topic:wa",
                   "grammar:verb:masu",
                   "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1"
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2"
                 ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
@@ -3275,6 +3362,55 @@
                 "reviewed": true,
                 "opens_after_reviews": 8,
                 "scenario_id": "health_pharmacy"
+              }
+            },
+            {
+              "prompt": "这双鞋太贵了。",
+              "task": "この靴／高い。用礼貌体。",
+              "answer": "この靴は高すぎます",
+              "accepted_answers": [
+                "この靴は高すぎます",
+                "このくつはたかすぎます",
+                "この靴はたかすぎます",
+                "このくつは高すぎます"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "この靴は高すぎます。\n这双鞋太贵了。\n「高い」→「高すぎます」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:86665c8564198e652ccf4f679d6e8fea",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 7,
+                    "quote": "这双鞋太贵了。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:degree:sugiru"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "clothes_shopping"
               }
             }
           ]
@@ -3737,6 +3873,24 @@
               "小さ": "注意小さい→小さすぎる，而不是小さいすぎる（句意：这字太小了。）。",
               "小さい": "来自「小さい（ちいさい）」（意为「小；尺寸小」），不符合此处句意与语法要求。",
               "小さく": "来自「小さい（ちいさい）」（意为「小；尺寸小」），不符合此处句意与语法要求。"
+            }
+          },
+          "150d068c72a7804315a30e43fef0065fc47e45ad031842a0029ed8c56e7c97dd": {
+            "background_glosses": [],
+            "option_notes": {
+              "菜价贵得超出预算": "「高い」→「高すぎます」，表示贵得超过能接受的程度。（句意：这家店的菜太贵了）。",
+              "这家店的菜很便宜": "偏离了句中「高すぎます」在本句中的含义（すぎる：过度：说明程度超过合适范围）；原句意为「这家店的菜太贵了」。",
+              "菜价稍微有点贵": "偏离了句中「高すぎます」在本句中的含义（すぎる：过度：说明程度超过合适范围）；原句意为「这家店的菜太贵了」。",
+              "这家店非常有名": "偏离了句中「高すぎます」在本句中的含义（すぎる：过度：说明程度超过合适范围）；原句意为「这家店的菜太贵了」。"
+            }
+          },
+          "233e75c0761aeeda4f7443202bc45250536e25ba10691e7c4a19081bc2fc3576": {
+            "background_glosses": [],
+            "option_notes": {
+              "太贵了": "「高すぎます」：贵得超过能接受的程度。（句意：黑鞋太贵，白鞋便宜。我买了白鞋）。",
+              "太便宜了": "与原文信息不符：原句意为「黑鞋太贵，白鞋便宜。我买了白鞋」，由本课语法（すぎる：过度）可知正确内容应为「太贵了」。",
+              "太大了": "与原文信息不符：原句意为「黑鞋太贵，白鞋便宜。我买了白鞋」，由本课语法（すぎる：过度）可知正确内容应为「太贵了」。",
+              "颜色不好": "与原文信息不符：原句意为「黑鞋太贵，白鞋便宜。我买了白鞋」，由本课语法（すぎる：过度）可知正确内容应为「太贵了」。"
             }
           }
         }

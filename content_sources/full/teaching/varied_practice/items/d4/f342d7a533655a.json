@@ -1665,7 +1665,7 @@
                   "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
                   "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
                   "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
                   "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
                 ],
@@ -2377,6 +2377,51 @@
                   "grammar:explanation:wake"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "この部屋は広くて、駅にも近いです。値段が高い（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "わけです",
+              "choices": [
+                "わけです",
+                "はずがありません",
+                "ことにします"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "この部屋は広くて、駅にも近いです。値段が高いわけです。\n这个房间又大，离车站又近。难怪价格贵。\n根据“房间大、离车站近”得出“价格贵”是理所当然，用「わけです」；「はずがありません」是“不可能”，和前面矛盾；「ことにします」是做决定，不合。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:84aa1b4ad17556d0aa5a662d6fde10a6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "home_rent_move"
               }
             }
           ],
@@ -3712,7 +3757,15 @@
             }
           },
           "8cb5c732964327755c63cca265b1b39e1f608b95761b9e9ccdaf4ff0e0f2c0b9": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 20,
+                "end": 22,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "わけです": "根据“房间大、离车站近”得出“价格贵”是理所当然，用「わけです」（句意：这个房间又大，离车站又近。难怪价格贵。）。",
               "はずがありません": "是“不可能”，和前面矛盾。",
@@ -3855,6 +3908,14 @@
               "わけだ": "不要把每个因果句都加わけだ（句意：他在这里住了十年，难怪熟悉道路。）。",
               "ところだ": "对应「ところ：正要・正在・刚刚」（标出动作处于开始前、进行中或刚完成的阶段），与本句语法或语境不符。",
               "ために": "对应「ために：目的」（说明主动行动所追求的目的），与本句语法或语境不符。"
+            }
+          },
+          "b7583183ca52d94fcff0f0bde8a001f7643c5ca5192ab92c18ce2684ba0bb4a8": {
+            "background_glosses": [],
+            "option_notes": {
+              "わけです": "根据“房间大、离车站近”得出“价格贵”是理所当然，用「わけです」（句意：这个房间又大，离车站又近。难怪价格贵。）。",
+              "はずがありません": "是“不可能”，和前面矛盾。",
+              "ことにします": "是做决定，不合。"
             }
           }
         }

@@ -679,7 +679,7 @@
                   "word:jmdict:1158880:ちがう:jmdict:1158880:sense:1",
                   "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
                   "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
                   "word:jmdict:1461160:ふたつ:jmdict:1461160:sense:1",
                   "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
@@ -911,6 +911,57 @@
                 ],
                 "reviewed": true,
                 "opens_after_reviews": 8,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "A：二つの部屋は、どう違いますか。\nB：この部屋は安いのに対して、あの部屋は少し高いです。でも、駅に近いです。",
+              "task": "哪个房间离车站近？",
+              "answer": "贵一点的那间",
+              "choices": [
+                "贵一点的那间",
+                "便宜的这间",
+                "两间都近",
+                "两间都远"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：二つの部屋は、どう違いますか。\nB：この部屋は安いのに対して、あの部屋は少し高いです。でも、駅に近いです。\nA：两个房间有什么不同？B：这间便宜，而那间稍贵一点，不过离车站近。\n「安いのに対して」对比两间的价钱；离车站近的是贵一点的那间。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:2fba77a16610ff5c9398028eefbb4faa",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 55,
+                    "quote": "A：二つの部屋は、どう違いますか。\nB：この部屋は安いのに対して、あの部屋は少し高いです。でも、駅に近いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1158880:ちがう:jmdict:1158880:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1461160:ふたつ:jmdict:1461160:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
                 "scenario_id": "home_rent_move"
               }
             }
@@ -1978,6 +2029,45 @@
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "grammar:contrast:no_ni_taishite"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "兄が慎重なのに（　）、弟はすぐ行動します。",
+              "task": "补全句子。\n哥哥谨慎，弟弟则马上行动。",
+              "answer": "対して",
+              "accepted_answers": [
+                "対して",
+                "たいして",
+                "対し",
+                "たいし"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": false,
+              "safe": false,
+              "feedback": "兄が慎重なのに対して、弟はすぐ行動します。\n哥哥谨慎，弟弟则马上行动。\n并列两个人的特点。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:05442202f317b64c7ca318174cec77a2",
+                "example_id": "example:f77490922f0b17efddac8520afecc357",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1"
                 ],
                 "reviewed": true
               }
@@ -3986,6 +4076,15 @@
               "なのに対して": "这是并列对比，不必具有のに所含的遗憾或出乎预期（句意：姐姐安静，相比之下妹妹活泼。）。",
               "のに対して": "对应「に対して：作用对象」（指出态度或行动直接朝向的对象），与本句语法或语境不符。",
               "だのに対して": "对应「に対して：作用对象」（指出态度或行动直接朝向的对象），与本句语法或语境不符。"
+            }
+          },
+          "ed822e50cc5d5d713c55d125b360cc0e5b6645f1ba9339caa85242b10e0331b0": {
+            "background_glosses": [],
+            "option_notes": {
+              "贵一点的那间": "「安いのに対して」对比两间的价钱；离车站近的是贵一点的那间。（句意：A：两个房间有什么不同？B：这间便宜，而那间稍贵一点，不过离车站近）。",
+              "便宜的这间": "与原文信息不符：原句意为「A：两个房间有什么不同？B：这间便宜，而那间稍贵一点，不过离车站近」，由本课语法（のに対して：对比）可知正确内容应为「贵一点的那间」。",
+              "两间都近": "与原文信息不符：原句意为「A：两个房间有什么不同？B：这间便宜，而那间稍贵一点，不过离车站近」，由本课语法（のに対して：对比）可知正确内容应为「贵一点的那间」。",
+              "两间都远": "与原文信息不符：原句意为「A：两个房间有什么不同？B：这间便宜，而那间稍贵一点，不过离车站近」，由本课语法（のに対して：对比）可知正确内容应为「贵一点的那间」。"
             }
           }
         }

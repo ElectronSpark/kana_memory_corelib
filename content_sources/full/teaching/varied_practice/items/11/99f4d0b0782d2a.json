@@ -368,7 +368,7 @@
                   "grammar:particle_ga:subject",
                   "grammar:particle_no:possession",
                   "grammar:verb:masu",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
@@ -538,7 +538,7 @@
                   "grammar:reason:kara",
                   "grammar:verb:masen",
                   "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1362100:しんせん:jmdict:1362100:sense:1",
                   "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
                   "word:yasui:inexpensive"
@@ -871,6 +871,94 @@
                 ],
                 "background_ids": [],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "高い店の料理がおいしいとは限りません。",
+              "task": "句中「おいしいとは限りません」在这句话里表达什么？",
+              "answer": "贵的店菜未必好吃，也有例外",
+              "choices": [
+                "贵的店菜未必好吃，也有例外",
+                "贵的店做的菜一律难以下咽",
+                "听说价钱高的馆子做菜好",
+                "价钱高的馆子理应做得好"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "高い店の料理がおいしいとは限りません。\n贵的店菜不一定好吃。\nとは限らない：否定“必定如此”，并不是说全都不好吃。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:0c21f2890ea4c2efaeebb3ee47514997",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 18,
+                    "quote": "おいしいとは限りません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：高い野菜のほうが新鮮でしょう？\nB：高いから新鮮だとは限りませんよ。この安い野菜もとても新鮮です。",
+              "task": "B是什么意思？",
+              "answer": "贵不一定新鲜，便宜的也新鲜",
+              "choices": [
+                "贵不一定新鲜，便宜的也新鲜",
+                "贵的菜一定比便宜的新鲜",
+                "便宜的菜都不太新鲜",
+                "这家超市的菜又贵又不怎么新鲜"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：高い野菜のほうが新鮮でしょう？\nB：高いから新鮮だとは限りませんよ。この安い野菜もとても新鮮です。\nA：贵的菜更新鲜吧？B：贵不一定就新鲜。这个便宜的菜也很新鲜。\nB用「新鮮だとは限りません」否定A“贵＝新鲜”的想法，并举出便宜菜这个例外。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:fca1b8f9ee84487936f40cc150114414",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 51,
+                    "quote": "A：高い野菜のほうが新鮮でしょう？\nB：高いから新鮮だとは限りませんよ。この安い野菜もとても新鮮です。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:comparison:hou",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:plain:copula",
+                  "grammar:reason:kara",
+                  "grammar:verb:masen",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1362100:しんせん:jmdict:1362100:sense:1",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
               }
             }
           ],
@@ -1392,7 +1480,7 @@
                   "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
                   "word:jmdict:1193060:くだもの:jmdict:1193060:sense:1",
                   "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:yasui:inexpensive"
                 ],
@@ -1913,7 +2001,7 @@
                   "grammar:plain:copula",
                   "grammar:verb:masen",
                   "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
                   "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
                   "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
@@ -1927,7 +2015,7 @@
             },
             {
               "input_mode": "choice",
-              "prompt": "日本に長く住んでいても、日本のことを全部知っている（　）。",
+              "prompt": "日本に住んでいても、日本のことを全部知っている（　）。",
               "task": "选出填入（　）最合适的一项。",
               "answer": "とは限らない",
               "choices": [
@@ -1936,7 +2024,7 @@
                 "はもちろん",
                 "ことになっている"
               ],
-              "feedback": "「全部知っているとは限らない」表示部分否定一般刻板印象：“就算在日本住得久，也未必什么都知道”。",
+              "feedback": "日本に住んでいても、日本のことを全部知っているとは限らない。\n就算住在日本，也未必了解日本的全部事情。\n「〜とは限らない」用于部分否定一概而论的刻板印象，表示“未必都如此”。",
               "practice": {
                 "schema_version": 1,
                 "task_family": "grammar_contextual_cloze",
@@ -1944,13 +2032,12 @@
                 "scaffold": "recognition",
                 "target_spans": [
                   {
-                    "start": 25,
-                    "end": 28,
+                    "start": 23,
+                    "end": 26,
                     "quote": "（　）"
                   }
                 ],
                 "background_ids": [
-                  "grammar:adjective:adverbial",
                   "grammar:particle_ni:existence",
                   "grammar:particle_no:possession",
                   "grammar:particle_o:object",
@@ -1960,7 +2047,6 @@
                   "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
                   "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
                   "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
-                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
                   "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
                 ],
                 "coverage_scope": "focused",
@@ -2053,6 +2139,138 @@
                   "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
                   "word:jmdict:1559160:れんしゅう:jmdict:1559160:sense:1",
                   "word:jmdict:1591420:きまる:jmdict:1591420:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:towa_kagiranai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "高い果物がいつもおいしい（　）。この安い果物もとても甘いですよ。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "とは限りません",
+              "choices": [
+                "とは限りません",
+                "はずです",
+                "ようです",
+                "でしょう"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "高い果物がいつもおいしいとは限りません。この安い果物もとても甘いですよ。\n贵的水果不一定都好吃。这个便宜的水果也很甜哦。\n后一句举出例外，所以用「とは限りません」；「はずです」「ようです」「でしょう」都是肯定的推断，和例外矛盾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:27fa95c8392647e869cd1afd3eb9c8bc",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1193060:くだもの:jmdict:1193060:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "値段が高い物が、いつもいい物だ（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "とは限りません",
+              "choices": [
+                "とは限りません",
+                "に違いありません",
+                "にほかなりません",
+                "わけにはいきません"
+              ],
+              "feedback": "「普通形＋とは限らない／とは限りません」用于否定绝对化判断：“贵的东西未必总是好东西”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:a1dd949d6594c9d38c1f2e26561e6a2e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ga:subject",
+                  "grammar:plain:copula",
+                  "grammar:verb:masen",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:towa_kagiranai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "日本に長く住んでいても、日本のことを全部知っている（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "とは限らない",
+              "choices": [
+                "とは限らない",
+                "に限り",
+                "はもちろん",
+                "ことになっている"
+              ],
+              "feedback": "「全部知っているとは限らない」表示部分否定一般刻板印象：“就算在日本住得久，也未必什么都知道”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:39d20a991ed41882f9d2213d31b9d7ef",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:te_iru:progressive",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1420470:しる:jmdict:1420470:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
                 ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
@@ -2852,6 +3070,80 @@
                   "grammar:particle_ga:subject",
                   "grammar:verb:masen",
                   "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1605820:よい:jmdict:1605820:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:exam:towa_kagiranai"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "discussion_opinion"
+              }
+            },
+            {
+              "prompt": "高い物がいつも良いですとは限りません。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "高い物がいつも良いとは限りません",
+              "accepted_answers": [
+                "高い物がいつも良いとは限りません",
+                "高い物がいつもいいとは限りません",
+                "たかいものがいつもよいとはかぎりません",
+                "たかいものがいつもいいとはかぎりません",
+                "高い物がいつも良いとはかぎりません",
+                "高い物がいつもよいとは限りません",
+                "高い物がいつもよいとはかぎりません",
+                "高いものがいつも良いとは限りません",
+                "高いものがいつも良いとはかぎりません",
+                "高いものがいつもよいとは限りません",
+                "高いものがいつもよいとはかぎりません",
+                "たかい物がいつも良いとは限りません",
+                "たかい物がいつも良いとはかぎりません",
+                "たかい物がいつもよいとは限りません",
+                "たかい物がいつもよいとはかぎりません",
+                "たかいものがいつも良いとは限りません",
+                "たかいものがいつも良いとはかぎりません",
+                "たかいものがいつもよいとは限りません",
+                "高い物がいつもいいとはかぎりません",
+                "高いものがいつもいいとは限りません",
+                "高いものがいつもいいとはかぎりません",
+                "たかい物がいつもいいとは限りません",
+                "たかい物がいつもいいとはかぎりません",
+                "たかいものがいつもいいとは限りません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "known_wrong": [
+                "高い物がいつも良いですとは限りません。"
+              ],
+              "feedback": "高い物がいつも良いとは限りません。\n贵的东西不一定总是好。\n「とは限らない」前用普通形，不用「です」：「良いとは限りません」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:e61d1d2ad6d7ea1f0a2f6ff40293a4b2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "良いですとは"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masen",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
                   "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
                   "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
                   "word:jmdict:1605820:よい:jmdict:1605820:sense:1"
@@ -3324,7 +3616,15 @@
             }
           },
           "a9f1482139de7d43179917dd346c447d88d8927837becf56ac3c3c203773d75f": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "贵的店菜未必好吃，也有例外": "とは限らない：否定“必定如此”，并不是说全都不好吃。（句意：贵的店菜不一定好吃）。",
               "贵的店做的菜一律难以下咽": "句中「おいしいとは限りません」表示「贵的店菜未必好吃，也有例外」（句意：贵的店菜不一定好吃），并非说全都不好吃。",
@@ -3423,7 +3723,15 @@
             }
           },
           "f75ff54bb8c1f2202067fafce7c0ec46d4e2a9e915f25260f2ea0a7d289bdc6e": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "とは限りません": "后一句举出例外，所以用「とは限りません」（句意：贵的水果不一定都好吃。这个便宜的水果也很甜哦。）。",
               "はずです": "与「ようです」「でしょう」都是肯定的推断，和例外矛盾。",
@@ -3501,7 +3809,15 @@
             "background_glosses": []
           },
           "edf885aabf0a82b78e152b8e81370741000fdab4241c6fab6fec260df9fa17ad": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 3,
+                "end": 5,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "とは限りません": "「普通形＋とは限らない／とは限りません」用于否定绝对化判断：“贵的东西未必总是好东西”。",
               "に違いありません": "对应「ません：礼貌否定」（礼貌地否定动作），与本句语法或语境不符。",
@@ -3556,6 +3872,51 @@
               "とは限りません": "不是说该情况绝不成立，而是保留例外（句意：每天练习未必一定获胜，但练习仍然重要。）。",
               "に決まっています": "对应「〜ている：动作进行」（某个动作现在正在进行。），与本句语法或语境不符。",
               "に違いありません": "对应「ません：礼貌否定」（礼貌地否定动作），与本句语法或语境不符。"
+            }
+          },
+          "5fdbdb4c31156f76d98e6c4b96e38379f71ccb7e784938756d422e24cf2b12e1": {
+            "background_glosses": [],
+            "option_notes": {
+              "贵的店菜未必好吃，也有例外": "とは限らない：否定“必定如此”，并不是说全都不好吃。（句意：贵的店菜不一定好吃）。",
+              "贵的店做的菜一律难以下咽": "句中「おいしいとは限りません」表示「贵的店菜未必好吃，也有例外」（句意：贵的店菜不一定好吃），并非说全都不好吃。",
+              "听说价钱高的馆子做菜好": "表示传闻“听说……”用终结形＋「そうだ／とのことだ」，与原句句中「おいしいとは限りません」用法不同。",
+              "价钱高的馆子理应做得好": "句中「おいしいとは限りません」表示「贵的店菜未必好吃，也有例外」（句意：贵的店菜不一定好吃），并非说全都不好吃。"
+            }
+          },
+          "fdcd4ed5ee6aafdf47a4606c6709a03084210a79a2d1a379d61417fd8dbad3f8": {
+            "background_glosses": [],
+            "option_notes": {
+              "贵不一定新鲜，便宜的也新鲜": "B用「新鮮だとは限りません」否定A“贵＝新鲜”的想法，并举出便宜菜这个例外。（句意：A：贵的菜更新鲜吧？B：贵不一定就新鲜。这个便宜的菜也很新鲜）。",
+              "贵的菜一定比便宜的新鲜": "与原文信息不符：原句意为「A：贵的菜更新鲜吧？B：贵不一定就新鲜。这个便宜的菜也很新鲜」，由本课语法（とは限らない：并非总是如此）可知正确内容应为「贵不一定新鲜，便宜的也新鲜」。",
+              "便宜的菜都不太新鲜": "与原文信息不符：原句意为「A：贵的菜更新鲜吧？B：贵不一定就新鲜。这个便宜的菜也很新鲜」，由本课语法（とは限らない：并非总是如此）可知正确内容应为「贵不一定新鲜，便宜的也新鲜」。",
+              "这家超市的菜又贵又不怎么新鲜": "与原文信息不符：原句意为「A：贵的菜更新鲜吧？B：贵不一定就新鲜。这个便宜的菜也很新鲜」，由本课语法（とは限らない：并非总是如此）可知正确内容应为「贵不一定新鲜，便宜的也新鲜」。"
+            }
+          },
+          "3e4c1b8c059653bcc336f1f0cc0cad60135bf25e249fc3510235e8a1f84c25f2": {
+            "background_glosses": [],
+            "option_notes": {
+              "とは限りません": "后一句举出例外，所以用「とは限りません」（句意：贵的水果不一定都好吃。这个便宜的水果也很甜哦。）。",
+              "はずです": "与「ようです」「でしょう」都是肯定的推断，和例外矛盾。",
+              "ようです": "「はずです」「ようです」「でしょう」都是肯定的推断，和例外矛盾。",
+              "でしょう": "「はずです」「ようです」「でしょう」都是肯定的推断，和例外矛盾。"
+            }
+          },
+          "345df8b089b9cabc2f04c403e8c29c4d173d85714fc21f2000db0d094d1267e9": {
+            "background_glosses": [],
+            "option_notes": {
+              "とは限りません": "「普通形＋とは限らない／とは限りません」用于否定绝对化判断：“贵的东西未必总是好东西”。",
+              "に違いありません": "对应「ません：礼貌否定」（礼貌地否定动作），与本句语法或语境不符。",
+              "にほかなりません": "对应「ません：礼貌否定」（礼貌地否定动作），与本句语法或语境不符。",
+              "わけにはいきません": "「〜わけにはいきません」表示受情理、责任或处境限制“不能做……”，与本句逻辑不符。"
+            }
+          },
+          "dd040e87e634fa62575364681503aa7b1d3325a2357dff43f3eec70b2f9111d5": {
+            "background_glosses": [],
+            "option_notes": {
+              "とは限らない": "「全部知っているとは限らない」用于部分否定一概而论的刻板印象：“就算住在日本，也未必了解日本的全部事情”。",
+              "に限り": "对应「に限り：仅限条件」（正式限定规则的适用对象或时间），与本句语法或语境不符。",
+              "はもちろん": "对应「はもちろん：以理所当然的一项为起点」（把前项当作当然成立，再追加后项），与本句语法或语境不符。",
+              "ことになっている": "对应「ことになっている：规章安排」（说明已经存在的制度或约定），与本句语法或语境不符。"
             }
           }
         }

@@ -1397,7 +1397,6 @@
                   }
                 ],
                 "background_ids": [
-                  "grammar:reason:node",
                   "grammar:adjective:i",
                   "grammar:copula:polite",
                   "grammar:invitation:masenka",
@@ -1405,11 +1404,12 @@
                   "grammar:particle_de:means",
                   "grammar:particle_kara_made:range",
                   "grammar:question:ka",
+                  "grammar:reason:node",
                   "grammar:topic:wa",
                   "word:jmdict:1076190:タクシー:jmdict:1076190:sense:1",
                   "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
                   "word:jmdict:1177800:とおい:jmdict:1177800:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
                   "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
                 ],
@@ -1461,6 +1461,93 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "A：そのスカートを買いますか。\nB：買いません。高いですから。",
+              "task": "B为什么不买？",
+              "answer": "因为太贵了",
+              "choices": [
+                "因为太贵了",
+                "因为颜色不好",
+                "因为已经有了",
+                "因为不合身"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：そのスカートを買いますか。\nB：買いません。高いですから。\nA：那条裙子您买吗？B：不买，因为太贵了。\n「高いですから。」说明不买的原因是太贵了，并非颜色不好、已有或不合身。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:3be2643ab3ac28afdffe903f611f8964",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 31,
+                    "quote": "A：そのスカートを買いますか。\nB：買いません。高いですから。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:verb:nai_godan",
+                  "word:jmdict:1067470:スカート:jmdict:1067470:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "A：駅まで遠いので、タクシーで行きませんか。\nB：タクシーは高いですから、歩きましょう。",
+              "task": "B 为什么想走路去？",
+              "answer": "觉得坐出租车太贵",
+              "choices": [
+                "觉得坐出租车太贵",
+                "因为到车站很远",
+                "因为B喜欢走路",
+                "因为出租车不来"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：駅まで遠いので、タクシーで行きませんか。\nB：タクシーは高いですから、歩きましょう。\nA：到车站很远，坐出租车去吧？B：出租车贵，走过去吧。\nA用「ので」平和地说明理由再邀请；B用「高いですから」摆出自己的理由，再用「歩きましょう」提议。“车站远”是A的理由，不是B的。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:f321e89899ec73ad96d9b5d0d850db05",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 44,
+                    "quote": "A：駅まで遠いので、タクシーで行きませんか。\nB：タクシーは高いですから、歩きましょう。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:reason:node",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:invitation:masenka",
+                  "grammar:invitation:mashou",
+                  "grammar:particle_de:means",
+                  "grammar:particle_kara_made:range",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1076190:タクシー:jmdict:1076190:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1177800:とおい:jmdict:1177800:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "train_station"
               }
             },
             {
@@ -3422,7 +3509,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
                   "grammar:verb:masen",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
                   "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
@@ -3773,6 +3860,47 @@
                 "けど": "表示转折“虽然外面冷，但是……”，与后项顺理成章进屋避寒相反。",
                 "とか": "用于列举例子，不能连接因果分句。",
                 "より": "用于比较基准，接在名词后而非此处的因果句连接位。"
+              }
+            },
+            {
+              "prompt": "この服は少し（　）から、買いません。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "高い",
+              "choices": [
+                "高い",
+                "安い",
+                "きれいだ"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "この服は少し高いから、買いません。\n因为这件衣服有点贵，所以不买。\n后句是「買いません」（不买），「から」前应填不买的合理理由「高い」（贵）。\n「安い」（便宜）和「きれいだ」（漂亮）都是正面的评价，加上「少し」也不能自然作为“所以不买”的理由。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:bfa045d4f44c1c40ee54d4950a1939e8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "clothes_shopping"
               }
             }
           ],
@@ -7147,6 +7275,32 @@
               "因为颜色不好": "与原文信息不符：原句意为「A：那条裙子您买吗？B：不买，因为太贵了」，由本课语法（から：说明理由）可知正确内容应为「因为太贵了」。",
               "因为已经有了": "与原文信息不符：原句意为「A：那条裙子您买吗？B：不买，因为太贵了」，由本课语法（から：说明理由）可知正确内容应为「因为太贵了」。",
               "因为不合身": "与原文信息不符：原句意为「A：那条裙子您买吗？B：不买，因为太贵了」，由本课语法（から：说明理由）可知正确内容应为「因为太贵了」。"
+            }
+          },
+          "507687578374d7257620e134f35e45a622294887e2fff79f4da3e2c7ad73c6f2": {
+            "background_glosses": [],
+            "option_notes": {
+              "觉得坐出租车太贵": "B用「タクシーは高いですから」明确交代提议步行的原因是嫌出租车贵。",
+              "因为到车站很远": "「駅まで遠いので」是A提议打车的理由，并非B想走路的理由。",
+              "因为B喜欢走路": "B只说出租车贵而提议走过去，没提自己喜不喜欢走路。",
+              "因为出租车不来": "句中完全没有提到叫不到车或出租车不来。"
+            }
+          },
+          "cbe84d380e8ef73c16bf1d31e1679cba4c10fd163b94f39974cac265d622d7f2": {
+            "background_glosses": [],
+            "option_notes": {
+              "因为太贵了": "「高いですから。」说明不买的原因是太贵了，并非颜色不好、已有或不合身。（句意：A：那条裙子您买吗？B：不买，因为太贵了）。",
+              "因为颜色不好": "与原文信息不符：原句意为「A：那条裙子您买吗？B：不买，因为太贵了」，由本课语法（から：说明理由）可知正确内容应为「因为太贵了」。",
+              "因为已经有了": "与原文信息不符：原句意为「A：那条裙子您买吗？B：不买，因为太贵了」，由本课语法（から：说明理由）可知正确内容应为「因为太贵了」。",
+              "因为不合身": "与原文信息不符：原句意为「A：那条裙子您买吗？B：不买，因为太贵了」，由本课语法（から：说明理由）可知正确内容应为「因为太贵了」。"
+            }
+          },
+          "085aff30fe288f0fcbe6219a8809e3f91eedcaa77c679bd16665e837b7f2e037": {
+            "background_glosses": [],
+            "option_notes": {
+              "高い": "后句是「買いません」（不买），「から」前应填不买的合理理由「高い」（贵）（句意：因为这件衣服有点贵，所以不买。）。",
+              "安い": "（便宜）和「きれいだ」（漂亮）都是正面的评价，加上「少し」也不能自然作为“所以不买”的理由。",
+              "きれいだ": "「安い」（便宜）和「きれいだ」（漂亮）都是正面的评价，加上「少し」也不能自然作为“所以不买”的理由。"
             }
           }
         }

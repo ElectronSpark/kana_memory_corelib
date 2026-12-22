@@ -2463,6 +2463,55 @@
               },
               "hint": "第一次做却做得相当好。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "医者 ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "医者にしては、甘い物をよく食べますね。",
+              "accepted_answers": [
+                "医者にしては、甘い物をよく食べますね。",
+                "医者にしては、よく甘い物を食べますね。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "医者",
+                "にしては、",
+                "甘い物を",
+                "よく",
+                "食べますね。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "医者にしては、甘い物をよく食べますね。\n作为医生，你还真是常吃甜食啊。\n「医者＋にしては」以身份为基准表示出乎意料；「よく」放在「甘い物を」前后均自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:3900df7a4e523103c3ced90335ca334d",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "医者 ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "word:jmdict:1159980:いしゃ:jmdict:1159980:sense:1",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "self_intro"
+              },
+              "hint": "作为医生，你还真是常吃甜食啊。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -3371,6 +3420,10 @@
               "をしては": "接续或词形不符合「にしては：按身份或事实看很意外」（按给定身份或事实判断，结果出乎预期），此处正确形式为「にしては」。",
               "でしては": "接续或词形不符合「にしては：按身份或事实看很意外」（按给定身份或事实判断，结果出乎预期），此处正确形式为「にしては」。"
             }
+          },
+          "context:3900df7a4e523103c3ced90335ca334d": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         }
       }

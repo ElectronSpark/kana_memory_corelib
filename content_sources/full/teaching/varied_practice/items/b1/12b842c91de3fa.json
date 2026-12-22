@@ -752,7 +752,7 @@
                   "grammar:particle_mo:additive",
                   "grammar:plain:copula",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
                   "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
                   "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
@@ -981,11 +981,11 @@
               }
             },
             {
-              "prompt": "この靴は、安いわりに、長く使えました。",
+              "prompt": "この靴は、安いわりに、使えました。",
               "task": "句中「安いわりに」在这句话里表达什么？",
-              "answer": "这么便宜，却意外地用了很久",
+              "answer": "这么便宜，却意外地挺耐穿好用",
               "choices": [
-                "这么便宜，却意外地用了很久",
+                "这么便宜，却意外地挺耐穿好用",
                 "因为便宜，所以很快就坏了",
                 "说这双鞋又贵又不耐穿",
                 "说这双鞋比别的鞋贵得多"
@@ -993,7 +993,7 @@
               "input_mode": "choice",
               "strict": true,
               "safe": true,
-              "feedback": "この靴は、安いわりに、長く使えました。\n这双鞋虽然便宜，却穿了很久。\n「安い＋わりに」：い形容词直接接わりに，按“便宜”的预期本以为不耐用，结果用了很久。",
+              "feedback": "この靴は、安いわりに、使えました。\n这双鞋虽然便宜，却意外地挺能穿好用。\n「安い＋わりに」：い形容词直接接「わりに」，表示与“便宜货大概不好用”的常规预期相反，实际却挺好用。",
               "practice": {
                 "schema_version": 1,
                 "task_family": "grammar_in_context",
@@ -1007,18 +1007,107 @@
                   }
                 ],
                 "background_ids": [
-                  "grammar:adjective:adverbial",
                   "grammar:adjective:i",
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
                   "grammar:verb:polite_past",
                   "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
                   "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
-                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
                   "word:yasui:inexpensive"
                 ],
                 "reviewed": true,
                 "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "この服は、値段が高いわりに、色が少ないです。",
+              "task": "句中「値段が高いわりに」在这句话里表达什么？",
+              "answer": "价钱这么高，可选的颜色却很少",
+              "choices": [
+                "价钱这么高，可选的颜色却很少",
+                "说这件衣服又便宜又有很多种颜色",
+                "说喜欢的颜色已经被别人买走了",
+                "说衣服的价钱跟颜色没有关系"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "この服は、値段が高いわりに、色が少ないです。\n这件衣服价钱挺高，颜色却很少。\n「高い＋わりに」：也可以表示不好的意外：按价钱高的预期应该颜色多，实际却很少。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:aedc14012d8008ec23e84b02e22711a5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 13,
+                    "quote": "値段が高いわりに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1348910:すくない:jmdict:1348910:sense:1",
+                  "word:jmdict:1357600:いろ:jmdict:1357600:sense:1",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "A：ここ、高そうだね。\nB：でも、店がきれいなわりに、値段は安いよ。",
+              "task": "句中「店がきれいなわりに」在这句话里表达什么？",
+              "answer": "店面这么漂亮，价钱却意外地便宜",
+              "choices": [
+                "店面这么漂亮，价钱却意外地便宜",
+                "B说店面漂亮，所以价钱一定很贵",
+                "B说这家店又旧又便宜",
+                "B说比起价钱，店面更重要"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：ここ、高そうだね。\nB：でも、店がきれいなわりに、値段は安いよ。\nA：这里好像挺贵的。B：不过店面这么漂亮，价钱却很便宜哦。\n「きれい＋な＋わりに」：な形容词加なわりに；店面漂亮让人以为贵，实际却便宜。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:a66b81bfc93ba66e867360ed30e35d08",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 17,
+                    "end": 26,
+                    "quote": "店がきれいなわりに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:demonstrative:places",
+                  "grammar:evidence:sou_appearance",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:plain:copula",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1591900:きれい:jmdict:1591900:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
               }
             },
             {
@@ -1061,6 +1150,47 @@
                 ],
                 "reviewed": true,
                 "opens_after_reviews": 6,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "この靴は、安いわりに、長く使えました。",
+              "task": "句中「安いわりに」在这句话里表达什么？",
+              "answer": "这么便宜，却意外地用了很久",
+              "choices": [
+                "这么便宜，却意外地用了很久",
+                "因为便宜，所以很快就坏了",
+                "说这双鞋又贵又不耐穿",
+                "说这双鞋比别的鞋贵得多"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "この靴は、安いわりに、長く使えました。\n这双鞋虽然便宜，却穿了很久。\n「安い＋わりに」：い形容词直接接わりに，按“便宜”的预期本以为不耐用，结果用了很久。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:eb22786fccbf7334912440ff91a7b310",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "安いわりに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
                 "scenario_id": "clothes_shopping"
               }
             }
@@ -2562,7 +2692,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:particle_ga:subject",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
                   "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
@@ -2620,6 +2750,55 @@
                 "scenario_id": "home_rent_move"
               },
               "hint": "这个房间虽然是新的，窗户却很难打开。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "この料理は ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "この料理は値段が高いわりに、おいしくないです。",
+              "accepted_answers": [
+                "この料理は値段が高いわりに、おいしくないです。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "この料理は",
+                "値段が",
+                "高い",
+                "わりに、",
+                "おいしくないです。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "この料理は値段が高いわりに、おいしくないです。\n这道菜价钱挺高，却不好吃。\n「値段が高い＋わりに」放在前面作衡量尺度，后面说出不如预期的结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:fbdcc29e481778b8d86277a6c945d86c",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "この料理は ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              },
+              "hint": "这道菜价钱挺高，却不好吃。",
               "hint_policy": "fold_always"
             }
           ],
@@ -3591,6 +3770,33 @@
               "小さい": "可表好或坏的意外，常比较价格、年纪、投入等尺度（句意：这个工具虽小，却挺结实。）。",
               "小さく": "在活用词形、时态或肯否上与本句要求不符；按「わりに：与程度相比出乎预料」此处应填「小さい」。",
               "小さなに": "来自「小さな（ちいさな）」（意为「小的；小（连体词）」），不符合此处句意与语法要求。"
+            }
+          },
+          "4f540f2508f07cbcc89eb42e79e76cdf5726b7583800b0fc5f660b91af32a070": {
+            "background_glosses": [],
+            "option_notes": {
+              "店面这么漂亮，价钱却意外地便宜": "「きれい＋な＋わりに」：な形容词加なわりに；店面漂亮让人以为贵，实际却便宜。（句意：A：这里好像挺贵的。B：不过店面这么漂亮，价钱却很便宜哦）。",
+              "B说店面漂亮，所以价钱一定很贵": "偏离了句中「店がきれいなわりに」在本句中的含义（わりに：与程度相比出乎预料：实际表现与由某个尺度产生的预期不相称）；原句意为「A：这里好像挺贵的。B：不过店面这么漂亮，价钱却很便宜哦」。",
+              "B说这家店又旧又便宜": "偏离了句中「店がきれいなわりに」在本句中的含义（わりに：与程度相比出乎预料：实际表现与由某个尺度产生的预期不相称）；原句意为「A：这里好像挺贵的。B：不过店面这么漂亮，价钱却很便宜哦」。",
+              "B说比起价钱，店面更重要": "偏离了句中「店がきれいなわりに」在本句中的含义（わりに：与程度相比出乎预料：实际表现与由某个尺度产生的预期不相称）；原句意为「A：这里好像挺贵的。B：不过店面这么漂亮，价钱却很便宜哦」。"
+            }
+          },
+          "9d7425103017917bfc57f3ed23d1478b8e631deef0a0616bfae591f7e5996a36": {
+            "background_glosses": [],
+            "option_notes": {
+              "价钱这么高，可选的颜色却很少": "「高い＋わりに」：也可以表示不好的意外：按价钱高的预期应该颜色多，实际却很少。（句意：这件衣服价钱挺高，颜色却很少）。",
+              "说这件衣服又便宜又有很多种颜色": "偏离了句中「値段が高いわりに」在本句中的含义（わりに：与程度相比出乎预料：实际表现与由某个尺度产生的预期不相称）；原句意为「这件衣服价钱挺高，颜色却很少」。",
+              "说喜欢的颜色已经被别人买走了": "原句并未使用被动句式表达“被……”，句意为：这件衣服价钱挺高，颜色却很少。",
+              "说衣服的价钱跟颜色没有关系": "偏离了句中「値段が高いわりに」在本句中的含义（わりに：与程度相比出乎预料：实际表现与由某个尺度产生的预期不相称）；原句意为「这件衣服价钱挺高，颜色却很少」。"
+            }
+          },
+          "a1a8e0841125824d2a6755733ffe0435f6337e1141bf86126c4e6b23af35b815": {
+            "background_glosses": [],
+            "option_notes": {
+              "这么便宜，却意外地挺耐穿好用": "「安い＋わりに」：い形容词直接接「わりに」，按“便宜”的常规预期本以为不好用，实际却耐穿好用（句意：这双鞋虽然便宜，却意外地耐穿好用。）。",
+              "因为便宜，所以很快就坏了": "此项误读为顺接因果；句中「安いわりに、使えました」表示与预期相反，虽然便宜却意外地挺好用。",
+              "说这双鞋又贵又不耐穿": "与原句「安い（便宜）」及「使えました（耐穿好用）」的事实相反。",
+              "说这双鞋比别的鞋贵得多": "句中明确说「安いわりに（虽然便宜，却……）」，并非比别的鞋贵。"
             }
           }
         }

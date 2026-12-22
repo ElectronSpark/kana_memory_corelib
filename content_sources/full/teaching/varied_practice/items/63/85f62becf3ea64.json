@@ -339,8 +339,8 @@
               "answer": "（不）太；（不）怎么",
               "choices": [
                 "（不）太；（不）怎么",
-                "很；非常（肯定高程度！）",
-                "经常；常常（肯定高频率！）",
+                "很；非常",
+                "经常；常常",
                 "一定；务必（强烈肯定愿望）"
               ],
               "input_mode": "choice",
@@ -413,6 +413,54 @@
                   }
                 ],
                 "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "あまり": "あまり"
+              }
+            },
+            {
+              "prompt": "あまり時間がありません。",
+              "task": "「あまり」在本课中的意思是？",
+              "answer": "（不）太；（不）怎么",
+              "choices": [
+                "（不）太；（不）怎么",
+                "很；非常（肯定高程度！）",
+                "经常；常常（肯定高频率！）",
+                "一定；务必（强烈肯定愿望）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "没什么时间了。\n副词，后面接否定：「あまり食べません」＝不怎么吃，「あまり高くない」＝不太贵。通常写假名（汉字 余り）；口语也说「あんまり」。不接否定时还有“太…”的意思，以后再学。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:0f105dc259b319f1c7eba86c18a94831",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "あまり"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "grammar:verb:masen",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1"
+                ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1584930:あまり:jmdict:1584930:sense:2"
@@ -701,6 +749,54 @@
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
                   "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2"
+                ],
+                "reviewed": true,
+                "scenario_id": "cooking_home"
+              }
+            },
+            {
+              "prompt": "このパンは、（　）高くないです。",
+              "task": "填入表示“（不）太”的本课单词，用假名作答。",
+              "answer": "あまり",
+              "accepted_answers": [
+                "あまり",
+                "余り",
+                "あんまり"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "このパンは、あまり高くないです。\n这面包不太贵。\n“不太贵”是「あまり高くない」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:cb856001a845079b4b36f983f19768fa",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
                   "word:jmdict:1283190:たかい:jmdict:1283190:sense:1"
                 ],
                 "coverage_scope": "focused",
@@ -943,6 +1039,15 @@
               "越来越…": "对应肯定递进副词「ますます」，表程度持续加深，与程度不高的「あまり〜ない」相反。",
               "当然；不用说": "对应确言副词「もちろん」，不是委婉否定副词「あまり」。",
               "果然；还是": "对应评价副词「やっぱり」，不是程度否定副词「あまり」。"
+            }
+          },
+          "a2313a36056eaa905191ee38d8fdd64cf43a4a1a97c25125651021e748c4542f": {
+            "background_glosses": [],
+            "option_notes": {
+              "（不）太；（不）怎么": "正是初学者最核心的委婉否定呼应副词「あまり（〜ない）」（口语常加促音说「あんまり」），后接否定谓语委婉表示程度或频率不高：“不太…、不怎么…”（「あまり高くない」「あまり食べません」）。",
+              "很；非常": "对应肯定高程度副词「とても／ずいぶん」，接肯定句大幅加强程度，与接否定句表“不太…”的「あまり〜ない」正好成对相反（回答「暑いですか」时：肯定答「とても暑いです」，委婉否定答「あまり暑くないです」）！",
+              "经常；常常": "对应高频率副词「よく」，在频率问答上「よく行きますか？—いいえ、あまり行きません（经常去吗？—不，不怎么去）」是最标准的正反配对！",
+              "一定；务必（强烈肯定愿望）": "对应积极愿望副词「ぜひ」，接肯定请求或愿望，不能像「あまり」那样配否定表“不太…”。"
             }
           }
         },

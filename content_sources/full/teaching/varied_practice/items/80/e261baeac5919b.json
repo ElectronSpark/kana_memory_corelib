@@ -251,6 +251,50 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：どうしたの？心配してるよ。\nB：ううん、別に。",
+              "task": "这句话里的本课表达是什么意思？",
+              "answer": "没什么；不怎么样",
+              "choices": [
+                "没什么；不怎么样",
+                "没关系，不用了",
+                "谢谢关心，好多了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "没关系，不用了": "礼貌回应或委婉拒绝常用「大丈夫です」，单说「別に。」偏冷淡，表示“没什么事”。",
+                "谢谢关心，好多了": "B 只随口回了「別に。」并没有道谢或说明好转，语气显得不太想多谈。",
+                "没什么；不怎么样": "被问及情况时单说「別に。」意为“没什么、没啥特别的”，语气比较冷淡。"
+              },
+              "feedback": "A：どうしたの？心配してるよ。　B：ううん、別に。\nA：怎么了？我很担心你呢。　B：没什么（没啥特别的）。\n被问及“怎么了／出什么事了”时回「ううん、別に。」表示“没什么事、没啥特别的”，语气偏随口或不想多谈。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:85901eb7fbf5f7e836c1abcd5da24af6",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 24,
+                    "quote": "別に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:teru",
+                  "grammar:conversation:yo",
+                  "grammar:explanation:n_da",
+                  "grammar:verb:ta",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1360930:しんぱい:jmdict:1360930:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -430,6 +474,10 @@
           },
           "898ee359a53471266db6b1e63dc22f63355faef4b4d3ced4049f7dd9b8fbba71": {
             "background_glosses": []
+          },
+          "context:85901eb7fbf5f7e836c1abcd5da24af6": {
+            "task_family": "grammar_in_context",
+            "scaffold": "recognition"
           }
         }
       }

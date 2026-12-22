@@ -714,7 +714,7 @@
                   "grammar:topic:wa",
                   "grammar:verb:masen",
                   "grammar:verb:polite_past",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
                   "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
@@ -768,6 +768,51 @@
                 "reviewed": true,
                 "opens_after_reviews": 8,
                 "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "母は高い物を買いたがりませんが、この時計は買いました。",
+              "task": "句中「買いたがりません」在这句话里表达什么？",
+              "answer": "妈妈平常不想买贵的",
+              "choices": [
+                "妈妈平常不想买贵的",
+                "她身上钱不够用",
+                "她总爱挑高价的商品",
+                "这家店只有便宜货"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "母は高い物を買いたがりませんが、この時計は買いました。\n妈妈平时不愿意买贵的东西，可这块表她买了。\n「買いたがりません」描述妈妈平时的表现：不想买贵的东西；「が」后面说这次是例外。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:41d0e61dd3856b15e855c133a4ed035c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 14,
+                    "quote": "買いたがりません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "store_shopping"
               }
             }
           ],
@@ -1488,7 +1533,7 @@
                   "grammar:topic:wa",
                   "grammar:verb:masu",
                   "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
                   "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
@@ -1578,6 +1623,51 @@
                   "grammar:desire:tagaru"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "母はいつも安い物を買いますが、今日は高い肉を（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "買いたがっていました",
+              "choices": [
+                "買いたがっていました",
+                "買いたいです",
+                "買いたかったです"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "母はいつも安い物を買いますが、今日は高い肉を買いたがっていました。\n妈妈总是买便宜的东西，可今天却想买贵的肉。\n描述别人（妈妈）的愿望用たがる：「買いたがっていました」。「買いたいです」「買いたかったです」直接说别人的内心，不自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a2634087a193d502696e3eb96190e852",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "store_shopping"
               }
             }
           ],
@@ -1995,7 +2085,7 @@
                   "grammar:te_iru:progressive",
                   "grammar:topic:wa",
                   "grammar:verb:masu",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
                   "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1",
@@ -2055,6 +2145,56 @@
                 "scenario_id": "cafe_chat"
               },
               "hint": "她不愿意把那件事告诉任何人。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "弟は ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "弟は店で高い時計を買いたがっています。",
+              "accepted_answers": [
+                "弟は店で高い時計を買いたがっています。",
+                "店で弟は高い時計を買いたがっています。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "弟は",
+                "店で",
+                "高い時計を",
+                "買いたがっています。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "弟は店で高い時計を買いたがっています。\n弟弟在店里想买贵的手表。\n「買いたがっています」描述弟弟的愿望，放在句尾；「店で」可以放在句首。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:6563e38b87daf540062eda8152d5ac1e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "弟は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1581930:おとうと:jmdict:1581930:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              },
+              "hint": "弟弟在店里想买贵的手表。",
               "hint_policy": "fold_always"
             }
           ],
@@ -2689,7 +2829,15 @@
               "她身上钱不够用": "偏离了句中「買いたがりません」在本句中的含义（たがる：观察他人的愿望：根据表现描述他人的愿望）；原句意为「妈妈平时不愿意买贵的东西，可这块表她买了」。",
               "她总爱挑高价的商品": "偏离了句中「買いたがりません」在本句中的含义（たがる：观察他人的愿望：根据表现描述他人的愿望）；原句意为「妈妈平时不愿意买贵的东西，可这块表她买了」。",
               "这家店只有便宜货": "偏离了句中「買いたがりません」在本句中的含义（たがる：观察他人的愿望：根据表现描述他人的愿望）；原句意为「妈妈平时不愿意买贵的东西，可这块表她买了」。"
-            }
+            },
+            "omit_auto_glosses": [
+              [
+                "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                2,
+                4,
+                "高い"
+              ]
+            ]
           },
           "0a6106811cdcd4b037d7883c9b43fb72ebee24d5db101c800fe0d71e468bb33d": {
             "background_glosses": [],
@@ -2746,7 +2894,15 @@
             "background_glosses": []
           },
           "684c14796f8ebed922a7fe8936b6bc2dc3666f97f539d9f58c7fd541fb510c7d": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 18,
+                "end": 20,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "買いたがっていました": "描述别人（妈妈）的愿望用たがる：「買いたがっていました」（句意：妈妈总是买便宜的东西，可今天却想买贵的肉。）。",
               "買いたいです": "与「買いたかったです」直接说别人的内心，不自然。",
@@ -2776,6 +2932,23 @@
               "買いたがって": "不是能直接读出他人内心（句意：弟弟表现得很想买新游戏。）。",
               "買うたがって": "接续或词形不符合「たがる：观察他人的愿望」（根据表现描述他人的愿望），此处正确形式为「買いたがって」。",
               "買いたいがって": "接续或词形不符合「たがる：观察他人的愿望」（根据表现描述他人的愿望），此处正确形式为「買いたがって」。"
+            }
+          },
+          "db6943b142629a6645d8015aa49c3483468a4bcca7eb4d1450b63a39b9e58dc6": {
+            "background_glosses": [],
+            "option_notes": {
+              "妈妈平常不想买贵的": "「買いたがりません」描述妈妈平时的表现：不想买贵的东西；「が」后面说这次是例外。（句意：妈妈平时不愿意买贵的东西，可这块表她买了）。",
+              "她身上钱不够用": "偏离了句中「買いたがりません」在本句中的含义（たがる：观察他人的愿望：根据表现描述他人的愿望）；原句意为「妈妈平时不愿意买贵的东西，可这块表她买了」。",
+              "她总爱挑高价的商品": "偏离了句中「買いたがりません」在本句中的含义（たがる：观察他人的愿望：根据表现描述他人的愿望）；原句意为「妈妈平时不愿意买贵的东西，可这块表她买了」。",
+              "这家店只有便宜货": "偏离了句中「買いたがりません」在本句中的含义（たがる：观察他人的愿望：根据表现描述他人的愿望）；原句意为「妈妈平时不愿意买贵的东西，可这块表她买了」。"
+            }
+          },
+          "b544049615c8ac924069336a43df60fb04f7c146123fa6c110dfc69b56a31067": {
+            "background_glosses": [],
+            "option_notes": {
+              "買いたがっていました": "描述别人（妈妈）的愿望用たがる：「買いたがっていました」（句意：妈妈总是买便宜的东西，可今天却想买贵的肉。）。",
+              "買いたいです": "与「買いたかったです」直接说别人的内心，不自然。",
+              "買いたかったです": "「買いたいです」「買いたかったです」直接说别人的内心，不自然。"
             }
           }
         }

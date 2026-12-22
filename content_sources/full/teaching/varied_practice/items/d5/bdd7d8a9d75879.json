@@ -1045,6 +1045,46 @@
                 ],
                 "background_ids": [
                   "grammar:reason:node",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:difficulty:kaneru"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "値段が高いので、すぐには買いかねています。",
+              "task": "句中「買いかねています」在这句话里表达什么？",
+              "answer": "因为价格贵，犹豫不决、迟迟下不了手买",
+              "choices": [
+                "因为价格贵，犹豫不决、迟迟下不了手买",
+                "担心价格很快还要再涨",
+                "已经痛快地买下来了",
+                "按规定不允许购买"
+              ],
+              "feedback": "値段が高いので、すぐには買いかねています。\n因为价格贵，一时犹豫着没法下决心买。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "low_vocab_grammar_meaning",
+                "context_id": "context:292683d28733bccab765c4712eed8ac7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 20,
+                    "quote": "買いかねています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:reason:node",
                   "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
                   "word:jmdict:1430610:すぐ:jmdict:1430610:sense:1",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
@@ -1976,6 +2016,38 @@
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "grammar:difficulty:kaneru"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "理由のない変更には賛成し（　）。",
+              "task": "补全句子（用郑重婉拒“恕难照办”的补助动词词尾）。\n对于没有理由的变更恕难赞同。",
+              "answer": "かねる",
+              "accepted_answers": [
+                "かねる",
+                "かねます"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": false,
+              "safe": false,
+              "feedback": "理由のない変更には賛成しかねる。\n对于没有理由的变更难以赞同。\n郑重表达难以做到或照办",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:e552131289307162caca5fb5194e8874",
+                "example_id": "example:fdc9e81df4fabb343fc073020d714754",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1550140:りゆう:jmdict:1550140:sense:1"
                 ],
                 "reviewed": true
               }
@@ -3414,7 +3486,15 @@
               "担心价格很快还要再涨": "偏离了句中「買いかねています」在本句中的含义（かねる：难以照办：郑重表达难以做到或照办）；原句意为「因为价格贵，一时犹豫着没法下决心买」。",
               "已经痛快地买下来了": "偏离了句中「買いかねています」在本句中的含义（かねる：难以照办：郑重表达难以做到或照办）；原句意为「因为价格贵，一时犹豫着没法下决心买」。",
               "按规定不允许购买": "表示“禁止、不许”通常用「〜てはいけない」等禁止表达，句中「買いかねています」在此并无禁止含义（句意：因为价格贵，一时犹豫着没法下决心买）。"
-            }
+            },
+            "omit_auto_glosses": [
+              [
+                "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                3,
+                5,
+                "高い"
+              ]
+            ]
           },
           "1f1a1b50e4c18eff22cd44d8475037ae4dbad4baa549fc5df97650240690249b": {
             "background_glosses": []
@@ -3436,6 +3516,15 @@
               "かねる": "不是かねない的同义表达（句意：对于没有理由的变更难以赞同。）。",
               "かねない": "对应「かねない：可能招致坏结果」（警示不良结果可能发生），与本句语法或语境不符。",
               "てほしい": "对应「てほしい：希望他人做」（表达希望他人采取行动），与本句语法或语境不符。"
+            }
+          },
+          "576df9a75894b5e2a2dc37300d40ac441e1b04f65d47f474efe72306ee529e2a": {
+            "background_glosses": [],
+            "option_notes": {
+              "因为价格贵，犹豫不决、迟迟下不了手买": "因为价格贵，一时犹豫着没法下决心买。",
+              "担心价格很快还要再涨": "偏离了句中「買いかねています」在本句中的含义（かねる：难以照办：郑重表达难以做到或照办）；原句意为「因为价格贵，一时犹豫着没法下决心买」。",
+              "已经痛快地买下来了": "偏离了句中「買いかねています」在本句中的含义（かねる：难以照办：郑重表达难以做到或照办）；原句意为「因为价格贵，一时犹豫着没法下决心买」。",
+              "按规定不允许购买": "表示“禁止、不许”通常用「〜てはいけない」等禁止表达，句中「買いかねています」在此并无禁止含义（句意：因为价格贵，一时犹豫着没法下决心买）。"
             }
           }
         }

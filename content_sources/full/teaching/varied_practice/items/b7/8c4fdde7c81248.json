@@ -3811,6 +3811,53 @@
               },
               "hint": "早上走一个小时。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "この薬 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "この薬は一週間、一日に三回飲みます。",
+              "accepted_answers": [
+                "この薬は一週間、一日に三回飲みます。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "この薬",
+                "は",
+                "一週間、",
+                "一日",
+                "に",
+                "三回",
+                "飲みます。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "この薬は一週間、一日に三回飲みます。\n这种药连吃一周，一天三次。\n带顿号的总疗程词块「一週間、」放在前，后接频率「一日に三回＋飲みます」，避免顿号直接割裂「一週間、飲みます」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:355d1d7d07c1370bc478ddb1d68bc277",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 21,
+                    "quote": "この薬 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:time",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1169870:のむ:jmdict:1169870:sense:1",
+                  "word:jmdict:1538160:くすり:jmdict:1538160:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "health_pharmacy"
+              },
+              "hint": "这种药连吃一周，一天三次。",
+              "hint_policy": "fold_always"
             }
           ],
           "targeted_correction": [
@@ -4735,6 +4782,10 @@
           },
           "3cc690c4634fff049108b1b986e7987fcd3a5663a3940a7bda636b478811fc74": {
             "background_glosses": []
+          },
+          "context:355d1d7d07c1370bc478ddb1d68bc277": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         },
         "history": {

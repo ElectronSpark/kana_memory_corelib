@@ -690,7 +690,7 @@
                   "grammar:copula:polite",
                   "grammar:topic:wa",
                   "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
                   "word:yasui:inexpensive"
                 ],
@@ -846,7 +846,7 @@
                   "grammar:copula:polite",
                   "grammar:topic:wa",
                   "word:jmdict:1067470:スカート:jmdict:1067470:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1383240:あかい:jmdict:1383240:sense:1"
                 ],
                 "reviewed": true,
@@ -1319,6 +1319,85 @@
                 "background_ids": [],
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
+              }
+            },
+            {
+              "prompt": "店員：この靴は安いです。あの靴は高いです。",
+              "task": "便宜的鞋在哪里？",
+              "answer": "在店员身边",
+              "choices": [
+                "在店员身边",
+                "在离两人都远的地方",
+                "在顾客手里",
+                "店里没有便宜的鞋"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "店員：この靴は安いです。あの靴は高いです。\n店员：这双鞋便宜，那边那双贵。\n「この靴」是店员身边的鞋，所以便宜的在店员身边。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:e43838c83a0ddad3a291a0145b0d5e0c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 21,
+                    "quote": "店員：この靴は安いです。あの靴は高いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "あの赤いスカートは高いです。",
+              "task": "句中「あの」在这句话里表达什么？",
+              "answer": "指远处那条红裙子",
+              "choices": [
+                "指远处那条红裙子",
+                "指朋友身上穿的裙子",
+                "指自己手里的裙子",
+                "指店员刚递来的裙子"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "あの赤いスカートは高いです。\n那边那条红裙子很贵。\n裙子离两人都远，用「あの」修饰后面的「赤いスカート」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6dbf36144ea0502d32d2a8bccc83fd31",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 2,
+                    "quote": "あの"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1067470:スカート:jmdict:1067470:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1383240:あかい:jmdict:1383240:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "clothes_shopping"
               }
             }
           ],
@@ -2186,7 +2265,7 @@
                   "grammar:question:ka",
                   "grammar:topic:wa",
                   "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
                   "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
                   "word:yasui:inexpensive"
@@ -2933,6 +3012,46 @@
                   "grammar:demonstrative:determiners"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：（　）白い靴は高いですか。\nB：いいえ、安いです。",
+              "task": "用假名补全句子。B是店员，手里拿着一双白鞋。",
+              "answer": "その",
+              "accepted_answers": [
+                "その"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：その白い靴は高いですか。\nB：いいえ、安いです。\nA：那双白鞋贵吗？B：不，很便宜。\n鞋在对方B手里，名词前用「その」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:8670850317b0abd1a24e810f56247718",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "clothes_shopping"
               }
             }
           ],
@@ -4737,7 +4856,7 @@
                   "grammar:copula:polite",
                   "grammar:topic:wa",
                   "word:jmdict:1074270:セーター:jmdict:1074270:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
                   "word:jmdict:1348870:すこし:jmdict:1348870:sense:1"
                 ],
@@ -4794,6 +4913,53 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "sightseeing"
+              }
+            },
+            {
+              "prompt": "（　）黒いセーターは少し高いです。",
+              "task": "补全句子：这（在我手里）",
+              "answer": "この",
+              "accepted_answers": [
+                "この"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "この黒いセーターは少し高いです。\n这件黑毛衣有点贵。\n东西在自己手里，用「この」放在「黒いセーター」前面。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:2805d55ee654191f323b4874e04c39d5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "（　）黒いセーターは少し高いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:topic:wa",
+                  "word:jmdict:1074270:セーター:jmdict:1074270:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:demonstrative:determiners"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 10,
+                "scenario_id": "clothes_shopping"
               }
             }
           ]
@@ -5028,7 +5194,15 @@
             }
           },
           "9e0c0aa4f43662dd0121cd69ada7fd79a7dfa01645f9ae0fe8d91980fbdb1bff": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 9,
+                "end": 11,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "指远处那条红裙子": "「あの」修饰「赤いスカート」，指明离说话双方都较远的那条红裙子。",
               "指朋友身上穿的裙子": "如果裙子穿在对话的对方身上，应改用「その赤いスカート」来指代。",
@@ -5169,7 +5343,15 @@
             "background_glosses": []
           },
           "85a5218ab460b04a6078fc08026ef7ad68eadcab4a6e955094fe38eb7438fb09": {
-            "background_glosses": []
+            "background_glosses": [
+              {
+                "start": 9,
+                "end": 11,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ]
           },
           "e971bb1f83bef9a0c3c47927e3edd9291c844eb0a4c711cce64dfbb14cfa41c5": {
             "background_glosses": []
@@ -5425,6 +5607,24 @@
               "それ": "「それ」单独指代物品，不能直接修饰「本」。",
               "これ": "「これ」单独指代物品，不能直接修饰「本」。",
               "あれ": "「あれ」单独指代物品，不能直接修饰「本」。"
+            }
+          },
+          "005f8a60a8b70d87c1b0107b3418159c05dddee36eb9bf1b7a6cac3d0b6a24c6": {
+            "background_glosses": [],
+            "option_notes": {
+              "在店员身边": "店员说「この靴は安いです」，「この」指靠近说话人（店员）身边的鞋，故便宜的在店员身边。",
+              "在离两人都远的地方": "店员说「あの靴は高いです」，离两人都远的那双鞋是贵的，不是便宜的。",
+              "在顾客手里": "若便宜的鞋在听话人顾客手里，店员应当用「その靴は安いです」来指代。",
+              "店里没有便宜的鞋": "店员明确说了「この靴は安いです」，说明店里手边这双就是便宜的。"
+            }
+          },
+          "4c8befaca7c9584c10dfac818bbfa2f6fcdb4ffc1d9f0da6119fdb4260ca78a0": {
+            "background_glosses": [],
+            "option_notes": {
+              "指远处那条红裙子": "「あの」修饰「赤いスカート」，指明离说话双方都较远的那条红裙子。",
+              "指朋友身上穿的裙子": "如果裙子穿在对话的对方身上，应改用「その赤いスカート」来指代。",
+              "指自己手里的裙子": "说话人自己手里拿着的裙子应用近指「この」，而不是远指「あの」。",
+              "指店员刚递来的裙子": "刚递到说话人手边或仍在店员手里的裙子应用「この」或「その」，而非「あの」。"
             }
           }
         },

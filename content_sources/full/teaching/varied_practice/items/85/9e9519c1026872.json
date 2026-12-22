@@ -892,16 +892,16 @@
                   }
                 ],
                 "background_ids": [
-                  "grammar:degree:sugiru",
                   "grammar:adjective:i",
                   "grammar:contrast:kedo",
                   "grammar:copula:polite",
+                  "grammar:degree:sugiru",
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
                   "grammar:verb:masu",
                   "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
                   "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
                 ],
                 "reviewed": true,
@@ -1008,6 +1008,93 @@
                 "reviewed": true,
                 "opens_after_reviews": 8,
                 "scenario_id": "reading_essays"
+              }
+            },
+            {
+              "prompt": "この仕事は兄にとっては簡単ですが、私にとってはとても難しいです。",
+              "task": "对说话人来说，这份工作怎么样？",
+              "answer": "非常难",
+              "choices": [
+                "非常难",
+                "很简单",
+                "和哥哥觉得的一样容易",
+                "文中没有说"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "「私にとっては、とても難しい」：从说话人的立场看，这份工作很难；对哥哥来说才简单。\nこの仕事は兄にとっては簡単ですが、私にとってはとても難しいです。\n这份工作对哥哥来说很简单，对我来说却非常难。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:98f043069ee68be3f9b7c5a99a12fe19",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 32,
+                    "quote": "この仕事は兄にとっては簡単ですが、私にとってはとても難しいです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1249900:あに:jmdict:1249900:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1460850:むずかしい:jmdict:1460850:sense:1"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "この部屋は広いですが、学生にとっては高すぎます。",
+              "task": "句中「学生にとっては」在这句话里表达什么？",
+              "answer": "按学生的经济条件太贵",
+              "choices": [
+                "按学生的经济条件太贵",
+                "学生不能租这个房间",
+                "这房间对学生来说太大了",
+                "房东不太喜欢学生"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "この部屋は広いですが、学生にとっては高すぎます。\n这个房间很宽敞，但对学生来说太贵了。\n「学生にとっては」：站在学生的立场评价价格太高。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:5ac64da3986e8dbf2a1bf5bf551abc64",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "quote": "学生にとっては"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:degree:sugiru",
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "home_rent_move"
               }
             }
           ],
@@ -1788,7 +1875,7 @@
                   "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
                   "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
                   "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
                   "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
                 ],
@@ -2030,6 +2117,47 @@
                   "grammar:viewpoint:ni_totte"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：この部屋、どう？\nB：広いけど、私（　）ちょっと高いな。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "にとっては",
+              "choices": [
+                "にとっては",
+                "に対しては",
+                "までは"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：この部屋、どう？\nB：広いけど、私にとってはちょっと高いな。\nA：这个房间怎么样？B：宽敞是宽敞，可对我来说有点贵啊。\n“贵”是站在自己的立场作评价，用「にとっては」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:e21c130b65ed7cdf424bf5a9345d8825",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:demonstrative:determiners",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "home_rent_move"
               }
             }
           ],
@@ -2582,7 +2710,7 @@
                   "grammar:particle_ni:time",
                   "grammar:topic:wa",
                   "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
                   "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
                 ],
@@ -2638,6 +2766,53 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "reading_essays"
+              }
+            },
+            {
+              "prompt": "この部屋は、学生には少し高いです。",
+              "task": "只把「学生には」改成本课表示评价立场的说法，写出改后的部分。",
+              "answer": "学生にとっては",
+              "accepted_answers": [
+                "学生にとっては",
+                "がくせいにとっては",
+                "学生にとって",
+                "がくせいにとって"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "この部屋は、学生にとっては少し高いです。\n这个房间对学生来说有点贵。\n「学生にとっては」明确是站在学生的立场作评价。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:6b27bd828b6536d49c4bb1b477dcd8c2",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 17,
+                    "quote": "この部屋は、学生には少し高いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:time",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "home_rent_move"
               }
             }
           ],
@@ -3167,6 +3342,212 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "home_rent_move"
               }
+            },
+            {
+              "prompt": "对我来说，有窗户的房间最好。",
+              "task": "私／窓がある部屋／一番いい。用にとって（用礼貌体）。",
+              "answer": "私にとって、窓がある部屋が一番いいです",
+              "accepted_answers": [
+                "私にとって、窓がある部屋が一番いいです",
+                "わたしにとって、まどがあるへやがいちばんいいです",
+                "私にとっては、窓がある部屋が一番いいです",
+                "わたしにとっては、まどがあるへやがいちばんいいです",
+                "私にとって窓がある部屋がいちばんいいです",
+                "私にとって窓があるへやが一番いいです",
+                "私にとって窓があるへやがいちばんいいです",
+                "私にとってまどがある部屋が一番いいです",
+                "私にとってまどがある部屋がいちばんいいです",
+                "私にとってまどがあるへやが一番いいです",
+                "私にとってまどがあるへやがいちばんいいです",
+                "わたしにとって窓がある部屋が一番いいです",
+                "わたしにとって窓がある部屋がいちばんいいです",
+                "わたしにとって窓があるへやが一番いいです",
+                "わたしにとって窓があるへやがいちばんいいです",
+                "わたしにとってまどがある部屋が一番いいです",
+                "わたしにとってまどがある部屋がいちばんいいです",
+                "わたしにとってまどがあるへやが一番いいです",
+                "私にとっては窓がある部屋がいちばんいいです",
+                "私にとっては窓があるへやが一番いいです",
+                "私にとっては窓があるへやがいちばんいいです",
+                "私にとってはまどがある部屋が一番いいです",
+                "私にとってはまどがある部屋がいちばんいいです",
+                "私にとってはまどがあるへやが一番いいです",
+                "私にとってはまどがあるへやがいちばんいいです",
+                "わたしにとっては窓がある部屋が一番いいです",
+                "わたしにとっては窓がある部屋がいちばんいいです",
+                "わたしにとっては窓があるへやが一番いいです",
+                "わたしにとっては窓があるへやがいちばんいいです",
+                "わたしにとってはまどがある部屋が一番いいです",
+                "わたしにとってはまどがある部屋がいちばんいいです",
+                "わたしにとってはまどがあるへやが一番いいです",
+                "私にとって、窓のある部屋が一番いいです",
+                "わたしにとって、まどのあるへやがいちばんいいですへやがいちばんいいです",
+                "私にとっては、窓のある部屋が一番いいです",
+                "わたしにとっては、まどのあるへやがいちばんいいですへやがいちばんいいです",
+                "私にとって窓のある部屋がいちばんいいです",
+                "私にとって窓のあるへやが一番いいです",
+                "私にとって窓のあるへやがいちばんいいです",
+                "私にとってまどのある部屋が一番いいです部屋が一番いいです",
+                "私にとってまどのある部屋がいちばんいいです部屋がいちばんいいです",
+                "私にとってまどのあるへやが一番いいですへやが一番いいです",
+                "私にとってまどのあるへやがいちばんいいですへやがいちばんいいです",
+                "わたしにとって窓のある部屋が一番いいです",
+                "わたしにとって窓のある部屋がいちばんいいです",
+                "わたしにとって窓のあるへやが一番いいです",
+                "わたしにとって窓のあるへやがいちばんいいです",
+                "わたしにとってまどのある部屋が一番いいです部屋が一番いいです",
+                "わたしにとってまどのある部屋がいちばんいいです部屋がいちばんいいです",
+                "わたしにとってまどのあるへやが一番いいですへやが一番いいです",
+                "私にとっては窓のある部屋がいちばんいいです",
+                "私にとっては窓のあるへやが一番いいです",
+                "私にとっては窓のあるへやがいちばんいいです",
+                "私にとってはまどのある部屋が一番いいです部屋が一番いいです",
+                "私にとってはまどのある部屋がいちばんいいです部屋がいちばんいいです",
+                "私にとってはまどのあるへやが一番いいですへやが一番いいです",
+                "私にとってはまどのあるへやがいちばんいいですへやがいちばんいいです",
+                "わたしにとっては窓のある部屋が一番いいです",
+                "わたしにとっては窓のある部屋がいちばんいいです",
+                "わたしにとっては窓のあるへやが一番いいです",
+                "わたしにとっては窓のあるへやがいちばんいいです",
+                "わたしにとってはまどのある部屋が一番いいです部屋が一番いいです",
+                "わたしにとってはまどのある部屋がいちばんいいです部屋がいちばんいいです",
+                "わたしにとってはまどのあるへやが一番いいですへやが一番いいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "私にとって、窓がある部屋が一番いいです。\n对我来说，有窗户的房间最好。\n「私にとって」表示从我的立场作评价。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:9d147f285eb2e739e0b154a53664f8b5",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "对我来说，有窗户的房间最好。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:comparison:ichiban",
+                  "grammar:copula:polite",
+                  "grammar:existence:aru_iru",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1296400:ある:jmdict:1296400:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:viewpoint:ni_totte"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "对祖父来说，这条路有点危险。",
+              "task": "祖父／この道／少し危険。用にとって（用礼貌体）。",
+              "answer": "祖父にとって、この道は少し危険です",
+              "accepted_answers": [
+                "祖父にとって、この道は少し危険です",
+                "そふにとって、このみちはすこしきけんです",
+                "この道は祖父にとって少し危険です",
+                "このみちはそふにとってすこしきけんです",
+                "祖父にとっては、この道は少し危険です",
+                "そふにとっては、このみちはすこしきけんです",
+                "祖父にとってこの道は少しきけんです",
+                "祖父にとってこの道はすこし危険です",
+                "祖父にとってこの道はすこしきけんです",
+                "祖父にとってこのみちは少し危険です",
+                "祖父にとってこのみちは少しきけんです",
+                "祖父にとってこのみちはすこし危険です",
+                "祖父にとってこのみちはすこしきけんです",
+                "そふにとってこの道は少し危険です",
+                "そふにとってこの道は少しきけんです",
+                "そふにとってこの道はすこし危険です",
+                "そふにとってこの道はすこしきけんです",
+                "そふにとってこのみちは少し危険です",
+                "そふにとってこのみちは少しきけんです",
+                "そふにとってこのみちはすこし危険です",
+                "この道は祖父にとって少しきけんです",
+                "この道は祖父にとってすこし危険です",
+                "この道は祖父にとってすこしきけんです",
+                "この道はそふにとって少し危険です",
+                "この道はそふにとって少しきけんです",
+                "この道はそふにとってすこし危険です",
+                "この道はそふにとってすこしきけんです",
+                "このみちは祖父にとって少し危険です",
+                "このみちは祖父にとって少しきけんです",
+                "このみちは祖父にとってすこし危険です",
+                "このみちは祖父にとってすこしきけんです",
+                "このみちはそふにとって少し危険です",
+                "このみちはそふにとって少しきけんです",
+                "このみちはそふにとってすこし危険です",
+                "祖父にとってはこの道は少しきけんです",
+                "祖父にとってはこの道はすこし危険です",
+                "祖父にとってはこの道はすこしきけんです",
+                "祖父にとってはこのみちは少し危険です",
+                "祖父にとってはこのみちは少しきけんです",
+                "祖父にとってはこのみちはすこし危険です",
+                "祖父にとってはこのみちはすこしきけんです",
+                "そふにとってはこの道は少し危険です",
+                "そふにとってはこの道は少しきけんです",
+                "そふにとってはこの道はすこし危険です",
+                "そふにとってはこの道はすこしきけんです",
+                "そふにとってはこのみちは少し危険です",
+                "そふにとってはこのみちは少しきけんです",
+                "そふにとってはこのみちはすこし危険です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "祖父にとって、この道は少し危険です。\n对祖父来说，这条路有点危险。\n「祖父にとって」表示从祖父的立场评价“危险”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:dc7ebf32727d046e1c551d85460b7907",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "对祖父来说，这条路有点危险。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1218560:きけん:jmdict:1218560:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1396840:そふ:jmdict:1396840:sense:1",
+                  "word:jmdict:1454080:みち:jmdict:1454080:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:viewpoint:ni_totte"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "home_rent_move"
+              }
             }
           ]
         },
@@ -3599,7 +3980,15 @@
             "background_glosses": []
           },
           "b70a916d509b20c1ca8b11b42f6f259c00f8c838e97a6f48b1e055f6326ee9d0": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 26,
+                "end": 28,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "にとっては": "A：这个房间怎么样？B：宽敞是宽敞，可对我来说有点贵啊（句意：B：広いけど、私にとってはちょっと高いな。）。",
               "に対しては": "接续或词形不符合「にとって：评价立场」（从指定人或群体的立场评价），此处正确形式为「にとっては」。",
@@ -3653,6 +4042,35 @@
               "にとって": "不是向该对象做动作的に対して，也不是单纯“关于”（句意：对儿童而言，玩耍很重要。）。",
               "についての": "接续或词形不符合「にとって：评价立场」（从指定人或群体的立场评价），此处正确形式为「にとって」。",
               "に関する": "接续或词形不符合「にとって：评价立场」（从指定人或群体的立场评价），此处正确形式为「にとって」。"
+            }
+          },
+          "context:9d147f285eb2e739e0b154a53664f8b5": {
+            "task_family": "controlled_sentence_production",
+            "scaffold": "retrieval"
+          },
+          "context:dc7ebf32727d046e1c551d85460b7907": {
+            "task_family": "controlled_sentence_production",
+            "scaffold": "retrieval"
+          },
+          "context:98f043069ee68be3f9b7c5a99a12fe19": {
+            "task_family": "information_extraction",
+            "scaffold": "recognition"
+          },
+          "6666e6ab906b41bbc35fe408834acce20e41bc7950b3f63359755378d01630bc": {
+            "background_glosses": [],
+            "option_notes": {
+              "按学生的经济条件太贵": "「学生にとっては」：站在学生的立场评价价格太高。（句意：这个房间很宽敞，但对学生来说太贵了）。",
+              "学生不能租这个房间": "偏离了句中「学生にとっては」在本句中的含义（にとって：评价立场：从指定人或群体的立场评价）；原句意为「这个房间很宽敞，但对学生来说太贵了」。",
+              "这房间对学生来说太大了": "偏离了句中「学生にとっては」在本句中的含义（にとって：评价立场：从指定人或群体的立场评价）；原句意为「这个房间很宽敞，但对学生来说太贵了」。",
+              "房东不太喜欢学生": "偏离了句中「学生にとっては」在本句中的含义（にとって：评价立场：从指定人或群体的立场评价）；原句意为「这个房间很宽敞，但对学生来说太贵了」。"
+            }
+          },
+          "8fd2dc94f9051925f7001297cbfe2eb44de6bbdf4aab7a903612035c31430e81": {
+            "background_glosses": [],
+            "option_notes": {
+              "にとっては": "A：这个房间怎么样？B：宽敞是宽敞，可对我来说有点贵啊（句意：B：広いけど、私にとってはちょっと高いな。）。",
+              "に対しては": "接续或词形不符合「にとって：评价立场」（从指定人或群体的立场评价），此处正确形式为「にとっては」。",
+              "までは": "接续或词形不符合「にとって：评价立场」（从指定人或群体的立场评价），此处正确形式为「にとっては」。"
             }
           }
         }

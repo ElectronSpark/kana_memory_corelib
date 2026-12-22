@@ -555,7 +555,7 @@
                   "grammar:topic:wa",
                   "grammar:volitional:form",
                   "word:jmdict:1157170:する:jmdict:1157170:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
                   "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
@@ -947,6 +947,53 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "invitation_plans"
+              }
+            },
+            {
+              "prompt": "A：今日は何を買う？\nB：肉が安ければ、肉を買おう。高ければ、魚にしよう。",
+              "task": "如果肉贵，B打算怎么做？",
+              "answer": "改买鱼",
+              "choices": [
+                "改买鱼",
+                "还是买肉",
+                "什么都不买",
+                "去别的店买肉"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：今日は何を買う？\nB：肉が安ければ、肉を買おう。高ければ、魚にしよう。\nA：今天买什么？B：肉便宜的话就买肉。贵的话就买鱼吧。\n「高ければ、魚にしよう」：以“肉贵”为条件，B决定改成买鱼。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:38fad29dabba318cf76b2467e068d54d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 37,
+                    "quote": "A：今日は何を買う？\nB：肉が安ければ、肉を買おう。高ければ、魚にしよう。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conditional:ba",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:volitional:form",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
               }
             }
           ],
@@ -4210,6 +4257,15 @@
           },
           "88eaf7fa02e8d23c6760260e19475842d3a914e0e89bfefe244227e11490ff63": {
             "background_glosses": []
+          },
+          "7c17bb73934fbafbedd7d018244ab45f87c2c0e8912a97c9f9ef4c30957dd337": {
+            "background_glosses": [],
+            "option_notes": {
+              "改买鱼": "后句「高ければ、魚にしよう」以肉贵为条件，表示B打算改买鱼。",
+              "还是买肉": "买肉对应的是前句「安ければ」这一便宜条件，肉贵时B并不买肉。",
+              "什么都不买": "B在肉贵时明确决定「魚にしよう」，并没有说空手回去什么都不买。",
+              "去别的店买肉": "对话中只对比买肉还是买鱼，完全没有提到换一家店去买肉。"
+            }
           }
         }
       }

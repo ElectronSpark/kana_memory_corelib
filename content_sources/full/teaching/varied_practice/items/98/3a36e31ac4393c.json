@@ -1754,7 +1754,7 @@
               }
             },
             {
-              "prompt": "A：病院に長くいたの？\nB：二週間。その間、何度家に帰りたいと思った（　）。",
+              "prompt": "A：病院にいたの？\nB：二週間。その間、何度家に帰りたいと思った（　）。",
               "task": "选出填入（　）最合适的一项。",
               "answer": "ことか",
               "choices": [
@@ -1766,7 +1766,7 @@
               "input_mode": "choice",
               "strict": true,
               "safe": false,
-              "feedback": "A：病院に長くいたの？\nB：二週間。その間、何度家に帰りたいと思ったことか。\nA：你在医院住了很久吗？B：两个星期。那段时间，不知多少次想回家。\n「何度」和「ことか」呼应，感叹次数之多。「ことだ」是建议，「ことにする」是决定，「ことがある」表示经历或有时，都不和「何度」呼应。",
+              "feedback": "A：病院にいたの？\nB：二週間。その間、何度家に帰りたいと思ったことか。\nA：你之前在医院住院了？B：住了两个星期。那段时间，不知多少次想回家。\n疑问词「何度」与句末「ことか」呼应，感叹次数之多、心情之切。",
               "practice": {
                 "schema_version": 1,
                 "task_family": "dialogue_response",
@@ -1774,14 +1774,12 @@
                 "scaffold": "recognition",
                 "target_spans": [
                   {
-                    "start": 34,
-                    "end": 37,
+                    "start": 32,
+                    "end": 35,
                     "quote": "（　）"
                   }
                 ],
                 "background_ids": [
-                  "grammar:adjective:adverbial",
-                  "grammar:adjective:i",
                   "grammar:demonstrative:determiners",
                   "grammar:desire:tai",
                   "grammar:existence:aru_iru",
@@ -1794,7 +1792,6 @@
                   "grammar:verb:ta",
                   "word:jmdict:1189170:なんど:jmdict:1189170:sense:1",
                   "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
-                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
                   "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1",
                   "word:jmdict:1589350:おもう:jmdict:1589350:sense:1"
                 ],
@@ -2195,6 +2192,56 @@
                   "grammar:exam:koto_emotion"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：病院に長くいたの？\nB：二週間。その間、何度家に帰りたいと思った（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ことか",
+              "choices": [
+                "ことか",
+                "ことだ",
+                "ことにする",
+                "ことがある"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：病院に長くいたの？\nB：二週間。その間、何度家に帰りたいと思ったことか。\nA：你在医院住了很久吗？B：两个星期。那段时间，不知多少次想回家。\n「何度」和「ことか」呼应，感叹次数之多。「ことだ」是建议，「ことにする」是决定，「ことがある」表示经历或有时，都不和「何度」呼应。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:eeff74a3fb9e9cdafd6720b64e0e330a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 34,
+                    "end": 37,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:desire:tai",
+                  "grammar:existence:aru_iru",
+                  "grammar:location:relative",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_ni:existence",
+                  "grammar:quantity:counters",
+                  "grammar:quotation:to",
+                  "grammar:time:toki",
+                  "grammar:verb:ta",
+                  "word:jmdict:1189170:なんど:jmdict:1189170:sense:1",
+                  "word:jmdict:1221270:かえる:jmdict:1221270:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:jmdict:1490220:びょういん:jmdict:1490220:sense:1",
+                  "word:jmdict:1589350:おもう:jmdict:1589350:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "visiting_sick"
               }
             }
           ],
@@ -3656,6 +3703,15 @@
               "やり直した": "通常不是要求给出精确数字的疑问（句意：直到完成为止，不知重做了多少次。）。",
               "やり直しました": "对应「ました／ませんでした：礼貌过去」（礼貌地叙述过去动作的发生或未发生），与本句语法或语境不符。",
               "やり直しての": "接续或词形不符合「ことか：感叹程度之深」（感叹程度或次数远超一般水平），此处正确形式为「やり直した」。"
+            }
+          },
+          "d1bcf62b30845c04f4480364b332de4d148f2e96aa84721795ba588844251d80": {
+            "background_glosses": [],
+            "option_notes": {
+              "ことか": "A问之前是不是在医院（「病院にいたの？」），B回答待了两个星期（「二週間」），并用「何度…思ったことか」感叹那两周期间不知多少次想回家。",
+              "ことだ": "是建议，「ことにする」是决定，「ことがある」表示经历或有时，都不和「何度」呼应。",
+              "ことにする": "「ことだ」是建议，「ことにする」是决定，「ことがある」表示经历或有时，都不和「何度」呼应。",
+              "ことがある": "「ことだ」是建议，「ことにする」是决定，「ことがある」表示经历或有时，都不和「何度」呼应。"
             }
           }
         }

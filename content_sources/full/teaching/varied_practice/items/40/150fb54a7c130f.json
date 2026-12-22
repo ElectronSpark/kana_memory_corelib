@@ -610,7 +610,7 @@
                   "grammar:particle_mo:additive",
                   "grammar:question:ka",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1426250:ひる:jmdict:1426250:sense:1",
                   "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
@@ -791,7 +791,7 @@
                   "grammar:copula:polite",
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
@@ -1202,6 +1202,94 @@
                 ],
                 "reviewed": true,
                 "opens_after_reviews": 6,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：この店は昼も高いですか。\nB：いいえ、昼は安いですが、夜は高いです。",
+              "task": "这家店什么时候贵？",
+              "answer": "晚上",
+              "choices": [
+                "晚上",
+                "中午",
+                "中午和晚上都贵",
+                "中午和晚上都便宜"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この店は昼も高いですか。\nB：いいえ、昼は安いですが、夜は高いです。\nA：这家店中午也贵吗？B：不，中午便宜，晚上贵。\n「昼は…が、夜は…」把中午和晚上的价格对比：贵的是晚上。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:64685053a25fdd1d2f28256fc36c7924",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 36,
+                    "quote": "A：この店は昼も高いですか。\nB：いいえ、昼は安いですが、夜は高いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_mo:additive",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1426250:ひる:jmdict:1426250:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "この店は料理はおいしいですが、値段は高いです。",
+              "task": "句中「値段は」在这句话里表达什么？",
+              "answer": "拿价格和味道对比：价格贵",
+              "choices": [
+                "拿价格和味道对比：价格贵",
+                "说明价格和味道都让人满意",
+                "说明这家店的菜很便宜",
+                "问对方觉得价格怎么样"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "この店は料理はおいしいですが、値段は高いです。\n这家店菜好吃，但是价格贵。\n「料理は…が、値段は…」把同一家店的两个方面对比：味道好，价格贵。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:253f5180a312f84d96b3a3f0d502644f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "値段は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
                 "scenario_id": "restaurant"
               }
             }
@@ -2649,7 +2737,7 @@
                   "grammar:copula:polite",
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1426250:ひる:jmdict:1426250:sense:1",
                   "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
@@ -2808,6 +2896,54 @@
                 "scenario_id": "hobby_sports"
               },
               "hint": "我喜欢唱歌，但画画不拿手。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "この店は ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "この店は昼は安いですが、夜は高いです。",
+              "accepted_answers": [
+                "この店は昼は安いですが、夜は高いです。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "この店は",
+                "昼は",
+                "安いですが、",
+                "夜は",
+                "高いです。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "この店は昼は安いですが、夜は高いです。\n这家店中午便宜，晚上贵。\n「この店は」提出话题，「昼は…が、夜は…」再把两个时段对比。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:a4317013d7bc35d6fb19bae3870a1496",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "この店は ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:contrast:kedo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1426250:ひる:jmdict:1426250:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              },
+              "hint": "这家店中午便宜，晚上贵。",
               "hint_policy": "fold_always"
             }
           ],
@@ -3689,6 +3825,101 @@
                 "opens_after_reviews": 2,
                 "scenario_id": "hobby_sports"
               }
+            },
+            {
+              "prompt": "我吃蔬菜，但是不吃肉。",
+              "task": "野菜／肉／食べる。用「は」把两样东西对比，前后用「が」连接，礼貌体。",
+              "answer": "野菜は食べますが、肉は食べません",
+              "accepted_answers": [
+                "野菜は食べますが、肉は食べません",
+                "やさいはたべますが、にくはたべません",
+                "私は野菜は食べますが、肉は食べません",
+                "わたしはやさいはたべますが、にくはたべません",
+                "野菜は食べますが肉はたべません",
+                "野菜は食べますがにくは食べません",
+                "野菜は食べますがにくはたべません",
+                "野菜はたべますが肉は食べません",
+                "野菜はたべますが肉はたべません",
+                "野菜はたべますがにくは食べません",
+                "野菜はたべますがにくはたべません",
+                "やさいは食べますが肉は食べません",
+                "やさいは食べますが肉はたべません",
+                "やさいは食べますがにくは食べません",
+                "やさいは食べますがにくはたべません",
+                "やさいはたべますが肉は食べません",
+                "やさいはたべますが肉はたべません",
+                "やさいはたべますがにくは食べません",
+                "私は野菜は食べますが肉はたべません",
+                "私は野菜は食べますがにくは食べません",
+                "私は野菜は食べますがにくはたべません",
+                "私は野菜はたべますが肉は食べません",
+                "私は野菜はたべますが肉はたべません",
+                "私は野菜はたべますがにくは食べません",
+                "私は野菜はたべますがにくはたべません",
+                "私はやさいは食べますが肉は食べません",
+                "私はやさいは食べますが肉はたべません",
+                "私はやさいは食べますがにくは食べません",
+                "私はやさいは食べますがにくはたべません",
+                "私はやさいはたべますが肉は食べません",
+                "私はやさいはたべますが肉はたべません",
+                "私はやさいはたべますがにくは食べません",
+                "私はやさいはたべますがにくはたべません",
+                "わたしは野菜は食べますが肉は食べません",
+                "わたしは野菜は食べますが肉はたべません",
+                "わたしは野菜は食べますがにくは食べません",
+                "わたしは野菜は食べますがにくはたべません",
+                "わたしは野菜はたべますが肉は食べません",
+                "わたしは野菜はたべますが肉はたべません",
+                "わたしは野菜はたべますがにくは食べません",
+                "わたしは野菜はたべますがにくはたべません",
+                "わたしはやさいは食べますが肉は食べません",
+                "わたしはやさいは食べますが肉はたべません",
+                "わたしはやさいは食べますがにくは食べません",
+                "わたしはやさいは食べますがにくはたべません",
+                "わたしはやさいはたべますが肉は食べません",
+                "わたしはやさいはたべますが肉はたべません",
+                "わたしはやさいはたべますがにくは食べません"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "野菜は食べますが、肉は食べません。\n我吃蔬菜，但是不吃肉。\n两样东西都用は提出来：「野菜は…が、肉は…」，は代替了を。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:11086255b8083a57b37acf65767528a7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "我吃蔬菜，但是不吃肉。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "grammar:particle_ga:subject",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:contrast_wa"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
+              }
             }
           ]
         },
@@ -3958,7 +4189,15 @@
               "说明价格和味道都让人满意": "偏离了句中「値段は」在本句中的含义（は：把两项放在一起对比：对照两项在同一方面的不同情况）；原句意为「这家店菜好吃，但是价格贵」。",
               "说明这家店的菜很便宜": "偏离了句中「値段は」在本句中的含义（は：把两项放在一起对比：对照两项在同一方面的不同情况）；原句意为「这家店菜好吃，但是价格贵」。",
               "问对方觉得价格怎么样": "原句并非向对方提问或反问（句意：这家店菜好吃，但是价格贵），句中「値段は」在此不表疑问。"
-            }
+            },
+            "omit_auto_glosses": [
+              [
+                "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                18,
+                20,
+                "高い"
+              ]
+            ]
           },
           "e1d96c8a74b27603c479ed47d189fefc38dac7fb6833b77f55d08f27b2c4b73f": {
             "background_glosses": [],
@@ -4182,6 +4421,28 @@
               "では": "对比是否明显依上下文，不是每个は都暗含否定（句意：在这间屋子可以说话，在隔壁屋子不可以。）。",
               "をは": "接续或词形不符合「は：把两项放在一起对比」（对照两项在同一方面的不同情况），此处正确形式为「では」。",
               "がは": "接续或词形不符合「は：把两项放在一起对比」（对照两项在同一方面的不同情况），此处正确形式为「では」。"
+            }
+          },
+          "context:11086255b8083a57b37acf65767528a7": {
+            "task_family": "controlled_sentence_production",
+            "scaffold": "retrieval"
+          },
+          "9a4e9c18f8e10cd9d64c65b9504efc63830c2f62dc69143c197c658d9e64e0f4": {
+            "background_glosses": [],
+            "option_notes": {
+              "晚上": "「昼は…が、夜は…」把中午和晚上的价格对比：贵的是晚上。（句意：A：这家店中午也贵吗？B：不，中午便宜，晚上贵）。",
+              "中午": "与原文信息不符：原句意为「A：这家店中午也贵吗？B：不，中午便宜，晚上贵」，由本课语法（は：把两项放在一起对比）可知正确内容应为「晚上」。",
+              "中午和晚上都贵": "与原文信息不符：原句意为「A：这家店中午也贵吗？B：不，中午便宜，晚上贵」，由本课语法（は：把两项放在一起对比）可知正确内容应为「晚上」。",
+              "中午和晚上都便宜": "与原文信息不符：原句意为「A：这家店中午也贵吗？B：不，中午便宜，晚上贵」，由本课语法（は：把两项放在一起对比）可知正确内容应为「晚上」。"
+            }
+          },
+          "32a08593ecd2ec4c9c9c081f5ed4bf1f07ba70a749005f249024966ba79935b5": {
+            "background_glosses": [],
+            "option_notes": {
+              "拿价格和味道对比：价格贵": "「料理は…が、値段は…」把同一家店的两个方面对比：味道好，价格贵。（句意：这家店菜好吃，但是价格贵）。",
+              "说明价格和味道都让人满意": "偏离了句中「値段は」在本句中的含义（は：把两项放在一起对比：对照两项在同一方面的不同情况）；原句意为「这家店菜好吃，但是价格贵」。",
+              "说明这家店的菜很便宜": "偏离了句中「値段は」在本句中的含义（は：把两项放在一起对比：对照两项在同一方面的不同情况）；原句意为「这家店菜好吃，但是价格贵」。",
+              "问对方觉得价格怎么样": "原句并非向对方提问或反问（句意：这家店菜好吃，但是价格贵），句中「値段は」在此不表疑问。"
             }
           }
         }

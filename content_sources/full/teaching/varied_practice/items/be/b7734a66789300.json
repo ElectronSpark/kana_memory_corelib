@@ -2021,6 +2021,91 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "去年からずっと、毎日日本語の新聞を読む（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ことにしています",
+              "choices": [
+                "ことにしています",
+                "ことにしました",
+                "ことがあります"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "去年からずっと、毎日日本語の新聞を読むことにしています。\n从去年起我一直坚持每天看日语报纸。\n「去年からずっと」表明持续至今的个人习惯，用「ことにしています」（排除一次性决定「ことにしました」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:aa42d39c559bbb378e34f18d24e9f647",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:decision:koto_ni_suru",
+                  "grammar:experience:ta_koto",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1362360:しんぶん:jmdict:1362360:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "我坚持每天看日语报纸。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "去年からずっと、毎日駅まで歩くことに（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "しています",
+              "choices": [
+                "しています",
+                "しました",
+                "なります"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "去年からずっと、毎日駅まで歩くことにしています。\n从去年起我一直坚持每天走到车站。\n「去年からずっと」表明长期保持的习惯做法，用「ことにしています」（排除单次决定「ことにしました」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8a1d8b4b7a51a766f609c687ffd0fe15",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:time",
+                  "grammar:te_iru:progressive",
+                  "grammar:verb:masu",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1375610:なる:jmdict:1375610:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "我坚持每天走到车站。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_reorder": [
@@ -3432,6 +3517,14 @@
               "見なく": "接续或词形不符合「ことにしている：自己坚持的规则」（持续执行自己定下的做法），此处正确形式为「見ない」。",
               "見ません": "对应「ません：礼貌否定」（礼貌地否定动作），与本句语法或语境不符。"
             }
+          },
+          "context:aa42d39c559bbb378e34f18d24e9f647": {
+            "task_family": "contextual_completion",
+            "scaffold": "recognition"
+          },
+          "context:8a1d8b4b7a51a766f609c687ffd0fe15": {
+            "task_family": "contextual_completion",
+            "scaffold": "recognition"
           }
         }
       }

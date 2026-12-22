@@ -3637,6 +3637,56 @@
               },
               "hint": "我认为这个问题很简单。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "友達 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "友達は今日駅に来ないと言いました。",
+              "accepted_answers": [
+                "友達は今日駅に来ないと言いました。",
+                "友達は駅に今日来ないと言いました。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "友達",
+                "は",
+                "今日",
+                "駅",
+                "に",
+                "来ない",
+                "と",
+                "言いました。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "友達は今日駅に来ないと言いました。\n朋友说他今天不来车站。\n去掉「今日」后的顿号，使「今日駅に来ない／駅に今日来ない」明确处于引用从句「〜と」内部，避免误读为“今天说……”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:5bd5b2867ad4a638ac1e583252ba9bb9",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 23,
+                    "quote": "友達 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "phone_call"
+              },
+              "hint": "朋友说他今天不来车站。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -5106,6 +5156,10 @@
           },
           "72226888cbdbd6c320ac5a4093527bb9e7a2e5ebe682d8d90c5f72f61c92ddcf": {
             "background_glosses": []
+          },
+          "context:5bd5b2867ad4a638ac1e583252ba9bb9": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         }
       }

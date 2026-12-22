@@ -1211,7 +1211,7 @@
                   "grammar:particle_mo:additive",
                   "grammar:topic:wa",
                   "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
                   "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
                   "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
@@ -1259,6 +1259,51 @@
                 "reviewed": true,
                 "opens_after_reviews": 8,
                 "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "この部屋は広くて、使いやすいです。でも、少し高いです。",
+              "task": "这个房间有什么缺点？",
+              "answer": "有点贵",
+              "choices": [
+                "有点贵",
+                "不好用",
+                "太窄了",
+                "离车站远"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "この部屋は広くて、使いやすいです。でも、少し高いです。\n这个房间宽敞，好用。但是有点贵。\n「使いやすい」是优点，「でも」后面的「少し高い」是缺点。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:ca810dac3000a47821c9eab10ecd91c1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 27,
+                    "quote": "この部屋は広くて、使いやすいです。でも、少し高いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1278410:ひろい:jmdict:1278410:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "home_rent_move"
               }
             }
           ],
@@ -2385,7 +2430,7 @@
                   "grammar:topic:wa",
                   "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
                   "word:jmdict:1252560:かるい:jmdict:1252560:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
                   "word:yasui:inexpensive"
                 ],
@@ -2467,6 +2512,51 @@
                   "grammar:ease:yasui_nikui"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "この靴は高いです。でも、軽くて、（　）です。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "歩きやすい",
+              "choices": [
+                "歩きやすい",
+                "歩きにくい",
+                "安い",
+                "歩く"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "この靴は高いです。でも、軽くて、歩きやすいです。\n这双鞋很贵。但是很轻，好走路。\n「でも」后面说优点，鞋轻→「歩きやすい」；「安い」和「高い」矛盾。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:60b9cf9cac397a6d5e38d26f98f7f32f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1514320:あるく:jmdict:1514320:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "clothes_shopping"
               }
             }
           ],
@@ -3985,7 +4075,15 @@
             "background_glosses": []
           },
           "5cb46fdf191b86b42d30b9e932005edbd010174f4511fcef6c15331b1de66fd8": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 4,
+                "end": 6,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "歩きやすい": "「でも」后面说优点，鞋轻→「歩きやすい」（句意：这双鞋很贵。但是很轻，好走路。）。",
               "歩きにくい": "接续或词形不符合「やすい／にくい：难易」（评价执行动作的容易或困难程度），此处正确形式为「歩きやすい」。",
@@ -4049,6 +4147,24 @@
               "読み": "やすい也可表示容易出现某状态，不总是价格便宜（句意：这个字难读。）。",
               "読む": "在活用词形、时态或肯否上与本句要求不符；按「やすい／にくい：难易」此处应填「読み」。",
               "読んで": "在活用词形、时态或肯否上与本句要求不符；按「やすい／にくい：难易」此处应填「読み」。"
+            }
+          },
+          "b5df4762cad48adf698c157feb93fa6a6383e2f47f8d848c691284b7beeeda8d": {
+            "background_glosses": [],
+            "option_notes": {
+              "有点贵": "「使いやすい」是优点，「でも」后面的「少し高い」是缺点。（句意：这个房间宽敞，好用。但是有点贵）。",
+              "不好用": "与原文信息不符：原句意为「这个房间宽敞，好用。但是有点贵」，由本课语法（やすい／にくい：难易）可知正确内容应为「有点贵」。",
+              "太窄了": "与原文信息不符：原句意为「这个房间宽敞，好用。但是有点贵」，由本课语法（やすい／にくい：难易）可知正确内容应为「有点贵」。",
+              "离车站远": "与原文信息不符：原句意为「这个房间宽敞，好用。但是有点贵」，由本课语法（やすい／にくい：难易）可知正确内容应为「有点贵」。"
+            }
+          },
+          "189f0393e15c83d820145152801619bc6f3f3e9026c0557f1c74fee4b1279bc8": {
+            "background_glosses": [],
+            "option_notes": {
+              "歩きやすい": "「でも」后面说优点，鞋轻→「歩きやすい」（句意：这双鞋很贵。但是很轻，好走路。）。",
+              "歩きにくい": "接续或词形不符合「やすい／にくい：难易」（评价执行动作的容易或困难程度），此处正确形式为「歩きやすい」。",
+              "安い": "与「高い」矛盾。",
+              "歩く": "来自「歩く（あるく）」（意为「步行；走路」），不符合此处句意与语法要求。"
             }
           }
         }

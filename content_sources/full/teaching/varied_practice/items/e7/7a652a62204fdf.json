@@ -81,7 +81,7 @@
                   "grammar:particle_no:possession",
                   "grammar:verb:polite_past",
                   "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
                 ],
                 "coverage_scope": "focused",
@@ -347,7 +347,7 @@
                 "吃惊；惊讶",
                 "镇定下来；冷静平静",
                 "吓唬别人；使人吃惊（他动词）",
-                "跳舞；跃动（音近动词）"
+                "跳舞；跃动"
               ],
               "input_mode": "choice",
               "strict": true,
@@ -423,6 +423,110 @@
                   }
                 ],
                 "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1238680:おどろく:jmdict:1238680:sense:1"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "驚く": "おどろく"
+              }
+            },
+            {
+              "prompt": "ホテルの値段が高くて、驚きました。",
+              "task": "句中「驚きました」对应本课的哪个意思？",
+              "answer": "吃惊；惊讶",
+              "choices": [
+                "吃惊；惊讶",
+                "生气",
+                "高兴",
+                "后悔"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "ホテルの値段が高くて、驚きました。\n酒店的价格太高，吓了一跳。\n「〜て驚きました」＝因为…吃了一惊。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:6950be55cf9862cc392be6dfcf426816",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 16,
+                    "quote": "驚きました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:connection",
+                  "grammar:adjective:i",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1122650:ホテル:jmdict:1122650:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1238680:おどろく:jmdict:1238680:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "travel_hotel"
+              },
+              "readings": {
+                "驚きました": "おどろきました"
+              }
+            },
+            {
+              "prompt": "夜、大きい声を出すと、子供が驚く。",
+              "task": "「驚く」在本课中的意思是？",
+              "answer": "吃惊；惊讶",
+              "choices": [
+                "吃惊；惊讶",
+                "镇定下来；冷静平静",
+                "吓唬别人；使人吃惊（他动词）",
+                "跳舞；跃动（音近动词）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "晚上大声喊，孩子会被吓到。\n五段自动词：吃惊、惊讶。「〜に驚く」＝对…感到吃惊（値段に驚く）；「〜て驚きました」；「驚かないでください」＝别吓着。汉字「驚」是“惊”的繁体写法，读 おどろく（和「踊る」おどる 不同）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:6375a9dd9507881522aca3dbde2f7677",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 16,
+                    "quote": "驚く"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conditional:to",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1307850:こども:jmdict:1307850:sense:1",
+                  "word:jmdict:1338180:だす:jmdict:1338180:sense:1",
+                  "word:jmdict:1380440:こえ:jmdict:1380440:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1238680:おどろく:jmdict:1238680:sense:1"
@@ -1241,6 +1345,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "夜に大きい声を出すと、寝ている子供が（　）から静かにしてください。",
+              "task": "填入表示“吃惊；惊讶”的本课单词。",
+              "answer": "驚く",
+              "accepted_answers": [
+                "驚く"
+              ],
+              "choices": [
+                "歩く",
+                "驚く",
+                "働く",
+                "届く"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "夜に大きい声を出すと、寝ている子供が驚くから静かにしてください。\n晚上大声嚷嚷会把睡着的孩子吓到，请安静一点。\n表示“吃惊、受惊”用五段动词「驚く（おどろく）」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:95fbc936f132690219ce5c876654178b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1238680:おどろく:jmdict:1238680:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              }
             }
           ],
           "vocab_recall": [
@@ -1653,6 +1800,33 @@
               "高兴；欣喜欢呼": "对应五段自动词「喜ぶ（よろこびます）」，表满心欢喜，不同于单纯受意外冲击而惊讶的「驚く」。",
               "生气；发怒": "对应五段自动词「怒る（おこります）」，首尾同为「お…る」但表愤怒发火而非惊讶「驚く」。",
               "怀疑；起疑心": "对应五段他动词「疑う（うたがいます）」，表不相信起疑，不是吃惊的「驚く」。"
+            }
+          },
+          "331f09224fe29fc69f19a954f3de1507d9475e9a667ba8577c8f31a9ca194a0b": {
+            "background_glosses": [],
+            "option_notes": {
+              "吃惊；惊讶": "句中因酒店价格出乎意料地高而「驚きました」，表示感到“吃惊、惊讶”。",
+              "生气": "表示生气发火用「怒る（おこる）」，而此处强调价格高得让人吓一跳。",
+              "高兴": "表示开心用「嬉しい（うれしい）」或「喜ぶ（よろこぶ）」，不符合看到高价的反应。",
+              "后悔": "表示懊悔用「後悔（こうかい）」，句中只是惊叹价格贵，并未表达后悔。"
+            }
+          },
+          "010aacb4efecd867e408c761f359aec5583b5c140a6f9d771b88aa36a76d0625": {
+            "background_glosses": [],
+            "option_notes": {
+              "吃惊；惊讶": "正是五段自动词「驚く（おどろきます）」的词义，指听到意外消息或看到突发景象时感到吃惊、震惊（令自己吃惊的对象用助词「に」：「ニュースに驚く」）。",
+              "镇定下来；冷静平静": "对应反义五段自动词「落ち着く（おちつきます）／安心する」，指心情平复从容淡定，与大吃一惊的「驚く」正好相反。",
+              "吓唬别人；使人吃惊（他动词）": "对应成对的五段他动词「驚かす（おどろかします）」（宾语用「を」，如「友達を驚かす＝吓朋友一跳」）；自己感到惊讶用自动词「驚く」。",
+              "跳舞；跃动": "五段自动词「踊る（おどります）」前两拍同为「おど」，意为跳舞，切勿与多一拍「ろ」的「驚く（おどろく＝吃惊）」看混！"
+            }
+          },
+          "5dddef7bf987f3fe131ff7ce7e18b34315a9c064e09fc9887f15a23f3e3294d9": {
+            "background_glosses": [],
+            "option_notes": {
+              "歩く": "干扰项「歩く」与本课目标词「驚く（吃惊；惊讶）」词义或用法不符。",
+              "驚く": "正是本课词条「驚く（おどろく）」对应的正确选项。",
+              "働く": "干扰项「働く」与本课目标词「驚く（吃惊；惊讶）」词义或用法不符。",
+              "届く": "干扰项「届く」与本课目标词「驚く（吃惊；惊讶）」词义或用法不符。"
             }
           }
         }

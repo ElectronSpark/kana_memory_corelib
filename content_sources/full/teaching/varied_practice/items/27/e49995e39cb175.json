@@ -3197,6 +3197,56 @@
                 "reviewed": true,
                 "scenario_id": "daily_routine"
               }
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "昨天我到车站时，朋友已经来了。",
+              "task": "",
+              "choices": [
+                "昨日、",
+                "駅",
+                "に",
+                "着いた",
+                "とき、",
+                "友達",
+                "は",
+                "もう",
+                "来て",
+                "いました。"
+              ],
+              "feedback": "昨日、駅に着いたとき、友達はもう来ていました。\n昨天我到车站时，朋友已经来了。\n主句话题「友達は」置于「駅に着いたとき、」之后，避免「友達は」前置后把从句到站主语也误解成朋友。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "昨日、駅に着いたとき、友達はもう来ていました。",
+              "accepted_answers": [
+                "昨日、駅に着いたとき、友達はもう来ていました。"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "translation_wordbank",
+                "context_id": "context:efaec844861ff7d16ecae4a40a53d2b2",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "昨天我到车站时，朋友已经来了。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_orthography": [
@@ -4783,6 +4833,10 @@
               "明天": "“明天”读作「明日（あした）」，首拍为「あ」而非「き」。",
               "早晨": "“早晨”读作「朝（あさ）」，与「きのう」无关。"
             }
+          },
+          "context:efaec844861ff7d16ecae4a40a53d2b2": {
+            "task_family": "translation_wordbank",
+            "scaffold": "cued"
           }
         }
       }

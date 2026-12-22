@@ -2528,6 +2528,53 @@
               },
               "hint": "请不要不报姓名就进入。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "すみません。 ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "すみません。連絡せずに約束の時間に遅れてしまいました。",
+              "accepted_answers": [
+                "すみません。連絡せずに約束の時間に遅れてしまいました。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "すみません。",
+                "連絡せずに",
+                "約束の時間に",
+                "遅れてしまいました。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "すみません。連絡せずに約束の時間に遅れてしまいました。\n对不起，没联系就迟到了约定的时间。\n「連絡せずに」先交代“没联系”的状态，再接「約束の時間に遅れてしまいました」（避免「約束の時間に」前置误修饰「連絡せずに」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:072fb16dd85039bf0f2833c883dbb863",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "すみません。 ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_shimau_completion",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1",
+                  "word:jmdict:1559900:れんらく:jmdict:1559900:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "trouble_apology"
+              },
+              "hint": "对不起，没联系就迟到了约定的时间。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -3270,6 +3317,10 @@
               "しずに": "接续或词形不符合「ずに：不做而做」（不做前项而实施后项），此处正确形式为「せずに」。",
               "するずに": "接续或词形不符合「ずに：不做而做」（不做前项而实施后项），此处正确形式为「せずに」。"
             }
+          },
+          "context:072fb16dd85039bf0f2833c883dbb863": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         }
       }

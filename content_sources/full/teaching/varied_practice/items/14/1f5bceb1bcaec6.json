@@ -2061,6 +2061,43 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "客が楽しそうに話す（　）が店の外まで聞こえます。",
+              "task": "补全句子：声音（被修饰的名词）。\n顾客开心交谈的声音传到了店外。",
+              "answer": "声",
+              "accepted_answers": [
+                "声",
+                "こえ"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": false,
+              "safe": false,
+              "feedback": "客が楽しそうに話す声が店の外まで聞こえます。\n顾客开心交谈的声音传到了店外。\n外关系修饰节「客が楽しそうに話す」直接修饰感知名词「声（こえ）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b675a40db1da343d13db2895082a5570",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:evidence:sou_appearance",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "grammar:usage:perception",
+                  "grammar:verb:masu",
+                  "word:jmdict:1380440:こえ:jmdict:1380440:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3814,6 +3851,10 @@
               "つもり": "对应「つもり：既有打算」（说明已经形成的行动计划），与本句语法或语境不符。",
               "はず": "接续或词形不符合「名词修饰：内容、声音与气味的关系」（由小句说明名词的来源或相关内容），此处正确形式为「におい」。"
             }
+          },
+          "context:b675a40db1da343d13db2895082a5570": {
+            "task_family": "contextual_completion",
+            "scaffold": "retrieval"
           }
         }
       }

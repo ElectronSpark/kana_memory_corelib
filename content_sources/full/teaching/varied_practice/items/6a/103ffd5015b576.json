@@ -605,7 +605,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
                   "word:jmdict:1038350:カメラ:jmdict:1038350:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1"
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2"
                 ],
                 "reviewed": true,
                 "coverage_scope": "focused",
@@ -981,6 +981,51 @@
                 "reviewed": true,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "このカメラは（　）高いです。",
+              "task": "用本课表示“大概；可能”的单词补全，用假名作答。",
+              "answer": "たぶん",
+              "accepted_answers": [
+                "たぶん",
+                "多分"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "このカメラは多分高いです。\n这台相机大概很贵。\n这里用「多分」表示大概；可能。",
+              "support": {
+                "reading_safe": false,
+                "accent_safe": false,
+                "audio_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "vocab_usage",
+                "context_id": "context:643f1e71640249958a68ffd1ff3f3d3e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1038350:カメラ:jmdict:1038350:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1"
+                ],
+                "reviewed": true,
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1407980:たぶん:jmdict:1407980:sense:1"
+                ]
+              }
             }
           ],
           "vocab_meaning": [
@@ -1237,8 +1282,8 @@
               "choices": [
                 "大概；可能",
                 "绝对；百分之百确定无疑",
-                "不会吧；难道（否定怀疑反问）",
-                "相当；很（形近假朋友：「大分」！）"
+                "不会吧；难道",
+                "相当；很"
               ],
               "input_mode": "choice",
               "strict": true,
@@ -1309,6 +1354,53 @@
                   }
                 ],
                 "background_ids": [],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1407980:たぶん:jmdict:1407980:sense:1"
+                ],
+                "reviewed": true
+              },
+              "readings": {
+                "多分": "たぶん"
+              }
+            },
+            {
+              "prompt": "彼は多分来ません。",
+              "task": "「多分」在本课中的意思是？",
+              "answer": "大概；可能",
+              "choices": [
+                "大概；可能",
+                "绝对；百分之百确定无疑",
+                "不会吧；难道（否定怀疑反问）",
+                "相当；很（形近假朋友：「大分」！）"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "他大概不会来。\n副词。「多分、明日は雨です」表示“明天大概下雨”，放在句首或谓语前表示说话人的推测，句末常接「でしょう」；汉语里没有这个意思的“多分”，不要理解成“多半的分量”。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "word_in_context",
+                "context_id": "context:adbcdb687eea3af735231d75b6b61975",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 4,
+                    "quote": "多分"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1"
+                ],
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "word:jmdict:1407980:たぶん:jmdict:1407980:sense:1"
@@ -1567,7 +1659,15 @@
             "background_glosses": []
           },
           "bb2af14b0a416f924165d383aa4252e970a26c93b687e0d4d998f10dcacf86b5": {
-            "background_glosses": []
+            "background_glosses": [
+              {
+                "start": 9,
+                "end": 11,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ]
           },
           "bfcf10b78f2dc4b63d1a853c0f400556a9bac746a31c6a9472cc53fffec2bbad": {
             "background_glosses": []
@@ -1712,6 +1812,15 @@
               "特意；专程": "对应情态副词「わざわざ」，描述专门费事去做某事，不是推测词「多分」。",
               "已经": "对应时间副词「もう」，表既成事实而非猜测推量的「多分」。",
               "一点也（不）": "对应否定副词「ちっとも（〜ない）」，与推测副词「多分」无关。"
+            }
+          },
+          "99df836f0086b42f919b58a13ab35249037f6f053b869cddd197552e893bce87": {
+            "background_glosses": [],
+            "option_notes": {
+              "大概；可能": "正是日常最高频推测副词「多分（たぶん）」，常与句尾推量「〜でしょう／〜だろう／〜と思う」呼应，表把握较大的猜测“大概、多半、可能”（中日假朋友：不表中文“多半数份额”！）。",
+              "绝对；百分之百确定无疑": "对应确信副词「絶対（ぜったい）／必ず（かならず）」，表毫无悬念的断定，不同于留有推测余地的「多分（大概）」。",
+              "不会吧；难道": "对应反诘副词「まさか」，表“绝不可能吧、万万没想到”，与顺向猜测可能性较高的「多分」方向相反。",
+              "相当；很": "汉字极像的「大分（だいぶ）」意为程度“相当、大为”；而「多分（たぶん）」意为推测“大概、可能”，两词汉字都含「分」，中文母语者极易混淆！"
             }
           }
         }

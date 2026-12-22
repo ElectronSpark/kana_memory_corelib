@@ -5818,6 +5818,54 @@
                 "accent_safe": false
               },
               "hint": "这个问题连小孩子都懂。"
+            },
+            {
+              "prompt": "父 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "父は何でも自分で作ります。",
+              "accepted_answers": [
+                "父は何でも自分で作ります。",
+                "父は自分で何でも作ります。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "父",
+                "は",
+                "何でも",
+                "自分",
+                "で",
+                "作ります。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "父は何でも自分で作ります。\n爸爸什么东西都自己制作。\n「何でも」表示物品不限定，「作ります」指亲手制作；「何でも」与「自分で」互换位置均自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:67f395a9abc53af937c970447d0c80a0",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "父 ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1318610:じぶん:jmdict:1318610:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "restaurant"
+              },
+              "hint": "爸爸什么东西都自己制作。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -7537,6 +7585,10 @@
               "日曜日は映画ででも見に行きませんか。": "「映画」是观看的对象而非场所，不能加「で」。",
               "日曜日は映画にでも見に行きませんか。": "「見る」直接接宾语，不能加「に」。"
             }
+          },
+          "context:67f395a9abc53af937c970447d0c80a0": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         },
         "history": {

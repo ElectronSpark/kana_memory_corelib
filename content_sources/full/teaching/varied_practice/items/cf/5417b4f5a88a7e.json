@@ -602,7 +602,7 @@
                   "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
                   "word:jmdict:1177800:とおい:jmdict:1177800:sense:1",
                   "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1323560:かりる:jmdict:1323560:sense:1",
                   "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
                 ],
@@ -994,6 +994,52 @@
                 ],
                 "reviewed": true,
                 "opens_after_reviews": 8,
+                "scenario_id": "home_rent_move"
+              }
+            },
+            {
+              "prompt": "駅に近い部屋は高いですから、駅から遠い部屋を借りることになりました。",
+              "task": "句中「借りることになりました」在这句话里表达什么？",
+              "answer": "受条件所限结果租了离站远的房间",
+              "choices": [
+                "受条件所限结果租了离站远的房间",
+                "他一直就想住离车站远的地方",
+                "他问中介还有没有离车站远的房间",
+                "车站附近的房间已经租出去了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "駅に近い部屋は高いですから、駅から遠い部屋を借りることになりました。\n离车站近的房间太贵，结果就租了离车站远的房间。\n「借りる＋ことになりました」：受情况左右而形成的结果，不是本来就想这样。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:876616854f298275f7e7ce0c897e792c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 33,
+                    "quote": "借りることになりました"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1177800:とおい:jmdict:1177800:sense:1",
+                  "word:jmdict:1242130:ちかい:jmdict:1242130:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1323560:かりる:jmdict:1323560:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "reviewed": true,
                 "scenario_id": "home_rent_move"
               }
             }
@@ -3480,7 +3526,15 @@
             }
           },
           "97eb40af01c4e4bab109f0ff32991b53677957ad297f6744d8b745bb0e27ae5e": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 7,
+                "end": 9,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "受条件所限结果租了离站远的房间": "「借りる＋ことになりました」：受情况左右而形成的结果，不是本来就想这样。（句意：离车站近的房间太贵，结果就租了离车站远的房间）。",
               "他一直就想住离车站远的地方": "句中「借りることになりました」表示「受条件所限结果租了离站远的房间」（句意：离车站近的房间太贵，结果就租了离车站远的房间），并非本来就想这样。",
@@ -3707,6 +3761,15 @@
               "ことになった": "说话者也可能参与决定，不能机械理解为永远完全由别人决定（句意：商议结果决定不使用这条路。）。",
               "ことができた": "对应「ことができる：能力」（说明具备能力或可行条件），与本句语法或语境不符。",
               "ためにした": "对应「くする／にする：主动改变」（主动把对象改变成某种状态），与本句语法或语境不符。"
+            }
+          },
+          "5842504a6a623b9ddef2bfdae98ea11529cc719e38eb780a76a5c90831c33f99": {
+            "background_glosses": [],
+            "option_notes": {
+              "受条件所限结果租了离站远的房间": "「借りる＋ことになりました」：受情况左右而形成的结果，不是本来就想这样。（句意：离车站近的房间太贵，结果就租了离车站远的房间）。",
+              "他一直就想住离车站远的地方": "句中「借りることになりました」表示「受条件所限结果租了离站远的房间」（句意：离车站近的房间太贵，结果就租了离车站远的房间），并非本来就想这样。",
+              "他问中介还有没有离车站远的房间": "句中「借りることになりました」表示「受条件所限结果租了离站远的房间」（句意：离车站近的房间太贵，结果就租了离车站远的房间），并非本来就想这样。",
+              "车站附近的房间已经租出去了": "句中「借りることになりました」表示「受条件所限结果租了离站远的房间」（句意：离车站近的房间太贵，结果就租了离车站远的房间），并非本来就想这样。"
             }
           }
         }

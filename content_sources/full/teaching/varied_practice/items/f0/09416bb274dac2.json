@@ -3310,7 +3310,7 @@
                   "grammar:particle_ga:subject",
                   "grammar:particle_kara_made:range",
                   "grammar:particle_no:possession",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1362360:しんぶん:jmdict:1362360:sense:1",
                   "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
                   "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
@@ -3513,6 +3513,58 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "新聞によると、 ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "新聞によると、来週から電車の切符が高くなるそうです。",
+              "accepted_answers": [
+                "新聞によると、来週から電車の切符が高くなるそうです。",
+                "新聞によると、電車の切符が来週から高くなるそうです。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "新聞によると、",
+                "来週から",
+                "電車の",
+                "切符が",
+                "高くなるそうです。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "新聞によると、来週から電車の切符が高くなるそうです。\n据报纸说，从下周起电车票要涨价。\n「新聞によると」交代来源，后面是转述的内容。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:4b8c63e297e8a6cf95f2b3c007a4e139",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 19,
+                    "quote": "新聞によると、 ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:change:naru",
+                  "grammar:evidence:sou_hearsay",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1362360:しんぶん:jmdict:1362360:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:kippu:ticket"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "news_report"
+              },
+              "hint": "据报纸说，从下周起电车票要涨价。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [

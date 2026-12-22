@@ -5755,6 +5755,203 @@
                 "scenario_id": "store_shopping"
               },
               "hint": "小健没买，小琳买了。"
+            },
+            {
+              "prompt": "A：朝のご飯はどうでしたか。\nB：いいご飯でした。私も（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "食べました",
+              "input_mode": "choice",
+              "choices": [
+                "食べました",
+                "食べます",
+                "食べませんでした"
+              ],
+              "option_notes": {
+                "食べました": "前文以过去体「どうでしたか」「いいご飯でした」谈论已经吃过的早饭，且有「私も」（我也……），唯一接礼貌过去肯定形「食べました」。",
+                "食べます": "「食べます」是非过去形，与谈论已结束早饭的过去时态「どうでしたか／いいご飯でした」不一致。",
+                "食べませんでした": "前句刚评价「いいご飯でした」（那顿饭很不错）且用肯定累加「私も」，后接否定「食べませんでした」语义矛盾。"
+              },
+              "feedback": "A：朝のご飯はどうでしたか。\nB：いいご飯でした。私も食べました。\nA：早饭怎么样？B：很不错。我也吃了。\n由过去时评价「どうでしたか／いいご飯でした」锁定过去时态，由肯定体验与「私も」排除否定「食べませんでした」，唯一使用「食べました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_cloze",
+                "context_id": "context:0c73b635da03b4e237902777a67c4786",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 27,
+                    "end": 30,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:past",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:groups",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：朝、これをしましたか。\nB：いいえ、（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "しませんでした",
+              "input_mode": "choice",
+              "choices": [
+                "しませんでした",
+                "しました",
+                "しません"
+              ],
+              "option_notes": {
+                "しませんでした": "A用过去疑问「しましたか」询问早上是否做了这件事，B用「いいえ」否定，须接礼貌过去否定形「しませんでした」。",
+                "しました": "「しました」是过去肯定形，与否定应答「いいえ」矛盾。",
+                "しません": "「しません」是非过去否定形，不能回应针对过去（早上已过时段）的提问「しましたか」。"
+              },
+              "feedback": "A：朝、これをしましたか。\nB：いいえ、しませんでした。\nA：早上做这个了吗？B：没有，没做。\n过去疑问「しましたか」配否定应答「いいえ」，唯一锁定礼貌过去否定「しませんでした」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_cloze",
+                "context_id": "context:fa47b7b3e625363f2f1f143e4ada088e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:verb:groups",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：その水を買いましたか。\nB：いいえ、私は（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "買いませんでした",
+              "input_mode": "choice",
+              "choices": [
+                "買いませんでした",
+                "買いません",
+                "買いました"
+              ],
+              "option_notes": {
+                "買いませんでした": "回应过去疑问「買いましたか」，且句首有否定词「いいえ」，必须用礼貌过去否定形「買いませんでした」。",
+                "買いません": "「買いません」是非过去否定形，时态与过去问句「買いましたか」不一致。",
+                "買いました": "「買いました」是过去肯定形，与句首「いいえ」直接矛盾。"
+              },
+              "feedback": "A：その水を買いましたか。\nB：いいえ、私は買いませんでした。\nA：你买了那瓶水吗？B：不，我没买。\n由过去问句「買いましたか」与否定应答「いいえ」共同锁定「買いませんでした」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_cloze",
+                "context_id": "context:27a68d7336e74f2787b44b6600c8323d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:groups",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：その店の朝のご飯はどうでしたか。\nB：いいご飯でした！朝、そのご飯を（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "食べました",
+              "input_mode": "choice",
+              "choices": [
+                "食べました",
+                "食べます",
+                "食べませんでした"
+              ],
+              "option_notes": {
+                "食べました": "B 先以过去体「いいご飯でした！」给出亲身好评，随后补述自己早上吃了那顿饭（「朝、そのご飯を食べました。」），过去肯定形唯一自洽。",
+                "食べます": "「食べます」是非过去形，与谈论已结束早饭的过去评价「どうでしたか／いいご飯でした！」时态冲突。",
+                "食べませんでした": "B 刚亲口称赞那家店早饭「いいご飯でした！」，若接「朝、そのご飯を食べませんでした」（没吃那顿饭）则与亲身评价矛盾。"
+              },
+              "feedback": "A：その店の朝のご飯はどうでしたか。\nB：いいご飯でした！朝、そのご飯を食べました。\nA：那家店的早饭怎么样？B：是很棒的早饭！早上我吃了那顿饭。\n由过去评价「どうでしたか／いいご飯でした！」锁定过去时态，由亲身好评排除否定「食べませんでした」，唯一选「食べました」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_cloze",
+                "context_id": "context:84df81ecc35698bdb7bc306cbaf9245c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 36,
+                    "end": 39,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:past",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:groups",
+                  "grammar:verb:masen",
+                  "grammar:verb:masu",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1270590:ごはん:jmdict:1270590:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:polite_past"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -8933,6 +9130,22 @@
           },
           "764ea46e95a4675cfdda6085732ffe556af5db9d8a23b38bf5fdc29bc772878e": {
             "background_glosses": []
+          },
+          "context:0c73b635da03b4e237902777a67c4786": {
+            "task_family": "grammar_cloze",
+            "scaffold": "recognition"
+          },
+          "context:fa47b7b3e625363f2f1f143e4ada088e": {
+            "task_family": "grammar_cloze",
+            "scaffold": "recognition"
+          },
+          "context:27a68d7336e74f2787b44b6600c8323d": {
+            "task_family": "grammar_cloze",
+            "scaffold": "recognition"
+          },
+          "context:84df81ecc35698bdb7bc306cbaf9245c": {
+            "task_family": "grammar_cloze",
+            "scaffold": "recognition"
           }
         },
         "history": {

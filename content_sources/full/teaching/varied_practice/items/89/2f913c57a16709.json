@@ -3105,6 +3105,47 @@
                 "opens_after_reviews": 8,
                 "scenario_id": "library_reading"
               }
+            },
+            {
+              "prompt": "（　）はどれですか。",
+              "task": "补全句子。\n你选的衣服是哪一件？",
+              "answer": "選んだ服",
+              "accepted_answers": [
+                "選んだ服",
+                "えらんだふく",
+                "あなたが選んだ服",
+                "あなたがえらんだふく",
+                "あなたの選んだ服",
+                "あなたのえらんだふく"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "選んだ服はどれですか。\n你选的衣服是哪一件？\n动词「選んだ」直接放在名词「服」前面修饰它。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:9918bdabeb3e9237060403bc6a560cde",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
+                  "word:jmdict:1588730:えらぶ:jmdict:1588730:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clothes_shopping"
+              }
             }
           ],
           "grammar_reorder": [
@@ -5553,6 +5594,10 @@
           },
           "f9ea310f717858bdad9da6cf6bb369fc95f5a74adbdb1d04bfacdcd3fec682f0": {
             "background_glosses": []
+          },
+          "context:9918bdabeb3e9237060403bc6a560cde": {
+            "task_family": "contextual_completion",
+            "scaffold": "retrieval"
           }
         },
         "history": {

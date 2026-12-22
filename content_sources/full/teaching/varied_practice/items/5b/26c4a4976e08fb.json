@@ -1458,6 +1458,49 @@
                 "reviewed": true,
                 "scenario_id": "combined_pkg"
               }
+            },
+            {
+              "prompt": "A：私は学生です。\nB：あの人は先生ですか。",
+              "task": "这句话中，本课的表达起什么作用？",
+              "answer": "用礼貌疑问形式向对方发问",
+              "choices": [
+                "用礼貌疑问形式向对方发问",
+                "礼貌地向对方告知新信息",
+                "表示对过去身份的否定"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "option_notes": {
+                "礼貌地向对方告知新信息": "第一句「私は学生です」是陈述告知，而高亮所在的B句句末「あの人は先生ですか」加了终助词「か」，是在向对方发问。",
+                "表示对过去身份的否定": "否定过去身份要用「ではありませんでした」；高亮的句末「か」是表示疑问的终助词。",
+                "用礼貌疑问形式向对方发问": "在礼貌体「先生です」句末直接加高亮的「か」构成礼貌疑问句，向对方询问那个人是不是老师。"
+              },
+              "feedback": "A：私は学生です。\nB：あの人は先生ですか。\nA：我是学生。B：那个人是老师吗？\n礼貌句末加高亮的「か」即可向对方礼貌提问，无需颠倒语序。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:9e714ef43d045b31feef5fbae2a82514",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 21,
+                    "quote": "か"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1206900:がくせい:jmdict:1206900:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "combined_pkg"
+              }
             }
           ],
           "grammar_cloze": [
@@ -4905,6 +4948,56 @@
               },
               "hint": "老师，小健是学生吗？",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "あなた ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "あなたは家で何を作りますか。",
+              "accepted_answers": [
+                "あなたは家で何を作りますか。",
+                "あなたは何を家で作りますか。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "あなた",
+                "は",
+                "家",
+                "で",
+                "何",
+                "を",
+                "作ります",
+                "か。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "あなたは家で何を作りますか。\n你在家制作什么？\n动词「作ります」表示制作具体物品；「家で」与「何を」互换语序均自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:0a08f4b7413b42f6a06802be5837bc8c",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 24,
+                    "quote": "あなた ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "cooking_home"
+              },
+              "hint": "你在家制作什么？",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -5915,6 +6008,14 @@
               "でした": "是过去形，“（以前）是学生”。",
               "ではありません": "是否定“不是学生”。"
             }
+          },
+          "context:9e714ef43d045b31feef5fbae2a82514": {
+            "task_family": "grammar_in_context",
+            "scaffold": "recognition"
+          },
+          "context:0a08f4b7413b42f6a06802be5837bc8c": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         },
         "history": {

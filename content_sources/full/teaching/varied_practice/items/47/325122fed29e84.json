@@ -2639,6 +2639,52 @@
               },
               "hint": "人太多，没能找到机会向老师提问。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "彼は ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "彼は最後に友達を救い損ないました。",
+              "accepted_answers": [
+                "彼は最後に友達を救い損ないました。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "彼は",
+                "最後に",
+                "友達を",
+                "救い損ないました。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "彼は最後に友達を救い損ないました。\n他最后没能救下朋友。\n「最後に」放在「友達を」前修饰「救い損ないました」，避免拼成惯用句型「友達を最後に」（“以朋友为最后一个”）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:62b66a39518489be7a921793cd58a475",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "彼は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1229060:すくう:jmdict:1229060:sense:1",
+                  "word:jmdict:1293810:さいご:jmdict:1293810:sense:1",
+                  "word:jmdict:1483070:かれ:jmdict:1483070:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "stories_media"
+              },
+              "hint": "他最后没能救下朋友。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -3860,6 +3906,10 @@
               "言う": "在活用词形、时态或肯否上与本句要求不符；按「～損なう／そびれる：没能做成」此处应填「言い」。",
               "言って": "在活用词形、时态或肯否上与本句要求不符；按「～損なう／そびれる：没能做成」此处应填「言い」。"
             }
+          },
+          "context:62b66a39518489be7a921793cd58a475": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         }
       }

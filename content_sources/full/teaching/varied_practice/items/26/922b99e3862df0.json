@@ -850,7 +850,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:question:ka",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
                   "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
                   "word:jobu:robust",
@@ -1056,6 +1056,48 @@
                 "background_ids": [],
                 "reviewed": true,
                 "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：この服は高いですか。\nB：いいえ、安くて丈夫です。",
+              "task": "句中「安くて」在这句话里表达什么？",
+              "answer": "便宜，而且结实",
+              "choices": [
+                "便宜，而且结实",
+                "价钱低所以容易坏",
+                "以前便宜，现在贵了",
+                "B想买便宜的衣服"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この服は高いですか。\nB：いいえ、安くて丈夫です。\nA：这件衣服贵吗？B：不，又便宜又结实。\n「安くて」连接“便宜”和“结实”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:877579ad4c702f426e6a6a5a67ffc5a8",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "安くて"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1500940:ふく:jmdict:1500940:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jobu:robust",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "clothes_shopping"
               }
             }
           ],
@@ -1833,7 +1875,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:question:ka",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
                   "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
@@ -1991,7 +2033,7 @@
                   "grammar:particle_no:possession",
                   "grammar:question:ka",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
@@ -2479,6 +2521,90 @@
                   "grammar:adjective:connection"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：この店は高いですか。\nB：いいえ、（　）おいしいです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "安くて",
+              "choices": [
+                "安くて",
+                "安いで",
+                "安い"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：この店は高いですか。\nB：いいえ、安くておいしいです。\nA：这家店贵吗？B：不，又便宜又好吃。\n「安い」→「安くて」，再接「おいしい」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:ea25a6b1ab11498131e3be16c4f1f0d0",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：この店の肉は高いですか。\nB：いいえ、（　）、おいしいです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "高くなくて",
+              "choices": [
+                "高くなくて",
+                "高くない",
+                "安くなくて"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：この店の肉は高いですか。\nB：いいえ、高くなくて、おいしいです。\nA：这家店的肉贵吗？B：不，不贵，而且好吃。\n否定形「高くない」也去い加「くて」：「高くなくて」；「安くなくて」意思相反。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:052aed556d201f8d802df077ce87f902",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "restaurant"
               }
             }
           ],
@@ -4339,7 +4465,15 @@
             }
           },
           "97dc4419bbab1b9ba4e777cddfc6b869f0779ca33adeaeea43166b85451106c3": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 6,
+                "end": 8,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "便宜，而且结实": "「安くて」连接“便宜”和“结实”。（句意：A：这件衣服贵吗？B：不，又便宜又结实）。",
               "价钱低所以容易坏": "偏离了句中「安くて」在本句中的含义（くて／で：连接性质：连接同一对象的性质）；原句意为「A：这件衣服贵吗？B：不，又便宜又结实」。",
@@ -4432,7 +4566,15 @@
             "background_glosses": []
           },
           "45f904b6281c281dcb222035ba6ceb15699f2a2829b5f53ec10870cbe159bab0": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 6,
+                "end": 8,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "安くて": "A：这家店贵吗？B：不，又便宜又好吃（句意：B：いいえ、安くておいしいです。）。",
               "安いで": "在活用词形、时态或肯否上与本句要求不符；按「くて／で：连接性质」此处应填「安くて」。",
@@ -4570,6 +4712,31 @@
               "静かで": "连接后由句末表达最终时态（句意：这个镇子安静又漂亮。）。",
               "静かくて": "该词属于な形容词，不能按い形容词规则变形为「静かくて」（正确形式为「静かで」）。",
               "静かなで": "な形容词只在直接修饰名词时才加「な」，接句尾或中顿时不能保留「な」（应为「静かで」）。"
+            }
+          },
+          "2ad934f2dc3c40f9b8f8b18abfd2b3ed10c0b3c51a4b302cd031909117a745b9": {
+            "background_glosses": [],
+            "option_notes": {
+              "便宜，而且结实": "「安くて」连接“便宜”和“结实”。（句意：A：这件衣服贵吗？B：不，又便宜又结实）。",
+              "价钱低所以容易坏": "偏离了句中「安くて」在本句中的含义（くて／で：连接性质：连接同一对象的性质）；原句意为「A：这件衣服贵吗？B：不，又便宜又结实」。",
+              "以前便宜，现在贵了": "此项把时间或状态误读为过去已完成，与原句非过去／当前语境不符（句意：A：这件衣服贵吗？B：不，又便宜又结实）。",
+              "B想买便宜的衣服": "偏离了句中「安くて」在本句中的含义（くて／で：连接性质：连接同一对象的性质）；原句意为「A：这件衣服贵吗？B：不，又便宜又结实」。"
+            }
+          },
+          "01a09a03a70ca9edef9dc92bb2c7f1007fb7372ce055454644272c2d92da033d": {
+            "background_glosses": [],
+            "option_notes": {
+              "安くて": "A：这家店贵吗？B：不，又便宜又好吃（句意：B：いいえ、安くておいしいです。）。",
+              "安いで": "在活用词形、时态或肯否上与本句要求不符；按「くて／で：连接性质」此处应填「安くて」。",
+              "安い": "→「安くて」，再接「おいしい」。"
+            }
+          },
+          "cdb00681623bb460db37f7ef46e96e6e15bb7d7bbc714cd87cad25f183cf3c14": {
+            "background_glosses": [],
+            "option_notes": {
+              "高くなくて": "A：这家店的肉贵吗？B：不，不贵，而且好吃（句意：B：いいえ、高くなくて、おいしいです。）。",
+              "高くない": "否定形「高くない」也去い加「くて」：「高くなくて」。",
+              "安くなくて": "意思相反。"
             }
           }
         },

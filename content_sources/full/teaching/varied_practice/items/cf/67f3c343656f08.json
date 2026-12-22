@@ -1214,7 +1214,7 @@
                   "grammar:quantity:counters",
                   "grammar:topic:wa",
                   "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
                   "word:jmdict:1388740:せん:jmdict:1388740:sense:1",
                   "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
@@ -1436,6 +1436,60 @@
                 "すみません": "表示道歉或劳驾，不符合听到好消息时惊喜附和的语境。",
                 "まだ": "副词“还没”，单独作感叹回应且后接「いいですね」语义不通。"
               }
+            },
+            {
+              "prompt": "A：この店の水は千円ですよ。\nB：えっ、（　）。高いですね！",
+              "task": "补全对话：听说一瓶水要一千日元，惊讶地反问“真的吗？”。",
+              "answer": "本当ですか",
+              "input_mode": "choice",
+              "feedback": "A：この店の水は千円ですよ。\nB：えっ、本当ですか。高いですね！\n听到令人吃惊的消息时，用「本当ですか」表达惊讶与确认。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:1f36d7d6a72fdfba",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:irasshaimase",
+                  "grammar:expression:omatase_shimashita",
+                  "grammar:expression:oyasumi",
+                  "grammar:particle_no:possession",
+                  "grammar:quantity:counters",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175570:えん:jmdict:1175570:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1388740:せん:jmdict:1388740:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1",
+                  "word:jmdict:1523060:ほんとう:jmdict:1523060:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2194050:えっ:jmdict:2194050:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "本当ですか",
+                "いらっしゃいませ",
+                "お待たせしました",
+                "おやすみ"
+              ],
+              "option_notes": {
+                "本当ですか": "听到出乎意料的价格时，配合「えっ」惊讶反问「本当ですか」（“真的吗？”）。",
+                "いらっしゃいませ": "是店员迎客用语，不是顾客听到高价时的反应。",
+                "お待たせしました": "是让别人久等后的致歉语，与惊讶无关。",
+                "おやすみ": "是睡前问候“晚安”，不合语境。"
+              }
             }
           ]
         },
@@ -1578,6 +1632,17 @@
               "いってらっしゃい": "意为“慢走、路上小心”，用于送人出门，不符合聊天得知巧合的场景。",
               "ごちそうさまでした": "意为“多谢款待”，用于餐后致谢，与对话内容无关。"
             }
+          },
+          "18e1ee650bc47d87746577c28c1d895837e01517083d8b747f2196bb4af5aba0": {
+            "background_glosses": [
+              {
+                "start": 24,
+                "end": 26,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ]
           }
         },
         "history": {

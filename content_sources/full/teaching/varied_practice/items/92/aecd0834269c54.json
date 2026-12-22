@@ -2464,6 +2464,48 @@
               },
               "hint": "我十点到公司前台去。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "私は ＿＿ ＿＿ ＿＿",
+              "task": "用郑重语排成一句话。",
+              "answer": "私は明日大阪へ参ります。",
+              "accepted_answers": [
+                "私は明日大阪へ参ります。",
+                "私は大阪へ明日参ります。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "私は",
+                "明日",
+                "大阪へ",
+                "参ります。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "私は明日大阪へ参ります。\n我明天去大阪。\n用郑重语「参ります」向听者郑重陈述自己一方的去向；「明日」与「大阪へ」互换位置均自然。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:f99a5206a2aae81358ed3b69a4c0d279",
+                "example_id": "example:c33560ed0fdfeb0a795dffea8b054d7a",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "私は ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true
+              },
+              "hint": "我明天去大阪。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -3164,6 +3206,10 @@
               "ございます": "「いらっしゃる」是尊敬语，「ございます」不用于人。",
               "参ります": "接续或词形不符合「申す・参る・おる：郑重语」（郑重地向听者陈述自己一方的行为），此处正确形式为「おります」。"
             }
+          },
+          "context:f99a5206a2aae81358ed3b69a4c0d279": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
           }
         }
       }

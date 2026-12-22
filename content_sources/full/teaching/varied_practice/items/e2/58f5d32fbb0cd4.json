@@ -687,7 +687,7 @@
                   "grammar:particle_ga:subject",
                   "grammar:question:ka",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
                   "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
                   "word:jmdict:1549140:たまご:jmdict:1549140:sense:1",
@@ -1219,6 +1219,52 @@
                 "background_ids": [],
                 "reviewed": true,
                 "scenario_id": "party_gifts"
+              }
+            },
+            {
+              "prompt": "A：この店、何が安いですか。\nB：野菜と卵が安いです。肉は高いです。",
+              "task": "B说哪些东西便宜？",
+              "answer": "蔬菜和鸡蛋",
+              "choices": [
+                "蔬菜和鸡蛋",
+                "只有肉",
+                "蔬菜、鸡蛋和肉",
+                "只有鸡蛋"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：この店、何が安いですか。\nB：野菜と卵が安いです。肉は高いです。\nA：这家店什么便宜？B：蔬菜和鸡蛋便宜。肉贵。\n「野菜と卵」是便宜的两样，肉另外说是贵的。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:5cbac565f62c951c0c0397c2866c1773",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 34,
+                    "quote": "A：この店、何が安いですか。\nB：野菜と卵が安いです。肉は高いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1463520:にく:jmdict:1463520:sense:2",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
+                  "word:jmdict:1549140:たまご:jmdict:1549140:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "store_shopping"
               }
             }
           ],
@@ -4800,6 +4846,15 @@
               "只是随口举的例子": "句中「魚の料理とご飯」表示「点的是鱼菜和米饭」（句意：A：您要点什么？B：鱼料理和米饭），并非像「や」那样举例，也不是合成一道菜或表同行对象。",
               "鱼和米饭做成一道": "句中「魚の料理とご飯」表示「点的是鱼菜和米饭」（句意：A：您要点什么？B：鱼料理和米饭），并非像「や」那样举例，也不是合成一道菜或表同行对象。",
               "跟家人一起来吃饭": "句中「魚の料理とご飯」表示「点的是鱼菜和米饭」（句意：A：您要点什么？B：鱼料理和米饭），并非像「や」那样举例，也不是合成一道菜或表同行对象。"
+            }
+          },
+          "5b008e369ccf82908c82025855186993e731805268b8dec38a755f1a9ef862f3": {
+            "background_glosses": [],
+            "option_notes": {
+              "蔬菜和鸡蛋": "B明确回答「野菜と卵が安いです」，说明便宜的是蔬菜和鸡蛋这两样。",
+              "只有肉": "B后句专门说明「肉は高いです」（肉贵），与便宜正好相反。",
+              "蔬菜、鸡蛋和肉": "B只把蔬菜和鸡蛋并列为便宜的，另外指出肉是贵的，不能把肉算进去。",
+              "只有鸡蛋": "句中用「と」并列了「野菜と卵」，不能遗漏蔬菜。"
             }
           }
         },

@@ -2278,6 +2278,40 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "明日の式に社長も（　）。",
+              "task": "补全句子（用「来る／行く」的专用尊敬动词，礼貌体）。\n明天的仪式社长也会来出席。",
+              "answer": "いらっしゃいます",
+              "accepted_answers": [
+                "いらっしゃいます"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": false,
+              "safe": false,
+              "feedback": "明日の式に社長もいらっしゃいます。\n明天的仪式社长也会出席。\n专用尊敬词抬高动作主体；与自己使用的谦让词区分。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:81642ce4576b665d96f72fcd94c74ec8",
+                "example_id": "example:b3cc8af1ecdc51837a448ab224ce1c1d",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -3283,6 +3317,92 @@
                 "opens_after_reviews": 4,
                 "scenario_id": "office_daily"
               }
+            },
+            {
+              "prompt": "老师给了我一本书。",
+              "task": "先生／本／くれる。用尊敬语，礼貌体。",
+              "answer": "先生が本をくださいました",
+              "accepted_answers": [
+                "先生が本をくださいました",
+                "先生が私に本をくださいました",
+                "先生は本をくださいました",
+                "先生は私に本をくださいました",
+                "せんせいがほんをくださいました",
+                "せんせいがわたしにほんをくださいました",
+                "せんせいはほんをくださいました",
+                "せんせいはわたしにほんをくださいました",
+                "私は先生が本をくださいました",
+                "私は先生は本をくださいました",
+                "わたしはせんせいがほんをくださいました",
+                "わたしはせんせいはほんをくださいました",
+                "先生がほんをくださいました",
+                "せんせいが本をくださいました",
+                "先生はほんをくださいました",
+                "せんせいは本をくださいました",
+                "私は先生がほんをくださいました",
+                "私はせんせいが本をくださいました",
+                "私は先生はほんをくださいました",
+                "私はせんせいは本をくださいました",
+                "せんせいがわたしに本をくださいました",
+                "せんせいが私にほんをくださいました",
+                "せんせいが私に本をくださいました",
+                "せんせいはわたしに本をくださいました",
+                "せんせいは私にほんをくださいました",
+                "せんせいは私に本をくださいました",
+                "わたしはせんせいが本をくださいました",
+                "わたしはせんせいは本をくださいました",
+                "わたしは先生がほんをくださいました",
+                "わたしは先生が本をくださいました",
+                "わたしは先生はほんをくださいました",
+                "わたしは先生は本をくださいました",
+                "先生がわたしにほんをくださいました",
+                "先生がわたしに本をくださいました",
+                "先生が私にほんをくださいました",
+                "先生はわたしにほんをくださいました",
+                "先生はわたしに本をくださいました",
+                "先生は私にほんをくださいました",
+                "私はせんせいがほんをくださいました",
+                "私はせんせいはほんをくださいました"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "先生が本をくださいました。\n老师给了我一本书。\n「くれる」的尊敬语是「くださる」，过去形「くださいました」；给的人是老师。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "controlled_sentence_production",
+                "context_id": "context:4b97f5b5b8550a1dce1be77fc6ecb6c7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 9,
+                    "quote": "老师给了我一本书。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:giving:kureru",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1269130:くれる:jmdict:1269130:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:respect:special"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "office_daily"
+              }
             }
           ]
         },
@@ -3734,6 +3854,14 @@
               "自己可以点些什么": "与原文信息不符：原句意为「（在店里）老师已经点菜了吗？」，由本课语法（尊敬语：专用动词）可知正确内容应为「老师点过菜了没有」。",
               "这家店几点关门": "与原文信息不符：原句意为「（在店里）老师已经点菜了吗？」，由本课语法（尊敬语：专用动词）可知正确内容应为「老师点过菜了没有」。"
             }
+          },
+          "context:4b97f5b5b8550a1dce1be77fc6ecb6c7": {
+            "task_family": "controlled_sentence_production",
+            "scaffold": "retrieval"
+          },
+          "context:81642ce4576b665d96f72fcd94c74ec8": {
+            "task_family": "contextual_completion",
+            "scaffold": "retrieval"
           }
         }
       }

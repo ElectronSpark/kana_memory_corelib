@@ -454,7 +454,7 @@
                   "grammar:particle_no:possession",
                   "grammar:verb:masu",
                   "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
                   "word:yasui:inexpensive"
@@ -804,7 +804,7 @@
                   "grammar:adjective:i",
                   "grammar:copula:negative",
                   "grammar:particle_ga:subject",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1487400:かならず:jmdict:1487400:sense:1",
                   "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
@@ -916,6 +916,91 @@
                 "reviewed": true,
                 "opens_after_reviews": 8,
                 "scenario_id": "discussion_opinion"
+              }
+            },
+            {
+              "prompt": "高い店がいつもおいしいわけではありません。この安い店のほうがおいしいですよ。",
+              "task": "说话人是什么意思？",
+              "answer": "贵的店不一定都好吃",
+              "choices": [
+                "贵的店不一定都好吃",
+                "贵的店一定都不好吃",
+                "贵的店总是最好吃的",
+                "便宜的店都不好吃"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "「いつもおいしいわけではありません」否定的是“贵的店总是好吃”这个结论，不是说贵的店都难吃。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:111b6e540d4a67ced844b31ca3a43b26",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 20,
+                    "quote": "おいしいわけではありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:comparison:hou",
+                  "grammar:conversation:yo",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_no:possession",
+                  "grammar:verb:masu",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "値段が高い料理が、必ずおいしいわけではありません。",
+              "task": "句中「おいしいわけではありません」在这句话里表达什么？",
+              "answer": "贵的菜不一定都好吃",
+              "choices": [
+                "贵的菜不一定都好吃",
+                "价格便宜的菜反而更美味",
+                "贵的菜每一道都非常美味",
+                "说话人嫌这家店的菜太便宜"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "値段が高い料理が、必ずおいしいわけではありません。\n价格贵的菜并不一定好吃。\n「必ず＋おいしいわけではない」限制“贵就一定好吃”这个结论，是部分否定，不是说贵的都难吃。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d8aba4095aeec52ac5bf8316a444f6ba",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 24,
+                    "quote": "おいしいわけではありません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:negative",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1487400:かならず:jmdict:1487400:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
               }
             }
           ],
@@ -1663,7 +1748,7 @@
                   "grammar:topic:wa",
                   "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
                   "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
@@ -1868,7 +1953,7 @@
                 "background_ids": [
                   "grammar:adjective:i",
                   "grammar:particle_ga:subject",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
                   "word:jmdict:1502390:もの:jmdict:1502390:sense:1"
                 ],
@@ -2209,6 +2294,157 @@
                 "coverage_scope": "focused",
                 "assessed_ids": [
                   "grammar:explanation:wakedehanai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "高い物が全部いい（　）。",
+              "task": "按给定意思补全句子：贵的东西并不是全都好。",
+              "answer": "わけではない",
+              "choices": [
+                "わけではない",
+                "ことになった",
+                "ようにした"
+              ],
+              "feedback": "普通形式等＋わけではない，否定从表面信息可能推出的结论；常用于限制全称或澄清误解。\n贵的东西并不是全都好。\n不自动等于完全相反；全部／いつも等范围词会影响否定覆盖的范围。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c0551ef13e95b23d22be76d3a7c7aa32",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:explanation:wakedehanai"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：この店は高いから、おいしいでしょうね。\nB：高いから、おいしい（　）。私は駅の近くの安い店のほうが好きです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "わけではありません",
+              "choices": [
+                "わけではありません",
+                "わけです",
+                "はずです"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：この店は高いから、おいしいでしょうね。\nB：高いから、おいしいわけではありません。私は駅の近くの安い店のほうが好きです。\nA：这家店贵，应该很好吃吧。B：并不是贵就好吃。我更喜欢车站附近那家便宜的店。\nB否定A“贵所以好吃”的推断，用「わけではありません」；「わけです」「はずです」都在肯定好吃，和后面“更喜欢便宜的店”不合。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f0c1029a1ddc919863802f7b26480b76",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 33,
+                    "end": 36,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:na",
+                  "grammar:comparison:hou",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:location:relative",
+                  "grammar:particle_no:possession",
+                  "grammar:preference:ga",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1277450:すき:jmdict:1277450:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "高い物が全部（　）。",
+              "task": "补全句子：并不是好（部分否定）",
+              "answer": "いいわけではない",
+              "accepted_answers": [
+                "いいわけではありません",
+                "いいわけじゃありません",
+                "いいわけではないです",
+                "いいわけじゃないです",
+                "いいわけではない",
+                "いいわけじゃない",
+                "いいとは限りません",
+                "いいとはかぎりません",
+                "いいとは限らない",
+                "いいとはかぎらない",
+                "良いわけではありません",
+                "良いわけじゃありません",
+                "良いわけではないです",
+                "良いわけじゃないです",
+                "良いわけではない",
+                "良いわけじゃない",
+                "良いとは限りません",
+                "良いとはかぎりません",
+                "良いとは限らない",
+                "良いとはかぎらない",
+                "よいわけではありません",
+                "よいわけじゃありません",
+                "よいわけではないです",
+                "よいわけじゃないです",
+                "よいわけではない",
+                "よいわけじゃない",
+                "よいとは限りません",
+                "よいとはかぎりません",
+                "よいとは限らない",
+                "よいとはかぎらない"
+              ],
+              "input_mode": "text",
+              "choices": [],
+              "strict": true,
+              "safe": false,
+              "feedback": "高い物が全部いいわけではない。\n贵的东西并不是全都好。\n限制或纠正一个过强的结论",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f8284ca0d55eed6b5bd271f3c042f3e1",
+                "example_id": "example:1514e553e3596af9ba59385455cb8c86",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 9,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1"
                 ],
                 "reviewed": true
               }
@@ -2690,7 +2926,7 @@
                   "grammar:copula:negative",
                   "grammar:particle_ga:subject",
                   "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1502390:もの:jmdict:1502390:sense:1"
                 ],
                 "reviewed": true,
@@ -2876,6 +3112,52 @@
                 "reviewed": true
               },
               "hint": "并不是完全不懂日语。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "高い ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "高い物がいつもいいわけではありません。",
+              "accepted_answers": [
+                "高い物がいつもいいわけではありません。",
+                "いつも高い物がいいわけではありません。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "高い",
+                "物が",
+                "いつも",
+                "いい",
+                "わけではありません。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "高い物がいつもいいわけではありません。\n贵的东西并不总是好的。\n「いつも＋いいわけではありません」是部分否定：并不总是好，不是说贵的都不好。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:163ab2534af37bf7faa5718c84bf9666",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "高い ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:negative",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1188890:いつも:jmdict:1188890:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1502390:もの:jmdict:1502390:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "discussion_opinion"
+              },
+              "hint": "贵的东西并不总是好的。",
               "hint_policy": "fold_always"
             }
           ],
@@ -3511,7 +3793,15 @@
             }
           },
           "685846ea44703d0bb6b98ab5e19a5dd347eb0640cd6c135f88f039114de22ee0": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "贵的店不一定都好吃": "「いつもおいしいわけではありません」否定的是“贵的店总是好吃”这个结论，不是说贵的店都难吃。",
               "贵的店一定都不好吃": "与原文信息不符：原句意为「限制或纠正一个过强的结论」，由句中「おいしいわけではありません」可知正确内容应为「贵的店不一定都好吃」。",
@@ -3595,7 +3885,15 @@
             }
           },
           "7db8330a0a12006a84291a550319cba102c1eed7141f5329eefce079eb35547d": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 3,
+                "end": 5,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "贵的菜不一定都好吃": "「必ず＋おいしいわけではない」限制“贵就一定好吃”这个结论，是部分否定，不是说贵的都难吃。（句意：价格贵的菜并不一定好吃）。",
               "价格便宜的菜反而更美味": "句中「おいしいわけではありません」表示「贵的菜不一定都好吃」（句意：价格贵的菜并不一定好吃），并非说贵的都难吃。",
@@ -3656,7 +3954,22 @@
             "background_glosses": []
           },
           "7c5e2552f9abbb82ede162a6633179176eec60ac83d1fabc2b034eb32652b521": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 6,
+                "end": 8,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              },
+              {
+                "start": 24,
+                "end": 26,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "わけではありません": "A：这家店贵，应该很好吃吧（句意：B：高いから、おいしいわけではありません。私は駅の近くの安い店のほうが好きです。）。",
               "わけです": "与「はずです」都在肯定好吃，和后面“更喜欢便宜的店”不合。",
@@ -3703,7 +4016,15 @@
             ]
           },
           "cef6e962cea20dac2941676cf79f747d460b8d0659f3c77ff989e746c3ad0e1c": {
-            "background_glosses": []
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ]
           },
           "1f30dcb30e90eb63bfbae5947bbf56b8709a1d1fd2c763fd2031a8d9e6c3a190": {
             "background_glosses": []
@@ -3741,6 +4062,48 @@
             }
           },
           "5c484ea5b76a3178dc854d58052134b4b2903194b303cebcafd326e356675ba1": {
+            "background_glosses": [
+              {
+                "start": 0,
+                "end": 2,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
+            "option_notes": {
+              "わけではない": "不自动等于完全相反（句意：贵的东西并不是全都好。）。",
+              "ことになった": "接续或词形不符合「わけではない：并非如此」（限制或纠正一个过强的结论），此处正确形式为「わけではない」。",
+              "ようにした": "对应「ようにする：有意识保持」（有意识地努力保持某种做法），与本句语法或语境不符。"
+            }
+          },
+          "6e9a4c3f67c64e4c9a365f374441e8d695e2a48e2a574368351d9705ec49b7de": {
+            "background_glosses": [],
+            "option_notes": {
+              "贵的店不一定都好吃": "「いつもおいしいわけではありません」否定的是“贵的店总是好吃”这个结论，不是说贵的店都难吃。",
+              "贵的店一定都不好吃": "与原文信息不符：原句意为「限制或纠正一个过强的结论」，由句中「おいしいわけではありません」可知正确内容应为「贵的店不一定都好吃」。",
+              "贵的店总是最好吃的": "提出建议“最好……”通常用「〜ほうがいい」，与原句句中「おいしいわけではありません」表达的「贵的店不一定都好吃」不同。",
+              "便宜的店都不好吃": "与原文信息不符：原句意为「限制或纠正一个过强的结论」，由句中「おいしいわけではありません」可知正确内容应为「贵的店不一定都好吃」。"
+            }
+          },
+          "290feb8b31f5da1b6dc46257c6584e7db1829ce9be6b880192034aa6003fe43d": {
+            "background_glosses": [],
+            "option_notes": {
+              "贵的菜不一定都好吃": "「必ず＋おいしいわけではない」限制“贵就一定好吃”这个结论，是部分否定，不是说贵的都难吃。（句意：价格贵的菜并不一定好吃）。",
+              "价格便宜的菜反而更美味": "句中「おいしいわけではありません」表示「贵的菜不一定都好吃」（句意：价格贵的菜并不一定好吃），并非说贵的都难吃。",
+              "贵的菜每一道都非常美味": "句中「おいしいわけではありません」表示「贵的菜不一定都好吃」（句意：价格贵的菜并不一定好吃），并非说贵的都难吃。",
+              "说话人嫌这家店的菜太便宜": "句中「おいしいわけではありません」表示「贵的菜不一定都好吃」（句意：价格贵的菜并不一定好吃），并非说贵的都难吃。"
+            }
+          },
+          "ecdbc20bc24ed414a9ee0e0621d55feecdf87daabe81a28c7da13147690bfda5": {
+            "background_glosses": [],
+            "option_notes": {
+              "わけではありません": "A：这家店贵，应该很好吃吧（句意：B：高いから、おいしいわけではありません。私は駅の近くの安い店のほうが好きです。）。",
+              "わけです": "与「はずです」都在肯定好吃，和后面“更喜欢便宜的店”不合。",
+              "はずです": "「わけです」「はずです」都在肯定好吃，和后面“更喜欢便宜的店”不合。"
+            }
+          },
+          "821d16e584571c8fba8d71c0d8e64269d008951a592dbeebd5537af10b57a8e1": {
             "background_glosses": [],
             "option_notes": {
               "わけではない": "不自动等于完全相反（句意：贵的东西并不是全都好。）。",

@@ -875,7 +875,7 @@
                   "grammar:topic:wa",
                   "grammar:verb:masu",
                   "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
                   "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
                   "word:jmdict:1537370:やさい:jmdict:1537370:sense:1"
@@ -1049,6 +1049,187 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "weather_seasons"
+              }
+            },
+            {
+              "prompt": "この店のパンは高くないです。",
+              "task": "句中「高くないです」在这句话里表达什么？",
+              "answer": "这家店的面包价格不贵",
+              "choices": [
+                "这家店的面包价格不贵",
+                "这里根本没有卖那种食物",
+                "面包贵得根本买不起",
+                "有人想知道面包贵不贵"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "この店のパンは高くないです。\n这家店的面包不贵。\nい形容词否定：去い加くない（高い→高くない）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3fd89a0f1c732d1bccccd4e41baee109",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 13,
+                    "quote": "高くないです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：あの店は大きいですか。\nB：いいえ、大きくないです。",
+              "task": "B的回答表达什么意思？",
+              "answer": "那家店不大",
+              "input_mode": "choice",
+              "choices": [
+                "那家店不大",
+                "那家店很大",
+                "那家店以前不大",
+                "那家店不在那边"
+              ],
+              "option_notes": {
+                "那家店不大": "い形容词「大きい」把词尾「い」变为「くない」再加「です」（「大きくないです」），礼貌地否定现在的状态：“不大”。",
+                "那家店很大": "B 先说「いいえ」并用了否定形「大きくないです」，不是肯定「大きいです」。",
+                "那家店以前不大": "「大きくないです」是非过去否定（现在不大），过去否定应为「大きくなかったです」。",
+                "那家店不在那边": "句中否定的是形容词「大きい」（大），不是存在动词「ありません」。"
+              },
+              "feedback": "A：あの店は大きいですか。\nB：いいえ、大きくないです。\nA：那家店大吗？B：不，不大。\nい形容词变否定时去掉词尾「い」加「くない」（大きい→大きくない），句末加「です」构成礼貌体。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6f4c8f60b305e3b93891fbe06539b9d2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 27,
+                    "quote": "大きくないです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:jmdict:1588880:おおきい:jmdict:1588880:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:i_negative"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：その店の水はおいしいですか。\nB：いいえ、全然おいしくないです。",
+              "task": "B的回答表达什么意思？",
+              "answer": "那家店的水一点也不好喝",
+              "input_mode": "choice",
+              "choices": [
+                "那家店的水一点也不好喝",
+                "那家店的水非常好喝",
+                "那家店以前没有水",
+                "那家店的水以前不好喝"
+              ],
+              "option_notes": {
+                "那家店的水一点也不好喝": "副词「全然」呼应い形容词否定「おいしくないです」（おいしい→おいしくない＋です），表达“一点也不好喝”。",
+                "那家店的水非常好喝": "「いいえ」与「全然おいしくないです」是全面否定，不是肯定赞美。",
+                "那家店以前没有水": "句中谓语是「おいしくないです」（不好喝），并非「水がありませんでした」（以前没有水）。",
+                "那家店的水以前不好喝": "「おいしくないです」是非过去否定（现在不好喝），不是过去否定「おいしくなかったです」。"
+              },
+              "feedback": "A：その店の水はおいしいですか。\nB：いいえ、全然おいしくないです。\nA：那家店的水好喝吗？B：不，一点也不好喝。\n「おいしい」去掉末尾「い」加「くない」变为「おいしくない」，常与「全然」搭配加强否定语气。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:00b1c045a314c9401d059d4cda03917a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 33,
+                    "quote": "おいしくないです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:i_negative"
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "このスーパーの野菜は高くないです。毎日ここで買います。",
+              "task": "句中「高くないです」在这句话里表达什么？",
+              "answer": "这里的蔬菜价格不算贵",
+              "choices": [
+                "这里的蔬菜价格不算贵",
+                "蔬菜贵得让人买不起",
+                "从前的菜价比现在低",
+                "超市的蔬菜都很新鲜"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "このスーパーの野菜は高くないです。毎日ここで買います。\n这家超市的蔬菜不贵，我每天在这儿买。\n「高い」→「高くない」，否定“贵”。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:77579dd767b4e4aef819dc72b3ecf275",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 16,
+                    "quote": "高くないです"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1066710:スーパー:jmdict:1066710:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "store_shopping"
               }
             },
             {
@@ -2457,7 +2638,7 @@
                   "grammar:relative:verb_noun",
                   "grammar:topic:wa",
                   "grammar:verb:ta",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
                   "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
                   "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
@@ -2498,7 +2679,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
                   "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1"
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2"
                 ],
                 "reviewed": true,
                 "scenario_id": "clothes_shopping"
@@ -2813,7 +2994,7 @@
                   "grammar:question:ka",
                   "grammar:topic:wa",
                   "word:jmdict:1038350:カメラ:jmdict:1038350:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
                   "word:yasui:inexpensive"
                 ],
@@ -3180,6 +3361,126 @@
                 "大きいない": "没有把词尾「い」改为「く」，接续错误。",
                 "大きじゃない": "把い形容词误按な形容词/名词方式否定了。",
                 "大きくません": "形容词连用形「く」不能接动词否定「ません」。"
+              }
+            },
+            {
+              "prompt": "昨日買った本は（　）です。",
+              "task": "补全句子。\n昨天买的书并不贵。",
+              "answer": "高くなかった",
+              "accepted_answers": [
+                "高くなかった",
+                "たかくなかった",
+                "高くない",
+                "たかくない"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "昨日買った本は高くなかったです。\n昨天买的书并不贵。\n否定い形容词表示的性质：高い→高くなかった，后面接「です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:c16a65007a7e29051bd7f7b5b5c72cc7",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:relative:verb_noun",
+                  "grammar:topic:wa",
+                  "grammar:verb:ta",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "この靴は（　）です。",
+              "task": "补全句子：不贵",
+              "answer": "高くない",
+              "accepted_answers": [
+                "高くない",
+                "たかくない",
+                "高くなかった",
+                "たかくなかった"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "この靴は高くないです。\n这双鞋不贵。\n「高い」的否定是「高くない」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:b221b0ec379494607ce4f0337b617a7f",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "clothes_shopping"
+              }
+            },
+            {
+              "prompt": "A：このカメラは高いですか。\nB：いいえ、（　）。一万円です。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "高くないです",
+              "choices": [
+                "高くないです",
+                "安くないです",
+                "高いではありません"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：このカメラは高いですか。\nB：いいえ、高くないです。一万円です。\nA：这台相机贵吗？B：不，不贵，一万日元。\nB用「いいえ」否定A问的「高い」（贵），把「高い」去掉「い」加「くないです」，用「高くないです」。\n「安くないです」意为“不便宜”，相当于说贵，与「いいえ」矛盾；「高いではありません」是错误变形（い形容词不能直接加「ではありません」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:47b80543c3d30756cb8d281e6d5dacdd",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 24,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:quantity:counters",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1038350:カメラ:jmdict:1038350:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "store_shopping"
               }
             }
           ],
@@ -4079,7 +4380,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:particle_no:possession",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
                 ],
@@ -4221,7 +4522,7 @@
                   "grammar:particle_no:possession",
                   "grammar:topic:wa",
                   "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
                 ],
                 "reviewed": true,
@@ -4278,6 +4579,103 @@
                 "scenario_id": "weather_seasons"
               },
               "hint": "这座山的路一点也不危险。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "この ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "この店の料理は高くないです。",
+              "accepted_answers": [
+                "この店の料理は高くないです。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "この",
+                "店",
+                "の",
+                "料理",
+                "は",
+                "高く",
+                "ない",
+                "です。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "この店の料理は高くないです。\n这家店的菜不贵。\n「高い」→「高くないです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:ac9a2b7919cefe1c5c5fb65bb5585fe8",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 23,
+                    "quote": "この ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
+              },
+              "hint": "这家店的菜不贵。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "あの ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "あの店の靴は高くないです。",
+              "accepted_answers": [
+                "あの店の靴は高くないです。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "あの",
+                "店",
+                "の",
+                "靴",
+                "は",
+                "高く",
+                "ない",
+                "です。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "あの店の靴は高くないです。\n那家店的鞋不贵。\n「高い」→「高くないです」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:0102918fc4967b17f4bbb2534aca56d8",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 23,
+                    "quote": "あの ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "store_shopping"
+              },
+              "hint": "那家店的鞋不贵。",
               "hint_policy": "fold_always"
             }
           ],
@@ -5851,6 +6249,40 @@
               "遠いではない": "い形容词变否定不能直接接「じゃない／ではない」，须把词尾「い」变为「遠くない」。",
               "遠くありませんか": "对应「ませんか：邀请」（邀请对方一起行动），与本句语法或语境不符。",
               "遠いない": "い形容词变否定时须把词尾「い」改为「く」再接「ない」（「遠くない」），不能保留「い」直接加「ない」。"
+            }
+          },
+          "context:6f4c8f60b305e3b93891fbe06539b9d2": {
+            "task_family": "grammar_in_context",
+            "scaffold": "recognition"
+          },
+          "context:00b1c045a314c9401d059d4cda03917a": {
+            "task_family": "grammar_in_context",
+            "scaffold": "recognition"
+          },
+          "7b7cee15ab8c515451bfffb072831caf3663be6abf270aa26b4b3dbc4c6765f3": {
+            "background_glosses": [],
+            "option_notes": {
+              "这里的蔬菜价格不算贵": "「高い」去「い」加「くない」成「高くないです」，表示这家超市的蔬菜不贵。",
+              "蔬菜贵得让人买不起": "「高くないです」明确否定“贵”，且说话人每天都来买，并非买不起。",
+              "从前的菜价比现在低": "本句是现在时态，只说现在不贵，并未与从前的菜价做比较。",
+              "超市的蔬菜都很新鲜": "句中形容词是「高い」（贵），谈论的是价格而非新不新鲜。"
+            }
+          },
+          "27cab871fcc292f86e792f341fe3855414f785d5437e5d844017b07347ff20e1": {
+            "background_glosses": [],
+            "option_notes": {
+              "这家店的面包价格不贵": "「高い」去「い」加「くない」成「高くないです」，说明这家店的面包不贵。",
+              "这里根本没有卖那种食物": "句中否定的是价格「高い」，而不是说没卖面包。",
+              "面包贵得根本买不起": "「高くないです」直接否定“贵”，与“贵得买不起”正好相反。",
+              "有人想知道面包贵不贵": "句尾没有疑问助词「か」，是陈述句而非向人打听价格。"
+            }
+          },
+          "3b2d3891388bad8b9a8038b42261a86ea80ece235bd5fc3a1d67a64547ea6a15": {
+            "background_glosses": [],
+            "option_notes": {
+              "高くないです": "A：这台相机贵吗？B：不，不贵，一万日元（句意：B：いいえ、高くないです。一万円です。）。",
+              "安くないです": "意为“不便宜”，相当于说贵，与「いいえ」矛盾。",
+              "高いではありません": "是错误变形（い形容词不能直接加「ではありません」）。"
             }
           }
         }

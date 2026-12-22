@@ -800,7 +800,7 @@
                   "grammar:question:ka",
                   "grammar:topic:wa",
                   "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
                   "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
                   "word:yasui:inexpensive"
@@ -1166,7 +1166,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
                   "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
                   "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
                   "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
@@ -1360,6 +1360,90 @@
                   "word:jmdict:1483070:かれ:jmdict:1483070:sense:1"
                 ],
                 "reviewed": true,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "A：このパンは安いですか。\nB：いいえ、少し高いです。あのパンは安いです。",
+              "task": "哪种面包便宜？",
+              "answer": "那边的面包",
+              "choices": [
+                "那边的面包",
+                "这个面包",
+                "两种都便宜",
+                "两种都贵"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：このパンは安いですか。\nB：いいえ、少し高いです。あのパンは安いです。\nA：这个面包便宜吗？B：不，有点贵。那个面包便宜。\n「高いです」「安いです」：い形容词直接加です作谓语；便宜的是那边的面包。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:ebec600a0b76e04495b3ce1e1132e66e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 37,
+                    "quote": "A：このパンは安いですか。\nB：いいえ、少し高いです。あのパンは安いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1103090:パン:jmdict:1103090:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1348870:すこし:jmdict:1348870:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
+              }
+            },
+            {
+              "prompt": "店員：この白い靴は高いです。あの黒い靴は安いです。",
+              "task": "哪双鞋便宜？",
+              "answer": "黑色的那双",
+              "choices": [
+                "黑色的那双",
+                "白色的那双",
+                "两双都便宜",
+                "两双都很贵"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "店員：この白い靴は高いです。あの黒い靴は安いです。\n店员：这双白鞋贵。那双黑鞋便宜。\n「白い靴」「黒い靴」是い形容词直接修饰名词；「安いです」说的是黑色那双便宜。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:a8daa79a1e73106eff1da0583be7abd1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 25,
+                    "quote": "店員：この白い靴は高いです。あの黒い靴は安いです。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1287420:くろい:jmdict:1287420:sense:1",
+                  "word:jmdict:1440670:てんいん:jmdict:1440670:sense:1",
+                  "word:jmdict:1474910:しろい:jmdict:1474910:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
                 "scenario_id": "store_shopping"
               }
             }
@@ -2776,7 +2860,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:question:ka",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
                   "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
                   "word:yasui:inexpensive"
@@ -3156,6 +3240,46 @@
                 "おいしいだ": "い形容词后面不能加「だ」，更不能出现「だです」。",
                 "おいしいな": "作句尾礼貌谓语时不能在「です」前插「な」。",
                 "おいしの": "去掉词尾「い」再加「の」不符合い形容词活用规则。"
+              }
+            },
+            {
+              "prompt": "A：この時計は高いですか。\nB：いいえ、（　）です。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "安い",
+              "choices": [
+                "安い",
+                "高い",
+                "安いな"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：この時計は高いですか。\nB：いいえ、安いです。\nA：这块手表贵吗？B：不，很便宜。\nB用「いいえ」否定了“贵”，后面用反义的い形容词「安い」直接接「です」，构成礼貌判断。\n「高い」意为“贵的”，与前面的否定回答「いいえ」前后矛盾。\n「安いな」不能接在「です」前面，い形容词结句加「です」时中间绝不能加「な」（没有「安いなです」这种接法）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:3a7e399e4c4b31b8d195fe78afea3201",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 2,
+                "scenario_id": "store_shopping"
               }
             }
           ],
@@ -4978,7 +5102,7 @@
                   "grammar:demonstrative:pronouns",
                   "grammar:particle_no:possession",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1316140:とけい:jmdict:1316140:sense:1"
                 ],
                 "coverage_scope": "focused",
@@ -5047,6 +5171,58 @@
                 "reviewed": true,
                 "opens_after_reviews": 4,
                 "scenario_id": "sightseeing"
+              }
+            },
+            {
+              "prompt": "これは高いの時計です。",
+              "task": "找出句中标出部分的错误并改正，输入改正后的完整日语句子。",
+              "answer": "これは高い時計です",
+              "accepted_answers": [
+                "これは高い時計です",
+                "これはたかいとけいです",
+                "これは高いとけいです",
+                "これはたかい時計です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "known_wrong": [
+                "これは高いの時計です。"
+              ],
+              "feedback": "これは高い時計です。\n这是一块贵的表。\nい形容词直接修饰名词，中间不能加の（不像中文的“的”）。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "targeted_correction",
+                "context_id": "context:2f68e81910182da2a4413bf0b5685cfc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 6,
+                    "quote": "高いの"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1316140:とけい:jmdict:1316140:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:adjective:i"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "store_shopping"
               }
             }
           ],
@@ -5865,7 +6041,15 @@
               "安い": "A：这块手表贵吗？B：不，很便宜（句意：B：いいえ、安いです。）。",
               "高い": "意为“贵的”，与前面的否定回答「いいえ」前后矛盾。",
               "安いな": "不能接在「です」前面，い形容词结句加「です」时中间绝不能加「な」（没有「安いなです」这种接法）。"
-            }
+            },
+            "omit_auto_glosses": [
+              [
+                "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                7,
+                9,
+                "高い"
+              ]
+            ]
           },
           "9149900e462ed6183c49c59f5b8c4e47889c92644acf33742117260fe2c204d1": {
             "background_glosses": [],
@@ -5937,6 +6121,32 @@
           },
           "ac9bac1d141ccc0066596d0ee5ae3a57ed379f33c219526a8e1d5a6257ccbcb1": {
             "background_glosses": []
+          },
+          "80f90d4da4d34b7bf7a53f80e7c9524f9f18e4dac5d9251eff5d0913b46184b9": {
+            "background_glosses": [],
+            "option_notes": {
+              "那边的面包": "B最后明确说「あのパンは安いです」，指出离两人较远的那边的面包才便宜。",
+              "这个面包": "B用「いいえ、少し高いです」否定了「このパン」便宜，说这个面包有点贵。",
+              "两种都便宜": "B将两者作了对比：「このパン」有点贵，「あのパン」才便宜，并非两种都便宜。",
+              "两种都贵": "B明确说出「あのパンは安いです」（那个面包便宜），并不是两种都贵。"
+            }
+          },
+          "dec25f5fd0b7a275570fb0995953db7ba64adbe528a0b20c7ff8e96be25ecc5d": {
+            "background_glosses": [],
+            "option_notes": {
+              "黑色的那双": "店员后半句明确说「あの黒い靴は安いです」，因此便宜的是黑色那双鞋。",
+              "白色的那双": "店员前半句说「この白い靴は高いです」，白色的那双是贵的，不是便宜的。",
+              "两双都便宜": "店员明确区分了白鞋「高いです」（贵）与黑鞋「安いです」（便宜），并非都便宜。",
+              "两双都很贵": "店员已经说明「あの黒い靴は安いです」（那双黑鞋便宜），并不是两双都贵。"
+            }
+          },
+          "efc74ad3230c3603cef2f4de4a35c79abaa6ac8b5c48809fe8115e794d92a0bf": {
+            "background_glosses": [],
+            "option_notes": {
+              "安い": "A：这块手表贵吗？B：不，很便宜（句意：B：いいえ、安いです。）。",
+              "高い": "意为“贵的”，与前面的否定回答「いいえ」前后矛盾。",
+              "安いな": "不能接在「です」前面，い形容词结句加「です」时中间绝不能加「な」（没有「安いなです」这种接法）。"
+            }
           }
         },
         "history": {

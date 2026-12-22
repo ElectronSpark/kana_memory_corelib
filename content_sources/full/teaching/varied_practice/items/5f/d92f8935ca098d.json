@@ -690,7 +690,7 @@
                   "grammar:explanation:n_da",
                   "grammar:particle_ga:subject",
                   "grammar:plain:copula",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
@@ -822,6 +822,50 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "advice_worries"
+              }
+            },
+            {
+              "prompt": "この店、高くないことはないけど、魚がおいしいんだ。",
+              "task": "句中「高くないことはない」在这句话里表达什么？",
+              "answer": "这家店确实有点贵，但鱼很好吃",
+              "choices": [
+                "这家店确实有点贵，但鱼很好吃",
+                "说这家店价格便宜，一点不贵",
+                "嫌这家店太贵，再也不来了",
+                "因为鱼好吃，所以价钱才贵"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "この店、高くないことはないけど、魚がおいしいんだ。\n这家店也不是不贵，不过鱼很好吃。\nい形容词「高い」→「高くない＋ことはない」：有保留地承认“有点贵”，再用「けど」转到推荐的理由。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:2ddbde27a42ac2ee35ac2ce83c3bd5e4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 13,
+                    "quote": "高くないことはない"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:contrast:kedo",
+                  "grammar:demonstrative:determiners",
+                  "grammar:explanation:n_da",
+                  "grammar:particle_ga:subject",
+                  "grammar:plain:copula",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1578010:さかな:jmdict:1578010:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "restaurant"
               }
             }
           ],
@@ -3236,6 +3280,15 @@
               "分からない": "语气弱于肯定断言，可能包含勉强、条件或保留（句意：这份说明也不是看不懂，不过希望有例子。）。",
               "分からなく": "接续或词形不符合「ないことはない：也不是不能」（带保留地承认一点可能或程度），此处正确形式为「分からない」。",
               "分かりません": "对应「ません：礼貌否定」（礼貌地否定动作），与本句语法或语境不符。"
+            }
+          },
+          "6ebbd69d17d2793a53a54921e8d2631ff9dbe0988a4ae60df87d715678cacefe": {
+            "background_glosses": [],
+            "option_notes": {
+              "这家店确实有点贵，但鱼很好吃": "い形容词「高い」→「高くない＋ことはない」：有保留地承认“有点贵”，再用「けど」转到推荐的理由。（句意：这家店也不是不贵，不过鱼很好吃）。",
+              "说这家店价格便宜，一点不贵": "偏离了句中「高くないことはない」在本句中的含义（ないことはない：也不是不能：带保留地承认一点可能或程度）；原句意为「这家店也不是不贵，不过鱼很好吃」。",
+              "嫌这家店太贵，再也不来了": "偏离了句中「高くないことはない」在本句中的含义（ないことはない：也不是不能：带保留地承认一点可能或程度）；原句意为「这家店也不是不贵，不过鱼很好吃」。",
+              "因为鱼好吃，所以价钱才贵": "此项误读为因果理由，原句句中「高くないことはない」在此表达的是「这家店确实有点贵，但鱼很好吃」（句意：这家店也不是不贵，不过鱼很好吃）。"
             }
           }
         }

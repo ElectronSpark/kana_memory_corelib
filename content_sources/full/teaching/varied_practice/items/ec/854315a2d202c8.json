@@ -1599,7 +1599,7 @@
                   "grammar:particle_ga:subject",
                   "grammar:particle_mo:additive",
                   "grammar:topic:wa",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
@@ -1695,7 +1695,7 @@
                   "word:jmdict:1157170:する:jmdict:1157170:sense:1",
                   "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
                   "word:jmdict:1177800:とおい:jmdict:1177800:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1445150:たび:jmdict:1445150:sense:1",
                   "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
                   "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
@@ -2313,6 +2313,101 @@
                   "grammar:exam:ue_ni"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "この店は料理がおいしくない（　）、値段も高いです。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "上に",
+              "choices": [
+                "上に",
+                "というより",
+                "うちに",
+                "ように"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "この店は料理がおいしくない上に、値段も高いです。\n这家店不仅菜不好吃，价格还贵。\n“不好吃”和“贵”都是缺点，方向相同，用「上に」；「というより」是修正说法，「うちに」表示趁着，「ように」不表示累加。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:d08adb16d50a592bfbeed440c0f9245c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "restaurant"
+              }
+            },
+            {
+              "prompt": "A：その部屋にしなかったの？\nB：うん。駅から遠い（　）、値段も高かったから。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "上に",
+              "choices": [
+                "上に",
+                "ように",
+                "うちに",
+                "たびに"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：その部屋にしなかったの？\nB：うん。駅から遠い上に、値段も高かったから。\nA：没选那个房间吗？B：嗯，不仅离车站远，价格也贵。\n两个缺点同方向叠加，用「上に」；「ように」「うちに」「たびに」都不表示累加。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:c2bcf225da616d4d0e551df13337ef1d",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 28,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_past",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_kara_made:range",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:time",
+                  "grammar:reason:kara",
+                  "grammar:verb:nai_ichidan_irregular",
+                  "grammar:verb:nakatta",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1177800:とおい:jmdict:1177800:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1445150:たび:jmdict:1445150:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1600160:ねだん:jmdict:1600160:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "home_rent_move"
               }
             }
           ],
@@ -3990,7 +4085,15 @@
             "background_glosses": []
           },
           "0f0ba373c28932f0c1b188da54e4062291d91fbc6384e93850e5ae7f5d8bf2c4": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 20,
+                "end": 22,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "上に": "“不好吃”和“贵”都是缺点，方向相同，用「上に」（句意：这家店不仅菜不好吃，价格还贵。）。",
               "というより": "是修正说法，「うちに」表示趁着，「ように」不表示累加。",
@@ -4096,6 +4199,24 @@
               "寒い": "不同于た上で的“确认后再做”，这里没有动作先后（句意：今天不仅冷，风也很大。）。",
               "寒く": "在活用词形、时态或肯否上与本句要求不符；按「上に：再加上同方向的特点」此处应填「寒い」。",
               "寒さを": "接续或词形不符合「上に：再加上同方向的特点」（在已有特点之外再增加一个同方向特点），此处正确形式为「寒い」。"
+            }
+          },
+          "673cd7dfaa0cddc9dddecaa1cd14c0b1734931d68a799c58a6e3fccc1e0b44d6": {
+            "background_glosses": [],
+            "option_notes": {
+              "上に": "“不好吃”和“贵”都是缺点，方向相同，用「上に」（句意：这家店不仅菜不好吃，价格还贵。）。",
+              "というより": "是修正说法，「うちに」表示趁着，「ように」不表示累加。",
+              "うちに": "「というより」是修正说法，「うちに」表示趁着，「ように」不表示累加。",
+              "ように": "「というより」是修正说法，「うちに」表示趁着，「ように」不表示累加。"
+            }
+          },
+          "db51b540f0f628d81e96686f7eba3e8511351c7fc3d96cfd3d8c3aa91aa652f2": {
+            "background_glosses": [],
+            "option_notes": {
+              "上に": "A：没选那个房间吗？B：嗯，不仅离车站远，价格也贵（句意：B：うん。駅から遠い上に、値段も高かったから。）。",
+              "ように": "与「うちに」「たびに」都不表示累加。",
+              "うちに": "「ように」「うちに」「たびに」都不表示累加。",
+              "たびに": "「ように」「うちに」「たびに」都不表示累加。"
             }
           }
         }

@@ -3042,6 +3042,222 @@
                 "いくら": "询问价钱的「いくら」不能接在「この」后面构成「このいくら」。",
                 "大丈夫": "表示“没问题”的「大丈夫」单独接在「この」后不合句意，也与指认文字的「あれです」不符。"
               }
+            },
+            {
+              "prompt": "A：この（　）、いいですね。\nB：そうですか。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "名前",
+              "input_mode": "choice",
+              "feedback": "A：この名前、いいですね。\nB：そうですか。\nA：这个名字真不错呢。 B：是吗。\n连体词「この」后面必须接普通名词「名前」；独立代词「これ／それ／誰」均不能接在「この」之后。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:a27e0e496bc0f101",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:demonstrative:determiners",
+                  "grammar:demonstrative:pronouns",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:expression:sou_desu_ka",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "名前",
+                "これ",
+                "それ",
+                "誰"
+              ],
+              "option_notes": {
+                "名前": "连体词「この」后接普通名词「名前」，指着候选名字称赞「この名前、いいですね」，回应「そうですか」自然成立。",
+                "これ": "「これ」是独立指示代词，不能接在连体词「この」后面构成「＊このこれ」。",
+                "それ": "「それ」是独立指示代词，不能接在连体词「この」后面构成「＊このそれ」。",
+                "誰": "疑问代词「誰」不能接在连体词「この」后面，且与称赞陈述「いいですね」语义不符。"
+              }
+            },
+            {
+              "prompt": "［（　）：田中］\nA：すみません、あの人、田中ですか。\nB：いいえ、佐藤です。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "名前",
+              "input_mode": "choice",
+              "choices": [
+                "名前",
+                "人",
+                "私",
+                "あなた"
+              ],
+              "option_notes": {
+                "名前": "标牌栏「［名前：田中］」标示登记姓名“田中”，与下方核对对方姓氏「田中ですか／いいえ、佐藤です」完全呼应。",
+                "人": "「［人：田中］」不是日语登记姓名栏的自然项目名，表示“姓名”须用「名前」。",
+                "私": "第一人称代词「私」不能作名牌或登记表上“姓名：田中”的栏目标题。",
+                "あなた": "第二人称代词「あなた」不能作名牌或登记表上“姓名：田中”的栏目标题。"
+              },
+              "feedback": "［名前：田中］\nA：すみません、あの人、田中ですか。\nB：いいえ、佐藤です。\n［姓名：田中］A：劳驾，那个人是田中吗？B：不是，是佐藤。\n四个选项均为体言（名词／代词），结合「：田中」及下方核对姓名的对话，栏目标题唯一选「名前」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:76c0da2167f4cee1",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 1,
+                    "end": 4,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：すみません、［（　）：佐藤］ですか。\nB：いいえ、山田です。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "名前",
+              "input_mode": "choice",
+              "choices": [
+                "名前",
+                "人",
+                "私",
+                "あなた"
+              ],
+              "option_notes": {
+                "名前": "核对登记栏「［名前：佐藤］ですか」（名字是“佐藤”吗？），与回答「いいえ、山田です」（不，是山田）完全吻合。",
+                "人": "「人」指“人”，不能作登记条目「［＿：佐藤］」里表示“姓名”的栏目标签。",
+                "私": "代词「私」（我）不能作登记栏「［＿：佐藤］」的栏目标签。",
+                "あなた": "代词「あなた」（你）不能作登记栏「［＿：佐藤］」的栏目标签。"
+              },
+              "feedback": "A：すみません、［名前：佐藤］ですか。\nB：いいえ、山田です。\nA：劳驾，是［姓名：佐藤］吗？B：不是，是山田。\n四项均为单字词元体言，结合「：佐藤」与「山田です」的姓名核对语境，唯一选「名前」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:99d43e99dda39c4a",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:question:ka",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：すみません。私、「さくら」です。\nB：そうですか。その（　）、いいですね！",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "名前",
+              "input_mode": "choice",
+              "choices": [
+                "名前",
+                "人",
+                "私",
+                "あなた"
+              ],
+              "option_notes": {
+                "名前": "A当面自报姓名「私、『さくら』です」，B以「そうですか」承接并夸赞「その名前、いいですね！」（这个名字真好听呢！）。",
+                "人": "若只看B句「その人、いいですね！」虽可指第三方，但A是当面介绍自己（「私、『さくら』です」），不能当面把说话人A称作「その人」。",
+                "私": "指示连体词「その」后接「私」（その私）不合此处回应对方自我介绍的语境。",
+                "あなた": "「そのあなた」不符合日语自然表达习惯。"
+              },
+              "feedback": "A：すみません。私、「さくら」です。\nB：そうですか。その名前、いいですね！\nA：不好意思，我叫“樱”。B：是吗。这个名字真好听呢！\nA当面介绍自己的名字，B用「その名前」指代刚听到的称呼“樱”（不能当面把自称「私」的对方称作第三人称「その人」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:47e9445347f822f3",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:expression:ii_desu_ne",
+                  "grammar:expression:sou_desu_ka",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1311110:わたし:jmdict:1311110:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 32,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：すみません。あの人は「たなか」ですか、「さとう」ですか。\nB：すみません、（　）は分かりません。",
+              "task": "选出最合乎对话语境的一项。",
+              "answer": "名前",
+              "input_mode": "choice",
+              "choices": [
+                "名前",
+                "時間",
+                "店",
+                "家"
+              ],
+              "option_notes": {
+                "名前": "A并列两个姓氏核对那个人姓“田中”还是“佐藤”，B回答「すみません、名前は分かりません」（不好意思，我不知道他的名字）切合问意。",
+                "時間": "单看B句「時間は分かりません」（不知道时间）虽可成句，但A是在核对人的姓氏称呼而非询问时间。",
+                "店": "单看B句「店は分かりません」虽可成句，但前句询问那个人叫“田中”还是“佐藤”，并非问店铺。",
+                "家": "单看B句「家は分かりません」虽可成句，但前句核对的是姓氏称呼而非住家。"
+              },
+              "feedback": "A：すみません。あの人は「たなか」ですか、「さとう」ですか。\nB：すみません、名前は分かりません。\nA：劳驾，那个人是姓“田中”还是“佐藤”？B：不好意思，我不知道（他的）名字。\n前句以两个姓氏核对称呼，因此B用「名前は分かりません」回应，排除单看后句虽可通的「時間／店／家」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:4899e6c6b8aa9161",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:masen",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1295060:すみません:jmdict:1295060:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1580640:ひと:jmdict:1580640:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1606560:わかる:jmdict:1606560:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 39,
+                    "end": 42,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_orthography": [
@@ -4280,6 +4496,26 @@
               "樱花；樱树": "在日语里读作「桜（さくら）」，不是录音播放的「なまえ」。",
               "颜色": "在日语里读作「色（いろ）」，不是录音播放的「なまえ」。"
             }
+          },
+          "context:bridge_v1:a27e0e496bc0f101": {
+            "task_family": "dialogue_response",
+            "scaffold": "recognition"
+          },
+          "context:bridge_v1:76c0da2167f4cee1": {
+            "task_family": "dialogue_response",
+            "scaffold": "recognition"
+          },
+          "context:bridge_v1:99d43e99dda39c4a": {
+            "task_family": "dialogue_response",
+            "scaffold": "recognition"
+          },
+          "context:bridge_v1:47e9445347f822f3": {
+            "task_family": "dialogue_response",
+            "scaffold": "recognition"
+          },
+          "context:bridge_v1:4899e6c6b8aa9161": {
+            "task_family": "dialogue_response",
+            "scaffold": "recognition"
           }
         },
         "history": {

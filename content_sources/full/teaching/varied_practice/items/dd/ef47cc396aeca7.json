@@ -1693,7 +1693,7 @@
               }
             },
             {
-              "prompt": "長く走れる（　）、毎日公園で練習します。",
+              "prompt": "走れる（　）、毎日公園で練習します。",
               "task": "选出填入（　）最合适的一项。",
               "answer": "ように",
               "choices": [
@@ -1705,7 +1705,7 @@
               "input_mode": "choice",
               "strict": true,
               "safe": false,
-              "feedback": "長く走れるように、毎日公園で練習します。\n为了能跑得久，每天在公园练习。\n可能形「走れる」表示能力，要接「ように」；「ために」前用意志动词辞书形，「のに」是转折，「と」是条件。",
+              "feedback": "走れるように、毎日公園で練習します。\n为了能跑起来，每天在公园练习。\n可能形「走れる」表示能力状态，后面接「ように」表目的；「ために」前接意志动词辞书形，「のに」表转折，「と」表条件。",
               "practice": {
                 "schema_version": 1,
                 "task_family": "contextual_completion",
@@ -1713,8 +1713,8 @@
                 "scaffold": "recognition",
                 "target_spans": [
                   {
-                    "start": 5,
-                    "end": 8,
+                    "start": 3,
+                    "end": 6,
                     "quote": "（　）"
                   }
                 ],
@@ -1725,7 +1725,6 @@
                   "grammar:verb:masu",
                   "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
                   "word:jmdict:1402540:はしる:jmdict:1402540:sense:1",
-                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
                   "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
                   "word:jmdict:1559160:れんしゅう:jmdict:1559160:sense:1"
                 ],
@@ -2364,6 +2363,47 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "長く走れる（　）、毎日公園で練習します。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "ように",
+              "choices": [
+                "ように",
+                "ために",
+                "のに",
+                "と"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "長く走れるように、毎日公園で練習します。\n为了能跑得久，每天在公园练习。\n可能形「走れる」表示能力，要接「ように」；「ために」前用意志动词辞书形，「のに」是转折，「と」是条件。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:57bc19ef8bf7fb4808cf0bb700943424",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:particle_de:location",
+                  "grammar:verb:masu",
+                  "word:jmdict:1273270:こうえん:jmdict:1273270:sense:1",
+                  "word:jmdict:1402540:はしる:jmdict:1402540:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1559160:れんしゅう:jmdict:1559160:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "health_pharmacy"
+              }
             }
           ],
           "grammar_reorder": [
@@ -2973,6 +3013,56 @@
                 "reviewed": true
               },
               "hint": "为了不忘记而记笔记。",
+              "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "日本語が ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "日本語が上手に話せるように、毎日友達と話します。",
+              "accepted_answers": [
+                "日本語が上手に話せるように、毎日友達と話します。",
+                "日本語が上手に話せるように、友達と毎日話します。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "日本語が",
+                "上手に話せるように、",
+                "毎日",
+                "友達と",
+                "話します。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "日本語が上手に話せるように、毎日友達と話します。\n为了能把日语说好，每天和朋友聊天。\n可能形「話せる」＋ように表示能力目标；「毎日」「友達と」可以互换位置。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:8b0b2f43c2a690ffd82e4305f15bb2a6",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 16,
+                    "quote": "日本語が ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "grammar:particle_to:companionship",
+                  "grammar:plain:copula",
+                  "grammar:preference:ga",
+                  "grammar:verb:masu",
+                  "word:jmdict:1353320:じょうず:jmdict:1353320:sense:1",
+                  "word:jmdict:1464530:にほんご:jmdict:1464530:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
+                "scenario_id": "classroom"
+              },
+              "hint": "为了能把日语说好，每天和朋友聊天。",
               "hint_policy": "fold_always"
             }
           ],
@@ -4969,6 +5059,19 @@
           },
           "361b5b4681cced0b3e5dc7a6c7332b310615f4eb06cee536f123103843da38de": {
             "background_glosses": []
+          },
+          "context:8b0b2f43c2a690ffd82e4305f15bb2a6": {
+            "task_family": "sentence_reconstruction",
+            "scaffold": "cued"
+          },
+          "ade5f1a26f2b7f5f810c190548a5078a959261846fe4df0c8390e68a4c04b9c0": {
+            "background_glosses": [],
+            "option_notes": {
+              "ように": "可能形「走れる」表示能力状态，后面接「ように」表目的（句意：为了能跑起来，每天在公园练习。）。",
+              "ために": "前用意志动词辞书形，「のに」是转折，「と」是条件。",
+              "のに": "「ために」前用意志动词辞书形，「のに」是转折，「と」是条件。",
+              "と": "「ために」前用意志动词辞书形，「のに」是转折，「と」是条件。"
+            }
           }
         }
       }

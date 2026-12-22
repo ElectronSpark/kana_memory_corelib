@@ -2122,6 +2122,56 @@
                 "なんか",
                 "なんて"
               ]
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "A：喉が渇きましたね。\nB：じゃあ、冷たいお茶（　）どうですか。",
+              "task": "补全句子：随口举出一个例子轻松提议“那喝点冰茶什么的怎么样？”。",
+              "answer": "なんか",
+              "choices": [
+                "なんか",
+                "ばかり",
+                "しか",
+                "ごろ"
+              ],
+              "feedback": "A：喉が渇きましたね。\nB：じゃあ、冷たいお茶なんかどうですか。\nA：口渴了呢。\nB：那喝点冰茶什么的怎么样？\n随口举出一个例子向对方轻松提议时，常用「名詞＋なんか（どうですか）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:4431508f4eab89d5a21cf82f2432eac4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:conversation:ne",
+                  "grammar:copula:polite",
+                  "grammar:expression:nodo_ga_kawaku",
+                  "grammar:question:ka",
+                  "word:jmdict:1002430:おちゃ:jmdict:1002430:sense:1",
+                  "word:jmdict:1005900:じゃあ:jmdict:1005900:sense:1",
+                  "word:jmdict:1008910:どう:jmdict:1008910:sense:1",
+                  "word:jmdict:1556730:つめたい:jmdict:1556730:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:conversation:nante_nanka"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "なんか": "「名詞＋なんかどうですか」是日常随口举出一例向对方轻松提议的固定自然说法。",
+                "ばかり": "「ばかり」表示“净是、老是”，不能用于「〜どうですか」随口提议喝点冰茶。",
+                "しか": "「しか」后面必须接否定谓语，不能接疑问提议「どうですか」。",
+                "ごろ": "「ごろ」只接时间点表示“大约……时候”，不能接饮品名词「お茶」。"
+              }
             }
           ],
           "grammar_reorder": [
@@ -2789,6 +2839,10 @@
               "休みがもう終わるごろ、信じられないよ。": "「ごろ」不能接动词原形，也不表惊讶感叹。",
               "休みがもう終わるしか、信じられないよ。": "「しか」无法承接小句表达“竟然……真不敢相信”。"
             }
+          },
+          "context:4431508f4eab89d5a21cf82f2432eac4": {
+            "task_family": "context_choice",
+            "scaffold": "recognition"
           }
         },
         "history": {

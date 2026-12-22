@@ -3205,6 +3205,56 @@
                 "reviewed": true,
                 "scenario_id": "cafe_chat"
               }
+            },
+            {
+              "input_mode": "reorder",
+              "strict": false,
+              "safe": false,
+              "prompt": "昨天我到车站时，朋友已经来了。",
+              "task": "",
+              "choices": [
+                "昨日、",
+                "駅",
+                "に",
+                "着いた",
+                "とき、",
+                "友達",
+                "は",
+                "もう",
+                "来て",
+                "いました。"
+              ],
+              "feedback": "昨日、駅に着いたとき、友達はもう来ていました。\n昨天我到车站时，朋友已经来了。\n主句话题「友達は」放在时间从句「駅に着いたとき、」之后，明确到站者是说话人“我”、已先到达的是朋友。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "answer": "昨日、駅に着いたとき、友達はもう来ていました。",
+              "accepted_answers": [
+                "昨日、駅に着いたとき、友達はもう来ていました。"
+              ],
+              "practice": {
+                "schema_version": 1,
+                "task_family": "translation_wordbank",
+                "context_id": "context:29e276b2504179309c8c2446982f4d2a",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 15,
+                    "quote": "昨天我到车站时，朋友已经来了。"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "reading_comprehension": [
@@ -4279,6 +4329,10 @@
               "偶尔；有时": "对应频率副词「時々（ときどき）／たまに」，描述发生频率而非“已经”完成。",
               "完全（不）": "对应否定呼应副词「全然（ぜんぜん）」，不表示动作已经完成。"
             }
+          },
+          "context:29e276b2504179309c8c2446982f4d2a": {
+            "task_family": "translation_wordbank",
+            "scaffold": "cued"
           }
         }
       }

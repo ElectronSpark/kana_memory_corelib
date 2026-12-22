@@ -751,7 +751,7 @@
                   "grammar:topic:wa",
                   "word:jmdict:1000590:あんな:jmdict:1000590:sense:1",
                   "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
                   "word:jmdict:1524930:また:jmdict:1524930:sense:1",
                   "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
@@ -1039,6 +1039,53 @@
                   "word:jmdict:2005860:もういちど:jmdict:2005860:sense:1"
                 ],
                 "reviewed": true,
+                "scenario_id": "cafe_chat"
+              }
+            },
+            {
+              "prompt": "A：あの店、また行く？\nB：あんな店にもう行くものか。料理は高いし、おいしくないし。",
+              "task": "句中「行くものか」在这句话里表达什么？",
+              "answer": "那家店再也不会去了",
+              "choices": [
+                "那家店再也不会去了",
+                "想下次再去那家店看看",
+                "问A还要不要再去一次",
+                "去不去还要看价钱再定"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：あの店、また行く？\nB：あんな店にもう行くものか。料理は高いし、おいしくないし。\nA：那家店还去吗？B：那种店我再也不去了！菜又贵又不好吃。\n「行く＋ものか」：强烈拒绝再去（口语也说もんか）；后面用「し」列举不满的理由。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:b0cd7d2ae0d2af6e0ad401a3008a5de4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 26,
+                    "quote": "行くものか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "word:jmdict:1000590:あんな:jmdict:1000590:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1",
+                  "word:jmdict:1524930:また:jmdict:1524930:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 4,
                 "scenario_id": "cafe_chat"
               }
             }
@@ -3379,7 +3426,15 @@
             }
           },
           "410dd87bf0fbbc2a959d009766f9a4f0f6a4c398e662035a0a22e82032ef4909": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 30,
+                "end": 32,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "那家店再也不会去了": "「行く＋ものか」：强烈拒绝再去（口语也说もんか）；后面用「し」列举不满的理由。（句意：A：那家店还去吗？B：那种店我再也不去了！菜又贵又不好吃）。",
               "想下次再去那家店看看": "偏离了句中「行くものか」在本句中的含义（ものか：强烈反问否定：用强烈反问否定某个判断或行动）；原句意为「A：那家店还去吗？B：那种店我再也不去了！菜又贵又不好吃」。",
@@ -3579,6 +3634,15 @@
               "諦める": "并非真正向人索取答案，语气强烈，容易显得粗鲁（句意：怎么能在这里放弃！）。",
               "諦めて": "在活用词形、时态或肯否上与本句要求不符；按「ものか：强烈反问否定」此处应填「諦める」。",
               "諦めます": "在活用词形、时态或肯否上与本句要求不符；按「ものか：强烈反问否定」此处应填「諦める」。"
+            }
+          },
+          "ec493dd910be5433bcbec1700c999f0231f6ad948aa44e7e760e70033821895f": {
+            "background_glosses": [],
+            "option_notes": {
+              "那家店再也不会去了": "「行く＋ものか」：强烈拒绝再去（口语也说もんか）；后面用「し」列举不满的理由。（句意：A：那家店还去吗？B：那种店我再也不去了！菜又贵又不好吃）。",
+              "想下次再去那家店看看": "偏离了句中「行くものか」在本句中的含义（ものか：强烈反问否定：用强烈反问否定某个判断或行动）；原句意为「A：那家店还去吗？B：那种店我再也不去了！菜又贵又不好吃」。",
+              "问A还要不要再去一次": "偏离了句中「行くものか」在本句中的含义（ものか：强烈反问否定：用强烈反问否定某个判断或行动）；原句意为「A：那家店还去吗？B：那种店我再也不去了！菜又贵又不好吃」。",
+              "去不去还要看价钱再定": "偏离了句中「行くものか」在本句中的含义（ものか：强烈反问否定：用强烈反问否定某个判断或行动）；原句意为「A：那家店还去吗？B：那种店我再也不去了！菜又贵又不好吃」。"
             }
           }
         }

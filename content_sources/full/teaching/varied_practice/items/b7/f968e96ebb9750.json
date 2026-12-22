@@ -1461,6 +1461,44 @@
                 "reviewed": true,
                 "scenario_id": "restaurant"
               }
+            },
+            {
+              "prompt": "田中さんは行きます。李さんは行きません。",
+              "task": "谁不去？",
+              "answer": "李",
+              "choices": [
+                "李",
+                "田中",
+                "两个人都不去",
+                "两个人都去"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "田中さんは行きます。李さんは行きません。\n田中去，小李不去。\n行きません＝不去。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "information_extraction",
+                "context_id": "context:932dd54ba8efaae23f63522024fe5b74",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 9,
+                    "quote": "行きます"
+                  },
+                  {
+                    "start": 14,
+                    "end": 19,
+                    "quote": "行きません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_transform": [
@@ -5003,6 +5041,52 @@
                 "ません"
               ],
               "hint": "A：听音乐吗？　B：不。"
+            },
+            {
+              "prompt": "A：今、これを使いますか。\nB：いいえ、今は（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "使いません",
+              "input_mode": "choice",
+              "choices": [
+                "使いません",
+                "使います",
+                "使う"
+              ],
+              "option_notes": {
+                "使いません": "A用礼貌非过去「使いますか」提问现在是否使用，B以「いいえ」作否定回答，应选礼貌非过去否定「使いません」。",
+                "使います": "「使います」是礼貌肯定形，与句首「いいえ」矛盾。",
+                "使う": "「使う」是普通体肯定词典形，既与「いいえ」肯否相反，也与礼貌体问答语体不合。"
+              },
+              "feedback": "A：今、これを使いますか。\nB：いいえ、今は使いません。\nA：现在用这个吗？B：不，现在不用。\n非过去礼貌疑问「使いますか」配否定应答「いいえ」，唯一锁定「使いません」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_cloze",
+                "context_id": "context:8d3233c9572306f78b5aab77d324391a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 22,
+                    "end": 25,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:demonstrative:pronouns",
+                  "grammar:particle_o:object",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "grammar:verb:groups",
+                  "grammar:verb:masu",
+                  "word:jmdict:1288850:いま:jmdict:1288850:sense:1",
+                  "word:jmdict:1305990:つかう:jmdict:1305990:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:verb:masen"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -7898,6 +7982,14 @@
               "来る": "词典形肯定（“会来”），既非礼貌体又与否定语境相反。",
               "来ました": "礼貌过去肯定形（“已经来了”），与“他在家，不在学校”矛盾。"
             }
+          },
+          "context:8d3233c9572306f78b5aab77d324391a": {
+            "task_family": "grammar_cloze",
+            "scaffold": "recognition"
+          },
+          "context:932dd54ba8efaae23f63522024fe5b74": {
+            "task_family": "information_extraction",
+            "scaffold": "recognition"
           }
         },
         "history": {

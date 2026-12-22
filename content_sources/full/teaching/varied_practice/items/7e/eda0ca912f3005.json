@@ -3209,6 +3209,36 @@
               },
               "hint": "田中，这位是老师（礼貌地说明身份）。",
               "hint_policy": "fold_always"
+            },
+            {
+              "prompt": "田中さん、先生（　）。",
+              "task": "用假名补全句子：田中，这位是老师。",
+              "answer": "です",
+              "accepted_answers": [
+                "です"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "田中さん、先生です。\n田中先生，（这位）是老师。\n名词后接です，礼貌地说明身份。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:2c752ae0ec4c8ffdcba3ea315be532b1",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 7,
+                    "end": 10,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -5852,6 +5882,10 @@
               "铃木": "「佐藤」是A说错的姓氏，「铃木」和「田中」未出现。",
               "田中": "「佐藤」是A说错的姓氏，「铃木」和「田中」未出现。"
             }
+          },
+          "context:2c752ae0ec4c8ffdcba3ea315be532b1": {
+            "task_family": "contextual_completion",
+            "scaffold": "retrieval"
           }
         },
         "history": {

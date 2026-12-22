@@ -851,7 +851,7 @@
                   "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
                   "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
                   "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1"
                 ],
                 "reviewed": true,
@@ -1066,6 +1066,49 @@
                 "B完全不知道明天放假，A在单方面通知提醒B": "单方面告知不知情的对方只用「よ」（如B回答里的「休みですよ」），不能加「ね」。",
                 "A和B正在一起看着窗外的风景发出当场感叹": "双方同步体验到的眼前感受（如「いい天気ですね」）直接单用「ね」。",
                 "A在严厉命令B明天不许去学校": "「休みですよね」是礼貌核实日程，毫无命令语气。"
+              }
+            },
+            {
+              "prompt": "A：ここのケーキ、おいしいね。\nB：うん。でも、ちょっと高いね。",
+              "task": "句中「高いね」在这句话里表达什么？",
+              "answer": "B也想让A认同“有点贵”",
+              "choices": [
+                "B也想让A认同“有点贵”",
+                "B问A蛋糕多少钱",
+                "B告诉A这家店明天不开门",
+                "B说自己不想再吃了"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "feedback": "A：ここのケーキ、おいしいね。\nB：うん。でも、ちょっと高いね。\nA：这里的蛋糕真好吃啊。B：嗯。不过有点贵呢。\nB先认同A，再用「高いね」提出另一个希望双方都认同的感受。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:9d3a0c6df5098fb147f2a79178f11a33",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 28,
+                    "end": 31,
+                    "quote": "高いね"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:places",
+                  "grammar:particle_de:location",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1001090:うん:jmdict:1001090:sense:1",
+                  "word:jmdict:1047860:ケーキ:jmdict:1047860:sense:1",
+                  "word:jmdict:1163940:ちょっと:jmdict:1163940:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1486650:おいしい:jmdict:1486650:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 6,
+                "scenario_id": "cafe_chat"
               }
             }
           ],
@@ -5057,6 +5100,15 @@
               "すみません、これはあなたの傘ですぞ。": "「ですぞ」生硬失礼，且不用于向对方核实求证。",
               "すみません、これはあなたの傘ですねよ。": "日语没有「ねよ」这种排列，必须说「よね」。",
               "すみません、これはあなたの傘ですな。": "「ですな」是老派感叹腔调，不用于日常礼貌询问确认。"
+            }
+          },
+          "67bf0c92df3c8cef533015ada8331461e3e6872639d3a7368bd6f4a46f0cd1b1": {
+            "background_glosses": [],
+            "option_notes": {
+              "B也想让A认同“有点贵”": "B先附和A，再用「ちょっと高いね」加上终助词「ね」，希望A也认同蛋糕有点贵。",
+              "B问A蛋糕多少钱": "询问价格要用疑问词「いくらですか」，「高いね」是在分享对价格偏高的感受。",
+              "B告诉A这家店明天不开门": "「高い」指价格贵，对话中完全没有涉及店休或明天营业与否。",
+              "B说自己不想再吃了": "B先赞同蛋糕好吃，只是顺带感叹有点贵，并没有说不想再吃。"
             }
           }
         },

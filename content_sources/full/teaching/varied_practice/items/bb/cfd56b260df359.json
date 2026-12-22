@@ -2301,6 +2301,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "先生は毎朝七時に学校へ（　）そうです。",
+              "task": "选出填入（　）最合适的一项（对老师使用尊敬语）。",
+              "answer": "来られる",
+              "choices": [
+                "来られる",
+                "来れる",
+                "来させる",
+                "来ている"
+              ],
+              "feedback": "不规则动词「来る（くる）」的れる／られる尊敬形是「来られる（こられる）」，用于提高对动作主体（老师）的敬意。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_contextual_cloze",
+                "context_id": "context:edeb17ea117da4abd88c04af24fdbe0c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:time",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1319210:なな:jmdict:1319210:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1428280:あさ:jmdict:1428280:sense:1",
+                  "word:jmdict:1524720:まいにち:jmdict:1524720:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:2020680:じ:jmdict:2020680:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:rareru_respect"
+                ],
+                "reviewed": true
+              }
             }
           ],
           "grammar_reorder": [
@@ -2890,6 +2933,50 @@
                 "reviewed": true,
                 "opens_after_reviews": 6,
                 "scenario_id": "office_daily"
+              }
+            },
+            {
+              "prompt": "先生は教室で待っています。",
+              "task": "只把「待っています」改成本课「れる／られる」的尊敬说法，写出改后的部分。",
+              "answer": "待たれています",
+              "accepted_answers": [
+                "待たれています",
+                "またれています"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": false,
+              "safe": false,
+              "feedback": "先生は教室で待たれています。\n老师在教室里等着。\n待つ是五段动词：待た＋れる→待たれる，再接ている：「待たれています」。",
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              },
+              "practice": {
+                "schema_version": 1,
+                "task_family": "form_transformation",
+                "context_id": "context:1e31a784994ae37b8339341acf64d1cc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "先生は教室で待っています。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:passive:form",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1237150:きょうしつ:jmdict:1237150:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1410590:まつ:jmdict:1410590:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "classroom"
               }
             }
           ],
@@ -3756,6 +3843,14 @@
               "されたます": "接续或词形不符合「れる／られる：动作主体的尊敬义」（对实施动作的人表达尊敬），此处正确形式为「されます」。",
               "されるます": "「ます」必须接在动词ます形词干（连用形）后作「されます」，不能直接接在辞书形后。"
             }
+          },
+          "context:edeb17ea117da4abd88c04af24fdbe0c": {
+            "task_family": "grammar_contextual_cloze",
+            "scaffold": "recognition"
+          },
+          "context:1e31a784994ae37b8339341acf64d1cc": {
+            "task_family": "form_transformation",
+            "scaffold": "retrieval"
           }
         }
       }

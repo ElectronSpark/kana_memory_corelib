@@ -1260,6 +1260,7 @@
                   "grammar:particle_ga:subject",
                   "grammar:particle_mo:additive",
                   "grammar:particle_ni:destination",
+                  "grammar:permission:nakutemo",
                   "grammar:permission:te_mo_ii",
                   "grammar:topic:wa",
                   "word:jmdict:1100760:パーティー:jmdict:1100760:sense:1",
@@ -1342,8 +1343,7 @@
                   "grammar:particle_ni:destination",
                   "grammar:te_iru:progressive",
                   "grammar:topic:wa",
-                  "word:jmdict:1194500:はな:jmdict:1194500:sense:1",
-                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1"
+                  "word:jmdict:1194500:はな:jmdict:1194500:sense:1"
                 ],
                 "reviewed": true,
                 "scenario_id": "daily_routine"
@@ -1422,6 +1422,89 @@
                   "grammar:desire:te_hoshii"
                 ],
                 "reviewed": true
+              }
+            },
+            {
+              "prompt": "A：プレゼント、何がいい？\nB：プレゼントはなくてもいいよ。でも、パーティーには（　）。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "来てほしい",
+              "choices": [
+                "来てほしい",
+                "来たい",
+                "来ないでほしい"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：プレゼント、何がいい？\nB：プレゼントはなくてもいいよ。でも、パーティーには来てほしい。\nA：想要什么礼物？B：礼物没有也没关系。不过希望你来参加聚会。\nB是请客的人，希望A来：「来てほしい」。「来たい」是B自己想来，「来ないでほしい」和“礼物不要也行，但是…”的意思相反。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:d55c0d8a8c3e3d4a680af9393bd5a6da",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 40,
+                    "end": 43,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:yo",
+                  "grammar:copula:negative",
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_mo:additive",
+                  "grammar:particle_ni:destination",
+                  "grammar:permission:te_mo_ii",
+                  "grammar:topic:wa",
+                  "word:jmdict:1100760:パーティー:jmdict:1100760:sense:1",
+                  "word:jmdict:1116840:プレゼント:jmdict:1116840:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1",
+                  "word:jmdict:2846738:なん:jmdict:2846738:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "party_gifts"
+              }
+            },
+            {
+              "prompt": "この花には長く咲いていて（　）。",
+              "task": "补全句子：希望（现在，礼貌体）",
+              "answer": "ほしいです",
+              "accepted_answers": [
+                "ほしいです",
+                "欲しいです"
+              ],
+              "choices": [],
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "feedback": "この花には長く咲いていてほしいです。\n希望这花能长期开着。\n也能希望状态持续。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:3cf3f53beb7ad2ed1e3c74dacc337d4c",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:adverbial",
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_ni:destination",
+                  "grammar:te_iru:progressive",
+                  "grammar:topic:wa",
+                  "word:jmdict:1194500:はな:jmdict:1194500:sense:1",
+                  "word:jmdict:1429750:ながい:jmdict:1429750:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "daily_routine"
               }
             }
           ],
@@ -2754,6 +2837,32 @@
               "たい": "对应「たい：自己的动作愿望」（表达想实施某动作的愿望），与本句语法或语境不符。",
               "しまう": "对应「てしまう：完成」（强调把动作全部做完），与本句语法或语境不符。"
             }
+          },
+          "6a62c340adde404e0d51bec231a291e0da72a068958602a142f130f6352d793c": {
+            "background_glosses": [],
+            "option_notes": {
+              "来てほしい": "A：想要什么礼物？B：礼物没有也没关系（句意：B：プレゼントはなくてもいいよ。でも、パーティーには来てほしい。）。",
+              "来たい": "是B自己想来，「来ないでほしい」和“礼物不要也行，但是…”的意思相反。",
+              "来ないでほしい": "「来たい」是B自己想来，「来ないでほしい」和“礼物不要也行，但是…”的意思相反。"
+            }
+          },
+          "deff2b0eb79e889891a18afbe184ae365287273fa4f0398f437f4bf7a1bd0af2": {
+            "background_glosses": [
+              {
+                "start": 5,
+                "end": 7,
+                "surface": "長く",
+                "reading": "ながく",
+                "meaning": "长时间；很久"
+              },
+              {
+                "start": 7,
+                "end": 10,
+                "surface": "咲いて",
+                "reading": "さいて",
+                "meaning": "开（花）"
+              }
+            ]
           }
         }
       }

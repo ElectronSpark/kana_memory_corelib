@@ -1297,6 +1297,52 @@
                 "多分": "副词「多分」后面不能接助词「に」。",
                 "結構": "不能接「に」构成「結構に映画を見ます」。"
               }
+            },
+            {
+              "prompt": "昨日、友達がうちに来ました。うちで映画を（　）に見ました。",
+              "task": "选出最合乎语境的一项。",
+              "answer": "一緒",
+              "input_mode": "choice",
+              "choices": [
+                "一緒",
+                "確か",
+                "別"
+              ],
+              "option_notes": {
+                "一緒": "朋友昨天特地来家里做客，两人在家里「一緒に見ました」（一起看了电影）最合乎语境。",
+                "確か": "「確かに見ました」（确实看了）是确认记忆真伪的语气，不回应“朋友特地来家里”的共处语境。",
+                "別": "朋友特地来自己家里，却说「別に見ました」（分别看／没什么特别地看）不合做客常理。"
+              },
+              "feedback": "昨日、友達がうちに来ました。うちで映画を一緒に見ました。\n昨天朋友来我家了，我们在家里一起看了电影。——「映画を一緒に見る」明确修饰共同动作“一起看”，无副词修饰形容词的歧义。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_cloze",
+                "context_id": "context:bridge_v1:bce7965c55716da8",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_ga:subject",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_o:object",
+                  "grammar:verb:polite_past",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1191740:うち:jmdict:1191740:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1509430:べつ:jmdict:1509430:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1",
+                  "word:jmdict:1547720:くる:jmdict:1547720:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1596930:たしか:jmdict:1596930:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              }
             }
           ],
           "vocab_recall": [
@@ -1673,6 +1719,10 @@
               "一定；肯定": "这是副词「きっと」的意思，表示说话人确信无疑，不是「一緒」。",
               "情绪；心情": "心情在日语中多说「気持ち（きもち）」，切勿受汉字“緒”的字面影响而误解「一緒」。"
             }
+          },
+          "context:bridge_v1:bce7965c55716da8": {
+            "task_family": "contextual_cloze",
+            "scaffold": "recognition"
           }
         },
         "history": {

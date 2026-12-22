@@ -1686,7 +1686,7 @@
                   "grammar:topic:wa",
                   "grammar:verb:masu",
                   "word:jmdict:1193060:くだもの:jmdict:1193060:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
                   "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
                   "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
@@ -1908,6 +1908,52 @@
                 ],
                 "reviewed": true,
                 "scenario_id": "daily_routine"
+              }
+            },
+            {
+              "prompt": "A：野菜も果物も買いますか。\nB：いいえ、今日は野菜（　）買います。果物は高いですから。",
+              "task": "选出填入（　）最合适的一项。",
+              "answer": "だけ",
+              "choices": [
+                "だけ",
+                "や",
+                "と",
+                "の"
+              ],
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "A：野菜も果物も買いますか。\nB：いいえ、今日は野菜だけ買います。果物は高いですから。\nA：蔬菜和水果都买吗？B：不，今天只买蔬菜，水果太贵了。\n只买蔬菜、不买水果，用「野菜だけ」；「や」「と」「の」后面都不能直接接动词「買います」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:02e9896b542bc98eec1bfd0ee7f42b62",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 29,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:copula:polite",
+                  "grammar:particle_mo:additive",
+                  "grammar:question:ka",
+                  "grammar:reason:kara",
+                  "grammar:topic:wa",
+                  "grammar:verb:masu",
+                  "word:jmdict:1193060:くだもの:jmdict:1193060:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1473740:かう:jmdict:1473740:sense:1",
+                  "word:jmdict:1537370:やさい:jmdict:1537370:sense:1",
+                  "word:jmdict:1579110:きょう:jmdict:1579110:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "reviewed": true,
+                "opens_after_reviews": 8,
+                "scenario_id": "store_shopping"
               }
             }
           ],
@@ -3432,7 +3478,15 @@
             "background_glosses": []
           },
           "e2ddcc29d67c228a59856ae48c7aa1fdf33d192528aed95d840274073eb0e2ac": {
-            "background_glosses": [],
+            "background_glosses": [
+              {
+                "start": 37,
+                "end": 39,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ],
             "option_notes": {
               "だけ": "A：蔬菜和水果都买吗？B：不，今天只买蔬菜，水果太贵了（句意：B：いいえ、今日は野菜だけ買います。果物は高いですから。）。",
               "や": "与「と」「の」后面都不能直接接动词「買います」。",
@@ -3513,6 +3567,15 @@
                 "meaning": "一小口"
               }
             ]
+          },
+          "50f0ce9aee2385149cde50499cca3ca2ad52b853cac7e79e40cfa45e1f13e4fb": {
+            "background_glosses": [],
+            "option_notes": {
+              "だけ": "A：蔬菜和水果都买吗？B：不，今天只买蔬菜，水果太贵了（句意：B：いいえ、今日は野菜だけ買います。果物は高いですから。）。",
+              "や": "与「と」「の」后面都不能直接接动词「買います」。",
+              "と": "「や」「と」「の」后面都不能直接接动词「買います」。",
+              "の": "「や」「と」「の」后面都不能直接接动词「買います」。"
+            }
           }
         }
       }

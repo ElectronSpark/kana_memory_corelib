@@ -2017,7 +2017,7 @@
                   "grammar:question:ka",
                   "grammar:topic:wa",
                   "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2",
                   "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
                   "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
                   "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
@@ -2135,6 +2135,54 @@
                 "か": "B 是在回答位置而非反问，加「か」会变成疑问句「在车站前面吗？」。",
                 "も": "助词「も」接在名词或部分格助词后表“也”，不能接在「います」句尾。",
                 "の": "礼貌体「います」后面不能直接加「の。」作陈述句尾提示。"
+              }
+            },
+            {
+              "prompt": "A：あの店の水は高いですか。\nB：いいえ、全然高くないです（　）。",
+              "task": "补全句子：打消对方的顾虑，告诉对方“一点也不贵哦”。",
+              "answer": "よ",
+              "input_mode": "choice",
+              "feedback": "A：あの店の水は高いですか。\nB：いいえ、全然高くないですよ。\nA：那家店的水贵吗？B：不，一点也不贵哦。\n告诉对方不知道的事实以打消顾虑时，句尾自然接「よ」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "dialogue_response",
+                "context_id": "context:bridge_v1:b737275594be0ed2",
+                "scaffold": "recognition",
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:adjective:i_negative",
+                  "grammar:copula:polite",
+                  "grammar:demonstrative:determiners",
+                  "grammar:particle_no:possession",
+                  "grammar:question:ka",
+                  "grammar:topic:wa",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1",
+                  "word:jmdict:1371260:みず:jmdict:1371260:sense:1",
+                  "word:jmdict:1395620:ぜんぜん:jmdict:1395620:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1583250:いいえ:jmdict:1583250:sense:1"
+                ],
+                "target_spans": [
+                  {
+                    "start": 29,
+                    "end": 32,
+                    "quote": "（　）"
+                  }
+                ],
+                "reviewed": true
+              },
+              "choices": [
+                "よ",
+                "か",
+                "ね",
+                "に"
+              ],
+              "option_notes": {
+                "よ": "纠正或消除对方的担心、向对方传达“其实一点也不贵”这一新信息时用「よ」。",
+                "か": "B 是在给出肯定答复而非反问，不能加「か」。",
+                "ね": "A 原本不清楚价格高低，双方尚未形成共同体验，不宜用确认共鸣的「ね」。",
+                "に": "格助词「に」不能放在句末「です」后面。"
               }
             }
           ],
@@ -2888,7 +2936,7 @@
                   "grammar:demonstrative:determiners",
                   "grammar:topic:wa",
                   "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
-                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1"
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:2"
                 ],
                 "reviewed": true,
                 "scenario_id": "family_home"
@@ -3075,6 +3123,49 @@
                 ],
                 "reviewed": true
               }
+            },
+            {
+              "prompt": "この ＿＿ ＿＿ ＿＿ ＿＿",
+              "task": "排成一句话。",
+              "answer": "この鞄は高いよ。",
+              "accepted_answers": [
+                "この鞄は高いよ。"
+              ],
+              "input_mode": "reorder",
+              "choices": [
+                "この",
+                "鞄",
+                "は",
+                "高い",
+                "よ。"
+              ],
+              "strict": false,
+              "safe": false,
+              "feedback": "この鞄は高いよ。\n这个包很贵哦。\n句末「よ」：把对方可能不知道的信息告诉对方。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:81531a1f65a108eb23c6d039dd9b6058",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 14,
+                    "quote": "この ＿＿ ＿＿ ＿＿ ＿＿"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:i",
+                  "grammar:demonstrative:determiners",
+                  "grammar:topic:wa",
+                  "word:jmdict:1208910:かばん:jmdict:1208910:sense:1",
+                  "word:jmdict:1283190:たかい:jmdict:1283190:sense:1"
+                ],
+                "reviewed": true,
+                "scenario_id": "family_home"
+              },
+              "hint": "这个包很贵哦。",
+              "hint_policy": "fold_always"
             }
           ],
           "grammar_transform": [
@@ -3879,6 +3970,17 @@
           },
           "63e15a2281398b4831dfedc0ab34566d81199d82d55a3758695e307549a14a95": {
             "background_glosses": []
+          },
+          "cf55bbceb563433139b20fd29f0efaea7063ea52c98f88de3af9d2555d3706aa": {
+            "background_glosses": [
+              {
+                "start": 8,
+                "end": 10,
+                "surface": "高い",
+                "reading": "たかい",
+                "meaning": "贵"
+              }
+            ]
           }
         },
         "history": {
