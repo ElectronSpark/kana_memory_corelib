@@ -10,60 +10,56 @@
         "nodes": [
           {
             "text": "泳ぐことができる",
-            "detail": "能力／条件足够",
+            "detail": "能力或条件足够",
             "text_role": "study"
           },
           {
             "text": "泳いでもいい",
-            "detail": "得到许可",
+            "detail": "规则上获得许可",
             "text_role": "study"
           }
         ],
-        "caption": "有能力和得到许可是两个维度，不能相互推出。"
+        "focus": 0,
+        "caption": "客观上“做得到”与规矩上“允许做”分属两条维度。"
       },
       "grammar:ability:potential": {
         "kind": "flow",
-        "label": "五段动词的可能变化",
+        "label": "五段动词词尾换え段加「る」",
         "nodes": [
           {
-            "text": "書く",
-            "detail": "动作：写",
+            "text": "書く／読む",
             "text_role": "study"
           },
           {
-            "text": "く → け",
-            "detail": "词尾转为え段",
-            "text_role": "study"
-          },
-          {
-            "text": "書ける",
-            "detail": "能写",
+            "text": "書ける／読める",
             "text_role": "study"
           }
         ],
-        "caption": "图示五段的一例；一段与不规则动词见下方。"
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "text": "う段 → え段＋る"
+          }
+        ],
+        "caption": "五段词干不变，词尾换入え段再加「る」；一段与不规则变化见下表。"
       },
       "grammar:adjective:adverbial": {
-        "kind": "flow",
-        "label": "性质转为动作方式",
+        "kind": "contrast",
+        "label": "两类形容词转为动作修饰语",
         "nodes": [
           {
-            "text": "速い",
-            "detail": "性质",
+            "text": "速い → 速く走る",
+            "detail": "い形容词：去い＋く",
             "text_role": "study"
           },
           {
-            "text": "速く",
-            "detail": "い改为く",
-            "text_role": "study"
-          },
-          {
-            "text": "速く走る",
-            "detail": "怎样跑",
+            "text": "静か → 静かに話す",
+            "detail": "な形容词：词干＋に",
             "text_role": "study"
           }
         ],
-        "caption": "な形容词用词干＋に，例如「静かに話す」。"
+        "caption": "修饰名词时仍用「速い車」「静かな部屋」。"
       },
       "grammar:adjective:connection": {
         "kind": "composition",
@@ -80,60 +76,74 @@
             "text_role": "study"
           }
         ],
-        "caption": "时态由句末表达；相反评价常需用けど等连接。"
+        "caption": "前项只负责连接中顿，过去或礼貌等时态统一由句末谓语承担。"
       },
       "grammar:adjective:i": {
-        "kind": "composition",
-        "label": "性质直接修饰名词",
+        "kind": "branch",
+        "label": "词尾「い」在两个位置都保留",
         "nodes": [
           {
             "text": "新しい",
-            "detail": "い形容词",
+            "detail": "原形",
             "text_role": "study"
           },
           {
-            "text": "傘",
-            "detail": "被修饰对象",
+            "text": "新しい傘",
+            "detail": "直接修饰",
+            "text_role": "study"
+          },
+          {
+            "text": "傘は新しいです",
+            "detail": "礼貌句末",
             "text_role": "study"
           }
         ],
-        "caption": "「新しい傘」：两者之间不加な或の。"
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "text": "＋名词"
+          },
+          {
+            "from": 0,
+            "to": 2,
+            "text": "＋です"
+          }
+        ],
+        "caption": "不论作定语还是作谓语，词尾「い」在肯定非过去形中始终保留。"
       },
       "grammar:adjective:i_negative": {
-        "kind": "flow",
-        "label": "否定时替换词尾",
+        "kind": "contrast",
+        "label": "常规词尾替换 vs 特例「いい」",
         "nodes": [
           {
-            "text": "高い",
-            "text_role": "study"
-          },
-          {
-            "text": "高",
-            "detail": "去掉末尾い",
-            "text_role": "study"
-          },
-          {
             "text": "高くない",
-            "detail": "接くない",
+            "detail": "高い：い → くない",
+            "text_role": "study"
+          },
+          {
+            "text": "よくない",
+            "detail": "いい：借よい词干",
             "text_role": "study"
           }
         ],
-        "caption": "「いい」用「よくない」，不能照抄为「いくない」。"
+        "focus": 0,
+        "caption": "形容词自身词尾变形表否定，绝不说「×高いではありません」。"
       },
       "grammar:adjective:i_past": {
         "kind": "timeline",
-        "label": "说的是过去的性质",
+        "label": "聚焦过去某时的性质或感受",
         "nodes": [
           {
             "at": 0.2,
             "text": "高かった",
-            "detail": "过去：价格高",
+            "detail": "当时价格高",
             "text_role": "study"
           },
           {
             "at": 0.8,
             "text": "现在",
-            "detail": "当前价格未说明"
+            "detail": "眼下价格另论"
           }
         ],
         "reference": {
@@ -144,15 +154,15 @@
           "过去",
           "现在"
         ],
-        "caption": "过去否定为高くなかった；过去高不保证现在仍高。"
+        "caption": "形容词自身词尾变形表过去，不代表现在仍保持该性质。"
       },
       "grammar:adjective:na": {
         "kind": "composition",
-        "label": "修饰名词需要连接处",
+        "label": "修饰名词时需插入「な」",
         "nodes": [
           {
             "text": "静か",
-            "detail": "性质",
+            "detail": "词干",
             "text_role": "study"
           },
           {
@@ -166,24 +176,24 @@
             "text_role": "study"
           }
         ],
-        "caption": "「静かな町」；句末判断是「町は静かです」，不用な。"
+        "caption": "作谓语结句时去掉「な」，改接「です」（礼貌）或「だ」（普通）。"
       },
       "grammar:adjective:na_negative_past": {
         "kind": "contrast",
-        "label": "过去判断的肯定与否定",
+        "label": "词干固定，只变句尾判断词",
         "nodes": [
           {
             "text": "静かでした",
-            "detail": "过去安静",
+            "detail": "过去肯定",
             "text_role": "study"
           },
           {
             "text": "静かではありませんでした",
-            "detail": "过去并不安静",
+            "detail": "过去否定",
             "text_role": "study"
           }
         ],
-        "caption": "这里改变判断部分，不把静か变成静かく。"
+        "caption": "词干「静か」始终不变，不产生「×静かく」或「×静かかった」。"
       },
       "grammar:aspect:habit_iru": {
         "kind": "timeline",
@@ -253,7 +263,7 @@
           "安排",
           "结果保留"
         ],
-        "caption": "区别于只说明窗开着的「開いている」。"
+        "caption": "前有人为动作（他动词），现留预备结果（ある）。"
       },
       "grammar:aspect:te_iku": {
         "kind": "timeline",
@@ -286,7 +296,7 @@
           "现在",
           "今后"
         ],
-        "caption": "图示发展用法；实际移动中的离去用法另见解释。"
+        "caption": "以说话当下为起点，变化或行动继续往未来延伸。"
       },
       "grammar:aspect:te_kuru": {
         "kind": "timeline",
@@ -317,7 +327,7 @@
           "过去",
           "现在"
         ],
-        "caption": "图示变化发展到现在，不把所有てくる都理解成物理靠近。"
+        "caption": "变化一路发展并抵达说话当下，不必死译为汉字“来”。"
       },
       "grammar:aspect:te_miru": {
         "kind": "flow",
@@ -365,7 +375,7 @@
           "提前准备",
           "后续需要"
         ],
-        "caption": "也可用来安排保留状态，不限于新做一件事。"
+        "caption": "现在先动手做好，让成果留到后续节点派上用场。"
       },
       "grammar:aspect:te_shimau_completion": {
         "kind": "timeline",
@@ -393,22 +403,25 @@
           "有剩余",
           "做完"
         ],
-        "caption": "完成本身不一定带遗憾。"
+        "caption": "把剩余任务一路推进到零；语境积极时表爽快收尾。"
       },
       "grammar:aspect:te_shimau_regret": {
         "kind": "contrast",
-        "label": "事件与说话者的评价",
+        "label": "客观陈述与懊恼态度",
         "nodes": [
           {
-            "text": "伞忘拿了",
-            "detail": "忘（わす）れた：报告事实"
+            "text": "コップが割れた",
+            "detail": "单纯报告杯子碎了",
+            "text_role": "study"
           },
           {
-            "text": "不希望如此",
-            "detail": "忘（わす）れてしまった：带遗憾"
+            "text": "コップが割れてしまった",
+            "detail": "带出“偏偏碎了”的遗憾",
+            "text_role": "study"
           }
         ],
-        "caption": "图示遗憾读法；是否遗憾仍需结合事件和语境。"
+        "focus": 1,
+        "caption": "同一事实加上「てしまう」，立刻带出说话人不希望如此的心理评价。"
       },
       "grammar:aspect:you_ni_naru": {
         "kind": "timeline",
@@ -435,7 +448,7 @@
           "原来",
           "后来"
         ],
-        "caption": "也可描述习惯改变；形成能力不同于临时作决定。"
+        "caption": "常以过去式「〜ようになった」陈述已经实现的能力或习惯转变。"
       },
       "grammar:attempt:you_to_suru": {
         "kind": "timeline",
@@ -465,7 +478,7 @@
           "尝试",
           "动作实现？"
         ],
-        "caption": "并不保证已做成；也可表示正要开始的时刻。"
+        "caption": "聚焦跨向动作起点的瞬间或发力过程，本身不保证动作已做成。"
       },
       "grammar:basis:ni_motozuite": {
         "kind": "flow",
@@ -489,7 +502,7 @@
             "text": "に基づいて"
           }
         ],
-        "caption": "箭头表示依据关系，不是时间先后。"
+        "caption": "箭头代表以既有标准支撑后续判断，并非单纯时间先后。"
       },
       "grammar:benefactive:te_ageru": {
         "kind": "roles",
@@ -512,7 +525,7 @@
           }
         ],
         "focus": 0,
-        "caption": "受益者助词随原动词变化，不固定都是に。"
+        "caption": "行动与善意由主语向外输出；若受益方是“我”，则绝不能用「てあげる」。"
       },
       "grammar:benefactive:te_kureru": {
         "kind": "roles",
@@ -535,7 +548,7 @@
           }
         ],
         "focus": 0,
-        "caption": "主语仍是实际做事者；我不一定事先提出请求。"
+        "caption": "施助的他人作主语（常标「が／は」），受惠方默认指向我方，因此「私に」常省略。"
       },
       "grammar:benefactive:te_morau": {
         "kind": "roles",
@@ -558,7 +571,7 @@
           }
         ],
         "focus": 1,
-        "caption": "帮助方向不变，叙述主语改为受益者。"
+        "caption": "动作仍由朋友执行，但句子的叙述主语是受惠方。"
       },
       "grammar:causative:form": {
         "kind": "roles",
@@ -581,16 +594,16 @@
           {
             "from": 0,
             "to": 1,
-            "text": "让"
+            "text": "安排／准许"
           },
           {
             "from": 1,
             "to": 2,
-            "text": "做"
+            "text": "执行"
           }
         ],
         "focus": 0,
-        "caption": "使役可以是强制，也可以是许可，需看意愿和情境。"
+        "caption": "甲是句子的使役主语，乙才是实际做动作的人。"
       },
       "grammar:causative:permission": {
         "kind": "roles",
@@ -622,7 +635,7 @@
           }
         ],
         "focus": 1,
-        "caption": "「行きたい子を行かせる」：这里的让不是强迫。"
+        "caption": "「行きたい子を行かせる」：顺应行动者意愿，并非强迫。"
       },
       "grammar:causative_passive:forced": {
         "kind": "roles",
@@ -630,7 +643,7 @@
         "nodes": [
           {
             "text": "对方",
-            "detail": "施加要求"
+            "detail": "施加要求：に"
           },
           {
             "text": "我",
@@ -645,7 +658,7 @@
           {
             "from": 0,
             "to": 1,
-            "text": "强迫"
+            "text": "施加要求"
           },
           {
             "from": 1,
@@ -654,29 +667,29 @@
           }
         ],
         "focus": 1,
-        "caption": "变形见下方；图示被迫读的角色关系。"
+        "caption": "施加要求者标「に」，实际被迫行动的人作句子主语。"
       },
       "grammar:cause:ni_yotte": {
         "kind": "flow",
-        "label": "原因产生结果",
+        "label": "成因或途径促成结果",
         "nodes": [
           {
-            "text": "台风",
-            "detail": "原因"
+            "text": "灾害／商议",
+            "detail": "起因或途径"
           },
           {
-            "text": "树倒了",
-            "detail": "结果"
+            "text": "损坏／解决",
+            "detail": "相应结果"
           }
         ],
         "edges": [
           {
             "from": 0,
             "to": 1,
-            "text": "によって"
+            "text": "によって／により"
           }
         ],
-        "caption": "图示原因；研究によって発見する则是手段关系。"
+        "caption": "前接灾害事故时表客观起因，前接调查或商议时表实现手段。"
       },
       "grammar:cause:okage_sei": {
         "kind": "branch",
@@ -709,7 +722,7 @@
             "text": "负面"
           }
         ],
-        "caption": "评价可能是主观的；おかげ也可反讽。"
+        "caption": "同一客观原因经说话人主观评价后，分流为归功或归咎两条路径。"
       },
       "grammar:change:naru": {
         "kind": "timeline",
@@ -739,7 +752,7 @@
           "变化前",
           "变化后"
         ],
-        "caption": "陈述变化，不特意说明是谁主动造成。"
+        "caption": "只客观陈述状态前后的转变。"
       },
       "grammar:change:ni_shitagatte": {
         "kind": "timeline",
@@ -772,29 +785,31 @@
           "较早",
           "较晚"
         ],
-        "caption": "两条并行变化；不是先完成第一件再做第二件。"
+        "caption": "两条变化同步渐进，并非先做完第一件事再开始第二件事。"
       },
       "grammar:change:ni_tomonatte": {
         "kind": "flow",
-        "label": "一项变动带来相关变动",
+        "label": "主要变动带来配套变化",
         "nodes": [
           {
-            "text": "工厂搬迁",
-            "detail": "主要事件"
+            "text": "工場の移転",
+            "detail": "主要变动",
+            "text_role": "study"
           },
           {
-            "text": "员工搬家",
-            "detail": "伴随事件"
+            "text": "従業員も引っ越す",
+            "detail": "连带变化",
+            "text_role": "study"
           }
         ],
         "edges": [
           {
             "from": 0,
             "to": 1,
-            "text": "相关变化"
+            "text": "に伴って"
           }
         ],
-        "caption": "伴随不一定逐渐增减，也不限定为严格先后。"
+        "caption": "着眼于事件之间的连带配套关系，不要求缓慢递增。"
       },
       "grammar:change:ni_tsurete": {
         "kind": "timeline",
@@ -827,7 +842,7 @@
           "较早",
           "较晚"
         ],
-        "caption": "表示两种程度一起变，不要求变化速度相同。"
+        "caption": "「仕事に慣れるにつれて、不安が減る」：两项程度在同一时段同步渐进。"
       },
       "grammar:change:suru": {
         "kind": "roles",
@@ -859,7 +874,7 @@
           }
         ],
         "focus": 0,
-        "caption": "「部屋を暗くする」区别于只陈述变化的「暗くなる」。"
+        "caption": "行动者施加动作，把对象调整到目标状态。"
       },
       "grammar:commitment:karaniwa": {
         "kind": "flow",
@@ -881,7 +896,7 @@
             "text": "からには"
           }
         ],
-        "caption": "这是责任推导，不是偶然事件的先后。"
+        "caption": "由既定前提推导出主观责任或决心，而非叙述偶发事件的先后。"
       },
       "grammar:comparison:hodo_negative": {
         "kind": "scale",
@@ -900,7 +915,7 @@
           "低",
           "高"
         ],
-        "caption": "「AはBほど高くない」：不等于A完全不高。"
+        "caption": "B是较高标尺，A落在标尺下方（达不到B的程度）。"
       },
       "grammar:comparison:hou": {
         "kind": "scale",
@@ -921,7 +936,7 @@
           "较不便宜",
           "更便宜"
         ],
-        "caption": "「電車よりバスのほうが安い」；图上比较的是便宜程度。"
+        "caption": "「より」标出参照基准，「のほうが」点亮程度更高的一方。"
       },
       "grammar:comparison:ichiban": {
         "kind": "scale",
@@ -945,7 +960,7 @@
           "程度高"
         ],
         "focus": 2,
-        "caption": "范围由句子或语境限定，不代表全世界最高。"
+        "caption": "用于三项及以上的范围比较；范围明确时也可由上下文省略。"
       },
       "grammar:comparison:yori": {
         "kind": "scale",
@@ -964,22 +979,24 @@
           "低",
           "高"
         ],
-        "caption": "「AはBより高い」；若比较安い，尺度就换成便宜程度。"
+        "caption": "认准紧贴「より」前面的词永远是参照基准。"
       },
       "grammar:concession:monono": {
         "kind": "contrast",
-        "label": "承认前项，但结果受限",
+        "label": "前半步成立，后半步受限",
         "nodes": [
           {
-            "text": "前项成立",
-            "detail": "确实有这个事实"
+            "text": "カメラを買った",
+            "detail": "事实已成立",
+            "text_role": "study"
           },
           {
-            "text": "后项受限",
-            "detail": "未得到通常期待的结果"
+            "text": "使い方が分からない",
+            "detail": "未达预期效果",
+            "text_role": "study"
           }
         ],
-        "caption": "ものの承认前项，不将它当作尚未发生的假设。"
+        "caption": "承认前项既成事实，不用于尚未发生的假定条件。"
       },
       "grammar:concession:nimo_kakawarazu": {
         "kind": "branch",
@@ -1011,7 +1028,7 @@
             "text": "实际"
           }
         ],
-        "caption": "「雨にもかかわらず」；不等于不论是否下雨。"
+        "caption": "虚线为按常理本该出现的预期，实线为突破预期实际发生的结果。"
       },
       "grammar:concession:temo": {
         "kind": "branch",
@@ -1033,7 +1050,7 @@
             "text": "ても"
           }
         ],
-        "caption": "图示让步关系，不表示获得许可，也不要求雨已经下过。"
+        "caption": "不管前项阻力是否存在，都不改变后项结论。"
       },
       "grammar:concession:tsutsu": {
         "kind": "contrast",
@@ -1050,7 +1067,7 @@
             "text_role": "study"
           }
         ],
-        "caption": "这里是矛盾读法；不是一边走一边说的同时进行。"
+        "caption": "同一主体的内心认知与实际行动背道而驰。"
       },
       "grammar:conditional:ba": {
         "kind": "branch",
@@ -1105,7 +1122,8 @@
             "dashed": true
           }
         ],
-        "caption": "虚线不是发生过的经历；ば和たら在此常有重叠。"
+        "focus": 2,
+        "caption": "虚线表示未曾实现的假设路径；在此语境下与反事实「たら」常可互换。"
       },
       "grammar:conditional:counterfactual_tara": {
         "kind": "branch",
@@ -1138,7 +1156,8 @@
             "dashed": true
           }
         ],
-        "caption": "たら本身不必是反事实；本图依靠过去事实语境。"
+        "focus": 2,
+        "caption": "虚线是对已落定往事的反向设想；是否反事实须结合上下文与句尾判断。"
       },
       "grammar:conditional:nara": {
         "kind": "timeline",
@@ -1159,7 +1178,7 @@
           "较早",
           "较晚"
         ],
-        "caption": "「旅行に行くなら、先にチケットを買ったほうがいい」：叙述前提不等于行动顺序。"
+        "caption": "「旅行に行くなら、先に切符を買ったほうがいい」：后项建议可以先于前项前提执行。"
       },
       "grammar:conditional:tara": {
         "kind": "timeline",
@@ -1181,7 +1200,7 @@
           "先完成",
           "再行动"
         ],
-        "caption": "只图示完成后安排；たら也可用于未发生的假设。"
+        "caption": "虽借过去形「た」构词，但可指未来“等前项实现之后，再执行后项”。"
       },
       "grammar:conditional:to": {
         "kind": "branch",
@@ -1203,7 +1222,7 @@
             "text": "押すと"
           }
         ],
-        "caption": "表示规律或习惯，不把一次性的请求当成自动结果。"
+        "caption": "前项触发后项自动发生，像开关与门联动一样具有必然性。"
       },
       "grammar:contrast:no_ni_taishite": {
         "kind": "contrast",
@@ -1220,7 +1239,7 @@
             "text_role": "study"
           }
         ],
-        "caption": "并列两种情况，不必带惊讶或遗憾。"
+        "caption": "将两方特征平列对称比较，前后主语常分别用「は」凸显对比。"
       },
       "grammar:contrast:noni": {
         "kind": "branch",
@@ -1252,19 +1271,20 @@
             "text": "实际"
           }
         ],
-        "caption": "「何度も練習したのに、間違えた」；不是目的用法。"
+        "caption": "前项既成事实本应导向虚线预期，现实却走向实线反差结果。",
+        "focus": 2
       },
       "grammar:conversation:chau": {
         "kind": "flow",
-        "label": "把完整形式缩短",
+        "label": "清浊两套合音缩约",
         "nodes": [
           {
-            "text": "食べてしまった",
+            "text": "食べてしまった／読んでしまった",
             "detail": "完整形式",
             "text_role": "study"
           },
           {
-            "text": "食べちゃった",
+            "text": "食べちゃった／読んじゃった",
             "detail": "会话缩约",
             "text_role": "study"
           }
@@ -1273,27 +1293,34 @@
           {
             "from": 0,
             "to": 1,
-            "text": "てしま → ちゃ"
+            "text": "てしま→ちゃ ／ でしま→じゃ"
           }
         ],
-        "caption": "でしまう缩为じゃう；完成或遗憾意义仍取决于语境。"
+        "caption": "「でしまう」继承前接浊音缩为「じゃう」；正式书面须还原完整形式。"
       },
       "grammar:conversation:nakya": {
         "kind": "flow",
         "label": "义务表达的会话缩略",
         "nodes": [
           {
-            "text": "行かなければならない",
-            "detail": "完整表达",
+            "text": "行かなければ／行かなくては",
+            "detail": "完整条件前件",
             "text_role": "study"
           },
           {
-            "text": "行かなきゃ",
-            "detail": "后半常省略",
+            "text": "行かなきゃ／行かなくちゃ",
+            "detail": "口语缩约（后半常省）",
             "text_role": "study"
           }
         ],
-        "caption": "「行かなきゃ」在这里是“我得去”的意思。"
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "text": "ければ→きゃ／くては→くちゃ"
+          }
+        ],
+        "caption": "句末常省去「ならない／いけない」，单说半句即表“我得去了”。"
       },
       "grammar:conversation:ne": {
         "kind": "roles",
@@ -1321,20 +1348,20 @@
             "dashed": true
           }
         ],
-        "caption": "语气与上下文会改变效果，并非加ね就一定礼貌。"
+        "caption": "说话者预设信息可与听者共享，借句尾语调引发共鸣或请求核实。"
       },
       "grammar:conversation:teru": {
         "kind": "flow",
-        "label": "会话中省略い",
+        "label": "清音与浊音同步脱落「い」",
         "nodes": [
           {
-            "text": "待っている",
+            "text": "見ている／泳いでいる",
             "detail": "完整形式",
             "text_role": "study"
           },
           {
-            "text": "待ってる",
-            "detail": "缩约形式",
+            "text": "見てる／泳いでる",
+            "detail": "会话缩约",
             "text_role": "study"
           }
         ],
@@ -1342,23 +1369,27 @@
           {
             "from": 0,
             "to": 1,
-            "text": "省略い"
+            "text": "ている→てる ／ でいる→でる"
           }
         ],
-        "caption": "进行、习惯和结果状态仍由语境决定。"
+        "caption": "橙色高亮的「い」在自然会话中脱落，清浊辅音保持原样。"
       },
       "grammar:conversation:toku": {
-        "kind": "flow",
-        "label": "保留准备意义的缩约",
+        "kind": "branch",
+        "label": "清浊两路合音缩约",
         "nodes": [
           {
-            "text": "買っておく",
-            "detail": "完整形式",
+            "text": "预先准备（口语）",
+            "detail": "「てお／でお」合音"
+          },
+          {
+            "text": "買っておく→買っとく",
+            "detail": "ておく → とく",
             "text_role": "study"
           },
           {
-            "text": "買っとく",
-            "detail": "会话形式",
+            "text": "飲んでおく→飲んどく",
+            "detail": "でおく → どく",
             "text_role": "study"
           }
         ],
@@ -1366,10 +1397,15 @@
           {
             "from": 0,
             "to": 1,
-            "text": "ておく → とく"
+            "text": "清音"
+          },
+          {
+            "from": 0,
+            "to": 2,
+            "text": "浊音"
           }
         ],
-        "caption": "でおく缩为どく；正式书写宜用完整形式。"
+        "caption": "清音合为「とく」，拨音或ガ行音便浊化后合为「どく」。"
       },
       "grammar:conversation:tte": {
         "kind": "roles",
@@ -1400,7 +1436,7 @@
             "text": "引用"
           }
         ],
-        "caption": "图示引用；って也能提出话题，须看后文。"
+        "caption": "把原话直接打包转述给当前听者，省去书面「と」的正式感。"
       },
       "grammar:conversation:yo": {
         "kind": "roles",
@@ -1422,7 +1458,7 @@
             "text": "鍵はここですよ"
           }
         ],
-        "caption": "提示或提醒，不等于每句话都需要加强语气。"
+        "caption": "信息流从知情的一方单向传递给尚未察觉的一方。"
       },
       "grammar:copula:negative": {
         "kind": "contrast",
@@ -1439,7 +1475,8 @@
             "text_role": "study"
           }
         ],
-        "caption": "这两个句子否定的内容不同。"
+        "focus": 0,
+        "caption": "否定“是什么”用「ではありません」；否定“在不在／有没有”用「いません／ありません」。"
       },
       "grammar:copula:past": {
         "kind": "timeline",
@@ -1454,7 +1491,7 @@
           {
             "at": 0.82,
             "text": "现在",
-            "detail": "当前用途未说明"
+            "detail": "当前情况另论"
           }
         ],
         "reference": {
@@ -1465,7 +1502,7 @@
           "过去",
           "现在"
         ],
-        "caption": "「学校でした」说明过去是学校。否定时说「学校ではありませんでした」。"
+        "caption": "聚焦过去某段时期的事实，常隐含如今状态已发生变化。"
       },
       "grammar:copula:polite": {
         "kind": "composition",
@@ -1473,12 +1510,12 @@
         "nodes": [
           {
             "text": "私は",
-            "detail": "提出主题",
+            "detail": "提出话题",
             "text_role": "study"
           },
           {
             "text": "学生",
-            "detail": "说明身份",
+            "detail": "核心名词",
             "text_role": "study"
           },
           {
@@ -1487,41 +1524,42 @@
             "text_role": "study"
           }
         ],
-        "caption": "名词本身不接ます。"
+        "caption": "日语判断词固定放在句末；话题已知时单说「名词＋です」即完整自然。"
       },
       "grammar:decision:koto_ni_naru": {
         "kind": "contrast",
-        "label": "聚焦形成的安排",
+        "label": "客观结果视角与主观拍板视角",
         "nodes": [
           {
             "text": "担当することになった",
-            "detail": "安排结果为我负责",
+            "detail": "落脚在敲定的安排",
             "text_role": "study"
           },
           {
             "text": "担当することにした",
-            "detail": "我作出负责的决定",
+            "detail": "突出个人主动决定",
             "text_role": "study"
           }
         ],
-        "caption": "ことになる不代表决定过程中完全没有我的参与。"
+        "focus": 0,
+        "caption": "同一件事切换视角：前者重最终定局，后者重本人抉择。"
       },
       "grammar:decision:koto_ni_suru": {
         "kind": "branch",
-        "label": "由自己选择行动",
+        "label": "由自己拍板选定行动",
         "nodes": [
           {
-            "text": "我作决定",
-            "detail": "突出自主选择"
+            "text": "本人作决定",
+            "detail": "突出自主意志"
           },
           {
             "text": "歩く",
-            "detail": "选定步行",
+            "detail": "选定方案",
             "text_role": "study"
           },
           {
-            "text": "别的方案",
-            "detail": "未选"
+            "text": "其他做法",
+            "detail": "主动放弃"
           }
         ],
         "edges": [
@@ -1533,11 +1571,12 @@
           {
             "from": 0,
             "to": 2,
-            "text": "放弃",
+            "text": "不采用",
             "dashed": true
           }
         ],
-        "caption": "选择的结果不同于能力或习惯自然改变。"
+        "focus": 1,
+        "caption": "焦点在于个人主观抉择，也可接否定形决定“不做某事”。"
       },
       "grammar:degree:sugiru": {
         "kind": "scale",
@@ -1561,7 +1600,7 @@
           "多"
         ],
         "focus": 2,
-        "caption": "好性质也可能过度；尺度不是固定数值。"
+        "caption": "越过当前场景下的合宜区间即构成「すぎる」（汉字也可写作「過ぎる」）。"
       },
       "grammar:demonstrative:determiners": {
         "kind": "space",
@@ -1584,7 +1623,7 @@
           }
         ],
         "relation": "deixis",
-        "caption": "图示空间典型；篇章与共有知识会影响指代。この等后面必须接名词。",
+        "caption": "连体词本身不能单独成句，后面必须紧接人、物或场所名词。",
         "illustration": {
           "template": "places_deixis",
           "fields": {
@@ -1625,7 +1664,7 @@
           }
         ],
         "relation": "deixis",
-        "caption": "图示双方各有一侧的空间典型；语境、共同位置与共有知识也会影响指代。",
+        "caption": "随说话人位置切换视角；若双方同处一室，所在处共称「ここ」。",
         "illustration": {
           "template": "places_deixis",
           "fields": {
@@ -1668,7 +1707,7 @@
           }
         ],
         "relation": "deixis",
-        "caption": "图示空间典型；篇章指代还取决于共有知识。これ等后面不直接接名词。",
+        "caption": "按说话人与听话人的距离三分；单独指代物品，后面不直接接名词。",
         "illustration": {
           "template": "places_deixis",
           "fields": {
@@ -1690,7 +1729,7 @@
       },
       "grammar:desire:hoshii": {
         "kind": "roles",
-        "label": "想得到的是物品",
+        "label": "想得到的是物品或资源",
         "nodes": [
           {
             "text": "我",
@@ -1698,7 +1737,7 @@
           },
           {
             "text": "物品",
-            "detail": "欲しい的对象"
+            "detail": "「がほしい」的对象"
           }
         ],
         "edges": [
@@ -1709,11 +1748,11 @@
             "dashed": true
           }
         ],
-        "caption": "想得到不表示已经得到，也不直接断言第三人的内心。"
+        "caption": "表达渴望拥有，不直接断言第三人的内心。"
       },
       "grammar:desire:tagaru": {
         "kind": "flow",
-        "label": "由言行判断愿望",
+        "label": "由外在言行判断愿望",
         "nodes": [
           {
             "text": "别人的言行",
@@ -1732,7 +1771,7 @@
             "text": "据此判断"
           }
         ],
-        "caption": "不是直接读取他人的内心。"
+        "caption": "凭外在神态或举动做出的观察描述。"
       },
       "grammar:desire:tai": {
         "kind": "roles",
@@ -1755,7 +1794,7 @@
             "dashed": true
           }
         ],
-        "caption": "愿望不代表行动已实现；也可询问听者的愿望。"
+        "caption": "愿望和动作主体均为同一人，也可在问句中询问平辈听者。"
       },
       "grammar:desire:te_hoshii": {
         "kind": "roles",
@@ -1788,7 +1827,7 @@
             "dashed": true
           }
         ],
-        "caption": "不同于我自己想说的話したい；直接对上级使用须注意语气。"
+        "caption": "愿望由“我”持有，实际执行动作的则是另一主体。"
       },
       "grammar:ease:yasui_nikui": {
         "kind": "contrast",
@@ -1805,7 +1844,7 @@
             "text_role": "study"
           }
         ],
-        "caption": "易发生或心理上不好做也是常见读法，不全是技能水平。"
+        "caption": "接在同一动词连用形后，构成一对相反的难易属性。"
       },
       "grammar:embedded_question:ka": {
         "kind": "composition",
@@ -1822,7 +1861,7 @@
             "text_role": "study"
           }
         ],
-        "caption": "内部用普通形，不保留独立提问的ですか。"
+        "caption": "问句变为句中内容块，整句句末是陈述还是提问由外层主句决定。"
       },
       "grammar:embedded_question:ka_douka": {
         "kind": "branch",
@@ -1856,7 +1895,7 @@
             "text": "可能二"
           }
         ],
-        "caption": "疑问词问题如いつ来るか不需要どうか。"
+        "caption": "「どうか」本身就代表“还是不……”的另一半选项。"
       },
       "grammar:evidence:mitai": {
         "kind": "flow",
@@ -1864,7 +1903,7 @@
         "nodes": [
           {
             "text": "可见的线索",
-            "detail": "尚未直接确定"
+            "detail": "房间熄灯无声"
           },
           {
             "text": "寝たみたいだ",
@@ -1880,7 +1919,7 @@
             "dashed": true
           }
         ],
-        "caption": "「食べてみたい」是“想试吃”，属于另一结构。"
+        "caption": "用于日常会话；正式报告与书面论文应改用「ようだ」。"
       },
       "grammar:evidence:rashii": {
         "kind": "flow",
@@ -1913,7 +1952,7 @@
             "dashed": true
           }
         ],
-        "caption": "不必是谣言，也不表示已经亲自证实。"
+        "caption": "常与「〜によると」「うわさでは」同现，表明依据来自外部信息而非亲身确证。"
       },
       "grammar:evidence:sou_appearance": {
         "kind": "timeline",
@@ -1938,9 +1977,9 @@
         },
         "axis": [
           "看征兆",
-          "可能发生"
+          "即将发生"
         ],
-        "caption": "图示动词征兆用法；降るそうだ则是听说会下雨。"
+        "caption": "图示动词ます词干＋そうだ的征兆用法：观察当下迹象，判断动作眼看要发生。"
       },
       "grammar:evidence:sou_hearsay": {
         "kind": "roles",
@@ -1971,7 +2010,7 @@
             "text": "转述"
           }
         ],
-        "caption": "转述不等于亲自证实；保留来源信息。"
+        "caption": "常与句首「〜によると」（据…）或「〜の話では」（听…说）搭配标明出处。"
       },
       "grammar:evidence:you": {
         "kind": "flow",
@@ -1982,8 +2021,9 @@
             "detail": "观察到的线索"
           },
           {
-            "text": "人已出门",
-            "detail": "出かけたようだ"
+            "text": "出かけたようだ",
+            "detail": "推断人已出门",
+            "text_role": "study"
           }
         ],
         "edges": [
@@ -1994,7 +2034,7 @@
             "dashed": true
           }
         ],
-        "caption": "推断不同于直接确证；图示判断用法。"
+        "caption": "并非亲眼目睹出门，而是综合现场证据作出的委婉推理。"
       },
       "grammar:exam:ageku": {
         "kind": "timeline",
@@ -2021,11 +2061,11 @@
           "反复／艰难过程",
           "不良结果"
         ],
-        "caption": "过程长度只是示意，不代表固定时长。"
+        "caption": "图示漫长折腾后落得遗憾收场，具体时长由语境决定。"
       },
       "grammar:exam:amari": {
         "kind": "flow",
-        "label": "过强的状态引出结果",
+        "label": "过强的状态引出失控结果",
         "nodes": [
           {
             "text": "紧张过度",
@@ -2033,7 +2073,7 @@
           },
           {
             "text": "说错名字",
-            "detail": "难以控制的结果"
+            "detail": "不由自主的结果"
           }
         ],
         "edges": [
@@ -2043,7 +2083,7 @@
             "text": "导致"
           }
         ],
-        "caption": "情绪也可为喜悦；与あまり～ない分开。"
+        "caption": "状态强烈到越过自控界限，自然引出后项结果。"
       },
       "grammar:exam:ba_hodo": {
         "kind": "timeline",
@@ -2076,7 +2116,7 @@
           "少",
           "多"
         ],
-        "caption": "图示读得越多越理解；后项也可能越来越不理想。"
+        "caption": "两条轨道随程度连续联动，并非单次触发的普通条件。"
       },
       "grammar:exam:bakari_ni": {
         "kind": "flow",
@@ -2098,7 +2138,7 @@
             "text": "ばかりに"
           }
         ],
-        "caption": "图示说话者的遗憾归因，不是中性原因罗列。"
+        "caption": "例：「確認しなかったばかりに、間違えた。」——把令人遗憾的后果归因于单一失误或条件。"
       },
       "grammar:exam:dake_atte": {
         "kind": "contrast",
@@ -2115,11 +2155,11 @@
             "text_role": "study"
           }
         ],
-        "caption": "不愧如此，通常含赞赏，不同于不符合预期的にしては。"
+        "caption": "资历或头衔带来的高期待在现实中得到印证。"
       },
       "grammar:exam:dake_ni": {
         "kind": "flow",
-        "label": "前项让感受格外强烈",
+        "label": "前项分量放大后项感受",
         "nodes": [
           {
             "text": "期待很高",
@@ -2137,7 +2177,7 @@
             "text": "因此更强烈"
           }
         ],
-        "caption": "图示负面感受；也可引出格外高兴等正面结果。"
+        "caption": "前项铺垫越重，后项的情绪或结果就越被成倍放大。"
       },
       "grammar:exam:degree_hodo": {
         "kind": "scale",
@@ -2156,7 +2196,7 @@
           "程度低",
           "程度高"
         ],
-        "caption": "标尺可为夸张，不能据图断定眼泪真的流出。"
+        "caption": "借夸张事例作程度标尺，未必真的流下了眼泪。"
       },
       "grammar:exam:dokorodewa": {
         "kind": "branch",
@@ -2188,7 +2228,7 @@
             "dashed": true
           }
         ],
-        "caption": "「勉強どころではない」不是单纯没有学习能力。"
+        "caption": "因客观紧迫处境而顾不上，并非单纯缺乏学习能力。"
       },
       "grammar:exam:dokoroka": {
         "kind": "contrast",
@@ -2203,7 +2243,7 @@
             "detail": "实际程度大得多"
           }
         ],
-        "caption": "也可完全反转，如“不凉反热”；需看上下文。"
+        "caption": "前项远远不足以概括实情，也可用于完全相反的结果。"
       },
       "grammar:exam:hanmen": {
         "kind": "branch",
@@ -2234,7 +2274,7 @@
             "text": "另一面"
           }
         ],
-        "caption": "两个侧面可以同时成立。"
+        "caption": "前后相反的两个侧面同时归属于同一评价对象。"
       },
       "grammar:exam:ippou_de": {
         "kind": "contrast",
@@ -2249,7 +2289,7 @@
             "detail": "增加"
           }
         ],
-        "caption": "一方で可以对照不同对象，也可描述同一人的不同活动。"
+        "caption": "可对照两个不同主体的走向，范围比仅限同一主体的「反面」更广。"
       },
       "grammar:exam:kagiri": {
         "kind": "space",
@@ -2265,22 +2305,23 @@
           }
         ],
         "relation": "inside",
-        "caption": "范围外是否有错尚未判断；图中区域是知识范围。"
+        "caption": "只对已核实圈内的情况作判断，圈外留白不作保证。"
       },
       "grammar:exam:kanarazushimo": {
         "kind": "contrast",
         "label": "部分否定保留例外",
         "nodes": [
           {
-            "text": "所有都成立",
-            "detail": "被否定的过强判断"
+            "text": "所有情况都成立",
+            "detail": "被否定的绝对概括"
           },
           {
-            "text": "可能有例外",
-            "detail": "必ずしも～ない"
+            "text": "存在例外情况",
+            "detail": "必ずしも〜ない"
           }
         ],
-        "caption": "不一定全都如此，不等于所有都不成立。"
+        "focus": 1,
+        "caption": "只否定“百分之百全都如此”，不等于断言全部不成立。"
       },
       "grammar:exam:kara_toitte": {
         "kind": "branch",
@@ -2312,7 +2353,7 @@
             "text": "保留判断"
           }
         ],
-        "caption": "并不否认便宜，也不说永远不能买。"
+        "caption": "承认前项事实，但切断“仅凭这一点就必然后项”的草率推论。"
       },
       "grammar:exam:koto_advice": {
         "kind": "flow",
@@ -2320,21 +2361,21 @@
         "nodes": [
           {
             "text": "提高发音",
-            "detail": "目标"
+            "detail": "前提目标"
           },
           {
             "text": "每天朗读",
-            "detail": "每天做的办法"
+            "detail": "核心对策"
           }
         ],
         "edges": [
           {
             "from": 0,
             "to": 1,
-            "text": "ことだ：建议"
+            "text": "ことだ：要领"
           }
         ],
-        "caption": "箭头是目标与建议的关系；使用时注意指导口吻。"
+        "caption": "围绕特定目标指明最有效的一项具体做法。"
       },
       "grammar:exam:koto_kara": {
         "kind": "flow",
@@ -2356,7 +2397,7 @@
             "text": "ことから"
           }
         ],
-        "caption": "也可说明命名或结果的依据，不只是时间先后。"
+        "caption": "例：「足跡があることから、人が入ったと分かった。」——由可观察的事实推出判断。"
       },
       "grammar:exam:mono_nara": {
         "kind": "branch",
@@ -2391,7 +2432,7 @@
             "dashed": true
           }
         ],
-        "caption": "图示愿望，不等于已有可执行的计划。"
+        "caption": "常前后重复同一动词，暗含“现实中几乎办不到”的感叹。"
       },
       "grammar:exam:nai_kagiri": {
         "kind": "timeline",
@@ -2419,7 +2460,7 @@
           "当前条件",
           "可能改变"
         ],
-        "caption": "消息来后怎么办，句子本身未必规定。"
+        "caption": "在边界事件发生前状态一直延续；发生后未必保证结果必然相反。"
       },
       "grammar:exam:nai_kotoniwa": {
         "kind": "branch",
@@ -2442,7 +2483,7 @@
             "dashed": true
           }
         ],
-        "caption": "看过是必要条件，不保证其他条件都已经满足。"
+        "caption": "前项是迈出下一步的必要门槛，门槛未过则后项停摆。"
       },
       "grammar:exam:ni_atatte": {
         "kind": "timeline",
@@ -2468,7 +2509,7 @@
           "准备着手",
           "开始"
         ],
-        "caption": "图示典型的着手场景；不是任何小动作都需郑重表达。"
+        "caption": "聚焦重大事项启动前的筹备与致辞阶段，日常琐事不套用此郑重表达。"
       },
       "grammar:exam:ni_hikikae": {
         "kind": "contrast",
@@ -2483,7 +2524,7 @@
             "detail": "弟は活発だ"
           }
         ],
-        "caption": "静かな兄に引き換え、弟は活発だ。用「に引き換え」突出两者的反差。"
+        "caption": "例：「静かな兄にひきかえ、弟は活発だ」——把两方反差鲜明摆上台面。"
       },
       "grammar:exam:ni_kakete": {
         "kind": "space",
@@ -2500,7 +2541,7 @@
           }
         ],
         "relation": "inside",
-        "caption": "这是能力领域，不是火曜から木曜にかけて的时间范围。"
+        "caption": "聚焦特定技艺圈，突出在该领域出类拔萃。"
       },
       "grammar:exam:ni_kawari": {
         "kind": "roles",
@@ -2508,22 +2549,22 @@
         "nodes": [
           {
             "text": "原担当者",
-            "detail": "不再承担本次角色"
+            "detail": "退出本次角色"
           },
           {
             "text": "新担当者",
-            "detail": "接替承担"
+            "detail": "接替上阵"
           },
           {
             "text": "同一工作",
-            "detail": "角色任务"
+            "detail": "职责与功能"
           }
         ],
         "edges": [
           {
             "from": 0,
             "to": 2,
-            "text": "原来",
+            "text": "原先",
             "dashed": true
           },
           {
@@ -2533,7 +2574,7 @@
           }
         ],
         "focus": 1,
-        "caption": "是角色替代，不是两人交换报酬条件。"
+        "caption": "聚焦岗位职责或主流工具的接替，原对象本身并未变形。"
       },
       "grammar:exam:ni_kuwaete": {
         "kind": "composition",
@@ -2541,14 +2582,14 @@
         "nodes": [
           {
             "text": "学费",
-            "detail": "原有费用"
+            "detail": "原有项目"
           },
           {
             "text": "教材费",
-            "detail": "追加费用"
+            "detail": "追加项目"
           }
         ],
-        "caption": "「授業料に加えて、教材費も必要だ」：是叠加，不是因果。"
+        "caption": "前后两项通常同为正面优势，或同为负面负担与开销。"
       },
       "grammar:exam:ni_oujite": {
         "kind": "branch",
@@ -2556,7 +2597,7 @@
         "nodes": [
           {
             "text": "听者的需要",
-            "detail": "按实际条件选择"
+            "detail": "按实际条件区分"
           },
           {
             "text": "初学者",
@@ -2579,7 +2620,7 @@
             "text": "条件二"
           }
         ],
-        "caption": "图示适配关系，不把人群固定为能力标签。"
+        "caption": "同一事项随前项条件分出不同处理方式，重在主动适配。"
       },
       "grammar:exam:ni_saishite": {
         "kind": "timeline",
@@ -2606,14 +2647,14 @@
           "text": "毕业"
         },
         "axis": [
-          "相关时期",
-          "相关时期"
+          "临近节点",
+          "事项当口"
         ],
-        "caption": "区间只示意相关时机，不规定致谢必须在毕业之前或之后。"
+        "caption": "区间示意围绕该重大事项的正式时机，不硬性限定在动作之前或之后。"
       },
       "grammar:exam:ni_sakidatte": {
         "kind": "timeline",
-        "label": "主要活动之前先做",
+        "label": "主要活动之前先做铺垫",
         "nodes": [
           {
             "at": 0.2,
@@ -2621,14 +2662,14 @@
           },
           {
             "at": 0.82,
-            "text": "再开会议"
+            "text": "正式开会"
           }
         ],
         "axis": [
-          "先行事项",
-          "主要活动"
+          "先行铺垫",
+          "主体活动"
         ],
-        "caption": "「会議に先立って、資料を配る」：时间顺序清楚，时长不固定。"
+        "caption": "先行事项围绕后项大事展开，两者之间的间隔时长不固定。"
       },
       "grammar:exam:ni_shitewa": {
         "kind": "contrast",
@@ -2645,7 +2686,7 @@
             "text_role": "study"
           }
         ],
-        "caption": "「初心者にしては上手だ」；也可表示低于预期的落差。"
+        "caption": "既可好于预期，也可差于预期（如「長く住んだにしては話せない」）。"
       },
       "grammar:exam:ni_sotte": {
         "kind": "route",
@@ -2653,18 +2694,18 @@
         "nodes": [
           {
             "text": "计划起点",
-            "detail": "已有方针"
+            "detail": "既定方针"
           },
           {
             "text": "执行步骤",
-            "detail": "按方针展开"
+            "detail": "按脉络展开"
           },
           {
-            "text": "计划方向",
-            "detail": "保持一致"
+            "text": "目标方向",
+            "detail": "不偏离轨道"
           }
         ],
-        "caption": "图中的路线是抽象比喻，不是沿河走的空间义项。"
+        "caption": "把方针或意愿视作路线，每一步都贴着原有方向走。"
       },
       "grammar:exam:nominarazu": {
         "kind": "composition",
@@ -2679,7 +2720,7 @@
             "detail": "也包含"
           }
         ],
-        "caption": "「市民のみならず、観光客にも人気だ」：范围增加，不是只有市民。"
+        "caption": "在原有群体或方面之外，把适用范围进一步扩大到后项。"
       },
       "grammar:exam:sae_ba": {
         "kind": "branch",
@@ -2701,7 +2742,7 @@
             "text": "さえあれば"
           }
         ],
-        "caption": "是说话者的足够条件判断，不保证现实中的其他条件都已考虑。"
+        "caption": "把复杂现实简化为说话人眼中最核心的一项条件。"
       },
       "grammar:exam:sai": {
         "kind": "timeline",
@@ -2728,10 +2769,10 @@
           "text": "使用时"
         },
         "axis": [
-          "相关时期",
-          "相关时期"
+          "事务筹备",
+          "办理与收尾"
         ],
-        "caption": "利用する際に可关联使用前后的注意事项；提出した際也可回顾过去，不能固定译成之前。"
+        "caption": "以某项正式事务为时间基准，具体指事前、当下还是事后由前接词形与上下文决定。"
       },
       "grammar:exam:saichuu": {
         "kind": "timeline",
@@ -2868,7 +2909,7 @@
           "前项完成",
           "紧接的安排"
         ],
-        "caption": "分开画是为看清次序，不表示实际要等待一段时间。"
+        "caption": "例：「結果が分かり次第、お知らせします。」——前项一落实便紧接执行预定安排。"
       },
       "grammar:exam:sue_ni": {
         "kind": "timeline",
@@ -2894,7 +2935,7 @@
           "过程",
           "最终结果"
         ],
-        "caption": "结果可好可坏；あげく更突出不理想的结果。"
+        "caption": "例：「家族と話し合った末に、引っ越しを決めた。」——突出结论经历充分过程才得出。"
       },
       "grammar:exam:ta_tokorode": {
         "kind": "branch",
@@ -2926,7 +2967,7 @@
             "text": "仍然"
           }
         ],
-        "caption": "た形在此不说明已经去过。"
+        "caption": "借「た」形虚拟动作已完成，并不代表实际已经去过。"
       },
       "grammar:exam:ta_totan": {
         "kind": "timeline",
@@ -2945,7 +2986,7 @@
           "前项完成",
           "几乎立刻"
         ],
-        "caption": "图上间隔只用于排版；后项通常不是预定的命令或计划。"
+        "caption": "例：「ドアを開けたとたん、風が吹き込んだ。」——前后两幕几乎零时差衔接。"
       },
       "grammar:exam:te_hajimete": {
         "kind": "timeline",
@@ -2975,7 +3016,7 @@
           "经历前",
           "经历后"
         ],
-        "caption": "强调经历带来的认识，不只是“第一次住”。"
+        "caption": "以实际居住为分水岭：经历前尚未体会，经历后才真正明白。"
       },
       "grammar:exam:te_irai": {
         "kind": "timeline",
@@ -3005,7 +3046,7 @@
           "过去起点",
           "持续至今"
         ],
-        "caption": "后项需要状态或习惯的持续性，不只是两件事先后发生。"
+        "caption": "例：「卒業して以来、この町で働いている。」——从过去起点一直持续至今。"
       },
       "grammar:exam:te_kara_denaito": {
         "kind": "timeline",
@@ -3026,7 +3067,7 @@
           "必要前提",
           "后续操作"
         ],
-        "caption": "未确认就不能开始；确认后也未必所有条件都足够。"
+        "caption": "例：「確認してからでないと、始められない。」——前项是不可跳过的必要前提。"
       },
       "grammar:exam:to_shitara": {
         "kind": "branch",
@@ -3049,7 +3090,7 @@
             "dashed": true
           }
         ],
-        "caption": "虚线表示假设，不是已经证实的消息。"
+        "caption": "前提既可以是纯虚拟设想，也可以是尚未证实的线索。"
       },
       "grammar:exam:toiu_kotoda_conclusion": {
         "kind": "flow",
@@ -3057,11 +3098,11 @@
         "nodes": [
           {
             "text": "五人中四人赞成",
-            "detail": "前面事实"
+            "detail": "已知事实"
           },
           {
             "text": "大多数赞成",
-            "detail": "换言概括"
+            "detail": "挑明结论"
           }
         ],
         "edges": [
@@ -3071,7 +3112,7 @@
             "text": "つまり"
           }
         ],
-        "caption": "这是概括或推导，不是另有来源证实。"
+        "caption": "基于已知事实直接折算或换言，不依赖第三方传话。"
       },
       "grammar:exam:toiu_kotoda_hearsay": {
         "kind": "roles",
@@ -3087,7 +3128,7 @@
           },
           {
             "text": "听者",
-            "detail": "得到信息"
+            "detail": "接收信息"
           }
         ],
         "edges": [
@@ -3099,10 +3140,10 @@
           {
             "from": 1,
             "to": 2,
-            "text": "转述"
+            "text": "客观转达"
           }
         ],
-        "caption": "来源语境区分传闻与推导；转述不等于亲自核实。"
+        "caption": "说话者只负责把消息传递过来，并不担保自己亲眼核实过。"
       },
       "grammar:exam:toiu_yori": {
         "kind": "flow",
@@ -3126,7 +3167,7 @@
             "text": "というより"
           }
         ],
-        "caption": "未必完全否定前项，不是普通数量比较。"
+        "caption": "不否认安静，但指出用“冷清”形容更准确。"
       },
       "grammar:exam:towa_kagiranai": {
         "kind": "branch",
@@ -3134,15 +3175,15 @@
         "nodes": [
           {
             "text": "价格高",
-            "detail": "已知条件"
+            "detail": "已知前提"
           },
           {
             "text": "质量好",
-            "detail": "可能如此"
+            "detail": "有时成立"
           },
           {
-            "text": "未必好",
-            "detail": "仍保留例外"
+            "text": "质量一般",
+            "detail": "也有反例"
           }
         ],
         "edges": [
@@ -3159,7 +3200,7 @@
             "dashed": true
           }
         ],
-        "caption": "不一定好并不是断定一定不好。"
+        "caption": "部分否定：承认有时成立，但否定百分之百必然如此。"
       },
       "grammar:exam:ue_ni": {
         "kind": "composition",
@@ -3176,7 +3217,7 @@
             "text_role": "study"
           }
         ],
-        "caption": "「安い上に丈夫だ」是评价叠加，不表示空间上方或动作先后。"
+        "caption": "既可叠加多重优点，也可叠加多重不利因素（如「遠い上に不便だ」）。"
       },
       "grammar:exam:wa_mochiron": {
         "kind": "composition",
@@ -3191,7 +3232,7 @@
             "detail": "也受欢迎"
           }
         ],
-        "caption": "「子供はもちろん、大人にも人気だ」增加共享的当然预期。"
+        "caption": "先以大家都觉得理所当然的一项为起点，再追加后项。"
       },
       "grammar:exam:wari_ni": {
         "kind": "contrast",
@@ -3206,7 +3247,7 @@
             "detail": "好于预期"
           }
         ],
-        "caption": "「安いわりに丈夫だ」；也可以差于预期，不固定是赞赏。"
+        "caption": "既可超出预期，也可低于预期（如「練習したわりに上達しない」）。"
       },
       "grammar:exam:wo_hajime": {
         "kind": "space",
@@ -3224,7 +3265,7 @@
           }
         ],
         "relation": "inside",
-        "caption": "「先生をはじめ」不是时间上的开始动作。"
+        "caption": "代表项包含在后方大群体之内，并非只有该成员。"
       },
       "grammar:exam:wo_megutte": {
         "kind": "roles",
@@ -3256,7 +3297,7 @@
           }
         ],
         "focus": 0,
-        "caption": "突出围绕议题的活动，不替换所有普通について。"
+        "caption": "多方立场或行动共同指向中心争点，非单人单向介绍。"
       },
       "grammar:exam:wo_motoni": {
         "kind": "flow",
@@ -3264,18 +3305,18 @@
         "nodes": [
           {
             "text": "资料／经历",
-            "detail": "原材料"
+            "detail": "原始素材"
           },
           {
             "text": "加工创作",
-            "detail": "选择、组织、调整"
+            "detail": "筛选、组织、改编"
           },
           {
             "text": "新作品",
-            "detail": "形成结果"
+            "detail": "产出成果"
           }
         ],
-        "caption": "以材料为基础，不保证成品完全照搬原材料。"
+        "caption": "重点是从原材料提炼生成新成果。"
       },
       "grammar:exam:wo_towazu": {
         "kind": "branch",
@@ -3307,7 +3348,7 @@
           }
         ],
         "focus": 0,
-        "caption": "「経験の有無を問わず」不是真的不向人提问。"
+        "caption": "无论落入哪一侧条件，后项规定或事实均同等适用。"
       },
       "grammar:exception:ni_kagitte": {
         "kind": "timeline",
@@ -3333,38 +3374,39 @@
           "特殊时机",
           "不如意情况"
         ],
-        "caption": "图示时机用法；资格限制和人物信任义项另辨。"
+        "caption": "专门挑在最不凑巧的节点发生事与愿违的状况。"
       },
       "grammar:existence:aru_iru": {
         "kind": "branch",
-        "label": "按典型存在对象分流",
+        "label": "按存在主体分流",
         "nodes": [
           {
-            "text": "有什么存在",
-            "detail": "判断对象"
+            "text": "存在主体"
           },
           {
-            "text": "机／树",
-            "detail": "通常用ある"
+            "text": "本／木／予定",
+            "detail": "ある・あります",
+            "text_role": "study"
           },
           {
-            "text": "人／猫",
-            "detail": "通常用いる"
+            "text": "人／猫／友達",
+            "detail": "いる・います",
+            "text_role": "study"
           }
         ],
         "edges": [
           {
             "from": 0,
             "to": 1,
-            "text": "物品／植物"
+            "text": "物品・植物"
           },
           {
             "from": 0,
             "to": 2,
-            "text": "自主活动主体"
+            "text": "人・动物"
           }
         ],
-        "caption": "个别情境取决于如何看待主体，不是只按有没有生命分类。"
+        "caption": "机器人、拟人角色等视语境是否当作自主活动者而定。"
       },
       "grammar:expectation:hazu": {
         "kind": "flow",
@@ -3372,11 +3414,12 @@
         "nodes": [
           {
             "text": "营业时间未结束",
-            "detail": "已知依据"
+            "detail": "已知客观依据"
           },
           {
-            "text": "店应该开着",
-            "detail": "開いているはずだ"
+            "text": "開いているはずだ",
+            "detail": "推算店应当开着",
+            "text_role": "study"
           }
         ],
         "edges": [
@@ -3387,7 +3430,7 @@
             "dashed": true
           }
         ],
-        "caption": "这是预期，不是道德义务；事实可能不符。"
+        "caption": "若到场发现意外关门，可用过去形「開いているはずだった」表预期与现实不符。"
       },
       "grammar:experience:ta_koto": {
         "kind": "timeline",
@@ -3412,7 +3455,7 @@
           "过去经历",
           "现在"
         ],
-        "caption": "不着重某个确切日期，位置不表示固定多久以前。"
+        "caption": "站在说话当下回望过去是否留有这项体验。"
       },
       "grammar:explanation:n_da": {
         "kind": "flow",
@@ -3434,7 +3477,7 @@
             "text": "解释背景"
           }
         ],
-        "caption": "不是每句都加んです；解释需与上下文相连。"
+        "caption": "借「んです」把“头疼”与眼前情境挂钩，起到解释缘由的作用。"
       },
       "grammar:explanation:wake": {
         "kind": "flow",
@@ -3442,21 +3485,22 @@
         "nodes": [
           {
             "text": "住过三年",
-            "detail": "听到的依据"
+            "detail": "刚获知的依据"
           },
           {
-            "text": "难怪很熟悉",
-            "detail": "詳しいわけだ"
+            "text": "詳しいわけだ",
+            "detail": "难怪很熟悉",
+            "text_role": "study"
           }
         ],
         "edges": [
           {
             "from": 0,
             "to": 1,
-            "text": "理解原因"
+            "text": "顺理成章"
           }
         ],
-        "caption": "重点是解释性的领会，不给所有因果句机械加わけだ。"
+        "caption": "「わけ」原意为条理、缘由，表明眼前结果与前提在情理上完全吻合。"
       },
       "grammar:explanation:wakedehanai": {
         "kind": "contrast",
@@ -3471,7 +3515,8 @@
             "detail": "仍可能明白部分"
           }
         ],
-        "caption": "「全部分かるわけではない」不能直接等同完全不懂。"
+        "focus": 1,
+        "caption": "「全部分かるわけではない」否定的是“全部”，不能直接等同完全不懂。"
       },
       "grammar:focus:bakari": {
         "kind": "composition",
@@ -3490,7 +3535,7 @@
             "detail": "晚饭后"
           }
         ],
-        "caption": "「甘い物ばかり食べる」形容净吃甜食。"
+        "caption": "放眼望去全是同类选择，给人明显偏向一头的印象。"
       },
       "grammar:focus:dake": {
         "kind": "space",
@@ -3507,22 +3552,24 @@
           }
         ],
         "relation": "inside",
-        "caption": "图示肯定谓语；だけ接否定时还需判断否定范围。"
+        "caption": "把成立的对象圈定在「水」这一项之内。"
       },
       "grammar:focus:dake_denaku": {
         "kind": "composition",
-        "label": "前项之外再加后项",
+        "label": "前项成立并叠加后项",
         "nodes": [
           {
-            "text": "英语",
-            "detail": "会说"
+            "text": "英語",
+            "detail": "原本就会",
+            "text_role": "study"
           },
           {
-            "text": "日语",
-            "detail": "也会说"
+            "text": "中国語も",
+            "detail": "进一步叠加",
+            "text_role": "study"
           }
         ],
-        "caption": "「英語だけでなく、日本語も話せる」：追加而非否定英语。"
+        "caption": "前项与后项同时成立，范围在原有基础上向外扩展。"
       },
       "grammar:focus:koso": {
         "kind": "timeline",
@@ -3551,7 +3598,7 @@
           "较早",
           "较晚"
         ],
-        "caption": "图示强调时机；こそ也可强调对象或原因。"
+        "caption": "从众多时点中锁定「今」加以凸显；同样可用于锁定人物、事物或原因。"
       },
       "grammar:focus:sae": {
         "kind": "scale",
@@ -3572,23 +3619,24 @@
           "期待高"
         ],
         "focus": 1,
-        "caption": "「先生さえ知らない」由意外的极端例暗示其他人；不是最低条件さえ～ば。"
+        "caption": "举出最该知晓的「先生」作极端例，言外之意是普通人更不可能知道。"
       },
       "grammar:focus:shika": {
         "kind": "contrast",
-        "label": "排除其他，保留这一项",
+        "label": "保留唯一项，排除其余一切",
         "nodes": [
           {
-            "text": "一つ",
-            "detail": "确实有的数量",
+            "text": "千円",
+            "detail": "唯一存在的一项",
             "text_role": "study"
           },
           {
-            "text": "其他数量",
-            "detail": "除此之外没有"
+            "text": "其余金额",
+            "detail": "用否定全部排除"
           }
         ],
-        "caption": "「一つしかない」整体是只有一个，不是一个也没有。"
+        "focus": 0,
+        "caption": "肯定前项存在，句尾的否定专门用来排除前项之外的所有选项。"
       },
       "grammar:frequency:koto_ga_aru": {
         "kind": "timeline",
@@ -3616,28 +3664,51 @@
           "另一次"
         ],
         "focus": 1,
-        "caption": "只示意有时迟到，不提供实际频率；たことがある则谈经历。"
+        "caption": "示意在多次日常情形中零星出现。"
+      },
+      "grammar:command:imperative": {
+        "kind": "flow",
+        "label": "五段与一段的命令形词尾变化",
+        "nodes": [
+          {
+            "text": "急ぐ／帰る／見る",
+            "detail": "辞书形（原形）",
+            "text_role": "study"
+          },
+          {
+            "text": "急げ／帰れ／見ろ",
+            "detail": "命令形",
+            "text_role": "study"
+          }
+        ],
+        "edges": [
+          {
+            "from": 0,
+            "to": 1,
+            "text": "五段变え段／一段る→ろ"
+          }
+        ],
+        "caption": "「帰る」虽以「る」结尾但属五段变「帰れ」，勿与一段「見る→見ろ」混淆。"
       }
     },
     "TEXT_ONLY": {
-      "grammar:assertion:ni_hokanaranai": "重点是强断定与程度限制的语气差别，短对照比额外图形更准确。",
-      "grammar:command:imperative": "动词变形已有按词类的短表；语气与使用场合不能靠命令箭头充分表达。",
-      "grammar:compulsion:zuniwa_irarenai": "重点是内心冲动难以抑制，与客观被迫不同；保留短接续和情境对照更清楚。",
-      "grammar:concession:towaie": "承认后加限制的逻辑已有短流程；不额外画图以免重复同一组文字。",
-      "grammar:constraint:wakeniwa": "责任约束与能力不足需要语境辨义，保留双重否定的短对照更准确。",
-      "grammar:contrast:kedo": "转折与话题铺垫需要看后文；同一固定图形反而容易把所有けど误教成对立。",
-      "grammar:difficulty:kaneru": "难以照办的心理或条件限制不宜画成单纯能力刻度，保持情境对照。",
+      "grammar:assertion:ni_hokanaranai": "重点是强断定语气、动词禁直结规则及与「にすぎない」的反方向对照，文字结构表比图形更准确。",
+      "grammar:compulsion:zuniwa_irarenai": "重点是特殊否定词形与“内在冲动vs外在被迫”的语义边界，对照表比框图更清楚。",
+      "grammar:concession:towaie": "让步修正的语用逻辑与名・な形容词去「だ」接续规则用分项对照呈现最清晰，无需额外框图。",
+      "grammar:constraint:wakeniwa": "道义立场约束与客观能力不足需靠具体语境与双重否定结构区分，文字对照更清晰。",
+      "grammar:contrast:kedo": "转折与话题铺垫需要看后文；同一固定图形反而容易把所有「けど／が」误教成对立。",
+      "grammar:difficulty:kaneru": "因立场与权限不便照办属于交际语体分寸，用典型商务拒绝句对照技能否定最直观。",
       "grammar:exam:advice_ni_kagiru": "这是主观强烈推荐，不宜用最高分图把个人建议画成客观最优。",
       "grammar:exam:koto_emotion": "感叹程度并非要求精确量值，避免用数字刻度把修辞误作事实。",
-      "grammar:exam:mono_dakara": "个人缘由与辩解色彩依赖对话，已有情境对照比单一因果图更充分。",
+      "grammar:exam:mono_dakara": "个人辩解因果句式：核心在于「名词＋な」特殊接续、礼貌与音变变体及禁接命令的边界，文字对照最清晰。",
       "grammar:exam:mono_emotion": "重点是对已知事实的感慨语气，不另画会重复原例子的图。",
       "grammar:exam:mono_ka": "反问实际表达拒绝或强否定，保留原句及意图对照可避免把它误教成真疑问。",
       "grammar:exam:nai_kotowanai": "双重否定表达保留的肯定，现有对照能避免把语言程度误画成概率数值。",
       "grammar:exam:ni_koshita": "最好更稳妥不等于必须，保留建议与义务的短对照，避免无依据的最优刻度。",
       "grammar:exam:ni_shitemo": "承认事实或假设后仍提出要求，简短情境对照比再次绘制抽象方框更有用。",
-      "grammar:expectation:hazu_negative": "强烈判断不可能与原先未预期需要完整否定范围，保留原句短对照。",
-      "grammar:explanation:wakeganai": "强烈不可能与限制推论的否定范围已有短对照，避免画成确定概率。",
-      "grammar:generalization:mono": "一般倾向并非无例外定律，保留具体事件与一般判断的短对照，避免图表夸大普遍性。"
+      "grammar:expectation:hazu_negative": "否定位置变化（はずがない／ないはずだ／はずではなかった）直接改变语义辖域，用三行短句对照最清晰。",
+      "grammar:explanation:wakeganai": "全盘否定可能与部分修正推论的核心差异在于否定辖域，用文字对照比刻度图更准确。",
+      "grammar:generalization:mono": "普遍倾向含说话人的经验体察而非绝对科学定律，保留常理与单次事件的文字对照更稳妥。"
     },
     "_STUDY_NODES": {
       "ability:koto_ga_dekiru": {
