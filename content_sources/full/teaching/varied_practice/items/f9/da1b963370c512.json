@@ -1,0 +1,617 @@
+{
+        "item_fingerprint": "6f8d7fc56f5514757f442c014e65f2725f4f5ab6a67d43296c06c6148c58b8f7",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "下列哪组词属于典型的“中日同素逆序词”（日语语素顺序与现代中文正好相反）？",
+              "choices": [
+                "日语「紹介（しょうかい）・平和（へいわ）」对应中文“介绍・和平”",
+                "日语「学校（がっこう）・図書館（としょかん）」对应中文“学校・图书馆”",
+                "日语「手紙（てがみ）・丈夫（じょうぶ）」对应中文“信件・结实”"
+              ],
+              "answer": "日语「紹介（しょうかい）・平和（へいわ）」对应中文“介绍・和平”",
+              "feedback": "近代汉日双字词存在一批语素逆序对应：「紹介（しょうかい）＝介绍」「平和（へいわ）＝和平」「制限（せいげん）＝限制」「段階（だんかい）＝阶段」「脅威（きょうい）＝威胁」。记忆时须连同假名读音整体绑定，防止受中文语序牵引写倒。\n假名输入时务必按日语整词读音打「しょうかい（紹介）・へいわ（平和）」；若受中文语序干扰倒打成「かいしょう」，在日语里会变成「解消（消除不安或误会）」等完全不同的词。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "contrast_discrimination",
+                "context_id": "opt_zhja_6_gm1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 18,
+                    "quote": "中日同素逆序词"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:style:desu_dearu",
+                  "grammar:zh_ja:partial_cognates"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "計画はまだ最初の段階ですから、駅の階段とは意味が全く違います。",
+              "task": "句中特意并置了「段階（だんかい）」与「階段（かいだん）」，中文母语者应当如何区分这两词？",
+              "answer": "日语「段階」对应中文抽象的“阶段／步骤”，而日语「階段」专指建筑物里上下楼的“楼梯／台阶”",
+              "choices": [
+                "日语「段階」对应中文抽象的“阶段／步骤”，而日语「階段」专指建筑物里上下楼的“楼梯／台阶”",
+                "两词在日语里完全同义，都可以既指“楼梯”又指“发展阶段”",
+                "日语「段階」指水泥楼梯，日语「階段」指工作进度的第一阶段",
+                "两词都是形容词，后面必须加「な」才能修饰动词"
+              ],
+              "feedback": "計画はまだ最初の段階ですから、駅の階段とは意味が全く違います。\n计划还处在最初的阶段，这和车站的楼梯意思完全不同。\n极易踩坑的双胞胎词：中文“现阶段、下一阶段”在日语里必须颠倒语素写成「今の段階・次の段階」；而原样照搬字序的日语词「階段（かいだん）」专指上下楼的实体“楼梯”！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:77fac1e0be76701e85a282dae380bd4b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "最初の段階"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1156800:いみ:jmdict:1156800:sense:1",
+                  "word:jmdict:1158880:ちがう:jmdict:1158880:sense:1",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1203090:かいだん:jmdict:1203090:sense:1",
+                  "word:jmdict:1252090:けいかく:jmdict:1252090:sense:1",
+                  "word:jmdict:1293990:さいしょ:jmdict:1293990:sense:1",
+                  "word:jmdict:1394800:まったく:jmdict:1394800:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "两词在日语里完全同义，都可以既指“楼梯”又指“发展阶段”": "绝不能混用！在日语里如果说「×今の階段では」（本想说“在现阶段”），日本人听起来会变成“在现在的楼梯上”！",
+                "日语「段階」指水泥楼梯，日语「階段」指工作进度的第一阶段": "正好记反了！这正是中日同素逆序＋假朋友的双重陷阱。",
+                "两词都是形容词，后面必须加「な」才能修饰动词": "「段階」和「階段」都是纯粹的名词。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "世界の平和を守り、荷物の重さを制限する規則を作りました。",
+              "task": "句中日语词汇「平和（へいわ）」与「制限（せいげん）」与现代中文相比有何共同构词特征？",
+              "answer": "均属中日同素逆序词：语素含义相通但字序与现代中文“和平”“限制”正好相反",
+              "choices": [
+                "均属中日同素逆序词：语素含义相通但字序与现代中文“和平”“限制”正好相反",
+                "词义与中文完全相反：「平和」意为战争，「制限」意为彻底放开",
+                "两个词在现代日语中都属于已经淘汰的古语，口语不能使用",
+                "两个词都只能作い形容词使用"
+              ],
+              "feedback": "世界の平和を守り、荷物の重さを制限する規則を作りました。\n守护世界和平，并制定了限制行李重量的规则。\n同素逆序三剑客一起记牢：「紹介（しょうかい）」对应“介绍”、「平和（へいわ）」对应“和平”、「制限（せいげん）」对应“限制”——写作与输入假名时切忌按中文母语顺序打反！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c1c2aa2c683d11916636c7f72f1f6bb7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 5,
+                    "quote": "世界の平和"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1195430:にもつ:jmdict:1195430:sense:1",
+                  "word:jmdict:1223021:きそく:jmdict:1223021:sense:1",
+                  "word:jmdict:1327120:まもる:jmdict:1327120:sense:1",
+                  "word:jmdict:1335750:おもい:jmdict:1335750:sense:1",
+                  "word:jmdict:1373860:せかい:jmdict:1373860:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "词义与中文完全相反：「平和」意为战争，「制限」意为彻底放开": "两词核心词义与中文“和平”“限制”一致，只是双字语素排列顺序相反。",
+                "两个词在现代日语中都属于已经淘汰的古语，口语不能使用": "「平和」「制限」（如「時間制限・速度制限」）都是现代日语极高频的常用词。",
+                "两个词都只能作い形容词使用": "「平和」是名词兼な形容词（平和な国），「制限」是名词兼サ变动词（制限する）。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "新しい選手の活躍に期待していますが、明日の旅行は本当に楽しみにしています。",
+              "task": "中文里两句常都译为“很期待……”，为什么日语前半句用「期待しています」、后半句却必须用「楽しみにしています」？",
+              "answer": "日语「期待する」偏重寄予厚望、盼望取得好成果；对即将到来的旅行聚会满心欢喜盼望须用「楽しみにする」",
+              "choices": [
+                "日语「期待する」偏重寄予厚望、盼望取得好成果；对即将到来的旅行聚会满心欢喜盼望须用「楽しみにする」",
+                "日语规定前半句只能用汉语词，后半句只能用和语词",
+                "「期待する」只能用于负面坏消息，「楽しみにする」用于正面好消息",
+                "两者其实完全可以互换，说「明日の旅行に期待しています」最地道亲切"
+              ],
+              "feedback": "新しい選手の活躍に期待していますが、明日の旅行は本当に楽しみにしています。\n我对新选手的活跃表现寄予厚望，同时也非常期待明天的旅行。\n消除中文“期待”一词多译负迁移：盼望某人拿出好表现、某政策见成效用正式词「〜に／を期待する」；日常盼望周末、旅行、和朋友见面一律用「〜を楽しみにしている」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d10209783347afe91842a5b7792b9d4b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 13,
+                    "quote": "活躍に期待して"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:contrast:kedo",
+                  "word:jmdict:1207250:たのしみ:jmdict:1207250:sense:2",
+                  "word:jmdict:1220570:きたい:jmdict:1220570:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1",
+                  "word:jmdict:1392250:せんしゅ:jmdict:1392250:sense:1",
+                  "word:jmdict:1553170:りょこう:jmdict:1553170:sense:1",
+                  "word:jmdict:1584660:あした:jmdict:1584660:sense:1",
+                  "word:jmdict:1611580:ほんとうに:jmdict:1611580:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "日语规定前半句只能用汉语词，后半句只能用和语词": "句子前后并没有词源强制分配规则，关键在于两词的语义重心与搭配语域不同。",
+                "「期待する」只能用于负面坏消息，「楽しみにする」用于正面好消息": "「期待する」同样用于正面期望（如期待新成果、期待年轻选手表现），绝非用于坏事。",
+                "两者其实完全可以互换，说「明日の旅行に期待しています」最地道亲切": "对朋友说“我很期待明天的约会／旅行”若用「期待しています」，听起来像上司对下属下达绩效考核指标一样生硬沉重！"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "表达“把朋友介绍给老师”（注意日语语素顺序）：\n先生に友達を（　）しました。",
+              "choices": [
+                "紹介",
+                "解消",
+                "招待"
+              ],
+              "answer": "紹介",
+              "feedback": "近代汉日双字词存在一批语素逆序对应：「紹介（しょうかい）＝介绍」「平和（へいわ）＝和平」「制限（せいげん）＝限制」「段階（だんかい）＝阶段」「脅威（きょうい）＝威胁」。记忆时须连同假名读音整体绑定，防止受中文语序牵引写倒。\n假名输入时务必按日语整词读音打「しょうかい（紹介）・へいわ（平和）」；若受中文语序干扰倒打成「かいしょう」，在日语里会变成「解消（消除不安或误会）」等完全不同的词。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "contextual_completion",
+                "context_id": "opt_zhja_6_gc1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 33,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:style:desu_dearu",
+                  "grammar:zh_ja:partial_cognates"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "映画を見た後で、クラスのみんなで短い（　）を書きました。",
+              "task": "表达“看完电影后，全班同学写了简短的观后感想”，最自然的日语词是哪一项？",
+              "answer": "感想",
+              "choices": [
+                "感想",
+                "階段",
+                "紹介",
+                "制限"
+              ],
+              "feedback": "映画を見た後で、クラスのみんなで短い感想を書きました。\n看完电影后，全班同学一起写了简短的观后感。\n日语「感想（かんそう）」不仅用于书面“读后感”，日常问朋友“吃完觉得怎么样／看完有什么感想？”也常直接问「感想はどうですか」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:11bfa837ad7dfc6040657f64541b0d85",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1203090:かいだん:jmdict:1203090:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1351430:しょうかい:jmdict:1351430:sense:1",
+                  "word:jmdict:1418620:みじかい:jmdict:1418620:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "階段": "是实体楼梯，不能搭配「書きました」。",
+                "紹介": "写完看后体会心得叫「感想（かんそう）を書く」（读书读后感叫「読書感想文」），「紹介」是向未看过的人推介内容。",
+                "制限": "指限制规定，不符合看完电影写心得的语境。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この道路は安全のため、車の走るスピードが（　）されています。",
+              "task": "表达“这条道路为了安全，汽车行驶速度受到限制”，注意中日语素顺序选出正确的一项。",
+              "answer": "制限",
+              "choices": [
+                "制限",
+                "階段",
+                "平和",
+                "感想"
+              ],
+              "feedback": "この道路は安全のため、車の走るスピードが制限されています。\n这条道路为了安全，限制了车辆行驶速度。\n中文“限制速度／时间限制”，日语语素逆序写作「スピードを制限する／時間制限（じかんせいげん）」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:7074d5df9d03641f5c46ec31a3ecbc76",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 23,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:purpose:tame",
+                  "word:jmdict:1153930:あんぜん:jmdict:1153930:sense:1",
+                  "word:jmdict:1203090:かいだん:jmdict:1203090:sense:1",
+                  "word:jmdict:1323080:くるま:jmdict:1323080:sense:1",
+                  "word:jmdict:1402540:はしる:jmdict:1402540:sense:1",
+                  "word:jmdict:1454290:どうろ:jmdict:1454290:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "階段": "指楼梯，不能与车速搭配。",
+                "平和": "指和平安宁，不能构成“车速被和平”的被动句。",
+                "感想": "指体会感想，与交通限速无关。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "戦争のない（　）な世界をみんなが願っています。",
+              "task": "填入两汉字（或三假名）逆序同源な形容词词干，表示“没有战争的和平世界”。",
+              "answer": "平和",
+              "choices": [],
+              "feedback": "戦争のない平和な世界をみんなが願っています。\n大家都祈愿一个没有战争的和平世界。\n注意两点：① 字序与中文相反，写作「平和（へいわ）」；② 修饰名词时按な形容词加「な」，说成「平和な世界」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:d1f8123dfe4ee9e05b4f9966cfebeb92",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:adjective:na",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1217950:ねがう:jmdict:1217950:sense:1",
+                  "word:jmdict:1373860:せかい:jmdict:1373860:sense:1",
+                  "word:jmdict:1390360:せんそう:jmdict:1390360:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "平和",
+                "へいわ"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "準備はまだ最初の（　）ですから、これから詳しく相談しましょう。",
+              "task": "填入两汉字（或四假名）逆序同源名词，表示“准备还处于最初的阶段”。",
+              "answer": "段階",
+              "choices": [],
+              "feedback": "準備はまだ最初の段階ですから、これから詳しく相談しましょう。\n准备工作目前还处于最初阶段，接下来我们详细商量吧。\n牢记口诀：爬楼梯是「階段（かいだん）」，分阶段是「段階（だんかい）」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:19bccba8a5b2cf9d38d486ceaa1a3a2b",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1293990:さいしょ:jmdict:1293990:sense:1",
+                  "word:jmdict:1341670:じゅんび:jmdict:1341670:sense:1",
+                  "word:jmdict:1351730:くわしい:jmdict:1351730:sense:1",
+                  "word:jmdict:1401210:そうだん:jmdict:1401210:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "段階",
+                "だんかい"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "请告诉我读完这本书的感想。",
+              "task": "按自然语序排成一句话。",
+              "answer": "この本を読んだ感想を教えてください。",
+              "choices": [
+                "この本を",
+                "読んだ",
+                "感想",
+                "を",
+                "教えてください。"
+              ],
+              "feedback": "この本を読んだ感想を教えてください。\n请告诉我读完这本书的感想。\n动词过去普通形「読んだ」直接修饰名词「感想」，自然地道。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:75145809dbf829dd02208428e3662c62",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 13,
+                    "quote": "请告诉我读完这本书的感想。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1236900:おしえる:jmdict:1236900:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "この本を読んだ感想を教えてください。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "我们对新社长的活跃表现寄予厚望（使用「〜に期待する」）。",
+              "task": "按自然语序排成一句话。",
+              "answer": "新しい社長の活躍に期待しています。",
+              "choices": [
+                "新しい",
+                "社長の",
+                "活躍に",
+                "期待して",
+                "います。"
+              ],
+              "feedback": "新しい社長の活躍に期待しています。\n我们对新社长的活跃表现寄予厚望。\n期望某人取得佳绩或发挥作用时，常用搭配为「人物／活躍に期待する」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:b201d7b55aa8db21775026edf5dca3ba",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 28,
+                    "quote": "我们对新社长的活跃表现寄予厚望（使用「〜に期待する」）。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:recipient",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1220570:きたい:jmdict:1220570:sense:1",
+                  "word:jmdict:1322920:しゃちょう:jmdict:1322920:sense:1",
+                  "word:jmdict:1361490:あたらしい:jmdict:1361490:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "新しい社長の活躍に期待しています。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            }
+          ],
+          "targeted_correction": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "来週の土曜日、久しぶりにあなたに会えるのをとても期待しています！",
+              "task": "和好朋友发消息说“好期待下周六久违地见到你呀！”，标出部分因直接套用中文“期待”而显得像上级考核下级般生硬不自然，请选出最地道亲切的一项。",
+              "answer": "来週の土曜日、久しぶりにあなたに会えるのをとても楽しみにしています！",
+              "choices": [
+                "来週の土曜日、久しぶりにあなたに会えるのをとても楽しみにしています！",
+                "来週の土曜日、久しぶりにあなたに会えるのをとても制限しています！",
+                "来週の土曜日、久しぶりにあなたに会えるのをとても紹介しています！",
+                "来週の土曜日、久しぶりにあなたに会えるのをとても感想しています！"
+              ],
+              "feedback": "来週の土曜日、久しぶりにあなたに会えるのをとても楽しみにしています！\n好期待下周六久违地见到你呀！\n社交口语必背金句：朋友聚会、周末出游、看演唱会等“满心欢喜盼着那天到来”，日语一律说「楽しみにしています」，绝不说生硬的「期待しています」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:05e60b0f4387296a943428ed8f2fbcab",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 32,
+                    "quote": "会えるのをとても期待しています！"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:nominalization:koto_no",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1207250:たのしみ:jmdict:1207250:sense:2",
+                  "word:jmdict:1220570:きたい:jmdict:1220570:sense:1",
+                  "word:jmdict:1223615:あなた:jmdict:1223615:sense:1",
+                  "word:jmdict:1227370:ひさしぶり:jmdict:1227370:sense:1",
+                  "word:jmdict:1351430:しょうかい:jmdict:1351430:sense:1",
+                  "word:jmdict:1445590:どようび:jmdict:1445590:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:reversed_and_formal"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "来週の土曜日、久しぶりにあなたに会えるのをとても制限しています！": "「制限する」意为“加以限制”，意思完全相反。",
+                "来週の土曜日、久しぶりにあなたに会えるのをとても紹介しています！": "「紹介する」意为“介绍”，语义不通。",
+                "来週の土曜日、久しぶりにあなたに会えるのをとても感想しています！": "「感想」是纯名词，不能加「する」作动词。"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "3f8b67e6fbec0085dfb3d3cc184fc4b3fd53f966367f3b91d0708984541fdce1": {
+            "background_glosses": [],
+            "option_notes": {
+              "日语「紹介（しょうかい）・平和（へいわ）」对应中文“介绍・和平”": "两字语素相同而排列顺序相反，必须按日语读音整体记忆防写倒。",
+              "日语「学校（がっこう）・図書館（としょかん）」对应中文“学校・图书馆”": "语素顺序与词义均一致，不属于逆序词。",
+              "日语「手紙（てがみ）・丈夫（じょうぶ）」对应中文“信件・结实”": "属于同形异义“假朋友”，而非同素逆序词。"
+            }
+          },
+          "c97c614be4ce89f80d2b297ad61c5e1c354c7d55fa396e0dadf6c06b5ad69047": {
+            "background_glosses": [],
+            "option_notes": {
+              "紹介": "日语“把人介绍给他人认识”写作「紹介（しょうかい）」，语素顺序与中文相反。",
+              "解消": "读作「かいしょう」（与「しょうかい」音节颠倒），意为消除压力或误会，不是“介绍”。",
+              "招待": "读作「しょうたい」，意为款待、邀请出席，不是引荐认识的“介绍”。"
+            }
+          },
+          "206d3bb8dcfcb3735d61f22c4b89019885d187451a0fcdace0fda6ed95e1cd82": {
+            "background_glosses": [],
+            "option_notes": {
+              "两词在日语里完全同义，都可以既指“楼梯”又指“发展阶段”": "绝不能混用！在日语里如果说「×今の階段では」（本想说“在现阶段”），日本人听起来会变成“在现在的楼梯上”！",
+              "日语「段階」指水泥楼梯，日语「階段」指工作进度的第一阶段": "正好记反了！这正是中日同素逆序＋假朋友的双重陷阱。",
+              "两词都是形容词，后面必须加「な」才能修饰动词": "「段階」和「階段」都是纯粹的名词。"
+            }
+          },
+          "9fcbac9b0c4421676a9a51530e9a5496f21f70dfe961e60134488d53c6086d46": {
+            "background_glosses": [],
+            "option_notes": {
+              "词义与中文完全相反：「平和」意为战争，「制限」意为彻底放开": "两词核心词义与中文“和平”“限制”一致，只是双字语素排列顺序相反。",
+              "两个词在现代日语中都属于已经淘汰的古语，口语不能使用": "「平和」「制限」（如「時間制限・速度制限」）都是现代日语极高频的常用词。",
+              "两个词都只能作い形容词使用": "「平和」是名词兼な形容词（平和な国），「制限」是名词兼サ变动词（制限する）。"
+            }
+          },
+          "86c0e24f0715a422b0d1dd8e80e2d49be28651379123bfd1c6724c3504e5e26b": {
+            "background_glosses": [],
+            "option_notes": {
+              "日语规定前半句只能用汉语词，后半句只能用和语词": "句子前后并没有词源强制分配规则，关键在于两词的语义重心与搭配语域不同。",
+              "「期待する」只能用于负面坏消息，「楽しみにする」用于正面好消息": "「期待する」同样用于正面期望（如期待新成果、期待年轻选手表现），绝非用于坏事。",
+              "两者其实完全可以互换，说「明日の旅行に期待しています」最地道亲切": "对朋友说“我很期待明天的约会／旅行”若用「期待しています」，听起来像上司对下属下达绩效考核指标一样生硬沉重！"
+            }
+          },
+          "aa57f5ab99b3f3f92e1524575686a327a094dafd0b88b8b6dda113c1756890b9": {
+            "background_glosses": [],
+            "option_notes": {
+              "階段": "是实体楼梯，不能搭配「書きました」。",
+              "紹介": "写完看后体会心得叫「感想（かんそう）を書く」（读书读后感叫「読書感想文」），「紹介」是向未看过的人推介内容。",
+              "制限": "指限制规定，不符合看完电影写心得的语境。"
+            }
+          },
+          "8cb30a9bc06539057f36d4e5022c0759babf7a098b2917dc42ca55a69fdc7ed7": {
+            "background_glosses": [],
+            "option_notes": {
+              "階段": "指楼梯，不能与车速搭配。",
+              "平和": "指和平安宁，不能构成“车速被和平”的被动句。",
+              "感想": "指体会感想，与交通限速无关。"
+            }
+          },
+          "045c7d89fa4b75479d0414563b8e1df580325234650a23be5f29317e2050ab71": {
+            "background_glosses": [],
+            "option_notes": {
+              "来週の土曜日、久しぶりにあなたに会えるのをとても制限しています！": "「制限する」意为“加以限制”，意思完全相反。",
+              "来週の土曜日、久しぶりにあなたに会えるのをとても紹介しています！": "「紹介する」意为“介绍”，语义不通。",
+              "来週の土曜日、久しぶりにあなたに会えるのをとても感想しています！": "「感想」是纯名词，不能加「する」作动词。"
+            }
+          }
+        }
+      }

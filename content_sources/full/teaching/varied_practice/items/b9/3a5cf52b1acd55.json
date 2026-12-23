@@ -1,0 +1,257 @@
+{
+        "item_fingerprint": "1ffb35c7cd0e97d53a5815c33671419b1e6f2741fa5c6bc3b02dab71e279bf8a",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "【模拟游戏调查提示】\n扉には鍵がかかっている。机の上に古いメモが置いてある。",
+              "task": "为什么提示写「メモが置いてある（他动词置く＋てある）」，它向玩家暗示了什么？",
+              "choices": [
+                "便条是某人特意放在桌上的（人为动作留下的结果状态，提示值得调查阅读）",
+                "便条自己长了脚跑到了桌子上",
+                "玩家现在正在把便条往桌子上放"
+              ],
+              "answer": "便条是某人特意放在桌上的（人为动作留下的结果状态，提示值得调查阅读）",
+              "feedback": "游戏探索文本高频三句式：①门锁/机关状态：「鍵がかかっている（自动词＋ている：锁着）」「メモが置いてある（他动词＋てある：有人放了张便条）」；②无法操作提示：「今は使えません／これ以上は持てません（可能形否定）」；③解谜条件：「青い石を使えば、道が開くだろう（只要用蓝石头，路就会打开吧）」。\n特别留意调查文本里的自他分工：「扉には鍵がかかっている（客观上着锁）」 vs 「机の上に古いメモが置いてある（他动词置く＋てある：暗示有人特意把线索留在桌上）！」",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_3_gm_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 32,
+                    "end": 37,
+                    "quote": "置いてある"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:aspect:te_aru",
+                  "grammar:conditional:ba"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【模拟道具栏弹窗】\n荷物が多すぎて、これ以上は持てません。",
+              "task": "系统弹窗为什么弹出这句话，玩家接下来该怎么做？",
+              "choices": [
+                "背包已满（太多了拿不下：持つ可能形否定持てません），需要先整理或存放部分物品",
+                "玩家力气太大，把道具捏碎了",
+                "系统提示该道具已经成功放入背包"
+              ],
+              "answer": "背包已满（太多了拿不下：持つ可能形否定持てません），需要先整理或存放部分物品",
+              "feedback": "游戏探索文本高频三句式：①门锁/机关状态：「鍵がかかっている（自动词＋ている：锁着）」「メモが置いてある（他动词＋てある：有人放了张便条）」；②无法操作提示：「今は使えません／これ以上は持てません（可能形否定）」；③解谜条件：「青い石を使えば、道が開くだろう（只要用蓝石头，路就会打开吧）」。\n特别留意调查文本里的自他分工：「扉には鍵がかかっている（客观上着锁）」 vs 「机の上に古いメモが置いてある（他动词置く＋てある：暗示有人特意把线索留在桌上）！」",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_3_gm_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 28,
+                    "quote": "持てません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:aspect:te_aru",
+                  "grammar:conditional:ba"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【模拟线索台词】\n「青い石を使えば、道が開くだろう。」",
+              "task": "便条给出的解谜触发条件是什么？",
+              "choices": [
+                "使用蓝色的石头（使う的ば条件形「使えば」），封住的道路就会打开",
+                "千万不要碰蓝色的石头，否则路会塌掉",
+                "先把道路修好，才能去买蓝色的石头"
+              ],
+              "answer": "使用蓝色的石头（使う的ば条件形「使えば」），封住的道路就会打开",
+              "feedback": "游戏探索文本高频三句式：①门锁/机关状态：「鍵がかかっている（自动词＋ている：锁着）」「メモが置いてある（他动词＋てある：有人放了张便条）」；②无法操作提示：「今は使えません／これ以上は持てません（可能形否定）」；③解谜条件：「青い石を使えば、道が開くだろう（只要用蓝石头，路就会打开吧）」。\n特别留意调查文本里的自他分工：「扉には鍵がかかっている（客观上着锁）」 vs 「机の上に古いメモが置いてある（他动词置く＋てある：暗示有人特意把线索留在桌上）！」",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_3_gm_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 14,
+                    "end": 17,
+                    "quote": "使えば"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:aspect:te_aru",
+                  "grammar:conditional:ba"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "【迁移新句·宝箱提示】宝箱锁着，目前还打不开（用開ける的可能形否定）：\n箱には鍵がかかっている。今はまだ（　）。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "開けられません",
+                "開けたがります",
+                "開けさせます"
+              ],
+              "answer": "開けられません",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "游戏探索文本高频三句式：①门锁/机关状态：「鍵がかかっている（自动词＋ている：锁着）」「メモが置いてある（他动词＋てある：有人放了张便条）」；②无法操作提示：「今は使えません／これ以上は持てません（可能形否定）」；③解谜条件：「青い石を使えば、道が開くだろう（只要用蓝石头，路就会打开吧）」。\n特别留意调查文本里的自他分工：「扉には鍵がかかっている（客观上着锁）」 vs 「机の上に古いメモが置いてある（他动词置く＋てある：暗示有人特意把线索留在桌上）！」",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_3_gc_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 52,
+                    "end": 55,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:aspect:te_aru",
+                  "grammar:conditional:ba"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【迁移新句·线索台词】去向镇上的人打听一下的话，说不定能找到线索：\n町の人に話を（　）、手がかりが見つかるかもしれない。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "聞けば",
+                "聞くな",
+                "聞くのに"
+              ],
+              "answer": "聞けば",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "游戏探索文本高频三句式：①门锁/机关状态：「鍵がかかっている（自动词＋ている：锁着）」「メモが置いてある（他动词＋てある：有人放了张便条）」；②无法操作提示：「今は使えません／これ以上は持てません（可能形否定）」；③解谜条件：「青い石を使えば、道が開くだろう（只要用蓝石头，路就会打开吧）」。\n特别留意调查文本里的自他分工：「扉には鍵がかかっている（客观上着锁）」 vs 「机の上に古いメモが置いてある（他动词置く＋てある：暗示有人特意把线索留在桌上）！」",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_3_gc_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 40,
+                    "end": 43,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:aspect:te_aru",
+                  "grammar:conditional:ba"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【迁移新句·石碑调查文本】古老的墙上被人写着地图（他动词書く＋人为结果存续）：\n古い壁に地図が書いて（　）。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "ある",
+                "みる",
+                "おく"
+              ],
+              "answer": "ある",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "游戏探索文本高频三句式：①门锁/机关状态：「鍵がかかっている（自动词＋ている：锁着）」「メモが置いてある（他动词＋てある：有人放了张便条）」；②无法操作提示：「今は使えません／これ以上は持てません（可能形否定）」；③解谜条件：「青い石を使えば、道が開くだろう（只要用蓝石头，路就会打开吧）」。\n特别留意调查文本里的自他分工：「扉には鍵がかかっている（客观上着锁）」 vs 「机の上に古いメモが置いてある（他动词置く＋てある：暗示有人特意把线索留在桌上）！」",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_3_gc_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 50,
+                    "end": 53,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:ability:potential",
+                  "grammar:aspect:te_aru",
+                  "grammar:conditional:ba"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "2175e9f2774b04a33fff2ad1c7fadab63b8d7462b100d8cfff8084163b99dc39": {
+            "background_glosses": [],
+            "option_notes": {
+              "便条是某人特意放在桌上的（人为动作留下的结果状态，提示值得调查阅读）": "探索调查文本常用「〜が置いてある／書いてある」暗示“这里有人事先留下了道具或线索”！",
+              "便条自己长了脚跑到了桌子上": "无生命物不会自发行动。",
+              "玩家现在正在把便条往桌子上放": "玩家正在放用「置いている」，「メモが置いてある」是调查前就已经摆在那里的状态。"
+            }
+          },
+          "cdd4fa0e4ed52df7c20cc9111cb857127086e21807c18e3ab189b95e7c93a279": {
+            "background_glosses": [],
+            "option_notes": {
+              "背包已满（太多了拿不下：持つ可能形否定持てません），需要先整理或存放部分物品": "「多すぎて（太多）＋これ以上は持てません（没法再拿更多了）」是背包满载的典型可能形否定提示语！",
+              "玩家力气太大，把道具捏碎了": "「持てません」是可能形否定“拿不了”，不是捏碎。",
+              "系统提示该道具已经成功放入背包": "成功获得物品通常说「〜を手に入れた」。"
+            }
+          },
+          "155ca8e9dae7ac8b496e5e2c102dbbcee0482cac36da603dc8cd2b1cf99b4a17": {
+            "background_glosses": [],
+            "option_notes": {
+              "使用蓝色的石头（使う的ば条件形「使えば」），封住的道路就会打开": "五段动词「使う」变ば形「使えば（只要使用……）」，直接点明解谜触发条件。",
+              "千万不要碰蓝色的石头，否则路会塌掉": "并非禁止句（禁止使用会说青い石を使うな／使ってはいけない）。",
+              "先把道路修好，才能去买蓝色的石头": "条件与结果方向颠倒了：「使えば」是前件条件，「道が開く」是后件结果。"
+            }
+          },
+          "fce523691f495dfaf92a0394c8b544219d36b91bc736ff3f8b09808c21635fb6": {
+            "background_glosses": [],
+            "option_notes": {
+              "開けられません": "一段他动词「開ける」的可能形否定为「開けられません（打不开）」，符合门/箱上锁的提示。",
+              "開けたがります": "「たがります」表第三人称愿望，不作无法开启提示。",
+              "開けさせます": "「させます」是使役形“让别人开”。"
+            }
+          },
+          "45ce593c77bef9dcc46d582f1dae3ff6cff32f2f16b6db1458e8fa8fb0b7bb1c": {
+            "background_glosses": [],
+            "option_notes": {
+              "聞けば": "五段动词「聞く」变假定形「聞けば（只要去打听的话）」，自然引出后句“说不定能找到线索”。",
+              "聞くな": "「聞くな（不许听/不许问）」是禁止命令，无法衔接后句。",
+              "聞くのに": "「聞くのに（明明问了却…）」表逆接遗憾，与后句积极推测矛盾。"
+            }
+          },
+          "14581f805d82b12ca4ca7899f0bdc64716c4cf70f0b6e6ac498e4a228e9971a8": {
+            "background_glosses": [],
+            "option_notes": {
+              "ある": "「が＋他动词て形＋ある（地図が書いてある）」标准描写人为留下的地图字迹正留在墙上。",
+              "みる": "「書いてみる」意为“试着写写看”，主语必须是人而非「地図が」。",
+              "おく": "「書いておく」意为“事先写好”，主语同样是人且保留宾格「地図を」。"
+            }
+          }
+        }
+      }

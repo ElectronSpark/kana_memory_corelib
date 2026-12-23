@@ -1,0 +1,245 @@
+{
+        "item_fingerprint": "1d05686e71291a83faebfcd7c309e9a24fd548312c5627614fa854cf5a979b87",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "在咖啡店点完单，店员问：「店内でお召し上がりですか、お持ち帰りですか。」",
+              "task": "句中该表达在这里起什么交际或语义作用？",
+              "choices": [
+                "询问顾客是在店里堂食，还是打包带走（以便按堂食/外带装盘并计税）",
+                "询问顾客是要付现金还是刷信用卡",
+                "通知顾客今天店里已经卖光打烊了"
+              ],
+              "answer": "询问顾客是在店里堂食，还是打包带走（以便按堂食/外带装盘并计税）",
+              "feedback": "ここで食べます／持ち帰りで（ここでたべます／もちかえりで）：在这里吃（堂食）／打包带走（外带）——快餐店、咖啡馆与便利店点单必答成对表达\n回答堂食还是外带：①堂食说「ここで食べます」或简洁说「店内で（お願いします）」；②打包外带说「持ち帰りで（お願いします）」（也可说外来语「テイクアウトで」）。末尾助词「で」表“以……方式办理”。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "expression_meaning_in_context",
+                "context_id": "w106_expr_7_gm_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 26,
+                    "end": 34,
+                    "quote": "お持ち帰りですか"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "顾客在汉堡店收银台说：「コーヒー一つ、持ち帰りでお願いします。」",
+              "task": "句中该表达在这里起什么交际或语义作用？",
+              "choices": [
+                "点一杯咖啡并要求打包外带",
+                "把家里喝剩的咖啡退回给店员",
+                "询问店员几点下班回家"
+              ],
+              "answer": "点一杯咖啡并要求打包外带",
+              "feedback": "ここで食べます／持ち帰りで（ここでたべます／もちかえりで）：在这里吃（堂食）／打包带走（外带）——快餐店、咖啡馆与便利店点单必答成对表达\n回答堂食还是外带：①堂食说「ここで食べます」或简洁说「店内で（お願いします）」；②打包外带说「持ち帰りで（お願いします）」（也可说外来语「テイクアウトで」）。末尾助词「で」表“以……方式办理”。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "expression_meaning_in_context",
+                "context_id": "w106_expr_7_gm_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 24,
+                    "quote": "持ち帰りで"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "店员问「お持ち帰りですか」，顾客答：「あ、ここで食べます。」",
+              "task": "句中该表达在这里起什么交际或语义作用？",
+              "choices": [
+                "表示不打包，选择在店里堂食",
+                "表示站在收银台当场做饭给店员吃",
+                "表示不买了直接离开"
+              ],
+              "answer": "表示不打包，选择在店里堂食",
+              "feedback": "ここで食べます／持ち帰りで（ここでたべます／もちかえりで）：在这里吃（堂食）／打包带走（外带）——快餐店、咖啡馆与便利店点单必答成对表达\n回答堂食还是外带：①堂食说「ここで食べます」或简洁说「店内で（お願いします）」；②打包外带说「持ち帰りで（お願いします）」（也可说外来语「テイクアウトで」）。末尾助词「で」表“以……方式办理”。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "expression_meaning_in_context",
+                "context_id": "w106_expr_7_gm_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 28,
+                    "quote": "ここで食べます"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "在面包房买完三明治想带回酒店吃，店员问是否在店内用餐，你回答“麻烦打包带走”：\nA：店内でお召し上がりですか。\nB：（　）お願いします。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "持ち帰りで",
+                "お大事に",
+                "ただいま"
+              ],
+              "answer": "持ち帰りで",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "ここで食べます／持ち帰りで（ここでたべます／もちかえりで）：在这里吃（堂食）／打包带走（外带）——快餐店、咖啡馆与便利店点单必答成对表达\n不要把外带直译成「持って帰りますと食べます」之类冗长句；在收银台最自然地道的短答就是名词加で：「持ち帰りで（お願いします）」。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "dialogue_response",
+                "context_id": "w106_expr_7_gc_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 58,
+                    "end": 61,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "在拉面店收银台店员问“请问是外带吗？”，你想在店里吃，回答说：\nA：お持ち帰りですか。\nB：いいえ、（　）。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "ここで食べます",
+                "ごちそうさまでした",
+                "お先に失礼します"
+              ],
+              "answer": "ここで食べます",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "ここで食べます／持ち帰りで（ここでたべます／もちかえりで）：在这里吃（堂食）／打包带走（外带）——快餐店、咖啡馆与便利店点单必答成对表达\n不要把外带直译成「持って帰りますと食べます」之类冗长句；在收银台最自然地道的短答就是名词加で：「持ち帰りで（お願いします）」。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "dialogue_response",
+                "context_id": "w106_expr_7_gc_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 50,
+                    "end": 53,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "点两份便当打包带走，注意「持ち帰り」后面表“按此方式办理”的助词：\nお弁当を二つ、持ち帰り（　）お願いします。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "で",
+                "を",
+                "へ"
+              ],
+              "answer": "で",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "ここで食べます／持ち帰りで（ここでたべます／もちかえりで）：在这里吃（堂食）／打包带走（外带）——快餐店、咖啡馆与便利店点单必答成对表达\n不要把外带直译成「持って帰りますと食べます」之类冗长句；在收银台最自然地道的短答就是名词加で：「持ち帰りで（お願いします）」。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "dialogue_response",
+                "context_id": "w106_expr_7_gc_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 45,
+                    "end": 48,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "ccff01fb5130e8662779b22499b7c1acdb3006b0337bfeee738c53bd27ce7f38": {
+            "background_glosses": [],
+            "option_notes": {
+              "询问顾客是在店里堂食，还是打包带走（以便按堂食/外带装盘并计税）": "「店内で（在店里吃）」与「お持ち帰り（外带）」是日本餐饮收银台标准成对询问。",
+              "询问顾客是要付现金还是刷信用卡": "询问支付方式会说「お支払いはいかがなさいますか」。",
+              "通知顾客今天店里已经卖光打烊了": "打烊卖光会说「売り切れです／閉店しました」。"
+            }
+          },
+          "13fa2832a00fac13edcf8eef72cb5a2ecdf9f5c164bc70c2ddba07446cd8f8d3": {
+            "background_glosses": [],
+            "option_notes": {
+              "点一杯咖啡并要求打包外带": "「持ち帰りでお願いします」即“请帮我打包带走”。",
+              "把家里喝剩的咖啡退回给店员": "退货不是「持ち帰り」，「持ち帰り」专指买完带走食用。",
+              "询问店员几点下班回家": "与询问店员下班时间无关。"
+            }
+          },
+          "cf2edce878f767bfb2b9057dbee653ebecabd732976351372d381d8a599323dc": {
+            "background_glosses": [],
+            "option_notes": {
+              "表示不打包，选择在店里堂食": "「ここで食べます（我在这儿吃）」是初学者最容易上口且完全自然的堂食回答（同「店内でお願いします」）。",
+              "表示站在收银台当场做饭给店员吃": "顾客只是在店内座位用餐，不是下厨做饭。",
+              "表示不买了直接离开": "不买离开不会说「ここで食べます」。"
+            }
+          },
+          "30b4d9e6d0442cc085607aa90e4bc68ecded1480b946dea16e082ad4875cfd15": {
+            "background_glosses": [],
+            "option_notes": {
+              "持ち帰りで": "名词「持ち帰り」加方式助词「で」接「お願いします」，是收银台最地道的外带回答。",
+              "お大事に": "这是对病人的保重问候。",
+              "ただいま": "这是回家进门寒暄。"
+            }
+          },
+          "b2dcf95089b5548c8f4c37652b30e1533a485495628608ecc88a1c5a1e31db6b": {
+            "background_glosses": [],
+            "option_notes": {
+              "ここで食べます": "用「いいえ、ここで食べます（不，在这里吃）」清晰表明堂食。",
+              "ごちそうさまでした": "这是吃完离开时才说的。",
+              "お先に失礼します": "这是职场下班告辞语。"
+            }
+          },
+          "4bedbf510b126ee3e937db01285afe291c55090be755c4e7e3099044d4e8ec0d": {
+            "background_glosses": [],
+            "option_notes": {
+              "で": "收银台点单指定方式（持ち帰りで／カードで／別々で）固定用助词「で」。",
+              "を": "后面接的是「お願いします」而非他动词「持ち帰る」，不说「持ち帰りをお願いします」（惯用固定说持ち帰りで）。",
+              "へ": "该项表移动方向，不能表点单办理方式。"
+            }
+          }
+        }
+      }

@@ -1,0 +1,635 @@
+{
+        "item_fingerprint": "da6d6757a511a27eace1b8d3effdb7d8bbbf7bb2bd97275022439365f7dcb014",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "この軽い箱は丈夫な紙で作られています。",
+              "task": "句中「丈夫な紙で」里的助词「で」表示什么？",
+              "answer": "标明成品外观仍能直接看出的物理制作材料",
+              "choices": [
+                "标明成品外观仍能直接看出的物理制作材料",
+                "标明制造箱子的工厂所在地点",
+                "标明导致箱子破损的客观事故原因",
+                "标明购买箱子时的合计总价"
+              ],
+              "feedback": "この軽い箱は丈夫な紙で作られています。\n这个轻便的盒子是用结实的纸做成的。\n纸盒一眼就能看出由纸制成，外观保留原材质的物理材料用「材料＋で作る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:6fcc9676c0c396331161d804b2a02ee7",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 11,
+                    "quote": "丈夫な紙で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "word:jmdict:1252560:かるい:jmdict:1252560:sense:1",
+                  "word:jmdict:1311530:かみ:jmdict:1311530:sense:1",
+                  "word:jmdict:1585650:はこ:jmdict:1585650:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jobu:robust"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "标明制造箱子的工厂所在地点": "「丈夫な紙」是物质材料而非场所，因此不表动作地点。",
+                "标明导致箱子破损的客观事故原因": "谓语是「作られています」（由……制成），并非描述事故后果。",
+                "标明购买箱子时的合计总价": "句中没有任何数量或金额表达，不表合计总价。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "昨日はひどい風邪で学校の授業を休みました。",
+              "task": "句中「ひどい風邪で」里的助词「で」起什么作用？",
+              "answer": "标明引发请假缺课这一结果的客观原因",
+              "choices": [
+                "标明引发请假缺课这一结果的客观原因",
+                "标明治疗感冒所使用的医疗工具",
+                "标明上课所在的教室空间位置",
+                "标明参加课程的合计总人数"
+              ],
+              "feedback": "昨日はひどい風邪で学校の授業を休みました。\n昨天因为重感冒，请假没去学校上课。\n疾病、恶劣天气、事故等名词后接「で」，简明标出引发结果的客观原因。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:d2f887313a6fc8fef872c2975ffb6103",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 3,
+                    "end": 9,
+                    "quote": "ひどい風邪で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1206730:がっこう:jmdict:1206730:sense:1",
+                  "word:jmdict:1227560:やすむ:jmdict:1227560:sense:2",
+                  "word:jmdict:1330290:じゅぎょう:jmdict:1330290:sense:1",
+                  "word:jmdict:1579260:きのう:jmdict:1579260:sense:1",
+                  "word:jmdict:1583720:かぜ:jmdict:1583720:sense:1",
+                  "word:jmdict:1602060:ひどい:jmdict:1602060:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "标明治疗感冒所使用的医疗工具": "感冒是生病的原因，不是用来完成请假的工具。",
+                "标明上课所在的教室空间位置": "「風邪」是疾病名词，不是空间场所。",
+                "标明参加课程的合计总人数": "句中没有人数词，此处「で」表客观病因。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "A：ノートを三冊とペンを二本ください。全部でいくらですか。\nB：全部で八百円です。",
+              "task": "对话中「全部で」里的助词「で」表达什么意思？",
+              "answer": "框定汇总计算的范围，表示“合在一起总计”",
+              "choices": [
+                "框定汇总计算的范围，表示“合在一起总计”",
+                "标明付款时使用的支付手段（如现金或刷卡）",
+                "标明文具店所在的具体街道位置",
+                "标明制作笔记本所使用的原材料"
+              ],
+              "feedback": "A：ノートを三冊とペンを二本ください。全部でいくらですか。\nB：全部で八百円です。\nA：请给我三本笔记本和两支笔。一共多少钱？\nB：一共八百日元。\n购物点餐必备表达：「全部で〜」用于框定合计总量。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f80a919ee1936f8c849bef1e52bb5fc5",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "全部で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "grammar:quantity:counters",
+                  "word:jmdict:1093450:ノート:jmdict:1093450:sense:1",
+                  "word:jmdict:1121380:ペン:jmdict:1121380:sense:1",
+                  "word:jmdict:1219980:いくら:jmdict:1219980:sense:1",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "标明付款时使用的支付手段（如现金或刷卡）": "现金或信用卡支付才说「現金で払う」「カードで払う」，「全部で」表合计范围。",
+                "标明文具店所在的具体街道位置": "「全部」是总量词而非地点词。",
+                "标明制作笔记本所使用的原材料": "对话是在结账询问总价，与制作材料无关。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "このりんごは三つで五百円ですから、とても安いですよ。",
+              "task": "句中「三つで五百円」里的「で」起什么作用？",
+              "answer": "标明打包计价或限定的数量单位基准（“三个算五百日元”）",
+              "choices": [
+                "标明打包计价或限定的数量单位基准（“三个算五百日元”）",
+                "标明苹果是从三个不同产地运来的起点",
+                "标明把苹果切成三块所使用的刀具",
+                "标明购买苹果的具体钟点时刻"
+              ],
+              "feedback": "このりんごは三つで五百円ですから、とても安いですよ。\n这种苹果三个卖五百日元，非常便宜哦。\n超市标价牌常见「数量＋で＋价格」（如「二本で三百円」），用「で」框定一套计价单位。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ab4bd53ab81dfbd50385cea169921d42",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 6,
+                    "end": 12,
+                    "quote": "三つで五百円"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:quantity:counters",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1299740:みっつ:jmdict:1299740:sense:1",
+                  "word:yasui:inexpensive"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "标明苹果是从三个不同产地运来的起点": "产地起点要用「青森から」等「から」，「数量词＋で＋金额」表示计价打包基准。",
+                "标明把苹果切成三块所使用的刀具": "注意：「三つ」是数量词而非刀具。",
+                "标明购买苹果的具体钟点时刻": "具体时刻用「〜時に」，此处是数量与价格关系。"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "強い台風（　）、今夜のサッカーの試合は中止になりました。",
+              "task": "选出填入（　）最自然的助词（由于强台风，今晚的足球赛取消了）。",
+              "answer": "で",
+              "choices": [
+                "で",
+                "を",
+                "に",
+                "へ"
+              ],
+              "feedback": "強い台風で、今夜のサッカーの試合は中止になりました。\n由于强台风，今晚的足球赛取消了。\n要点：天气灾害（台風・大雨・大雪）＋「で」常接「中止になる・遅れる・止まる」等客观结果。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:e0b5499bf424cf216420fa737701a45f",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 4,
+                    "end": 7,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "word:jmdict:1236070:つよい:jmdict:1236070:sense:1",
+                  "word:jmdict:1289520:こんや:jmdict:1289520:sense:1",
+                  "word:jmdict:1312420:しあい:jmdict:1312420:sense:1",
+                  "word:jmdict:1424410:ちゅうし:jmdict:1424410:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "を": "「中止になる」是自动词变化结果，台风是引发取消的客观原因而非受事宾语。",
+                "に": "「台風」在此表示导致比赛取消的灾害原因，应用客观原因助词「で」。",
+                "へ": "表移动方向，不能表示灾害原因。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "重い荷物がたくさんありますから、みんな（　）一緒に運びましょう。",
+              "task": "选出填入（　）最自然的助词（有很多重行李，大家一起搬吧）。",
+              "answer": "で",
+              "choices": [
+                "で",
+                "と",
+                "を",
+                "に"
+              ],
+              "feedback": "重い荷物がたくさんありますから、みんなで一緒に運びましょう。\n有很多重行李，大家一起搬吧。\n表示行动主体的人数或整体阵容（一人で・二人で・みんなで・家族で）时，固定用「で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:97375133c8e0b9f864dcfe93b5bec76b",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 19,
+                    "end": 22,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_to:companionship",
+                  "word:jmdict:1163400:いっしょ:jmdict:1163400:sense:1",
+                  "word:jmdict:1172660:はこぶ:jmdict:1172660:sense:1",
+                  "word:jmdict:1195430:にもつ:jmdict:1195430:sense:1",
+                  "word:jmdict:1202150:みんな:jmdict:1202150:sense:1",
+                  "word:jmdict:1335750:おもい:jmdict:1335750:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "と": "若主语是“我”可以说「みんなと運ぶ」（我和大家一起搬），但句中把“大家全员”直接作为行动主体的整体人数状态框出来时，惯用「みんなで一緒に運びましょう」。",
+                "を": "搬运的宾语是行李而非「みんな」，不能填「を」。",
+                "に": "「みんなに」会变成“把行李搬给大家”，与「一緒に運びましょう」的共同出力语境不符。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "この小さなスプーンは桜の木（　）作りました。",
+              "task": "选出填入（　）最自然的助词（这把小勺子是用樱花木做的）。",
+              "answer": "で",
+              "choices": [
+                "で",
+                "に",
+                "を",
+                "へ"
+              ],
+              "feedback": "この小さなスプーンは桜の木で作りました。\n这把小勺子是用樱花木做的。\n木勺直接可见木材纹理，属于物理加工原材料，使用「木で作る」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:cd185315e300cecfa778b9bbfaba1896",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:means",
+                  "word:jmdict:1072590:スプーン:jmdict:1072590:sense:1",
+                  "word:jmdict:1534520:き:jmdict:1534520:sense:1",
+                  "word:jmdict:1593710:さくら:jmdict:1593710:sense:1",
+                  "word:jmdict:1597890:つくる:jmdict:1597890:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1",
+                  "word:jmdict:2136180:ちいさな:jmdict:2136180:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "に": "搭配「作る」不表示原材料；木勺保留了木材的物理材质，应用「木で作る」。",
+                "を": "句中主题「この小さなスプーン」才是制作出来的成品，木头是材料，不能填「を」。",
+                "へ": "表移动方向，不能标示制作材料。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "簡単な仕事ですから、一時間（　）終わりますよ。",
+              "task": "填入恰当的格助词，表示“在一小时之内就能做完”（限定所需时间总量）。",
+              "answer": "で",
+              "choices": [],
+              "feedback": "簡単な仕事ですから、一時間で終わりますよ。\n因为是简单的工作，一小时就能做完哦。\n要点：「时长＋で」用来框定完成某事所需的总时间（如「三十分で着く」「一日で読む」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:8e8c40250c75e768df50b9edfcd008bc",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 16,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:quantity:duration_frequency",
+                  "word:jmdict:1214330:かんたん:jmdict:1214330:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1589600:おわる:jmdict:1589600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "で"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "来週、父は会社の仕事（　）大阪へ行きます。",
+              "task": "填入恰当的格助词，表示“因公司工作事由去大阪”。",
+              "answer": "で",
+              "choices": [],
+              "feedback": "来週、父は会社の仕事で大阪へ行きます。\n下周父亲因为公司的工作（出差）去大阪。\n「仕事で〜へ行く」「旅行で日本へ来る」是日常极高频的事由背景表达，固定用「で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:f49f3958035d92843c1d56bf89f5d43e",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "word:jmdict:1198550:かいしゃ:jmdict:1198550:sense:1",
+                  "word:jmdict:1304970:しごと:jmdict:1304970:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1",
+                  "word:jmdict:1578850:いく:jmdict:1578850:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "で"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "因为事故，电车晚点了。",
+              "task": "按自然语序排成一句话。",
+              "answer": "事故で電車が遅れました。",
+              "choices": [
+                "事故",
+                "で",
+                "電車が",
+                "遅れました。"
+              ],
+              "feedback": "事故で電車が遅れました。\n因为事故，电车晚点了。\n客观突发事故引发晚点结果，直接用「事故で電車が遅れる」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:ede8ed1b9be20f8735bd41b3eb643c5a",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "因为事故，电车晚点了。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1313850:じこ:jmdict:1313850:sense:1",
+                  "word:jmdict:1443530:でんしゃ:jmdict:1443530:sense:1",
+                  "word:jmdict:1589040:おくれる:jmdict:1589040:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "事故で電車が遅れました。",
+                "電車が事故で遅れました。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "一共是两千日元。",
+              "task": "按自然语序排成一句话。",
+              "answer": "全部で二千円です。",
+              "choices": [
+                "全部",
+                "で",
+                "二千円",
+                "です。"
+              ],
+              "feedback": "全部で二千円です。\n一共是两千日元。\n要点：结账汇总金额时固定使用「全部で＋金额＋です」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:70267ded017707f8e5180867c627e91b",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 8,
+                    "quote": "一共是两千日元。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:copula:polite",
+                  "word:jmdict:1396130:ぜんぶ:jmdict:1396130:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "全部で二千円です。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            }
+          ],
+          "targeted_correction": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "日曜日は誰とも会わないで、一人と静かに映画を見ました。",
+              "task": "句中标出部分误把同伴助词用在了“独自一人”上，请选出修正后的自然句子。",
+              "answer": "日曜日は誰とも会わないで、一人で静かに映画を見ました。",
+              "choices": [
+                "日曜日は誰とも会わないで、一人で静かに映画を見ました。",
+                "日曜日は誰とも会わないで、一人に静かに映画を見ました。",
+                "日曜日は誰とも会わないで、一人を静かに映画を見ました。",
+                "日曜日は誰とも会わないで、一人へ静かに映画を見ました。"
+              ],
+              "feedback": "日曜日は誰とも会わないで、一人で静かに映画を見ました。\n星期天谁也没见，独自一人安安静静地看了电影。\n和同伴一起说「友達と」，但框定“一个人／两个人”的人数行动状态时必须用「一人で／二人で」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:0a4259def3b8d4f03423f97c25ac50b9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 19,
+                    "quote": "一人と静かに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:particle_to:companionship",
+                  "word:jmdict:1173720:えいが:jmdict:1173720:sense:1",
+                  "word:jmdict:1198180:あう:jmdict:1198180:sense:1",
+                  "word:jmdict:1259290:みる:jmdict:1259290:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1416830:だれ:jmdict:1416830:sense:1",
+                  "word:jmdict:1464900:にちようび:jmdict:1464900:sense:1",
+                  "word:jmdict:1529520:ない:jmdict:1529520:sense:1",
+                  "word:jmdict:1576150:ひとり:jmdict:1576150:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:particle_de:material_cause_and_total"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "日曜日は誰とも会わないで、一人に静かに映画を見ました。": "「一人に」多表示分配对象（如“给每人发一张”），不表示独自一人的行动状态。",
+                "日曜日は誰とも会わないで、一人を静かに映画を見ました。": "「映画を」已是「見る」的宾语，人数状态不能用「を」。",
+                "日曜日は誰とも会わないで、一人へ静かに映画を見ました。": "「へ」标示移动方向，不能标示人数状态。"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "96f76624473d03a7eca1a897a8d2e06a01afc66dfa0a25b2bd66f0b339f6d8a4": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明制造箱子的工厂所在地点": "「丈夫な紙」是物质材料而非场所，因此不表动作地点。",
+              "标明导致箱子破损的客观事故原因": "谓语是「作られています」（由……制成），并非描述事故后果。",
+              "标明购买箱子时的合计总价": "句中没有任何数量或金额表达，不表合计总价。"
+            }
+          },
+          "e09d2c09d2a8ac57b1295fd78032e28e8cd0103ee5c3ac4f72dfc48ac4b37844": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明治疗感冒所使用的医疗工具": "感冒是生病的原因，不是用来完成请假的工具。",
+              "标明上课所在的教室空间位置": "「風邪」是疾病名词，不是空间场所。",
+              "标明参加课程的合计总人数": "句中没有人数词，此处「で」表客观病因。"
+            }
+          },
+          "090f0b973f651ae2da63a27377fb1f528650d01335b3333d7a2101c33ce59f6d": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明付款时使用的支付手段（如现金或刷卡）": "现金或信用卡支付才说「現金で払う」「カードで払う」，「全部で」表合计范围。",
+              "标明文具店所在的具体街道位置": "「全部」是总量词而非地点词。",
+              "标明制作笔记本所使用的原材料": "对话是在结账询问总价，与制作材料无关。"
+            }
+          },
+          "0eb7525dae5a8361f188bf2e25b84f36bd0c95ac0112c6a106f0cb88df1be377": {
+            "background_glosses": [],
+            "option_notes": {
+              "标明苹果是从三个不同产地运来的起点": "产地起点要用「青森から」等「から」，「数量词＋で＋金额」表示计价打包基准。",
+              "标明把苹果切成三块所使用的刀具": "注意：「三つ」是数量词而非刀具。",
+              "标明购买苹果的具体钟点时刻": "具体时刻用「〜時に」，此处是数量与价格关系。"
+            }
+          },
+          "c7c5be723c5acd671e229605cce95a9fce342a9e25439309c9990a52d7bba8a4": {
+            "background_glosses": [],
+            "option_notes": {
+              "を": "「中止になる」是自动词变化结果，台风是引发取消的客观原因而非受事宾语。",
+              "に": "「台風」在此表示导致比赛取消的灾害原因，应用客观原因助词「で」。",
+              "へ": "表移动方向，不能表示灾害原因。"
+            }
+          },
+          "9a4a332ad922da71530ca4347a7a1af23eeeb3464e7543d4ca43931a658ad5d3": {
+            "background_glosses": [],
+            "option_notes": {
+              "と": "若主语是“我”可以说「みんなと運ぶ」（我和大家一起搬），但句中把“大家全员”直接作为行动主体的整体人数状态框出来时，惯用「みんなで一緒に運びましょう」。",
+              "を": "搬运的宾语是行李而非「みんな」，不能填「を」。",
+              "に": "「みんなに」会变成“把行李搬给大家”，与「一緒に運びましょう」的共同出力语境不符。"
+            }
+          },
+          "49f66e38839a89b96ab4a1ecea6da4ffdef56ea191fce83b5137e6ae26cac6b2": {
+            "background_glosses": [],
+            "option_notes": {
+              "に": "搭配「作る」不表示原材料；木勺保留了木材的物理材质，应用「木で作る」。",
+              "を": "句中主题「この小さなスプーン」才是制作出来的成品，木头是材料，不能填「を」。",
+              "へ": "表移动方向，不能标示制作材料。"
+            }
+          },
+          "73778074af6067679f6c66eb7b28ce4ea15b366d0fb61df5f5f3a26c3b2aa71f": {
+            "background_glosses": [],
+            "option_notes": {
+              "日曜日は誰とも会わないで、一人に静かに映画を見ました。": "「一人に」多表示分配对象（如“给每人发一张”），不表示独自一人的行动状态。",
+              "日曜日は誰とも会わないで、一人を静かに映画を見ました。": "「映画を」已是「見る」的宾语，人数状态不能用「を」。",
+              "日曜日は誰とも会わないで、一人へ静かに映画を見ました。": "「へ」标示移动方向，不能标示人数状态。"
+            }
+          }
+        }
+      }

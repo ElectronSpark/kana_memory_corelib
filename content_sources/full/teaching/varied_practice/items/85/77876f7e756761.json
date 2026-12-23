@@ -1,0 +1,257 @@
+{
+        "item_fingerprint": "3b4955099c03cd0cc8e38c8c441b26f50d8f20cf71fa420c59f2209d56c0bc74",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "【模拟社团群通知】\nお疲れ様です！明日の練習ですが、雨になりそうなので、公園ではなく体育館で行うことになりました。",
+              "task": "根据这条群消息，明天社团练习最终在哪里集合进行？",
+              "choices": [
+                "在体育馆（公園ではなく＝不在公园，改在体育馆进行）",
+                "照常在公园露天进行",
+                "因为要下雨所以明天练习彻底取消了"
+              ],
+              "answer": "在体育馆（公園ではなく＝不在公园，改在体育馆进行）",
+              "feedback": "拆解群聊长通知只需盯住三个路标：①看到「〜ことになりました」＝团体已定下改成某安排；②看到「ではなく（て）」＝排除旧地点、引出新地点（别把旧地点看成集合点！）；③看到句末「〜てもらえると助かります」＝请符合条件的人配合联系。\n阅读变更通知头号陷阱：看到两个时间或两个地点并列时，务必盯紧哪个后面跟着「ではなく（不是A），而是B」！",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_4_gm_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 36,
+                    "end": 46,
+                    "quote": "公園ではなく体育館で"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_morau",
+                  "grammar:decision:koto_ni_naru",
+                  "grammar:reason:node"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【模拟社团群通知】\n遅れる人は、九時までに連絡してもらえると助かります！",
+              "task": "如果某位成员明天早上能准时到场，他需要发消息吗？会迟到的人最晚几点前得联系？",
+              "choices": [
+                "准时到的人不用发；只有会迟到的人（遅れる人）需要在九点之前（九時までに）发消息联系",
+                "所有成员无论迟不迟到都必须在九点整准时打电话",
+                "迟到的人等到九点以后再联系就行"
+              ],
+              "answer": "准时到的人不用发；只有会迟到的人（遅れる人）需要在九点之前（九時までに）发消息联系",
+              "feedback": "拆解群聊长通知只需盯住三个路标：①看到「〜ことになりました」＝团体已定下改成某安排；②看到「ではなく（て）」＝排除旧地点、引出新地点（别把旧地点看成集合点！）；③看到句末「〜てもらえると助かります」＝请符合条件的人配合联系。\n阅读变更通知头号陷阱：看到两个时间或两个地点并列时，务必盯紧哪个后面跟着「ではなく（不是A），而是B」！",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_4_gm_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 21,
+                    "quote": "九時までに"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_morau",
+                  "grammar:decision:koto_ni_naru",
+                  "grammar:reason:node"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "通知中「体育館で行うことになりました」的「行う」在这里读什么音？",
+              "task": "在正式通知中表“举行、举办（练习/会议/典礼）”时，「行う」的标准读音是？",
+              "choices": [
+                "おこなう（举行、实施；注意不同于读いく的「行く」）",
+                "いく（前往体育馆）",
+                "かう（买下体育馆）"
+              ],
+              "answer": "おこなう（举行、实施；注意不同于读いく的「行く」）",
+              "feedback": "拆解群聊长通知只需盯住三个路标：①看到「〜ことになりました」＝团体已定下改成某安排；②看到「ではなく（て）」＝排除旧地点、引出新地点（别把旧地点看成集合点！）；③看到句末「〜てもらえると助かります」＝请符合条件的人配合联系。\n阅读变更通知头号陷阱：看到两个时间或两个地点并列时，务必盯紧哪个后面跟着「ではなく（不是A），而是B」！",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_4_gm_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 10,
+                    "quote": "行う"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_morau",
+                  "grammar:decision:koto_ni_naru",
+                  "grammar:reason:node"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "【迁移新句·会议变更消息】下周的会议定下来不是三点，而是改从四点开始（团体决定做成某安排）：\n来週の会議ですが、三時ではなく四時から始める（　）。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "ことになりました",
+                "つもりでした",
+                "たがっています"
+              ],
+              "answer": "ことになりました",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "拆解群聊长通知只需盯住三个路标：①看到「〜ことになりました」＝团体已定下改成某安排；②看到「ではなく（て）」＝排除旧地点、引出新地点（别把旧地点看成集合点！）；③看到句末「〜てもらえると助かります」＝请符合条件的人配合联系。\n阅读变更通知头号陷阱：看到两个时间或两个地点并列时，务必盯紧哪个后面跟着「ではなく（不是A），而是B」！",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_4_gc_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 69,
+                    "end": 72,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_morau",
+                  "grammar:decision:koto_ni_naru",
+                  "grammar:reason:node"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【迁移新句·群聊确认】无法参加的人，如果能在今天之内告知一下就太感激了：\n参加できない人は、今日中に知らせてもらえると（　）。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "助かります",
+                "道に迷います",
+                "持ち帰ります"
+              ],
+              "answer": "助かります",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "拆解群聊长通知只需盯住三个路标：①看到「〜ことになりました」＝团体已定下改成某安排；②看到「ではなく（て）」＝排除旧地点、引出新地点（别把旧地点看成集合点！）；③看到句末「〜てもらえると助かります」＝请符合条件的人配合联系。\n阅读变更通知头号陷阱：看到两个时间或两个地点并列时，务必盯紧哪个后面跟着「ではなく（不是A），而是B」！",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_4_gc_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 59,
+                    "end": 62,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_morau",
+                  "grammar:decision:koto_ni_naru",
+                  "grammar:reason:node"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【迁移新句·时间点与期限区分】请在周五之前（截止期限）提交资料：\n金曜日（　）資料を出してください。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "までに",
+                "まで",
+                "ごろを"
+              ],
+              "answer": "までに",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "拆解群聊长通知只需盯住三个路标：①看到「〜ことになりました」＝团体已定下改成某安排；②看到「ではなく（て）」＝排除旧地点、引出新地点（别把旧地点看成集合点！）；③看到句末「〜てもらえると助かります」＝请符合条件的人配合联系。\n阅读变更通知头号陷阱：看到两个时间或两个地点并列时，务必盯紧哪个后面跟着「ではなく（不是A），而是B」！",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_4_gc_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 36,
+                    "end": 39,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:benefactive:te_morau",
+                  "grammar:decision:koto_ni_naru",
+                  "grammar:reason:node"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "42def2d070786746fc2809312f9d773d329c46d07f829d66bad2d7bdf19e14a8": {
+            "background_glosses": [],
+            "option_notes": {
+              "在体育馆（公園ではなく＝不在公园，改在体育馆进行）": "抓住「AではなくBで（不是在A，而是在B）」和「行うことになりました（定下来举行）」，一眼锁定新地点是体育馆且并未取消。",
+              "照常在公园露天进行": "公园已被「ではなく」明确排除。",
+              "因为要下雨所以明天练习彻底取消了": "通知是换到室内体育馆照常举行，并非取消。"
+            }
+          },
+          "5b6f492a632e423de9caa1f210318651fb65b98abf321837125a6e750cee306b": {
+            "background_glosses": [],
+            "option_notes": {
+              "准时到的人不用发；只有会迟到的人（遅れる人）需要在九点之前（九時までに）发消息联系": "看清关系从句修饰限定的主语「遅れる人は（会迟到的人）」以及期限助词「までに（在…之前最晚期限）」。",
+              "所有成员无论迟不迟到都必须在九点整准时打电话": "主语明确限定为「遅れる人は」，不是全员。",
+              "迟到的人等到九点以后再联系就行": "「九時までに」指九点之前完成联系，过了九点就晚了。"
+            }
+          },
+          "4d3ba66250864c4a2713b336e960824994c42195e28a70b75785361ff3d0e81e": {
+            "background_glosses": [],
+            "option_notes": {
+              "おこなう（举行、实施；注意不同于读いく的「行く」）": "真实通知极高频多音字：送假名写「行う」时读「おこなう（举办、进行）」，写「行く」时才读「いく／ゆく」！",
+              "いく（前往体育馆）": "前面配场所「体育館で」（用で表动作进行场地而非方向に/へ），且送假名为「行う」，必读おこなう。",
+              "かう（买下体育馆）": "買う写「買う」，与「行う」无关。"
+            }
+          },
+          "762aa4c5040a3cbdf1da9498fbbc1d4702e142e077c603c78e3ae1755c972cf2": {
+            "background_glosses": [],
+            "option_notes": {
+              "ことになりました": "通知团队日程已定下变更结果，固定使用客观决定句型「〜ことになりました」。",
+              "つもりでした": "该项表个人原本的主观打算（常暗含没做成），不用于正式发布新排期。",
+              "たがっています": "该项描写第三人称情绪愿望，不用于会议时间公告。"
+            }
+          },
+          "e2ed0b5b5ce890017052ab61e667048ad5f093bf1376a3090959b5450bb9890f": {
+            "background_glosses": [],
+            "option_notes": {
+              "助かります": "「〜てもらえると助かります」是群聊委婉请大家配合报备的标准礼貌收尾。",
+              "道に迷います": "「道に迷います（会迷路）」语义不通。",
+              "持ち帰ります": "「持ち帰ります（打包带走）」语义不通。"
+            }
+          },
+          "56c4906789b9ecca48ba01c8c33db88f2d5a94ef7b1e3ac7d0d15b5b4f4b1ceb": {
+            "background_glosses": [],
+            "option_notes": {
+              "までに": "「出す（提交）」是瞬间完成动作，标明截止期限“在周五之前”必须用「までに」。",
+              "まで": "单用「まで」接持续动作（如五時まで働く＝一直工作到五点），不标瞬间动作截止期。",
+              "ごろを": "「ごろ」不接宾格「を」表截止期。"
+            }
+          }
+        }
+      }

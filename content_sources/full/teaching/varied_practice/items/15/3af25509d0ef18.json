@@ -1,0 +1,257 @@
+{
+        "item_fingerprint": "8755ae46d64820edb36ea4339592bb447f7fa81a3243978c9ac1aa7e51b12989",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "【模拟漫画对白】\nA：あれ、まだ帰らないの？\nB：うん、これ終わらせなきゃ。",
+              "task": "对白中 B 说的「これ終わらせなきゃ」同时包含了哪两项语法变形，完整意思是什么？",
+              "choices": [
+                "使役形「終わらせる（把这事做完）」＋义务缩约「なきゃ（必须得…）」＝我得先把手头这个做完才行",
+                "受身形「終わられる」＋禁止「な」＝绝对不许结束这件事",
+                "可能形「終われる」＋疑问「か」＝这件事能自己结束吗"
+              ],
+              "answer": "使役形「終わらせる（把这事做完）」＋义务缩约「なきゃ（必须得…）」＝我得先把手头这个做完才行",
+              "feedback": "读懂漫画短气泡的三把钥匙：①句末升调「〜の？」＝礼貌体「〜のですか？」（追问状况/原因）；②使役＋义务缩约「終わらせなきゃ」＝「終わらせなければいけない（得先把这个弄完）」；③遇到「傘忘れちゃった、家に！」这种倒装句，把逗号后面的「家に」放回动词前（家に傘を忘れちゃった）立刻秒懂！\n不要用书面语法苛责口语倒装句：真实对话越着急越先把核心谓语（やばい、忘れちゃった！）喊出来，再补遗落地点（家に！）。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_2_gm_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 30,
+                    "end": 37,
+                    "quote": "終わらせなきゃ"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:chau",
+                  "grammar:conversation:nakya",
+                  "grammar:conversation:sentence_final_no"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【模拟漫画对白】\nあ、やばい、傘忘れちゃった、家に！",
+              "task": "句尾倒装补上的「家に！」在还原成标准语序后应该放在哪里？",
+              "choices": [
+                "家に傘を忘れてしまった！（把雨伞忘在家里了——「家に」标示遗落物品存在的地点）",
+                "家が傘を忘れてしまった！（房子把雨伞忘了）",
+                "家へ傘で帰ってしまった！（打着伞回家去了）"
+              ],
+              "answer": "家に傘を忘れてしまった！（把雨伞忘在家里了——「家に」标示遗落物品存在的地点）",
+              "feedback": "读懂漫画短气泡的三把钥匙：①句末升调「〜の？」＝礼貌体「〜のですか？」（追问状况/原因）；②使役＋义务缩约「終わらせなきゃ」＝「終わらせなければいけない（得先把这个弄完）」；③遇到「傘忘れちゃった、家に！」这种倒装句，把逗号后面的「家に」放回动词前（家に傘を忘れちゃった）立刻秒懂！\n不要用书面语法苛责口语倒装句：真实对话越着急越先把核心谓语（やばい、忘れちゃった！）喊出来，再补遗落地点（家に！）。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_2_gm_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 25,
+                    "quote": "家に"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:chau",
+                  "grammar:conversation:nakya",
+                  "grammar:conversation:sentence_final_no"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【模拟漫画对白】\nA：あれ、まだ帰らないの？\nB：うん、これ終わらせなきゃ。",
+              "task": "注意中日问答逻辑：A 问否定疑问句“你还不回去吗？”，B 回答「うん（嗯）」，B 到底是回不回去？",
+              "choices": [
+                "暂时还不回去（日语「うん／はい」顺着对方问句的否定事实点头：“对，我还不回去”）",
+                "立刻背起书包现在就回家",
+                "表示自己早就已经到家了"
+              ],
+              "answer": "暂时还不回去（日语「うん／はい」顺着对方问句的否定事实点头：“对，我还不回去”）",
+              "feedback": "读懂漫画短气泡的三把钥匙：①句末升调「〜の？」＝礼貌体「〜のですか？」（追问状况/原因）；②使役＋义务缩约「終わらせなきゃ」＝「終わらせなければいけない（得先把这个弄完）」；③遇到「傘忘れちゃった、家に！」这种倒装句，把逗号后面的「家に」放回动词前（家に傘を忘れちゃった）立刻秒懂！\n不要用书面语法苛责口语倒装句：真实对话越着急越先把核心谓语（やばい、忘れちゃった！）喊出来，再补遗落地点（家に！）。",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_2_gm_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 25,
+                    "end": 27,
+                    "quote": "うん"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:chau",
+                  "grammar:conversation:nakya",
+                  "grammar:conversation:sentence_final_no"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "【迁移新句·口语对白】看到同伴穿上外套准备出门，惊讶追问“咦，你这就走啦？”：\nあれ、もう行く（　）？ちょっと待って！",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "の",
+                "を",
+                "へ"
+              ],
+              "answer": "の",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "读懂漫画短气泡的三把钥匙：①句末升调「〜の？」＝礼貌体「〜のですか？」（追问状况/原因）；②使役＋义务缩约「終わらせなきゃ」＝「終わらせなければいけない（得先把这个弄完）」；③遇到「傘忘れちゃった、家に！」这种倒装句，把逗号后面的「家に」放回动词前（家に傘を忘れちゃった）立刻秒懂！\n不要用书面语法苛责口语倒装句：真实对话越着急越先把核心谓语（やばい、忘れちゃった！）喊出来，再补遗落地点（家に！）。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_2_gc_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 47,
+                    "end": 50,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:chau",
+                  "grammar:conversation:nakya",
+                  "grammar:conversation:sentence_final_no"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【迁移新句·口语对白】摸口袋发现没带钥匙，懊恼喊出“啊，我把钥匙忘在房间里了！”：\nあっ、部屋に鍵を（　）！",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "忘れちゃった",
+                "忘れたがる",
+                "忘れなさい"
+              ],
+              "answer": "忘れちゃった",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "读懂漫画短气泡的三把钥匙：①句末升调「〜の？」＝礼貌体「〜のですか？」（追问状况/原因）；②使役＋义务缩约「終わらせなきゃ」＝「終わらせなければいけない（得先把这个弄完）」；③遇到「傘忘れちゃった、家に！」这种倒装句，把逗号后面的「家に」放回动词前（家に傘を忘れちゃった）立刻秒懂！\n不要用书面语法苛责口语倒装句：真实对话越着急越先把核心谓语（やばい、忘れちゃった！）喊出来，再补遗落地点（家に！）。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_2_gc_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 50,
+                    "end": 53,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:chau",
+                  "grammar:conversation:nakya",
+                  "grammar:conversation:sentence_final_no"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【迁移新句·口语对白】朋友问“你不吃点心吗？”，你因为正在减肥不吃，顺着日语习惯点头回答“嗯，我不吃”：\nA：お菓子、食べないの？\nB：（　）、今は食べないでおく。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "うん",
+                "ううん",
+                "まさか"
+              ],
+              "answer": "うん",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "读懂漫画短气泡的三把钥匙：①句末升调「〜の？」＝礼貌体「〜のですか？」（追问状况/原因）；②使役＋义务缩约「終わらせなきゃ」＝「終わらせなければいけない（得先把这个弄完）」；③遇到「傘忘れちゃった、家に！」这种倒装句，把逗号后面的「家に」放回动词前（家に傘を忘れちゃった）立刻秒懂！\n不要用书面语法苛责口语倒装句：真实对话越着急越先把核心谓语（やばい、忘れちゃった！）喊出来，再补遗落地点（家に！）。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_2_gc_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 68,
+                    "end": 71,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:chau",
+                  "grammar:conversation:nakya",
+                  "grammar:conversation:sentence_final_no"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "bb0b6805090cd66d53659dcfba6ad1b3d5e29865e2236d1a4a9a3f8e73cc0ea7": {
+            "background_glosses": [],
+            "option_notes": {
+              "使役形「終わらせる（把这事做完）」＋义务缩约「なきゃ（必须得…）」＝我得先把手头这个做完才行": "「終わる（自：结束）」变使役「終わらせる（他：把…弄完）」，再接「なければ→なきゃ」，一句话浓缩两个高频口语点！",
+              "受身形「終わられる」＋禁止「な」＝绝对不许结束这件事": "不含受身形或禁止语气。",
+              "可能形「終われる」＋疑问「か」＝这件事能自己结束吗": "不含可能形。"
+            }
+          },
+          "068cabc5117352631f3f945e70c4f131a635a136b8e7c8b1e29e0c1bb6937dd4": {
+            "background_glosses": [],
+            "option_notes": {
+              "家に傘を忘れてしまった！（把雨伞忘在家里了——「家に」标示遗落物品存在的地点）": "「忘れる」表把某物落在某处时地点用「に」（家に傘を忘れる），口语着急先喊「傘忘れちゃった」再补「家に！」。",
+              "家が傘を忘れてしまった！（房子把雨伞忘了）": "「に」不是主格，房子不能当主语。",
+              "家へ傘で帰ってしまった！（打着伞回家去了）": "说话人此时在外面刚发现没带伞，还没回家。"
+            }
+          },
+          "a0d5ff60be3693f8ba6a8fe95df2a1ef132211e17234f88438edbe08e07404cd": {
+            "background_glosses": [],
+            "option_notes": {
+              "暂时还不回去（日语「うん／はい」顺着对方问句的否定事实点头：“对，我还不回去”）": "中文母语者极易看反的点：日语对否定问句答「うん」是肯定对方的判断（“嗯，正如你所见，我还不回去”）！",
+              "立刻背起书包现在就回家": "若要反驳说“不，我现在就回”日语要说「ううん、今から帰るよ」。",
+              "表示自己早就已经到家了": "B 还在原地赶工，尚未回家。"
+            }
+          },
+          "877482c5f98b90517477724078fe2ebbf6fe5f61d48f7f7d5a0e355c1e239140": {
+            "background_glosses": [],
+            "option_notes": {
+              "の": "日常口语看见眼前情景好奇追问“你这就走啦？”，用普通体加升调终助词「の？」（＝行くのですか）最地道。",
+              "を": "宾格「を」不能接在动词原形后作疑问句尾。",
+              "へ": "方向助词「へ」不能接在动词原形后。"
+            }
+          },
+          "ef2bb41901450bd392686df6ee0b756ba2a012aee83b9a3a545004654e8f5d9f": {
+            "background_glosses": [],
+            "option_notes": {
+              "忘れちゃった": "「忘れてしまった」缩约为「忘れちゃった」，精准传达不小心忘带钥匙的懊恼语气。",
+              "忘れたがる": "「〜たがる」用于观察第三人称“想要做某事”，没有人想忘带钥匙，且不用于第一人称。",
+              "忘れなさい": "「〜なさい」是命令别人去忘掉，语境荒谬。"
+            }
+          },
+          "7d87c8579efa273f50265bc22d1ea45cd45ed0626c7b8b8cde21f6ad225292e1": {
+            "background_glosses": [],
+            "option_notes": {
+              "うん": "日语回应否定问句「食べないの？」且事实确实是不吃时，用肯定应答「うん（对，我不吃）」。",
+              "ううん": "若答「ううん（不）」则表示推翻否定，后面应该接“我要吃（食べるよ）”。",
+              "まさか": "该项表难以置信，不接平静的「今は食べないでおく（现在先不吃）」。"
+            }
+          }
+        }
+      }

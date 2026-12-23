@@ -1,0 +1,606 @@
+{
+        "item_fingerprint": "332d455dc90ceb9037348b38f7454aa3571a5444a323f75e7e84a120b6c81832",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "走进房间看到“窗户目前是打开的状态（不强调谁开的）”，自然的日语表达是哪句？",
+              "choices": [
+                "窓が開いています。",
+                "窓を開きます。",
+                "窓が開けています。"
+              ],
+              "answer": "窓が開いています。",
+              "feedback": "中文“门开着/灯关了”不强制区分施事与自发，但日语客观描写眼前状态优先用「自动词＋ている」（「窓が開いている・電気が消えている」）；「他动词＋ている」（「窓を開けている」）则指人正在开窗或刻意保持开窗动作。\n切勿把“门开着”直译成「ドアを開けている」；只描述眼前结果状态时，先选自动词「開いている／閉まっている」。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "contrast_discrimination",
+                "context_id": "opt_zhja_2_gm1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 17,
+                    "quote": "打开的状态"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:te_iru:result",
+                  "grammar:transitivity:pairs"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "寒いですね。後ろのドアが閉まっていませんよ。",
+              "task": "句中「ドアが閉まっていません」客观描述的是什么情况？",
+              "answer": "用自动词「閉まる＋ていない」描述眼前客观状态：后门目前没关上（敞着）",
+              "choices": [
+                "用自动词「閉まる＋ていない」描述眼前客观状态：后门目前没关上（敞着）",
+                "用他动词指责某个人此刻正站在门口拒绝关门",
+                "表示后门从明天开始将永久封闭不再使用",
+                "表示有人为了通风特意把后门提前锁死了"
+              ],
+              "feedback": "寒いですね。後ろのドアが閉まっていませんよ。\n真冷啊。后面的门没关严哦。\n成对记牢：门自己关着的状态是「ドアが閉まっている」（自动词），人正动手把门关上是「ドアを閉めている」（他动词）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:cb1570b3b8ab0dadb12a9fac33b657fe",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 9,
+                    "end": 20,
+                    "quote": "ドアが閉まっていません"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1210360:さむい:jmdict:1210360:sense:1",
+                  "word:jmdict:1269410:うしろ:jmdict:1269410:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "用他动词指责某个人此刻正站在门口拒绝关门": "「閉まる」是自动词，主格用「が」，只客观指出门没合拢的状态，不追究施事者。",
+                "表示后门从明天开始将永久封闭不再使用": "「〜ていません」描述眼前当下的未闭合状态，不是未来计划。",
+                "表示有人为了通风特意把后门提前锁死了": "人为特意做好准备保留结果要用「他动词＋てある」，且句中是否定形“没关上”。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "あ、大変！かばんのポケットから切符が出ていますよ。",
+              "task": "句中「切符が出ています」为什么用「出る」的「ている」形？",
+              "answer": "自动词「出る＋ている」表示动作完成后遗留在眼前的结果状态，即“车票露在外面”",
+              "choices": [
+                "自动词「出る＋ている」表示动作完成后遗留在眼前的结果状态，即“车票露在外面”",
+                "表示车票自己长了腿正在源源不断地往外掏东西",
+                "表示说话人打算待会儿亲手把车票拿出来检票",
+                "表示每天都有把车票放进口袋的日常习惯"
+              ],
+              "feedback": "あ、大変！かばんのポケットから切符が出ていますよ。\n啊，不好！车票从包口袋里露出来了哦。\n对比「出る／出す」：车票露在外面说「切符が出ている」（自动词结果态）；人正在掏车票说「切符を出している」（他动词进行态）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3071d01e9ffe4ecfe265e6b39c624021",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 23,
+                    "quote": "切符が出ています"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_kara_made:range",
+                  "word:jmdict:1124970:ポケット:jmdict:1124970:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1415000:たいへん:jmdict:1415000:sense:1",
+                  "word:kippu:ticket"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "表示车票自己长了腿正在源源不断地往外掏东西": "往外掏车票是他动词「切符を出しています」；「出ています」是露出一截的静止结果状态。",
+                "表示说话人打算待会儿亲手把车票拿出来检票": "注意：未来打算不用「自動詞＋ています」。",
+                "表示每天都有把车票放进口袋的日常习惯": "开头有提醒感叹「あ、大変！」，显然是指眼前突发看到的状态而非日常习惯。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "お客様が来ますから、部屋の窓が開けてあります。",
+              "task": "句中「窓が開けてあります」与「窓が開いています」在语感上有何核心差异？",
+              "answer": "「他动词開ける＋てある」暗示有人出于迎客通风等目的特意把窗打开并保持着",
+              "choices": [
+                "「他动词開ける＋てある」暗示有人出于迎客通风等目的特意把窗打开并保持着",
+                "「開けてあります」表示窗户此刻正在被风一点点吹开的过程",
+                "两者毫无区别，而且「開けてあります」前面必须把「が」改成「で」",
+                "「開けてあります」表示窗户坏了，怎么推也打不开"
+              ],
+              "feedback": "お客様が来ますから、部屋の窓が開けてあります。\n因为有客人要来，（特意提前把）房间的窗户打开通着风。\n黄金三角对比：① 单纯看见窗开着：「窓が開いている」；② 某人正动手开窗：「窓を開けている」；③ 某人特意开好窗留着：「窓が開けてある」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3a535c6f2a320ed59a4b188f16f02603",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 22,
+                    "quote": "窓が開けてあります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_aru",
+                  "grammar:particle_ga:subject",
+                  "word:jmdict:1001770:おきゃくさま:jmdict:1001770:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "「開けてあります」表示窗户此刻正在被风一点点吹开的过程": "被风吹开与人无关，绝不用暗示人为用意的「他动词＋てある」。",
+                "两者毫无区别，而且「開けてあります」前面必须把「が」改成「で」": "「他动词＋てある」把原受事对象提作状态主语，标准助词正是「窓が開けてあります」！",
+                "「開けてあります」表示窗户坏了，怎么推也打不开": "注意：打不开是可能否定形「開きません／開けられません」。"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "描述眼前看到的客观状态（“灯灭着”）：\n電気が（　）。",
+              "choices": [
+                "消えています",
+                "消しています",
+                "消すことです"
+              ],
+              "answer": "消えています",
+              "feedback": "中文“门开着/灯关了”不强制区分施事与自发，但日语客观描写眼前状态优先用「自动词＋ている」（「窓が開いている・電気が消えている」）；「他动词＋ている」（「窓を開けている」）则指人正在开窗或刻意保持开窗动作。\n切勿把“门开着”直译成「ドアを開けている」；只描述眼前结果状态时，先选自动词「開いている／閉まっている」。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "contextual_completion",
+                "context_id": "opt_zhja_2_gc1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 23,
+                    "end": 26,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:te_iru:result",
+                  "grammar:transitivity:pairs"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "来週の会議の時間はもう（　）いますか。",
+              "task": "询问“下周会议的时间已经定下来了吗？”（客观结果状态），应选哪一项？",
+              "answer": "決まって",
+              "choices": [
+                "決まって",
+                "決めて",
+                "決まり",
+                "決める"
+              ],
+              "feedback": "来週の会議の時間はもう決まっていますか。\n下周会议的时间已经定下来了吗？\n「決まる／決める」高频配对：时间或日程“已定好”说「時間が決まっている」（自动词结果存续）；我们“来定时间”说「時間を決める」（他动词）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:fbae0f761d5600b853e167d23a60d0c9",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 11,
+                    "end": 14,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1198360:かいぎ:jmdict:1198360:sense:1",
+                  "word:jmdict:1254180:きめる:jmdict:1254180:sense:1",
+                  "word:jmdict:1315920:じかん:jmdict:1315920:sense:1",
+                  "word:jmdict:1548010:らいしゅう:jmdict:1548010:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "決めて": "「決める」是他动词，前接「時間を決めています」表示某人正在商议决定时间；此处主语是「会議の時間は（が）」，问“时间定好了吗”须用自动词「決まっていますか」。",
+                "決まり": "注意：ます词干「決まり」不能直接接补助动词「います」。",
+                "決める": "注意：原形「決める」不能直接接「います」。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "寝る前に、父がリビングの電気を（　）います。",
+              "task": "句中有施事者「父が」和受事宾语「電気を」，描述“父亲正在关客厅的灯”，应选哪一项？",
+              "answer": "消して",
+              "choices": [
+                "消して",
+                "消えて",
+                "消え",
+                "消す"
+              ],
+              "feedback": "寝る前に、父がリビングの電気を消しています。\n睡觉前，父亲正在关客厅的灯。\n看到宾格助词「電気を」立刻锁定他动词「消す」→「電気を消しています」（正在关灯）；若前接「電気が」才是自动词「電気が消えています」（灯灭着）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:c3873e9fe584604930adf6a5876d7815",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1002290:おまえ:jmdict:1002290:sense:1",
+                  "word:jmdict:1350040:きえる:jmdict:1350040:sense:2",
+                  "word:jmdict:1350110:けす:jmdict:1350110:sense:2",
+                  "word:jmdict:1360010:ねる:jmdict:1360010:sense:1",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1497610:ちち:jmdict:1497610:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "消えて": "「消える」是自动词，只能说「電気が消えています」（灯灭着），绝不能接宾语「電気を消えています」！",
+                "消え": "自动词连用形既不能带宾语「を」，也不能直接接「います」。",
+                "消す": "注意：原形「消す」不能直接接「います」。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "この箱の中には古い手紙がたくさん（　）います。",
+              "task": "填入自动词「入る（はいる）」的て形，表示客观存续状态“盒子里装着许多旧信件”。",
+              "answer": "入って",
+              "choices": [],
+              "feedback": "この箱の中には古い手紙がたくさん入っています。\n这个盒子里装着许多旧信件。\n中文一个“装着／放着”，日语看视角：客观说里面有什么用自动词「手紙が入っている」，强调某人把信放进去用他动词「手紙を入れる／入れてある」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:014159ca79b512d3d383bde3a4c07476",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 16,
+                    "end": 19,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:existence",
+                  "word:jmdict:1265070:ふるい:jmdict:1265070:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1585650:はこ:jmdict:1585650:sense:1",
+                  "word:tegami:letter"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "入って",
+                "はいって"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "暑いので、母が部屋の窓を（　）ました。",
+              "task": "填入他动词「開ける（あける）」的ます连用形词干，表示“妈妈打开了房间的窗户”。",
+              "answer": "開け",
+              "choices": [],
+              "feedback": "暑いので、母が部屋の窓を開けました。\n因为很热，妈妈打开了房间的窗户。\n一看助词即分自他：「窓が開きました」（窗户开了，自动词）vs「母が窓を開けました」（妈妈把窗打开了，他动词）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:a5a154f54e5eb9ebec21d6fb7bcada31",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 12,
+                    "end": 15,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "word:jmdict:1343460:あつい:jmdict:1343460:sense:1",
+                  "word:jmdict:1401400:まど:jmdict:1401400:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:jmdict:1586270:あく:jmdict:1586270:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "開け",
+                "あけ"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "银行的门已经关着了（客观看到门处于关闭状态）。",
+              "task": "按自然语序排成一句话。",
+              "answer": "銀行のドアはもう閉まっています。",
+              "choices": [
+                "銀行の",
+                "ドアは",
+                "もう",
+                "閉まって",
+                "います。"
+              ],
+              "feedback": "銀行のドアはもう閉まっています。\n银行的门已经关着了。\n描述门已经关上的客观现存状态，使用自动词「閉まる」＋「ています」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:73553bb0f181260453322b8be9d84be5",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 23,
+                    "quote": "银行的门已经关着了（客观看到门处于关闭状态）。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:topic:wa",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1087820:ドア:jmdict:1087820:sense:1",
+                  "word:jmdict:1243490:ぎんこう:jmdict:1243490:sense:1",
+                  "word:jmdict:1436560:しまる:jmdict:1436560:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "銀行のドアはもう閉まっています。",
+                "もう銀行のドアは閉まっています。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "我把护照放进包里了。",
+              "task": "按自然语序排成一句话。",
+              "answer": "かばんにパスポートを入れました。",
+              "choices": [
+                "かばんに",
+                "パスポート",
+                "を",
+                "入れました。"
+              ],
+              "feedback": "かばんにパスポートを入れました。\n我把护照放进包里了。\n人主动把物品放进容器里，使用他动词结构：容器＋「に」＋物品＋「を入れる」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:e633a7428faa713d1ba3fab04a7c172e",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "我把护照放进包里了。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:existence",
+                  "grammar:particle_o:object",
+                  "word:jmdict:1465610:いれる:jmdict:1465610:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "かばんにパスポートを入れました。",
+                "パスポートをかばんに入れました。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            }
+          ],
+          "targeted_correction": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "夜遅いですから、あの店の電気はもう消していますね。",
+              "task": "路过商店看到店里灯已经灭着（不指某人正在按开关），标出部分误用了他动词进行态，请选出修正后的自然句子。",
+              "answer": "夜遅いですから、あの店の電気はもう消えていますね。",
+              "choices": [
+                "夜遅いですから、あの店の電気はもう消えていますね。",
+                "夜遅いですから、あの店の電気はもう消すていますね。",
+                "夜遅いですから、あの店の電気はもう消えるていますね。",
+                "夜遅いですから、あの店の電気をもう消えていますね。"
+              ],
+              "feedback": "夜遅いですから、あの店の電気はもう消えていますね。\n夜深了，那家店的灯已经灭着了呢。\n中文说“灯关了／灭着”，若误说他动词「消しています」会变成“有人此刻正动手关灯”；描述眼前灯已熄灭的状态要用自动词「消えています」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:135a0b509217ced403679c274032304e",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 24,
+                    "quote": "もう消していますね"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:conversation:ne",
+                  "grammar:topic:wa",
+                  "word:jmdict:1000430:あの:jmdict:1000430:sense:1",
+                  "word:jmdict:1012480:もう:jmdict:1012480:sense:1",
+                  "word:jmdict:1350040:きえる:jmdict:1350040:sense:2",
+                  "word:jmdict:1350110:けす:jmdict:1350110:sense:2",
+                  "word:jmdict:1421970:おそい:jmdict:1421970:sense:2",
+                  "word:jmdict:1443000:でんき:jmdict:1443000:sense:1",
+                  "word:jmdict:1536350:よる:jmdict:1536350:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:zh_ja:aspect_transitivity"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "夜遅いですから、あの店の電気はもう消すていますね。": "原形「消す」不能直接接「ています」，且「消す」是他动词。",
+                "夜遅いですから、あの店の電気はもう消えるていますね。": "注意：一段动词「消える」接「ています」必须去掉「る」加「て」变为「消えています」。",
+                "夜遅いですから、あの店の電気をもう消えていますね。": "自动词「消えています」不能搭配宾格助词「電気を」！"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "75c17f1a1ee4ffaf26992950820585a1ea462009751a0224aba625d46ffe006a": {
+            "background_glosses": [],
+            "option_notes": {
+              "窓が開いています。": "自动词「開く」接「ています」配合「が」，地道描述眼前结果存续状态。",
+              "窓を開きます。": "格助词与自他搭配不当，且非当前存续状态。",
+              "窓が開けています。": "他动词「開ける」不能以窗户作无意志主语表自然状态。"
+            }
+          },
+          "f9c373ae3e984e2b78e4fc9ebc0abb8c1d1a051e9866427c18861a7753e14d43": {
+            "background_glosses": [],
+            "option_notes": {
+              "消えています": "主语用「が」标示「電気」，配自动词「消える」的存续形表“灯灭着”。",
+              "消しています": "「消す」是他动词，不能直接配无意志主语「電気が」描写静态结果。",
+              "消すことです": "表劝告或定义，不表示眼前状态。"
+            }
+          },
+          "c4a25cab895f702aea3b6221aadf9c648ad331722375f8f0e249a0e63188e4c3": {
+            "background_glosses": [],
+            "option_notes": {
+              "用他动词指责某个人此刻正站在门口拒绝关门": "「閉まる」是自动词，主格用「が」，只客观指出门没合拢的状态，不追究施事者。",
+              "表示后门从明天开始将永久封闭不再使用": "「〜ていません」描述眼前当下的未闭合状态，不是未来计划。",
+              "表示有人为了通风特意把后门提前锁死了": "人为特意做好准备保留结果要用「他动词＋てある」，且句中是否定形“没关上”。"
+            }
+          },
+          "86f80eaeb1b28735c9460ec8668d666d583bea0998255d51ca0fd218cc6b3d11": {
+            "background_glosses": [],
+            "option_notes": {
+              "表示车票自己长了腿正在源源不断地往外掏东西": "往外掏车票是他动词「切符を出しています」；「出ています」是露出一截的静止结果状态。",
+              "表示说话人打算待会儿亲手把车票拿出来检票": "注意：未来打算不用「自動詞＋ています」。",
+              "表示每天都有把车票放进口袋的日常习惯": "开头有提醒感叹「あ、大変！」，显然是指眼前突发看到的状态而非日常习惯。"
+            }
+          },
+          "664b3827da1380f48cbc73173b2ad7b3b478e38bae9e40a9afbe2e12ec18dca2": {
+            "background_glosses": [],
+            "option_notes": {
+              "「開けてあります」表示窗户此刻正在被风一点点吹开的过程": "被风吹开与人无关，绝不用暗示人为用意的「他动词＋てある」。",
+              "两者毫无区别，而且「開けてあります」前面必须把「が」改成「で」": "「他动词＋てある」把原受事对象提作状态主语，标准助词正是「窓が開けてあります」！",
+              "「開けてあります」表示窗户坏了，怎么推也打不开": "注意：打不开是可能否定形「開きません／開けられません」。"
+            }
+          },
+          "2df45ed96a510d07da843f2ffb63fe5d719d807a1e106bf1f2b7cffc813e813c": {
+            "background_glosses": [],
+            "option_notes": {
+              "決めて": "「決める」是他动词，前接「時間を決めています」表示某人正在商议决定时间；此处主语是「会議の時間は（が）」，问“时间定好了吗”须用自动词「決まっていますか」。",
+              "決まり": "注意：ます词干「決まり」不能直接接补助动词「います」。",
+              "決める": "注意：原形「決める」不能直接接「います」。"
+            }
+          },
+          "563775378dd3cbf3172d869a2f2d7b4ba19f9fdb64e86f25092649a504bce1bd": {
+            "background_glosses": [],
+            "option_notes": {
+              "消えて": "「消える」是自动词，只能说「電気が消えています」（灯灭着），绝不能接宾语「電気を消えています」！",
+              "消え": "自动词连用形既不能带宾语「を」，也不能直接接「います」。",
+              "消す": "注意：原形「消す」不能直接接「います」。"
+            }
+          },
+          "7362a815227a53a02715807c6124475beab52402137b1c228da92b3b58c7416d": {
+            "background_glosses": [],
+            "option_notes": {
+              "夜遅いですから、あの店の電気はもう消すていますね。": "原形「消す」不能直接接「ています」，且「消す」是他动词。",
+              "夜遅いですから、あの店の電気はもう消えるていますね。": "注意：一段动词「消える」接「ています」必须去掉「る」加「て」变为「消えています」。",
+              "夜遅いですから、あの店の電気をもう消えていますね。": "自动词「消えています」不能搭配宾格助词「電気を」！"
+            }
+          }
+        }
+      }
