@@ -7,6 +7,7 @@ import hashlib
 import json
 import shutil
 import sqlite3
+import subprocess
 import sys
 from pathlib import Path
 
@@ -66,7 +67,6 @@ def materialize_resources(app_repo: Path, resources_dir: Path, work_dir: Path) -
     sys.path.insert(0, str(app_repo / "tools"))
 
     import content_source_split as splitter
-    import build_teaching_content
 
     if resources_dir.exists():
         shutil.rmtree(resources_dir)
@@ -93,9 +93,14 @@ def materialize_resources(app_repo: Path, resources_dir: Path, work_dir: Path) -
         for db_stem in ("sentence_annotations", "lexical_sentence_review", "natural_translations", "order_translations"):
             restore_sqlite_from_jsonl(REPO_ROOT / "annotation_sources" / db_stem, resources_dir / f"{db_stem}.sqlite3")
 
-        t_info = build_teaching_content.build(
-            teaching_json, resources_dir / "teaching_content.sqlite3", profile="personal", layout="sharded"
-        )
+        # Deep validation may import question grading, which initializes the
+        # catalogue before the first teaching database exists. Keep this first
+        # pass separate so Bridge loads its catalogue from the completed file.
+        t_info = json.loads(subprocess.check_output([
+            sys.executable, "-X", "utf8", str(app_repo / "tools/build_teaching_content.py"),
+            str(teaching_json), str(resources_dir / "teaching_content.sqlite3"),
+            "--profile", "personal", "--layout", "sharded",
+        ]))
         shutil.copy2(REPO_ROOT / "NOTICE.txt", resources_dir / "NOTICE.txt")
         shutil.copytree(REPO_ROOT / "media", resources_dir / "media")
         shutil.copytree(REPO_ROOT / "glyph_origins", resources_dir / "glyph_origins")
