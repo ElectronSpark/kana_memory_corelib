@@ -1,5 +1,6 @@
 {
         "item_fingerprint": "efce92608ab6dc4013d4f88bc263c0a733ea4fcd46ef28a1f8a67f4e7db77684",
+        "item_revision": "s12-s14-vocab-w109-20261215.6",
         "templates": {
           "vocab_meaning": [
             {
@@ -69,6 +70,34 @@
               ],
               "answer": "医学",
               "feedback": "姉は大学に入って医学を専攻している。（姐姐上了大学，主修医学。）\n「医学」指研究疾病预防与治疗的学术学科；「医療」则指医院看病救人的具体医疗实践与服务体系。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "word_in_context",
+                "context_id": "w109_410_wic_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 21,
+                    "end": 23,
+                    "quote": "医学"
+                  }
+                ],
+                "background_ids": [],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "选出句中「医学」的意思：\n姉は大学に入って医学を専攻している。",
+              "choices": [
+                "研究人体疾病与防治的学科",
+                "研究动物疾病与防治的学科",
+                "研究药物制备与检验的学科",
+                "研究食品加工与保藏的学科"
+              ],
+              "answer": "研究人体疾病与防治的学科",
+              "feedback": "姉は大学に入って医学を専攻している。（姐姐上了大学，主修医学。）\n「医学（いがく）を専攻する」指主修医学。「専攻する」前面是所学专业，这里没有说姐姐已经在行医。",
               "practice": {
                 "schema_version": 1,
                 "reviewed": true,
@@ -238,6 +267,64 @@
                 "background_ids": [],
                 "opens_after_reviews": 0
               }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "姉は大学に入って（　）を専攻している。",
+              "task": "根据句意选词填入括号：姐姐上大学后，主修研究疾病防治的学科。",
+              "choices": [
+                "医学",
+                "病院",
+                "患者",
+                "体温"
+              ],
+              "answer": "医学",
+              "feedback": "姉は大学に入って医学を専攻している。（姐姐上了大学，主修医学。）\n常搭配「医学を学ぶ（学医）」「医学が進歩する（医学进步）」「医学部（医学院）」。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "contextual_cloze",
+                "context_id": "w109_410_vu_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 8,
+                    "end": 11,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "input_mode": "choice",
+              "prompt": "（　）の進歩で治せる病気が増えた。",
+              "task": "根据句意选词填入括号：诊疗技术不断进步，能治好的病也更多了。",
+              "choices": [
+                "医学",
+                "文学",
+                "地理",
+                "語学"
+              ],
+              "answer": "医学",
+              "feedback": "医学の進歩で治せる病気が増えた。（随着医学的进步，能够治愈的疾病增多了。）\n常搭配「医学を学ぶ（学医）」「医学が進歩する（医学进步）」「医学部（医学院）」。",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "contextual_cloze",
+                "context_id": "w109_410_vu_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 3,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [],
+                "opens_after_reviews": 0
+              }
             }
           ],
           "vocab_recall": [
@@ -344,6 +431,33 @@
           },
           "e435e10443ec255a7f5e0bbcf8095bd558ad70febd1fad7ad99b41aa2dc7f3cd": {
             "background_glosses": []
+          },
+          "a3ff3dcf506d13e5d399badbf99a12ca4f1e38b05a7f68f457988e727d4be29a": {
+            "background_glosses": [],
+            "option_notes": {
+              "研究人体疾病与防治的学科": "「医学を専攻する」指主修研究人体疾病和防治方法的专业。",
+              "研究动物疾病与防治的学科": "以动物疾病防治为对象的是兽医专业。",
+              "研究药物制备与检验的学科": "药物制备和检验更符合药学专业的研究方向。",
+              "研究食品加工与保藏的学科": "食品加工和保藏是食品专业的研究方向。"
+            }
+          },
+          "7860ad5bba685e9e090e7e8d89da7ed456213acec61bbde1da5e175afc4e5777": {
+            "background_glosses": [],
+            "option_notes": {
+              "医学": "填入句中构成「姉は大学に入って医学を専攻している。」（姐姐上了大学，主修医学。）。",
+              "病院": "意为医院，是场所而非学科名称，不能说「主修医院」。",
+              "患者": "意为患者，指人而非专业学科，不搭配「専攻する」。",
+              "体温": "意为体温，不是大学主修的学科名。"
+            }
+          },
+          "ff0bdca9d0176b22bd725a7ecd288199e2385f3c33587236a073a200871ad660": {
+            "background_glosses": [],
+            "option_notes": {
+              "医学": "填入句中构成「医学の進歩で治せる病気が増えた。」（随着医学的进步，能够治愈的疾病增多了。）。",
+              "文学": "意为文学，文学研究与治愈躯体疾病无直接因果关系。",
+              "地理": "意为地理，不能使可治愈的疾病增多。",
+              "語学": "意为语言学、外语学习，与攻克疾病不搭。"
+            }
           }
         }
       }
