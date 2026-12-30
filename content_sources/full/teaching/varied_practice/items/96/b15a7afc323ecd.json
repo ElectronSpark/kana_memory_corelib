@@ -1,0 +1,257 @@
+{
+        "item_fingerprint": "9d43b85419fcf5dd9267f79233c803dddc154b4beb33395a3f34e8767e7d2851",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "prompt": "【模拟车站广播】\nまもなく二番線に電車が参ります。危ないですから、黄色い線の内側までお下がりください。",
+              "task": "这段站台广播要求乘客立刻执行的核心动作是什么？",
+              "choices": [
+                "退到黄线内侧等候（お下がりください＝请往后退）",
+                "立刻跑下楼梯离开车站（下がる误解为下楼出站）",
+                "走上二号站台的轨道去坐车"
+              ],
+              "answer": "退到黄线内侧等候（お下がりください＝请往后退）",
+              "feedback": "阅读日本车站与街景告示的三步拆解法：①先找句末「お／ご〜ください」（要你执行什么动作，如お下がりください＝请往后退）；②再看前面的「まで／に／で」锁定动作位置或界限（黄色い線の内側まで＝退到黄线内侧）；③遇到「危ないですから／雨のため」即前置原因提醒。\n不要被长串敬语前缀吓住：剥掉美化与尊敬外壳「お＋连用形＋ください」，内核全是你早已学过的基础动词（下がる、注意する、待つ、乗る）！",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_1_gm_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 42,
+                    "end": 50,
+                    "quote": "お下がりください"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:politeness:teichou",
+                  "grammar:reason:kara",
+                  "grammar:respect:o_ni_naru"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【模拟车站广播】\nまもなく二番線に電車が参ります。",
+              "task": "广播中「電車が参ります」的「参ります」对应哪个基础日常动词？",
+              "choices": [
+                "来ます（来る的郑重语：电车就要进站来了）",
+                "帰ります（电车已经收车回库了）",
+                "止まります（电车因故障永远停运了）"
+              ],
+              "answer": "来ます（来る的郑重语：电车就要进站来了）",
+              "feedback": "阅读日本车站与街景告示的三步拆解法：①先找句末「お／ご〜ください」（要你执行什么动作，如お下がりください＝请往后退）；②再看前面的「まで／に／で」锁定动作位置或界限（黄色い線の内側まで＝退到黄线内侧）；③遇到「危ないですから／雨のため」即前置原因提醒。\n不要被长串敬语前缀吓住：剥掉美化与尊敬外壳「お＋连用形＋ください」，内核全是你早已学过的基础动词（下がる、注意する、待つ、乗る）！",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_1_gm_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 24,
+                    "quote": "参ります"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:politeness:teichou",
+                  "grammar:reason:kara",
+                  "grammar:respect:o_ni_naru"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【模拟商场告示】\n本日は雨のため、足元が滑りやすくなっております。ご注意ください。",
+              "task": "拆解复合谓语「滑りやすくなっております」，它由哪三层已学语法叠合而成？",
+              "choices": [
+                "滑りやすい（容易滑）＋なる（变得）＋ております（ている的郑重存续态）＝地面正处于湿滑状态",
+                "滑りたい（想滑冰）＋ない（否定）＝今天禁止滑冰",
+                "滑る（滑）＋させる（使役）＝请店员故意把地弄滑"
+              ],
+              "answer": "滑りやすい（容易滑）＋なる（变得）＋ております（ている的郑重存续态）＝地面正处于湿滑状态",
+              "feedback": "阅读日本车站与街景告示的三步拆解法：①先找句末「お／ご〜ください」（要你执行什么动作，如お下がりください＝请往后退）；②再看前面的「まで／に／で」锁定动作位置或界限（黄色い線の内側まで＝退到黄线内侧）；③遇到「危ないですから／雨のため」即前置原因提醒。\n不要被长串敬语前缀吓住：剥掉美化与尊敬外壳「お＋连用形＋ください」，内核全是你早已学过的基础动词（下がる、注意する、待つ、乗る）！",
+              "safe": false,
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_clause_parsing",
+                "context_id": "w107_auth_1_gm_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 20,
+                    "end": 32,
+                    "quote": "滑りやすくなっております"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:politeness:teichou",
+                  "grammar:reason:kara",
+                  "grammar:respect:o_ni_naru"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "prompt": "【迁移新句·站台广播】车门马上要关了，请不要勉强抢上车，请等候下一班电车：\nまもなくドアが閉まります。無理に乗らないで、次の電車を（　）。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "お待ちください",
+                "お食べください",
+                "お迷いください"
+              ],
+              "answer": "お待ちください",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "阅读日本车站与街景告示的三步拆解法：①先找句末「お／ご〜ください」（要你执行什么动作，如お下がりください＝请往后退）；②再看前面的「まで／に／で」锁定动作位置或界限（黄色い線の内側まで＝退到黄线内侧）；③遇到「危ないですから／雨のため」即前置原因提醒。\n不要被长串敬语前缀吓住：剥掉美化与尊敬外壳「お＋连用形＋ください」，内核全是你早已学过的基础动词（下がる、注意する、待つ、乗る）！",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_1_gc_1",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 65,
+                    "end": 68,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:politeness:teichou",
+                  "grammar:reason:kara",
+                  "grammar:respect:o_ni_naru"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【迁移新句·馆内告示】馆内禁止拍照，敬请配合：\n館内での写真撮影はご遠慮ください。ご協力（　）お願いします。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "を",
+                "へ",
+                "で"
+              ],
+              "answer": "を",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "阅读日本车站与街景告示的三步拆解法：①先找句末「お／ご〜ください」（要你执行什么动作，如お下がりください＝请往后退）；②再看前面的「まで／に／で」锁定动作位置或界限（黄色い線の内側まで＝退到黄线内侧）；③遇到「危ないですから／雨のため」即前置原因提醒。\n不要被长串敬语前缀吓住：剥掉美化与尊敬外壳「お＋连用形＋ください」，内核全是你早已学过的基础动词（下がる、注意する、待つ、乗る）！",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_1_gc_2",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 44,
+                    "end": 47,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:politeness:teichou",
+                  "grammar:reason:kara",
+                  "grammar:respect:o_ni_naru"
+                ],
+                "opens_after_reviews": 0
+              }
+            },
+            {
+              "prompt": "【迁移新句·下车广播】下车之际，请注意不要落下随身物品：\nお降りの際は、お忘れ物のないよう（　）。",
+              "task": "根据情境补全最自然的日语表达。",
+              "choices": [
+                "ご注意ください",
+                "お持ち帰りで",
+                "どういたしまして"
+              ],
+              "answer": "ご注意ください",
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "feedback": "阅读日本车站与街景告示的三步拆解法：①先找句末「お／ご〜ください」（要你执行什么动作，如お下がりください＝请往后退）；②再看前面的「まで／に／で」锁定动作位置或界限（黄色い線の内側まで＝退到黄线内侧）；③遇到「危ないですから／雨のため」即前置原因提醒。\n不要被长串敬语前缀吓住：剥掉美化与尊敬外壳「お＋连用形＋ください」，内核全是你早已学过的基础动词（下がる、注意する、待つ、乗る）！",
+              "practice": {
+                "schema_version": 1,
+                "reviewed": true,
+                "task_family": "authentic_transfer_cloze",
+                "context_id": "w107_auth_1_gc_3",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 45,
+                    "end": 48,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:politeness:teichou",
+                  "grammar:reason:kara",
+                  "grammar:respect:o_ni_naru"
+                ],
+                "opens_after_reviews": 0
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "94469c725e95cf85e60eb5626e2a1827e98d341629253c2feffe681af94bba7b": {
+            "background_glosses": [],
+            "option_notes": {
+              "退到黄线内侧等候（お下がりください＝请往后退）": "「黄色い線の内側までお下がりください」中「下がる」指从站台边缘往后退一步，剥开「お〜ください」即核心动词「下がる」。",
+              "立刻跑下楼梯离开车站（下がる误解为下楼出站）": "站台安全线语境下「下がる」是往后退，不是下楼出站。",
+              "走上二号站台的轨道去坐车": "广播正因为危险（危ないですから）要求远离轨道退回黄线内。"
+            }
+          },
+          "dd6051feae67ef18a75bcf7fc54ecbd9370fc45c5ece2e34e0e8055b4ad3bbbd": {
+            "background_glosses": [],
+            "option_notes": {
+              "来ます（来る的郑重语：电车就要进站来了）": "公共交通广播对本公司列车进站惯用郑重语「参ります（＝来ます）」，听懂这一个词就能抓住所有进站提示。",
+              "帰ります（电车已经收车回库了）": "回库停运不是「参ります」。",
+              "止まります（电车因故障永远停运了）": "故障停运会说「運転を見合わせております」。"
+            }
+          },
+          "96fdac9a6e71ceaf9651358a711f49aab5b694cf2046c6f2d0da72259567ba9d": {
+            "background_glosses": [],
+            "option_notes": {
+              "滑りやすい（容易滑）＋なる（变得）＋ております（ている的郑重存续态）＝地面正处于湿滑状态": "真实语域的长谓语只要从左往右拆开「やすい→くなる→ております」，每一层都是熟语法！",
+              "滑りたい（想滑冰）＋ない（否定）＝今天禁止滑冰": "句中无愿望助动词たい或否定。",
+              "滑る（滑）＋させる（使役）＝请店员故意把地弄滑": "完全不含使役形。"
+            }
+          },
+          "b97722324c1a5fde8efe465dbcec9ff2c1afe198e120d14903c0e3cc003badec": {
+            "background_glosses": [],
+            "option_notes": {
+              "お待ちください": "「お＋待つ连用形待ち＋ください」构成车站广播标准敬语「お待ちください（请等候）」。",
+              "お食べください": "「お食べください（请吃）」与等候下一班电车不符。",
+              "お迷いください": "「迷う」不构成此类车站候车指令。"
+            }
+          },
+          "f91b75611fa10197f6c4264612fb0aafd11b73a476be33369cf6844606cfb876": {
+            "background_glosses": [],
+            "option_notes": {
+              "を": "告示牌结尾高频句「ご協力をお願いします（敬请予以配合）」，宾语用「を」。",
+              "へ": "该项表移动方向，不接「お願いします」标示请求事项。",
+              "で": "此处「ご協力」是请求对方给予的对象而非支付工具，用「を」。"
+            }
+          },
+          "0658767ed7cd8e26ca3bd2bea1442a76858b77f25669e57929a4780d47b869cd": {
+            "background_glosses": [],
+            "option_notes": {
+              "ご注意ください": "车厢广播固定提醒「お忘れ物のないようご注意ください（请注意勿忘随身物品）」。",
+              "お持ち帰りで": "这是快餐店点单外带用语。",
+              "どういたしまして": "这是回应感谢的“不客气”。"
+            }
+          }
+        }
+      }

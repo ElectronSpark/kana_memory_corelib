@@ -1,0 +1,649 @@
+{
+        "item_fingerprint": "cf13269cbb2a55434bfff21b61fdfc91d475126474e240b3515f0b9c06ba8128",
+        "templates": {
+          "grammar_meaning": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "机の上に、母への手紙と母からの手紙が置いてあります。",
+              "task": "句中「母への手紙」与「母からの手紙」有什么区别？",
+              "answer": "「母への手紙」是准备寄给母亲的信，「母からの手紙」是母亲寄过来的信",
+              "choices": [
+                "「母への手紙」是准备寄给母亲的信，「母からの手紙」是母亲寄过来的信",
+                "两者意思完全一样，都可以改写成「母にの手紙」",
+                "前者是母亲亲手写的信，后者是写给母亲的回信",
+                "前者表示信放在母亲身边，后者表示信已经被拿走了"
+              ],
+              "feedback": "机の上に、母への手紙と母からの手紙が置いてあります。\n桌子上放着写给母亲的信和母亲寄来的信。\n只说「母の手紙」会产生收发歧义；用「母への手紙」（给妈妈的）和「母からの手紙」（来自妈妈的）则一字千钧、毫不含糊。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:ab18b378a02c75685237b3cad83a1daa",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "quote": "母への手紙"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:aspect:te_aru",
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1220210:つくえ:jmdict:1220210:sense:1",
+                  "word:jmdict:1421850:おく:jmdict:1421850:sense:1",
+                  "word:jmdict:1514990:はは:jmdict:1514990:sense:1",
+                  "word:tegami:letter"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "两者意思完全一样，都可以改写成「母にの手紙」": "方向完全相反，且日语语法严禁「×にの」的组合！",
+                "前者是母亲亲手写的信，后者是写给母亲的回信": "把方向说反了：「へ」指向收信目标，「から」标出来信起点。",
+                "前者表示信放在母亲身边，后者表示信已经被拿走了": "「への／からの」修饰「手紙」说明信件收发方向，不表示是否被拿走。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "駅の近くには店がたくさんありますが、この辺りにはあまりありません。",
+              "task": "句中为什么要叠用「近くには」「この辺りには」，而不只单用「は」？",
+              "answer": "保留存在句位置助词「に」，再加「は」将两处地点树为鲜明对比的话题",
+              "choices": [
+                "保留存在句位置助词「に」，再加「は」将两处地点树为鲜明对比的话题",
+                "「には」专用于标示动作所使用的交通工具",
+                "这里的「に」表示具体钟点时刻，「は」表示否定",
+                "「には」等同于宾语助词「を」，后面必须接他动词"
+              ],
+              "feedback": "駅の近くには店がたくさんありますが、この辺りにはあまりありません。\n车站附近有很多商店，而这一带却没多少。\n基础存在句「AにBがある」想把地点A提作话题或与另一地点对比时，固定叠合为「Aには」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:f1f068e19ff39119946814724076db2a",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "近くには"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:existence",
+                  "grammar:topic:wa",
+                  "word:jmdict:1175140:えき:jmdict:1175140:sense:1",
+                  "word:jmdict:1242160:ちかく:jmdict:1242160:sense:1",
+                  "word:jmdict:1415870:たくさん:jmdict:1415870:sense:1",
+                  "word:jmdict:1582120:みせ:jmdict:1582120:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "「には」专用于标示动作所使用的交通工具": "交通工具加对比话题应为「では」（如「電車では三十分かかる」），不是「には」。",
+                "这里的「に」表示具体钟点时刻，「は」表示否定": "「駅の近く」「この辺り」是空间位置词，「は」只提示对比话题本身不表否定。",
+                "「には」等同于宾语助词「を」，后面必须接他动词": "注意：谓语「あります／ありません」是存在自动词。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "日本では家に入る時、玄関で靴を脱ぎます。",
+              "task": "句中开头使用复合助词「日本では」的作用是什么？",
+              "answer": "保留活动范围舞台助词「で」，再加「は」把“在日本这一社会范围里”立为全句话题",
+              "choices": [
+                "保留活动范围舞台助词「で」，再加「は」把“在日本这一社会范围里”立为全句话题",
+                "表示“日本”是制作鞋子的物理原材料",
+                "表示“从日本出发离开”的移动起点",
+                "这是名词句否定形「ではありません」的口语缩写"
+              ],
+              "feedback": "日本では家に入る時、玄関で靴を脱ぎます。\n在日本进屋时，要在玄关脱鞋。\n介绍某国、某校、某家的习惯规矩时，句首最常使用「日本では」「この学校では」「うちでは」（范围舞台「で」＋话题「は」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:c875d9972bf37112a2ba3d8081970f25",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 4,
+                    "quote": "日本では"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008450:では:jmdict:1008450:sense:1",
+                  "word:jmdict:1191730:いえ:jmdict:1191730:sense:1",
+                  "word:jmdict:1246700:くつ:jmdict:1246700:sense:1",
+                  "word:jmdict:1263400:げんかん:jmdict:1263400:sense:1",
+                  "word:jmdict:1416400:ぬぐ:jmdict:1416400:sense:1",
+                  "word:jmdict:1465590:はいる:jmdict:1465590:sense:1",
+                  "word:jmdict:1582710:にほん:jmdict:1582710:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "表示“日本”是制作鞋子的物理原材料": "「日本」是国家地域范围，不表制作材料。",
+                "表示“从日本出发离开”的移动起点": "移动起点加话题是「日本からは」，不是「日本では」。",
+                "这是名词句否定形「ではありません」的口语缩写": "只有在句末谓语位置「〜ではない／ではありません」才是判定否定；句首「场所＋では＋动作句」是「で＋は」的话题叠合！"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": true,
+              "prompt": "甘いお菓子は食べますが、辛い料理はあまり食べません。",
+              "task": "句中「お菓子」「料理」原本都是「食べます」的宾语，为什么后面没有出现「を」？",
+              "answer": "宾格助词「を」遇到对比话题助词「は」时直接被吞并取代，不能说「×お菓子をは」",
+              "choices": [
+                "宾格助词「を」遇到对比话题助词「は」时直接被吞并取代，不能说「×お菓子をは」",
+                "因为「食べる」是自动词，本来就永远不能搭配助词「を」",
+                "这里的「お菓子」其实是吃东西的主语，所以省略了「が」",
+                "口语中其实更推荐写成「お菓子をは食べますが、料理をは食べません」"
+              ],
+              "feedback": "甘いお菓子は食べますが、辛い料理はあまり食べません。\n甜点心我吃，但辣菜我不太吃。\n把宾语提前或作对比话题时：「お菓子を食べます」＋「は」→「お菓子は食べます」（「を」被「は」直接吞并）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "grammar_in_context",
+                "context_id": "context:3220ff428ba8a4489ca24c5239887050",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 6,
+                    "quote": "お菓子は"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_o:object",
+                  "grammar:topic:wa",
+                  "word:jmdict:1213400:あまい:jmdict:1213400:sense:1",
+                  "word:jmdict:1358280:たべる:jmdict:1358280:sense:1",
+                  "word:jmdict:1365850:からい:jmdict:1365850:sense:1",
+                  "word:jmdict:1554310:りょうり:jmdict:1554310:sense:1",
+                  "word:jmdict:1584930:あまり:jmdict:1584930:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "因为「食べる」是自动词，本来就永远不能搭配助词「を」": "「食べる」是典型的他动词，中性陈述句说「お菓子を食べます」。",
+                "这里的「お菓子」其实是吃东西的主语，所以省略了「が」": "注意：点心是被人吃的宾语而非吃东西的主语（不过主格「が」遇「は」同样会被吞并）。",
+                "口语中其实更推荐写成「お菓子をは食べますが、料理をは食べません」": "现代标准日语中「×をは」属于语法错误，无论口语书面语都不用。"
+              }
+            }
+          ],
+          "grammar_cloze": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "今夜、高校時代の友達（　）約束があります。",
+              "task": "选出填入（　）最自然的一项（今晚有和高中时代朋友的约定）。",
+              "answer": "との",
+              "choices": [
+                "との",
+                "と",
+                "にの",
+                "をは"
+              ],
+              "feedback": "今夜、高校時代の友達との約束があります。\n今晚有和高中时代朋友的约定。\n注意动词句变名词短语的转换：「友達と約束する」（动词句）→「友達との約束」（修饰名词必加「の」）。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:d09859db2c8f4a615646a4ac9fa7966c",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_to:companionship",
+                  "word:jmdict:1289520:こんや:jmdict:1289520:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "と": "格助词「と」只能连向动词（如「友達と約束する」），后面直接修饰名词「約束」时必须加「の」变成「との」！",
+                "にの": "日语严禁「×にの」叠用，且共同约定的同伴对象用「と」不用「に」。",
+                "をは": "注意：「×をは」是不合法的助词组合。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "京都（　）生活はとても楽しくて、いい思い出になりました。",
+              "task": "选出填入（　）最自然的一项（在京都的生活非常愉快，成了美好的回忆）。",
+              "answer": "での",
+              "choices": [
+                "での",
+                "で",
+                "にの",
+                "ではの"
+              ],
+              "feedback": "京都での生活はとても楽しくて、いい思い出になりました。\n在京都的生活非常愉快，成了美好的回忆。\n从动词句「京都で生活する」变为名词短语“在京都的生活”，用「京都での生活」最准确地道。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:6e803b03556cc5bab27f1d1056f364a4",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 2,
+                    "end": 5,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1008450:では:jmdict:1008450:sense:1",
+                  "word:jmdict:1008630:とても:jmdict:1008630:sense:1",
+                  "word:jmdict:1207240:たのしい:jmdict:1207240:sense:1",
+                  "word:jmdict:1338240:でる:jmdict:1338240:sense:1",
+                  "word:jmdict:1378860:せいかつ:jmdict:1378860:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1",
+                  "word:jmdict:2820690:いい:jmdict:2820690:sense:1",
+                  "word:jmdict:2834138:おもいきり:jmdict:2834138:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "で": "单用「で」不能直接跨越去修饰后面的名词「生活」，必须加「の」构成「京都での生活」。",
+                "にの": "注意：「×にの」在现代日语中不成立。",
+                "ではの": "注意：话题助词「は」后面不能再加「の」修饰名词。"
+              }
+            },
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "田中さんとはよく話しますが、佐藤さん（　）まだ話したことがありません。",
+              "task": "选出填入（　）最自然的一项（我和田中常聊天，但和佐藤还没说过话）。",
+              "answer": "とは",
+              "choices": [
+                "とは",
+                "をは",
+                "がは",
+                "とが"
+              ],
+              "feedback": "田中さんとはよく話しますが、佐藤さんとはまだ話したことがありません。\n我和田中常聊天，但和佐藤还没说过话。\n交谈同伴「と」加上对比话题「は」叠合为「とは」，前后呼应对比十分清晰。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "context_choice",
+                "context_id": "context:3106bb3d9f3ac848882b3afccfe50537",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 18,
+                    "end": 21,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_to:companionship",
+                  "grammar:topic:wa",
+                  "word:jmdict:1313580:こと:jmdict:1313580:sense:1",
+                  "word:jmdict:1527110:まだ:jmdict:1527110:sense:2",
+                  "word:jmdict:1562350:はなす:jmdict:1562350:sense:1",
+                  "word:jmdict:1605870:よく:jmdict:1605870:sense:2"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "をは": "「×をは」违反吞并规则，且「話す」的交谈对象不用「を」。",
+                "がは": "「×がは」违反吞并规则，日语不存在这种组合。",
+                "とが": "同伴助词「と」后接对比话题应用「とは」，不存在「×とが」。"
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "卒業する日、お世話になった先生（　）手紙を書きました。",
+              "task": "填入两假名复合助词，修饰名词「手紙」表示“写给老师的信”。",
+              "answer": "への",
+              "choices": [],
+              "feedback": "卒業する日、お世話になった先生への手紙を書きました。\n毕业那天，我写了致照顾过我的老师的信。\n牢记铁律：动词句可说「先生に手紙を書く」，一旦修饰名词变成“给老师的信”，严禁「×先生にの手紙」，必须用「先生への手紙」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:e1b23260c491c8f9bae22cde62b419d9",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 15,
+                    "end": 18,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1157170:する:jmdict:1157170:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1374300:せわ:jmdict:1374300:sense:1",
+                  "word:jmdict:1387990:せんせい:jmdict:1387990:sense:1",
+                  "word:jmdict:1405890:そつぎょう:jmdict:1405890:sense:1",
+                  "word:jmdict:1463770:ひ:jmdict:1463770:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1",
+                  "word:tegami:letter"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "への"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "text",
+              "strict": true,
+              "safe": false,
+              "prompt": "この図書館（　）静かに本を読んでください。",
+              "task": "填入两假名复合助词（舞台范围＋话题），表示“在这座图书馆里，请安静看书”。",
+              "answer": "では",
+              "choices": [],
+              "feedback": "この図書館では静かに本を読んでください。\n在这座图书馆里，请安静看书。\n先判谓语性质：看书是动作舞台用「図書館で」；再加话题范围提示「は」→「この図書館では」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "contextual_completion",
+                "context_id": "context:02d5f42d576f7b1e586865bdbe2c47ac",
+                "scaffold": "retrieval",
+                "target_spans": [
+                  {
+                    "start": 5,
+                    "end": 8,
+                    "quote": "（　）"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_de:location",
+                  "grammar:topic:wa",
+                  "word:jmdict:1008450:では:jmdict:1008450:sense:1",
+                  "word:jmdict:1370420:としょかん:jmdict:1370420:sense:1",
+                  "word:jmdict:1381820:しずか:jmdict:1381820:sense:1",
+                  "word:jmdict:1456360:よむ:jmdict:1456360:sense:1",
+                  "word:jmdict:1522150:ほん:jmdict:1522150:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "では"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            }
+          ],
+          "grammar_reorder": [
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "这间屋子里没有电视机。",
+              "task": "按自然语序排成一句话。",
+              "answer": "この部屋にはテレビがありません。",
+              "choices": [
+                "この部屋",
+                "には",
+                "テレビが",
+                "ありません。"
+              ],
+              "feedback": "この部屋にはテレビがありません。\n这间屋子里没有电视机。\n存在句位置「この部屋に」叠合话题「は」构成「この部屋には」，自然引出屋内设施情况。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:c6030f627a6d02533e94d35645bc8a08",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 11,
+                    "quote": "这间屋子里没有电视机。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:existence",
+                  "grammar:topic:wa",
+                  "word:jmdict:1080510:テレビ:jmdict:1080510:sense:1",
+                  "word:jmdict:1499320:へや:jmdict:1499320:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "この部屋にはテレビがありません。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            },
+            {
+              "input_mode": "reorder",
+              "strict": true,
+              "safe": false,
+              "prompt": "请遵守和朋友的约定。",
+              "task": "按自然语序排成一句话。",
+              "answer": "友達との約束を守ってください。",
+              "choices": [
+                "友達",
+                "との",
+                "約束を",
+                "守って",
+                "ください。"
+              ],
+              "feedback": "友達との約束を守ってください。\n请遵守和朋友的约定。\n同伴助词「と」加连体「の」构成「友達との約束」，准确修饰名词「約束」。",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "sentence_reconstruction",
+                "context_id": "context:963b5446898826177ae853a5e1c5e489",
+                "scaffold": "cued",
+                "target_spans": [
+                  {
+                    "start": 0,
+                    "end": 10,
+                    "quote": "请遵守和朋友的约定。"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_no:possession",
+                  "grammar:particle_to:companionship",
+                  "word:jmdict:1327120:まもる:jmdict:1327120:sense:1",
+                  "word:jmdict:1538130:やくそく:jmdict:1538130:sense:1",
+                  "word:jmdict:1540170:ともだち:jmdict:1540170:sense:1"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "accepted_answers": [
+                "友達との約束を守ってください。"
+              ],
+              "support": {
+                "audio_safe": false,
+                "reading_safe": false,
+                "accent_safe": false
+              }
+            }
+          ],
+          "targeted_correction": [
+            {
+              "input_mode": "choice",
+              "strict": true,
+              "safe": false,
+              "prompt": "誕生日に、遠くに住んでいる祖母にの手紙を書きました。",
+              "task": "句中标出部分违反了格助词加「の」的组合铁律，请选出修正后的自然句子。",
+              "answer": "誕生日に、遠くに住んでいる祖母への手紙を書きました。",
+              "choices": [
+                "誕生日に、遠くに住んでいる祖母への手紙を書きました。",
+                "誕生日に、遠くに住んでいる祖母をのの手紙を書きました。",
+                "誕生日に、遠くに住んでいる祖母がの手紙を書きました。",
+                "誕生日に、遠くに住んでいる祖母へ手紙のを書きました。"
+              ],
+              "feedback": "誕生日に、遠くに住んでいる祖母への手紙を書きました。\n生日那天，我给住在远方的外婆（奶奶）写了一封信。\n记住这条永不出错的替换规则：日语没有「×にの」，凡是“寄给／送给／通往某处的＋名词”，一律用「への」！",
+              "practice": {
+                "schema_version": 1,
+                "task_family": "error_correction",
+                "context_id": "context:0dd66ddbaa06b4b2e05ea2830d379b40",
+                "scaffold": "recognition",
+                "target_spans": [
+                  {
+                    "start": 13,
+                    "end": 19,
+                    "quote": "祖母にの手紙"
+                  }
+                ],
+                "background_ids": [
+                  "grammar:particle_ni:destination",
+                  "grammar:particle_no:possession",
+                  "word:jmdict:1177800:とおい:jmdict:1177800:sense:1",
+                  "word:jmdict:1334040:すむ:jmdict:1334040:sense:1",
+                  "word:jmdict:1343950:かく:jmdict:1343950:sense:1",
+                  "word:jmdict:1396860:そぼ:jmdict:1396860:sense:1",
+                  "word:jmdict:1419110:たんじょうび:jmdict:1419110:sense:1",
+                  "word:jmdict:1577980:いる:jmdict:1577980:sense:1",
+                  "word:jmdict:1611600:まし:jmdict:1611600:sense:1",
+                  "word:tegami:letter"
+                ],
+                "coverage_scope": "focused",
+                "assessed_ids": [
+                  "grammar:usage:particle_combinations_wa_no"
+                ],
+                "reviewed": true
+              },
+              "option_notes": {
+                "誕生日に、遠くに住んでいる祖母をのの手紙を書きました。": "注意：「×をのの」完全不符合日语助词规则。",
+                "誕生日に、遠くに住んでいる祖母がの手紙を書きました。": "注意：主格「が」不能加「の」构成「×がの」。",
+                "誕生日に、遠くに住んでいる祖母へ手紙のを書きました。": "注意：「手紙のを書く」语序和结构均错误。"
+              }
+            }
+          ]
+        },
+        "contexts": {
+          "028b852ee9903106d72c4fe42f54079709e736cb64db432166853d030b4c437e": {
+            "background_glosses": [],
+            "option_notes": {
+              "两者意思完全一样，都可以改写成「母にの手紙」": "方向完全相反，且日语语法严禁「×にの」的组合！",
+              "前者是母亲亲手写的信，后者是写给母亲的回信": "把方向说反了：「へ」指向收信目标，「から」标出来信起点。",
+              "前者表示信放在母亲身边，后者表示信已经被拿走了": "「への／からの」修饰「手紙」说明信件收发方向，不表示是否被拿走。"
+            }
+          },
+          "51e6d71e24f399df1a3be95951b42e5046412e0b68bd2a81e23d72d33f06363a": {
+            "background_glosses": [],
+            "option_notes": {
+              "「には」专用于标示动作所使用的交通工具": "交通工具加对比话题应为「では」（如「電車では三十分かかる」），不是「には」。",
+              "这里的「に」表示具体钟点时刻，「は」表示否定": "「駅の近く」「この辺り」是空间位置词，「は」只提示对比话题本身不表否定。",
+              "「には」等同于宾语助词「を」，后面必须接他动词": "注意：谓语「あります／ありません」是存在自动词。"
+            }
+          },
+          "bec97eb1ff439e957e9047941bec40ce55bede8c9b817d0e0092f3bbd6f91554": {
+            "background_glosses": [],
+            "option_notes": {
+              "表示“日本”是制作鞋子的物理原材料": "「日本」是国家地域范围，不表制作材料。",
+              "表示“从日本出发离开”的移动起点": "移动起点加话题是「日本からは」，不是「日本では」。",
+              "这是名词句否定形「ではありません」的口语缩写": "只有在句末谓语位置「〜ではない／ではありません」才是判定否定；句首「场所＋では＋动作句」是「で＋は」的话题叠合！"
+            }
+          },
+          "e73212293d8472c6e34605e845b5f25480c15a9d1a413c85976db0614c58e779": {
+            "background_glosses": [],
+            "option_notes": {
+              "因为「食べる」是自动词，本来就永远不能搭配助词「を」": "「食べる」是典型的他动词，中性陈述句说「お菓子を食べます」。",
+              "这里的「お菓子」其实是吃东西的主语，所以省略了「が」": "注意：点心是被人吃的宾语而非吃东西的主语（不过主格「が」遇「は」同样会被吞并）。",
+              "口语中其实更推荐写成「お菓子をは食べますが、料理をは食べません」": "现代标准日语中「×をは」属于语法错误，无论口语书面语都不用。"
+            }
+          },
+          "09274e3281fda6ae33d944aca262df35351ee068f0397405a3be865530ae987c": {
+            "background_glosses": [],
+            "option_notes": {
+              "と": "格助词「と」只能连向动词（如「友達と約束する」），后面直接修饰名词「約束」时必须加「の」变成「との」！",
+              "にの": "日语严禁「×にの」叠用，且共同约定的同伴对象用「と」不用「に」。",
+              "をは": "注意：「×をは」是不合法的助词组合。"
+            }
+          },
+          "eb709818fb5ef1163b247a188bfe44b3d7cd79c9c94a2945fb38b63d371b4a32": {
+            "background_glosses": [],
+            "option_notes": {
+              "で": "单用「で」不能直接跨越去修饰后面的名词「生活」，必须加「の」构成「京都での生活」。",
+              "にの": "注意：「×にの」在现代日语中不成立。",
+              "ではの": "注意：话题助词「は」后面不能再加「の」修饰名词。"
+            }
+          },
+          "6ee9a1c2e393dd2e99cbb6bd2ac4ee78e4ccc1b7252e8e13e961d68ab336b978": {
+            "background_glosses": [],
+            "option_notes": {
+              "をは": "「×をは」违反吞并规则，且「話す」的交谈对象不用「を」。",
+              "がは": "「×がは」违反吞并规则，日语不存在这种组合。",
+              "とが": "同伴助词「と」后接对比话题应用「とは」，不存在「×とが」。"
+            }
+          },
+          "fa9e9234468cd5de51e940add86053f64b39eb3fbccffb7e3fbf641058a7d485": {
+            "background_glosses": [],
+            "option_notes": {
+              "誕生日に、遠くに住んでいる祖母をのの手紙を書きました。": "注意：「×をのの」完全不符合日语助词规则。",
+              "誕生日に、遠くに住んでいる祖母がの手紙を書きました。": "注意：主格「が」不能加「の」构成「×がの」。",
+              "誕生日に、遠くに住んでいる祖母へ手紙のを書きました。": "注意：「手紙のを書く」语序和结构均错误。"
+            }
+          }
+        }
+      }

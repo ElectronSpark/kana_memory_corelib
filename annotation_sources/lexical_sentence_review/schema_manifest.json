@@ -1,0 +1,89 @@
+{
+  "user_version": 0,
+  "ddl": [
+    {
+      "type": "table",
+      "name": "association",
+      "sql": "CREATE TABLE association(entry_id TEXT NOT NULL,example_id TEXT NOT NULL REFERENCES review(id),\n                sense_id TEXT NOT NULL,reading TEXT NOT NULL,status TEXT NOT NULL,active INTEGER NOT NULL)"
+    },
+    {
+      "type": "table",
+      "name": "metadata",
+      "sql": "CREATE TABLE metadata(key TEXT PRIMARY KEY,value TEXT NOT NULL)"
+    },
+    {
+      "type": "table",
+      "name": "review",
+      "sql": "CREATE TABLE review(id TEXT PRIMARY KEY,fingerprint TEXT NOT NULL,state TEXT NOT NULL,\n                search_text TEXT NOT NULL,payload TEXT NOT NULL)"
+    },
+    {
+      "type": "table",
+      "name": "reviewed_word",
+      "sql": "CREATE TABLE reviewed_word(id TEXT PRIMARY KEY,fingerprint TEXT NOT NULL)"
+    },
+    {
+      "type": "index",
+      "name": "association_example",
+      "sql": "CREATE INDEX association_example ON association(example_id)"
+    },
+    {
+      "type": "index",
+      "name": "association_target",
+      "sql": "CREATE INDEX association_target ON association(entry_id,sense_id,reading,active)"
+    },
+    {
+      "type": "index",
+      "name": "review_state",
+      "sql": "CREATE INDEX review_state ON review(state,id)"
+    }
+  ],
+  "tables": {
+    "association": {
+      "columns": [
+        "entry_id",
+        "example_id",
+        "sense_id",
+        "reading",
+        "status",
+        "active"
+      ],
+      "rows": 11553,
+      "shards": [
+        "association.000.jsonl"
+      ]
+    },
+    "metadata": {
+      "columns": [
+        "key",
+        "value"
+      ],
+      "rows": 7,
+      "shards": [
+        "metadata.000.jsonl"
+      ]
+    },
+    "review": {
+      "columns": [
+        "id",
+        "fingerprint",
+        "state",
+        "search_text",
+        "payload"
+      ],
+      "rows": 10581,
+      "shards": [
+        "review.000.jsonl"
+      ]
+    },
+    "reviewed_word": {
+      "columns": [
+        "id",
+        "fingerprint"
+      ],
+      "rows": 3958,
+      "shards": [
+        "reviewed_word.000.jsonl"
+      ]
+    }
+  }
+}
