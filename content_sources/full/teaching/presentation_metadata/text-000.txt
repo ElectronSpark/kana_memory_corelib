@@ -1,0 +1,68 @@
+{
+  "format": "kanamemory-teaching-namespace",
+  "version": 1,
+  "name": "presentation_metadata",
+  "payload": {
+    "kana_intro_notes": {
+      "wo": "拼写用 wo 与お的 o 区分；现代日语中二者同音。",
+      "yoon": "后面的ゃ・ゅ・ょ要写小，与前面的假名合成一拍。",
+      "foreign_combination": "注意后面假名的大小，组合表示外来语中的读音。",
+      "dakuten": "右上角两点是浊音符号，读音与清音不同。",
+      "handakuten": "右上角小圆圈是半浊音符号。"
+    },
+    "detail_sources": {
+      "kanjium-pitch-accent": "Kanjium 音调词典",
+      "cmudict_english_pronunciation": "CMU 发音词典",
+      "wordnet_3_0_english": "WordNet 3.0",
+      "cc_cedict_2026_10_10": "CC-CEDICT",
+      "E-UNICODE17": "Unicode 17"
+    },
+    "annotation_sources": {
+      "__km_content_type__": "tuple",
+      "items": [
+        {
+          "id": "kanjium-pitch-accent",
+          "title": "Kanjium：词形与假名匹配的词典调号",
+          "url": "https://github.com/mifunetoshiro/kanjium",
+          "note": "存在多个词典调型时显示第一个，其他调型保存在标注资料中。"
+        },
+        {
+          "id": "openjtalk-context-reading",
+          "title": "Open JTalk / pyopenjtalk-plus：上下文分词与读法",
+          "url": "https://github.com/tsukumijima/pyopenjtalk-plus",
+          "note": "读法按原句分词和规则生成；属于自动标注，不代表逐词人工审校。"
+        },
+        {
+          "id": "openjtalk-surface-accent",
+          "title": "Open JTalk：当前词形的音高连接规则",
+          "url": "https://github.com/r9y9/open_jtalk",
+          "note": "活用和助动组合按当前完整词段计算；数字属于该词段，不是整句调号，也不直接套用辞书形。"
+        },
+        {
+          "id": "sudachi-context-reading",
+          "title": "SudachiDict：上下文词形与读法核对",
+          "url": "https://github.com/WorksApplications/SudachiDict",
+          "note": "用独立词界和词典读法核对语音分析，调号仍须与当前词形、读法匹配。"
+        },
+        {
+          "id": "curated-reading-reference",
+          "title": "当前句子的专项读法核对",
+          "url": "",
+          "note": "只使用已核查的读法；缺乏依据的调号保留为空。"
+        },
+        {
+          "id": "curated-accent-reference",
+          "title": "当前词形的专项调号核对",
+          "url": "",
+          "note": "调号只对应核实过的完整词形和读法，不外推到其他数字组合或专名。"
+        },
+        {
+          "id": "course-lesson-reading",
+          "title": "课程单词与读法规则：本课程所学单词的读法",
+          "url": "",
+          "note": "按课程单词的读法、已审核的读法修正与同形词规则确定；不代表逐句人工核对。"
+        }
+      ]
+    }
+  }
+}

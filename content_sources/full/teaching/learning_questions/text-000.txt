@@ -1,0 +1,769 @@
+{
+  "format": "kanamemory-teaching-namespace",
+  "version": 1,
+  "name": "learning_questions",
+  "payload": {
+    "LEGACY_WORD_IDS": {
+      "__km_content_type__": "tuple",
+      "items": [
+        "word:kippu:ticket",
+        "word:jobu:robust",
+        "word:tegami:letter",
+        "word:yasui:inexpensive"
+      ]
+    },
+    "USAGE_ANSWER_OVERRIDES": {
+      "丈夫": "丈夫な"
+    },
+    "USAGE_CHOICES": {
+      "__km_content_type__": "tuple",
+      "items": [
+        "丈夫な",
+        "安い",
+        "手紙",
+        "切符"
+      ]
+    },
+    "CONTRAST_CHOICES": {
+      "丈夫": [
+        "形容包结实",
+        "指某人的配偶",
+        "表示价格便宜"
+      ],
+      "手紙": [
+        "给朋友写的信",
+        "卫生纸",
+        "乘车凭证"
+      ],
+      "安い": [
+        "价格便宜",
+        "保证安全",
+        "包很结实"
+      ],
+      "切符": [
+        "坐电车需要的车票",
+        "一把切纸的刀",
+        "给朋友写的信"
+      ]
+    },
+    "GRAMMAR_READINGS": {
+      "音楽": "おんがく",
+      "ご飯": "ごはん",
+      "図書館": "としょかん",
+      "公園": "こうえん",
+      "今": "いま",
+      "窓": "まど",
+      "家": "いえ",
+      "本": "ほん",
+      "聞": "き",
+      "食": "た",
+      "読": "よ",
+      "開": "あ",
+      "閉": "し",
+      "飲": "の",
+      "休": "やす"
+    },
+    "SUPPORT_READINGS": {
+      "今": {
+        "__km_content_type__": "tuple",
+        "items": [
+          "いま",
+          1,
+          "kanjium-pitch-accent"
+        ]
+      },
+      "音楽": {
+        "__km_content_type__": "tuple",
+        "items": [
+          "おんがく",
+          1,
+          "kanjium-pitch-accent"
+        ]
+      },
+      "本": {
+        "__km_content_type__": "tuple",
+        "items": [
+          "ほん",
+          1,
+          "kanjium-pitch-accent"
+        ]
+      },
+      "図書館": {
+        "__km_content_type__": "tuple",
+        "items": [
+          "としょかん",
+          2,
+          "kanjium-pitch-accent"
+        ]
+      },
+      "窓": {
+        "__km_content_type__": "tuple",
+        "items": [
+          "まど",
+          null,
+          "kanamemory-learning-foundation-v1"
+        ]
+      },
+      "読": {
+        "__km_content_type__": "tuple",
+        "items": [
+          "よ",
+          null,
+          "kanamemory-learning-foundation-v1"
+        ]
+      },
+      "聞": {
+        "__km_content_type__": "tuple",
+        "items": [
+          "き",
+          null,
+          "kanamemory-learning-foundation-v1"
+        ]
+      },
+      "開": {
+        "__km_content_type__": "tuple",
+        "items": [
+          "あ",
+          null,
+          "kanamemory-learning-foundation-v1"
+        ]
+      },
+      "食": {
+        "__km_content_type__": "tuple",
+        "items": [
+          "た",
+          null,
+          "kanamemory-learning-foundation-v1"
+        ]
+      }
+    },
+    "GRAMMAR_QUESTIONS": {
+      "grammar:te_iru:progressive": {
+        "grammar_meaning": [
+          {
+            "prompt": "今、音楽を聞いています。",
+            "task": "这句话中本课形式表达什么？",
+            "answer": "动作正在进行",
+            "choices": [
+              "动作正在进行",
+              "动作已经完成",
+              "计划以后再做"
+            ],
+            "feedback": "现在正在听音乐。",
+            "safe": true
+          },
+          {
+            "prompt": "今、ご飯を食べています。",
+            "task": "这句话中本课形式表达什么？",
+            "answer": "动作正在进行",
+            "choices": [
+              "动作正在进行",
+              "动作已经完成",
+              "计划以后再做"
+            ],
+            "feedback": "现在正在吃饭。",
+            "safe": true
+          }
+        ],
+        "grammar_cloze": [
+          {
+            "prompt": "今、音楽を（　）。",
+            "task": "补全括号中的部分。",
+            "answer": "聞いています",
+            "choices": [
+              "聞いています",
+              "聞くいます",
+              "聞くました"
+            ],
+            "feedback": "现在正在听音乐。",
+            "safe": false
+          },
+          {
+            "prompt": "今、ご飯を（　）。",
+            "task": "补全括号中的部分。",
+            "answer": "食べています",
+            "choices": [
+              "食べています",
+              "食べるいます",
+              "食べるました"
+            ],
+            "feedback": "现在正在吃饭。",
+            "safe": false
+          }
+        ],
+        "grammar_transform": [
+          {
+            "prompt": "把「聞く」改成“正在做”的礼貌表达。",
+            "task": "本课要求：て形＋います。",
+            "answer": "聞いています",
+            "choices": [],
+            "feedback": "现在正在听音乐。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": true
+          },
+          {
+            "prompt": "把「食べる」改成“正在做”的礼貌表达。",
+            "task": "本课要求：て形＋います。",
+            "answer": "食べています",
+            "choices": [],
+            "feedback": "现在正在吃饭。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": true
+          }
+        ],
+        "grammar_reorder": [
+          {
+            "prompt": "现在正在听音乐。",
+            "task": "依次点击词块，拼出句子。",
+            "answer": "今、音楽を聞いています",
+            "choices": [
+              "今、音楽を",
+              "聞いて",
+              "います"
+            ],
+            "feedback": "现在正在听音乐。",
+            "safe": false,
+            "input_mode": "reorder",
+            "strict": true
+          },
+          {
+            "prompt": "现在正在吃饭。",
+            "task": "依次点击词块，拼出句子。",
+            "answer": "今、ご飯を食べています",
+            "choices": [
+              "今、ご飯を",
+              "食べて",
+              "います"
+            ],
+            "feedback": "现在正在吃饭。",
+            "safe": false,
+            "input_mode": "reorder",
+            "strict": true
+          }
+        ],
+        "targeted_correction": [
+          {
+            "prompt": "今、音楽を聞くいます。",
+            "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+            "answer": "今、音楽を聞いています",
+            "choices": [],
+            "feedback": "现在正在听音乐。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false,
+            "known_wrong": [
+              "今、音楽を聞くいます。"
+            ]
+          },
+          {
+            "prompt": "今、ご飯を食べるいます。",
+            "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+            "answer": "今、ご飯を食べています",
+            "choices": [],
+            "feedback": "现在正在吃饭。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false,
+            "known_wrong": [
+              "今、ご飯を食べるいます。"
+            ]
+          }
+        ],
+        "controlled_sentence_production": [
+          {
+            "prompt": "现在正在听音乐。",
+            "task": "使用て形＋います，写出礼貌的完整句子。 可用词：聞く／音楽／今",
+            "answer": "今、音楽を聞いています",
+            "choices": [],
+            "feedback": "现在正在听音乐。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false
+          },
+          {
+            "prompt": "现在正在吃饭。",
+            "task": "使用て形＋います，写出礼貌的完整句子。 可用词：食べる／ご飯／今",
+            "answer": "今、ご飯を食べています",
+            "choices": [],
+            "feedback": "现在正在吃饭。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false
+          }
+        ]
+      },
+      "grammar:te_iru:result": {
+        "grammar_meaning": [
+          {
+            "prompt": "窓はさっき開きました。今も開いています。",
+            "task": "这句话中本课形式表达什么？",
+            "answer": "变化后的状态仍在持续",
+            "choices": [
+              "变化后的状态仍在持续",
+              "变化尚未发生",
+              "变化即将发生"
+            ],
+            "feedback": "窗户已经打开，现在仍开着。",
+            "safe": true
+          },
+          {
+            "prompt": "ドアはさっき閉まりました。今も閉まっています。",
+            "task": "这句话中本课形式表达什么？",
+            "answer": "变化后的状态仍在持续",
+            "choices": [
+              "变化后的状态仍在持续",
+              "变化尚未发生",
+              "变化即将发生"
+            ],
+            "feedback": "门已经关闭，现在仍关着。",
+            "safe": true
+          }
+        ],
+        "grammar_cloze": [
+          {
+            "prompt": "变化已发生，状态仍持续：窓が（　）。",
+            "task": "补全括号中的部分。",
+            "answer": "開いています",
+            "choices": [
+              "開いています",
+              "開くいます",
+              "開くたいです"
+            ],
+            "feedback": "窗户已经打开，现在仍开着。",
+            "safe": false
+          },
+          {
+            "prompt": "变化已发生，状态仍持续：ドアが（　）。",
+            "task": "补全括号中的部分。",
+            "answer": "閉まっています",
+            "choices": [
+              "閉まっています",
+              "閉まるいます",
+              "閉まるたいです"
+            ],
+            "feedback": "门已经关闭，现在仍关着。",
+            "safe": false
+          }
+        ],
+        "grammar_transform": [
+          {
+            "prompt": "变化已发生且状态仍持续：把「開く」变成礼貌的状态表达。",
+            "task": "写出て形＋います。",
+            "answer": "開いています",
+            "choices": [],
+            "feedback": "窗户已经打开，现在仍开着。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": true
+          },
+          {
+            "prompt": "变化已发生且状态仍持续：把「閉まる」变成礼貌的状态表达。",
+            "task": "写出て形＋います。",
+            "answer": "閉まっています",
+            "choices": [],
+            "feedback": "门已经关闭，现在仍关着。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": true
+          }
+        ],
+        "grammar_reorder": [
+          {
+            "prompt": "窗户已经打开，现在仍开着。",
+            "task": "依次点击词块，拼出句子。",
+            "answer": "窓が開いています",
+            "choices": [
+              "窓が",
+              "開いて",
+              "います"
+            ],
+            "feedback": "窗户已经打开，现在仍开着。",
+            "safe": false,
+            "input_mode": "reorder",
+            "strict": true
+          },
+          {
+            "prompt": "门已经关闭，现在仍关着。",
+            "task": "依次点击词块，拼出句子。",
+            "answer": "ドアが閉まっています",
+            "choices": [
+              "ドアが",
+              "閉まって",
+              "います"
+            ],
+            "feedback": "门已经关闭，现在仍关着。",
+            "safe": false,
+            "input_mode": "reorder",
+            "strict": true
+          }
+        ],
+        "targeted_correction": [
+          {
+            "prompt": "窓が開くいます。",
+            "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+            "answer": "窓が開いています",
+            "choices": [],
+            "feedback": "窗户已经打开，现在仍开着。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false,
+            "known_wrong": [
+              "窓が開くいます。"
+            ]
+          },
+          {
+            "prompt": "ドアが閉まるいます。",
+            "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+            "answer": "ドアが閉まっています",
+            "choices": [],
+            "feedback": "门已经关闭，现在仍关着。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false,
+            "known_wrong": [
+              "ドアが閉まるいます。"
+            ]
+          }
+        ],
+        "controlled_sentence_production": [
+          {
+            "prompt": "窗户已经打开，现在仍开着。",
+            "task": "变化已完成、状态仍持续；使用て形＋います写出礼貌的完整句子。 可用词：開く／窓",
+            "answer": "窓が開いています",
+            "choices": [],
+            "feedback": "窗户已经打开，现在仍开着。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false
+          },
+          {
+            "prompt": "门已经关闭，现在仍关着。",
+            "task": "变化已完成、状态仍持续；使用て形＋います写出礼貌的完整句子。 可用词：閉まる／ドア",
+            "answer": "ドアが閉まっています",
+            "choices": [],
+            "feedback": "门已经关闭，现在仍关着。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false
+          }
+        ]
+      },
+      "grammar:te_form:godan_mu": {
+        "grammar_meaning": [
+          {
+            "prompt": "飲む→飲んで",
+            "task": "这个变化使用了哪条本课规则？",
+            "answer": "五段动词む结尾改成んで",
+            "choices": [
+              "五段动词む结尾改成んで",
+              "任何动词后面直接加て",
+              "五段动词む结尾改成むて"
+            ],
+            "feedback": "五段动词飲む去掉む，加んで。",
+            "safe": false
+          },
+          {
+            "prompt": "休む→休んで",
+            "task": "这个变化使用了哪条本课规则？",
+            "answer": "五段动词む结尾改成んで",
+            "choices": [
+              "五段动词む结尾改成んで",
+              "任何动词后面直接加て",
+              "五段动词む结尾改成むて"
+            ],
+            "feedback": "五段动词休む去掉む，加んで。",
+            "safe": false
+          }
+        ],
+        "grammar_cloze": [
+          {
+            "prompt": "飲む（喝，五段动词）→（　）",
+            "task": "补全括号中的部分。",
+            "answer": "飲んで",
+            "choices": [
+              "飲んで",
+              "飲むて",
+              "飲って"
+            ],
+            "feedback": "五段动词飲む去掉む，加んで。",
+            "safe": false
+          },
+          {
+            "prompt": "休む（休息，五段动词）→（　）",
+            "task": "补全括号中的部分。",
+            "answer": "休んで",
+            "choices": [
+              "休んで",
+              "休むて",
+              "休って"
+            ],
+            "feedback": "五段动词休む去掉む，加んで。",
+            "safe": false
+          }
+        ],
+        "grammar_transform": [
+          {
+            "prompt": "写出五段动词「飲む」的て形。",
+            "task": "只填写变换后的词形。",
+            "answer": "飲んで",
+            "choices": [],
+            "feedback": "五段动词飲む去掉む，加んで。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": true
+          },
+          {
+            "prompt": "写出五段动词「休む」的て形。",
+            "task": "只填写变换后的词形。",
+            "answer": "休んで",
+            "choices": [],
+            "feedback": "五段动词休む去掉む，加んで。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": true
+          }
+        ],
+        "grammar_reorder": [
+          {
+            "prompt": "五段动词飲む去掉む，加んで。",
+            "task": "依次点击词块，拼出句子。",
+            "answer": "飲んで",
+            "choices": [
+              "飲",
+              "ん",
+              "で"
+            ],
+            "feedback": "五段动词飲む去掉む，加んで。",
+            "safe": false,
+            "input_mode": "reorder",
+            "strict": true
+          },
+          {
+            "prompt": "五段动词休む去掉む，加んで。",
+            "task": "依次点击词块，拼出句子。",
+            "answer": "休んで",
+            "choices": [
+              "休",
+              "ん",
+              "で"
+            ],
+            "feedback": "五段动词休む去掉む，加んで。",
+            "safe": false,
+            "input_mode": "reorder",
+            "strict": true
+          }
+        ],
+        "targeted_correction": [
+          {
+            "prompt": "飲むて",
+            "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+            "answer": "飲んで",
+            "choices": [],
+            "feedback": "五段动词飲む去掉む，加んで。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false,
+            "known_wrong": [
+              "飲むて"
+            ]
+          },
+          {
+            "prompt": "休むて",
+            "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+            "answer": "休んで",
+            "choices": [],
+            "feedback": "五段动词休む去掉む，加んで。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false,
+            "known_wrong": [
+              "休むて"
+            ]
+          }
+        ],
+        "controlled_sentence_production": [
+          {
+            "prompt": "把「飲む」（喝）改成て形。",
+            "task": "只写出这个五段动词的て形。 可用词：飲む",
+            "answer": "飲んで",
+            "choices": [],
+            "feedback": "五段动词飲む去掉む，加んで。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false
+          },
+          {
+            "prompt": "把「休む」（休息）改成て形。",
+            "task": "只写出这个五段动词的て形。 可用词：休む",
+            "answer": "休んで",
+            "choices": [],
+            "feedback": "五段动词休む去掉む，加んで。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false
+          }
+        ]
+      },
+      "grammar:particle_de:location": {
+        "grammar_meaning": [
+          {
+            "prompt": "公園で本を読みます。",
+            "task": "这句话中本课形式表达什么？",
+            "answer": "动作发生的地点",
+            "choices": [
+              "动作发生的地点",
+              "动作发生的时间",
+              "物品的所有者"
+            ],
+            "feedback": "在公园读书。",
+            "safe": true
+          },
+          {
+            "prompt": "家でご飯を食べます。",
+            "task": "这句话中本课形式表达什么？",
+            "answer": "动作发生的地点",
+            "choices": [
+              "动作发生的地点",
+              "动作发生的时间",
+              "物品的所有者"
+            ],
+            "feedback": "在家吃饭。",
+            "safe": true
+          }
+        ],
+        "grammar_cloze": [
+          {
+            "prompt": "公園（　）本を読みます。",
+            "task": "补全括号中的部分。",
+            "answer": "で",
+            "choices": [
+              "で",
+              "を",
+              "の"
+            ],
+            "feedback": "在公园读书。",
+            "safe": false
+          },
+          {
+            "prompt": "家（　）ご飯を食べます。",
+            "task": "补全括号中的部分。",
+            "answer": "で",
+            "choices": [
+              "で",
+              "を",
+              "の"
+            ],
+            "feedback": "在家吃饭。",
+            "safe": false
+          }
+        ],
+        "grammar_transform": [
+          {
+            "prompt": "把地点「公園」放到动作前，表示动作在那里发生。",
+            "task": "写出地点名词和对应助词。",
+            "answer": "公園で",
+            "choices": [],
+            "feedback": "在公园读书。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": true
+          },
+          {
+            "prompt": "把地点「家」放到动作前，表示动作在那里发生。",
+            "task": "写出地点名词和对应助词。",
+            "answer": "家で",
+            "choices": [],
+            "feedback": "在家吃饭。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": true
+          }
+        ],
+        "grammar_reorder": [
+          {
+            "prompt": "在公园读书。",
+            "task": "依次点击词块，拼出句子。",
+            "answer": "公園で本を読みます",
+            "choices": [
+              "公園",
+              "で",
+              "本を",
+              "読みます"
+            ],
+            "feedback": "在公园读书。",
+            "safe": false,
+            "input_mode": "reorder",
+            "strict": true
+          },
+          {
+            "prompt": "在家吃饭。",
+            "task": "依次点击词块，拼出句子。",
+            "answer": "家でご飯を食べます",
+            "choices": [
+              "家",
+              "で",
+              "ご飯を",
+              "食べます"
+            ],
+            "feedback": "在家吃饭。",
+            "safe": false,
+            "input_mode": "reorder",
+            "strict": true
+          }
+        ],
+        "targeted_correction": [
+          {
+            "prompt": "公園を本を読みます。",
+            "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+            "answer": "公園で本を読みます",
+            "choices": [],
+            "feedback": "在公园读书。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false,
+            "known_wrong": [
+              "公園を本を読みます。"
+            ]
+          },
+          {
+            "prompt": "家をご飯を食べます。",
+            "task": "只修正本课接续或助词的错误，写出完整正确表达。",
+            "answer": "家でご飯を食べます",
+            "choices": [],
+            "feedback": "在家吃饭。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false,
+            "known_wrong": [
+              "家をご飯を食べます。"
+            ]
+          }
+        ],
+        "controlled_sentence_production": [
+          {
+            "prompt": "在公园读书。",
+            "task": "表达动作发生地点；保留所给动词的礼貌形式，写出完整句子。 可用词：読みます／公園／本",
+            "answer": "公園で本を読みます",
+            "choices": [],
+            "feedback": "在公园读书。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false
+          },
+          {
+            "prompt": "在家吃饭。",
+            "task": "表达动作发生地点；保留所给动词的礼貌形式，写出完整句子。 可用词：食べます／家／ご飯",
+            "answer": "家でご飯を食べます",
+            "choices": [],
+            "feedback": "在家吃饭。",
+            "safe": false,
+            "input_mode": "text",
+            "strict": false
+          }
+        ]
+      }
+    }
+  }
+}
