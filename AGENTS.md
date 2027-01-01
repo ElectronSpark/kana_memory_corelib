@@ -75,12 +75,18 @@ $tmp = Join-Path $env:KM_BUILD_ROOT ('edit-' + (Get-Date -Format yyyyMMddHHmmss)
 - 改完看 `git status`。改一课的讲解，正常只有 3 个文件变动。若出现上千个，多半是换行符变了，撤销后重做。
 - 讲解、题目和判答覆盖层可能都提到同一处内容，改一处后要逐个核对其余位置。
 
-## 红区：先得到用户同意
+## 红区
+
+**要用户决定**，因为会影响学习记录或对外公开的内容：
 
 - 课程 ID、`item_fingerprint` 和 `tools/bridge_id_history.json`，它们关系到学习者已有的进度。
-- 删除或迁出 `template_retirements`、`history` 等旧版内容。尚未确认应用是否还依赖它们。
+- 增删来源，或改变媒体与许可的公开范围。
+
+**按 `builder/WORKFLOW.md` 的红区条件加强复核**，不用问用户：
+
+- 删除或迁出 `template_retirements`、`history` 等旧版内容。尚未确认应用是否还依赖它们，要先证明不依赖。
 - 词库表结构、`schema_manifest.json`。
-- 媒体文件、来源登记和许可文字。
+- 来源登记和许可文字的更正。
 - `tools/content_source_split.py`，它必须与 `app/tools/` 中的同名文件保持逐字节相同。
 
 ## 内容质量
