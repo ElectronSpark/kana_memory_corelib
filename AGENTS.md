@@ -50,7 +50,11 @@ Linux（云端 agent）的环境准备和命令见 `builder/AGENTS.md`，参数�
 & $py -c "import hashlib,sys; h=hashlib.sha256(sys.argv[1].encode()).hexdigest(); print(h[:2]+'/'+h[2:16]+'.json')" "课程 ID"
 ```
 
-同一课在不同文档里的文件名相同，所以用这个名字就能找到该课的其他内容。
+完整路径是 `content_sources/full/teaching/<文档名>/<表名>/` 加上这个结果，表名因文档而异，例如单词课讲解是 `structured_lessons_words/LESSONS/`。同一课在不同文档里的文件名相同，可以这样找出全部：
+
+```powershell
+git ls-files "content_sources/full/teaching/*/69/ad47e098d1ebae.json"
+```
 
 ## 怎样修改教学文档
 
@@ -58,6 +62,7 @@ Linux（云端 agent）的环境准备和命令见 `builder/AGENTS.md`，参数�
 
 ```powershell
 # 1. 合并到仓外的空目录
+$tmp = Join-Path $env:KM_BUILD_ROOT ('edit-' + (Get-Date -Format yyyyMMddHHmmss))
 & $py -B -X utf8 tools/content_source_split.py join-all content_sources/full/teaching $tmp
 # 2. 在 $tmp 中修改对应的 .json
 # 3. 拆回，只会重写有变化的分片和索引
@@ -65,6 +70,7 @@ Linux（云端 agent）的环境准备和命令见 `builder/AGENTS.md`，参数�
 ```
 
 - **必须保留原换行符。** 46 份文档里有 26 份用 CRLF。用脚本改时按字节读写，不要用会转换换行的文本模式，也不要重新序列化整份 JSON。
+- **不要全局替换。** 合并后的文件包含所有课程，同一句话可能出现多次。先用课程 ID 定位，确认只改到目标那一处。
 - 用 `split-all`，不要用 `split`。后者不更新 `index.json`，校验会失败。
 - 改完看 `git status`。改一课的讲解，正常只有 3 个文件变动。若出现上千个，多半是换行符变了，撤销后重做。
 - 讲解、题目和判答覆盖层可能都提到同一处内容，改一处后要逐个核对其余位置。
