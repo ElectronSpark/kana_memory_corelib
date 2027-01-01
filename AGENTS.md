@@ -14,7 +14,7 @@
 在 `builder` 目录运行完整检查：
 
 ```powershell
-$py = Join-Path $env:KM_BUILD_ROOT '.venv\Scripts\python.exe'
+$py = 'E:\KanaMemory-Build\.venv\Scripts\python.exe'
 & $py -B -X utf8 verify.py            # 日常检查
 & $py -B -X utf8 verify.py --full     # 改了内容数据时必跑，会真正组装并深度校验内容包
 ```
@@ -30,6 +30,8 @@ Linux（云端 agent）的环境准备和命令见 `builder/AGENTS.md`，参数�
 ## 工作流
 
 任务、认领和复核的规则只写在同级的 `builder/WORKFLOW.md`。没有任务单就先问用户，不要自己找活干。
+
+**新建任何文件前，先看其中的“文件放哪里”。** 任务用 `workspace.py new` 建工作区，结束用 `workspace.py finish` 清理，不在别处留文件。
 
 ## 内容地图
 
@@ -58,11 +60,11 @@ git ls-files "content_sources/full/teaching/*/69/ad47e098d1ebae.json"
 
 ## 怎样修改教学文档
 
-不要直接改分片文件，它们的哈希记录在 `manifest.json` 和 `index.json` 里。按下面三步做：
+在任务工作区里做，不要在主文件夹做。不要直接改分片文件，它们的哈希记录在 `manifest.json` 和 `index.json` 里。按下面三步做：
 
 ```powershell
 # 1. 合并到仓外的空目录
-$tmp = Join-Path $env:KM_BUILD_ROOT ('edit-' + (Get-Date -Format yyyyMMddHHmmss))
+$tmp = '..\..\tmp\edit'   # 任务工作区的 tmp，必须是新目录
 & $py -B -X utf8 tools/content_source_split.py join-all content_sources/full/teaching $tmp
 # 2. 在 $tmp 中修改对应的 .json
 # 3. 拆回，只会重写有变化的分片和索引
