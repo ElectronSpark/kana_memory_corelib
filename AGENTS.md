@@ -99,4 +99,4 @@ $tmp = Join-Path $env:KM_BUILD_ROOT ('edit-' + (Get-Date -Format yyyyMMddHHmmss)
 ## 完成标准
 
 `verify.py --full` 显示 PASS；列出改动的课程 ID、依据，以及谁做了独立核对。
-可以推送自己的任务分支并开 PR。合并、发布和替换正式教材都由用户决定。
+可以推送自己的任务分支并开 PR。合并按 `builder/WORKFLOW.md` 的条件进行，不需要用户审代码。发布和替换正式教材由用户决定。
