@@ -50,7 +50,11 @@ Linux（云端 agent）的环境准备和命令见 `builder/AGENTS.md`，参数�
 & $py -c "import hashlib,sys; h=hashlib.sha256(sys.argv[1].encode()).hexdigest(); print(h[:2]+'/'+h[2:16]+'.json')" "课程 ID"
 ```
 
-同一课在不同文档里的文件名相同，所以用这个名字就能找到该课的其他内容。
+完整路径是 `content_sources/full/teaching/<文档名>/<表名>/` 加上这个结果，表名因文档而异，例如单词课讲解是 `structured_lessons_words/LESSONS/`。同一课在不同文档里的文件名相同，可以这样找出全部：
+
+```powershell
+git ls-files "content_sources/full/teaching/*/69/ad47e098d1ebae.json"
+```
 
 ## 怎样修改教学文档
 
@@ -58,6 +62,7 @@ Linux（云端 agent）的环境准备和命令见 `builder/AGENTS.md`，参数�
 
 ```powershell
 # 1. 合并到仓外的空目录
+$tmp = Join-Path $env:KM_BUILD_ROOT ('edit-' + (Get-Date -Format yyyyMMddHHmmss))
 & $py -B -X utf8 tools/content_source_split.py join-all content_sources/full/teaching $tmp
 # 2. 在 $tmp 中修改对应的 .json
 # 3. 拆回，只会重写有变化的分片和索引
@@ -65,16 +70,23 @@ Linux（云端 agent）的环境准备和命令见 `builder/AGENTS.md`，参数�
 ```
 
 - **必须保留原换行符。** 46 份文档里有 26 份用 CRLF。用脚本改时按字节读写，不要用会转换换行的文本模式，也不要重新序列化整份 JSON。
+- **不要全局替换。** 合并后的文件包含所有课程，同一句话可能出现多次。先用课程 ID 定位，确认只改到目标那一处。
 - 用 `split-all`，不要用 `split`。后者不更新 `index.json`，校验会失败。
 - 改完看 `git status`。改一课的讲解，正常只有 3 个文件变动。若出现上千个，多半是换行符变了，撤销后重做。
 - 讲解、题目和判答覆盖层可能都提到同一处内容，改一处后要逐个核对其余位置。
 
-## 红区：先得到用户同意
+## 红区
+
+**要用户决定**，因为会影响学习记录或对外公开的内容：
 
 - 课程 ID、`item_fingerprint` 和 `tools/bridge_id_history.json`，它们关系到学习者已有的进度。
-- 删除或迁出 `template_retirements`、`history` 等旧版内容。尚未确认应用是否还依赖它们。
+- 增删来源，或改变媒体与许可的公开范围。
+
+**按 `builder/WORKFLOW.md` 的红区条件加强复核**，不用问用户：
+
+- 删除或迁出 `template_retirements`、`history` 等旧版内容。尚未确认应用是否还依赖它们，要先证明不依赖。
 - 词库表结构、`schema_manifest.json`。
-- 媒体文件、来源登记和许可文字。
+- 来源登记和许可文字的更正。
 - `tools/content_source_split.py`，它必须与 `app/tools/` 中的同名文件保持逐字节相同。
 
 ## 内容质量
@@ -93,4 +105,4 @@ Linux（云端 agent）的环境准备和命令见 `builder/AGENTS.md`，参数�
 ## 完成标准
 
 `verify.py --full` 显示 PASS；列出改动的课程 ID、依据，以及谁做了独立核对。
-可以推送自己的任务分支并开 PR。合并、发布和替换正式教材都由用户决定。
+可以推送自己的任务分支并开 PR。合并按 `builder/WORKFLOW.md` 的条件进行，不需要用户审代码。发布和替换正式教材由用户决定。

@@ -27,6 +27,15 @@ jobs:
           fetch-depth: 2
           persist-credentials: false
 
+      - name: Changes to the checks need the reviewer's label
+        if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'limits-approved')
+        working-directory: corelib
+        run: |
+          if ! git diff --quiet HEAD^1 HEAD -- .github/workflows/verify.yml; then
+            echo "::error::检查本身有改动，需要复核者核对后加上 limits-approved 标签"
+            exit 1
+          fi
+
       - uses: actions/checkout@v6
         with:
           repository: ElectronSpark/Kana_memory
